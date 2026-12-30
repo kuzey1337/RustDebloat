@@ -68,6 +68,7 @@ pub fn run(a: &[String]) -> i32 {
             crate::panels::check(&mut r);
         }
         "addresses" => crate::install::addresses(&mut r),
+        "setup" => crate::setup::check(&mut r, &folder),
         "flow" => flow(&mut r, &folder),
         "program" => program(&mut r, &folder),
         "installed" => selftest_installed::installed(&mut r, &folder),
@@ -236,6 +237,7 @@ fn texts() -> Vec<String> {
         include_str!("repair.rs"),
         include_str!("install.rs"),
         include_str!("download.rs"),
+        include_str!("setup.rs"),
         include_str!("update.rs"),
     ] {
         for mark in ["c!(", "cf!("] {

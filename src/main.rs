@@ -40,6 +40,7 @@ mod selftest_pages;
 mod selftest_screens;
 #[cfg(feature = "selftest")]
 mod selftest_server;
+mod setup;
 mod task;
 mod theme;
 mod ui;
@@ -71,7 +72,10 @@ fn main() {
         Some("--selftest") => selftest::run(&a),
         #[cfg(feature = "selftest")]
         Some("install" | "upgrade" | "show" | "list") => selftest_pages::winget(&a),
-        s => run_ui(s == Some("--watch")),
+        s => match setup::asked(&a) {
+            Some(step) => setup::run(step),
+            None => run_ui(s == Some("--watch")),
+        },
     };
 
     unsafe {

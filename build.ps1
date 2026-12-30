@@ -25,4 +25,7 @@ if ($LASTEXITCODE) {
 
 $ErrorActionPreference = 'Stop'
 Copy-Item "$env:CARGO_TARGET_DIR\release\rustdebloat.exe" "$dist\$name" -Force
+if (-not $SelfTest) {
+    Copy-Item "$dist\$name" "$dist\RustDebloat-Setup.exe" -Force
+}
 "$name is ready, $([math]::Round((Get-Item "$dist\$name").Length / 1KB)) KB"

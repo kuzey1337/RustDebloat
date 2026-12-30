@@ -87,7 +87,10 @@ pub fn run(presets: Option<ScanResult>, prefs: Prefs) -> i32 {
         }),
     };
 
-    std::thread::spawn(crate::update::tidy);
+    std::thread::spawn(|| {
+        crate::update::tidy();
+        crate::setup::refresh();
+    });
     let t = messenger.clone();
     std::thread::spawn(move || {
         com();
@@ -230,7 +233,7 @@ fn find_scale(h: HWND, t: &Prefs, present: f32) -> f32 {
     }
     dpi * zoom(t.size, width as f32 / dpi, height as f32 / dpi)
 }
-fn outline_in(h: HWND) {
+pub fn outline_in(h: HWND) {
     let (dark, rim) = (theme::current().dark as i32, COLORREF(theme::reversed(theme::WINDOW_RIM)));
     unsafe {
         let _ = DwmSetWindowAttribute(h, DWMWA_USE_IMMERSIVE_DARK_MODE, &dark as *const _ as *const _, 4);

@@ -226,6 +226,7 @@ fn read(o: &Env, limits: &leftovers::Limits, root: RootKey, key: &str, k: &Key) 
         .filter(|g| *g == key && k.n("WindowsInstaller") == Some(1))
         .or_else(|| guid(&normal).filter(|_| normal.to_lowercase().contains("msiexec")));
     let mut hidden = k.n("SystemComponent") == Some(1) || k.n("NoRemove") == Some(1) || !s("ParentKeyName").is_empty();
+    hidden |= equal(key, crate::setup::NAME);
     hidden |= ["update", "hotfix", "security update", "servicepack"]
         .contains(&s("ReleaseType").to_lowercase().as_str())
         || protected(key, &name);

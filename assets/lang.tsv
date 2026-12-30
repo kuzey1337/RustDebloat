@@ -143,6 +143,7 @@ Click a group to see what's inside and pick items one by one.	Bir gruba bas, iç
 Clock	Saat	Uhr	Reloj	Horloge
 Clocks, meters and skins on the desktop	Masaüstünde saat, gösterge ve temalar	Uhren und Anzeigen auf dem Desktop	Relojes y medidores en el escritorio	Horloges et jauges sur le bureau
 Close	Kapat	Schließen	Cerrar	Fermer
+Close RustDebloat and try again.	RustDebloat'ı kapatıp tekrar dene.	Schließ RustDebloat und versuch es noch einmal.	Cierra RustDebloat e inténtalo de nuevo.	Fermez RustDebloat et réessayez.
 Close the apps first. Windows may ask for permission for each one.	Önce uygulamaları kapat. Windows her biri için izin isteyebilir.	Schließ die Apps vorher. Windows fragt eventuell für jede nach Erlaubnis.	Cierra antes las apps. Windows puede pedir permiso para cada una.	Fermez d'abord les apps. Windows peut demander une autorisation pour chacune.
 Cloud folder	Bulut klasörü	Cloud-Ordner	Carpeta en la nube	Dossier dans le cloud
 Cloud folder on your own server	Kendi sunucunda bulut klasörü	Cloud-Ordner auf eigenem Server	Carpeta en tu propia nube	Dossier cloud sur votre serveur
@@ -206,7 +207,7 @@ Delivery Optimization cache	Teslim iyileştirme önbelleği	Übermittlungsoptimi
 Dell drivers and support	Dell sürücü ve destek	Dell-Treiber und Support	Controladores y soporte de Dell	Pilotes et assistance Dell
 Dell software delivery	Dell yazılım teslimi	Dell-Softwarebereitstellung	Entrega de software de Dell	Livraison de logiciels Dell
 Desktop	Masaüstü	Desktop	Escritorio	Bureau
-Desktop shortcut	Masaüstü kısayolu	Desktopverknüpfung	Acceso directo del escritorio	Raccourci du bureau
+Desktop shortcut	Masaüstü kısayolu	Desktopverknüpfung	Acceso directo en el escritorio	Raccourci sur le bureau
 Detailed task manager	Ayrıntılı görev yöneticisi	Ausführlicher Task-Manager	Administrador de tareas detallado	Gestionnaire des tâches détaillé
 Developer	Geliştirici	Entwicklung	Desarrollo	Développement
 Device Manager	Aygıt Yöneticisi	Geräte-Manager	Administrador de dispositivos	Gestionnaire de périphériques
@@ -387,6 +388,7 @@ Install	Yükle	Installieren	Instalar	Installer
 Install and update	Yükle ve güncelle	Laden und erneuern	Instalar y actualizar	Installer et mettre à jour
 Install apps needs WinGet. Use this if it's missing or gives errors.	Uygulama yüklemek için WinGet gerekir. Yoksa ya da hata veriyorsa bunu kullan.	Für die App-Installation nötig. Hilft, wenn WinGet fehlt oder Fehler meldet.	Instalar apps necesita WinGet. Úsalo si falta o da errores.	L'installation d'apps a besoin de WinGet. À utiliser s'il manque ou échoue.
 Install folder	Kurulum klasörü	Installationsordner	Carpeta de instalación	Dossier d'installation
+Install RustDebloat	RustDebloat'ı yükle	RustDebloat installieren	Instalar RustDebloat	Installer RustDebloat
 Install WinGet	WinGet'i kur	WinGet installieren	Instalar WinGet	Installer WinGet
 Install {0}	Yükle: {0}	{0} installieren	Instalar {0}	Installer {0}
 Install {0} app|Install {0} apps	{0} uygulamayı yükle	{0} App installieren|{0} Apps installieren	Instalar {0} aplicación|Instalar {0} aplicaciones	Installer {0} application|Installer {0} applications
@@ -406,6 +408,7 @@ Invalid package name	Geçersiz paket adı	Ungültiger Paketname	Nombre de paquet
 It can't be installed as administrator.	Yönetici olarak kurulamıyor.	Es lässt sich nicht als Administrator installieren.	No se puede instalar como administrador.	Il ne peut pas être installé en tant qu'administrateur.
 It goes back to how it was before RustDebloat.	RustDebloat'tan önceki haline döner.	Es wird wieder so wie vor RustDebloat.	Vuelve a como estaba antes de RustDebloat.	Le réglage redevient comme avant RustDebloat.
 It goes back to the value Windows comes with.	Windows'un kendi değerine döner.	Es geht auf den Windows-Standardwert zurück.	Vuelve al valor original de Windows.	Le réglage reprend la valeur d'origine de Windows.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Kendi kullanıcı klasörüne ve Başlat menüsüne yüklenir. Yönetici izni gerekmez.	Kommt in deinen eigenen Benutzerordner und ins Startmenü. Administratorrechte sind nicht nötig.	Va a tu carpeta de usuario y al menú Inicio. No hace falta permiso de administrador.	Il va dans votre dossier utilisateur et dans le menu Démarrer. Aucun droit administrateur n'est nécessaire.
 It had no uninstaller, leftovers were searched.	Kaldırıcısı yoktu, artıklarına bakıldı.	Es gab kein Deinstallationsprogramm, die Reste wurden gesucht.	No tenía desinstalador, se buscaron sus restos.	Il n'avait pas de désinstalleur, les restes ont été cherchés.
 It has no uninstaller, so only leftovers are searched.	Kaldırıcısı yok, doğrudan artıkları aranır.	Es gibt kein Deinstallationsprogramm, es werden direkt die Reste gesucht.	No tiene desinstalador, se buscan directamente sus restos.	Pas de désinstalleur, on cherche directement les restes.
 It has to be installed as administrator.	Yönetici olarak kurulması gerekiyor.	Es muss als Administrator installiert werden.	Hay que instalarlo como administrador.	Il doit être installé en tant qu'administrateur.
@@ -774,6 +777,8 @@ Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Linu
 Runtime for widgets	Widget'ların çalışma ortamı	Laufzeit für Widgets	Entorno de ejecución de los widgets	Environnement d'exécution des widgets
 Runtimes	Çalışma zamanları	Laufzeiten	Entornos de ejecución	Environnements d'exécution
 RustDebloat hit an unexpected error	RustDebloat beklenmedik bir hata verdi	RustDebloat hat einen unerwarteten Fehler	RustDebloat ha tenido un error inesperado	RustDebloat a rencontré une erreur inattendue
+RustDebloat is installed	RustDebloat yüklendi	RustDebloat ist installiert	RustDebloat está instalado	RustDebloat est installé
+RustDebloat is uninstalled	RustDebloat kaldırıldı	RustDebloat ist deinstalliert	RustDebloat está desinstalado	RustDebloat est désinstallé
 RustDebloat selection	RustDebloat seçimi	RustDebloat-Auswahl	Selección de RustDebloat	Sélection RustDebloat
 RustDebloat {0} is out, you have {1}.	RustDebloat {0} çıktı, sendeki {1}.	RustDebloat {0} ist da, du hast {1}.	Ya está RustDebloat {0}, tienes la {1}.	RustDebloat {0} est disponible, vous avez la {1}.
 Safer JavaScript runtime	Daha güvenli JavaScript ortamı	Sicherere JavaScript-Umgebung	Entorno de JavaScript más seguro	Environnement JavaScript plus sûr
@@ -956,6 +961,7 @@ The Edge uninstaller stopped with code {0}, Edge is still there.	Edge kaldırıc
 The extras in Edge, Chrome, Brave and Firefox	Edge, Chrome, Brave ve Firefox'un fazlalıkları	Überflüssiges in Edge, Chrome, Brave und Firefox	Lo que sobra en Edge, Chrome, Brave y Firefox	Le superflu d'Edge, Chrome, Brave et Firefox
 The folder {0} wasn't created by an administrator. Check inside and delete it.	{0} klasörünü yönetici oluşturmamış. İçine bakıp silmen gerek.	Der Ordner {0} wurde nicht von einem Administrator angelegt. Sieh hinein und lösche ihn.	La carpeta {0} no la creó un administrador. Mira dentro y bórrala.	Le dossier {0} n'a pas été créé par un administrateur. Vérifiez son contenu et supprimez-le.
 The group that DirectPlay belongs to.	DirectPlay'in bağlı olduğu grup.	Die Gruppe, zu der DirectPlay gehört.	El grupo al que pertenece DirectPlay.	Le groupe dont DirectPlay fait partie.
+The history is kept, so you can still undo your settings if you install it again.	Geçmiş duruyor, yeniden yüklersen ayarlarını yine geri alabilirsin.	Der Verlauf bleibt, du kannst deine Einstellungen also nach einer neuen Installation noch rückgängig machen.	El historial se guarda, así que podrás deshacer tus ajustes si lo instalas otra vez.	L'historique est conservé, vous pourrez donc encore annuler vos réglages après une nouvelle installation.
 The leftover record is damaged	Artık kaydı bozuk	Der Eintrag zu den Resten ist beschädigt	El registro de restos está dañado	La fiche des restes est abîmée
 The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Liste boşalır. Ayarların olduğu gibi kalır, onları kendi sayfalarından yine geri alabilirsin.	Die Liste wird geleert. Deine Einstellungen bleiben, und du kannst sie auf ihren Seiten weiter zurücknehmen.	La lista se vacía. Tus ajustes se quedan como están y aún puedes deshacerlos en sus páginas.	La liste est vidée. Vos réglages restent en place et vous pouvez toujours les annuler sur leurs pages.
 The most frames a game may draw per second	Saniyede en çok kaç kare çizilir	Höchstzahl der Bilder pro Sekunde	Máximo de FPS en los juegos	Le maximum d'images par seconde
@@ -982,6 +988,7 @@ The program is open. It is skipped unless you close it.	Program açık. Kapatmaz
 The program no longer appears to be installed.	Program artık kurulu görünmüyor.	Das Programm scheint nicht mehr installiert zu sein.	El programa ya no aparece instalado.	Le programme ne semble plus installé.
 The program stays, it just won't start with Windows.	Program silinmez, sadece Windows'la birlikte açılmaz.	Das Programm bleibt, es startet nur nicht mehr mit Windows.	El programa se queda, solo deja de abrirse con Windows.	Le programme reste, il ne démarre simplement plus avec Windows.
 The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Yayıncı bu sürümü kaldırmış, WinGet de yenisini henüz bilmiyor. Birkaç gün sonra tekrar dene.	Der Herausgeber hat diese Version entfernt und WinGet kennt die neue noch nicht. Versuche es in ein paar Tagen erneut.	El editor retiró esta versión y WinGet aún no conoce la nueva. Inténtalo dentro de unos días.	L'éditeur a retiré cette version et WinGet ne connaît pas encore la nouvelle. Réessayez dans quelques jours.
+The settings you applied stay as they are. To turn them back, undo them in History first.	Uyguladığın ayarlar olduğu gibi kalır. Eski haline dönsün istersen önce Geçmiş'ten geri al.	Die Einstellungen, die du angewendet hast, bleiben so. Willst du sie zurück, mach sie zuerst im Verlauf rückgängig.	Los ajustes que aplicaste se quedan como están. Si los quieres como antes, deshazlos primero en el Historial.	Les réglages appliqués restent en place. Pour revenir en arrière, annulez-les d'abord dans l'historique.
 The ssh and scp commands for connecting to servers.	Sunucuya bağlanmak için ssh ve scp komutları.	Die Befehle ssh und scp für Verbindungen zu Servern.	Los comandos ssh y scp para conectar con servidores.	Les commandes ssh et scp pour se connecter à des serveurs.
 The sync app goes. Your OneDrive folder and its files stay.	Eşitleme programı gider. OneDrive klasörün ve içindeki dosyalar silinmez.	Das Synchronisierungsprogramm verschwindet. Dein OneDrive-Ordner und die Dateien bleiben.	Se quita el programa de sincronización. Tu carpeta de OneDrive y sus archivos se quedan.	L'application de synchronisation disparaît. Votre dossier OneDrive et ses fichiers restent.
 The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Kaldırıcı {0} koduyla kapandı ama program hâlâ kurulu. Vazgeçmediysen programı kapatıp yeniden dene.	Die Deinstallation endete mit Code {0}, aber das Programm ist noch installiert. Falls du nicht abgebrochen hast, schließe es und versuche es erneut.	El desinstalador se cerró con el código {0}, pero el programa sigue instalado. Si no cancelaste, ciérralo e inténtalo de nuevo.	Le désinstalleur s'est fermé avec le code {0}, mais le programme est toujours installé. Si vous n'avez pas annulé, fermez-le et réessayez.
@@ -1049,6 +1056,7 @@ Unexpected uninstall command: {0}	Kaldırma komutu beklenmedik: {0}	Unerwarteter
 Unified Write Filter	Birleşik Yazma Filtresi	Einheitlicher Schreibfilter	Filtro de escritura unificado	Filtre d'écriture unifié
 Uninstall	Kaldır	Deinstallieren	Desinstalar	Désinstaller
 Uninstall apps	Uygulama kaldır	Apps deinstallieren	Desinstalar apps	Désinstaller des apps
+Uninstall RustDebloat	RustDebloat'ı kaldır	RustDebloat deinstallieren	Desinstalar RustDebloat	Désinstaller RustDebloat
 Uninstall {0}	Kaldır: {0}	{0} deinstallieren	Desinstalar {0}	Désinstaller {0}
 Uninstall {0} app|Uninstall {0} apps	{0} uygulamayı kaldır	{0} App deinstallieren|{0} Apps deinstallieren	Desinstalar {0} app|Desinstalar {0} apps	Désinstaller {0} app|Désinstaller {0} apps
 Uninstaller	Kaldırıcı	Deinstallation	Desinstalador	Désinstalleur
@@ -1088,6 +1096,8 @@ Values that will change	Değişecek değerler	Werte, die sich ändern	Valores qu
 Vector drawing	Vektör çizim	Vektorgrafik	Dibujo vectorial	Dessin vectoriel
 Version	Sürüm	Version	Versión	Version
 Version control	Sürüm denetimi	Versionsverwaltung	Control de versiones	Gestion de versions
+Version {0}	Sürüm {0}	Version {0}	Versión {0}	Version {0}
+Version {0}, you have {1}	Sürüm {0}, sende {1} var	Version {0}, du hast {1}	Versión {0}, tienes la {1}	Version {0}, vous avez la {1}
 Very fast image viewer	Çok hızlı resim görüntüleyici	Sehr schneller Bildbetrachter	Visor de imágenes muy rápido	Visionneuse d'images très rapide
 Very fast Python package manager	Çok hızlı Python paket yöneticisi	Sehr schneller Python-Paketmanager	Gestor de paquetes de Python muy rápido	Gestionnaire de paquets Python très rapide
 Very fast text editor	Çok hızlı metin düzenleyici	Sehr schneller Texteditor	Editor de texto muy rápido	Éditeur de texte très rapide
@@ -1198,6 +1208,7 @@ Xbox sign-in	Xbox girişi	Xbox-Anmeldung	Inicio de sesión de Xbox	Connexion Xbo
 Xbox speech to text	Xbox sesli yazı	Xbox Sprache zu Text	Voz a texto de Xbox	Voix vers texte Xbox
 XPS Document Writer	XPS Belge Yazıcısı	XPS Document Writer	Escritor de documentos XPS	Enregistreur de documents XPS
 Yes	Evet	Ja	Sí	Oui
+You can find it in the Start menu. It tells you when a new version is out.	Başlat menüsünde bulabilirsin. Yeni sürüm çıkınca kendisi haber verir.	Du findest es im Startmenü. Es sagt dir, wenn eine neue Version da ist.	Lo encuentras en el menú Inicio. Te avisa cuando sale una versión nueva.	Il se trouve dans le menu Démarrer. Il vous prévient quand une nouvelle version sort.
 You cancelled it, or permission wasn't given.	İptal ettin ya da izin verilmedi.	Du hast abgebrochen oder die Erlaubnis fehlte.	Lo cancelaste o no se dio permiso.	Vous avez annulé, ou l'autorisation a été refusée.
 You cancelled, the program is still installed.	Kaldırmaktan vazgeçtin, program yerinde.	Du hast abgebrochen, das Programm ist noch da.	Cancelaste, el programa sigue instalado.	Vous avez annulé, le programme est toujours là.
 You have the newest version.	En yeni sürüm sende.	Du hast die neueste Version.	Tienes la última versión.	Vous avez la dernière version.

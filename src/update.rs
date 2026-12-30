@@ -60,7 +60,7 @@ fn spare(exe: &Path, n: usize) -> PathBuf {
     exe.with_extension(if n == 0 { "replaced".into() } else { format!("replaced{n}") })
 }
 
-fn swap(fresh: &Path, exe: &Path) -> Res<()> {
+pub fn swap(fresh: &Path, exe: &Path) -> Res<()> {
     let free = |p: &PathBuf| std::fs::remove_file(p).is_ok() || !p.exists();
     let old = (0..SPARES).map(|n| spare(exe, n)).find(free).ok_or("RustDebloat.replaced")?;
     std::fs::rename(exe, &old).map_err(io_error)?;

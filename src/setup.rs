@@ -1,0 +1,593 @@
+use crate::common::*;
+use crate::frame::{ButtonStyle, Frame, NORMAL, SMALL};
+use crate::prefs::Prefs;
+use crate::reg::{Key, RegValue};
+use crate::render::{Align, Painter, heading, rect};
+use crate::theme::{self, BACKDROP, MUTED, RED, TEXT};
+use crate::ui::Action;
+use crate::{admin, c, cf, command, executor, icon, task, update, window};
+use serde_json::json;
+use std::cell::RefCell;
+use std::os::windows::process::CommandExt;
+use std::path::{Path, PathBuf};
+use windows::Win32::Foundation::*;
+use windows::Win32::Graphics::Dwm::{DWMWA_CAPTION_COLOR, DwmSetWindowAttribute};
+use windows::Win32::Graphics::Gdi::*;
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, IPersistFile};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::Controls::WM_MOUSELEAVE;
+use windows::Win32::UI::HiDpi::{AdjustWindowRectExForDpi, GetDpiForWindow};
+use windows::Win32::UI::Input::KeyboardAndMouse::*;
+use windows::Win32::UI::Shell::*;
+use windows::Win32::UI::WindowsAndMessaging::*;
+use windows::core::{HSTRING, Interface, PCWSTR, w};
+
+pub const NAME: &str = "RustDebloat";
+const FILE: &str = "RustDebloat.exe";
+const PAGE: &str = "https://github.com/kuzey1337/RustDebloat";
+const DESKTOP: Action = Action::Choose(0);
+pub const WIDTH: f32 = 480.0;
+pub const HEIGHT: f32 = 276.0;
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Step {
+    Install,
+    Installed,
+    Remove,
+    Removed,
+}
+
+pub struct Places {
+    pub home: PathBuf,
+    pub menu: PathBuf,
+    pub desktop: PathBuf,
+    pub key: String,
+}
+
+fn same(a: &str, b: &Path) -> bool {
+    let a = a.trim_matches('"');
+    equal(a, &b.to_string_lossy())
+        || matches!((Path::new(a).canonicalize(), b.canonicalize()), (Ok(a), Ok(b)) if a == b)
+}
+
+impl Places {
+    fn own() -> Places {
+        Places {
+            home: folder(&FOLDERID_LocalAppData).join("Programs").join(NAME),
+            menu: folder(&FOLDERID_Programs),
+            desktop: folder(&FOLDERID_Desktop),
+            key: format!("Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{NAME}"),
+        }
+    }
+    pub fn exe(&self) -> PathBuf {
+        self.home.join(FILE)
+    }
+    pub fn links(&self) -> [PathBuf; 2] {
+        [&self.menu, &self.desktop].map(|f| f.join(format!("{NAME}.lnk")))
+    }
+    fn is_mine(&self, link: &Path) -> bool {
+        icon::shortcut_target(&link.to_string_lossy()).is_ok_and(|t| same(&t, &self.exe()))
+    }
+    pub fn version(&self) -> Option<String> {
+        self.exe().exists().then(|| Key::hkcu().look(&self.key)?.s("DisplayVersion")).flatten()
+    }
+}
+
+pub fn asked(a: &[String]) -> Option<Step> {
+    let exe = PathBuf::from(exe_path());
+    match a {
+        [one] if one == "--uninstall" => Some(Step::Remove),
+        [] if is_setup(&exe) => Some(Step::Install),
+        _ => None,
+    }
+}
+pub fn is_setup(exe: &Path) -> bool {
+    exe.file_stem().is_some_and(|s| s.to_string_lossy().to_lowercase().contains("setup"))
+}
+
+fn link(path: &Path, exe: &Path) -> Res<()> {
+    let make = || unsafe {
+        let k: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
+        k.SetPath(&HSTRING::from(exe))?;
+        k.SetWorkingDirectory(&HSTRING::from(exe.parent().unwrap_or(exe)))?;
+        k.cast::<IPersistFile>()?.Save(&HSTRING::from(path), true)
+    };
+    make().map_err(|e: windows::core::Error| e.message())
+}
+
+fn register(p: &Places, version: &str) -> Res<()> {
+    let exe = p.exe();
+    let size = std::fs::metadata(&exe).map(|m| m.len() / 1024).unwrap_or(0);
+    let k = Key::hkcu().make(&p.key)?;
+    for (name, text) in [
+        ("DisplayName", NAME.to_string()),
+        ("DisplayVersion", version.to_string()),
+        ("Publisher", "kuzey1337".to_string()),
+        ("DisplayIcon", exe.display().to_string()),
+        ("InstallLocation", p.home.display().to_string()),
+        ("UninstallString", format!("\"{}\" --uninstall", exe.display())),
+        ("URLInfoAbout", PAGE.to_string()),
+    ] {
+        k.write(name, &RegValue::string(1, &text))?;
+    }
+    for (name, n) in [("EstimatedSize", size as u32), ("NoModify", 1), ("NoRepair", 1)] {
+        k.write(name, &RegValue::dword(n))?;
+    }
+    Ok(())
+}
+
+pub fn install(p: &Places, from: &Path, desktop: bool) -> Res<()> {
+    let (exe, fresh) = (p.exe(), p.home.join("RustDebloat.update"));
+    std::fs::create_dir_all(&p.home).map_err(io_error)?;
+    let raw = std::fs::read(from).map_err(io_error)?;
+    let placed = std::fs::write(&fresh, raw).map_err(io_error).and_then(|_| match exe.exists() {
+        true => update::swap(&fresh, &exe),
+        false => std::fs::rename(&fresh, &exe).map_err(io_error),
+    });
+    let _ = std::fs::remove_file(&fresh);
+    placed?;
+    let [menu, shortcut] = p.links();
+    link(&menu, &exe)?;
+    if desktop {
+        link(&shortcut, &exe)?;
+    } else if p.is_mine(&shortcut) {
+        let _ = std::fs::remove_file(&shortcut);
+    }
+    register(p, update::CURRENT)
+}
+
+pub fn refresh() {
+    let p = Places::own();
+    if same(&exe_path(), &p.exe()) && p.version().is_some_and(|v| v != update::CURRENT) {
+        let _ = register(&p, update::CURRENT);
+    }
+}
+
+fn stop_watch(p: &Places) -> Res<()> {
+    let exe = task::exe(executor::WATCH_TASK).unwrap_or_default();
+    if !same(&exe, &p.exe()) {
+        return Ok(());
+    }
+    let mut trouble = None;
+    let plan = json!({ "watch": "off", "exe": exe, "lang": crate::lang::LANGS[crate::lang::selected()].0 });
+    admin::run(&plan, &mut |kind, _, text| {
+        if kind == 'H' {
+            trouble = Some(text.to_string());
+        }
+    })?;
+    trouble.map_or(Ok(()), Err)
+}
+
+pub fn remove(p: &Places, process: u32) -> Res<()> {
+    stop_watch(p)?;
+    for l in p.links().iter().filter(|l| p.is_mine(l)) {
+        std::fs::remove_file(l).map_err(io_error)?;
+    }
+    Key::hkcu().delete_branch(&p.key)?;
+    if !p.exe().exists() {
+        return Ok(());
+    }
+    let steps = "Wait-Process -Id $env:RD_PROCESS -Timeout 120 -ErrorAction SilentlyContinue; \
+        Get-ChildItem -LiteralPath $env:RD_HOME -File | Where-Object Name -like 'RustDebloat.*' | Remove-Item -Force; \
+        if (-not (Get-ChildItem -LiteralPath $env:RD_HOME -Force)) { Remove-Item -LiteralPath $env:RD_HOME }";
+    command::program("powershell.exe")
+        .raw_arg(format!("-NoProfile -NonInteractive -Command \"{steps}\""))
+        .env("RD_PROCESS", process.to_string())
+        .env("RD_HOME", &p.home)
+        .current_dir(system32())
+        .creation_flags(command::NO_WINDOW)
+        .spawn()
+        .map(|_| ())
+        .map_err(io_error)
+}
+
+pub struct Sheet {
+    pub frame: Frame,
+    pub places: Places,
+    pub step: Step,
+    pub desktop: bool,
+    pub trouble: String,
+}
+
+impl Sheet {
+    pub fn new(frame: Frame, places: Places, step: Step) -> Sheet {
+        let desktop = places.version().is_none() || places.links()[1].exists();
+        Sheet { frame, places, step, desktop, trouble: String::new() }
+    }
+
+    fn texts(&self) -> (&'static str, String, &'static str) {
+        let version = match self.places.version() {
+            Some(v) if self.step == Step::Install && v != update::CURRENT => {
+                cf!("Version {0}, you have {1}", update::CURRENT, v)
+            }
+            _ => cf!("Version {0}", update::CURRENT),
+        };
+        match self.step {
+            Step::Install => (
+                c!("Install RustDebloat"),
+                version,
+                c!("It goes into your own user folder and the Start menu. No administrator permission is needed."),
+            ),
+            Step::Installed => (
+                c!("RustDebloat is installed"),
+                version,
+                c!("You can find it in the Start menu. It tells you when a new version is out."),
+            ),
+            Step::Remove => (
+                c!("Uninstall RustDebloat"),
+                version,
+                c!("The settings you applied stay as they are. To turn them back, undo them in History first."),
+            ),
+            Step::Removed => (
+                c!("RustDebloat is uninstalled"),
+                String::new(),
+                c!("The history is kept, so you can still undo your settings if you install it again."),
+            ),
+        }
+    }
+
+    fn buttons(&self) -> (&'static str, Option<&'static str>) {
+        match self.step {
+            Step::Install => (c!("Install"), Some(c!("Cancel"))),
+            Step::Installed => (c!("Open"), Some(c!("Close"))),
+            Step::Remove => (c!("Uninstall"), Some(c!("Cancel"))),
+            Step::Removed => (c!("Close"), None),
+        }
+    }
+
+    pub fn draw(&mut self) -> bool {
+        let (title, version, body) = self.texts();
+        let (main, other) = self.buttons();
+        let f = &mut self.frame;
+        if !f.begin() {
+            return false;
+        }
+        f.c.logo(rect(28.0, 24.0, 44.0, 44.0));
+        let y = if version.is_empty() { 31.0 } else { 20.0 };
+        f.c.write(title, heading(2000), TEXT, rect(88.0, y, WIDTH - 116.0, 30.0), Align::Leading);
+        f.c.write(&version, SMALL, MUTED, rect(88.0, 49.0, WIDTH - 116.0, 20.0), Align::Leading);
+        let mut y = 90.0 + f.c.write_wrapped(body, NORMAL, MUTED, 28.0, 90.0, WIDTH - 56.0, Align::Leading) + 14.0;
+        if self.step == Step::Install {
+            let width = f.c.width(c!("Desktop shortcut"), NORMAL) + 38.0;
+            let k = rect(28.0, y, width, 28.0);
+            let hovered = f.region(k, DESKTOP, true);
+            f.checkbox(rect(k.x, y + 5.0, 18.0, 18.0), DESKTOP, self.desktop, hovered);
+            f.c.write(c!("Desktop shortcut"), NORMAL, TEXT, rect(k.x + 28.0, y, width, 28.0), Align::Leading);
+            f.draw_focus(k.grow(3.0), DESKTOP);
+            y += 34.0;
+        }
+        if !self.trouble.is_empty() {
+            f.c.write_wrapped(&self.trouble, SMALL, RED, 28.0, y, WIDTH - 56.0, Align::Leading);
+        }
+        let mut x = WIDTH - 28.0;
+        for (text, look, e) in
+            [(Some(main), ButtonStyle::Primary, Action::Accept), (other, ButtonStyle::Plain, Action::Cancel)]
+        {
+            let Some(text) = text else { continue };
+            let w = f.button_width(text).max(96.0);
+            x -= w;
+            f.button(rect(x, HEIGHT - 60.0, w, 36.0), text, look, e);
+            x -= 8.0;
+        }
+        f.c.finish_up()
+    }
+
+    pub fn act(&mut self, e: Action) -> bool {
+        self.trouble.clear();
+        let result = match (e, self.step) {
+            (DESKTOP, _) => {
+                self.desktop = !self.desktop;
+                return true;
+            }
+            (Action::Accept, Step::Install) => {
+                install(&self.places, &PathBuf::from(exe_path()), self.desktop).map(|_| Step::Installed)
+            }
+            (Action::Accept, Step::Installed) => match std::process::Command::new(self.places.exe()).spawn() {
+                Ok(_) => return false,
+                Err(e) => Err(io_error(e)),
+            },
+            (Action::Accept, Step::Remove) if in_use() => Err(c!("Close RustDebloat and try again.").into()),
+            (Action::Accept, Step::Remove) => remove(&self.places, std::process::id()).map(|_| Step::Removed),
+            _ => return false,
+        };
+        match result {
+            Ok(next) => self.step = next,
+            Err(t) => self.trouble = t,
+        }
+        true
+    }
+
+    fn next_focus(&mut self, back: bool) {
+        let l: Vec<Action> = self.frame.regions.iter().map(|b| b.e).collect();
+        let order: Vec<Action> =
+            [DESKTOP, Action::Cancel, Action::Accept].into_iter().filter(|e| l.contains(e)).collect();
+        let step = if back { order.len() - 1 } else { 1 };
+        let now = self.frame.focus.and_then(|e| order.iter().position(|o| *o == e));
+        self.frame.focus =
+            Some(order[now.map_or(if back { order.len() - 1 } else { 0 }, |n| (n + step) % order.len())]);
+        self.frame.focus_visible = true;
+    }
+}
+
+fn in_use() -> bool {
+    unsafe { FindWindowW(w!("RustDebloat"), PCWSTR::null()) }.is_ok_and(|h| !h.is_invalid())
+}
+
+struct Window {
+    h: HWND,
+    sheet: Sheet,
+    pressed: Option<Action>,
+}
+
+thread_local! { static W: RefCell<Option<Window>> = const { RefCell::new(None) }; }
+
+fn with_window<T>(f: impl FnOnce(&mut Window) -> T) -> Option<T> {
+    W.with(|p| p.try_borrow_mut().ok().and_then(|mut p| p.as_mut().map(f)))
+}
+
+impl Window {
+    fn scale(&self) -> f32 {
+        unsafe { GetDpiForWindow(self.h) }.max(96) as f32 / 96.0
+    }
+    fn draw(&mut self) {
+        let (scale, mut r) = (self.scale(), RECT::default());
+        let _ = unsafe { GetClientRect(self.h, &mut r) };
+        for _ in 0..2 {
+            let c = &mut self.sheet.frame.c;
+            if c.to_window(self.h, r.right as u32, r.bottom as u32, scale).is_ok() && self.sheet.draw() {
+                break;
+            }
+            self.sheet.frame.c.release();
+        }
+    }
+    fn under(&self, l: LPARAM) -> Option<Action> {
+        let (x, y) = ((l.0 & 0xFFFF) as i16 as f32, (l.0 >> 16 & 0xFFFF) as i16 as f32);
+        self.sheet.frame.locate(x / self.scale(), y / self.scale()).map(|b| b.e)
+    }
+}
+
+fn renew(h: HWND) {
+    let _ = unsafe { InvalidateRect(Some(h), None, false) };
+}
+
+fn do_it(h: HWND, e: Option<Action>) {
+    let stay = e.is_none_or(|e| with_window(|w| w.sheet.act(e)).unwrap_or(true));
+    if stay {
+        renew(h);
+    } else {
+        let _ = unsafe { DestroyWindow(h) };
+    }
+}
+
+fn size(h: HWND, dpi: u32) -> (i32, i32) {
+    let scale = dpi.max(96) as f32 / 96.0;
+    let mut r = RECT { left: 0, top: 0, right: (WIDTH * scale) as i32, bottom: (HEIGHT * scale) as i32 };
+    unsafe {
+        let style = WINDOW_STYLE(GetWindowLongPtrW(h, GWL_STYLE) as u32);
+        let _ = AdjustWindowRectExForDpi(&mut r, style, false, WINDOW_EX_STYLE(0), dpi.max(96));
+    }
+    (r.right - r.left, r.bottom - r.top)
+}
+
+pub fn run(step: Step) -> i32 {
+    com();
+    Prefs::read();
+    match open(step) {
+        Ok(()) => {
+            let mut m = MSG::default();
+            unsafe {
+                while GetMessageW(&mut m, None, 0, 0).as_bool() {
+                    DispatchMessageW(&m);
+                }
+            }
+            0
+        }
+        Err(e) => {
+            window::error_box(&e.message());
+            1
+        }
+    }
+}
+
+fn open(step: Step) -> windows::core::Result<()> {
+    unsafe {
+        let myself: HINSTANCE = GetModuleHandleW(None)?.into();
+        let icon = LoadImageW(Some(myself), PCWSTR(1 as *const u16), IMAGE_ICON, 0, 0, LR_SHARED | LR_DEFAULTSIZE)?;
+        let class = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            lpfnWndProc: Some(message),
+            hInstance: myself,
+            hIcon: HICON(icon.0),
+            hCursor: LoadCursorW(None, IDC_ARROW)?,
+            hbrBackground: CreateSolidBrush(COLORREF(theme::reversed(BACKDROP))),
+            lpszClassName: w!("RustDebloatSetup"),
+            ..Default::default()
+        };
+        RegisterClassExW(&class);
+        let style = WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX;
+        let (x, y) = (CW_USEDEFAULT, CW_USEDEFAULT);
+        let none = WINDOW_EX_STYLE(0);
+        let h = CreateWindowExW(
+            none,
+            class.lpszClassName,
+            w!("RustDebloat"),
+            style,
+            x,
+            y,
+            480,
+            320,
+            None,
+            None,
+            Some(myself),
+            None,
+        )?;
+        window::outline_in(h);
+        let bar = COLORREF(theme::reversed(BACKDROP));
+        let _ = DwmSetWindowAttribute(h, DWMWA_CAPTION_COLOR, &bar as *const _ as *const _, 4);
+        let (width, height) = size(h, GetDpiForWindow(h));
+        let mut m = MONITORINFO { cbSize: size_of::<MONITORINFO>() as u32, ..Default::default() };
+        let _ = GetMonitorInfoW(MonitorFromWindow(h, MONITOR_DEFAULTTONEAREST), &mut m);
+        let a = m.rcWork;
+        let (x, y) = ((a.left + a.right - width) / 2, (a.top + a.bottom - height) / 2);
+        SetWindowPos(h, None, x, y, width, height, SWP_NOZORDER | SWP_NOACTIVATE)?;
+        let sheet = Sheet::new(Frame::new(Painter::new()?), Places::own(), step);
+        W.set(Some(Window { h, sheet, pressed: None }));
+        let _ = ShowWindow(h, SW_SHOW);
+        let _ = SetForegroundWindow(h);
+        Ok(())
+    }
+}
+
+unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRESULT {
+    match m {
+        WM_PAINT => unsafe {
+            let mut s = PAINTSTRUCT::default();
+            BeginPaint(h, &mut s);
+            with_window(|w| w.draw());
+            let _ = EndPaint(h, &s);
+        },
+        WM_MOUSEMOVE | WM_MOUSELEAVE => {
+            let changed = with_window(|w| {
+                let hot = if m == WM_MOUSEMOVE { w.under(l) } else { None };
+                std::mem::replace(&mut w.sheet.frame.hot, hot) != hot
+            });
+            if changed == Some(true) {
+                renew(h);
+            }
+            let mut t = TRACKMOUSEEVENT {
+                cbSize: size_of::<TRACKMOUSEEVENT>() as u32,
+                dwFlags: TME_LEAVE,
+                hwndTrack: h,
+                dwHoverTime: 0,
+            };
+            let _ = unsafe { TrackMouseEvent(&mut t) };
+        }
+        WM_LBUTTONDOWN => {
+            with_window(|w| {
+                w.sheet.frame.focus_visible = false;
+                w.pressed = w.under(l);
+            });
+        }
+        WM_LBUTTONUP => {
+            let e = with_window(|w| w.pressed.take().filter(|e| w.under(l) == Some(*e))).flatten();
+            do_it(h, e);
+        }
+        WM_KEYDOWN => {
+            let key = VIRTUAL_KEY(w.0 as u16);
+            let focus = with_window(|w| w.sheet.frame.focus.filter(|_| w.sheet.frame.focus_visible)).flatten();
+            match key {
+                VK_ESCAPE => do_it(h, Some(Action::Cancel)),
+                VK_RETURN => do_it(h, Some(focus.unwrap_or(Action::Accept))),
+                VK_SPACE => do_it(h, focus),
+                VK_TAB => {
+                    let back = unsafe { GetKeyState(VK_SHIFT.0 as i32) } < 0;
+                    with_window(|w| w.sheet.next_focus(back));
+                    renew(h);
+                }
+                _ => {}
+            }
+        }
+        WM_DPICHANGED => unsafe {
+            let r = &*(l.0 as *const RECT);
+            let (width, height) = size(h, (w.0 & 0xFFFF) as u32);
+            let _ = SetWindowPos(h, None, r.left, r.top, width, height, SWP_NOZORDER | SWP_NOACTIVATE);
+            renew(h);
+        },
+        WM_DESTROY => unsafe { PostQuitMessage(0) },
+        _ => return unsafe { DefWindowProcW(h, m, w, l) },
+    }
+    LRESULT(0)
+}
+
+#[cfg(feature = "selftest")]
+pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
+    let at = |name: &str| {
+        let f = folder.join(name);
+        let _ = std::fs::create_dir_all(&f);
+        f
+    };
+    let key = "Software\\RustDebloatTestSetup".to_string();
+    let places =
+        || Places { home: at("home & co").join(NAME), menu: at("menu"), desktop: at("desktop"), key: key.clone() };
+    let names = [("RustDebloat-Setup.exe", true), ("rustdebloat-setup (1).exe", true), (FILE, false)];
+    r.check(names.iter().all(|(n, yes)| is_setup(Path::new(n)) == *yes), "only the setup file opens the setup");
+
+    let from = folder.join("RustDebloat-Setup.exe");
+    std::fs::copy(system32().join("ping.exe"), &from).unwrap();
+    std::fs::write(format!("{}:Zone.Identifier", from.display()), "[ZoneTransfer]\r\nZoneId=3\r\n").unwrap();
+    let mut s = Sheet::new(Frame::new(Painter::new().unwrap()), places(), Step::Install);
+    let p = places();
+    let mut shoot = |s: &mut Sheet, name: &str| {
+        for (n, short) in crate::lang::LANGS.iter().enumerate() {
+            crate::lang::select(n);
+            s.frame.c.scale = 1.5;
+            let image = s.frame.c.to_image((WIDTH * 1.5) as u32, (HEIGHT * 1.5) as u32).unwrap();
+            let drawn = s.draw();
+            let _ = crate::render::write_png(&image, &folder.join(format!("{name}-{}.png", short.0)));
+            let mut l: Vec<_> = s.frame.regions.iter().map(|b| b.k).collect();
+            l.sort_by(|a, b| a.x.total_cmp(&b.x));
+            let fits = l.iter().all(|k| k.x >= 20.0 && k.right() <= WIDTH - 20.0 && k.bottom() <= HEIGHT - 20.0);
+            let apart =
+                l.windows(2).all(|k| k[0].right() <= k[1].x || k[0].bottom() <= k[1].y || k[1].bottom() <= k[0].y);
+            r.check(drawn && fits && apart, format!("{name} in {} fits", short.0));
+        }
+        crate::lang::select(0);
+    };
+    shoot(&mut s, "1-install");
+    s.step = Step::Installed;
+    shoot(&mut s, "2-installed");
+    s.step = Step::Remove;
+    s.trouble = c!("Close RustDebloat and try again.").into();
+    shoot(&mut s, "3-remove");
+    (s.step, s.trouble) = (Step::Removed, String::new());
+    shoot(&mut s, "4-removed");
+
+    let done = install(&p, &from, true);
+    let [menu, desktop] = p.links();
+    let exact = std::fs::read(p.exe()).ok() == std::fs::read(&from).ok();
+    r.check(done.is_ok() && exact, format!("it installs {done:?}"));
+    r.check(p.is_mine(&menu) && p.is_mine(&desktop), "both shortcuts open it");
+    r.check(p.version().as_deref() == Some(update::CURRENT), "Windows lists it");
+    r.check(
+        std::fs::metadata(format!("{}:Zone.Identifier", p.exe().display())).is_err(),
+        "the copy isn't marked as a download",
+    );
+    let command = Key::hkcu().look(&key).and_then(|k| k.s("UninstallString")).unwrap_or_default();
+    r.check(command == format!("\"{}\" --uninstall", p.exe().display()), format!("its uninstall command: {command}"));
+
+    let mut running = std::process::Command::new(p.exe())
+        .args(["-n", "30", "127.0.0.1"])
+        .creation_flags(command::NO_WINDOW)
+        .stdout(std::process::Stdio::null())
+        .spawn()
+        .unwrap();
+    std::fs::write(&from, "newer").unwrap();
+    let again = install(&p, &from, false);
+    let now = std::fs::read_to_string(p.exe()).unwrap_or_default();
+    r.check(again.is_ok() && now == "newer", format!("it installs over a running copy {again:?}"));
+    r.check(menu.exists() && !desktop.exists(), "without the tick the desktop shortcut goes");
+    std::fs::write(&desktop, "mine").unwrap();
+    let kept = install(&p, &from, false).is_ok() && desktop.exists();
+    r.check(kept, "a shortcut that opens something else stays");
+
+    std::fs::write(p.home.join("notes.txt"), "mine").unwrap();
+    let gone = remove(&p, running.id());
+    r.check(gone.is_ok() && !menu.exists() && desktop.exists(), format!("the shortcut goes {gone:?}"));
+    r.check(Key::hkcu().look(&key).is_none(), "Windows doesn't list it any more");
+    std::thread::sleep(std::time::Duration::from_millis(1500));
+    r.check(p.exe().exists(), "the file waits for the program to close");
+    let _ = running.kill();
+    let _ = running.wait();
+    let wait = |done: &dyn Fn() -> bool| {
+        let last = std::time::Instant::now() + std::time::Duration::from_secs(20);
+        while !done() && std::time::Instant::now() < last {
+            std::thread::sleep(std::time::Duration::from_millis(100));
+        }
+        done()
+    };
+    let files = || std::fs::read_dir(&p.home).map(|l| l.count()).unwrap_or(0);
+    r.check(wait(&|| files() == 1), "only the file that isn't ours is left");
+    let _ = std::fs::remove_file(p.home.join("notes.txt"));
+    let whole = install(&p, &from, false).and_then(|_| remove(&p, running.id()));
+    r.check(whole.is_ok() && wait(&|| !p.home.exists()), format!("nothing is left of it {whole:?}"));
+}

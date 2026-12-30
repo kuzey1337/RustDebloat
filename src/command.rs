@@ -13,6 +13,19 @@ pub fn run(exe: &str, arg: &str, seconds: u64, row: Option<&mut dyn FnMut(&str)>
     run_until(exe, arg, seconds, row, &|| false)
 }
 
+pub fn program(exe: &str) -> Command {
+    if exe != "powershell.exe" {
+        return Command::new(system32().join(exe));
+    }
+    let home = system32().join("WindowsPowerShell\\v1.0");
+    let mut c = Command::new(home.join(exe));
+    c.env("PSModulePath", home.join("Modules"));
+    for name in ["COR_ENABLE_PROFILING", "COR_PROFILER", "COR_PROFILER_PATH"] {
+        c.env_remove(name);
+    }
+    c
+}
+
 pub fn run_until(
     exe: &str,
     arg: &str,
@@ -20,17 +33,8 @@ pub fn run_until(
     mut row: Option<&mut dyn FnMut(&str)>,
     halt: &dyn Fn() -> bool,
 ) -> Res<(i32, String)> {
-    let ps = exe == "powershell.exe";
-    let utf8 = ps || exe.ends_with("winget.exe");
-    let whole = if ps { system32().join("WindowsPowerShell\\v1.0").join(exe) } else { system32().join(exe) };
-    let mut c = Command::new(whole);
-    if ps {
-        c.env("PSModulePath", system32().join("WindowsPowerShell\\v1.0\\Modules"));
-        for name in ["COR_ENABLE_PROFILING", "COR_PROFILER", "COR_PROFILER_PATH"] {
-            c.env_remove(name);
-        }
-    }
-    let mut c = c
+    let utf8 = exe == "powershell.exe" || exe.ends_with("winget.exe");
+    let mut c = program(exe)
         .raw_arg(arg)
         .creation_flags(NO_WINDOW)
         .stdin(Stdio::null())
