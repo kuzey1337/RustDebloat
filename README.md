@@ -31,6 +31,8 @@ irm https://raw.githubusercontent.com/kuzey1337/RustDebloat/main/run.ps1 | iex
 - Repairs Windows Update, the network and system files
 - English, Turkish, German, Spanish and French
 
+![RustDebloat next to WinUtil, Win11Debloat and Optimizer](docs/comparison.png)
+
 ## Undo
 
 Click an applied setting to turn it back, or undo it in History. Before bigger changes it can make a restore point.
