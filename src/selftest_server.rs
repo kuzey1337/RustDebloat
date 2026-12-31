@@ -1,6 +1,7 @@
 use crate::common::sha256;
 use std::io::{BufRead, BufReader, Write};
 use std::net::{TcpListener, TcpStream};
+use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
@@ -17,6 +18,8 @@ pub fn payload(id: &str) -> Vec<u8> {
 pub fn hash_of(id: &str) -> String {
     if id == WRONG { "0".repeat(64) } else { sha256(&payload(id)).unwrap() }
 }
+
+pub static BUSY: AtomicU64 = AtomicU64::new(0);
 
 pub struct Server {
     pub address: String,
@@ -72,6 +75,21 @@ fn serve(mut link: TcpStream, log: &Mutex<Vec<String>>, base: &str) -> Option<()
     }
     if path.starts_with("/moved/") {
         return head("302 Found", format!("Location: {base}/file/{id}\r\nContent-Length: 0\r\n"));
+    }
+    if path.starts_with("/later/") {
+        return head("429 Too Many Requests", "Retry-After: 120\r\nContent-Length: 0\r\n".into());
+    }
+    if path.ends_with("/RustDebloat/releases/latest") && !path.starts_with("/repos/") {
+        let project = path.trim_end_matches("/releases/latest");
+        return head("302 Found", format!("Location: {base}{project}/releases/tag/v99.0.1\r\nContent-Length: 0\r\n"));
+    }
+    if path.contains("/releases/tag/") {
+        return head("200 OK", "Content-Length: 0\r\n".into());
+    }
+    let until = BUSY.load(Ordering::Relaxed);
+    if path.starts_with("/repos/") && until > 0 {
+        let limit = format!("X-RateLimit-Remaining: 0\r\nX-RateLimit-Reset: {until}\r\n");
+        return head("403 rate limit exceeded", format!("{limit}Content-Length: 0\r\n"));
     }
     if path.starts_with("/repos/") {
         let project = path.trim_start_matches("/repos/").trim_end_matches("/releases/latest");

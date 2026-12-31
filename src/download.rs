@@ -8,7 +8,7 @@ use std::path::Path;
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::sync::mpsc::{RecvTimeoutError, channel};
-use std::time::{Duration, Instant};
+use std::time::{Duration, Instant, SystemTime};
 use windows::Win32::Foundation::ERROR_DISK_FULL;
 use windows::Win32::Networking::WinHttp::*;
 use windows::core::{HSTRING, PCWSTR, w};
@@ -22,6 +22,7 @@ const SPEED_WINDOW: Duration = Duration::from_secs(3);
 pub enum Trouble {
     Network(u32),
     Refused(u32),
+    Busy(SystemTime),
     Other(String),
 }
 impl Trouble {
@@ -33,6 +34,9 @@ impl Trouble {
             )
             .into(),
             Trouble::Refused(n) => cf!("The download address answered with error {0}.", n),
+            Trouble::Busy(until) => {
+                cf!("GitHub's request limit is reached. Try again at {0}.", crate::cleanup::clock(*until))
+            }
             Trouble::Other(e) => e.clone(),
         }
     }
@@ -117,6 +121,41 @@ impl Reply {
             number(WINHTTP_QUERY_CONTENT_LENGTH | WINHTTP_QUERY_FLAG_NUMBER64, &mut size as *mut _ as _, 8);
             Ok(Reply { request, _connection: connection, _session: session, status, size })
         }
+    }
+
+    fn header(&self, name: PCWSTR) -> Option<u64> {
+        let mut text = [0u16; 32];
+        let mut length = size_of_val(&text) as u32;
+        let place = Some(text.as_mut_ptr() as *mut c_void);
+        unsafe {
+            WinHttpQueryHeaders(self.request.0, WINHTTP_QUERY_CUSTOM, name, place, &mut length, std::ptr::null_mut())
+        }
+        .ok()?;
+        String::from_utf16_lossy(&text[..(length as usize / 2).min(text.len())]).trim().parse().ok()
+    }
+
+    fn busy_until(&self) -> Option<SystemTime> {
+        if !matches!(self.status, 403 | 429) {
+            return None;
+        }
+        let now = SystemTime::now();
+        let until = match self.header(w!("Retry-After")) {
+            Some(seconds) => now + Duration::from_secs(seconds.min(86_400)),
+            None if self.header(w!("X-RateLimit-Remaining")) == Some(0) => {
+                SystemTime::UNIX_EPOCH + Duration::from_secs(self.header(w!("X-RateLimit-Reset"))?.min(1 << 34))
+            }
+            None => return None,
+        };
+        Some(until.clamp(now, now + Duration::from_secs(86_400)))
+    }
+
+    fn address(&self) -> Option<String> {
+        let mut text = vec![0u16; 2048];
+        let mut length = (text.len() * 2) as u32;
+        let place = Some(text.as_mut_ptr() as *mut c_void);
+        unsafe { WinHttpQueryOption(self.request.0, WINHTTP_OPTION_URL, place, &mut length) }.ok()?;
+        let end = text.iter().position(|c| *c == 0)?;
+        Some(String::from_utf16_lossy(&text[..end]))
     }
 
     fn read(&self, block: &mut [u8]) -> Result<usize, Trouble> {
@@ -230,11 +269,20 @@ pub fn to_file(url: &str, path: &Path, halt: &dyn Fn() -> bool, watch: &mut dyn 
     }
 }
 
-pub fn to_memory(url: &str, most: usize) -> Result<Vec<u8>, Trouble> {
+fn accepted(url: &str) -> Result<Reply, Trouble> {
     let reply = Reply::open(url, 0, false)?;
-    if reply.status != 200 {
-        return Err(Trouble::Refused(reply.status));
+    match reply.status {
+        200 => Ok(reply),
+        n => Err(reply.busy_until().map_or(Trouble::Refused(n), Trouble::Busy)),
     }
+}
+
+pub fn leads_to(url: &str) -> Result<String, Trouble> {
+    accepted(url)?.address().ok_or(BROKEN)
+}
+
+pub fn to_memory(url: &str, most: usize) -> Result<Vec<u8>, Trouble> {
+    let reply = accepted(url)?;
     let (mut all, mut block) = (vec![], vec![0u8; 64 * 1024]);
     loop {
         match reply.read(&mut block)? {

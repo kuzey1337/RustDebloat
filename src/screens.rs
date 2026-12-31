@@ -635,9 +635,9 @@ impl Ui {
         };
         let mw = fr.button_width(&m);
         fr.button(rect(dx, dy + dh, mw, 36.0), &m, button_style, e);
-        let rest = rect(dx + mw + 14.0, dy + dh, dw - mw - 14.0, 36.0);
-        fr.c.write(&release, NORMAL, MUTED, rest, Align::Leading);
-        finish_up(fr, &mut y, dy + dh + 36.0, h);
+        let place = (dx + mw + 14.0, dy + dh + 8.0, dw - mw - 14.0);
+        let used = fr.c.write_wrapped(&release, NORMAL, MUTED, place.0, place.1, place.2, Align::Leading);
+        finish_up(fr, &mut y, dy + dh + (used + 8.0).max(36.0), h);
 
         let (dy, h) = begin(
             fr,

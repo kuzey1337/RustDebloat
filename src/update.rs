@@ -47,13 +47,39 @@ fn read(release: &Value, current: &str) -> Res<Option<Release>> {
     Ok(Some(Release { version, notes: plain(&text_of(release, "body")), link, hash }))
 }
 
-pub fn latest() -> Res<Option<Release>> {
+fn from_address(address: &str, current: &str) -> Option<Option<Release>> {
+    let tag = address.strip_prefix(&format!("{}/{REPO}/releases/tag/", site("https://github.com")))?;
+    let newer = numbers(tag)? > numbers(current)?;
+    let version = tag.trim_start_matches('v').to_string();
+    Some(newer.then(|| Release { version, notes: String::new(), link: String::new(), hash: String::new() }))
+}
+
+fn from_page() -> Option<Option<Release>> {
+    let page = format!("{}/{REPO}/releases/latest", site("https://github.com"));
+    from_address(&download::leads_to(&page).ok()?, CURRENT)
+}
+
+fn with_checksum() -> Result<Res<Option<Release>>, Trouble> {
     let url = format!("{}/repos/{REPO}/releases/latest", site("https://api.github.com"));
-    match download::to_memory(&url, 8 << 20) {
-        Ok(b) => read(&serde_json::from_slice(&b).map_err(|e| e.to_string())?, CURRENT),
+    let answer = download::to_memory(&url, 8 << 20)?;
+    Ok(serde_json::from_slice(&answer).map_err(|e| e.to_string()).and_then(|v| read(&v, CURRENT)))
+}
+
+pub fn latest() -> Res<Option<Release>> {
+    match with_checksum() {
+        Ok(found) => found,
         Err(Trouble::Refused(404)) => Ok(None),
+        Err(t @ (Trouble::Busy(_) | Trouble::Refused(_))) => from_page().ok_or_else(|| t.text()),
         Err(t) => Err(t.text()),
     }
+}
+
+fn complete(r: &Release) -> Res<Release> {
+    if !r.hash.is_empty() {
+        return Ok(r.clone());
+    }
+    let missing = || c!("Its project page has no file that can be checked, nothing was downloaded.").to_string();
+    with_checksum().map_err(|t| t.text())??.ok_or_else(missing)
 }
 
 fn spare(exe: &Path, n: usize) -> PathBuf {
@@ -71,6 +97,7 @@ pub fn swap(fresh: &Path, exe: &Path) -> Res<()> {
 }
 
 pub fn perform(r: &Release, notify: Notify) -> Res<bool> {
+    let r = &complete(r)?;
     let exe = myself();
     let fresh = exe.with_extension("update");
     if let Err(e) = std::fs::File::create(&fresh) {
@@ -129,6 +156,15 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     r.check(
         read(&release("v9", &other, &digest), "0.7.0").is_err() && read(&release("v9", &good, ""), "0.7.0").is_err(),
         "a file from another project or without a checksum is refused",
+    );
+
+    let page = |tag: &str| from_address(&format!("https://github.com/{REPO}/releases/tag/{tag}"), "1.0.0");
+    r.check(
+        page("v1.0.1").flatten().is_some_and(|r| r.version == "1.0.1" && r.hash.is_empty())
+            && page("v1.0.0") == Some(None)
+            && page("nightly").is_none()
+            && from_address("https://github.com/other/RustDebloat/releases/tag/v9", "1.0.0").is_none(),
+        "the release page tells the version too",
     );
 
     let place = folder.join("own");

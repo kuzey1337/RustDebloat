@@ -12,7 +12,7 @@ use crate::selftest_server::*;
 use crate::ui::*;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::Ordering;
-use std::time::{Duration, Instant};
+use std::time::{Duration, Instant, SystemTime};
 
 const WAIT: Duration = Duration::from_secs(20);
 const GOOD: &str = "Mozilla.Firefox";
@@ -155,6 +155,11 @@ pub fn downloads(r: &mut Report, folder: &Path) {
         result == Ok(false) && took < Duration::from_millis(1100) && !file.exists(),
         format!("cancelling is quick and leaves nothing: {took:?}"),
     );
+    let wait = match download::to_memory(&format!("{base}/later/x"), 9) {
+        Err(Trouble::Busy(until)) => until.duration_since(SystemTime::now()).map_or(0, |d| d.as_secs()),
+        _ => 0,
+    };
+    r.check((100..=120).contains(&wait), format!("a server that wants a break is heard: {wait} s"));
     let mut quiet = |_: char, _: &str, _: &str| {};
     let link = format!("{base}/file/y");
     let result = checked_download(&link, &file, &hash_of("y"), ("", "y"), &mut quiet);
@@ -816,8 +821,35 @@ pub fn updates(r: &mut Report, folder: &Path) {
     s.a.mouse(Some((600.0, 400.0)));
     s.a.wheel(480.0);
     s.shoot("2-options");
+    let until = SystemTime::now() + Duration::from_secs(2400);
+    let text = Trouble::Busy(until).text();
+    let before = lang::selected();
+    for (n, l) in lang::LANGS.iter().enumerate() {
+        lang::select(n);
+        s.a.refuse(Trouble::Busy(until).text());
+        s.shoot(&format!("2-busy-{}", l.0));
+    }
+    lang::select(before);
+    BUSY.store(until.duration_since(SystemTime::UNIX_EPOCH).unwrap().as_secs(), Ordering::Relaxed);
     if !s.click(Action::CheckUpdate) {
         return r.check(false, "Options can ask GitHub now");
+    }
+    s.wait_for(WAIT, |a| a.release.is_some());
+    r.check(s.a.release_text().starts_with("RustDebloat 99.0.1 is out"), "a busy GitHub still tells the version");
+    let begun = s.click(Action::UpdateSelf) && s.click(Action::Accept);
+    s.wait_for(WAIT, |a| !a.busy() && a.dialog.is_some());
+    s.shoot("2-later");
+    let kept = std::fs::read(&own).is_ok_and(|b| b == b"old");
+    r.check(
+        begun && kept && dialog_text(s).contains(&text),
+        format!("but without a checksum nothing is downloaded: {}", dialog_text(s)),
+    );
+    s.a.perform(Action::Cancel);
+    BUSY.store(0, Ordering::Relaxed);
+    s.a.release = None;
+    s.draw();
+    if !s.click(Action::CheckUpdate) {
+        return r.check(false, "Options can ask GitHub again");
     }
     s.wait_for(WAIT, |a| a.release.is_some());
     s.shoot("2-found");

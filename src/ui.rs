@@ -1200,6 +1200,11 @@ impl Ui {
         }
     }
 
+    #[cfg(feature = "selftest")]
+    pub fn refuse(&mut self, why: String) {
+        self.asked = Reading::Failed(why);
+    }
+
     pub fn release_text(&self) -> String {
         match (&self.asked, &self.release) {
             (Reading::Busy, _) => c!("Asking GitHub").into(),

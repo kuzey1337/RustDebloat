@@ -550,7 +550,8 @@ fn try_cleanup(r: &mut Report, folder: &Path) {
         "bin records are read, broken ones are skipped",
     );
     r.check(
-        cleanup::day(SystemTime::UNIX_EPOCH + Duration::from_secs(1_709_208_000)) == "2024-02-29",
+        cleanup::day(SystemTime::UNIX_EPOCH + Duration::from_secs(1_709_208_000)) == "2024-02-29"
+            && cleanup::clock(SystemTime::UNIX_EPOCH + Duration::from_secs(1_709_208_001)).ends_with(":01"),
         "leap day is right",
     );
 }

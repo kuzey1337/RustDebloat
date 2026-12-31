@@ -227,16 +227,23 @@ fn file_kind(ext: &str) -> (&'static str, char) {
     }
 }
 
-pub fn day(z: SystemTime) -> String {
-    let Ok(n) = z.duration_since(SystemTime::UNIX_EPOCH) else { return String::new() };
+fn local_ticks(z: SystemTime) -> Option<u64> {
+    let n = z.duration_since(SystemTime::UNIX_EPOCH).ok()?;
     let t = n.as_nanos() as u64 / 100 + 116_444_736_000_000_000;
     let f = FILETIME { dwLowDateTime: t as u32, dwHighDateTime: (t >> 32) as u32 };
     let mut y = FILETIME::default();
-    if unsafe { FileTimeToLocalFileTime(&f, &mut y) }.is_err() {
-        return String::new();
-    }
+    unsafe { FileTimeToLocalFileTime(&f, &mut y) }.ok()?;
+    Some((y.dwHighDateTime as u64) << 32 | y.dwLowDateTime as u64)
+}
 
-    let days = ((y.dwHighDateTime as u64) << 32 | y.dwLowDateTime as u64) / 864_000_000_000;
+pub fn clock(z: SystemTime) -> String {
+    let minutes = local_ticks(z).unwrap_or(0).div_ceil(600_000_000) % 1440;
+    format!("{:02}:{:02}", minutes / 60, minutes % 60)
+}
+
+pub fn day(z: SystemTime) -> String {
+    let Some(ticks) = local_ticks(z) else { return String::new() };
+    let days = ticks / 864_000_000_000;
     let g = days as i64 + 584_694;
     let era = g.div_euclid(146_097);
     let d = g.rem_euclid(146_097);
