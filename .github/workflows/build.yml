@@ -1,0 +1,31 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  RUSTUP_TOOLCHAIN: 1.100.1-x86_64-pc-windows-gnu
+  CARGO_TARGET_DIR: ${{ github.workspace }}\target
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get Rust
+        run: rustup toolchain install $env:RUSTUP_TOOLCHAIN --profile minimal
+      - name: Build
+        run: .\build.ps1
+      - uses: actions/upload-artifact@v7
+        with:
+          name: RustDebloat
+          path: dist\*.exe
+          if-no-files-found: error
+      - name: Install and uninstall it
+        run: .\winget.ps1 -Try

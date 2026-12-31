@@ -16,6 +16,8 @@ dist\RustDebloat.SelfTest.exe --selftest engine out
 
 Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspect`, `uninstall`, `scan`, `snapshots`, `pages`, `install`, `updates`, `setup`, `layout`, `own`, `tools`, `kits`, `extras`, `iso`, `cli`. Results and screenshots are written to the folder given last. Test builds never ask for administrator rights and never install anything. `addresses` is the only one that goes online: it asks WinGet for the address of every app in the catalogue and checks that it answers.
 
+GitHub builds every change on `main` with `.github\workflows\build.yml`, then installs and removes the result on a clean Windows. `winget.ps1` writes the WinGet manifest of the setup in `dist`.
+
 ## Command line
 
 ```powershell
@@ -26,6 +28,8 @@ RustDebloat.exe --apply C:\setup.rustdebloat --quiet --log C:\log.txt
 `--apply` takes a `.rustdebloat` file, the name of one of your own presets, or `suggested`, `light`, `balanced`, `gaming`, `strong`. `--list` prints every id a file can hold, `--export <file>` saves this PC, `--help` shows the rest. The exit code is 0 when all went well, 1 when something failed, 2 for a wrong command and 3 when permission wasn't given. A script has to wait for it with `Start-Process -Wait` or `start /wait`.
 
 Leftovers of removed programs are only searched in the window, where you see them before they go.
+
+`RustDebloat-Setup.exe --quiet` installs without a window for the account that runs it, `RustDebloat.exe --uninstall --quiet` removes it. Under another file name the setup needs `--setup --quiet`. A desktop shortcut is only kept, not added.
 
 ## Parts
 
