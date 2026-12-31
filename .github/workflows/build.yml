@@ -28,4 +28,9 @@ jobs:
           path: dist\*.exe
           if-no-files-found: error
       - name: Install and uninstall it
-        run: .\winget.ps1 -Try
+        timeout-minutes: 8
+        run: |
+          $policy = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Policies\Associations'
+          New-Item $policy -Force | Out-Null
+          Set-ItemProperty $policy ModRiskFileTypes '.exe'
+          .\winget.ps1 -Try

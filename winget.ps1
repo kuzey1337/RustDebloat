@@ -116,6 +116,19 @@ function Start-Quiet([string]$File, [string]$Arguments) {
     }
 }
 
+function Start-WinGet([string]$Arguments) {
+    $p = Start-Process winget "$Arguments --silent --accept-source-agreements --disable-interactivity" -PassThru -NoNewWindow
+    $null = $p.Handle
+    if (-not $p.WaitForExit(90000)) {
+        Get-Process | Where-Object MainWindowTitle | Format-Table Id, ProcessName, MainWindowTitle | Out-Host
+        $p.Kill()
+        throw "winget $Arguments didn't end"
+    }
+    if ($p.ExitCode) {
+        throw "winget $Arguments ended with $($p.ExitCode)"
+    }
+}
+
 if (-not $Try) {
     Write-Manifest $Url $Out
     "The manifest of $version is in $Out"
@@ -136,15 +149,9 @@ $server = Start-Process python '-m', 'http.server', '8123', '--bind', '127.0.0.1
 try {
     Write-Manifest 'http://127.0.0.1:8123/RustDebloat-Setup.exe' "$env:TEMP\rustdebloat-winget"
     winget settings --enable LocalManifestFiles --disable-interactivity
-    winget install --manifest "$env:TEMP\rustdebloat-winget" --silent --accept-package-agreements --accept-source-agreements --disable-interactivity
-    if ($LASTEXITCODE) {
-        throw "winget install ended with $LASTEXITCODE"
-    }
+    Start-WinGet "install --manifest `"$env:TEMP\rustdebloat-winget`" --accept-package-agreements"
     Test-Setup 'WinGet installs it' $true
-    winget uninstall --product-code RustDebloat --silent --accept-source-agreements --disable-interactivity
-    if ($LASTEXITCODE) {
-        throw "winget uninstall ended with $LASTEXITCODE"
-    }
+    Start-WinGet 'uninstall --product-code RustDebloat'
     Test-Setup 'WinGet removes it' $false
 } finally {
     Stop-Process -Id $server.Id -ErrorAction SilentlyContinue
