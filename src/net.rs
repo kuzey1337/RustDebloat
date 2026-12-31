@@ -83,11 +83,13 @@ fn measure_server(server: IpAddr, port: u16, wait: Duration) -> Reading {
     Reading { lost: Reading::of(&l).lost, ..Reading::of(warm) }
 }
 
+fn first_answer(servers: &[IpAddr], port: u16, wait: Duration) -> Reading {
+    let l = servers.iter().map(|x| measure_server(*x, port, wait));
+    l.into_iter().find(|a| a.ms.is_some()).unwrap_or(Reading { lost: 100, ..Default::default() })
+}
+
 pub fn dns_speed(servers: &str) -> Reading {
-    match dns::addresses(servers).first() {
-        Some(server) => measure_server(*server, 53, Duration::from_millis(1200)),
-        None => Reading { lost: 100, ..Default::default() },
-    }
+    first_answer(&dns::addresses(servers), 53, Duration::from_millis(1200))
 }
 
 pub fn in_use() -> String {
@@ -357,7 +359,9 @@ pub fn check(r: &mut crate::selftest::Report) {
         }
         ROUNDS * SITES.len()
     });
-    let a = measure_server("127.0.0.1".parse().unwrap(), port, Duration::from_millis(300));
+    let both = dns::addresses("fe80::3e6a:d2ff:fead:1,127.0.0.1");
+    let a = first_answer(&both, port, Duration::from_millis(300));
+    r.check(both.len() == 2 && a.ms.is_some(), "a DNS address that can't be reached doesn't hide the next one");
     let asked = answering.join().unwrap();
     r.check(
         asked == ROUNDS * SITES.len() && a.ms.is_some_and(|m| m < 100.0) && a.lost == 6,
