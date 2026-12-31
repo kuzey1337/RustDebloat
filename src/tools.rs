@@ -23,6 +23,7 @@ use std::time::{Duration, Instant};
 pub struct Kit {
     pub id: &'static str,
     pub group: usize,
+    pub page: &'static str,
     pub glyph: char,
     pub name: &'static str,
     pub desc: &'static str,
@@ -37,6 +38,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:dns",
         group: 0,
+        page: "tools",
         glyph: '\u{EC4A}',
         name: "DNS speed",
         desc: "Measures DNS servers from this PC and switches to the one you pick",
@@ -47,6 +49,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:ping",
         group: 0,
+        page: "tools",
         glyph: '\u{E9D9}',
         name: "Ping and packet loss",
         desc: "Tests your router, the internet and any address you type",
@@ -57,6 +60,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:hosts",
         group: 0,
+        page: "tools",
         glyph: '\u{E774}',
         name: "HOSTS file",
         desc: "Blocks sites or sends a name to an address, in every browser and app",
@@ -67,6 +71,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:network",
         group: 0,
+        page: "tools",
         glyph: '\u{E968}',
         name: "Network backup",
         desc: "Saves your addresses, DNS, proxy and HOSTS file, and brings them back",
@@ -77,6 +82,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:programs",
         group: 1,
+        page: "tools",
         glyph: '\u{E71D}',
         name: "Program list",
         desc: "Saves what is installed, and installs what is missing from a saved list",
@@ -87,8 +93,9 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:menu",
         group: 1,
+        page: "menu",
         glyph: '\u{E8FD}',
-        name: "Right-click menu",
+        name: "Your own programs in the menu",
         desc: "Adds your own programs to the menu of files, folders and the desktop",
         benefit: "Opens a file or folder in the program you want with two clicks.",
         button: "Edit",
@@ -97,6 +104,7 @@ pub const KITS: [Kit; 7] = [
     Kit {
         id: "tool:iso",
         group: 1,
+        page: "tools",
         glyph: '\u{E958}',
         name: "Windows ISO",
         desc: "Builds an install ISO with your account, choices and settings in it",
@@ -114,7 +122,7 @@ pub fn items() -> Vec<Item> {
     let one = |t: &Kit| Item {
         id: t.id.into(),
         kind: "tool",
-        page: "tools".into(),
+        page: t.page.into(),
         name: lang::translate(t.name).into(),
         desc: lang::translate(t.desc).into(),
         benefit: lang::translate(t.benefit).into(),

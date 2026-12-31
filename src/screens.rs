@@ -420,8 +420,8 @@ impl Ui {
         fr.button(place, c!("Save to a file"), ButtonStyle::Plain, Action::SaveSelection);
         y += 42.0;
         let page = |id: &str| self.pages.iter().position(|s| s.id == id).map(Action::Shortcut);
-        let setting =
-            self.pages.iter().zip(&page_counts).find(|x| x.0.id == "settings").map(|x| *x.1).unwrap_or_default();
+        let both = self.pages.iter().zip(&page_counts).filter(|x| matches!(x.0.id.as_str(), "settings" | "custom"));
+        let (applied, total) = both.fold((0, 0), |a, x| (a.0 + x.1.applied_count, a.1 + x.1.total));
         let shown = |k: &&Record| k.sid == crate::common::sid() && !self.prefs.cleared.contains(&history_key(k));
         let last_record = s.journal.records.iter().filter(shown).max_by(|a, b| a.when.cmp(&b.when));
 
@@ -450,7 +450,7 @@ impl Ui {
                 sub: last_record
                     .map(|k| cf!("Last: {0}, {1}", record_name(s, k), lang::date(&k.when)))
                     .unwrap_or(c!("No recent changes.").into()),
-                value: format!("{} / {}", setting.applied_count, setting.total),
+                value: format!("{applied} / {total}"),
                 ratio: None,
             },
             page("settings"),
@@ -725,6 +725,7 @@ impl Ui {
                 Batch::Undo(_) => c!("Undo all"),
                 Batch::Features => c!("Try again"),
                 Batch::AddGame => c!("Add a game"),
+                Batch::Look => c!("Windows 10 look"),
             };
             (t, m, fr.button_width(m))
         });

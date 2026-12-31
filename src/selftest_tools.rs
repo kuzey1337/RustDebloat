@@ -34,7 +34,7 @@ fn rows(s: &Stage) -> Vec<String> {
 }
 fn start(s: &mut Stage, id: &str) -> bool {
     s.a.perform(Action::Cancel);
-    s.go("tools");
+    s.go(if id == "tool:menu" { "menu" } else { "tools" });
     let name = lang::translate(locate(id).unwrap().name);
     let Some(y) = s.row(name) else { return false };
     s.click(Action::CardButton(y)) && s.a.work().is_some()
@@ -272,7 +272,11 @@ pub fn kits(r: &mut Report, folder: &Path) {
     Prefs::default().write();
     let mut s = scanned(folder);
     s.go("tools");
-    r.check(s.rows().len() == KITS.len() && s.a.sections.len() == GROUPS.len(), "the tools have their own page");
+    let there = KITS.iter().filter(|t| t.page == "tools").count();
+    r.check(
+        s.rows().len() == there && s.a.sections.len() == GROUPS.len(),
+        format!("{there} tools have their own page"),
+    );
     s.shoot("0-tools");
     connection(r, &mut s);
     hosts_file(r, &mut s);

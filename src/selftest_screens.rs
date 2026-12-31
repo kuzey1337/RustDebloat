@@ -9,6 +9,7 @@ use crate::scan::ScanResult;
 use crate::selftest::Report;
 use crate::ui::*;
 use crate::{lang, theme};
+use std::collections::HashSet;
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::mpsc::{Receiver, channel};
@@ -61,13 +62,8 @@ impl Stage {
 
     pub fn go(&mut self, id: &str) {
         let category = self.a.categories.iter().any(|k| k.id == id);
-        self.a.open(if id.starts_with("f-") {
-            "features"
-        } else if category {
-            "settings"
-        } else {
-            id
-        });
+        let homes = self.a.last.as_ref().map(|s| s.catalog.categories.clone()).unwrap_or_default();
+        self.a.open(homes.iter().find(|c| c.id == id).map_or(id, |c| c.page.as_str()));
         if category {
             self.a.perform(Action::Filter(0));
             let b = self.section(id);
@@ -668,8 +664,8 @@ fn langs(r: &mut Report, s: &mut Stage) {
         for (height, extra) in [(WIDTH, ""), (900.0, "-narrow")] {
             s.size(height, HEIGHT, 1.0);
             for id in [
-                "overview", "settings", "nvidia", "privacy", "gaming", "apps", "startup", "cleanup", "history",
-                "options",
+                "overview", "settings", "custom", "menu", "nvidia", "privacy", "gaming", "apps", "startup", "cleanup",
+                "history", "options",
             ] {
                 s.go(id);
                 columns_fit(r, s, d.0);
@@ -739,6 +735,43 @@ fn langs(r: &mut Report, s: &mut Stage) {
         );
     }
     s.a.perform(Action::Lang(0));
+}
+
+fn homes(s: &Stage, tab: &str) -> usize {
+    let there = |c: &str| s.a.items.iter().any(|k| k.page == c && k.tab == tab);
+    s.a.categories.iter().filter(|c| there(&c.id)).count()
+}
+
+fn customize(r: &mut Report, s: &mut Stage) {
+    s.go("custom");
+    s.shoot("5-custom");
+    let l: Vec<&str> = s.a.sections.iter().map(|b| b.id.as_str()).collect();
+    r.check(
+        l.len() == homes(s, "custom") && l.first() == Some(&"menu") && l.len() > 7,
+        format!("Customize opens with its own groups {l:?}"),
+    );
+    for id in ["menu", "taskbar", "start", "explorer", "desktop", "windows", "appearance", "input", "signin"] {
+        s.go(id);
+        s.shoot(&format!("5-custom-{id}"));
+        r.check(s.a.page == "custom" && s.rows().len() > 3, format!("{id} has {} rows", s.rows().len()));
+    }
+    s.go("menu");
+    let own = s.row("Your own programs in the menu");
+    r.check(own.is_some_and(|y| s.click(Action::CardButton(y))), "your own programs are added from the same place");
+    r.check(s.a.dialog.as_ref().is_some_and(|d| d.tool.is_some()), format!("in its window: {}", s.a.dialog.is_some()));
+    s.a.perform(Action::Cancel);
+    s.a.perform(Action::Unselect);
+    s.go("custom");
+    let wanted: HashSet<String> = s.a.items.iter().filter(|k| k.old_look()).map(|k| k.id.clone()).collect();
+    if wanted.is_empty() {
+        return r.write("  it already looks like Windows 10 here");
+    }
+    r.check(s.click(Action::Batch), format!("one button brings the Windows 10 look: {wanted:?}"));
+    let chosen: HashSet<String> = s.a.items.iter().filter(|k| k.selected).map(|k| k.id.clone()).collect();
+    r.check(chosen == wanted, format!("it selects just that: {chosen:?}"));
+    s.shoot("5-custom-look");
+    r.check(s.a.page_counts()[s.page_no("custom")].selected == wanted.len(), "the menu counts them");
+    s.a.perform(Action::Unselect);
 }
 
 fn different(s: &Stage) -> Vec<Spot> {
@@ -835,9 +868,11 @@ pub fn snapshots(r: &mut Report, folder: &Path) {
 
     s.go("settings");
     r.check(
-        s.rows().is_empty() && s.a.sections.len() == s.a.categories.iter().filter(|c| !c.id.starts_with("f-")).count(),
+        s.rows().is_empty() && s.a.sections.len() == homes(&s, "settings"),
         format!("Settings opens with {} closed categories", s.a.sections.len()),
     );
+    customize(r, &mut s);
+    s.go("settings");
     let last = s.section("network");
     s.a.set_focus(last);
     s.draw();

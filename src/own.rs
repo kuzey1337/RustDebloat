@@ -24,7 +24,8 @@ pub struct Choice {
     pub left: usize,
 }
 
-const PAGE_ORDER: [&str; 8] = ["settings", "apps", "install", "features", "startup", "nvidia", "amd", "intel"];
+const PAGE_ORDER: [&str; 9] =
+    ["settings", "custom", "apps", "install", "features", "startup", "nvidia", "amd", "intel"];
 
 impl Wanted {
     fn put(&mut self, id: &str, on: bool) {

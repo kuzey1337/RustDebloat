@@ -252,6 +252,7 @@ const RESTARTS: [(&str, &str, &str); 2] = [
 
 pub type Filter = (&'static str, fn(&Item) -> bool);
 const ALL: Filter = ("All", |_| true);
+const TABS: [&str; 3] = ["settings", "custom", "features"];
 const RECOMMENDED: Filter = ("Recommended", |k| k.recommended());
 pub const SELECTED: Filter = ("Selected", |k| k.selected);
 const SETTING_FILTERS: [Filter; 5] =
@@ -333,6 +334,7 @@ pub struct Item {
     pub waiting: bool,
     pub kept: Option<Kept>,
     pub held: u8,
+    pub tab: &'static str,
     pub game: Option<Arc<Game>>,
     pub portable: Option<Arc<Portable>>,
 }
@@ -340,14 +342,7 @@ impl Item {
     pub fn is_control(&self) -> bool {
         matches!(self.kind, "feature" | "repair" | "panel" | "restart" | "tool" | "game")
     }
-    fn home(&self) -> &'static str {
-        match self.kind {
-            "setting" if !is_card(&self.page) => "settings",
-            "tool" | "game" => "",
-            _ if self.is_control() && !self.page.is_empty() => "features",
-            _ => "",
-        }
-    }
+
     pub fn website(&self) -> Option<String> {
         self.store.as_ref().filter(|a| !a.github.is_empty()).map(|a| install::project_page(&a.id))
     }
@@ -356,6 +351,9 @@ impl Item {
     }
     pub fn blocker(&self) -> Option<&str> {
         self.program.as_ref()?.blocker.as_deref()
+    }
+    pub fn old_look(&self) -> bool {
+        self.selectable && self.presets.contains('w')
     }
     pub fn recommended(&self) -> bool {
         self.selectable && self.presets.contains('b')
@@ -684,6 +682,7 @@ pub enum Batch {
     Undo(usize),
     Features,
     AddGame,
+    Look,
 }
 
 #[derive(Default)]
@@ -997,14 +996,14 @@ impl Ui {
         let mut l = vec![PageCounts::default(); self.pages.len()];
         for k in &self.items {
             for (s, n) in self.pages.iter().zip(&mut l) {
-                if s.id == k.page || s.id == k.home() {
+                if s.id == k.page || s.id == k.tab {
                     n.total += 1;
                     n.applied_count += k.applied as usize;
                 }
             }
         }
         for (s, n) in self.pages.iter().zip(&mut l) {
-            n.selected = changes(self.chosen().filter(|k| s.id == k.page || s.id == k.home()));
+            n.selected = changes(self.chosen().filter(|k| s.id == k.page || s.id == k.tab));
         }
         l
     }
@@ -1110,7 +1109,7 @@ impl Ui {
                 self.mark(i, true);
             }
         }
-        (self.pages, self.categories) = build_pages(&s.catalog, &self.items);
+        (self.pages, self.categories) = build_pages(&s.catalog, &mut self.items);
         self.last = Some(s);
         self.load_own();
         self.contents.clear();
@@ -1248,12 +1247,14 @@ impl Ui {
             if let Some(k) = self.items.iter_mut().find(|k| k.kind == "feature" && k.id == f.id) {
                 let mut fresh = feature_item(s, f, &self.awaiting);
                 warn_of_use(&mut fresh, &used);
-                *k = Item { selected: k.selected && fresh.selectable && k.applied == fresh.applied, ..fresh };
+                let selected = k.selected && fresh.selectable && k.applied == fresh.applied;
+                *k = Item { selected, tab: tab_of(&s.catalog, &fresh.page), ..fresh };
             }
         }
         if matches!(self.features, Reading::Failed(_)) {
             for k in self.items.iter_mut().filter(|k| k.kind == "feature" && k.measuring) {
                 k.page.clear();
+                k.tab = "";
             }
         }
         self.keep_items();
@@ -1286,7 +1287,7 @@ impl Ui {
         }
         self.items = l;
         self.keep_items();
-        (self.pages, self.categories) = build_pages(&s.catalog, &self.items);
+        (self.pages, self.categories) = build_pages(&s.catalog, &mut self.items);
         self.last = Some(s);
         self.build_list();
     }
@@ -1459,7 +1460,7 @@ impl Ui {
                             words.iter().all(|w| text.contains(w))
                         }
                     }
-                    "settings" | "features" => k.home() == id,
+                    tab if TABS.contains(&tab) => k.tab == id,
                     _ => k.page == id,
                 }
             })
@@ -1482,8 +1483,8 @@ impl Ui {
         let mut b = Title {
             name: page.map(|s| s.name.clone()).unwrap_or_default(),
             with_icon: matches!(id, "apps" | "startup" | "games"),
-            foldable: matches!(id, "settings" | "cleanup" | "features"),
-            settings: matches!(id, "settings" | "features"),
+            foldable: id == "cleanup" || TABS.contains(&id),
+            settings: TABS.contains(&id),
             sorted: matches!(id, "apps" | "startup"),
             ..Default::default()
         };
@@ -1524,6 +1525,9 @@ impl Ui {
         }
         if !matches!(id, "search" | "cleanup") && l.iter().any(|i| self.items[*i].recommended()) {
             b.batch = Some(Batch::Recommended);
+        }
+        if id == "custom" {
+            b.batch = l.iter().any(|i| self.items[*i].old_look()).then_some(Batch::Look);
         }
         if id == "startup" && !l.is_empty() {
             b.batch = Some(Batch::Impact);
@@ -1569,7 +1573,7 @@ impl Ui {
         }
 
         self.visible.clear();
-        if matches!(id, "settings" | "search" | "features") {
+        if id == "search" || TABS.contains(&id) {
             for s in self.categories.iter().chain(&self.pages) {
                 let current: Vec<usize> = l.iter().copied().filter(|i| self.items[*i].page == s.id).collect();
                 if !current.is_empty() {
@@ -2732,6 +2736,8 @@ impl Ui {
                         )
                     };
                 }
+                let _ =
+                    unsafe { SystemParametersInfoW(SPI_SETCURSORS, 0, None, SYSTEM_PARAMETERS_INFO_UPDATE_FLAGS(0)) };
             });
             h.send(Message::Done(ScanResult::run_scan()));
         });
@@ -3302,9 +3308,10 @@ impl Ui {
                         vec![],
                     );
                 }
-                Some(Batch::Recommended) => {
+                Some(m @ (Batch::Recommended | Batch::Look)) => {
                     for i in self.base.clone() {
-                        if self.items[i].recommended() {
+                        let k = &self.items[i];
+                        if if m == Batch::Look { k.old_look() } else { k.recommended() } {
                             self.select(i, true);
                         }
                     }
@@ -3884,11 +3891,20 @@ pub fn history_key(k: &Record) -> String {
     format!("{}@{}", k.id, k.when)
 }
 
-fn build_pages(cat: &Catalog, items: &[Item]) -> (Vec<Page>, Vec<Page>) {
+fn tab_of(cat: &Catalog, category: &str) -> &'static str {
+    let home = cat.categories.iter().find(|c| c.id == category).map_or("", |c| c.page.as_str());
+    TABS.into_iter().find(|t| *t == home).unwrap_or("")
+}
+
+fn build_pages(cat: &Catalog, items: &mut [Item]) -> (Vec<Page>, Vec<Page>) {
+    for k in items.iter_mut() {
+        k.tab = tab_of(cat, &k.page);
+    }
     let s = |id: &str, name: &str, glyph: char| Page { id: id.into(), name: name.into(), desc: String::new(), glyph };
     let mut pages = vec![
         s("overview", c!("Home"), '\u{E80F}'),
         s("settings", c!("Windows settings"), '\u{E770}'),
+        s("custom", c!("Customize"), '\u{E771}'),
         s("features", c!("Features and repair"), '\u{E90F}'),
         s("install", c!("Install and update"), '\u{E896}'),
         s("apps", c!("Uninstall apps"), '\u{E74D}'),
@@ -3900,7 +3916,7 @@ fn build_pages(cat: &Catalog, items: &[Item]) -> (Vec<Page>, Vec<Page>) {
     ];
     let present = |k: &&Category| items.iter().any(|x| x.page == k.id);
     let cards = CARDS.iter().filter_map(|c| cat.categories.iter().find(|k| k.id == c.0 && k.page == k.id));
-    let mut place = 2;
+    let mut place = 3;
     for k in cards.filter(present) {
         pages.insert(place, s(&k.id, &lang::text(&k.name), k.icon));
         place += 1;

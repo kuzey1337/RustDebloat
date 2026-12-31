@@ -83,6 +83,7 @@ Apps to install	Yüklenecek uygulamalar	Zu installierende Apps	Apps para instala
 Apps to remove	Kaldırılacak uygulamalar	Zu entfernende Apps	Aplicaciones que se quitan	Applications à supprimer
 Apps to update	Güncellenecek uygulamalar	Zu aktualisierende Apps	Apps para actualizar	Apps à mettre à jour
 Archive	Arşiv	Archiv	Archivo comprimido	Archive
+Arranging windows	Pencere düzeni	Fensteranordnung	Disposición de ventanas	Disposition des fenêtres
 Ask every time	Her seferinde sor	Jedes Mal fragen	Preguntar siempre	Demander à chaque fois
 Asking GitHub	GitHub'a soruluyor	GitHub wird gefragt	Consultando GitHub	Consultation de GitHub
 Asking Windows which features are on	Windows'a hangi özelliklerin açık olduğu soruluyor	Windows wird nach aktiven Features gefragt	Preguntando a Windows qué está activado	Windows indique les fonctionnalités activées
@@ -222,6 +223,7 @@ CPU	İşlemci	Prozessor	Procesador	Processeur
 Crash dump	Çökme dökümü	Absturzabbild	Volcado de error	Vidage de plantage
 Crash dumps	Çökme dökümleri	Absturzabbilder	Volcados de errores	Vidages de plantage
 Cross Device Experience	Cihazlar Arası Deneyim	Geräteübergreifende Funktionen	Experiencia entre dispositivos	Expérience multi-appareils
+Customize	Özelleştir	Anpassen	Personalizar	Personnaliser
 Data Center Bridging	Veri Merkezi Köprüleme	Data Center Bridging	Puente de centro de datos	Data Center Bridging
 Date and time	Tarih ve saat	Datum und Uhrzeit	Fecha y hora	Date et heure
 Date, number and currency formats	Tarih, sayı ve para birimi biçimleri	Formate für Datum, Zahlen und Währung	Formatos de fecha, número y moneda	Formats de date, de nombre et de devise
@@ -326,7 +328,7 @@ Feedback Hub	Geri Bildirim Merkezi	Feedback-Hub	Centro de opiniones	Hub de comme
 Fewer frames while nothing moves	Hareket yokken daha az kare	Weniger Bilder, solange sich nichts bewegt	Menos fotogramas cuando nada se mueve	Moins d'images quand rien ne bouge
 File	Dosya	Datei	Archivo	Fichier
 File Explorer	Dosya Gezgini	Explorer	Explorador de archivos	Explorateur de fichiers
-File list, left pane and right-click menu	Dosya listesi, sol bölme ve sağ tık menüsü	Dateiliste, linke Leiste und Kontextmenü	Lista de archivos, panel izquierdo y menú contextual	Liste des fichiers, volet gauche et menu contextuel
+File list, left pane and what opens first	Dosya listesi, sol bölme ve ilk açılan yer	Dateiliste, linker Bereich und Startordner	Lista de archivos, panel izquierdo y carpeta inicial	Liste des fichiers, volet gauche et dossier de départ
 File manager in the terminal	Terminalde dosya yöneticisi	Dateimanager im Terminal	Explorador en la terminal	Gestionnaire de fichiers en terminal
 File manager with tabs and panes	Sekmeli, bölmeli dosya yöneticisi	Dateimanager mit Tabs und Fenstern	Explorador con pestañas y paneles	Gestionnaire de fichiers à onglets
 File or link type	Dosya ya da bağlantı türü	Datei- oder Linktyp	Tipo de archivo o enlace	Type de fichier ou de lien
@@ -433,6 +435,7 @@ HP security tool	HP güvenlik aracı	HP-Sicherheitsprogramm	Herramienta de segur
 Hyper-V	Hyper-V	Hyper-V	Hyper-V	Hyper-V
 Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL ve Windows Sandbox bunu ister (AMD'de SVM, Intel'de VT-x).	Hyper-V, WSL und die Windows-Sandbox brauchen sie (SVM bei AMD, VT-x bei Intel).	Hyper-V, WSL y Windows Sandbox la necesitan (SVM en AMD, VT-x en Intel).	Hyper-V, WSL et Windows Sandbox en ont besoin (SVM chez AMD, VT-x chez Intel).
 Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH ve sunucu parçaları	Hyper-V, WSL, Sandbox, SSH und Serverteile	Hyper-V, WSL, Sandbox, SSH y partes de servidor	Hyper-V, WSL, Sandbox, SSH et composants serveur
+Icons, shortcuts and wallpaper	Simgeler, kısayollar ve duvar kâğıdı	Symbole, Verknüpfungen und Hintergrundbild	Iconos, accesos directos y fondo	Icônes, raccourcis et fond d'écran
 ID	Kimlik	Kennung	Identificador	Identifiant
 If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Bellekler daha hızlı diye satıldıysa BIOS'ta bellek profilini (XMP, EXPO ya da DOCP) aç.	Sind die Module als schneller verkauft, schalte im BIOS das Speicherprofil (XMP, EXPO oder DOCP) ein.	Si los módulos se venden como más rápidos, activa el perfil de memoria (XMP, EXPO o DOCP) en la BIOS.	Si les barrettes sont vendues plus rapides, activez le profil mémoire (XMP, EXPO ou DOCP) dans le BIOS.
 If you're investigating a crash, the evidence goes.	Çözmeye çalıştığın bir çökme varsa kanıtı gider.	Wenn du gerade einen Absturz untersuchst, sind die Spuren weg.	Si investigas un fallo, se pierden las pruebas.	Si vous enquêtez sur un plantage, les preuves disparaissent.
@@ -537,6 +540,7 @@ Linux (WSL) is in use on this PC and needs this.	Bu bilgisayarda Linux (WSL) kul
 Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) kullanılıyor: sanal makine parçaları kalır	Linux (WSL) wird genutzt: die Teile für virtuelle Maschinen bleiben	Se usa Linux (WSL): las piezas de máquina virtual se quedan	Linux (WSL) est utilisé : les composants de machine virtuelle restent
 Listed as	Listedeki adı	Eingetragen als	Aparece como	Nom affiché
 Location	Yer	Ort	Ubicación	Emplacement
+Lock screen, sign-in picture, sound and messages	Kilit ekranı, oturum resmi, açılış sesi ve iletiler	Sperrbildschirm, Anmeldebild, Startton und Meldungen	Pantalla de bloqueo, imagen, sonido y mensajes	Écran de verrouillage, image, son et messages
 Locks for PCs in shops, schools and internet cafes	Dükkân, okul ve internet kafe bilgisayarları için kilitler	Sperren für PCs in Läden, Schulen und Internetcafés	Bloqueos para equipos de tiendas, escuelas y cibercafés	Verrous pour les PC de magasins, d'écoles et de cybercafés
 Looking for leftovers	Artık aranıyor	Reste werden gesucht	Buscando restos	Recherche des restes
 Looking for your games	Oyunların aranıyor	Deine Spiele werden gesucht	Buscando tus juegos	Recherche de vos jeux
@@ -602,6 +606,7 @@ Monitor brightness from the taskbar	Görev çubuğundan monitör parlaklığı	M
 Most programs and games need it	Çoğu program ve oyun bunu ister	Von den meisten Programmen benötigt	Lo piden casi todos los programas	Demandé par la plupart des programmes
 Most Windows programs run on it. Leave it on.	Windows programlarının çoğu bununla çalışır. Açık bırak.	Die meisten Windows-Programme laufen damit. Lass es an.	La mayoría de programas funcionan con él. Déjalo activado.	La plupart des programmes Windows en dépendent. Laissez-le activé.
 Motherboard	Anakart	Mainboard	Placa base	Carte mère
+Mouse and keyboard	Fare ve klavye	Maus und Tastatur	Ratón y teclado	Souris et clavier
 Movies & TV	Filmler ve TV	Filme & TV	Películas y TV	Films et TV
 MSI business tools	MSI iş araçları	MSI-Bürowerkzeuge	Herramientas de trabajo de MSI	Outils professionnels MSI
 MSI fan and light control	MSI fan ve ışık ayarı	MSI-Lüfter und Beleuchtung	Ventiladores y luces de MSI	Ventilateurs et éclairage MSI
@@ -788,6 +793,7 @@ Plans, buttons and Fast Startup	Planlar, düğmeler ve Hızlı Başlatma	Pläne,
 Play	Oyna	Spielen	Jugar	Jouer
 Playback and recording devices, sample rate, levels	Çalma ve kayıt aygıtları, örnekleme hızı, ses düzeyleri	Wiedergabe- und Aufnahmegeräte, Abtastrate, Pegel	Dispositivos de reproducción y grabación, muestreo, niveles	Périphériques de lecture et d'enregistrement, fréquence, niveaux
 Plays nearly every video and audio file	Neredeyse her video ve sesi oynatır	Spielt fast jedes Video und Audio	Reproduce casi cualquier vídeo y audio	Lit presque toutes les vidéos et sons
+Pointer, text cursor, NumLock and clipboard	Fare ve yazı imleci, NumLock, pano	Zeiger, Textcursor, NumLock und Zwischenablage	Puntero, cursor, Bloq Num y portapapeles	Pointeur, curseur, Verr Num et presse-papiers
 Portable	Taşınabilir	Portabel	Portátiles	Portables
 Portable programs	Taşınabilir programlar	Portable Programme	Programas portátiles	Programmes portables
 Power	Güç	Energie	Energía	Alimentation
@@ -1008,6 +1014,7 @@ Small mods for Windows itself	Windows'un kendisi için küçük modlar	Kleine Mo
 Small, plain video player	Küçük, sade video oynatıcı	Kleiner, schlichter Videoplayer	Reproductor pequeño y sencillo	Petit lecteur vidéo sobre
 SMB Direct	SMB Direct	SMB Direct	SMB Direct	SMB Direct
 Smooth	Yumuşak	Weich	Suave	Doux
+Snapping, shaking and Alt+Tab	Yapıştırma, sallama ve Alt+Tab	Andocken, Schütteln und Alt+Tab	Acoplar, agitar y Alt+Tab	Ancrage, secousse et Alt+Tab
 Snipping Tool	Ekran Alıntısı	Snipping Tool	Recortes	Outil Capture d'écran
 Some features need a restart, you're told if so.	Bazı özellikler yeniden başlatma ister, gerekirse söylenir.	Manche Features brauchen einen Neustart, das wird dir dann gesagt.	Algunas necesitan reiniciar, se te avisa si es así.	Certaines demandent un redémarrage, vous en serez averti.
 Some games with anti-cheat want it on.	Hile korumalı bazı oyunlar açık olmasını ister.	Manche Spiele mit Anti-Cheat verlangen es.	Algunos juegos con antitrampas lo piden activado.	Certains jeux avec anti-triche l'exigent.
@@ -1040,13 +1047,14 @@ Starts the game the same way, without opening RustDebloat.	RustDebloat açılmad
 Starts the Windows time service and gets the time from its server right away.	Windows saat hizmetini başlatır ve saati hemen sunucusundan alır.	Startet den Windows-Zeitdienst und holt die Zeit sofort vom Server.	Inicia el servicio de hora de Windows y toma la hora del servidor al momento.	Démarre le service de temps Windows et récupère l'heure du serveur aussitôt.
 Starts with Windows	Açılışta başlayan	Startet mit Windows	Se inicia con Windows	Démarre avec Windows
 Startup	Açılış	Autostart	Arranque	Démarrage
+Startup and sign-in	Açılış ve oturum açma	Start und Anmeldung	Arranque e inicio de sesión	Démarrage et connexion
 Startup entry	Windows'la birlikte açılma kaydı	Autostarteintrag	Entrada de inicio	Entrée de démarrage
 Startup folder	Başlangıç klasörü	Autostart-Ordner	Carpeta de inicio	Dossier de démarrage
 Startup impact	Açılış etkisi	Startauswirkung	Impacto de inicio	Impact au démarrage
 Startup impact is up to date	Açılış etkisi güncel	Startauswirkung ist aktuell	El impacto de inicio está al día	L'impact au démarrage est à jour
 Startup time	Açılış hızı	Startzeit	Arranque	Démarrage
 Startup, services and permissions	Açılış, hizmet ve izinler	Autostart, Dienste und Freigaben	Inicio, servicios y permisos	Démarrage, services et autorisations
-Startup, sleep, disk and window behaviour	Açılış, uyku, disk ve pencere davranışı	Start, Energiesparen, Festplatte und Fenster	Arranque, suspensión, disco y ventanas	Démarrage, veille, disque et fenêtres
+Startup, sleep, disk and remote access	Açılış, uyku, disk ve uzaktan erişim	Start, Ruhezustand, Datenträger und Fernzugriff	Inicio, suspensión, disco y acceso remoto	Démarrage, veille, disque et accès à distance
 Status	Durum	Status	Estado	État
 Steam game	Steam oyunu	Steam-Spiel	Juego de Steam	Jeu Steam
 Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam'in kaldırıcısı kurulu {0} oyunu da siler. Buluta yüklenmemiş kayıtlar onlarla gider.	Die Deinstallation von Steam löscht auch {0} installiertes Spiel. Spielstände außerhalb der Cloud gehen mit.|Die Deinstallation von Steam löscht auch {0} installierte Spiele. Spielstände außerhalb der Cloud gehen mit.	El desinstalador de Steam también borra {0} juego instalado. Las partidas que no estén en la nube se pierden.|El desinstalador de Steam también borra {0} juegos instalados. Las partidas que no estén en la nube se pierden.	Le désinstalleur de Steam supprime aussi {0} jeu installé. Les sauvegardes hors du cloud partent avec.|Le désinstalleur de Steam supprime aussi {0} jeux installés. Les sauvegardes hors du cloud partent avec.
@@ -1174,6 +1182,7 @@ The uninstaller didn't finish in 10 minutes, it may still be running.	Kaldırıc
 The uninstaller said it was done but Edge is still there.	Kaldırıcı bitti dedi ama Edge hâlâ duruyor.	Das Deinstallationsprogramm meldet fertig, aber Edge ist noch da.	El desinstalador dice que ha terminado, pero Edge sigue ahí.	Le désinstalleur dit avoir terminé, mais Edge est toujours là.
 The update history list in Settings starts empty. Installed updates stay.	Ayarlar'daki güncelleme geçmişi boş başlar. Kurulu güncellemeler kalır.	Der Updateverlauf in den Einstellungen beginnt leer. Installierte Updates bleiben.	El historial de actualizaciones empieza vacío. Las instaladas se quedan.	L'historique des mises à jour repart de zéro. Celles déjà installées restent.
 The whole folder goes to the Recycle Bin: {0}	Bütün klasör Geri Dönüşüm Kutusu'na gider: {0}	Der ganze Ordner kommt in den Papierkorb: {0}	Toda la carpeta va a la papelera: {0}	Tout le dossier va à la Corbeille : {0}
+The Windows 10 menu, your own programs and lines you don't need	Windows 10 menüsü, kendi programların ve gereksiz satırlar	Das Menü aus Windows 10, eigene Programme und überflüssige Zeilen	El menú de Windows 10, tus programas y las líneas que sobran	Le menu de Windows 10, vos programmes et les lignes inutiles
 The Windows image is healthy.	Windows görüntüsü sağlam.	Das Windows-Abbild ist in Ordnung.	La imagen de Windows está bien.	L'image Windows est saine.
 The Windows image was repaired.	Windows görüntüsü onarıldı.	Das Windows-Abbild wurde repariert.	Se reparó la imagen de Windows.	L'image Windows a été réparée.
 The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGet kataloğuna ulaşılamıyor. Sürerse Özellik ve onarım sayfasındaki WinGet'i yeniden kur seçeneğini kullan.	Der WinGet-Katalog ist nicht erreichbar. Bleibt das so, nimm WinGet neu installieren unter Features, Reparatur.	No se puede acceder al catálogo de WinGet. Si sigue pasando, usa Reinstalar WinGet en Extras y reparación.	Le catalogue WinGet est injoignable. Si cela persiste, utilisez Réinstaller WinGet dans Extras et réparation.
@@ -1356,6 +1365,7 @@ Will be updated	Güncellenecek	Wird aktualisiert	Se actualizará	Sera mise à jo
 Win+G panel and clip recording	Win+G paneli ve klip kaydı	Win+G-Leiste und Clipaufnahme	Panel de Win+G y grabación de clips	Panneau Win+G et enregistrement de clips
 Win+Shift+S relies on it	Win+Shift+S bununla çalışır	Win+Umschalt+S braucht es	Win+Mayús+S depende de ella	Win+Maj+S en dépend
 Window layouts, colour picker, key remapping	Pencere düzeni, renk seçici, tuş değiştirme	Fensterlayouts, Farbwähler, Tasten belegen	Ventanas, selector de color, teclas	Fenêtres, pipette, touches
+Windows 10 look	Windows 10 görünümü	Windows-10-Aussehen	Aspecto de Windows 10	Apparence de Windows 10
 Windows 10 or 11 ISO	Windows 10 ya da 11 ISO'su	ISO von Windows 10 oder 11	ISO de Windows 10 u 11	ISO de Windows 10 ou 11
 Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows gereken dosyaları indiremedi. İnternete ve Windows Update'in kapalı olmadığına bak.	Windows konnte die nötigen Dateien nicht laden. Prüf die Internetverbindung und ob Windows Update eingeschaltet ist.	Windows no pudo descargar los archivos que necesita. Revisa Internet y que Windows Update no esté desactivado.	Windows n'a pas pu télécharger les fichiers nécessaires. Vérifiez la connexion et que Windows Update n'est pas désactivé.
 Windows couldn't open this ISO file.	Windows bu ISO dosyasını açamadı.	Windows konnte diese ISO-Datei nicht öffnen.	Windows no pudo abrir este archivo ISO.	Windows n'a pas pu ouvrir ce fichier ISO.
@@ -1438,6 +1448,7 @@ Your manufacturer documents no way to do it from Windows. Forcing it can leave a
 Your own	Kendin yaz	Eigener	El tuyo	Le vôtre
 Your own film library on every device	Kendi film arşivin her cihazda	Eigene Filme auf jedem Gerät	Tu videoteca en cualquier dispositivo	Votre vidéothèque sur tous vos appareils
 Your own plan comes back when the game closes.	Oyun kapanınca kendi planına döner.	Dein eigener Plan kommt zurück, wenn das Spiel endet.	Tu plan vuelve al cerrar el juego.	Votre mode revient à la fermeture du jeu.
+Your own programs in the menu	Menüde kendi programların	Eigene Programme im Menü	Tus programas en el menú	Vos programmes dans le menu
 Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Sağ tık menüsündeki kendi programların. Windows 11'de klasik menü kapalıysa Daha fazla seçenek göster altında dururlar.	Deine eigenen Programme im Kontextmenü. In Windows 11 stehen sie unter Weitere Optionen anzeigen, außer du nutzt das klassische Menü.	Tus programas en el menú contextual. En Windows 11 están en Mostrar más opciones, salvo que uses el menú clásico.	Vos programmes dans le menu contextuel. Sous Windows 11 ils sont dans Afficher plus d'options, sauf avec le menu classique.
 Your own shortcuts and small scripts	Kendi kısayolların ve küçük betikler	Eigene Kürzel und kleine Skripte	Tus atajos y pequeños scripts	Vos raccourcis et petits scripts
 Your preset, {0}	Senin seçimin, {0}	Deine Vorauswahl, {0}	Tu selección, {0}	Votre préréglage, {0}
@@ -2217,3 +2228,133 @@ YouTube Music in its own window	YouTube Music kendi penceresinde	YouTube Music i
 @in-vsync-on.breaks	Fare hareketi gecikmeli hissettirir.	Mausbewegungen kommen spürbar später.	El ratón se siente con retraso.	La souris répond plus tard.
 @in-vsync-smooth.desc	Görüntünün yırtıldığı çizgi bulanıklaşır, ek gecikme olmaz.	Die Kante, an der das Bild reißt, wird verwischt, ohne zusätzliche Verzögerung.	Se difumina la línea donde se corta la imagen, sin más retraso.	La ligne de déchirement est floutée, sans délai en plus.
 @in-vsync-smooth.name	Smooth Sync kullan	Smooth Sync verwenden	Usar Smooth Sync	Utiliser Smooth Sync
+@menu-copy-move.name	Klasöre kopyala ve Klasöre taşı ekle	In Ordner kopieren und verschieben hinzufügen	Añadir Copiar y Mover a una carpeta	Ajouter Copier et Déplacer vers un dossier
+@menu-copy-move.desc	Klasik menüye, dosyanın nereye gideceğini soran iki satır gelir.	Zwei Zeilen im klassischen Menü fragen nach dem Ziel der Datei.	Dos líneas en el menú clásico que preguntan el destino del archivo.	Deux lignes du menu classique qui demandent la destination du fichier.
+@menu-command.name	Klasörlere Komut İstemi ekle	Eingabeaufforderung für Ordner hinzufügen	Añadir el símbolo del sistema a las carpetas	Ajouter l'invite de commandes aux dossiers
+@menu-command.desc	Klasörün boş yerine sağ tıklayınca orada komut penceresi açılır. Klasik menüdedir.	Rechtsklick im Ordner öffnet dort ein Befehlsfenster. Im klassischen Menü.	Clic derecho dentro de una carpeta para abrir allí la consola. En el menú clásico.	Clic droit dans un dossier pour y ouvrir une console. Dans le menu classique.
+@menu-control-panel.name	Masaüstü menüsüne Denetim Masası ekle	Systemsteuerung ins Desktopmenü aufnehmen	Añadir el Panel de control al menú del escritorio	Ajouter le Panneau de configuration au menu du bureau
+@menu-control-panel.desc	Masaüstüne sağ tıklayınca açılır. Klasik menüdedir.	Per Rechtsklick auf den Desktop öffnen. Im klassischen Menü.	Se abre con clic derecho en el escritorio. En el menú clásico.	S'ouvre d'un clic droit sur le bureau. Dans le menu classique.
+@menu-task-manager.name	Masaüstü menüsüne Görev Yöneticisi ekle	Task-Manager ins Desktopmenü aufnehmen	Añadir el Administrador de tareas al menú del escritorio	Ajouter le Gestionnaire des tâches au menu du bureau
+@menu-task-manager.desc	Masaüstüne sağ tıklayınca açılır. Klasik menüdedir.	Per Rechtsklick auf den Desktop öffnen. Im klassischen Menü.	Se abre con clic derecho en el escritorio. En el menú clásico.	S'ouvre d'un clic droit sur le bureau. Dans le menu classique.
+@menu-store.name	Birlikte aç'ta Store önerme	Store unter Öffnen mit ausblenden	No sugerir la Store en Abrir con	Ne pas proposer le Store dans Ouvrir avec
+@menu-store.desc	Microsoft Store'da uygulama arayan satır gider.	Die Suche nach einer App im Microsoft Store verschwindet.	Desaparece la línea que busca una aplicación en Microsoft Store.	La ligne qui cherche une application dans le Microsoft Store disparaît.
+@menu-notepad.name	Sağ tıktan Not Defteri'nde düzenle'yi kaldır	Im Editor bearbeiten aus dem Kontextmenü entfernen	Quitar Editar en el Bloc de notas del clic derecho	Retirer Modifier dans le Bloc-notes du clic droit
+@menu-notepad.desc	Not Defteri Birlikte aç'ta kalır.	Der Editor bleibt unter Öffnen mit.	El Bloc de notas sigue en Abrir con.	Le Bloc-notes reste dans Ouvrir avec.
+@menu-paint.name	Sağ tıktan Paint ile düzenle'yi kaldır	Mit Paint bearbeiten aus dem Kontextmenü entfernen	Quitar Editar con Paint del clic derecho	Retirer Modifier avec Paint du clic droit
+@menu-paint.desc	Paint Birlikte aç'ta kalır.	Paint bleibt unter Öffnen mit.	Paint sigue en Abrir con.	Paint reste dans Ouvrir avec.
+@menu-photos.name	Sağ tıktan Fotoğraflar ile düzenle'yi kaldır	Mit Fotos bearbeiten aus dem Kontextmenü entfernen	Quitar Editar con Fotos del clic derecho	Retirer Modifier avec Photos du clic droit
+@menu-photos.desc	Fotoğraflar Birlikte aç'ta kalır.	Fotos bleibt unter Öffnen mit.	Fotos sigue en Abrir con.	Photos reste dans Ouvrir avec.
+@menu-terminal.name	Sağ tıktan Terminal'de aç'ı kaldır	In Terminal öffnen aus dem Kontextmenü entfernen	Quitar Abrir en Terminal del clic derecho	Retirer Ouvrir dans le terminal du clic droit
+@menu-terminal.desc	Terminal Win+X menüsünde kalır.	Terminal bleibt im Menü Win+X.	Terminal sigue en el menú Win+X.	Le terminal reste dans le menu Win+X.
+@menu-scan.name	Sağ tıktan Microsoft Defender ile tara'yı kaldır	Mit Microsoft Defender überprüfen aus dem Kontextmenü entfernen	Quitar Analizar con Microsoft Defender del clic derecho	Retirer Analyser avec Microsoft Defender du clic droit
+@menu-scan.desc	Koruma açık kalır, yalnız menüdeki satır gider.	Der Schutz bleibt an, nur die Zeile verschwindet.	La protección sigue activa, solo desaparece la línea.	La protection reste active, seule la ligne disparaît.
+@menu-compatibility.name	Sağ tıktan Uyumluluk sorunlarını gider'i kaldır	Kompatibilitätsprobleme aus dem Kontextmenü entfernen	Quitar Solucionar problemas de compatibilidad del clic derecho	Retirer Résoudre les problèmes de compatibilité du clic droit
+@menu-compatibility.desc	Özellikler'deki Uyumluluk sekmesi kalır.	Die Registerkarte Kompatibilität bleibt in den Eigenschaften.	La pestaña Compatibilidad sigue en Propiedades.	L'onglet Compatibilité reste dans les Propriétés.
+@menu-versions.name	Sağ tıktan Önceki sürümleri geri yükle'yi kaldır	Vorgängerversionen aus dem Kontextmenü entfernen	Quitar Restaurar versiones anteriores del clic derecho	Retirer Restaurer les versions précédentes du clic droit
+@menu-versions.desc	Özellikler'deki Önceki Sürümler sekmesi de gider.	Auch die Registerkarte Vorgängerversionen verschwindet.	También desaparece la pestaña Versiones anteriores.	L'onglet Versions précédentes disparaît aussi.
+@menu-cast.name	Sağ tıktan Cihaza Yayınla'yı kaldır	Wiedergabe auf Gerät aus dem Kontextmenü entfernen	Quitar Transmitir en dispositivo del clic derecho	Retirer Caster sur un appareil du clic droit
+@menu-cast.desc	Oynatıcının içinden yayınlamak çalışır.	Im Player selbst geht es weiter.	Desde el propio reproductor sigue funcionando.	Depuis le lecteur, cela fonctionne toujours.
+@taskbar-small.name	Görev çubuğu simgelerini küçült	Kleinere Taskleistensymbole	Usar iconos más pequeños en la barra	Réduire les icônes de la barre des tâches
+@taskbar-small.desc	Daha çok simge sığar, çubuğun yüksekliği aynı kalır.	Mehr Symbole passen hinein, die Leiste bleibt gleich hoch.	Caben más iconos, la barra mantiene su altura.	Plus d'icônes tiennent, la barre garde sa hauteur.
+@taskbar-badges.name	Simgelerdeki sayı rozetlerini gizle	Zahlen auf Symbolen ausblenden	Ocultar los números sobre los iconos	Masquer les pastilles sur les icônes
+@taskbar-badges.desc	Okunmamış mesaj sayısı görev çubuğunda görünmez.	Die Zahl ungelesener Nachrichten fehlt in der Taskleiste.	La barra ya no muestra los mensajes sin leer.	Le nombre de messages non lus ne s'affiche plus.
+@taskbar-flashing.name	Simgeler dikkat çekmek için yanıp sönmesin	Symbole nicht blinken lassen	No hacer parpadear los iconos	Ne pas faire clignoter les icônes
+@taskbar-flashing.desc	Bir şey isteyen uygulama görev çubuğunda sakin kalır.	Programme, die etwas wollen, bleiben in der Taskleiste ruhig.	La aplicación que pide algo se queda quieta en la barra.	L'application qui attend une action reste immobile.
+@taskbar-corner.name	Köşeye tıklayınca masaüstünü göster	Desktop per Klick in die Ecke zeigen	Mostrar el escritorio al pulsar la esquina	Afficher le bureau d'un clic dans le coin
+@taskbar-corner.desc	Görev çubuğunun en sağı, Windows 10'daki gibi bütün pencereleri gizler.	Das rechte Ende der Taskleiste blendet alle Fenster aus, wie in Windows 10.	El extremo derecho de la barra oculta todas las ventanas, como en Windows 10.	Le bout droit de la barre masque toutes les fenêtres, comme sous Windows 10.
+@clock-hidden.name	Saati gizle	Uhr ausblenden	Ocultar el reloj	Masquer l'horloge
+@clock-hidden.desc	Saat ve tarih görev çubuğundan gider.	Uhrzeit und Datum verschwinden aus der Taskleiste.	La hora y la fecha desaparecen de la barra.	L'heure et la date quittent la barre des tâches.
+@bell-hidden.name	Bildirim zilini gizle	Benachrichtigungsglocke ausblenden	Ocultar la campana de notificaciones	Masquer la cloche des notifications
+@bell-hidden.desc	Bildirimler yine gelir, Win+N ile açılır.	Benachrichtigungen kommen weiter, Win+N öffnet sie.	Las notificaciones siguen llegando, se abren con Win+N.	Les notifications arrivent toujours, Win+N les ouvre.
+@clock-big.name	Takvimin üstünde büyük saat göster	Große Uhr über dem Kalender zeigen	Mostrar un reloj grande sobre el calendario	Afficher une grande horloge au-dessus du calendrier
+@clock-big.desc	Tarihe tıklayınca saniyesiyle görünür.	Ein Klick auf das Datum zeigt sie mit Sekunden.	Al pulsar la fecha aparece, con segundos.	Un clic sur la date l'affiche, avec les secondes.
+@taskbar-one-screen.name	Görev çubuğu yalnız ana ekranda olsun	Taskleiste nur auf dem Hauptbildschirm	Mostrar la barra solo en la pantalla principal	Barre des tâches sur l'écran principal seulement
+@taskbar-one-screen.desc	Öbür monitörlerde görünmez.	Die anderen Monitore bleiben frei davon.	Los demás monitores quedan libres.	Les autres moniteurs restent libres.
+@taskbar-share.name	Görev çubuğundan pencere paylaşmayı kapat	Keine Fenster über die Taskleiste teilen	No compartir ventanas desde la barra	Ne pas partager de fenêtre depuis la barre
+@taskbar-share.desc	Görüşme sırasında önizlemedeki paylaş düğmesi gider.	Die Schaltfläche zum Teilen über den Vorschauen fehlt in Anrufen.	El botón de compartir de las vistas previas desaparece en las llamadas.	Le bouton de partage des aperçus disparaît pendant les appels.
+@taskbar-pen-keyboard.name	Kalem ve dokunmatik klavye düğmelerini gizle	Stift- und Bildschirmtastatur-Symbol ausblenden	Ocultar los botones de lápiz y teclado táctil	Masquer les boutons du stylet et du clavier tactile
+@taskbar-pen-keyboard.desc	İkisi de çalışır, yalnız simgeleri gider.	Beide funktionieren weiter, nur die Symbole fehlen.	Ambos siguen funcionando, solo se van los iconos.	Les deux fonctionnent toujours, seules les icônes partent.
+@taskbar-thin.name	Görev çubuğunu incelt	Schmalere Taskleiste	Hacer la barra más fina	Affiner la barre des tâches
+@taskbar-thin.desc	Küçük düğmeler, pencerelere daha çok yer.	Kleine Schaltflächen, mehr Platz für Fenster.	Botones pequeños, más sitio para las ventanas.	Petits boutons, plus de place pour les fenêtres.
+@tray-all.name	Bildirim alanındaki bütün simgeleri göster	Alle Infobereichssymbole zeigen	Mostrar todos los iconos de la bandeja	Afficher toutes les icônes de notification
+@tray-all.desc	Okun arkasında hiçbir şey saklanmaz.	Nichts versteckt sich hinter dem Pfeil.	Nada se esconde tras la flecha.	Rien ne se cache derrière la flèche.
+@start-more-pins.name	Daha çok sabitli uygulama göster	Mehr angeheftete Apps zeigen	Mostrar más aplicaciones ancladas	Afficher plus d'applications épinglées
+@start-more-pins.desc	Sabitlenen bölüm büyür, önerilen bölüm küçülür.	Der angeheftete Bereich wächst, der empfohlene schrumpft.	Crece la parte anclada y se reduce la recomendada.	La partie épinglée grandit, la partie recommandée diminue.
+@start-all-pins.name	Sabitlenenlerin hepsini göster	Immer alle angehefteten Apps zeigen	Mostrar siempre todo lo anclado	Toujours afficher toutes les épingles
+@start-all-pins.desc	Başlat iki satır yerine bütün sabitli uygulamalarla açılır.	Start öffnet mit allen angehefteten Apps statt zwei Reihen.	Inicio se abre con todo lo anclado en vez de dos filas.	Démarrer s'ouvre avec toutes les épingles au lieu de deux rangées.
+@start-recently-added.name	Yeni eklenen uygulamaları gizle	Zuletzt hinzugefügte Apps ausblenden	Ocultar las aplicaciones recién añadidas	Masquer les applications ajoutées récemment
+@start-recently-added.desc	Yeni kurulanlar en üstte görünmez.	Neue Installationen stehen nicht mehr oben.	Lo recién instalado ya no sale arriba.	Les nouvelles installations n'apparaissent plus en haut.
+@start-most-used.name	En çok kullanılanları gizle	Meistverwendete Apps ausblenden	Ocultar las aplicaciones más usadas	Masquer les applications les plus utilisées
+@start-most-used.desc	Başlat en çok açtıklarını listelemez.	Start listet nicht mehr auf, was du oft öffnest.	Inicio ya no muestra lo que más abres.	Démarrer ne liste plus ce que vous ouvrez le plus.
+@start-folders.name	Güç düğmesinin yanına Ayarlar ve Gezgin	Einstellungen und Explorer neben dem Ein/Aus-Knopf	Configuración y Explorador junto al botón de apagado	Paramètres et Explorateur près du bouton d'alimentation
+@start-folders.desc	Başlat'ın altında iki küçük simge. Orada seçtiğin öbür klasörlerin yerine geçer.	Zwei kleine Symbole unten im Startmenü. Sie ersetzen andere dort gewählte Ordner.	Dos iconos pequeños al pie de Inicio. Sustituyen a las demás carpetas elegidas.	Deux petites icônes en bas de Démarrer. Elles remplacent les autres dossiers choisis.
+@start-hibernate.name	Güç menüsünde Hazırda beklet'i göster	Ruhezustand im Ein/Aus-Menü zeigen	Mostrar Hibernar en el menú de apagado	Afficher la veille prolongée dans le menu Marche/Arrêt
+@start-hibernate.desc	Açık işlerini diske yazar, hiç elektrik harcamaz. Hazırda bekletme açık olmalı.	Speichert offene Arbeit auf der Platte und braucht keinen Strom. Der Ruhezustand muss an sein.	Guarda tu trabajo en el disco y no gasta energía. La hibernación debe estar activada.	Enregistre votre travail sur le disque sans consommer. La veille prolongée doit être activée.
+@explorer-copy-details.name	Kopyalarken hızı ve ayrıntıları göster	Tempo und Details beim Kopieren zeigen	Mostrar velocidad y detalles al copiar	Afficher la vitesse et les détails des copies
+@explorer-copy-details.desc	Kopyalama penceresi düz çubuk yerine grafikle açılır.	Das Kopierfenster öffnet mit dem Diagramm statt nur mit dem Balken.	La ventana de copia se abre con la gráfica en vez de una barra.	La fenêtre de copie s'ouvre avec le graphique au lieu d'une simple barre.
+@explorer-delete-ask.name	Dosya silmeden önce sor	Vor dem Löschen fragen	Preguntar antes de borrar un archivo	Demander avant de supprimer un fichier
+@explorer-delete-ask.desc	Eski soru geri gelir, yanlış tuş dosyayı Geri Dönüşüm Kutusu'na yollamaz.	Die alte Frage kommt zurück, ein Versehen schickt nichts in den Papierkorb.	Vuelve la pregunta, un descuido no manda archivos a la papelera.	L'ancienne question revient, un faux geste n'envoie rien à la corbeille.
+@explorer-merge.name	Klasörleri birleştirmeden önce uyar	Vor dem Zusammenführen von Ordnern warnen	Avisar antes de combinar carpetas	Avertir avant de fusionner des dossiers
+@explorer-merge.desc	Aynı adlı klasör zaten varsa sorar.	Wenn es dort schon einen Ordner mit dem Namen gibt.	Cuando ya hay una carpeta con ese nombre.	Quand un dossier du même nom existe déjà.
+@explorer-own-process.name	Klasörleri ayrı işlemde aç	Ordner in eigenem Prozess öffnen	Abrir las carpetas en su propio proceso	Ouvrir les dossiers dans leur propre processus
+@explorer-own-process.desc	Bir klasör penceresi donarsa görev çubuğu ve masaüstü çalışmaya devam eder. Biraz daha RAM kullanır.	Hängt ein Ordnerfenster, laufen Taskleiste und Desktop weiter. Braucht etwas mehr RAM.	Si una carpeta se cuelga, la barra y el escritorio siguen funcionando. Usa algo más de RAM.	Si un dossier se bloque, la barre et le bureau continuent. Utilise un peu plus de RAM.
+@explorer-reopen.name	Oturum açınca klasörleri yeniden aç	Ordner nach der Anmeldung wieder öffnen	Volver a abrir las carpetas al iniciar sesión	Rouvrir les dossiers à la connexion
+@explorer-reopen.desc	Açık bıraktığın klasör pencereleri geri gelir.	Offen gelassene Ordnerfenster kommen zurück.	Vuelven las ventanas de carpeta que dejaste abiertas.	Les dossiers laissés ouverts reviennent.
+@explorer-pane-follow.name	Sol bölme açık klasörü izlesin	Linker Bereich folgt dem Ordner	El panel izquierdo sigue la carpeta abierta	Le volet gauche suit le dossier ouvert
+@explorer-pane-follow.desc	Ağaç, içinde olduğun klasöre kadar açılır.	Der Baum klappt bis zum aktuellen Ordner auf.	El árbol se abre hasta la carpeta en la que estás.	L'arborescence s'ouvre jusqu'au dossier actuel.
+@explorer-pane-all.name	Sol bölmede bütün klasörleri göster	Alle Ordner im linken Bereich zeigen	Mostrar todas las carpetas en el panel izquierdo	Afficher tous les dossiers dans le volet gauche
+@explorer-pane-all.desc	Denetim Masası, Geri Dönüşüm Kutusu ve kullanıcı klasörün ağaca eklenir.	Systemsteuerung, Papierkorb und dein Benutzerordner kommen dazu.	Se añaden el Panel de control, la papelera y tu carpeta de usuario.	Le Panneau de configuration, la corbeille et votre dossier s'ajoutent.
+@explorer-network.name	Ağ'ı sol bölmeden kaldır	Netzwerk aus dem linken Bereich entfernen	Quitar Red del panel izquierdo	Retirer Réseau du volet gauche
+@explorer-network.desc	Paylaşılan klasörler adresi yazılınca yine açılır.	Freigegebene Ordner öffnen weiter über ihre Adresse.	Las carpetas compartidas siguen abriéndose con su dirección.	Les dossiers partagés s'ouvrent toujours par leur adresse.
+@explorer-typing.name	Yazınca arama başlasın	Tippen startet die Suche	Escribir inicia una búsqueda	Taper lance une recherche
+@explorer-typing.desc	Harfler dosyaya atlamak yerine arama kutusuna gider.	Buchstaben landen im Suchfeld, statt zu einer Datei zu springen.	Las letras van al buscador en vez de saltar a un archivo.	Les lettres vont dans la recherche au lieu de sauter à un fichier.
+@explorer-icons-only.name	Önizleme yerine simge göster	Symbole statt Vorschau zeigen	Mostrar iconos en vez de vistas previas	Afficher des icônes au lieu des aperçus
+@explorer-icons-only.desc	Fotoğraf ve video dolu klasörler çabuk açılır, en çok da sabit diskte.	Ordner voller Fotos und Videos öffnen schneller, vor allem auf Festplatten.	Las carpetas con fotos y vídeos se abren antes, sobre todo en un disco duro.	Les dossiers de photos et vidéos s'ouvrent plus vite, surtout sur un disque dur.
+@explorer-tips.name	Dosya ipucu kutularını kapat	Infofelder zu Dateien ausschalten	Desactivar los globos de información	Désactiver les infobulles des fichiers
+@explorer-tips.desc	Fare dosyanın üstünde durunca boyut ve tarih kutusu çıkmaz.	Kein Kasten mit Größe und Datum, wenn die Maus auf einer Datei ruht.	Sin el recuadro de tamaño y fecha al dejar el ratón sobre un archivo.	Pas de cadre avec taille et date quand la souris s'arrête sur un fichier.
+@explorer-status-bar.name	Alttaki çubuğu gizle	Leiste am unteren Rand ausblenden	Ocultar la barra inferior	Masquer la barre du bas
+@explorer-status-bar.desc	Bir satır daha dosya sığar. Öğe sayısı görünmez.	Eine Zeile mehr passt hinein. Die Zahl der Elemente fehlt.	Cabe una fila más. Se va el número de elementos.	Une ligne de plus tient. Le nombre d'éléments disparaît.
+@explorer-empty-drives.name	Boş sürücüleri göster	Leere Laufwerke zeigen	Mostrar unidades vacías	Afficher les lecteurs vides
+@explorer-empty-drives.desc	Kart okuyucu ve DVD sürücüsü, içi boşken de görünür.	Kartenleser und DVD-Laufwerke erscheinen auch ohne Medium.	Lectores de tarjetas y de DVD se ven aunque no tengan nada.	Lecteurs de cartes et de DVD visibles même sans disque.
+@explorer-colour-files.name	Sıkıştırılmış ve şifreli dosyaları renkli göster	Komprimierte und verschlüsselte Dateien färben	Colorear archivos comprimidos y cifrados	Colorer les fichiers compressés et chiffrés
+@explorer-colour-files.desc	Adları mavi ya da yeşil olur.	Ihre Namen werden blau oder grün.	Sus nombres salen en azul o verde.	Leurs noms passent en bleu ou en vert.
+@explorer-number-sort.name	Sayıları harf gibi sırala	Zahlen wie Text sortieren	Ordenar los números como texto	Trier les nombres comme du texte
+@explorer-number-sort.desc	Eski programlarda ve Linux'ta olduğu gibi 10, 2'den önce gelir.	10 steht vor 2, wie in älteren Programmen und Linux.	El 10 va antes que el 2, como en programas antiguos y Linux.	10 vient avant 2, comme dans les anciens programmes et Linux.
+@explorer-online-files.name	Gezgin giriş sayfasında çevrimiçi dosyaları gizle	Online-Dateien auf der Explorer-Startseite ausblenden	Ocultar archivos en línea en el inicio del Explorador	Masquer les fichiers en ligne dans l'accueil de l'Explorateur
+@explorer-online-files.desc	Microsoft hesabındaki ve Office'teki dosyalar orada görünmez.	Dateien aus Microsoft-Konto und Office erscheinen dort nicht mehr.	Los archivos de tu cuenta Microsoft y Office ya no salen ahí.	Les fichiers de votre compte Microsoft et d'Office n'y apparaissent plus.
+@desktop-user-files.name	Kullanıcı klasörünü masaüstünde göster	Benutzerordner auf dem Desktop zeigen	Mostrar tu carpeta de usuario en el escritorio	Afficher votre dossier utilisateur sur le bureau
+@desktop-user-files.desc	Belgelerin, resimlerin ve indirdiklerinin durduğu klasör.	Der Ordner mit Dokumenten, Bildern und Downloads.	La carpeta con tus documentos, imágenes y descargas.	Le dossier de vos documents, images et téléchargements.
+@desktop-control-panel.name	Denetim Masası'nı masaüstünde göster	Systemsteuerung auf dem Desktop zeigen	Mostrar el Panel de control en el escritorio	Afficher le Panneau de configuration sur le bureau
+@desktop-control-panel.desc	Klasik ayarlar çift tıkla açılır.	Die klassischen Einstellungen öffnen per Doppelklick.	La configuración clásica, a un doble clic.	Les réglages classiques à un double-clic.
+@desktop-recycle-bin.name	Geri Dönüşüm Kutusu'nu gizle	Papierkorb ausblenden	Ocultar la papelera	Masquer la corbeille
+@desktop-recycle-bin.desc	Silinenler yine oraya gider, yalnız simge gizlenir.	Gelöschtes landet weiter dort, nur das Symbol fehlt.	Lo borrado sigue yendo allí, solo se oculta el icono.	Les fichiers supprimés y vont toujours, seule l'icône est masquée.
+@desktop-icons-hidden.name	Masaüstündeki bütün simgeleri gizle	Alle Desktopsymbole ausblenden	Ocultar todos los iconos del escritorio	Masquer toutes les icônes du bureau
+@desktop-icons-hidden.desc	Dosyalar Masaüstü klasöründe kalır, yalnız duvar kâğıdı görünür.	Die Dateien bleiben im Ordner Desktop, du siehst nur das Hintergrundbild.	Los archivos siguen en la carpeta Escritorio, solo ves el fondo.	Les fichiers restent dans le dossier Bureau, seul le fond d'écran se voit.
+@shortcut-arrow.name	Kısayollardaki oku kaldır	Pfeil auf Verknüpfungen entfernen	Quitar la flecha de los accesos directos	Retirer la flèche des raccourcis
+@shortcut-arrow.desc	Kısayol, programın kendi simgesi gibi görünür.	Verknüpfungen sehen aus wie das Programmsymbol.	Los accesos directos se ven como el icono del programa.	Les raccourcis ressemblent à l'icône du programme.
+@icon-spacing.name	Masaüstü simgelerini birbirine yaklaştır	Desktopsymbole enger setzen	Juntar más los iconos del escritorio	Rapprocher les icônes du bureau
+@icon-spacing.desc	Ekrana daha çok simge sığar.	Mehr Symbole passen auf den Bildschirm.	Caben más iconos en la pantalla.	Plus d'icônes tiennent à l'écran.
+@desktop-version.name	Masaüstüne Windows sürümünü yaz	Windows-Version auf den Desktop schreiben	Escribir la versión de Windows en el escritorio	Afficher la version de Windows sur le bureau
+@desktop-version.desc	Sağ alt köşede sürüm ve yapı numarası görünür.	Edition und Buildnummer unten rechts.	Edición y número de compilación abajo a la derecha.	Édition et numéro de build en bas à droite.
+@window-shake.name	Pencereyi sallayınca öbürlerini gizle	Fenster schütteln blendet die anderen aus	Agitar una ventana oculta las demás	Secouer une fenêtre masque les autres
+@window-shake.desc	Başlık çubuğundan tutup salla. Windows 11 bunu kapatmıştı.	Titelleiste halten und schütteln. Windows 11 hatte das abgeschaltet.	Sujeta la barra de título y agita. Windows 11 lo desactivó.	Tenez la barre de titre et secouez. Windows 11 l'avait désactivé.
+@alt-tab-old.name	Eski Alt+Tab listesini kullan	Alte Alt+Tab-Liste nutzen	Usar la lista antigua de Alt+Tab	Utiliser l'ancienne liste Alt+Tab
+@alt-tab-old.desc	Windows XP'deki gibi önizlemesiz küçük simgeler, anında açılır.	Kleine Symbole ohne Vorschau wie in Windows XP, sofort da.	Iconos pequeños sin vistas previas, como en Windows XP. Se abre al instante.	Petites icônes sans aperçu, comme sous Windows XP. Immédiat.
+@dark-bar-light-apps.name	Görev çubuğu koyu, uygulamalar açık olsun	Dunkle Taskleiste, helle Apps	Barra oscura, aplicaciones claras	Barre sombre, applications claires
+@dark-bar-light-apps.desc	Başlat ve görev çubuğu koyulaşır, pencereler beyaz kalır.	Start und Taskleiste werden dunkel, Fenster bleiben hell.	Inicio y la barra se oscurecen, las ventanas siguen blancas.	Démarrer et la barre s'assombrissent, les fenêtres restent claires.
+@accent-taskbar.name	Başlat ve görev çubuğu vurgu renginde olsun	Akzentfarbe für Start und Taskleiste	Color de énfasis en Inicio y la barra	Couleur d'accentuation sur Démarrer et la barre
+@accent-taskbar.desc	Windows'ta seçtiğin rengi alırlar. Görev çubuğu koyuyken çalışır.	Sie nehmen deine Windows-Farbe an. Geht mit dunkler Taskleiste.	Toman el color que elegiste en Windows. Funciona con la barra oscura.	Ils prennent la couleur choisie dans Windows. Fonctionne avec une barre sombre.
+@accent-titles.name	Başlık çubukları vurgu renginde olsun	Akzentfarbe für Titelleisten	Color de énfasis en las barras de título	Couleur d'accentuation sur les barres de titre
+@accent-titles.desc	Öndeki pencere bir bakışta belli olur.	Zeigt sofort, welches Fenster vorn ist.	Se ve enseguida qué ventana está delante.	Montre tout de suite quelle fenêtre est devant.
+@accent-wallpaper.name	Vurgu rengini duvar kâğıdından al	Akzentfarbe aus dem Hintergrundbild	Tomar el color de énfasis del fondo	Couleur d'accentuation tirée du fond d'écran
+@accent-wallpaper.desc	Resim değişince Windows yeni renk seçer.	Windows wählt mit jedem neuen Bild eine passende.	Windows elige otro cuando cambia la imagen.	Windows en choisit une autre quand l'image change.
+@rgb-lights.name	RGB ışıkları Windows yönetmesin	RGB-Beleuchtung nicht von Windows steuern lassen	Que Windows no controle las luces RGB	Ne pas laisser Windows gérer les LED RGB
+@rgb-lights.desc	Klavyenin ya da farenin kendi programı yönetir.	Das Programm von Tastatur oder Maus behält die Kontrolle.	Manda el programa propio del teclado o del ratón.	Le programme du clavier ou de la souris garde la main.
+@pointer-black.name	Siyah fare imleci	Schwarzer Mauszeiger	Puntero del ratón negro	Pointeur de souris noir
+@pointer-black.desc	Beyaz sayfalarda daha kolay görünür. Windows'la gelir.	Auf weißen Seiten besser zu sehen. In Windows enthalten.	Se ve mejor en páginas blancas. Viene con Windows.	Plus visible sur les pages blanches. Fourni avec Windows.
+@pointer-inverted.name	Altındaki rengi tersine çeviren imleç	Mauszeiger, der die Farbe umkehrt	Puntero que invierte el color	Pointeur qui inverse les couleurs
+@pointer-inverted.desc	Beyaz üstünde siyah, siyah üstünde beyaz olur.	Schwarz auf Weiß, Weiß auf Schwarz.	Negro sobre blanco, blanco sobre negro.	Noir sur blanc, blanc sur noir.
+@caret-wide.name	Yazı imlecini kalınlaştır	Dickerer Textcursor	Cursor de texto más grueso	Curseur de texte plus épais
+@caret-wide.desc	Yazdığın yerde yanıp sönen çizgi daha kolay bulunur.	Die blinkende Linie beim Tippen ist leichter zu finden.	La línea que parpadea al escribir se encuentra mejor.	Le trait clignotant de la saisie se repère mieux.
+@sign-in-picture.name	Oturum açma ekranında düz renk	Anmeldebildschirm in einer Farbe	Color liso en la pantalla de inicio de sesión	Couleur unie sur l'écran de connexion
+@sign-in-picture.desc	Resim gider, ekranı vurgu rengin doldurur.	Das Bild verschwindet, deine Akzentfarbe füllt den Schirm.	La imagen se va, tu color de énfasis llena la pantalla.	L'image disparaît, votre couleur d'accentuation remplit l'écran.
