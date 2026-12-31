@@ -55,6 +55,7 @@ Allowed programs and rules	İzin verilen programlar ve kurallar	Zugelassene Prog
 already {0}	zaten {0}	bereits {0}	ya {0}	déjà {0}
 Always	Hep al	Immer	Siempre	Toujours
 AMD	AMD	AMD	AMD	AMD
+AMD and Intel graphics settings	AMD ve Intel ekran kartı ayarları	Einstellungen für AMD- und Intel-Grafik	Ajustes para gráficas AMD e Intel	Réglages pour cartes AMD et Intel
 and {0} more	ve {0} tane daha	und {0} weitere	y {0} más	et {0} de plus
 Android app development	Android uygulaması geliştirme	Android-Entwicklung	Desarrollo para Android	Développement Android
 Animations	Animasyonlar	Animationen	Animaciones	Animations
@@ -103,6 +104,7 @@ Balanced	Dengeli	Ausgewogen	Equilibrado	Équilibré
 Balanced, adjusted to this PC and to what you use on it.	Dengeli'nin bu bilgisayara ve kullandıklarına göre ayarlanmış hali.	Ausgewogen, angepasst an diesen PC und das, was du darauf nutzt.	Equilibrado, ajustado a este equipo y a lo que usas en él.	Équilibré, adapté à ce PC et à ce que vous y utilisez.
 Battery	Pil	Akku	Batería	Batterie
 Before and after	Önce ve sonra	Vorher und nachher	Antes y después	Avant et après
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Önce ve sonra kutusunda açılış süresi ve boş alan var. RAM kalktı, yalnız açık uygulamalara göre değişiyordu	Vorher und nachher zeigt Startzeit und freien Platz. RAM fehlt, er folgte nur den offenen Programmen	Antes y después muestra el arranque y el espacio libre. La RAM se fue, solo dependía de las apps abiertas	Avant et après montre le démarrage et l'espace libre. La RAM a disparu, elle ne suivait que les applications ouvertes
 Best picture	En iyi görüntü	Beste Bildqualität	Mejor imagen	Meilleure image
 Better looking folder listing	Daha güzel klasör listesi	Schönere Ordnerliste	Listado de carpetas más claro	Liste de dossiers plus lisible
 Bing Search	Bing Arama	Bing-Suche	Búsqueda de Bing	Recherche Bing
@@ -145,6 +147,7 @@ Changing them	Değiştirmek	Ändern	Cambiarlos	Les modifier
 Channels for work teams	İş ekipleri için kanallar	Kanäle für Arbeitsteams	Canales para equipos de trabajo	Canaux pour équipes de travail
 Chat	Sohbet	Chat	Chat	Discussion
 Chat on the open Matrix network	Açık Matrix ağında sohbet	Chat im offenen Matrix-Netz	Chat en la red abierta Matrix	Discussion sur le réseau ouvert Matrix
+Check for updates	Güncelleme denetle	Nach Updates suchen	Buscar actualizaciones	Rechercher des mises à jour
 Check RustDebloat now	RustDebloat'ı şimdi denetle	RustDebloat jetzt prüfen	Comprobar RustDebloat ahora	Vérifier RustDebloat
 Check the Windows drive	Windows sürücüsünü denetle	Windows-Laufwerk prüfen	Comprobar la unidad de Windows	Vérifier le lecteur Windows
 Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	İşaretliler silinir. Klasörler Geri Dönüşüm Kutusu'na gider, kayıt defterinden silinenin yedeği alınır.	Markiertes wird gelöscht. Ordner kommen in den Papierkorb, Registrierungseinträge werden vorher gesichert.	Se borra lo marcado. Las carpetas van a la papelera y se guarda copia de lo que se quite del registro.	Les éléments cochés sont supprimés. Les dossiers vont à la Corbeille et les entrées du registre sont sauvegardées avant.
@@ -224,6 +227,7 @@ Crash dump	Çökme dökümü	Absturzabbild	Volcado de error	Vidage de plantage
 Crash dumps	Çökme dökümleri	Absturzabbilder	Volcados de errores	Vidages de plantage
 Cross Device Experience	Cihazlar Arası Deneyim	Geräteübergreifende Funktionen	Experiencia entre dispositivos	Expérience multi-appareils
 Customize	Özelleştir	Anpassen	Personalizar	Personnaliser
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	65 yeni ayarlı Özelleştir sayfası: sağ tık menüsü, görev çubuğu, Başlat, Gezgin ve masaüstü	Seite Anpassen mit 65 neuen Einstellungen: Kontextmenü, Taskleiste, Start, Explorer und Desktop	Página Personalizar con 65 ajustes nuevos: menú contextual, barra de tareas, Inicio, Explorador y escritorio	Page Personnaliser avec 65 nouveaux réglages : menu contextuel, barre des tâches, Démarrer, Explorateur et bureau
 Data Center Bridging	Veri Merkezi Köprüleme	Data Center Bridging	Puente de centro de datos	Data Center Bridging
 Date and time	Tarih ve saat	Datum und Uhrzeit	Fecha y hora	Date et heure
 Date, number and currency formats	Tarih, sayı ve para birimi biçimleri	Formate für Datum, Zahlen und Währung	Formatos de fecha, número y moneda	Formats de date, de nombre et de devise
@@ -722,6 +726,7 @@ On folders	Klasörlerde	Bei Ordnern	En carpetas	Sur les dossiers
 On the desktop	Masaüstünde	Auf dem Desktop	En el escritorio	Sur le bureau
 On this PC	Yüklü	Auf diesem PC	En este PC	Sur ce PC
 On your protection list	Koruma listende	Auf deiner Schutzliste	En tu lista de protección	Sur votre liste de protection
+One button brings back the Windows 10 look, right-click menu included	Tek düğmeyle Windows 10 görünümü, sağ tık menüsü dahil	Ein Knopf bringt das Aussehen von Windows 10 zurück, samt Kontextmenü	Un botón devuelve el aspecto de Windows 10, con su menú contextual	Un bouton ramène l'apparence de Windows 10, menu contextuel compris
 One of its files is in use. Close the program or restart the PC.	Dosyalarından biri kullanımda. Programı kapat ya da bilgisayarı yeniden başlat.	Eine Datei ist in Benutzung. Schließ das Programm oder starte den PC neu.	Uno de sus archivos está en uso. Cierra el programa o reinicia el PC.	Un de ses fichiers est utilisé. Fermez le programme ou redémarrez le PC.
 OneDrive isn't installed	OneDrive kurulu değil	OneDrive ist nicht installiert	OneDrive no está instalado	OneDrive n'est pas installé
 Only for very old NAS devices, printers and Windows XP.	Yalnız çok eski NAS, yazıcı ve Windows XP için.	Nur für sehr alte NAS-Geräte, Drucker und Windows XP.	Solo para NAS e impresoras muy viejos y Windows XP.	Seulement pour de très vieux NAS, imprimantes et Windows XP.
@@ -796,6 +801,7 @@ Plays nearly every video and audio file	Neredeyse her video ve sesi oynatır	Spi
 Pointer, text cursor, NumLock and clipboard	Fare ve yazı imleci, NumLock, pano	Zeiger, Textcursor, NumLock und Zwischenablage	Puntero, cursor, Bloq Num y portapapeles	Pointeur, curseur, Verr Num et presse-papiers
 Portable	Taşınabilir	Portabel	Portátiles	Portables
 Portable programs	Taşınabilir programlar	Portable Programme	Programas portátiles	Programmes portables
+Portable programs are found and can be removed	Taşınabilir programlar bulunuyor ve silinebiliyor	Portable Programme werden gefunden und lassen sich entfernen	Se encuentran los programas portátiles y se pueden quitar	Les programmes portables sont trouvés et peuvent être supprimés
 Power	Güç	Energie	Energía	Alimentation
 Power mode	Güç modu	Energiemodus	Modo de energía	Mode d'alimentation
 Power options	Güç seçenekleri	Energieoptionen	Opciones de energía	Options d'alimentation
@@ -975,6 +981,7 @@ Services and tasks	Hizmet ve görev	Dienste und Aufgaben	Servicios y tareas	Serv
 Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Bir kere ayarla. Oyna düğmesi oyunu başlatır, seçtiğin uygulamaları duraklatır, oyun kapanınca hepsini eski haline getirir.	Einmal einrichten. Spielen startet das Spiel, hält die gewählten Programme an und stellt alles wieder her, wenn das Spiel endet.	Prepáralo una vez. Jugar abre el juego, pausa las apps que elegiste y lo deja todo como estaba al cerrarlo.	À régler une fois. Jouer lance le jeu, suspend les applis choisies et remet tout en place quand le jeu se ferme.
 Set up	Ayarla	Einrichten	Preparar	Régler
 Settings	Ayar	Einstellungen	Ajustes	Réglages
+Settings for each game, and background apps pause while you play	Her oyuna ayrı ayar, oynarken arka plandaki uygulamalar durur	Einstellungen für jedes Spiel, Hintergrundprogramme pausieren beim Spielen	Ajustes para cada juego, y las apps de fondo se pausan mientras juegas	Réglages pour chaque jeu, les applications en arrière-plan se mettent en pause
 Settings for Logitech G devices	Logitech G cihazlarının ayarları	Einstellungen für Logitech G	Ajustes de dispositivos Logitech G	Réglages des appareils Logitech G
 Settings for Razer devices	Razer cihazlarının ayarları	Einstellungen für Razer	Ajustes de dispositivos Razer	Réglages des appareils Razer
 Settings for SteelSeries devices	SteelSeries cihazlarının ayarları	Einstellungen für SteelSeries	Ajustes de dispositivos SteelSeries	Réglages des appareils SteelSeries
@@ -1071,6 +1078,7 @@ Store apps	Store uygulamaları	Store-Apps	Aplicaciones de la Store	Applications 
 Strong	Sert	Gründlich	Fuerte	Poussé
 Suggested for removal	Kaldırman önerilen	Zum Entfernen empfohlen	Recomendadas para quitar	À supprimer de préférence
 Suggested for this PC	Bu bilgisayara önerilen	Empfohlen für diesen PC	Recomendado para este equipo	Conseillé pour ce PC
+Suggestions for this PC, picked from its hardware and what you use	Donanımına ve kullandıklarına göre bu bilgisayara öneriler	Vorschläge für diesen PC, passend zu Hardware und Nutzung	Sugerencias para este equipo, según su hardware y lo que usas	Suggestions pour ce PC, selon son matériel et votre usage
 Surface device settings	Surface cihaz ayarları	Surface-Geräteeinstellungen	Ajustes de dispositivos Surface	Réglages des appareils Surface
 Synchronise the clock	Saati eşitle	Uhr synchronisieren	Sincronizar el reloj	Synchroniser l'horloge
 Syncs files with a company server. No use at home.	Dosyaları şirket sunucusuyla eşitler. Evde işe yaramaz.	Gleicht Dateien mit einem Firmenserver ab. Zu Hause ohne Nutzen.	Sincroniza archivos con un servidor de empresa. En casa no sirve.	Synchronise des fichiers avec un serveur d'entreprise. Inutile à la maison.
@@ -1214,6 +1222,7 @@ To be deleted from disk	Diskten silinecekler	Wird von der Festplatte gelöscht	S
 To-do list	Yapılacaklar listesi	Aufgabenliste	Lista de tareas	Liste de tâches
 Tokyo Night	Tokyo Night	Tokyo Night	Tokyo Night	Tokyo Night
 Tools	Araçlar	Werkzeuge	Herramientas	Outils
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Araçlar: DNS hızı, ping, HOSTS dosyası, ağ yedeği, program listesi ve Windows ISO	Werkzeuge: DNS-Tempo, Ping, HOSTS-Datei, Netzwerksicherung, Programmliste und Windows-ISO	Herramientas: velocidad DNS, ping, archivo HOSTS, copia de red, lista de programas e ISO de Windows	Outils : vitesse DNS, ping, fichier HOSTS, sauvegarde réseau, liste des programmes et ISO Windows
 Tor Browser's protection without the Tor network	Tor ağı olmadan Tor Browser koruması	Tor-Browser-Schutz ohne Tor-Netz	La protección de Tor sin la red Tor	La protection de Tor sans le réseau Tor
 Torrent client without ads	Reklamsız torrent istemcisi	Torrent-Client ohne Werbung	Cliente torrent sin anuncios	Client torrent sans pub
 Traffic priorities for server network cards.	Sunucu ağ kartları için trafik önceliği.	Verkehrsprioritäten für Server-Netzwerkkarten.	Prioridades de tráfico para tarjetas de red de servidor.	Priorités de trafic pour cartes réseau de serveur.
@@ -1341,6 +1350,7 @@ What you pick goes to the Recycle Bin, space is freed once you empty it.	Seçtik
 What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Buradakiler hiç seçilmez, silinmez, değiştirilmez; temizlik bu klasörlere dokunmaz. Eklemek için uygulamanın ya da ayarın ayrıntılarında Koru'yu aç. Programların kendi kaldırıcısı bu listeyi bilmez.	Was hier steht, wird nie ausgewählt, entfernt oder geändert, und die Bereinigung lässt diese Ordner in Ruhe. Zum Hinzufügen schalte in den Details einer App oder Einstellung Schützen ein. Das Deinstallationsprogramm einer App kennt diese Liste nicht.	Lo que está aquí nunca se selecciona, quita ni cambia, y la limpieza no toca estas carpetas. Para añadir algo, activa Proteger en los detalles de la app o del ajuste. El desinstalador de cada programa no conoce esta lista.	Ce qui figure ici n'est jamais sélectionné, supprimé ni modifié, et le nettoyage ne touche pas à ces dossiers. Pour ajouter un élément, activez Protéger dans les détails de l'app ou du réglage. Le désinstalleur d'un programme ne connaît pas cette liste.
 What's new	Yenilikler	Neuerungen	Novedades	Nouveautés
 When and how updates arrive	Güncellemelerin ne zaman ve nasıl geleceği	Wann und wie Updates kommen	Cuándo y cómo llegan las actualizaciones	Quand et comment arrivent les mises à jour
+When GitHub is busy, you see when to try again and new versions are still found	GitHub yoğunken ne zaman yeniden deneyeceğin yazıyor, yeni sürüm yine de bulunuyor	Ist GitHub ausgelastet, siehst du, wann es weitergeht, und neue Versionen werden trotzdem gefunden	Si GitHub está saturado, ves cuándo reintentar y las versiones nuevas se encuentran igualmente	Si GitHub est saturé, vous voyez quand réessayer et les nouvelles versions sont trouvées quand même
 When removed	Kaldırınca	Beim Entfernen	Al quitarla	À la suppression
 When turned off	Kapatınca	Beim Abschalten	Al desactivarlo	Une fois désactivé
 When turned on	Açılınca	Beim Einschalten	Al activarla	À l'activation

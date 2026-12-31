@@ -682,7 +682,26 @@ fn langs(r: &mut Report, s: &mut Stage) {
         }
         s.size(WIDTH, HEIGHT, 1.0);
 
-        for id in ["taskbar", "system", "apps", "startup", "cleanup", "history"] {
+        s.a.perform(Action::News);
+        s.shoot(&format!("d-{}-news", d.0));
+        s.a.perform(Action::Cancel);
+
+        for id in [
+            "menu",
+            "taskbar",
+            "start",
+            "explorer",
+            "desktop",
+            "windows",
+            "appearance",
+            "input",
+            "signin",
+            "system",
+            "apps",
+            "startup",
+            "cleanup",
+            "history",
+        ] {
             s.go(id);
             for y in s.a.visible.clone().into_iter().take(40) {
                 s.a.set_focus(Action::Card(y));
@@ -772,6 +791,11 @@ fn customize(r: &mut Report, s: &mut Stage) {
     s.shoot("5-custom-look");
     r.check(s.a.page_counts()[s.page_no("custom")].selected == wanted.len(), "the menu counts them");
     s.a.perform(Action::Unselect);
+    r.check(s.click(Action::News), "the version in the menu can be pressed");
+    s.shoot("5-news");
+    let shown = s.a.dialog.as_ref().is_some_and(|d| d.rows.first().is_some_and(|k| k.name == crate::update::CURRENT));
+    r.check(shown, "and tells what this version brought");
+    s.a.perform(Action::Cancel);
 }
 
 fn different(s: &Stage) -> Vec<Spot> {

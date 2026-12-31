@@ -306,6 +306,7 @@ fn texts() -> Vec<String> {
     l.extend(crate::menu::static_texts().into_iter().map(String::from));
     l.extend(crate::tools::static_texts().into_iter().map(String::from));
     l.extend(crate::gaming::static_texts().into_iter().map(String::from));
+    l.extend(crate::update::NEWS.iter().flat_map(|x| x.1).map(|m| m.to_string()));
     l
 }
 

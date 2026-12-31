@@ -848,6 +848,18 @@ pub fn updates(r: &mut Report, folder: &Path) {
     BUSY.store(0, Ordering::Relaxed);
     s.a.release = None;
     s.draw();
+    let asked = s.click(Action::News) && s.click(Action::Accept);
+    s.wait_for(WAIT, |a| a.release.is_some());
+    r.check(
+        asked && dialog_text(s).contains("Update RustDebloat to 99.0.1"),
+        format!("the version row checks for updates and offers what it finds: {}", dialog_text(s)),
+    );
+    s.a.perform(Action::Cancel);
+    s.a.release = None;
+    s.go("options");
+    s.a.mouse(Some((600.0, 400.0)));
+    s.a.wheel(480.0);
+    s.draw();
     if !s.click(Action::CheckUpdate) {
         return r.check(false, "Options can ask GitHub again");
     }

@@ -14,6 +14,28 @@ const REPO: &str = "kuzey1337/RustDebloat";
 const FILE: &str = "RustDebloat.exe";
 const SPARES: usize = 9;
 
+pub const NEWS: [(&str, &[&str]); 2] = [
+    (
+        "1.1.0",
+        &[
+            "Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop",
+            "One button brings back the Windows 10 look, right-click menu included",
+            "When GitHub is busy, you see when to try again and new versions are still found",
+            "Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open",
+        ],
+    ),
+    (
+        "1.0.0",
+        &[
+            "Suggestions for this PC, picked from its hardware and what you use",
+            "Settings for each game, and background apps pause while you play",
+            "AMD and Intel graphics settings",
+            "Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO",
+            "Portable programs are found and can be removed",
+        ],
+    ),
+];
+
 #[derive(Clone, Debug, PartialEq)]
 pub struct Release {
     pub version: String,

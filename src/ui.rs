@@ -12,7 +12,6 @@ use crate::impact::Level;
 use crate::install::{self, Found, Newer, StoreApp};
 use crate::journal::{BACK, Record};
 use crate::leftovers::{self, Leftover, Trace};
-
 use crate::own::{Kept, Opening};
 use crate::portable::{self, Portable};
 use crate::prefs::{self, Prefs, RESTORE_MODES, RestoreMode};
@@ -102,6 +101,7 @@ pub enum Action {
     Updates,
     UpdateSelf,
     CheckUpdate,
+    News,
     AutoUpdate(bool),
     Animations(bool),
     Website,
@@ -552,6 +552,7 @@ pub enum Later {
     CancelRestart,
     ClearHistory,
     UpdateSelf,
+    CheckUpdate,
     ReplacePreset(String),
     DeletePreset(String),
     Unprotect(String),
@@ -1057,10 +1058,15 @@ impl Ui {
             }
             Message::Event(t, id, m) => self.event(t, &id, m),
             Message::Updates(r) => self.place_updates(r),
-            Message::Release(r) => match r {
-                Ok(found) => (self.release, self.asked) = (found, Reading::Ready),
-                Err(e) => self.asked = Reading::Failed(e),
-            },
+            Message::Release(r) => {
+                match r {
+                    Ok(found) => (self.release, self.asked) = (found, Reading::Ready),
+                    Err(e) => self.asked = Reading::Failed(e),
+                }
+                if self.dialog.as_ref().is_some_and(|d| matches!(d.accept, Some((_, Later::CheckUpdate)))) {
+                    self.show_news();
+                }
+            }
             Message::Replaced => {
                 self.job = None;
                 self.close_dialog();
@@ -1197,6 +1203,25 @@ impl Ui {
             let h = self.messenger.clone();
             std::thread::spawn(move || h.send(Message::Release(update::latest())));
         }
+    }
+
+    fn show_news(&mut self) {
+        if self.release.is_some() {
+            return self.perform(Action::UpdateSelf);
+        }
+        let one = |x: &(&str, &[&'static str])| Row {
+            name: x.0.into(),
+            sub: x.1.iter().map(|m| lang::translate(m)).collect::<Vec<_>>().join("\n"),
+            ..Default::default()
+        };
+        self.open_dialog(Dialog {
+            title: c!("What's new").into(),
+            sub: self.release_text(),
+            rows: update::NEWS.iter().map(one).collect(),
+            accept: Some((c!("Check for updates"), Later::CheckUpdate)),
+            cancel: Some((c!("Close"), Later::Close)),
+            ..Default::default()
+        });
     }
 
     #[cfg(feature = "selftest")]
@@ -2471,6 +2496,10 @@ impl Ui {
             }
             Later::CancelRestart => repair::cancel_restart(),
             Later::ClearHistory => self.clear_history(),
+            Later::CheckUpdate => {
+                self.ask_release();
+                self.show_news();
+            }
             Later::UpdateSelf => {
                 let Some(r) = self.release.clone() else { return };
                 let job = vec![OwnJob::Update(r)];
@@ -3235,6 +3264,7 @@ impl Ui {
                 self.open_dialog(dialog);
             }
             Action::CheckUpdate => self.ask_release(),
+            Action::News => self.show_news(),
             Action::AutoUpdate(on) => {
                 self.prefs.updates = on;
                 self.prefs.write();

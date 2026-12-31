@@ -24,6 +24,7 @@ const STATUS: f32 = 56.0;
 const NAV: f32 = 36.0;
 const NAV_GAP: f32 = 10.0;
 const NAV_GROUPS: [&str; 3] = ["settings", "install", "tools"];
+const VERSION: f32 = 30.0;
 const PILL: f32 = 20.0;
 const FOOTER: f32 = 56.0;
 const COLUMN_WIDTH: f32 = 1180.0;
@@ -230,6 +231,9 @@ impl Ui {
 
         let top = a.bottom() + 14.0;
         let gaps = |l: &[Page]| l.iter().filter(|s| NAV_GROUPS.contains(&s.id.as_str())).count() as f32 * NAV_GAP;
+        let height = height - VERSION - 2.0;
+        self.draw_version(rect(12.0, height - 6.0, SIDEBAR_WIDTH - 24.0, VERSION));
+        let fr = &mut self.frame;
         let room = height - top - gaps(&self.pages) - 12.0;
         let nav = (room / self.pages.len().max(1) as f32 - 2.0).min(NAV);
         let listed = |i: usize| top + (nav + 2.0) * i as f32 + gaps(&self.pages[..=i]);
@@ -269,18 +273,7 @@ impl Ui {
         }
         let last = self.pages.len() - 1;
         let free = place(last) - listed(last);
-        let Some(p) = self.dialog.as_ref().filter(|_| self.hidden) else {
-            if let Some(r) = self.release.as_ref().filter(|_| free >= NAV + 10.0) {
-                let (k, e) = (rect(12.0, height - 2.0 * NAV - 22.0, SIDEBAR_WIDTH - 24.0, NAV), Action::UpdateSelf);
-                let hovered = fr.region(k, e, true);
-                fr.surface(k, e, true, hovered);
-                fr.c.glyph('\u{E896}', 1600, ACCENT, rect(k.x + 10.0, k.y, 18.0, k.h));
-                let text = cf!("Update to {0}", r.version);
-                fr.c.write(&text, NORMAL, TEXT, rect(k.x + 37.0, k.y - 0.5, k.w - 47.0, k.h), Align::Leading);
-                fr.draw_focus(k, e);
-            }
-            return;
-        };
+        let Some(p) = self.dialog.as_ref().filter(|_| self.hidden) else { return };
         let y = if free >= 78.0 { height - NAV - 12.0 - 72.0 } else { 4.0 };
         let (k, e) = (rect(12.0, y, SIDEBAR_WIDTH - 24.0, 62.0), Action::ShowProgress);
         let hovered = fr.region(k, e, true);
@@ -299,6 +292,27 @@ impl Ui {
         fr.c.write(&share, SMALL, MUTED, rect(x, k.y + 40.0, 40.0, 16.0), Align::Leading);
         let pace = pace.split(", ").next().unwrap_or_default();
         fr.c.write(pace, SMALL, MUTED, rect(x + 40.0, k.y + 40.0, w - 40.0, 16.0), Align::Last);
+        fr.draw_focus(k, e);
+    }
+
+    fn draw_version(&mut self, k: Rect) {
+        let fr = &mut self.frame;
+        let (e, text) = match &self.release {
+            Some(r) => (Action::UpdateSelf, cf!("Update to {0}", r.version)),
+            None => (Action::News, cf!("Version {0}", crate::update::CURRENT)),
+        };
+        let hovered = fr.region(k, e, true);
+        let glow = fr.glow(e, hovered);
+        fr.c.filled_opaque(k, ROUND, SURFACE, glow);
+        let place = |x: f32| rect(x, k.y - 0.5, k.right() - 13.0 - x, k.h);
+        if self.release.is_some() {
+            fr.c.glyph('\u{E896}', 1300, ACCENT, rect(k.x + 10.0, k.y, 18.0, k.h));
+            fr.c.write(&text, SMALL, TEXT, place(k.x + 37.0), Align::Leading);
+        } else {
+            fr.c.write(&text, SMALL, MUTED, place(k.x + 11.0), Align::Leading);
+            let color = if hovered { TEXT } else { TEXT2 };
+            fr.c.write(c!("What's new"), SMALL, color, place(k.x + 80.0), Align::Last);
+        }
         fr.draw_focus(k, e);
     }
 
