@@ -111,6 +111,11 @@ impl Prefs {
             before: s("Before"),
         }
     }
+    pub fn keep_language() {
+        if let Ok(k) = Key::hkcu().make(PREFS_KEY) {
+            legacy::store_preferences(&k, &[("Language", lang::LANGS[lang::selected()].0)]);
+        }
+    }
     pub fn guards(&self, id: &str) -> bool {
         let id = id.strip_prefix(BACK).unwrap_or(id);
         self.protected.iter().any(|p| p.0 == id)
