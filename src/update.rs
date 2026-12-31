@@ -18,9 +18,12 @@ pub const NEWS: [(&str, &[&str]); 2] = [
     (
         "1.1.0",
         &[
+            "725 apps to install, up from 209, with tabs for design and system tools",
+            "32 languages, and the setup asks which one you want",
             "Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop",
             "One button brings back the Windows 10 look, right-click menu included",
             "When GitHub is busy, you see when to try again and new versions are still found",
+            "A drive that stops answering no longer keeps the window from opening",
             "Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open",
         ],
     ),
