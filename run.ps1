@@ -11,7 +11,21 @@
 
     $folder = "$env:LOCALAPPDATA\RustDebloat"
     $exe = "$folder\RustDebloat.exe"
-    $release = Invoke-RestMethod 'https://api.github.com/repos/kuzey1337/RustDebloat/releases/latest'
+    try {
+        $release = Invoke-RestMethod 'https://api.github.com/repos/kuzey1337/RustDebloat/releases/latest'
+    } catch {
+        if (Test-Path -LiteralPath $exe) {
+            Start-Process $exe
+            return
+        }
+        $answer = $_.Exception.Response
+        $reset = try { @($answer.Headers.GetValues('X-RateLimit-Reset'))[0] } catch { }
+        if ($reset -and [int]$answer.StatusCode -in 403, 429) {
+            $time = [DateTimeOffset]::FromUnixTimeSeconds([long]$reset).LocalDateTime.AddMinutes(1).ToString('t')
+            throw "GitHub's request limit is reached. Try again at $time."
+        }
+        throw "GitHub can't be reached: $($_.Exception.Message)"
+    }
     $file = $release.assets | Where-Object { $_.name -eq 'RustDebloat.exe' }
     $hash = "$($file.digest)" -replace '^sha256:'
     if ($hash.Length -ne 64) {
