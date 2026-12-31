@@ -619,8 +619,45 @@ fn old_journal(r: &mut Report, folder: &Path) {
     );
 }
 
+fn every_setting(r: &mut Report) {
+    let (m, cu) = (Engine::new(None), Key::hkcu());
+    let (mut tried, mut bad) = (0, vec![]);
+    cu.delete_tree(ROOT);
+    cu.make(ROOT).unwrap();
+    let before = dump();
+    for a in Catalog::load().unwrap().settings {
+        let moved = |i: &Op| {
+            let (_, rest) = i.raw.split_once('/').filter(|x| matches!(x.0, "HKCU" | "HKLM"))?;
+            Op::parse(&format!("HKCU/Software/RustDebloatTest/Every/{rest}")).ok()
+        };
+        let ops: Vec<Op> = a.ops.iter().filter_map(moved).collect();
+        if ops.is_empty() {
+            continue;
+        }
+        let old: Vec<Previous> = ops.iter().map(|i| m.save(i).unwrap()).collect();
+        let done = ops.iter().all(|i| m.apply(i).is_ok());
+        if !done || m.status(&ops) != OpState::Applied {
+            bad.push(format!("{} isn't applied", a.id));
+        }
+        for o in old.iter().rev() {
+            if let Err(e) = m.undo(o) {
+                bad.push(format!("{}: {e}", a.id));
+            }
+        }
+        if dump() != before {
+            bad.push(format!("{} leaves something behind", a.id));
+            cu.delete_tree(ROOT);
+            cu.make(ROOT).unwrap();
+        }
+        tried += 1;
+    }
+    cu.delete_tree(ROOT);
+    r.check(tried > 200 && bad.is_empty(), format!("{tried} registry settings apply and undo cleanly {bad:?}"));
+}
+
 fn engine(r: &mut Report, folder: &Path) {
     old_journal(r, folder);
+    every_setting(r);
     open_journal(folder, "journal");
     let cu = Key::hkcu();
     cu.delete_tree(ROOT);
