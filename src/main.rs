@@ -2,9 +2,11 @@
 mod admin;
 mod choices;
 mod cleanup;
+mod cli;
 mod command;
 mod common;
 mod deed;
+mod display;
 mod dns;
 mod download;
 mod engine;
@@ -12,18 +14,28 @@ mod executor;
 mod features;
 mod firmware;
 mod frame;
+mod gains;
+mod games;
+mod gaming;
 mod guard;
+mod hosts;
 mod icon;
 mod impact;
+mod insight;
 mod install;
 mod installed;
+mod iso;
 mod journal;
 mod lang;
 mod leftovers;
 mod legacy;
+mod measure;
+mod menu;
+mod net;
 mod nvidia;
 mod own;
 mod panels;
+mod portable;
 mod power;
 mod prefs;
 mod profile;
@@ -31,6 +43,7 @@ mod programs;
 mod reg;
 mod render;
 mod repair;
+mod roster;
 mod scan;
 mod screens;
 #[cfg(feature = "selftest")]
@@ -45,9 +58,12 @@ mod selftest_pages;
 mod selftest_screens;
 #[cfg(feature = "selftest")]
 mod selftest_server;
+#[cfg(feature = "selftest")]
+mod selftest_tools;
 mod setup;
 mod task;
 mod theme;
+mod tools;
 mod ui;
 mod update;
 mod window;
@@ -74,6 +90,9 @@ fn main() {
     let a: Vec<String> = std::env::args().skip(1).collect();
     let code = match a.first().map(String::as_str) {
         Some("--helper") if a.len() == 5 => executor::helper(&a),
+        Some("--display") => display::answer(&a),
+        Some("--game") if a.len() == 2 => games::play(&a[1]),
+        Some(_) if cli::asked(&a) => cli::run(&a),
         #[cfg(feature = "selftest")]
         Some("--selftest") => selftest::run(&a),
         #[cfg(feature = "selftest")]

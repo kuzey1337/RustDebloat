@@ -3,7 +3,7 @@ use crate::engine::{Engine, Kind, Op, Previous, list, text_of};
 use crate::journal::{self, Journal, Record};
 use crate::programs::{self, Env};
 use crate::reg::{Key, RegValue};
-use crate::{admin, c, cf, cleanup, command, features, guard, impact, lang, leftovers, repair};
+use crate::{admin, c, cf, cleanup, command, features, guard, impact, lang, leftovers, measure, repair};
 use serde_json::Value;
 use std::collections::HashSet;
 use std::io::Write;
@@ -51,15 +51,21 @@ impl<'a> Executor<'a> {
         let old = self.journal.order(id, &self.sid);
         let mut previous = vec![];
         let mut formerly: HashSet<String> = HashSet::new();
+        let known: Vec<Previous> = old.map(|e| self.journal.records[e].previous.clone()).unwrap_or_default();
+        let same_place = |o: &Previous, i: &Op| Op::parse(&o.raw).is_ok_and(|p| p.target() == i.target());
         for i in &ops {
-            let recorded = old.and_then(|e| self.journal.records[e].previous.iter().find(|o| o.raw == i.raw).cloned());
+            let recorded =
+                known.iter().find(|o| o.raw == i.raw).or_else(|| known.iter().find(|o| same_place(o, i))).cloned();
             if recorded.is_some() {
                 formerly.insert(i.raw.clone());
             }
             previous.push(match recorded {
-                Some(o) => o,
+                Some(o) => Previous { raw: i.raw.clone(), ..o },
                 None => self.engine.save(i)?,
             });
+        }
+        for o in known.iter().rev().filter(|o| !ops.iter().any(|i| same_place(o, i))) {
+            self.engine.undo(o)?;
         }
 
         if !group.is_empty() {
@@ -126,7 +132,8 @@ impl<'a> Executor<'a> {
         }
         if errors.is_empty() {
             let is_back = |(i, o): (&Op, &Previous)| {
-                i.kind == Kind::Nvidia && self.engine.save(i).is_ok_and(|now| now.value == o.value)
+                matches!(i.kind, Kind::Nvidia | Kind::Display)
+                    && self.engine.save(i).is_ok_and(|now| now.value == o.value)
             };
             if ops.iter().zip(&self.journal.records[n].previous).all(is_back) {
                 self.journal.records.remove(n);
@@ -400,6 +407,16 @@ fn execute(plan: &Value, sid: &str, skip_wait: PathBuf, notify: Notify) -> Res<(
     let mut journal = Journal::read()?;
     if journal.metrics.is_none() && plan["metrics"].is_object() {
         journal.metrics = Some(plan["metrics"].clone());
+    }
+    let boots = plan["boots"].as_bool() == Some(true);
+    if boots {
+        notify('B', "boots", c!("Reading how long Windows takes to start"));
+    }
+    if plan["metrics"].is_object() && measure::note_boots(&mut journal.metrics) {
+        journal.write()?;
+    }
+    if boots {
+        notify('T', "boots", "");
     }
     let undo = texts(plan, "undo");
     let recorded = journal.records.iter().filter(|k| undo.contains(&k.id)).flat_map(|k| &k.previous);

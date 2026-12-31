@@ -117,6 +117,11 @@ pub fn open(target: &str) -> Res<()> {
     };
     if r.0 as usize > 32 { Ok(()) } else { Err(windows::core::Error::from_thread().message()) }
 }
+pub fn open_with(exe: &str, argument: &str, home: &Path) -> Res<()> {
+    let (exe, argument, home) = (HSTRING::from(exe), HSTRING::from(argument), HSTRING::from(home));
+    let r = unsafe { ShellExecuteW(None, PCWSTR::null(), &exe, &argument, &home, SW_SHOWNORMAL) };
+    if r.0 as usize > 32 { Ok(()) } else { Err(windows::core::Error::from_thread().message()) }
+}
 pub fn reinstall(id: &str) -> Res<()> {
     open(&programs::reinstall(id))
 }
@@ -177,7 +182,42 @@ pub fn process_tree() -> Vec<(u32, u32)> {
     l
 }
 
+#[cfg(feature = "selftest")]
+pub fn is_suspended(process: u32) -> bool {
+    let mut l = vec![];
+    unsafe {
+        let Ok(h) = CreateToolhelp32Snapshot(TH32CS_SNAPTHREAD, 0) else { return false };
+        let mut t = THREADENTRY32 { dwSize: size_of::<THREADENTRY32>() as u32, ..Default::default() };
+        let mut more = Thread32First(h, &mut t).is_ok();
+        while more {
+            if t.th32OwnerProcessID == process {
+                l.push(t.th32ThreadID);
+            }
+            more = Thread32Next(h, &mut t).is_ok();
+        }
+        let _ = CloseHandle(h);
+        !l.is_empty()
+            && l.iter().all(|id| {
+                let Ok(h) = OpenThread(THREAD_SUSPEND_RESUME, false, *id) else { return false };
+                let before = SuspendThread(h);
+                ResumeThread(h);
+                let _ = CloseHandle(h);
+                before > 0 && before != u32::MAX
+            })
+    }
+}
+
+pub fn running_names() -> Vec<String> {
+    let mut l = vec![];
+    walk_processes(&mut |p| l.push(narrow(&p.szExeFile)));
+    l
+}
+
 pub fn running_exes() -> Vec<String> {
+    running_paths().into_iter().map(|p| p.1).collect()
+}
+
+pub fn running_paths() -> Vec<(u32, String)> {
     let (mut l, session) = (vec![], session_of(std::process::id()));
     walk_processes(&mut |p| unsafe {
         if session_of(p.th32ProcessID) != session {
@@ -186,7 +226,7 @@ pub fn running_exes() -> Vec<String> {
         let Ok(h) = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, false, p.th32ProcessID) else { return };
         let (mut b, mut n) = ([0u16; 1024], 1024);
         if QueryFullProcessImageNameW(h, PROCESS_NAME_WIN32, PWSTR(b.as_mut_ptr()), &mut n).is_ok() {
-            l.push(String::from_utf16_lossy(&b[..n as usize]));
+            l.push((p.th32ProcessID, String::from_utf16_lossy(&b[..n as usize])));
         }
         let _ = CloseHandle(h);
     });

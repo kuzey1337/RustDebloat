@@ -1,8 +1,9 @@
+use crate::choices::is_card;
 use crate::common::*;
 use crate::frame::Scroll;
 use crate::profile::{self, Wanted};
 use crate::ui::*;
-use crate::{c, cf, installed, lang};
+use crate::{c, cf, installed, lang, prefs};
 
 pub struct Opening {
     pub wanted: Wanted,
@@ -23,7 +24,7 @@ pub struct Choice {
     pub left: usize,
 }
 
-const PAGE_ORDER: [&str; 6] = ["settings", "apps", "install", "features", "startup", "nvidia"];
+const PAGE_ORDER: [&str; 8] = ["settings", "apps", "install", "features", "startup", "nvidia", "amd", "intel"];
 
 impl Wanted {
     fn put(&mut self, id: &str, on: bool) {
@@ -36,7 +37,7 @@ impl Wanted {
         self.off.remove(id);
     }
     pub fn fits(&self, k: &Item) -> bool {
-        !matches!(k.kind, "cleanup" | "update")
+        !matches!(k.kind, "cleanup" | "update" | "portable")
             && if k.applied {
                 (k.turnable || k.kind == "feature" && k.selectable) && self.off.contains(&k.id)
             } else {
@@ -48,8 +49,8 @@ impl Wanted {
 impl Item {
     pub fn can_protect(&self) -> bool {
         match self.kind {
-            "app" | "program" | "startup" => true,
-            "setting" => self.page != "nvidia",
+            "app" | "program" | "portable" | "startup" => true,
+            "setting" => !is_card(&self.page),
             "feature" => !self.page.is_empty(),
             _ => false,
         }
@@ -91,6 +92,24 @@ impl Ui {
             self.prefs.protected.push((id, name));
         }
         self.protection_changed();
+    }
+
+    pub fn hold_update(&mut self, every: bool) {
+        let Some(k) = self.active.and_then(|y| self.item(y)) else { return };
+        let Some((app, to)) = k.store.as_ref().map(|a| (a.id.clone(), k.option.clone())) else { return };
+        let (id, wanted) = (k.id.clone(), if every { prefs::EVERY } else { &to });
+        let on = k.held != if every { 2 } else { 1 };
+        self.prefs.hold(&app, on.then_some(wanted));
+        self.rebuild();
+        self.show_item(&id);
+    }
+
+    pub fn show_item(&mut self, id: &str) {
+        let place = self.items.iter().position(|k| k.id == id).map(Spot::Original);
+        if let Some(y) = place.filter(|y| self.visible.contains(y)) {
+            self.active = Some(y);
+            self.build_details();
+        }
     }
 
     pub fn stop_protecting(&mut self, id: &str) {
@@ -167,7 +186,7 @@ impl Ui {
 
     pub fn preset_content(&self) -> Vec<(String, Vec<String>)> {
         let own = self.own_preset().is_some();
-        let page = |id: &str| if own { PAGE_ORDER.contains(&id) } else { matches!(id, "apps" | "nvidia") };
+        let page = |id: &str| if own { PAGE_ORDER.contains(&id) } else { id == "apps" || is_card(id) };
         let line = |k: &Item| match k.kind {
             "feature" | "startup" if k.applied == (k.kind == "startup") => format!("{}: {}", k.name, c!("On")),
             "feature" | "startup" => format!("{}: {}", k.name, c!("Off")),
@@ -215,14 +234,14 @@ impl Ui {
         self.preset = match place {
             Some(n) => PRESETS.len() + n,
             None if self.preset < PRESETS.len() => self.preset,
-            None => 1,
+            None => 0,
         };
         self.scroll_details = Scroll::default();
     }
 
     pub fn selection(&self) -> Wanted {
         let mut w = Wanted::default();
-        for k in self.items.iter().filter(|k| k.selected && !matches!(k.kind, "cleanup" | "update")) {
+        for k in self.items.iter().filter(|k| k.selected && !matches!(k.kind, "cleanup" | "update" | "portable")) {
             w.put(&k.id, !k.applied);
         }
         w
@@ -247,6 +266,10 @@ impl Ui {
     pub fn name_changed(&mut self, s: String) {
         if let Some(p) = self.dialog.as_mut().filter(|p| p.input.is_some()) {
             p.input = Some(s);
+            p.note.clear();
+            if let Some(t) = &mut p.tool {
+                t.note.clear();
+            }
         }
     }
 
@@ -291,7 +314,7 @@ impl Ui {
 }
 
 impl Ui {
-    fn whole_pc(&self) -> Wanted {
+    pub fn whole_pc(&self) -> Wanted {
         let mut w = self.selection();
         let Some(s) = &self.last else { return w };
         for k in s.journal.records.iter().filter(|k| k.sid == sid()) {

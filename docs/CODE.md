@@ -14,7 +14,18 @@ The results are `dist\RustDebloat.exe` and `dist\RustDebloat-Setup.exe`. They ar
 dist\RustDebloat.SelfTest.exe --selftest engine out
 ```
 
-Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspect`, `uninstall`, `scan`, `snapshots`, `pages`, `install`, `updates`, `setup`, `layout`, `own`. Results and screenshots are written to the folder given last. Test builds never ask for administrator rights and never install anything. `addresses` is the only one that goes online: it asks WinGet for the address of every app in the catalogue and checks that it answers.
+Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspect`, `uninstall`, `scan`, `snapshots`, `pages`, `install`, `updates`, `setup`, `layout`, `own`, `tools`, `kits`, `extras`, `iso`, `cli`. Results and screenshots are written to the folder given last. Test builds never ask for administrator rights and never install anything. `addresses` is the only one that goes online: it asks WinGet for the address of every app in the catalogue and checks that it answers.
+
+## Command line
+
+```powershell
+RustDebloat.exe --apply light --restore-point
+RustDebloat.exe --apply C:\setup.rustdebloat --quiet --log C:\log.txt
+```
+
+`--apply` takes a `.rustdebloat` file, the name of one of your own presets, or `suggested`, `light`, `balanced`, `gaming`, `strong`. `--list` prints every id a file can hold, `--export <file>` saves this PC, `--help` shows the rest. The exit code is 0 when all went well, 1 when something failed, 2 for a wrong command and 3 when permission wasn't given. A script has to wait for it with `Start-Process -Wait` or `start /wait`.
+
+Leftovers of removed programs are only searched in the window, where you see them before they go.
 
 ## Parts
 
@@ -29,6 +40,12 @@ Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspec
 - `run.ps1` is the PowerShell command. It downloads the exe to `%LOCALAPPDATA%\RustDebloat`, compares its checksum and opens it.
 - Preferences are in `HKCU\Software\RustDebloat`.
 - A `.rustdebloat` file is JSON with the ids of what to apply (`selection`) and what to turn off (`off`). Saving this PC writes the applied settings, changed Windows features, removed apps and the installed apps that are in the catalogue. Opening one only selects, nothing is applied before the review. Your own presets are the same files in `%LOCALAPPDATA%\RustDebloat\presets`.
+- Suggested for this PC is the balanced preset plus and minus what the PC says: a battery, the graphics card, installed games, Xbox games, a printer, WSL. The reasons are shown next to it.
+- Before and after compares RAM, processes, startup time and free disk space with the first measurement, which is taken before the first change.
+- AMD and Intel settings are read and written through the libraries that come with their drivers. A separate process does it, so a crash there doesn't take the window with it.
+- A game's own NVIDIA settings go into its driver profile. Pausing apps and the power plan only last while the game runs. What was paused is written down first, so the next start puts it back if something goes wrong. Launchers, drivers, anti-cheat and Windows itself are never paused.
+- The ISO tool reads your Windows ISO and writes a new one with an answer file, the app and your settings in it. The original isn't changed. At the first sign-in Windows runs the command line above and then locks `C:\RustDebloat` for everyone but administrators.
+- Portable programs are looked for in Desktop, Downloads, Documents and at the top of each drive. Removing one moves it to the Recycle Bin.
 - Apps can be removed for everyone or only for you. For everyone also takes them out of the image new accounts are made from.
 - Screen readers can't read the inside of the window.
 
@@ -50,7 +67,12 @@ Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspec
 |---|---|
 | `scan.rs` | Finds what is on the PC and which settings are applied |
 | `engine.rs`, `reg.rs` | Reads, writes and undoes catalogue operations |
-| `power.rs`, `nvidia.rs`, `dns.rs`, `features.rs` | Operations beyond the registry |
+| `power.rs`, `nvidia.rs`, `display.rs`, `dns.rs`, `net.rs`, `hosts.rs`, `features.rs` | Operations beyond the registry |
+| `insight.rs`, `measure.rs`, `gains.rs` | What fits this PC, before and after |
+| `games.rs`, `gaming.rs` | Finding and starting games, settings of one game |
+| `tools.rs`, `iso.rs`, `menu.rs`, `roster.rs` | The Tools page, install ISO, right-click menu, program list |
+| `portable.rs` | Programs that run without being installed |
+| `cli.rs` | The command line |
 | `repair.rs`, `firmware.rs`, `panels.rs` | Repairs, BIOS facts, classic Windows tools |
 | `journal.rs`, `executor.rs`, `admin.rs` | Journal and the part that runs as administrator |
 | `installed.rs`, `leftovers.rs`, `programs.rs` | Desktop programs, their leftovers, Edge and OneDrive |
@@ -89,6 +111,7 @@ Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspec
 | `power\|plan\|<guid>` | Selects a power plan |
 | `power\|value\|<group>/<setting>\|<n>` | Changes a value of the active plan |
 | `nvidia\|<id>\|<value>` | Changes a setting in the NVIDIA base profile, `-` is the driver default |
+| `display\|<amd or intel>\|<name>\|<value>` | Changes a setting of the AMD or Intel driver, `-` is the driver default |
 | `dns\|1.1.1.1,1.0.0.1` | Sets the DNS servers of connected adapters |
 | `feature\|<name>\|on` | Turns a Windows feature on or off |
 

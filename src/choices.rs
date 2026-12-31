@@ -9,13 +9,19 @@ pub const BANNER: f32 = 66.0;
 const BAR: f32 = 36.0;
 const LEAST: f32 = 288.0;
 
+pub const CARDS: [(&str, &str); 3] = [("nvidia", "NVIDIA"), ("amd", "AMD"), ("intel", "Intel")];
+
+pub fn is_card(page: &str) -> bool {
+    CARDS.iter().any(|c| c.0 == page)
+}
+
 pub const MODES: [(&str, &str); 3] = [("n", "Performance"), ("q", "Best picture"), ("", "Driver default")];
 
 pub fn mode_text(mode: Option<usize>) -> &'static str {
     match mode {
         Some(0) => c!("The driver is set up for speed."),
         Some(1) => c!("The driver is set up for the best picture."),
-        Some(_) => c!("The driver is as NVIDIA ships it."),
+        Some(_) => c!("The driver uses its own values."),
         None => c!("Pick one and it fills in the rows below."),
     }
 }
@@ -52,27 +58,35 @@ fn draw_parts(fr: &mut Frame, bar: Rect, parts: &[Part]) {
 }
 
 impl Ui {
-    fn mode_targets(&self, mode: usize) -> Vec<usize> {
+    pub fn card(&self) -> &str {
+        if is_card(&self.page) { &self.page } else { CARDS[0].0 }
+    }
+
+    fn mode_targets(&self, page: &str, mode: usize) -> Vec<usize> {
         let letter = MODES[mode].0;
         let fits = |k: &Item| if letter.is_empty() { k.is_default() } else { k.presets.contains(letter) };
         let l = self.items.iter().enumerate();
-        l.filter(|(_, k)| k.page == "nvidia" && k.kind == "setting" && fits(k)).map(|(i, _)| i).collect()
+        l.filter(|(_, k)| k.page == page && k.kind == "setting" && fits(k)).map(|(i, _)| i).collect()
     }
 
     pub fn mode(&self) -> Option<usize> {
+        self.mode_of(self.card())
+    }
+    pub fn mode_of(&self, page: &str) -> Option<usize> {
         let picked = |group: &str| self.items.iter().any(|k| k.selected && k.group == group);
         let stays = |k: &Item| k.selected || k.applied && !picked(&k.group);
         (0..MODES.len()).find(|m| {
-            let l = self.mode_targets(*m);
+            let l = self.mode_targets(page, *m);
             !l.is_empty() && l.iter().all(|i| stays(&self.items[*i]))
         })
     }
 
     pub fn set_mode(&mut self, mode: usize) {
-        for k in self.items.iter_mut().filter(|k| k.page == "nvidia") {
+        let page = self.card().to_string();
+        for k in self.items.iter_mut().filter(|k| k.page == page) {
             k.selected = false;
         }
-        for i in self.mode_targets(mode) {
+        for i in self.mode_targets(&page, mode) {
             self.select(i, true);
         }
         self.frame.start(Motion::Page, 0.6);
@@ -89,7 +103,7 @@ impl Ui {
 
     pub fn draw_banner(&mut self, k: Rect) {
         let mode = self.mode();
-        let waiting = self.items.iter().filter(|k| k.page == "nvidia" && k.selected).count();
+        let waiting = self.items.iter().filter(|k| k.page == self.page && k.selected).count();
         let fr = &mut self.frame;
         fr.c.filled(k, ROUND, SURFACE);
         fr.c.outline(k, ROUND, LINE, 1.0);

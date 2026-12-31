@@ -98,9 +98,19 @@ pub fn is_setup(exe: &Path) -> bool {
 }
 
 fn link(path: &Path, exe: &Path) -> Res<()> {
+    shortcut(path, exe, "", "")
+}
+
+pub fn shortcut(path: &Path, exe: &Path, argument: &str, icon: &str) -> Res<()> {
     let make = || unsafe {
         let k: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
         k.SetPath(&HSTRING::from(exe))?;
+        if !argument.is_empty() {
+            k.SetArguments(&HSTRING::from(argument))?;
+        }
+        if !icon.is_empty() {
+            k.SetIconLocation(&HSTRING::from(icon), 0)?;
+        }
         k.SetWorkingDirectory(&HSTRING::from(exe.parent().unwrap_or(exe)))?;
         k.cast::<IPersistFile>()?.Save(&HSTRING::from(path), true)
     };

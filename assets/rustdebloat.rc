@@ -3,8 +3,8 @@
 1 ICON "rustdebloat.ico"
 1 24 "app.manifest"
 1 VERSIONINFO
-FILEVERSION 0,8,0,0
-PRODUCTVERSION 0,8,0,0
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
 FILEOS VOS_NT_WINDOWS32
 FILETYPE VFT_APP
 BEGIN
@@ -15,8 +15,8 @@ BEGIN
       VALUE "FileDescription", "RustDebloat"
       VALUE "ProductName", "RustDebloat"
       VALUE "OriginalFilename", "RustDebloat.exe"
-      VALUE "FileVersion", "0.8.0"
-      VALUE "ProductVersion", "0.8.0"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductVersion", "1.0.0"
     END
   END
   BLOCK "VarFileInfo"

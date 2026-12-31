@@ -5,6 +5,7 @@ use crate::profile::{self, Wanted};
 use crate::render::{Painter, Rect, rect};
 use crate::scan::ScanResult;
 use crate::screens::{TOP, search_box};
+use crate::tools::FileKind;
 use crate::ui::*;
 use crate::{c, theme};
 use std::cell::RefCell;
@@ -20,7 +21,7 @@ use windows::Win32::System::Com::{
     CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree,
 };
 use windows::Win32::System::LibraryLoader::GetModuleHandleW;
-use windows::Win32::UI::Controls::{EM_LIMITTEXT, EM_SETSEL, MARGINS, WM_MOUSELEAVE};
+use windows::Win32::UI::Controls::{EM_LIMITTEXT, EM_SETCUEBANNER, EM_SETSEL, MARGINS, WM_MOUSELEAVE};
 use windows::Win32::UI::HiDpi::*;
 use windows::Win32::UI::Input::KeyboardAndMouse::*;
 use windows::Win32::UI::Shell::Common::COMDLG_FILTERSPEC;
@@ -34,6 +35,8 @@ use windows::core::{BOOL, HSTRING, PCWSTR, w};
 const MESSAGE: u32 = WM_APP + 1;
 const HINT_TIMER: usize = 1;
 const CLOCK_TIMER: usize = 2;
+const CLOSE_TIMER: usize = 3;
+const LONGEST_FIELD: usize = 250;
 
 struct Window {
     h: HWND,
@@ -97,6 +100,7 @@ pub fn run(presets: Option<ScanResult>, prefs: Prefs, file: Option<PathBuf>) -> 
     };
 
     std::thread::spawn(|| {
+        crate::games::recover();
         crate::update::tidy();
         crate::setup::refresh();
     });
@@ -198,7 +202,7 @@ fn build_window(
             )
         };
         let (edit, name) = (field()?, field()?);
-        SendMessageW(name, EM_LIMITTEXT, Some(WPARAM(profile::LONGEST)), None);
+
         let mut animation = BOOL(1);
         let _ = SystemParametersInfoW(
             SPI_GETCLIENTAREAANIMATION,
@@ -287,7 +291,12 @@ fn key_down(m: &MSG) -> bool {
         if searching {
             p.a.frame.focus = Some(Action::Search);
         } else if naming {
-            p.a.frame.focus = Some(if vk == 13 { Action::Accept } else { Action::Name });
+            let enters = p.a.dialog.as_ref().is_some_and(|d| d.enter.is_some());
+            p.a.frame.focus = Some(match vk {
+                13 if enters => Action::Enter,
+                13 => Action::Accept,
+                _ => Action::Name,
+            });
         }
         let r = p.a.key_down(vk, ctrl, held(VK_SHIFT));
 
@@ -339,8 +348,31 @@ fn handle(h: HWND) {
                         let _ = SetFocus(Some(name));
                     }
                 }
+                Request::FillName(text) => {
+                    let name = with_window(|p| p.name).unwrap_or_default();
+                    let _ = SetWindowTextW(name, &HSTRING::from(text));
+                }
+                Request::Pick(kind) => {
+                    if let Some(y) = ask_path(h, Ask::Open(kind)) {
+                        with_window(|p| p.a.picked(kind, &y));
+                    }
+                }
+                Request::SaveText(name, text, note) => {
+                    if let Some(y) = ask_path(h, Ask::Save(&name, FileKind::Data)) {
+                        let r = std::fs::write(y, text).map_err(io_error);
+                        with_window(|p| match r {
+                            Ok(()) => p.a.message(c!("Saved"), note),
+                            Err(e) => p.a.message(c!("Couldn't save"), &e),
+                        });
+                    }
+                }
+                Request::SaveIso(name) => {
+                    if let Some(y) = ask_path(h, Ask::Save(&name, FileKind::Iso)) {
+                        with_window(|p| p.a.build_iso(y.into()));
+                    }
+                }
                 Request::OpenFile => {
-                    if let Some(y) = ask_path(h, Ask::Open) {
+                    if let Some(y) = ask_path(h, Ask::Open(FileKind::Setup)) {
                         with_window(|p| p.a.open_setup(Wanted::read(y.as_ref())));
                     }
                 }
@@ -362,7 +394,7 @@ fn handle(h: HWND) {
                     let _ = InvalidateRect(Some(edit), None, true);
                 }
                 Request::SaveFile(name, wanted) => {
-                    if let Some(y) = ask_path(h, Ask::Save(&name)) {
+                    if let Some(y) = ask_path(h, Ask::Save(&name, FileKind::Setup)) {
                         let r = std::fs::write(y, wanted.text()).map_err(io_error);
                         with_window(|p| match r {
                             Ok(()) => p.a.saved(&wanted),
@@ -405,11 +437,15 @@ fn place_edit() {
 }
 
 fn place_name(h: HWND) {
-    let Some((name, wanted, placed, text)) = with_window(|p| {
+    let Some((name, wanted, placed, text, hint, most)) = with_window(|p| {
         let wanted = p.a.field.filter(|_| p.a.covered());
-        let text = p.a.dialog.as_ref().and_then(|d| d.input.clone()).unwrap_or_default();
+        let d = p.a.dialog.as_ref();
+        let text = d.and_then(|d| d.input.clone()).unwrap_or_default();
+        let hint = d.map(|d| d.hint).filter(|m| !m.is_empty()).unwrap_or(c!("Name"));
+        let most = if d.is_some_and(|d| d.tool.is_some()) { LONGEST_FIELD } else { profile::LONGEST };
         let ready = !p.is_scrolling || p.name_at.is_some();
-        (p.name, wanted.filter(|_| ready), std::mem::replace(&mut p.name_at, wanted.filter(|_| ready)), text)
+        let placed = std::mem::replace(&mut p.name_at, wanted.filter(|_| ready));
+        (p.name, wanted.filter(|_| ready), placed, text, hint, most)
     }) else {
         return;
     };
@@ -422,6 +458,9 @@ fn place_name(h: HWND) {
             if !shown {
                 with_window(|p| p.a.native_name = true);
                 unsafe {
+                    SendMessageW(name, EM_LIMITTEXT, Some(WPARAM(most)), None);
+                    let hint = HSTRING::from(hint);
+                    SendMessageW(name, EM_SETCUEBANNER, Some(WPARAM(1)), Some(LPARAM(hint.as_ptr() as isize)));
                     let _ = SetWindowTextW(name, &HSTRING::from(text));
                     let _ = ShowWindow(name, SW_SHOWNA);
                     let _ = SetFocus(Some(name));
@@ -474,27 +513,40 @@ fn put_edit(edit: HWND, k: Rect) {
 }
 
 enum Ask<'a> {
-    Open,
-    Save(&'a str),
+    Open(FileKind),
+    Save(&'a str, FileKind),
     Folder,
+}
+
+fn file_types(kind: FileKind, open: bool) -> (&'static str, String, &'static str) {
+    match kind {
+        FileKind::Setup => {
+            let own = format!("*.{}", profile::EXTENSION);
+            (c!("RustDebloat file"), if open { format!("{own};*.json") } else { own }, profile::EXTENSION)
+        }
+        FileKind::Data => (c!("RustDebloat file"), "*.json".into(), "json"),
+        FileKind::Program => (c!("Program"), "*.exe;*.bat;*.cmd".into(), "exe"),
+        FileKind::Iso => (c!("ISO file"), "*.iso".into(), "iso"),
+    }
 }
 
 fn ask_path(h: HWND, ask: Ask) -> Option<String> {
     let answer = || unsafe {
-        let kind = if matches!(ask, Ask::Save(_)) { &FileSaveDialog } else { &FileOpenDialog };
+        let kind = if matches!(ask, Ask::Save(..)) { &FileSaveDialog } else { &FileOpenDialog };
         let d: IFileDialog = CoCreateInstance(kind, None, CLSCTX_INPROC_SERVER)?;
         let options = d.GetOptions()? | FOS_FORCEFILESYSTEM | FOS_NOCHANGEDIR;
-        if matches!(ask, Ask::Folder) {
-            d.SetOptions(options | FOS_PICKFOLDERS)?;
-        } else {
-            let own = format!("*.{}", profile::EXTENSION);
-            let every = if matches!(ask, Ask::Open) { format!("{own};*.json") } else { own };
-            let (name, every) = (HSTRING::from(c!("RustDebloat file")), HSTRING::from(every));
-            d.SetOptions(options)?;
-            d.SetFileTypes(&[COMDLG_FILTERSPEC { pszName: PCWSTR(name.as_ptr()), pszSpec: PCWSTR(every.as_ptr()) }])?;
-            d.SetDefaultExtension(&HSTRING::from(profile::EXTENSION))?;
+        match ask {
+            Ask::Folder => d.SetOptions(options | FOS_PICKFOLDERS)?,
+            Ask::Open(kind) | Ask::Save(_, kind) => {
+                let (name, every, own) = file_types(kind, matches!(ask, Ask::Open(_)));
+                let (name, every) = (HSTRING::from(name), HSTRING::from(every));
+                let types = COMDLG_FILTERSPEC { pszName: PCWSTR(name.as_ptr()), pszSpec: PCWSTR(every.as_ptr()) };
+                d.SetOptions(options)?;
+                d.SetFileTypes(&[types])?;
+                d.SetDefaultExtension(&HSTRING::from(own))?;
+            }
         }
-        if let Ask::Save(name) = ask {
+        if let Ask::Save(name, _) = ask {
             d.SetFileName(&HSTRING::from(name))?;
         }
         d.Show(Some(h))?;
@@ -803,6 +855,13 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
             renew(h);
             LRESULT(0)
         }
+        WM_TIMER if w.0 == CLOSE_TIMER => {
+            unsafe {
+                let _ = KillTimer(Some(h), CLOSE_TIMER);
+                let _ = PostMessageW(Some(h), WM_CLOSE, WPARAM(0), LPARAM(0));
+            }
+            LRESULT(0)
+        }
         WM_TIMER if w.0 == HINT_TIMER => {
             with_window(|p| {
                 unsafe {
@@ -855,7 +914,10 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
             }))
         },
         WM_CLOSE => {
-            let leave = with_window(|p| p.a.leave()).unwrap_or(Leave::Stay);
+            let Some(leave) = with_window(|p| p.a.leave()) else {
+                unsafe { SetTimer(Some(h), CLOSE_TIMER, 100, None) };
+                return LRESULT(0);
+            };
             if leave == Leave::Stay {
                 renew(h);
                 return LRESULT(0);

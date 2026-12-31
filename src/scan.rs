@@ -1,12 +1,13 @@
 use crate::common::*;
 use crate::engine::{AppInfo, Catalog, Engine, Op, OpState, info, text_of};
 use crate::impact::{self, Cost};
+use crate::insight::Facts;
 use crate::install::{self, Shelf};
 use crate::journal::{Journal, Record};
 use crate::leftovers::Trace;
 use crate::programs::{self, Env, Program};
 use crate::reg::{BINARY, Key, RegValue, SZ};
-use crate::{executor, icon, installed, nvidia, task};
+use crate::{display, executor, icon, installed, nvidia, task};
 use serde_json::{Value, json};
 use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
@@ -266,6 +267,10 @@ fn command_path(command: &str) -> String {
 }
 
 fn company(path: &str) -> Option<String> {
+    file_text(path, "CompanyName")
+}
+
+pub fn file_text(path: &str, field: &str) -> Option<String> {
     let y = HSTRING::from(path);
     unsafe {
         let n = GetFileVersionInfoSizeW(&y, None);
@@ -285,7 +290,7 @@ fn company(path: &str) -> Option<String> {
             langs.insert(0, format!("{:02X}{:02X}{:02X}{:02X}", d[1], d[0], d[3], d[2]));
         }
         langs.iter().find_map(|d| {
-            let (p, u) = read(&format!("\\StringFileInfo\\{d}\\CompanyName"))?;
+            let (p, u) = read(&format!("\\StringFileInfo\\{d}\\{field}"))?;
             Some(narrow(std::slice::from_raw_parts(p as *const u16, u as usize)).trim().to_string())
         })
     }
@@ -303,6 +308,7 @@ pub struct ScanResult {
     pub journal_error: Option<String>,
     pub reverted: Vec<Record>,
     pub watch_on: bool,
+    pub facts: Facts,
 }
 
 #[cfg(not(feature = "selftest"))]
@@ -320,7 +326,9 @@ pub const SOURCES: [&str; 5] =
 
 impl ScanResult {
     pub fn run_scan() -> Res<ScanResult> {
-        let catalog = Catalog::load()?;
+        let mut catalog = Catalog::load()?;
+        let facts = Facts::read();
+        facts.advise(&mut catalog);
         let apps = apps(&catalog);
         let mut startup_programs = startup_programs(&apps);
         let (impact_time, costs) = impact::stored(&sid());
@@ -358,6 +366,7 @@ impl ScanResult {
         }
 
         nvidia::refresh();
+        display::refresh();
         let m = Engine::new(None);
         let mut states = HashMap::new();
         let mut present: HashMap<&str, bool> = HashMap::new();
@@ -383,7 +392,7 @@ impl ScanResult {
         let reverted = journal.records.iter().filter(|k| k.sid == sid()).filter(|k| match k.kind.as_str() {
             "program" => installed::parse(&k.id).is_none() && installed.iter().any(|p| p.id == k.id),
             "app" => !ignored.contains(&k.id) && apps.iter().any(|u| u.package == k.id),
-            "feature" | "back" => false,
+            "feature" | "back" | "tool" | "game" => false,
             _ => {
                 let ops: Vec<Op> = k.previous.iter().filter_map(|o| Op::parse(&o.raw).ok()).collect();
                 matches!(m.status(&ops), OpState::On | OpState::Partial)
@@ -403,6 +412,7 @@ impl ScanResult {
             journal_error,
             reverted,
             watch_on,
+            facts,
         })
     }
 

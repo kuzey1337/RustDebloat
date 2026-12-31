@@ -4,17 +4,33 @@ use crate::{c, command};
 use std::net::IpAddr;
 use windows::Win32::NetworkManagement::IpHelper::*;
 use windows::Win32::NetworkManagement::Ndis::IfOperStatusUp;
-use windows::Win32::Networking::WinSock::AF_UNSPEC;
+use windows::Win32::Networking::WinSock::*;
 
 const ETHERNET: u32 = 6;
 const WIRELESS: u32 = 71;
 
-struct Adapter {
-    id: String,
-    index: u32,
+pub struct Adapter {
+    pub id: String,
+    pub index: u32,
+    pub name: String,
+    pub dns: Vec<IpAddr>,
+    pub gateways: Vec<IpAddr>,
 }
 
-fn adapters() -> Vec<Adapter> {
+unsafe fn address(a: &SOCKET_ADDRESS) -> Option<IpAddr> {
+    unsafe {
+        match a.lpSockaddr.as_ref()?.sa_family {
+            AF_INET => {
+                let v = (*(a.lpSockaddr as *const SOCKADDR_IN)).sin_addr.S_un.S_addr;
+                Some(IpAddr::V4(u32::from_be(v).into()))
+            }
+            AF_INET6 => Some(IpAddr::V6((*(a.lpSockaddr as *const SOCKADDR_IN6)).sin6_addr.u.Byte.into())),
+            _ => None,
+        }
+    }
+}
+
+pub fn adapters() -> Vec<Adapter> {
     let mut buffer = vec![0u64; 4096];
     let flags = GAA_FLAG_INCLUDE_GATEWAYS | GAA_FLAG_SKIP_ANYCAST | GAA_FLAG_SKIP_MULTICAST;
     for _ in 0..3 {
@@ -32,8 +48,25 @@ fn adapters() -> Vec<Adapter> {
         while let Some(a) = unsafe { p.as_ref() } {
             let connected = a.OperStatus == IfOperStatusUp && !a.FirstGatewayAddress.is_null();
             if connected && [ETHERNET, WIRELESS].contains(&a.IfType) {
-                let id = unsafe { a.AdapterName.to_string() }.unwrap_or_default();
-                l.push(Adapter { id, index: unsafe { a.Anonymous1.Anonymous.IfIndex } });
+                let (mut dns, mut gateways) = (vec![], vec![]);
+                let (mut d, mut g) = (a.FirstDnsServerAddress, a.FirstGatewayAddress);
+                unsafe {
+                    while let Some(x) = d.as_ref() {
+                        dns.extend(address(&x.Address));
+                        d = x.Next;
+                    }
+                    while let Some(x) = g.as_ref() {
+                        gateways.extend(address(&x.Address));
+                        g = x.Next;
+                    }
+                }
+                l.push(Adapter {
+                    id: unsafe { a.AdapterName.to_string() }.unwrap_or_default(),
+                    index: unsafe { a.Anonymous1.Anonymous.IfIndex },
+                    name: unsafe { a.FriendlyName.to_string() }.unwrap_or_default(),
+                    dns,
+                    gateways,
+                });
             }
             p = a.Next;
         }
@@ -42,7 +75,7 @@ fn adapters() -> Vec<Adapter> {
     vec![]
 }
 
-fn addresses(s: &str) -> Vec<IpAddr> {
+pub fn addresses(s: &str) -> Vec<IpAddr> {
     s.split([',', ' ']).filter_map(|x| x.trim().parse().ok()).collect()
 }
 
@@ -58,6 +91,10 @@ fn configured(id: &str) -> Vec<IpAddr> {
         .collect()
 }
 
+pub fn configured_text(id: &str) -> String {
+    joined(&configured(id))
+}
+
 fn v4(l: &[IpAddr]) -> Vec<IpAddr> {
     l.iter().copied().filter(IpAddr::is_ipv4).collect()
 }
@@ -70,7 +107,7 @@ pub fn is_set(wanted: &str) -> Option<bool> {
 pub fn save() -> String {
     adapters().iter().map(|a| format!("{}={}", a.id, joined(&configured(&a.id)))).collect::<Vec<_>>().join(";")
 }
-fn joined(l: &[IpAddr]) -> String {
+pub fn joined(l: &[IpAddr]) -> String {
     l.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(",")
 }
 
@@ -115,6 +152,10 @@ fn change(body: &str) -> Res<()> {
 pub fn set(wanted: &str) -> Res<()> {
     let servers = addresses(wanted);
     change(&adapters().iter().map(|a| script(a.index, &servers)).collect::<String>())
+}
+
+pub fn set_one(index: u32, servers: &str) -> Res<()> {
+    change(&script(index, &addresses(servers)))
 }
 
 pub fn restore(saved: &str) -> Res<()> {

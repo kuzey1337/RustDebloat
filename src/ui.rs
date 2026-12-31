@@ -1,4 +1,4 @@
-use crate::choices::CHOICE;
+use crate::choices::{CARDS, CHOICE, is_card};
 use crate::cleanup::{Bucket, BucketKind, Part};
 use crate::common::*;
 use crate::deed::Deed;
@@ -6,20 +6,24 @@ use crate::download::Flow;
 use crate::engine::{Catalog, Category, Engine, Feature, Kind, Op, OpState, Previous, Step, turned_on};
 use crate::firmware::{self, Fact, Verdict};
 use crate::frame::*;
+use crate::games::{self, Game};
 use crate::icon::{self, Image};
 use crate::impact::Level;
 use crate::install::{self, Found, Newer, StoreApp};
 use crate::journal::{BACK, Record};
 use crate::leftovers::{self, Leftover, Trace};
+use crate::measure::Snapshot;
 use crate::own::{Kept, Opening};
+use crate::portable::{self, Portable};
 use crate::prefs::{self, Prefs, RESTORE_MODES, RestoreMode};
 use crate::profile::{self, Own, Wanted};
 use crate::programs::{self, Env, Program};
 use crate::render::{Rect, Style};
 use crate::scan::{self, App, ScanResult, StartupItem};
 use crate::screens::{CATEGORY, GROUP, MEDIUM, ROW, SECTION, row_height};
+use crate::tools::{self, FileKind, News, Tool};
 use crate::update::{self, Release};
-use crate::{admin, c, cf, cleanup, features, installed, lang, panels, repair, theme};
+use crate::{admin, c, cf, cleanup, features, gaming, installed, lang, panels, repair, theme};
 use serde_json::{Value, json};
 use std::cell::{Cell, RefCell};
 use std::cmp::Ordering as CmpOrdering;
@@ -59,9 +63,14 @@ pub enum Action {
     DeletePreset,
     Name,
     Protect,
+    SkipVersion,
+    NeverUpdate,
+    Play,
     Unprotect(usize),
     ProtectFolder,
     Watch,
+    MeasureAgain,
+    StartOver,
     ReapplyReverted,
     Filter(usize),
     Column(usize),
@@ -79,6 +88,9 @@ pub enum Action {
     Review,
     Accept,
     Cancel,
+    Enter,
+    Extra,
+    RowButton(usize),
     SelectDialogRow(usize),
     SkipWait,
     StopInstall,
@@ -116,6 +128,10 @@ pub enum Request {
     OpenFile,
     SaveFile(String, Wanted),
     PickFolder,
+    Pick(FileKind),
+    SaveText(String, String, &'static str),
+    SaveIso(String),
+    FillName(String),
     Appearance,
     Restart,
 }
@@ -133,6 +149,9 @@ pub enum Message {
     Replaced,
     Leftover(Vec<(Trace, Vec<Leftover>)>),
     Cancelled,
+    News(u32, News),
+    Games(Vec<Game>),
+    Portable(Vec<Portable>),
     Done(Res<ScanResult>),
 }
 
@@ -184,7 +203,8 @@ pub struct PageCounts {
     pub selected: usize,
 }
 
-pub const PRESETS: [(&str, &str, &str); 4] = [
+pub const PRESETS: [(&str, &str, &str); 5] = [
+    ("s", "Suggested for this PC", "Balanced, adjusted to this PC and to what you use on it."),
     ("l", "Light", "Turns off ads and telemetry, nothing you use daily goes missing."),
     ("b", "Balanced", "Everything in Light, plus Copilot, widgets and preinstalled apps go."),
     ("g", "Gaming", "Turns off interruptions, recording and background work during games."),
@@ -224,7 +244,7 @@ impl Column {
 
 pub const HISTORY_BUTTONS: [&str; 4] = ["Undo", "Reinstall", "Open in Store", "Find leftovers"];
 #[cfg(feature = "selftest")]
-const CONTROL_BUTTONS: [&str; 3] = ["Start", "Open", "Restart"];
+const CONTROL_BUTTONS: [&str; 2] = ["Start", "Restart"];
 const RESTARTS: [(&str, &str, &str); 2] = [
     ("restart:bios", "BIOS", "What this PC's BIOS is set to, and a restart straight into it"),
     ("restart:advanced", "Advanced startup", "Restarts into the blue menu with safe mode, startup repair and USB boot"),
@@ -236,8 +256,14 @@ const RECOMMENDED: Filter = ("Recommended", |k| k.recommended());
 pub const SELECTED: Filter = ("Selected", |k| k.selected);
 const SETTING_FILTERS: [Filter; 5] =
     [ALL, RECOMMENDED, ("Speeds up", |k| !k.gain.is_empty()), ("Applied", |k| k.applied), SELECTED];
-const APP_FILTERS: [Filter; 5] =
-    [ALL, RECOMMENDED, ("Programs", |k| k.kind == "program"), ("Store", |k| k.kind == "app"), SELECTED];
+const APP_FILTERS: [Filter; 6] = [
+    ALL,
+    RECOMMENDED,
+    ("Programs", |k| k.kind == "program"),
+    ("Store", |k| k.kind == "app"),
+    ("Portable", |k| k.kind == "portable"),
+    SELECTED,
+];
 const STARTUP_FILTERS: [Filter; 5] = [
     ALL,
     ("On", |k| !k.applied),
@@ -248,8 +274,8 @@ const STARTUP_FILTERS: [Filter; 5] = [
 
 pub const UPDATES: usize = 1;
 const STORE_FILTERS: [Filter; 13] = [
-    ("All", |k| k.kind != "update"),
-    ("Updates", |k| k.kind == "update"),
+    ("All", |k| !matches!(k.kind, "update" | "held")),
+    ("Updates", |k| matches!(k.kind, "update" | "held")),
     ("Browsers", |k| k.tag == "web"),
     ("Chat", |k| k.tag == "chat"),
     ("Media", |k| k.tag == "media"),
@@ -306,14 +332,18 @@ pub struct Item {
     pub turnable: bool,
     pub waiting: bool,
     pub kept: Option<Kept>,
+    pub held: u8,
+    pub game: Option<Arc<Game>>,
+    pub portable: Option<Arc<Portable>>,
 }
 impl Item {
     pub fn is_control(&self) -> bool {
-        matches!(self.kind, "feature" | "repair" | "panel" | "restart")
+        matches!(self.kind, "feature" | "repair" | "panel" | "restart" | "tool" | "game")
     }
     fn home(&self) -> &'static str {
         match self.kind {
-            "setting" if self.page != "nvidia" => "settings",
+            "setting" if !is_card(&self.page) => "settings",
+            "tool" | "game" => "",
             _ if self.is_control() && !self.page.is_empty() => "features",
             _ => "",
         }
@@ -331,7 +361,8 @@ impl Item {
         self.selectable && self.presets.contains('b')
     }
     pub fn is_default(&self) -> bool {
-        !self.raws.is_empty() && self.raws.iter().all(|r| r.starts_with("nvidia|") && r.ends_with("|-"))
+        let of_driver = |r: &str| r.starts_with("nvidia|") || r.starts_with("display|");
+        !self.raws.is_empty() && self.raws.iter().all(|r| of_driver(r) && r.ends_with("|-"))
     }
 
     pub fn goes_back(&self) -> bool {
@@ -386,13 +417,16 @@ impl Item {
             ("install", ..) => (c!("Not installed"), MUTED),
             ("update", true, _) => (c!("Will be updated"), ACCENT),
             ("update", ..) => (c!("Update available"), ACCENT),
+            ("held", ..) if self.held > 1 => (c!("Never updated from here"), MUTED),
+            ("held", ..) => (c!("Skipped"), MUTED),
             ("feature", ..) if self.waiting => (c!("After a restart"), YELLOW),
             ("feature", ..) if self.measuring => (c!("checking"), MUTED),
             ("feature", true, true) => (c!("Will be turned off"), ACCENT),
             ("feature", true, _) => (c!("Will be turned on"), ACCENT),
             ("feature", _, true) => (c!("On"), GREEN),
             ("feature", ..) => (c!("Off"), MUTED),
-            ("app" | "program", true, _) => (c!("Will be removed"), ACCENT),
+            ("app" | "program" | "portable", true, _) => (c!("Will be removed"), ACCENT),
+            ("portable", ..) => (c!("Runs without being installed"), MUTED),
             ("app" | "program", ..) if self.blocker().is_some() => (c!("Can't be removed"), YELLOW),
             ("app" | "program", ..) => (c!("Installed"), MUTED),
             ("startup", true, true) => (c!("Will be turned on"), ACCENT),
@@ -419,7 +453,8 @@ impl Item {
     pub fn kind_name(&self) -> &'static str {
         match self.record.as_ref().map(|k| k.kind.as_str()).unwrap_or(self.kind) {
             "app" => c!("App"),
-            "program" => c!("Program"),
+            "program" | "portable" => c!("Program"),
+            "game" => c!("Game"),
             "startup" => c!("Startup"),
             "cleanup" => c!("Disk"),
             "install" | "update" => c!("App"),
@@ -431,6 +466,10 @@ impl Item {
     pub fn reveal_path(&self) -> Option<PathBuf> {
         if let Some(p) = self.desktop() {
             return Some(p.place.clone()).filter(|y| y.is_dir());
+        }
+        let found = self.game.as_ref().map(|g| g.exe.clone().into());
+        if let Some(y) = found.or(self.portable.as_ref().map(|p| p.exe.clone())) {
+            return Some(y);
         }
         let y = self
             .part
@@ -483,16 +522,20 @@ pub struct Row {
     pub mark: Option<bool>,
     pub waiting: bool,
     pub checked: Option<bool>,
+    pub radio: bool,
+    pub button: Option<&'static str>,
+    pub tone: Option<u32>,
     pub who: (usize, usize),
 }
 
-enum OwnJob {
+pub enum OwnJob {
     Program(String),
     Single(&'static str),
     Parts(&'static str, Vec<Part>),
     Leftover(Trace, Vec<Leftover>),
     Search(Vec<Trace>, bool),
     Install(Arc<StoreApp>),
+    Discard(Arc<Portable>),
     Update(Release),
     Repair(String),
 }
@@ -515,6 +558,8 @@ pub enum Later {
     DeletePreset(String),
     Unprotect(String),
     StopOpening,
+    StartOver,
+    Show(PathBuf),
 }
 
 #[derive(Clone, Copy, PartialEq, Debug)]
@@ -591,6 +636,12 @@ pub struct Dialog {
     pub stop: Option<bool>,
     pub progress: Option<Progress>,
     pub hideable: bool,
+    pub tool: Option<Tool>,
+    pub hint: &'static str,
+    pub enter: Option<&'static str>,
+    pub extra: Option<&'static str>,
+    pub note: String,
+    pub blocked: bool,
 }
 impl Dialog {
     pub fn detailed(&self) -> Option<Progress> {
@@ -618,6 +669,7 @@ struct Job {
     retry: Vec<String>,
     restarting: bool,
     installs: bool,
+    silent: bool,
     cancelled: bool,
     fatal: Option<String>,
     done: Box<dyn Fn(usize) -> String>,
@@ -631,6 +683,7 @@ pub enum Batch {
     Updates,
     Undo(usize),
     Features,
+    AddGame,
 }
 
 #[derive(Default)]
@@ -688,6 +741,7 @@ pub struct Ui {
     pub prefs: Prefs,
     pub contents: Vec<(&'static str, Vec<Part>)>,
     pub disk: Option<(u64, u64)>,
+    pub now: Option<Snapshot>,
     pub bios: Option<Bios>,
     pub newer: Vec<Newer>,
     pub release: Option<Release>,
@@ -700,7 +754,13 @@ pub struct Ui {
     pub leftover_list: Vec<(Trace, Vec<Leftover>)>,
     pending: Option<Job>,
     chosen_leftovers: Vec<(usize, usize)>,
-    messenger: Messenger,
+    pub unseen: bool,
+    pub games: Option<Vec<Arc<Game>>>,
+    portables: Option<Vec<Arc<Portable>>>,
+    sought: [bool; 2],
+    pub lent: Vec<Arc<StoreApp>>,
+    pub named: HashMap<String, String>,
+    pub messenger: Messenger,
     generation: Arc<AtomicU32>,
     held: Option<Action>,
     drag: Option<(Area, f32)>,
@@ -739,7 +799,7 @@ impl Ui {
             native_search: false,
             native_name: false,
             field: None,
-            preset: 1,
+            preset: 0,
             own: vec![],
             opening: None,
             filter_no: 0,
@@ -762,6 +822,7 @@ impl Ui {
             prefs,
             contents: vec![],
             disk: None,
+            now: None,
             bios: None,
             newer: vec![],
             release: None,
@@ -774,6 +835,12 @@ impl Ui {
             leftover_list: vec![],
             pending: None,
             chosen_leftovers: vec![],
+            unseen: false,
+            games: None,
+            portables: None,
+            sought: [false; 2],
+            lent: vec![],
+            named: HashMap::new(),
             messenger,
             generation: Arc::new(AtomicU32::new(0)),
             held: None,
@@ -793,13 +860,14 @@ impl Ui {
     }
 
     pub fn clock(&self) -> Option<u32> {
-        let p = self.dialog.as_ref().filter(|_| self.busy())?;
+        let p = self.dialog.as_ref().filter(|p| self.busy() || p.tool.is_some())?;
         let waiting = p.detailed()?.ratio().is_none();
         waiting.then_some(if self.smooth { 33 } else { 1000 })
     }
 
     pub fn leave(&mut self) -> Leave {
         match &self.job {
+            None if self.dialog.as_ref().and_then(|p| p.tool.as_ref()).is_some_and(Tool::is_building) => Leave::Stay,
             None => Leave::Now,
             Some(job) if job.installs => {
                 install::stop(true);
@@ -812,14 +880,14 @@ impl Ui {
         }
     }
 
-    pub fn boost(&self) -> Option<Vec<usize>> {
-        let of_nvidia = |k: &&Item| k.page == "nvidia" && k.kind == "setting";
-        if !self.items.iter().any(|k| of_nvidia(&k)) {
+    pub fn boost(&self, page: &str) -> Option<Vec<usize>> {
+        let of_card = |k: &&Item| k.page == page && k.kind == "setting";
+        if !self.items.iter().any(|k| of_card(&k)) {
             return None;
         }
         let taken = |group: &str| self.items.iter().any(|k| k.group == group && k.applied && !k.is_default());
         let waiting = |k: &Item| {
-            of_nvidia(&k)
+            of_card(&k)
                 && k.presets.contains('n')
                 && k.selectable
                 && !k.applied
@@ -848,7 +916,7 @@ impl Ui {
 
     pub fn direct(&self, y: Spot) -> Option<(Deed, usize)> {
         let k = self.item(y)?;
-        if k.button.is_some() || self.chosen().next().is_some() {
+        if k.button.is_some() || k.kind == "held" || self.chosen().next().is_some() {
             return None;
         }
         let i = match y {
@@ -870,7 +938,7 @@ impl Ui {
     }
 
     pub fn in_choices(&self) -> bool {
-        self.page == "nvidia" && self.search.trim().is_empty() && self.last.is_some()
+        is_card(&self.page) && self.search.trim().is_empty() && self.last.is_some()
     }
     fn choose(&mut self, i: usize) {
         if let Some(n) = self.sections.iter().position(|b| b.l.contains(&i)) {
@@ -1004,6 +1072,15 @@ impl Ui {
                 self.job = None;
                 self.close_dialog();
             }
+            Message::News(no, n) => self.news(no, n),
+            Message::Games(l) => {
+                self.games = Some(l.into_iter().map(Arc::new).collect());
+                self.add_found("game");
+            }
+            Message::Portable(l) => {
+                self.portables = Some(l.into_iter().map(Arc::new).collect());
+                self.add_found("portable");
+            }
             Message::Done(s) => self.done(s),
             _ => {}
         }
@@ -1020,7 +1097,7 @@ impl Ui {
         let mut images: HashMap<String, Image> =
             old.into_iter().filter_map(|k| k.image.map(|image| (k.id, image))).collect();
         self.items = build_items(&s, &self.awaiting);
-        self.items.extend(self.newer.iter().map(|x| update_item(&s, x)));
+        self.items.extend(self.found_items(&s));
         for k in &mut self.items {
             k.image = images.remove(&k.id);
         }
@@ -1038,6 +1115,7 @@ impl Ui {
         self.load_own();
         self.contents.clear();
         self.disk = disk_space();
+        self.measure_now();
         if !features::ready() && self.features != Reading::Busy {
             self.features = Reading::Idle;
         }
@@ -1049,7 +1127,7 @@ impl Ui {
 
     fn read_updates(&mut self) {
         let wanted = self.prefs.updates || self.page == "install";
-        if !wanted || self.looked != Reading::Idle || self.last.is_none() || self.busy() {
+        if !wanted || self.unseen || self.looked != Reading::Idle || self.last.is_none() || self.busy() {
             return;
         }
         self.looked = Reading::Busy;
@@ -1059,19 +1137,53 @@ impl Ui {
 
     fn place_updates(&mut self, r: Res<Vec<Newer>>) {
         self.looked = Reading::Ready;
-        let (Ok(l), Some(s)) = (r, &self.last) else { return };
+        let (Ok(l), true) = (r, self.last.is_some()) else { return };
         if l == self.newer {
             return;
         }
         let had = !self.newer.is_empty();
-        let first = self.items.len();
         self.newer = l;
-        if had {
-            return self.rebuild();
-        }
-        self.items.extend(self.newer.iter().map(|x| update_item(s, x)));
+        if had { self.rebuild() } else { self.add_found("update") }
+    }
+
+    fn found_items(&self, s: &ScanResult) -> Vec<Item> {
+        let updates = self.newer.iter().map(|x| update_item(s, x, self.prefs.holds(&x.id, &x.to)));
+        let games = self.games.iter().flatten().map(|g| gaming::item(s, g));
+        let portable = self.portables.iter().flatten().filter(|p| p.target.exists()).map(portable::item);
+        updates.chain(games).chain(portable).collect()
+    }
+
+    fn add_found(&mut self, kind: &str) {
+        let Some(s) = &self.last else { return };
+        let fresh: Vec<Item> = self
+            .found_items(s)
+            .into_iter()
+            .filter(|k| k.kind == kind || kind == "update" && k.kind == "held")
+            .collect();
+        let first = self.items.len();
+        self.items.extend(fresh);
+        self.keep_items();
         self.read_icons(self.generation.load(Ordering::Relaxed), first);
         self.refresh();
+    }
+
+    fn look_around(&mut self) {
+        let Some(s) = self.last.as_ref().filter(|_| !self.unseen) else { return };
+        if (self.page == "games" || !self.search.trim().is_empty()) && !self.sought[0] {
+            self.sought[0] = true;
+            let (h, own) = (self.messenger.clone(), self.prefs.games.clone());
+            std::thread::spawn(move || h.send(Message::Games(games::seek(&own))));
+        }
+        if self.page == "apps" && !self.sought[1] {
+            self.sought[1] = true;
+            let places = s.installed.iter().filter_map(|p| Some(p.desktop.as_ref()?.place.clone()));
+            let mut inside: Vec<PathBuf> = places.filter(|y| !y.as_os_str().is_empty()).collect();
+            let h = self.messenger.clone();
+            std::thread::spawn(move || {
+                inside.extend(games::seek(&[]).into_iter().map(|g| g.folder));
+                h.send(Message::Portable(portable::find(&inside)));
+            });
+        }
     }
 
     pub fn rebuild(&mut self) {
@@ -1109,6 +1221,7 @@ impl Ui {
     }
 
     pub fn read_features(&mut self) {
+        self.look_around();
         let wanted = self.page == "features" || !self.search.trim().is_empty() || self.names_features();
         if !wanted || self.features != Reading::Idle || self.last.is_none() {
             return;
@@ -1125,9 +1238,11 @@ impl Ui {
 
     fn place_features(&mut self) {
         let Some(s) = &self.last else { return };
+        let used = s.facts.in_use();
         for f in &s.catalog.features {
             if let Some(k) = self.items.iter_mut().find(|k| k.kind == "feature" && k.id == f.id) {
-                let fresh = feature_item(s, f, &self.awaiting);
+                let mut fresh = feature_item(s, f, &self.awaiting);
+                warn_of_use(&mut fresh, &used);
                 *k = Item { selected: k.selected && fresh.selectable && k.applied == fresh.applied, ..fresh };
             }
         }
@@ -1153,8 +1268,10 @@ impl Ui {
         for (id, p) in &self.contents {
             l.extend(p.iter().map(|p| part_item(id, p)));
         }
-        for (n, k) in old_ones.iter().enumerate().filter(|x| x.1.kind == "update") {
-            l.insert(n.min(l.len()), k.clone());
+        let found = |k: &Item| matches!(k.kind, "update" | "held" | "game" | "portable");
+        for (n, k) in old_ones.iter().enumerate().filter(|x| found(x.1)) {
+            let fresh = k.game.as_ref().map(|g| gaming::item(&s, g));
+            l.insert(n.min(l.len()), fresh.unwrap_or_else(|| k.clone()));
         }
         for (y, e) in l.iter_mut().zip(&mut old_ones) {
             let selectable = e.kept.map_or(e.selectable, |k| k.selectable);
@@ -1176,7 +1293,9 @@ impl Ui {
 
     fn load_details(&self) {
         let n = self.generation.fetch_add(1, Ordering::Relaxed) + 1;
-        self.read_icons(n, 0);
+        if !self.unseen {
+            self.read_icons(n, 0);
+        }
         let (mut measures, mut last) = (vec![], vec![]);
         for (i, k) in self.items.iter().enumerate() {
             match (k.kind, &k.app, &k.program) {
@@ -1224,6 +1343,8 @@ impl Ui {
                 icons.push((i, IconJob::Package(a.folder.clone()), None));
             } else if let Some(y) = k.program.as_ref().map(|p| &p.icon).or(k.startup.as_ref().map(|a| &a.exe)) {
                 icons.push((i, IconJob::FromFile(y.clone()), None));
+            } else if let Some(y) = k.reveal_path().filter(|_| k.game.is_some() || k.portable.is_some()) {
+                icons.push((i, IconJob::FromFile(y.to_string_lossy().into_owned()), None));
             } else if k.wait_images {
                 let own = k.store.as_ref().and_then(|a| icon::bundled(&a.id));
                 let job = match &k.found {
@@ -1339,7 +1460,9 @@ impl Ui {
             })
             .collect();
         let arrangement: (&'static [Column], &'static [Filter]) = match id {
-            "overview" | "options" | "nvidia" => (&[], &[]),
+            "overview" | "options" => (&[], &[]),
+            card if is_card(card) => (&[], &[]),
+            "tools" | "games" => (&[], &[]),
             "apps" => (&[Column::Label, Column::Size], &APP_FILTERS),
             "startup" => (&[Column::Impact, Column::Status], &STARTUP_FILTERS),
             "cleanup" => (&[Column::Size], &[]),
@@ -1353,7 +1476,7 @@ impl Ui {
         let page = self.pages.iter().find(|s| s.id == id);
         let mut b = Title {
             name: page.map(|s| s.name.clone()).unwrap_or_default(),
-            with_icon: matches!(id, "apps" | "startup"),
+            with_icon: matches!(id, "apps" | "startup" | "games"),
             foldable: matches!(id, "settings" | "cleanup" | "features"),
             settings: matches!(id, "settings" | "features"),
             sorted: matches!(id, "apps" | "startup"),
@@ -1363,17 +1486,20 @@ impl Ui {
         b.sub = match id {
             "overview" | "options" => String::new(),
             "search" => cf!("{0} result|{0} results", l.len()),
-            "apps" => cf!("{0} installed", l.len()),
+            "apps" => cf!("{0} installed", l.iter().filter(|i| self.items[**i].kind != "portable").count()),
+            "games" if self.games.is_some() => cf!("{0} game|{0} games", l.len()),
+            "games" => String::new(),
             "startup" => cf!("{0} on, {1} off", l.len() - applied_count, applied_count),
             "cleanup" => self
                 .disk
                 .map(|d| cf!("{0} free of {1}", cleanup::format_size(d.0), cleanup::format_size(d.1)))
                 .unwrap_or_default(),
-            "history" => String::new(),
+            "history" | "tools" => String::new(),
             "install" => cf!("{0} apps, {1} on this PC", l.len() - self.newer.len(), applied_count),
-            "nvidia" => {
+            card if is_card(card) => {
                 let changed = l.iter().filter(|i| self.items[**i].applied && !self.items[**i].is_default()).count();
-                cf!("{0} of {1} changed", changed, last.catalog.choices.len())
+                let here = |id: &str| l.iter().any(|i| self.items[*i].group == id);
+                cf!("{0} of {1} changed", changed, last.catalog.choices.iter().filter(|x| here(&x.id)).count())
             }
             "features" => match &self.features {
                 Reading::Busy => c!("Asking Windows which features are on").into(),
@@ -1386,6 +1512,11 @@ impl Ui {
         if id == "search" {
             b.name = format!("“{q}”");
         }
+        if id == "games" {
+            let none = c!("No games found. Add one with its .exe file.");
+            b.blank = if self.games.is_some() { none } else { c!("Looking for your games") };
+            b.batch = Some(Batch::AddGame);
+        }
         if !matches!(id, "search" | "cleanup") && l.iter().any(|i| self.items[*i].recommended()) {
             b.batch = Some(Batch::Recommended);
         }
@@ -1395,7 +1526,7 @@ impl Ui {
         if id == "features" && matches!(self.features, Reading::Failed(_)) {
             b.batch = Some(Batch::Features);
         }
-        if id == "install" && self.filter_no == UPDATES && !self.newer.is_empty() {
+        if id == "install" && self.filter_no == UPDATES && l.iter().any(|i| self.items[*i].kind == "update") {
             b.batch = Some(Batch::Updates);
         }
         if id == "cleanup" && self.contents.iter().any(|x| is_leftover(x.0) && !x.1.is_empty()) {
@@ -1416,7 +1547,7 @@ impl Ui {
             b.sub = cf!("{0} entry|{0} entries", self.temporary.len());
             b.blank = c!("Nothing here. What you change shows up on this page.");
         }
-        if id == "nvidia" {
+        if is_card(id) {
             let n = l.iter().filter(|i| self.items[**i].button == Some("Undo")).count();
             b.batch = (n > 0).then_some(Batch::Undo(n));
         }
@@ -1452,7 +1583,7 @@ impl Ui {
                     });
                 }
             }
-        } else if id == "nvidia" {
+        } else if is_card(id) {
             for x in &last.catalog.choices {
                 let current: Vec<usize> = l.iter().copied().filter(|i| self.items[*i].group == x.id).collect();
                 if current.len() > 1 {
@@ -1490,13 +1621,24 @@ impl Ui {
                     });
                 }
             }
-        } else if id == "install" || id == "apps" && self.arrange.is_none() {
+        } else if matches!(id, "install" | "tools") || id == "apps" && self.arrange.is_none() {
             let (names, group): (Vec<&str>, fn(&Item) -> usize) = if id == "install" {
-                (install::TAGS.iter().map(|t| lang::translate(t.1)).chain([c!("Updates")]).collect(), |k| {
-                    install::TAGS.iter().position(|t| t.0 == k.tag).unwrap_or(install::TAGS.len())
+                let last = [c!("Updates"), c!("Skipped")];
+                (install::TAGS.iter().map(|t| lang::translate(t.1)).chain(last).collect(), |k| {
+                    let end = install::TAGS.len() + (k.held > 0) as usize;
+                    install::TAGS.iter().position(|t| t.0 == k.tag).unwrap_or(end)
                 })
+            } else if id == "tools" {
+                let names = tools::GROUPS.iter().map(|m| lang::translate(m)).collect();
+                (names, |k| tools::locate(&k.id).map_or(0, |t| t.group))
             } else {
-                let names = [c!("Suggested for removal"), c!("Programs"), c!("Store apps"), c!("Drivers and runtimes")];
+                let names = [
+                    c!("Suggested for removal"),
+                    c!("Programs"),
+                    c!("Store apps"),
+                    c!("Drivers and runtimes"),
+                    c!("Portable programs"),
+                ];
                 (names.to_vec(), app_group)
             };
             let groups: Vec<Vec<usize>> =
@@ -1534,7 +1676,7 @@ impl Ui {
                 self.tops.last().unwrap()
                     + gap
                     + match y {
-                        Spot::Section(_) if id == "nvidia" => CHOICE,
+                        Spot::Section(_) if is_card(id) => CHOICE,
                         Spot::Section(_) if b.settings => CATEGORY,
                         Spot::Section(_) if b.foldable => GROUP,
                         Spot::Section(_) => SECTION,
@@ -1657,7 +1799,7 @@ impl Ui {
                 };
                 info.insert(0, (c!("Status"), format!("{status}{extra}"), color));
                 add(&mut info, c!("Gain"), k.gain_text(), GREEN);
-                if k.applied && !k.turnable && k.page != "nvidia" {
+                if k.applied && !k.turnable && !is_card(&k.page) {
                     let known = c!("Not from here. It's either how Windows comes or its old value isn't known.");
                     add(&mut info, c!("Undo"), known.into(), TEXT);
                 }
@@ -1810,7 +1952,23 @@ impl Ui {
                     add(&mut technical, c!("ID"), a.id.clone(), TEXT);
                 }
             }
-            "update" => {
+            "game" => {
+                for (name, value) in k.game.iter().flat_map(|g| gaming::facts(last, g)) {
+                    add(&mut info, name, value, TEXT);
+                }
+            }
+            "portable" => {
+                info.insert(0, (c!("Status"), status.into(), color));
+                if let Some(p) = &k.portable {
+                    add(&mut info, c!("Size"), k.size_text(), TEXT);
+                    add(&mut info, c!("Publisher"), p.company.clone(), TEXT);
+                    add(&mut info, c!("Version"), p.version.clone(), TEXT);
+                    add(&mut info, c!("When removed"), p.removal(), TEXT);
+                    let back = c!("Can be restored from the Recycle Bin.");
+                    add(&mut info, c!("Getting it back"), back.into(), TEXT);
+                }
+            }
+            "update" | "held" => {
                 info.insert(0, (c!("Status"), status.into(), color));
                 let from = k.found.as_ref().map(|f| f.version.clone()).unwrap_or_default();
                 add(&mut info, c!("Version"), from, TEXT);
@@ -1837,6 +1995,11 @@ impl Ui {
                     let asks = if r.admin { c!("Needs administrator rights") } else { c!("No permission needed") };
                     add(&mut info, c!("Permission"), asks.into(), TEXT);
                 }
+            }
+            "tool" => {
+                let asks = tools::locate(&k.id).is_some_and(|t| t.admin);
+                let asks = if asks { c!("Only when you change something") } else { c!("No permission needed") };
+                add(&mut info, c!("Permission"), asks.into(), TEXT);
             }
             "panel" => {
                 let target = panels::locate(&k.id).map(|p| p.target).unwrap_or_default();
@@ -2012,7 +2175,7 @@ impl Ui {
         let bytes = to_clean(l());
         let mut l = vec![];
         let (setting, app_count, program, startup) =
-            (tally(&["setting"]), tally(&["app"]), tally(&["program"]), tally(&["startup"]));
+            (tally(&["setting"]), tally(&["app"]), tally(&["program", "portable"]), tally(&["startup"]));
         let (feature, new, newer) = (tally(&["feature"]), tally(&["install"]), tally(&["update"]));
         if new > 0 {
             l.push(cf!("{0} app to install|{0} apps to install", new));
@@ -2086,14 +2249,17 @@ impl Ui {
             _ if k.applied && k.turnable => 1,
             _ if k.risk > 0 || !k.breaks.is_empty() => 0,
             "setting" | "feature" => 1,
-            "app" | "program" => 2,
+            "app" | "program" | "portable" => 2,
             _ => 3,
         };
         l.sort_by_key(|i| (section(&self.items[*i]), std::cmp::Reverse(self.items[*i].risk)));
         let chosen = || l.iter().map(|i| &self.items[*i]);
         let admin = chosen().any(|k| k.admin);
         let mut rows = vec![];
-        let is_open = if chosen().any(|k| k.desktop().is_some()) { admin::running_exes() } else { vec![] };
+        let place = |k: &Item| {
+            k.desktop().map(|p| p.place.clone()).or(k.portable.as_ref().map(|p| p.target.clone())).unwrap_or_default()
+        };
+        let is_open = if chosen().any(|k| !place(k).as_os_str().is_empty()) { admin::running_exes() } else { vec![] };
         let mut previous = 9;
         for k in chosen().filter(|k| k.kind != "cleanup") {
             let b = section(k);
@@ -2114,12 +2280,12 @@ impl Ui {
             let mut sub = match k.kind {
                 _ if returns => String::new(),
                 "app" if k.risk > 0 => k.desc.clone(),
+                "portable" => k.portable.as_ref().map(|p| p.removal()).unwrap_or_default(),
                 _ => k.breaks.clone(),
             };
             let mut risk = if returns { 0 } else { k.risk };
-            if k.desktop().is_some_and(|p| {
-                !p.place.as_os_str().is_empty() && is_open.iter().any(|y| programs::inside(y, &p.place))
-            }) {
+            let folder = place(k);
+            if !folder.as_os_str().is_empty() && is_open.iter().any(|y| programs::inside(y, &folder)) {
                 sub = format!("{} {sub}", c!("It's open, close it first.")).trim_end().into();
                 risk = risk.max(1);
             }
@@ -2248,26 +2414,31 @@ impl Ui {
             Later::Close => {}
             Later::CloseAndRelease => self.select_only(|_| false),
             Later::StopOpening => self.opening = None,
+            Later::StartOver => self.start_over(),
+            Later::Show(y) => {
+                if let Err(e) = admin::show(&y) {
+                    self.message(c!("Couldn't open the folder"), &e);
+                }
+            }
             Later::ReplacePreset(name) => self.save_preset(&name, true),
             Later::DeletePreset(name) => self.delete_preset(&name),
             Later::Unprotect(id) => self.stop_protecting(&id),
             Later::RestartExplorer => admin::restart_explorer(),
             Later::KeepLeftovers => self.leftovers_done(),
             Later::DeleteLeftovers => self.delete_leftovers(),
-            Later::Apply(l) if self.needs_winget(&l) => self.open_dialog(Dialog {
-                title: c!("WinGet isn't on this PC").into(),
-                sub: c!("Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.").into(),
-                accept: Some((c!("Install WinGet"), Later::Repair("repair:winget".into()))),
-                cancel: Some((c!("Cancel"), Later::Close)),
-                ..Default::default()
-            }),
+            Later::Apply(l) if self.needs_winget(&l) => self.offer_winget(),
             Later::Apply(l) => self.apply(&l, restore_point),
             Later::Retry(ids) => {
                 let l: Vec<usize> = (0..self.items.len())
                     .filter(|i| self.items[*i].selectable && ids.contains(&self.items[*i].id))
                     .collect();
+                let known = |a: &Arc<StoreApp>| self.items.iter().any(|k| k.id == a.item_id());
+                let lent: Vec<_> =
+                    self.lent.iter().filter(|a| ids.contains(&a.item_id()) && !known(a)).cloned().collect();
                 if !l.is_empty() {
                     self.apply(&l, false);
+                } else if !lent.is_empty() {
+                    self.install_lent(lent);
                 }
             }
             Later::Repair(id) => {
@@ -2308,6 +2479,16 @@ impl Ui {
                 );
             }
         }
+    }
+
+    pub fn offer_winget(&mut self) {
+        self.open_dialog(Dialog {
+            title: c!("WinGet isn't on this PC").into(),
+            sub: c!("Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.").into(),
+            accept: Some((c!("Install WinGet"), Later::Repair("repair:winget".into()))),
+            cancel: Some((c!("Cancel"), Later::Close)),
+            ..Default::default()
+        });
     }
 
     fn clear_history(&mut self) {
@@ -2368,6 +2549,7 @@ impl Ui {
     }
 
     fn apply(&mut self, l: &[usize], restore_point: bool) {
+        self.note_before();
         let checked = || l.iter().map(|i| &self.items[*i]);
         let plan = checked().any(|k| k.admin).then(|| self.plan(l, restore_point));
         let mut own_jobs: Vec<OwnJob> =
@@ -2389,10 +2571,11 @@ impl Ui {
         if !traces.is_empty() {
             own_jobs.push(OwnJob::Search(traces, false));
         }
+        own_jobs.extend(checked().filter_map(|k| k.portable.clone()).map(OwnJob::Discard));
         own_jobs.extend(checked().filter_map(|k| k.store.clone()).map(OwnJob::Install));
         let deed = Deed::common(checked());
         let single =
-            checked().next().filter(|k| l.len() == 1 && matches!(k.kind, "app" | "program")).map(|k| k.name.clone());
+            checked().next().filter(|k| l.len() == 1 && Deed::of(k) == Deed::Uninstall).map(|k| k.name.clone());
         self.run(
             plan,
             count,
@@ -2406,7 +2589,13 @@ impl Ui {
         );
     }
 
-    fn run(
+    pub fn stay_silent(&mut self) {
+        if let Some(job) = &mut self.job {
+            job.silent = true;
+        }
+    }
+
+    pub fn run(
         &mut self,
         plan: Option<Value>,
         total: usize,
@@ -2450,6 +2639,7 @@ impl Ui {
             failed: 0,
             retry: vec![],
             restarting: false,
+            silent: false,
             installs,
             cancelled: false,
             fatal: None,
@@ -2484,6 +2674,7 @@ impl Ui {
                         OwnJob::Parts(id, l) => cleanup::delete(id, &l, &mut handle),
                         OwnJob::Leftover(trace, l) => leftovers::delete(&trace, &l, &Env::real(None), &mut handle),
                         OwnJob::Repair(id) => repair::perform(&id, &mut handle),
+                        OwnJob::Discard(p) => p.discard(&mut handle),
                         OwnJob::Update(r) => match update::perform(&r, &mut handle) {
                             Ok(true) => return h.send(Message::Replaced),
                             Ok(false) => return h.send(Message::Cancelled),
@@ -2541,13 +2732,25 @@ impl Ui {
         });
     }
 
-    fn own_name(&self, id: &str) -> String {
+    pub fn asks_leftovers(&self) -> bool {
+        self.pending.is_some()
+    }
+
+    pub fn unselect_installs(&mut self) -> usize {
+        let l: Vec<usize> =
+            (0..self.items.len()).filter(|i| self.items[*i].selected && self.items[*i].kind == "install").collect();
+        l.iter().for_each(|i| self.mark(*i, false));
+        l.len()
+    }
+
+    pub fn own_name(&self, id: &str) -> String {
         let id = id.trim_start_matches("cleanup:");
         let in_journal =
             || self.last.iter().flat_map(|s| &s.journal.records).find(|k| k.id == id).map(|k| k.name.clone());
         match id {
             "restore_point" => c!("Restore point").into(),
             "impact" => c!("Startup impact").into(),
+            "boots" => c!("Windows startup").into(),
             "watch" => c!("Update watch").into(),
             "restart" => c!("Restart").into(),
             update::ID => "RustDebloat".into(),
@@ -2555,7 +2758,10 @@ impl Ui {
                 cleanup::locate(id).map(|o| lang::translate(o.name)).unwrap_or_default().into()
             }
             _ => {
-                self.items.iter().find(|k| k.id == id).map(|k| k.name.clone()).or_else(in_journal).unwrap_or(id.into())
+                let item = self.items.iter().find(|k| k.id == id).map(|k| k.name.clone());
+                let lent = || self.lent.iter().find(|a| a.item_id() == id).map(|a| a.name.clone());
+                let named = self.named.get(id).cloned();
+                named.or(item).or_else(lent).or_else(in_journal).unwrap_or(id.into())
             }
         }
     }
@@ -2851,6 +3057,9 @@ impl Ui {
     }
 
     fn show_result(&mut self, mut job: Job) {
+        if job.silent && job.failed == 0 && job.fatal.is_none() {
+            return;
+        }
         let not = match (job.effect.contains("pc"), job.effect.contains("session")) {
             _ if job.applied_count == 0 => "",
 
@@ -2905,6 +3114,9 @@ impl Ui {
             Action::DeletePreset => self.ask_delete_preset(),
             Action::Name => self.requests.push(Request::FocusName),
             Action::Protect => self.toggle_protection(),
+            Action::SkipVersion => self.hold_update(false),
+            Action::NeverUpdate => self.hold_update(true),
+            Action::Play => self.play(),
             Action::Unprotect(n) => self.unprotect(n),
             Action::ProtectFolder => self.requests.push(Request::PickFolder),
             Action::OnlyMe(on) => {
@@ -2923,6 +3135,8 @@ impl Ui {
                 };
                 self.run(Some(json!({ "watch": if on { "on" } else { "off" }, "exe": exe_path(), "lang": lang::LANGS[lang::selected()].0 })), 1, job, Box::new(move |_| last.into()), HashSet::new(), vec![]);
             }
+            Action::MeasureAgain => self.measure_again(),
+            Action::StartOver => self.ask_start_over(),
             Action::ReapplyReverted => {
                 let ids: HashSet<String> = self.last.iter().flat_map(|s| &s.reverted).map(|k| k.id.clone()).collect();
                 self.select_only(|k| ids.contains(&k.id));
@@ -2973,6 +3187,9 @@ impl Ui {
                 install::stop(true);
                 if let Some(p) = &mut self.dialog {
                     p.stop = Some(true);
+                    if let Some(t) = &p.tool {
+                        t.halt();
+                    }
                 }
             }
             Action::Hide => {
@@ -3097,6 +3314,7 @@ impl Ui {
                     }
                     self.build_details();
                 }
+                Some(Batch::AddGame) => self.requests.push(Request::Pick(FileKind::Program)),
                 Some(Batch::Features) => {
                     self.features = Reading::Idle;
                     self.read_features();
@@ -3137,7 +3355,12 @@ impl Ui {
                 }
             }
             Action::Review => self.review(false),
+            Action::SelectDialogRow(i) if self.work().is_some() => self.tool_row(i),
             Action::SelectDialogRow(i) => self.select_leftover(i),
+            Action::RowButton(i) => self.tool_button(i),
+            Action::Enter => self.tool_enter(),
+            Action::Extra => self.tool_extra(),
+            Action::Accept if self.work().is_some() => self.tool_accept(),
             Action::SkipWait => {
                 if let Some(id) = self.dialog.as_ref().and_then(|p| p.passed.clone()) {
                     admin::skip_wait(&id);
@@ -3179,6 +3402,13 @@ impl Ui {
         }
         let id = k.id.clone();
         match k.kind {
+            "tool" => return self.start_tool(&id),
+            "game" => {
+                if let Some(g) = k.game.clone() {
+                    self.tune(&g);
+                }
+                return;
+            }
             "repair" => return self.ask_repair(&id),
             "restart" => return self.ask_restart(&id),
             "panel" => {
@@ -3659,13 +3889,18 @@ fn build_pages(cat: &Catalog, items: &[Item]) -> (Vec<Page>, Vec<Page>) {
         s("apps", c!("Uninstall apps"), '\u{E74D}'),
         s("startup", c!("Startup"), '\u{E7E8}'),
         s("cleanup", c!("Cleanup"), '\u{EA99}'),
+        s("tools", c!("Tools"), '\u{EC7A}'),
         s("history", c!("History"), '\u{E81C}'),
         s("options", c!("Options"), '\u{E713}'),
     ];
     let present = |k: &&Category| items.iter().any(|x| x.page == k.id);
-    if let Some(k) = cat.categories.iter().find(|k| k.page == k.id).filter(present) {
-        pages.insert(2, s(&k.id, &lang::text(&k.name), k.icon));
+    let cards = CARDS.iter().filter_map(|c| cat.categories.iter().find(|k| k.id == c.0 && k.page == k.id));
+    let mut place = 2;
+    for k in cards.filter(present) {
+        pages.insert(place, s(&k.id, &lang::text(&k.name), k.icon));
+        place += 1;
     }
+    pages.insert(place, s("games", c!("Games"), '\u{E7FC}'));
     let categories = cat
         .categories
         .iter()
@@ -3703,6 +3938,7 @@ pub fn static_texts() -> Vec<&'static str> {
 
 fn app_group(k: &Item) -> usize {
     match k.kind {
+        "portable" => 4,
         _ if k.recommended() => 0,
         "program" if k.desktop().is_some_and(|p| p.system) => 3,
         "program" => 1,
@@ -3875,7 +4111,7 @@ fn store_items(s: &ScanResult) -> Vec<Item> {
     known.chain(others).collect()
 }
 
-fn update_item(s: &ScanResult, x: &Newer) -> Item {
+fn update_item(s: &ScanResult, x: &Newer, held: u8) -> Item {
     let known = s.catalog.store.iter().find(|a| equal(&a.id, &x.id));
     let program = s.installed.iter().find(|p| install::same_name(&p.name, &x.name));
     let icon = program.map(|p| Found { icon: p.icon.clone(), ..Default::default() });
@@ -3884,12 +4120,13 @@ fn update_item(s: &ScanResult, x: &Newer) -> Item {
     let app = StoreApp { id: x.id.clone(), name: name.clone(), update: true, ..Default::default() };
     Item {
         id: app.item_id(),
-        kind: "update",
+        kind: if held > 0 { "held" } else { "update" },
+        held,
         page: "install".into(),
         desc: format!("{} \u{2192} {}", x.from, x.to),
         option: x.to.clone(),
         name,
-        selectable: true,
+        selectable: held == 0,
         wait_images: true,
         found: Some(Found { version: x.from.clone(), ..found }),
         store: Some(Arc::new(app)),
@@ -3960,7 +4197,7 @@ fn build_items(s: &ScanResult, awaiting: &HashMap<String, bool>) -> Vec<Item> {
         l.push(Item {
             undo: way_to_undo(s, &a.id, applied),
             back: a.back.clone(),
-            turnable: applied && a.category != "nvidia" && (s.from_us(&a.id) || !a.back.is_empty()),
+            turnable: applied && !is_card(&a.category) && (s.from_us(&a.id) || !a.back.is_empty()),
             id: a.id.clone(),
             kind: "setting",
             page: a.category.clone(),
@@ -3985,6 +4222,7 @@ fn build_items(s: &ScanResult, awaiting: &HashMap<String, bool>) -> Vec<Item> {
     }
     l.extend(feature_items(s, awaiting));
     l.extend(store_items(s));
+    l.extend(tools::items());
     for b in &s.startup_programs {
         let breaks = match b.name.as_str() {
             _ if !b.is_open => "",
@@ -4040,5 +4278,15 @@ fn build_items(s: &ScanResult, awaiting: &HashMap<String, bool>) -> Vec<Item> {
             ..Default::default()
         });
     }
+    let used = s.facts.in_use();
+    for k in &mut l {
+        warn_of_use(k, &used);
+    }
     l
+}
+
+fn warn_of_use(k: &mut Item, used: &HashMap<String, &'static str>) {
+    let Some(text) = used.get(&k.id).filter(|_| k.applied == (k.kind == "feature")) else { return };
+    k.breaks = format!("{} {}", lang::translate(text), k.breaks).trim_end().into();
+    k.risk = k.risk.max(1);
 }

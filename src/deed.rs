@@ -22,7 +22,7 @@ impl Deed {
         match k.kind {
             "install" => Deed::Install,
             "update" => Deed::Update,
-            "app" | "program" => Deed::Uninstall,
+            "app" | "program" | "portable" => Deed::Uninstall,
             "cleanup" => Deed::Delete,
             "startup" if k.applied => Deed::StartupOn,
             "startup" => Deed::StartupOff,

@@ -1,13 +1,14 @@
-use crate::choices::{BANNER, CHOICE, MODES, draw_choice, mode_text};
+use crate::choices::{BANNER, CARDS, CHOICE, MODES, draw_choice, mode_text};
 use crate::cleanup::{BucketKind, format_size};
 use crate::engine::whole;
 use crate::frame::*;
+use crate::gains::draw_gains;
 use crate::journal::Record;
 use crate::prefs::{RESTORE_MODES, SIZES};
 use crate::profile::clean_name;
 use crate::render::*;
 use crate::ui::*;
-use crate::{c, cf, install, lang, theme};
+use crate::{c, cf, install, lang, theme, tools};
 
 pub const SIDEBAR_WIDTH: f32 = 220.0;
 pub const TOP: f32 = 60.0;
@@ -22,7 +23,7 @@ const PRESET: f32 = 56.0;
 const STATUS: f32 = 56.0;
 const NAV: f32 = 36.0;
 const NAV_GAP: f32 = 10.0;
-const NAV_GROUPS: [&str; 3] = ["settings", "install", "history"];
+const NAV_GROUPS: [&str; 3] = ["settings", "install", "tools"];
 const PILL: f32 = 20.0;
 const FOOTER: f32 = 56.0;
 const COLUMN_WIDTH: f32 = 1180.0;
@@ -228,19 +229,19 @@ impl Ui {
         fr.draw_focus(a, Action::Search);
 
         let top = a.bottom() + 14.0;
-        let listed = |i: usize| {
-            let gaps = self.pages[..=i].iter().filter(|s| NAV_GROUPS.contains(&s.id.as_str())).count();
-            top + (NAV + 2.0) * i as f32 + NAV_GAP * gaps as f32
-        };
+        let gaps = |l: &[Page]| l.iter().filter(|s| NAV_GROUPS.contains(&s.id.as_str())).count() as f32 * NAV_GAP;
+        let room = height - top - gaps(&self.pages) - 12.0;
+        let nav = (room / self.pages.len().max(1) as f32 - 2.0).min(NAV);
+        let listed = |i: usize| top + (nav + 2.0) * i as f32 + gaps(&self.pages[..=i]);
         let place = |i: usize| {
-            if self.pages[i].id == "options" { (height - NAV - 12.0).max(listed(i)) } else { listed(i) }
+            if self.pages[i].id == "options" { (height - nav - 12.0).max(listed(i)) } else { listed(i) }
         };
         if let Some(i) = this_page.filter(|i| *i < self.pages.len()) {
             let y = fr.ease(Motion::Nav, place(i));
-            fr.c.filled(rect(12.0, y, SIDEBAR_WIDTH - 24.0, NAV), ROUND, HIGH);
+            fr.c.filled(rect(12.0, y, SIDEBAR_WIDTH - 24.0, nav), ROUND, HIGH);
         }
         for (i, (s, n)) in self.pages.iter().zip(&page_counts).enumerate() {
-            let k = rect(12.0, place(i), SIDEBAR_WIDTH - 24.0, NAV);
+            let k = rect(12.0, place(i), SIDEBAR_WIDTH - 24.0, nav);
             let hovered = fr.region(k, Action::Page(i), true);
             let current = this_page == Some(i);
             let glow = fr.glow(Action::Page(i), hovered && !current);
@@ -305,8 +306,13 @@ impl Ui {
         let (x, w) = column(q);
         let page_counts = self.page_counts();
         let to_free = self.to_free();
-        let boost = self.boost().map(|l| l.len());
-        let mode = self.mode();
+        let has = |id: &str| self.pages.iter().any(|s| s.id == id);
+        let cards: Vec<_> = CARDS
+            .iter()
+            .filter(|c| has(c.0))
+            .map(|c| (c.0, c.1, self.mode_of(c.0), self.boost(c.0).map_or(0, |l| l.len())))
+            .collect();
+        let gains = self.gains();
         let heights = self.group_sizes();
         let disk = self.disk;
         let choices = self.choices();
@@ -404,6 +410,9 @@ impl Ui {
             dx += dw + 8.0;
         }
         y += 36.0 + 24.0;
+        if let Some(g) = &gains {
+            y += draw_gains(fr, x, y, w, g);
+        }
 
         let sw = fr.button_width(c!("Save to a file"));
         fr.c.write(c!("This PC"), SUBHEADING, TEXT, rect(x, y, w - sw - 8.0, 32.0), Align::Leading);
@@ -434,34 +443,29 @@ impl Ui {
             ),
             None => c!("Measuring leftover files").into(),
         };
-        let mut rows = vec![
-            (
-                StatusCard {
-                    glyph: '\u{E770}',
-                    name: c!("Applied settings"),
-                    sub: last_record
-                        .map(|k| cf!("Last: {0}, {1}", record_name(s, k), lang::date(&k.when)))
-                        .unwrap_or(c!("No recent changes.").into()),
-                    value: format!("{} / {}", setting.applied_count, setting.total),
-                    ratio: None,
-                },
-                page("settings"),
-            ),
-            (
-                StatusCard {
-                    glyph: '\u{E7F4}',
-                    name: "NVIDIA",
-                    sub: match (mode, boost) {
-                        (None, Some(n)) if n > 0 => {
-                            cf!("{0} setting can be set up for speed|{0} settings can be set up for speed", n)
-                        }
-                        _ => mode_text(mode).into(),
-                    },
-                    value: mode.map(|m| lang::translate(MODES[m].1).into()).unwrap_or_default(),
-                    ratio: None,
-                },
-                page("nvidia"),
-            ),
+        let mut rows = vec![(
+            StatusCard {
+                glyph: '\u{E770}',
+                name: c!("Applied settings"),
+                sub: last_record
+                    .map(|k| cf!("Last: {0}, {1}", record_name(s, k), lang::date(&k.when)))
+                    .unwrap_or(c!("No recent changes.").into()),
+                value: format!("{} / {}", setting.applied_count, setting.total),
+                ratio: None,
+            },
+            page("settings"),
+        )];
+        rows.extend(cards.iter().map(|(id, name, mode, boost)| {
+            let sub = match mode {
+                None if *boost > 0 => {
+                    cf!("{0} setting can be set up for speed|{0} settings can be set up for speed", *boost)
+                }
+                _ => mode_text(*mode).into(),
+            };
+            let value = mode.map(|m| lang::translate(MODES[m].1).into()).unwrap_or_default();
+            (StatusCard { glyph: '\u{E7F4}', name, sub, value, ratio: None }, page(id))
+        }));
+        rows.extend([
             (
                 StatusCard {
                     glyph: '\u{E7E8}',
@@ -484,9 +488,9 @@ impl Ui {
                 },
                 page("cleanup"),
             ),
-        ];
-        if !self.newer.is_empty() {
-            let l: Vec<&str> = self.items.iter().filter(|k| k.kind == "update").map(|k| k.name.as_str()).collect();
+        ]);
+        let l: Vec<&str> = self.items.iter().filter(|k| k.kind == "update").map(|k| k.name.as_str()).collect();
+        if !l.is_empty() {
             let card = StatusCard {
                 glyph: '\u{E895}',
                 name: c!("Updates"),
@@ -511,6 +515,7 @@ impl Ui {
         let content: Vec<(String, String, usize)> =
             self.preset_content().into_iter().map(|(name, l)| (name, l.join("\n"), l.len())).collect();
         let Some(choice) = self.choices().into_iter().nth(self.preset) else { return };
+        let reasons = self.last.as_ref().filter(|_| self.preset == 0).map(|s| s.facts.reasons()).unwrap_or_default();
         let (x, w) = (q.x + 24.0, q.w - 48.0);
         let fr = &mut self.frame;
         let g = rect(q.x, TOP - 8.0, q.w, q.h - TOP + 8.0);
@@ -519,6 +524,11 @@ impl Ui {
         let mut y = head;
         y += fr.c.write_wrapped(&choice.name, heading(1800), TEXT, x, y, w, Align::Leading) + 8.0;
         y += fr.c.write_wrapped(&choice.desc, NORMAL, TEXT2, x, y, w, Align::Leading) + 18.0;
+        for (glyph, text) in &reasons {
+            fr.c.glyph(*glyph, 1500, ACCENT, rect(x, y, 18.0, 19.0));
+            y += fr.c.write_wrapped(text, NORMAL, TEXT, x + 30.0, y, w - 30.0, Align::Leading).max(19.0) + 9.0;
+        }
+        y += if reasons.is_empty() { 0.0 } else { 7.0 };
         if content.is_empty() {
             y += fr.c.write_wrapped(
                 c!("Everything in this selection is already applied."),
@@ -714,6 +724,7 @@ impl Ui {
                 Batch::Leftover => c!("Select leftovers"),
                 Batch::Undo(_) => c!("Undo all"),
                 Batch::Features => c!("Try again"),
+                Batch::AddGame => c!("Add a game"),
             };
             (t, m, fr.button_width(m))
         });
@@ -743,12 +754,13 @@ impl Ui {
             let mut sx = x;
             for (i, (name, fits)) in self.filters.iter().enumerate() {
                 let current = self.filter_no == i;
-                let n = self.base.iter().filter(|i| fits(&self.items[**i])).count();
-                if n == 0 && !current && i > 0 {
+                let shown = || self.base.iter().map(|i| &self.items[*i]).filter(|k| fits(k));
+                if shown().next().is_none() && !current && i > 0 {
                     continue;
                 }
-                let m =
-                    if i == 0 { lang::translate(name).to_string() } else { format!("{}  {n}", lang::translate(name)) };
+                let n = shown().filter(|k| k.kind != "held").count();
+                let m = lang::translate(name);
+                let m = if i == 0 || n == 0 { m.to_string() } else { format!("{m}  {n}") };
                 let mut k = rect(sx, y, fr.c.width(&m, NORMAL) + if in_store { 22.0 } else { 26.0 }, 34.0);
                 if k.right() > x + w {
                     if !in_store {
@@ -947,7 +959,8 @@ impl Ui {
         let button = k.button.map(lang::translate).or(direct.map(|d| d.0.verb()));
         let show = k.reveal_path().is_some();
         let website = k.website().is_some();
-        let number = button.is_some() as u8 + show as u8 + website as u8;
+        let play = k.game.is_some();
+        let number = button.is_some() as u8 + show as u8 + website as u8 + play as u8;
         let reserved = if number > 0 { 24.0 + 44.0 * number as f32 } else { 0.0 };
         let g = rect(q.x, TOP - 8.0, q.w, q.h - reserved - TOP + 8.0);
         fr.clip(g);
@@ -977,6 +990,16 @@ impl Ui {
             y += 4.0;
             draw_protect(fr, rect(x - 8.0, y, w + 16.0, 50.0), k.kept.is_some());
             y += 54.0;
+        }
+        if matches!(k.kind, "update" | "held") {
+            y += 4.0;
+            for (name, sub, e, on) in [
+                (c!("Skip this version"), c!("Offered again at the next version"), Action::SkipVersion, k.held == 1),
+                (c!("Never update"), c!("Its updates are no longer offered"), Action::NeverUpdate, k.held == 2),
+            ] {
+                draw_switch(fr, rect(x - 8.0, y, w + 16.0, 50.0), '\u{E769}', name, sub, e, on);
+                y += 54.0;
+            }
         }
 
         if !(self.details.technical.is_empty() && self.details.ops.is_empty()) {
@@ -1060,8 +1083,12 @@ impl Ui {
             fr.button(rect(x, by, w, 36.0), c!("Open project page"), ButtonStyle::Plain, Action::Website);
             by += 44.0;
         }
+        if play {
+            fr.button(rect(x, by, w, 36.0), c!("Play"), ButtonStyle::Primary, Action::Play);
+            by += 44.0;
+        }
         if let Some(d) = button {
-            let main = direct.is_some() && k.selectable;
+            let main = direct.is_some() && k.selectable || k.kind == "tool";
             let button_style = if main { ButtonStyle::Primary } else { ButtonStyle::Plain };
             fr.button(rect(x, by, w, 36.0), d, button_style, Action::DetailButton);
         }
@@ -1203,7 +1230,9 @@ impl Ui {
 
         let wide = p.rows.len() > 1 || p.bar.is_some();
         let is_choice = p.rows.iter().any(|s| s.checked.is_some());
-        let w = (width - 40.0).min(if is_choice {
+        let w = (width - 40.0).min(if p.tool.is_some() {
+            if p.rows.is_empty() { 560.0 } else { 700.0 }
+        } else if is_choice {
             780.0
         } else if wide {
             680.0
@@ -1225,6 +1254,7 @@ impl Ui {
             + if detail.is_some() { 26.0 } else { 0.0 }
             + 18.0;
         let has_button = p.accept.is_some() || p.cancel.is_some() || p.skippable || p.stop.is_some() || p.hideable;
+        let enter = p.enter.map(|m| (m, fr.button_width(m).max(84.0)));
         let mut asks = vec![];
         if let Some(n) = p.only_me {
             let sub = if n { c!("Other accounts keep them.") } else { c!("All accounts, new ones too.") };
@@ -1292,15 +1322,21 @@ impl Ui {
             fr.c.write_wrapped(&p.sub, NORMAL, MUTED, x, y, inner, Align::Leading);
         }
         if let Some(typed) = &p.input {
-            let (k, e) = (rect(x, y + ah + 14.0, inner, 36.0), Action::Name);
+            let beside = enter.map_or(0.0, |(_, bw)| bw + 8.0);
+            let (k, e) = (rect(x, y + ah + 14.0, inner - beside, 36.0), Action::Name);
             let hovered = fr.region(k, e, true);
             fr.c.filled(k, ROUND, SURFACE);
             fr.c.outline(k, ROUND, if self.native_name || hovered { ACCENT } else { RIM }, 1.0);
             if !self.native_name {
-                let (m, r) = if typed.is_empty() { (c!("Name"), MUTED) } else { (typed.as_str(), TEXT) };
+                let hint = if p.hint.is_empty() { c!("Name") } else { p.hint };
+                let (m, r) = if typed.is_empty() { (hint, MUTED) } else { (typed.as_str(), TEXT) };
                 fr.c.write(m, NORMAL, r, rect(k.x + 13.0, k.y - 0.5, k.w - 26.0, k.h), Align::Leading);
             }
             self.field = Some(k);
+            if let Some((m, bw)) = enter {
+                let button_style = if typed.trim().is_empty() { ButtonStyle::Off } else { ButtonStyle::Plain };
+                fr.button(rect(x + inner - bw, k.y, bw, k.h), m, button_style, Action::Enter);
+            }
         }
 
         let g = rect(k.x + 1.0, k.y + top, w - 2.0, gh);
@@ -1364,9 +1400,13 @@ impl Ui {
         }
         let main_area = p.accept.as_ref().map(|(m, _)| (m, fr.button_width(m).max(104.0)));
         let right = x + inner - main_area.map_or(0.0, |(_, dw)| dw);
-        if !p.footer.is_empty() {
+        let (told, color) = if p.note.is_empty() { (&p.footer, TEXT2) } else { (&p.note, YELLOW) };
+        if !told.is_empty() {
             let blank = right - x - p.cancel.as_ref().map_or(0.0, |(m, _)| fr.button_width(m).max(84.0) + 8.0) - 16.0;
-            fr.c.write(&p.footer, NORMAL, TEXT2, rect(x, y, blank.max(0.0), 36.0), Align::Leading);
+            fr.c.write(told, NORMAL, color, rect(x, y, blank.max(0.0), 36.0), Align::Leading);
+        } else if let Some(m) = p.extra {
+            let dw = fr.button_width(m).max(84.0);
+            fr.button(rect(x, y, dw, 36.0), m, ButtonStyle::Plain, Action::Extra);
         }
         if let Some((m, _)) = &p.cancel {
             let dw = fr.button_width(m).max(84.0);
@@ -1374,21 +1414,24 @@ impl Ui {
             fr.button(rect(right - gap - dw, y, dw, 36.0), m, ButtonStyle::Plain, Action::Cancel);
         }
         if let Some((m, dw)) = main_area {
-            let nameless = p.input.as_ref().is_some_and(|s| clean_name(s).is_empty());
-            let button_style = if nameless { ButtonStyle::Off } else { ButtonStyle::Primary };
+            let nameless = p.tool.is_none() && p.input.as_ref().is_some_and(|s| clean_name(s).is_empty());
+            let button_style = if nameless || p.blocked { ButtonStyle::Off } else { ButtonStyle::Primary };
             fr.button(rect(right, y, dw, 36.0), m, button_style, Action::Accept);
         }
     }
 }
 
 fn draw_protect(fr: &mut Frame, k: Rect, on: bool) {
-    let e = Action::Protect;
+    let sub = if on { c!("On your protection list") } else { c!("Never selected, removed or changed") };
+    draw_switch(fr, k, '\u{EA18}', c!("Protect"), sub, Action::Protect, on);
+}
+
+fn draw_switch(fr: &mut Frame, k: Rect, glyph: char, name: &str, sub: &str, e: Action, on: bool) {
     let hovered = fr.region(k, e, true);
     let glow = fr.glow(e, hovered);
     fr.c.filled_opaque(k, ROUND, SURFACE, glow);
-    fr.c.glyph('\u{EA18}', 1500, if on { GREEN } else { MUTED }, rect(k.x + 8.0, k.y, 18.0, k.h));
-    let sub = if on { c!("On your protection list") } else { c!("Never selected, removed or changed") };
-    two_lines(fr, k, k.x + 38.0, k.w - 38.0 - 60.0, c!("Protect"), sub);
+    fr.c.glyph(glyph, 1500, if on { GREEN } else { MUTED }, rect(k.x + 8.0, k.y, 18.0, k.h));
+    two_lines(fr, k, k.x + 38.0, k.w - 38.0 - 60.0, name, sub);
     fr.key(rect(k.right() - 48.0, k.y + (k.h - 20.0) / 2.0, 40.0, 20.0), e, on, hovered);
     fr.draw_focus(k, e);
 }
@@ -1501,7 +1544,12 @@ fn dialog_rows(
             if hovered {
                 fr.c.filled(k, ROUND, SURFACE);
             }
-            fr.checkbox(rect(x + 28.0, cy - 9.0, 18.0, 18.0), e, selected, hovered);
+            let place = rect(x + 28.0, cy - 9.0, 18.0, 18.0);
+            if s.radio {
+                fr.option(place, e, selected, hovered)
+            } else {
+                fr.checkbox(place, e, selected, hovered)
+            }
             fr.draw_focus(k, e);
         };
         let checked = if s.checked.is_some() { 30.0 } else { 0.0 };
@@ -1525,10 +1573,15 @@ fn dialog_rows(
         let is_queued = s.waiting && current != Some(n);
         let right = if is_queued { c!("Waiting") } else { s.right.as_str() };
         let sw = if right.is_empty() { 0.0 } else { 110.0 };
-        let (tx, tw) = (x + 28.0 + inner, w - 56.0 - inner - sw);
+        let button = s.button.map(|m| (m, fr.button_width(m).max(84.0)));
+        let bw = button.map_or(0.0, |(_, bw)| bw + 14.0);
+        let (tx, tw) = (x + 28.0 + inner, w - 56.0 - inner - sw - bw);
+        let below = if p.tool.is_some() { tw } else { tw + sw };
         let ah = fr.c.wrapped_height(&s.name, NORMAL, tw);
-        let bh = fr.c.wrapped_height(&s.sub, SMALL, tw + sw);
-        let h = 12.0 + ah + if bh > 0.0 { bh + 2.0 } else { 0.0 };
+        let bh = fr.c.wrapped_height(&s.sub, SMALL, below);
+        let filled = 12.0 + ah + if bh > 0.0 { bh + 2.0 } else { 0.0 };
+        let h = if button.is_some() { filled.max(46.0) } else { filled };
+        let down = ((h - filled) / 2.0).round();
         places.push((y - head, h));
         if visible.is_some_and(|g| y + h > g.y && y < g.bottom()) {
             approved(fr, y, h, y + h / 2.0);
@@ -1544,10 +1597,19 @@ fn dialog_rows(
                 let dot = rect(x + 28.0, y + 6.0, 14.0, ah).center(6.0, 6.0);
                 fr.c.filled(dot, 3.0, if is_queued { RIM } else { ACCENT });
             }
-            fr.c.write_wrapped(&s.name, NORMAL, if is_queued { MUTED } else { TEXT }, tx, y + 6.0, tw, Align::Leading);
-            fr.c.write(right, SMALL, MUTED, rect(x + w - 28.0 - sw, y + 6.0, sw, ah), Align::Last);
+            let color = if is_queued { MUTED } else { TEXT };
+            fr.c.write_wrapped(&s.name, NORMAL, color, tx, y + 6.0 + down, tw, Align::Leading);
+            match s.tone {
+                Some(tone) => fr.c.write(right, NORMAL, tone, rect(x + w - 28.0 - sw, y, sw, h), Align::Last),
+                None => fr.c.write(right, SMALL, MUTED, rect(x + w - 28.0 - sw - bw, y + 6.0, sw, ah), Align::Last),
+            }
             if bh > 0.0 {
-                fr.c.write_wrapped(&s.sub, SMALL, RISK[s.risk as usize], tx, y + 8.0 + ah, tw + sw, Align::Leading);
+                let color = RISK[s.risk as usize];
+                fr.c.write_wrapped(&s.sub, SMALL, color, tx, y + 8.0 + ah + down, below, Align::Leading);
+            }
+            if let Some((m, bw)) = button {
+                let place = rect(x + w - 28.0 - bw, y + (h - 30.0) / 2.0, bw, 30.0);
+                fr.button(place, m, ButtonStyle::Plain, Action::RowButton(n));
             }
         }
         y += h;
@@ -1575,7 +1637,9 @@ fn draw_tile(fr: &mut Frame, k: &Item, place: Spot, q: Rect, active: bool, narro
         }
     }
     let mark = rect(q.right() - 32.0, q.y + (q.h - 18.0) / 2.0, 18.0, 18.0);
-    if k.applied {
+    if k.held > 0 {
+        fr.c.glyph('\u{E769}', 1300, MUTED, mark);
+    } else if k.applied {
         fr.c.glyph('\u{E73E}', 1300, GREEN, mark);
     } else {
         fr.checkbox(mark, e, k.selected, hovered);
@@ -1585,7 +1649,11 @@ fn draw_tile(fr: &mut Frame, k: &Item, place: Spot, q: Rect, active: bool, narro
     fr.c.write(&k.name, NAME, TEXT, rect(x, head, w, 21.0), Align::Leading);
     let version = k.found.as_ref().map(|f| f.version.as_str()).unwrap_or_default();
     let installed = if version.is_empty() { k.status().0.into() } else { format!("{}, {version}", k.status().0) };
-    let (sub, color) = if k.applied { (installed, GREEN) } else { (k.desc.clone(), MUTED) };
+    let (sub, color) = match () {
+        _ if k.applied => (installed, GREEN),
+        _ if k.held > 1 => (k.status().0.into(), MUTED),
+        _ => (k.desc.clone(), MUTED),
+    };
     fr.c.write(&sub, MEDIUM, color, rect(x, head + 21.0, w, 19.0), Align::Leading);
     fr.draw_focus(q, e);
 }
@@ -1688,7 +1756,9 @@ fn draw_row(
     let indent = if k.part.is_some() { 34.0 } else { 0.0 };
     let approved = rect(q.x + 16.0 + indent, q.y + (q.h - 18.0) / 2.0, 18.0, 18.0);
     let mut x = q.x + if cleanup { 50.0 } else { 54.0 } + indent;
-    if k.record.is_some() || k.is_control() && columns.is_empty() {
+    if let Some(t) = tools::locate(&k.id) {
+        fr.c.glyph(t.glyph, 1700, if active { ACCENT } else { MUTED }, rect(q.x + 17.0, q.y, 20.0, q.h));
+    } else if k.record.is_some() || k.is_control() && columns.is_empty() {
         x = q.x + 16.0;
     } else if k.is_control() {
     } else if k.kept.is_some() {

@@ -607,7 +607,7 @@ fn options(r: &mut Report, s: &mut Stage) {
     r.check(theme::selected() == 5 && s.a.frame.focus == Some(Action::Theme(5)), "arrows walk the themes");
     r.check(Prefs::read().size == 0 && theme::selected() == 5, "preferences are kept");
     let in_review = |s: &mut Stage| {
-        s.a.perform(Action::Preset(1));
+        s.a.perform(Action::Preset(2));
         s.a.perform(Action::ReviewPreset);
         let n = s.a.dialog.as_ref().and_then(|p| p.restore_point);
         s.a.perform(Action::Cancel);
@@ -631,7 +631,7 @@ fn options(r: &mut Report, s: &mut Stage) {
                 s.go(id);
                 s.shoot(&format!("t-{}-{id}", t.id));
             }
-            s.a.perform(Action::Preset(1));
+            s.a.perform(Action::Preset(2));
             s.a.perform(Action::ReviewPreset);
             s.shoot(&format!("t-{}-review", t.id));
             s.a.perform(Action::Cancel);
@@ -694,7 +694,7 @@ fn langs(r: &mut Report, s: &mut Stage) {
             }
         }
         s.go("overview");
-        s.a.perform(Action::Preset(3));
+        s.a.perform(Action::Preset(4));
         s.a.perform(Action::ReviewPreset);
         s.shoot(&format!("d-{}-review", d.0));
         s.a.perform(Action::Cancel);
@@ -1041,7 +1041,7 @@ pub fn snapshots(r: &mut Report, folder: &Path) {
     );
     s.go("overview");
     r.check(
-        s.click(Action::Preset(3))
+        s.click(Action::Preset(4))
             && s.click(Action::SelectPreset)
             && s.a.page == "settings"
             && s.a.selected_count() > 20
@@ -1056,7 +1056,7 @@ pub fn snapshots(r: &mut Report, folder: &Path) {
     s.a.perform(Action::Unselect);
     s.go("overview");
     r.check(
-        s.click(Action::Preset(1)) && s.click(Action::ReviewPreset) && s.a.dialog.is_some(),
+        s.click(Action::Preset(2)) && s.click(Action::ReviewPreset) && s.a.dialog.is_some(),
         "the Apply button on Home opens the review",
     );
     s.shoot("4-review");
@@ -1202,7 +1202,7 @@ pub fn snapshots(r: &mut Report, folder: &Path) {
     r.check(s.a.frame.hint_open == Some(Action::Card(y)), "descriptions move to the hint in a narrow window");
     s.shoot("8-narrow-hint");
     s.go("overview");
-    s.a.perform(Action::Preset(3));
+    s.a.perform(Action::Preset(4));
     s.a.perform(Action::ReviewPreset);
     s.shoot("8-narrow-review");
     s.a.dialog = None;

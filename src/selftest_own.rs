@@ -132,7 +132,7 @@ fn presets(r: &mut Report, s: &mut Stage) {
     let path = s.a.own[0].path.clone();
     s.click(Action::DeletePreset);
     s.click(Action::Accept);
-    r.check(s.a.own.is_empty() && !path.exists() && s.a.preset == 1, "then the preset is gone");
+    r.check(s.a.own.is_empty() && !path.exists() && s.a.preset == 0, "then the preset is gone");
     s.size(900.0, HEIGHT, 1.0);
     choose(s);
     s.go("apps");
@@ -165,7 +165,7 @@ fn protection(r: &mut Report, s: &mut Stage) {
     s.shoot("2-protected");
     s.a.perform(Action::Batch);
     r.check(!s.a.items[i].selected && s.a.selected_count() > 0, "Select recommended passes over it");
-    s.a.perform(Action::Preset(3));
+    s.a.perform(Action::Preset(4));
     s.a.perform(Action::ReviewPreset);
     r.check(s.a.selected_count() > 20 && !selected(s).contains(&id), "so do the presets");
     s.a.perform(Action::Cancel);

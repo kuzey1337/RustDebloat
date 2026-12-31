@@ -14,8 +14,17 @@ const BASE_PROFILE: u32 = 0xda84_66a0;
 const GET_SETTING: u32 = 0x73bf_8338;
 const SET_SETTING: u32 = 0x577d_d202;
 const RESTORE_DEFAULT: u32 = 0x53f0_381e;
+const CREATE_PROFILE: u32 = 0xcc17_6068;
+const DELETE_PROFILE: u32 = 0x1709_3206;
+const PROFILE_BY_NAME: u32 = 0x7e4a_9a0b;
+const PROFILE_INFO: u32 = 0x61cd_6fd6;
+const CREATE_APPLICATION: u32 = 0x4347_a9de;
+const APPLICATION_BY_NAME: u32 = 0xeee5_66b2;
 
 const SETTING_NOT_FOUND: i32 = -160;
+const PROFILE_NOT_FOUND: i32 = -163;
+const PROGRAM_NOT_FOUND: i32 = -166;
+const OUR_PROFILE: &str = " (RustDebloat)";
 const INVALID_USER_PRIVILEGE: i32 = -137;
 
 const REFRESH_CAP: &str = "$HZ";
@@ -58,6 +67,37 @@ impl Setting {
     }
 }
 
+#[repr(C)]
+struct Profile {
+    version: u32,
+    name: [u16; 2048],
+    cards: u32,
+    predefined: u32,
+    programs: u32,
+    settings: u32,
+}
+
+#[repr(C)]
+struct Program {
+    version: u32,
+    predefined: u32,
+    exe: [u16; 2048],
+    name: [u16; 2048],
+    launcher: [u16; 2048],
+}
+
+const fn first_version<T>() -> u32 {
+    size_of::<T>() as u32 | 1 << 16
+}
+
+fn letters(s: &str) -> [u16; 2048] {
+    let mut b = [0; 2048];
+    for (to, from) in b.iter_mut().zip(s.encode_utf16().take(2047)) {
+        *to = from;
+    }
+    b
+}
+
 fn function(id: u32) -> Option<*const c_void> {
     type Query = unsafe extern "C" fn(u32) -> *const c_void;
     static QUERY: OnceLock<Option<Query>> = OnceLock::new();
@@ -92,6 +132,7 @@ fn accept(status: Status) -> Res<()> {
 struct Value {
     n: u32,
     own: bool,
+    here: bool,
 }
 
 struct Session {
@@ -127,7 +168,8 @@ impl Session {
         match call!(GET_SETTING, self.session => Handle, self.profile => Handle, id => u32, &mut *b => *mut Setting) {
             SETTING_NOT_FOUND => Ok(None),
             0 if b.kind == 0 => {
-                Ok(Some(Value { n: unsafe { b.current.number }, own: b.location == 0 && b.predefined_now == 0 }))
+                let here = b.location == 0;
+                Ok(Some(Value { n: unsafe { b.current.number }, own: here && b.predefined_now == 0, here }))
             }
             0 => Ok(None),
             n => accept(n).map(|_| None),
@@ -158,6 +200,93 @@ impl Session {
     fn keep(&self) -> Res<()> {
         accept(call!(SAVE_SETTINGS, self.session => Handle))
     }
+
+    fn of_game(&mut self, exe: &str) -> Res<bool> {
+        let mut p: Box<Program> = unsafe { Box::new(std::mem::zeroed()) };
+        p.version = first_version::<Program>();
+        let (exe, mut profile) = (letters(exe), std::ptr::null_mut());
+        let status = call!(APPLICATION_BY_NAME, self.session => Handle, exe.as_ptr() => *const u16, &mut profile => *mut Handle, &mut *p => *mut Program);
+        if status == PROGRAM_NOT_FOUND {
+            return Ok(false);
+        }
+        accept(status)?;
+        self.profile = profile;
+        Ok(true)
+    }
+
+    fn make_game(&mut self, exe: &str, name: &str) -> Res<()> {
+        if self.of_game(exe)? {
+            return Ok(());
+        }
+        let title = letters(&format!("{name}{OUR_PROFILE}"));
+        let mut profile = std::ptr::null_mut();
+        let status =
+            call!(PROFILE_BY_NAME, self.session => Handle, title.as_ptr() => *const u16, &mut profile => *mut Handle);
+        if status == PROFILE_NOT_FOUND {
+            let mut p: Box<Profile> = unsafe { Box::new(std::mem::zeroed()) };
+            (p.version, p.name, p.cards) = (first_version::<Profile>(), title, 1);
+            accept(
+                call!(CREATE_PROFILE, self.session => Handle, &mut *p => *mut Profile, &mut profile => *mut Handle),
+            )?;
+        } else {
+            accept(status)?;
+        }
+        let mut p: Box<Program> = unsafe { Box::new(std::mem::zeroed()) };
+        (p.version, p.exe, p.name) = (first_version::<Program>(), letters(exe), letters(name));
+        accept(call!(CREATE_APPLICATION, self.session => Handle, profile => Handle, &mut *p => *mut Program))?;
+        self.profile = profile;
+        Ok(())
+    }
+
+    fn drop_empty(&self) -> Res<()> {
+        let mut p: Box<Profile> = unsafe { Box::new(std::mem::zeroed()) };
+        p.version = first_version::<Profile>();
+        accept(call!(PROFILE_INFO, self.session => Handle, self.profile => Handle, &mut *p => *mut Profile))?;
+        if p.predefined == 0 && p.settings == 0 && p.programs <= 1 && narrow(&p.name).ends_with(OUR_PROFILE) {
+            accept(call!(DELETE_PROFILE, self.session => Handle, self.profile => Handle))?;
+        }
+        Ok(())
+    }
+}
+
+fn game<T>(exe: &str, question: impl Fn(&Session) -> Res<T>) -> Res<Option<T>> {
+    if !present() {
+        return Ok(None);
+    }
+    let mut s = Session::open()?;
+    if s.of_game(exe)? { question(&s).map(Some) } else { Ok(None) }
+}
+
+pub fn game_has(exe: &str, id: u32, n: u32) -> Res<Option<bool>> {
+    if !present() {
+        return Ok(None);
+    }
+    let now = game(exe, |s| s.read(id))?.flatten();
+    Ok(Some(now.is_some_and(|v| v.here && v.n == n)))
+}
+
+pub fn save_game(exe: &str, id: u32) -> Res<Option<u32>> {
+    Ok(game(exe, |s| s.read(id))?.flatten().filter(|v| v.own).map(|v| v.n))
+}
+
+pub fn set_game(exe: &str, name: &str, id: u32, n: u32) -> Res<()> {
+    let mut s = Session::open()?;
+    s.make_game(exe, name)?;
+    s.write(id, n)?;
+    s.keep()
+}
+
+pub fn restore_game(exe: &str, id: u32, old: Option<u32>) -> Res<()> {
+    let mut s = Session::open()?;
+    if !s.of_game(exe)? {
+        return Ok(());
+    }
+    match old {
+        Some(n) => s.write(id, n)?,
+        None => s.reset(id)?,
+    }
+    s.drop_empty()?;
+    s.keep()
 }
 
 pub fn parse(id: &str, value: &str) -> Res<(u32, u32)> {
@@ -287,6 +416,24 @@ pub fn check(r: &mut crate::selftest::Report) {
             r.check(kept, "another value doesn't, and asking leaves it alone");
         }
     }
+    let (exe, name) = ("rustdebloat-selftest.exe", "Selftest");
+    let mut s = s;
+    r.check(s.of_game(exe) == Ok(false), "an unknown game has no profile");
+    let (latency, wanted) = (0x007B_A09E, 1);
+    let made = s.make_game(exe, name).and_then(|_| s.write(latency, wanted)).and_then(|_| s.read(latency));
+    r.check(
+        made.as_ref().is_ok_and(|v| v.is_some_and(|v| v.here && v.n == wanted)),
+        format!("a profile is made for one in memory {made:?}"),
+    );
+    let ours = s.profile;
+    r.check(s.of_game(exe) == Ok(true) && s.profile == ours, "the driver finds it by the program's name");
+    let gone = s.reset(latency).and_then(|_| s.drop_empty()).and_then(|_| s.of_game(exe));
+    r.check(gone == Ok(false), format!("an empty one of ours is deleted again {gone:?}"));
+    let known = ["League of Legends.exe", "cs2.exe"].iter().filter(|exe| s.of_game(exe) == Ok(true)).count();
+    r.check(
+        known == 2 && s.drop_empty().is_ok() && s.of_game("cs2.exe") == Ok(true),
+        "NVIDIA's own profiles are used and stay",
+    );
     drop(s);
     let s = Session::open().unwrap();
     r.check(ids.iter().map(|id| s.read(*id).unwrap()).eq(saved), "nothing was saved to the driver");

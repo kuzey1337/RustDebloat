@@ -1,7 +1,7 @@
 use crate::common::*;
 use crate::install::StoreApp;
 use crate::reg::*;
-use crate::{admin, c, cf, command, dns, features, nvidia, power};
+use crate::{admin, c, cf, command, display, dns, features, hosts, net, nvidia, power};
 use serde_json::{Value, json};
 use windows::Win32::System::SystemInformation::{GlobalMemoryStatusEx, MEMORYSTATUSEX};
 
@@ -17,6 +17,10 @@ pub enum Kind {
     Nvidia,
     Feature,
     Dns,
+    Network,
+    Hosts,
+    Game,
+    Display,
 }
 impl Kind {
     fn in_registry(self) -> bool {
@@ -112,6 +116,39 @@ impl Op {
             "dns" => {
                 i.kind = Kind::Dns;
                 i.value = RegValue::string(SZ, take(1)?);
+                return Ok(i);
+            }
+            "network" => {
+                i.kind = Kind::Network;
+                i.value = net::value(take(1)?)?;
+                return Ok(i);
+            }
+            "hosts" => {
+                i.kind = Kind::Hosts;
+                i.value = RegValue { reg_type: BINARY, bytes: hex_decode(take(1)?)? };
+                return Ok(i);
+            }
+            "game" => {
+                i.kind = Kind::Game;
+                (i.path, i.name) = (take(1)?.into(), take(3)?.into());
+                i.root = format!("game:{}", take(2)?);
+                i.value = RegValue::dword(nvidia::parse(&i.name, take(4)?)?.1);
+                if i.path.is_empty() {
+                    return Err(broken());
+                }
+                return Ok(i);
+            }
+            "display" => {
+                i.kind = Kind::Display;
+                (i.path, i.name) = (take(1)?.into(), take(2)?.into());
+                let n = match take(3)? {
+                    "-" => display::normal(&i.path, &i.name),
+                    n => n.parse().map_err(|_| broken())?,
+                };
+                i.value = RegValue::dword(n);
+                if !display::known(&i.path, &i.name) {
+                    return Err(broken());
+                }
                 return Ok(i);
             }
             _ => {}
@@ -470,6 +507,10 @@ impl Engine {
             }
             Kind::Feature => return Ok(features::state(&i.name).map(|on| Some(on as u32) == i.value.n())),
             Kind::Dns => return Ok(dns::is_set(&i.value.s().unwrap_or_default())),
+            Kind::Network => return Ok(net::is_set(&i.value.s().unwrap_or_default())),
+            Kind::Hosts => return Ok(Some(std::fs::read(hosts::path()).unwrap_or_default() == i.value.bytes)),
+            Kind::Game => return nvidia::game_has(&i.path, i.id()?, i.value.n().unwrap_or(0)),
+            Kind::Display => return Ok(display::value(&i.path, &i.name)?.map(|n| Some(n) == i.value.n())),
             _ => {}
         }
         let (b, prefix) = self.root(&i.root);
@@ -544,6 +585,22 @@ impl Engine {
                 o.value = Some(RegValue::string(SZ, &dns::save()));
                 return Ok(o);
             }
+            Kind::Network => {
+                o.value = Some(RegValue::string(SZ, &net::save()));
+                return Ok(o);
+            }
+            Kind::Hosts => {
+                o.value = std::fs::read(hosts::path()).ok().map(|bytes| RegValue { reg_type: BINARY, bytes });
+                return Ok(o);
+            }
+            Kind::Game => {
+                o.value = nvidia::save_game(&i.path, i.id()?)?.map(RegValue::dword);
+                return Ok(o);
+            }
+            Kind::Display => {
+                o.value = display::value(&i.path, &i.name)?.map(RegValue::dword);
+                return Ok(o);
+            }
             _ => {}
         }
         let (b, prefix) = self.root(&i.root);
@@ -586,6 +643,10 @@ impl Engine {
             }
             Kind::Feature => return features::set(&i.name, i.value.n() == Some(1)),
             Kind::Dns => return dns::set(&i.value.s().unwrap_or_default()),
+            Kind::Network => return net::set(&i.value.s().unwrap_or_default()),
+            Kind::Hosts => return hosts::write(Some(&i.value.bytes)),
+            Kind::Game => return nvidia::set_game(&i.path, i.title(), i.id()?, i.value.n().unwrap_or(0)),
+            Kind::Display => return display::set(&i.path, &i.name, i.value.n().unwrap_or(0)),
             Kind::Special => {
                 return match i.name.as_str() {
                     "legacy-menu" => set_legacy_menu(true),
@@ -636,10 +697,14 @@ impl Engine {
             }
             Kind::Nvidia => return nvidia::restore(i.id()?, o.number().map(|n| n as u32)),
             Kind::Feature => return o.number().map_or(Ok(()), |n| features::set(&i.name, n == 1)),
-            Kind::Power | Kind::Dns => {
+            Kind::Hosts => return hosts::write(o.value.as_ref().map(|v| v.bytes.as_slice())),
+            Kind::Game => return nvidia::restore_game(&i.path, i.id()?, o.number().map(|n| n as u32)),
+            Kind::Display => return o.number().map_or(Ok(()), |n| display::set(&i.path, &i.name, n as u32)),
+            Kind::Power | Kind::Dns | Kind::Network => {
                 let Some(old) = o.value.as_ref().and_then(|d| d.s()) else { return Ok(()) };
                 return match (i.kind, i.name.as_str()) {
                     (Kind::Dns, _) => dns::restore(&old),
+                    (Kind::Network, _) => net::set(&old),
                     (_, "plan") => power::restore_active(&old),
                     _ => power::restore(&i.path, &old),
                 };
@@ -717,19 +782,27 @@ impl Engine {
             Kind::Power => c!("Power plan"),
             Kind::Nvidia => c!("NVIDIA driver"),
             Kind::Dns => c!("DNS servers"),
+            Kind::Network => c!("Network adapters"),
+            Kind::Hosts => c!("HOSTS file"),
+            Kind::Game => c!("NVIDIA driver"),
+            Kind::Display => c!("Graphics driver"),
             _ => "",
         };
         if !place.is_empty() {
             let shown = |o: &Previous| match (i.kind, &o.value) {
-                (Kind::Nvidia, None) => c!("driver default").into(),
+                (Kind::Nvidia | Kind::Game, None) => c!("driver default").into(),
                 (_, None) => c!("none").into(),
                 (Kind::Dns, Some(d)) => dns::show(&d.s().unwrap_or_default()),
+                (Kind::Network, Some(d)) => net::show(&d.s().unwrap_or_default()),
+                (Kind::Hosts, Some(d)) => entries(d),
                 (Kind::Power, Some(d)) if i.name == "plan" => power::plan_name(&d.s().unwrap_or_default()),
                 (Kind::Power, Some(d)) => d.s().and_then(|m| Some(m.split_once(' ')?.1.into())).unwrap_or_default(),
                 (kind, d) => write_value(kind, d.as_ref()),
             };
             let wanted = match (i.kind, i.name.as_str()) {
                 (Kind::Dns, _) => i.value.s().unwrap_or_default().replace(',', ", "),
+                (Kind::Network, _) => net::show(&i.value.s().unwrap_or_default()),
+                (Kind::Hosts, _) => entries(&i.value),
                 (_, "plan") => power::plan_name(&i.value.s().unwrap_or_default()),
                 (Kind::Nvidia, _) if i.value.n().is_none() => c!("driver default").into(),
                 _ => write_value(i.kind, Some(&i.value)),
@@ -737,7 +810,8 @@ impl Engine {
             let name = match i.kind {
                 Kind::Power if i.name == "plan" => c!("Active plan"),
                 Kind::Power => i.path.as_str(),
-                Kind::Dns => c!("Connected adapters"),
+                Kind::Dns | Kind::Network => c!("Connected adapters"),
+                Kind::Hosts => "hosts",
                 _ => i.name.as_str(),
             };
             let now = self.save(i).map(|o| shown(&o)).unwrap_or(c!("unreadable").into());
@@ -765,9 +839,16 @@ impl Engine {
     }
 }
 
+fn entries(d: &RegValue) -> String {
+    cf!("{0} line|{0} lines", hosts::Hosts::parse(&d.bytes).entries().iter().filter(|e| e.1.on).count())
+}
+
 impl Op {
     fn id(&self) -> Res<u32> {
         nvidia::parse(&self.name, "0").map(|x| x.0)
+    }
+    fn title(&self) -> &str {
+        self.root.strip_prefix("game:").unwrap_or_default()
     }
 }
 
@@ -812,6 +893,10 @@ pub mod info {
     }
     pub fn total_ram() -> u64 {
         memory().ullTotalPhys
+    }
+    pub fn used_ram() -> u64 {
+        let m = memory();
+        m.ullTotalPhys - m.ullAvailPhys
     }
 
     fn version_key() -> Option<Key> {

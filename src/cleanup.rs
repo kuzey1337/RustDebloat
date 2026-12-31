@@ -391,6 +391,7 @@ fn caches(id: &str) -> Vec<(&'static str, &'static str, Vec<PathBuf>)> {
             let local_low = folder(&FOLDERID_LocalAppDataLow);
             vec![
                 ("DirectX", "", var(vec![local("D3DSCache")])),
+                ("Steam", "steam.exe", crate::games::steam_shaders()),
                 (
                     "NVIDIA",
                     "",

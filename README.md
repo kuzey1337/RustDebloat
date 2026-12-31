@@ -26,11 +26,16 @@ irm https://raw.githubusercontent.com/kuzey1337/RustDebloat/main/run.ps1 | iex
 - Turns off telemetry, ads, Copilot and other things you don't need
 - Removes preinstalled apps, and uninstalls programs with what they leave behind
 - Installs more than 200 apps and keeps them up to date
-- Sets up NVIDIA for performance or picture quality with one click
+- Suggests what fits your PC and measures what you gained
+- Sets up NVIDIA, AMD and Intel for performance or picture quality with one click
+- Sets up each game and pauses background apps while you play
 - Shows what slows down your startup and cleans the disk
 - Repairs Windows Update, the network and system files
+- Compares DNS servers, tests your ping and edits the HOSTS file
 - Saves your settings and apps to one file for a fresh Windows install
+- Builds a Windows install ISO with your settings in it
 - Keeps your own presets and never touches what you protect
+- Works from the command line too
 - English, Turkish, German, Spanish and French
 
 ![RustDebloat next to WinUtil, Win11Debloat and Optimizer](docs/comparison.png)

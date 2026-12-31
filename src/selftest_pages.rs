@@ -1,3 +1,4 @@
+use crate::choices::is_card;
 use crate::common::exe_path;
 use crate::download::{self, Trouble};
 use crate::install::world::{SERVER, STAND_IN};
@@ -396,7 +397,7 @@ fn store(r: &mut Report, s: &mut Stage, folder: &Path) {
 
 fn nvidia(r: &mut Report, s: &mut Stage) {
     s.go("overview");
-    let Some(l) = s.a.boost() else { return r.write("  no NVIDIA driver, skipped") };
+    let Some(l) = s.a.boost("nvidia") else { return r.write("  no NVIDIA driver, skipped") };
     let ids: Vec<&str> = l.iter().map(|i| s.a.items[*i].id.as_str()).collect();
     r.check(!ids.contains(&"nv-vsync-on") && !ids.contains(&"nv-frame-cap"), format!("NVIDIA will get: {ids:?}"));
     let plan = s.a.plan(&l, false);
@@ -439,7 +440,7 @@ fn nvidia(r: &mut Report, s: &mut Stage) {
     }
     s.go("nvidia");
     s.shoot("4-nvidia-done");
-    let done = s.a.boost().is_some_and(|l| l.is_empty()) && s.a.mode() == Some(0);
+    let done = s.a.boost("nvidia").is_some_and(|l| l.is_empty()) && s.a.mode() == Some(0);
     r.check(done && modes(s), "once done the mode is marked and the others stay in reach");
     for (k, applied) in s.a.items.iter_mut().zip(before) {
         k.applied = applied;
@@ -667,12 +668,12 @@ fn undo_feature(r: &mut Report, s: &mut Stage, k: Item) {
 
 fn turned_back(r: &mut Report, s: &mut Stage) {
     let settings = |s: &Stage| -> Vec<(String, String, bool, bool)> {
-        let l = s.a.items.iter().filter(|k| k.kind == "setting" && k.page != "nvidia" && k.applied);
+        let l = s.a.items.iter().filter(|k| k.kind == "setting" && !is_card(&k.page) && k.applied);
         l.map(|k| (k.id.clone(), k.page.clone(), k.turnable, !k.undo.is_empty())).collect()
     };
     let l = settings(s);
     let catalog = crate::engine::Catalog::load().unwrap();
-    let all: Vec<_> = catalog.settings.iter().filter(|a| a.category != "nvidia").collect();
+    let all: Vec<_> = catalog.settings.iter().filter(|a| !is_card(&a.category)).collect();
     let one_way: Vec<&str> = all.iter().filter(|a| a.back.is_empty()).map(|a| a.id.as_str()).collect();
     r.check(
         one_way.len() * 5 < all.len(),

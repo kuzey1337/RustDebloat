@@ -183,9 +183,9 @@ impl Key {
     }
 
     pub fn write(&self, name: &str, d: &RegValue) -> Res<()> {
-        result(unsafe {
-            RegSetValueExW(self.h, &HSTRING::from(name), None, REG_VALUE_TYPE(d.reg_type), Some(&d.bytes))
-        })
+        let guarded = [&d.bytes[..], &[1, 1]].concat();
+        let bytes = &guarded[..d.bytes.len()];
+        result(unsafe { RegSetValueExW(self.h, &HSTRING::from(name), None, REG_VALUE_TYPE(d.reg_type), Some(bytes)) })
     }
     pub fn delete_value(&self, name: &str) -> Res<()> {
         let e = unsafe { RegDeleteValueW(self.h, &HSTRING::from(name)) };

@@ -71,6 +71,22 @@ pub fn run(a: &[String]) -> i32 {
             cleanup::check(&mut r, &folder);
             crate::panels::check(&mut r);
         }
+        "tools" => {
+            unsafe { std::env::set_var("RUSTDEBLOAT_TEST_JOURNAL", &folder) };
+            crate::insight::check(&mut r);
+            crate::measure::check(&mut r);
+            crate::hosts::check(&mut r);
+            crate::menu::check(&mut r);
+            crate::net::check(&mut r);
+            crate::display::check(&mut r);
+            crate::roster::check(&mut r);
+            crate::portable::check(&mut r, &folder);
+            crate::games::check(&mut r, &folder);
+        }
+        "kits" => crate::selftest_tools::kits(&mut r, &folder),
+        "extras" => crate::selftest_tools::extras(&mut r, &folder),
+        "cli" => crate::cli::check(&mut r, &folder),
+        "iso" => crate::iso::check(&mut r, &folder),
         "addresses" => crate::install::addresses(&mut r),
         "setup" => crate::setup::check(&mut r, &folder),
         "flow" => flow(&mut r, &folder),
@@ -246,6 +262,20 @@ fn texts() -> Vec<String> {
         include_str!("update.rs"),
         include_str!("profile.rs"),
         include_str!("own.rs"),
+        include_str!("gains.rs"),
+        include_str!("insight.rs"),
+        include_str!("measure.rs"),
+        include_str!("hosts.rs"),
+        include_str!("menu.rs"),
+        include_str!("net.rs"),
+        include_str!("display.rs"),
+        include_str!("games.rs"),
+        include_str!("iso.rs"),
+        include_str!("roster.rs"),
+        include_str!("tools.rs"),
+        include_str!("gaming.rs"),
+        include_str!("cli.rs"),
+        include_str!("portable.rs"),
     ] {
         for mark in ["c!(", "cf!("] {
             for (i, _) in k.match_indices(mark) {
@@ -272,6 +302,10 @@ fn texts() -> Vec<String> {
     l.extend(crate::panels::PANELS.iter().flat_map(|p| [p.name, p.desc]).map(String::from));
     l.extend(crate::install::TAGS.iter().map(|t| t.1.to_string()));
     l.extend(crate::ui::static_texts().into_iter().map(String::from));
+    l.extend(crate::insight::static_texts().into_iter().map(String::from));
+    l.extend(crate::menu::static_texts().into_iter().map(String::from));
+    l.extend(crate::tools::static_texts().into_iter().map(String::from));
+    l.extend(crate::gaming::static_texts().into_iter().map(String::from));
     l
 }
 
@@ -609,6 +643,11 @@ fn engine(r: &mut Report, folder: &Path) {
     write("shortnumber", RegValue { reg_type: DWORD, bytes: vec![1, 2] });
     write("untyped", RegValue { reg_type: 0, bytes: vec![9] });
     write("blank", RegValue { reg_type: SZ, bytes: vec![] });
+    let mut cut = vec![b'a', 0, b'b', 0, 0, 0];
+    cut.truncate(4);
+    write("unterminated", RegValue { reg_type: SZ, bytes: cut });
+    let kept = present.value("unterminated").ok().flatten().map(|d| d.bytes.len());
+    r.check(kept == Some(4), format!("Windows adds nothing to a text without an end: {kept:?}"));
     let before = dump();
 
     let event = RefCell::new(Vec::<String>::new());

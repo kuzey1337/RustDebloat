@@ -3,6 +3,7 @@ use crate::download::{Flow, Trouble};
 use crate::engine::{list, text_of};
 use crate::programs::{Program, RUN, UNINSTALL};
 use crate::reg::Key;
+use crate::roster::Listed;
 use crate::{c, cf, command, download};
 use serde_json::Value;
 use std::cell::Cell;
@@ -351,19 +352,59 @@ fn newer_row(s: &str, starts: &[usize]) -> Option<Newer> {
         let id = from.checked_sub(1)?;
         [rest[..id].join(" "), rest[id].into(), rest[from..].join(" "), to.to_string()]
     };
-    let clean = id.contains('.') && id.bytes().all(|b| b.is_ascii_alphanumeric() || b".-_+".contains(&b));
-    (clean && !name.is_empty() && !to.is_empty()).then_some(Newer { id, name, from, to })
+    (is_id(&id) && !name.is_empty() && !to.is_empty()).then_some(Newer { id, name, from, to })
+}
+
+pub fn is_id(id: &str) -> bool {
+    let clean = id.bytes().all(|b| b.is_ascii_alphanumeric() || b".-_+".contains(&b));
+    clean && id.trim_matches('.').contains('.') && !id.starts_with('-')
+}
+
+fn table(text: &str) -> Option<(Vec<usize>, Vec<&str>)> {
+    let l: Vec<&str> = text.lines().map(|s| s.trim_end().rsplit('\r').next().unwrap_or_default()).collect();
+    let n = l.iter().position(|s| s.len() > 20 && s.bytes().all(|b| b == b'-'))?;
+    let head: Vec<char> = l[n.checked_sub(1)?].chars().collect();
+    let starts = (0..head.len()).filter(|i| head[*i] != ' ' && (*i == 0 || head[i - 1] == ' ')).collect();
+    Some((starts, l[n + 1..].to_vec()))
 }
 
 fn parse_newer(text: &str) -> Vec<Newer> {
-    let l: Vec<&str> = text.lines().map(|s| s.trim_end().rsplit('\r').next().unwrap_or_default()).collect();
-    let Some(n) = l.iter().position(|s| s.len() > 20 && s.bytes().all(|b| b == b'-')) else { return vec![] };
-    let head: Vec<char> = n.checked_sub(1).map(|n| l[n].chars().collect()).unwrap_or_default();
-    let starts: Vec<usize> = (0..head.len()).filter(|i| head[*i] != ' ' && (*i == 0 || head[i - 1] == ' ')).collect();
-    if starts.len() != 4 {
-        return vec![];
+    match table(text) {
+        Some((starts, l)) if starts.len() == 4 => l.iter().map_while(|s| newer_row(s, &starts)).collect(),
+        _ => vec![],
     }
-    l[n + 1..].iter().map_while(|s| newer_row(s, &starts)).collect()
+}
+
+fn known_row(s: &str, starts: &[usize]) -> Option<Listed> {
+    let h: Vec<char> = s.chars().collect();
+    let straight = h.len() > starts[2] && starts[1..3].iter().all(|n| h[n - 1] == ' ' && h[*n] != ' ');
+    let cell = |n: usize| {
+        let end = starts.get(n + 1).copied().unwrap_or(h.len()).min(h.len());
+        h[starts[n]..end].iter().collect::<String>().trim().to_string()
+    };
+    let [name, id, version] = if straight {
+        [cell(0), cell(1), cell(2)]
+    } else {
+        let w: Vec<&str> = s.split_whitespace().collect();
+        let fits = |n: &usize| is_id(w[*n]) && w[*n].starts_with(|c: char| c.is_ascii_alphabetic());
+        let n = (1..w.len()).rev().find(fits)?;
+        [w[..n].join(" "), w[n].into(), w.get(n + 1).unwrap_or(&"").to_string()]
+    };
+    let whole = is_id(&id) && !id.ends_with('.') && !name.is_empty();
+    whole.then_some(Listed { name, version, id, publisher: String::new() })
+}
+
+fn parse_known(text: &str) -> Vec<Listed> {
+    match table(text) {
+        Some((starts, l)) if starts.len() > 2 => l.iter().filter_map(|s| known_row(s, &starts)).collect(),
+        _ => vec![],
+    }
+}
+
+pub fn known() -> Option<Vec<Listed>> {
+    let arg = "list --source winget --accept-source-agreements --disable-interactivity";
+    let (code, output) = command::run(&winget()?, arg, 120, None).ok()?;
+    (code == 0).then(|| parse_known(&output))
 }
 
 pub fn newer() -> Res<Vec<Newer>> {
