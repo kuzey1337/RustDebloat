@@ -2773,3 +2773,4 @@ your game saves may be here	tus partidas guardadas pueden estar aquí
 725 apps to install, up from 209, with tabs for design and system tools	725 aplicaciones para instalar en vez de 209, con pestañas para diseño y herramientas del sistema
 32 languages, and the setup asks which one you want	32 idiomas, y el instalador pregunta cuál quieres
 A drive that stops answering no longer keeps the window from opening	Una unidad que deja de responder ya no impide que se abra la ventana
+The setup can also run without a window, for scripts and WinGet	El instalador también puede funcionar sin ventana, para scripts y WinGet

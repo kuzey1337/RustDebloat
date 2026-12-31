@@ -2773,3 +2773,4 @@ your game saves may be here	οι αποθηκεύσεις των παιχνιδ�
 725 apps to install, up from 209, with tabs for design and system tools	725 εφαρμογές για εγκατάσταση αντί για 209, με καρτέλες για σχεδίαση και εργαλεία συστήματος
 32 languages, and the setup asks which one you want	32 γλώσσες, και η εγκατάσταση ρωτά ποια θέλεις
 A drive that stops answering no longer keeps the window from opening	Μια μονάδα που σταματά να απαντά δεν εμποδίζει πια το παράθυρο να ανοίξει
+The setup can also run without a window, for scripts and WinGet	Η εγκατάσταση μπορεί να τρέξει και χωρίς παράθυρο, για σενάρια και για το WinGet

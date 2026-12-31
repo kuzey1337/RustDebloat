@@ -2773,3 +2773,4 @@ your game saves may be here	môžu tu byť vaše uložené hry
 725 apps to install, up from 209, with tabs for design and system tools	725 aplikácií na inštaláciu namiesto 209, s kartami pre dizajn a systémové nástroje
 32 languages, and the setup asks which one you want	32 jazykov a inštalácia sa opýta, ktorý chceš
 A drive that stops answering no longer keeps the window from opening	Disk, ktorý prestal odpovedať, už nebráni otvoreniu okna
+The setup can also run without a window, for scripts and WinGet	Inštalácia môže bežať aj bez okna, pre skripty a WinGet

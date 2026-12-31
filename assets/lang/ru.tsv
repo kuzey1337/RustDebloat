@@ -2773,3 +2773,4 @@ your game saves may be here	здесь могут быть сохранения 
 725 apps to install, up from 209, with tabs for design and system tools	725 приложений для установки вместо 209, с вкладками для дизайна и системных инструментов
 32 languages, and the setup asks which one you want	32 языка, и установка спрашивает, какой нужен
 A drive that stops answering no longer keeps the window from opening	Диск, который перестал отвечать, больше не мешает окну открыться
+The setup can also run without a window, for scripts and WinGet	Установка может работать и без окна, для скриптов и WinGet

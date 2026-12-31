@@ -2773,3 +2773,4 @@ your game saves may be here	itt lehetnek a játékmentéseid
 725 apps to install, up from 209, with tabs for design and system tools	725 telepíthető alkalmazás 209 helyett, külön lappal a tervezésnek és a rendszereszközöknek
 32 languages, and the setup asks which one you want	32 nyelv, és a telepítő megkérdezi, melyiket szeretnéd
 A drive that stops answering no longer keeps the window from opening	Egy nem válaszoló meghajtó már nem akadályozza az ablak megnyitását
+The setup can also run without a window, for scripts and WinGet	A telepítő ablak nélkül is futhat, szkriptekhez és a WinGethez

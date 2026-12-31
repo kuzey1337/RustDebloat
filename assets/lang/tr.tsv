@@ -2773,3 +2773,4 @@ your game saves may be here	oyun kayıtların burada olabilir
 725 apps to install, up from 209, with tabs for design and system tools	Kurulabilecek uygulama 209'dan 725'e çıktı, tasarım ve sistem araçlarının kendi sekmesi var
 32 languages, and the setup asks which one you want	32 dil var ve kurulum hangisini istediğini soruyor
 A drive that stops answering no longer keeps the window from opening	Yanıt vermeyen bir sürücü artık pencerenin açılmasını engellemiyor
+The setup can also run without a window, for scripts and WinGet	Kurulum, betikler ve WinGet için penceresiz de çalışabiliyor

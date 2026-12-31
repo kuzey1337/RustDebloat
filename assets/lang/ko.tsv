@@ -2773,3 +2773,4 @@ your game saves may be here	게임 저장 데이터가 있을 수 있습니다
 725 apps to install, up from 209, with tabs for design and system tools	설치할 수 있는 앱이 209개에서 725개로 늘었고, 디자인과 시스템 도구 탭이 생겼습니다
 32 languages, and the setup asks which one you want	32개 언어를 지원하며 설치할 때 어떤 언어를 쓸지 묻습니다
 A drive that stops answering no longer keeps the window from opening	응답하지 않는 드라이브가 있어도 이제 창이 열립니다
+The setup can also run without a window, for scripts and WinGet	스크립트와 WinGet을 위해 설치를 창 없이 실행할 수도 있습니다

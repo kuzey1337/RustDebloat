@@ -2773,3 +2773,4 @@ your game saves may be here	dine gemte spil kan ligge her
 725 apps to install, up from 209, with tabs for design and system tools	725 apps at installere i stedet for 209, med faner til design og systemværktøjer
 32 languages, and the setup asks which one you want	32 sprog, og installationen spørger, hvilket du vil have
 A drive that stops answering no longer keeps the window from opening	Et drev, der holder op med at svare, forhindrer ikke længere vinduet i at åbne
+The setup can also run without a window, for scripts and WinGet	Installationen kan også køre uden vindue, til scripts og WinGet

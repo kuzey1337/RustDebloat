@@ -2773,3 +2773,4 @@ your game saves may be here	deine Spielstände könnten hier liegen
 725 apps to install, up from 209, with tabs for design and system tools	725 Apps zum Installieren statt 209, mit eigenen Tabs für Design und Systemwerkzeuge
 32 languages, and the setup asks which one you want	32 Sprachen, und das Setup fragt, welche du willst
 A drive that stops answering no longer keeps the window from opening	Ein Laufwerk, das nicht mehr antwortet, verhindert nicht mehr, dass sich das Fenster öffnet
+The setup can also run without a window, for scripts and WinGet	Das Setup läuft auf Wunsch auch ohne Fenster, für Skripte und WinGet

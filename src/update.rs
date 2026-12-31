@@ -14,7 +14,8 @@ const REPO: &str = "kuzey1337/RustDebloat";
 const FILE: &str = "RustDebloat.exe";
 const SPARES: usize = 9;
 
-pub const NEWS: [(&str, &[&str]); 2] = [
+pub const NEWS: [(&str, &[&str]); 3] = [
+    ("1.1.1", &["The setup can also run without a window, for scripts and WinGet"]),
     (
         "1.1.0",
         &[

@@ -2773,3 +2773,4 @@ your game saves may be here	你的游戏存档可能在这里
 725 apps to install, up from 209, with tabs for design and system tools	可安装的应用从 209 个增加到 725 个，新增设计和系统工具标签页
 32 languages, and the setup asks which one you want	32 种语言，安装时会询问你要用哪一种
 A drive that stops answering no longer keeps the window from opening	停止响应的驱动器不再妨碍窗口打开
+The setup can also run without a window, for scripts and WinGet	安装程序也可以不显示窗口运行，供脚本和 WinGet 使用
