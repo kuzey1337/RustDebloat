@@ -35,9 +35,10 @@ Leftovers of removed programs are only searched in the window, where you see the
 - The window is drawn with Direct2D, there is no UI library. Menu icons come from the Windows icon font, app icons from the apps themselves. Icons of apps that aren't installed are in `assets\icons` and belong to their owners.
 - Animations follow the Windows setting until you pick one in Options. The window draws nothing while nothing moves.
 - A setting that was applied before RustDebloat goes back to the value Windows comes with. The value it had is kept in the journal too, so that can be undone as well.
-- At start it asks GitHub for the newest release and WinGet for newer versions of your apps. It can be turned off in Options.
+- At start it asks GitHub for the newest release and WinGet for newer versions of your apps. It can be turned off in Options. If GitHub's request limit is reached, the version is read from the release page instead, but the download waits until the checksum can be read.
+- Customize groups the settings that change how Windows looks and behaves. Its Windows 10 look button only selects, like a preset.
 - The setup copies the exe to `%LOCALAPPDATA%\Programs\RustDebloat`, adds shortcuts and an entry in the list of installed apps. Uninstalling removes all of it and keeps the history.
-- `run.ps1` is the PowerShell command. It downloads the exe to `%LOCALAPPDATA%\RustDebloat`, compares its checksum and opens it.
+- `run.ps1` is the PowerShell command. It downloads the exe to `%LOCALAPPDATA%\RustDebloat`, compares its checksum and opens it. If GitHub doesn't answer, it opens the copy that is already there.
 - Preferences are in `HKCU\Software\RustDebloat`.
 - A `.rustdebloat` file is JSON with the ids of what to apply (`selection`) and what to turn off (`off`). Saving this PC writes the applied settings, changed Windows features, removed apps and the installed apps that are in the catalogue. Opening one only selects, nothing is applied before the review. Your own presets are the same files in `%LOCALAPPDATA%\RustDebloat\presets`.
 - Suggested for this PC is the balanced preset plus and minus what the PC says: a battery, the graphics card, installed games, Xbox games, a printer, WSL. The reasons are shown next to it.
@@ -47,6 +48,7 @@ Leftovers of removed programs are only searched in the window, where you see the
 - The ISO tool reads your Windows ISO and writes a new one with an answer file, the app and your settings in it. The original isn't changed. At the first sign-in Windows runs the command line above and then locks `C:\RustDebloat` for everyone but administrators.
 - Portable programs are looked for in Desktop, Downloads, Documents and at the top of each drive. Removing one moves it to the Recycle Bin.
 - Apps can be removed for everyone or only for you. For everyone also takes them out of the image new accounts are made from.
+- Files on a drive are only read after the drive answered. One that dropped off is left out, the window doesn't wait for it.
 - Screen readers can't read the inside of the window.
 
 ## Safety
@@ -119,9 +121,11 @@ Short forms: `%CV%` is `Software/Microsoft/Windows/CurrentVersion`, `%ADV%` is `
 
 ## Languages and themes
 
-Texts in the code and the catalogue are English. `assets\lang.tsv` has five columns separated by tabs: English, Turkish, German, Spanish, French. Settings use `@id.name`, `@id.desc`, `@id.breaks` and `@id.use` as the key. Texts that depend on a number are written as `one|many`.
+Texts in the code and the catalogue are English. Every other language has one file, `assets\lang\<code>.tsv`, with the English text or key, a tab and the translation. Settings use `@id.name`, `@id.desc`, `@id.breaks` and `@id.use` as the key. Texts that depend on a number are written as `one|many`. A text that is missing shows in English.
 
-A new language is a new column, a line in `LANGS` and in the table reader in `lang.rs`. A new theme goes into `THEMES` in `theme.rs`. The `lang` test lists missing translations in `missing.tsv` and measures how readable each theme is.
+The build packs the files and the app only unpacks the language you use. The setup asks for the language and suggests the one Windows is in.
+
+A new language is a new file and a line in `LANGS` in `lang.rs`. A new theme goes into `THEMES` in `theme.rs`. The `lang` test lists missing translations in `missing.tsv` and measures how readable each theme is.
 
 ## Libraries
 

@@ -24,8 +24,9 @@ irm https://raw.githubusercontent.com/kuzey1337/RustDebloat/main/run.ps1 | iex
 ## Features
 
 - Turns off telemetry, ads, Copilot and other things you don't need
+- Brings back the Windows 10 right-click menu, and customizes the taskbar, Start, Explorer and the desktop
 - Removes preinstalled apps, and uninstalls programs with what they leave behind
-- Installs more than 200 apps and keeps them up to date
+- Installs more than 700 apps and keeps them up to date
 - Suggests what fits your PC and measures what you gained
 - Sets up NVIDIA, AMD and Intel for performance or picture quality with one click
 - Sets up each game and pauses background apps while you play
@@ -36,7 +37,7 @@ irm https://raw.githubusercontent.com/kuzey1337/RustDebloat/main/run.ps1 | iex
 - Builds a Windows install ISO with your settings in it
 - Keeps your own presets and never touches what you protect
 - Works from the command line too
-- English, Turkish, German, Spanish and French
+- 32 languages, and the setup asks for yours
 
 ![RustDebloat next to WinUtil, Win11Debloat and Optimizer](docs/comparison.png)
 
