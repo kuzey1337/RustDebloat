@@ -72,7 +72,11 @@ fn find_number(name: &str, prefix: &str) -> Option<u32> {
 }
 
 pub fn package(folder: &Path) -> Option<Image> {
-    let m = std::fs::read_to_string(folder.join("AppxManifest.xml")).ok()?;
+    let manifest = folder.join("AppxManifest.xml");
+    if !answers(&manifest) {
+        return None;
+    }
+    let m = std::fs::read_to_string(manifest).ok()?;
     let r = &m[m.find("Square44x44Logo=")? + 16..];
     let quote = r.chars().next().filter(|c| "\"'".contains(*c))?;
     let logo = folder.join(r[1..].split(quote).next()?);
@@ -134,10 +138,10 @@ pub fn file(path: &str) -> Option<Image> {
 
     let (path, order) =
         match path.rsplit_once(',').and_then(|(y, n)| Some((y.trim().to_string(), n.trim().parse::<i32>().ok()?))) {
-            Some(x) if !Path::new(&path).is_file() => x,
+            Some(x) if !is_file(&path) => x,
             _ => (path, 0),
         };
-    if !Path::new(&path).is_file() {
+    if !is_file(&path) {
         return None;
     }
     let g = wide(&path);

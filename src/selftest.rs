@@ -73,6 +73,7 @@ pub fn run(a: &[String]) -> i32 {
         }
         "tools" => {
             unsafe { std::env::set_var("RUSTDEBLOAT_TEST_JOURNAL", &folder) };
+            crate::common::check(&mut r);
             crate::insight::check(&mut r);
             crate::measure::check(&mut r);
             crate::hosts::check(&mut r);

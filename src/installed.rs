@@ -106,9 +106,7 @@ fn split_command(o: &Env, command: &str) -> (String, String) {
     }
     let lower = k.to_ascii_lowercase();
     let endings: Vec<usize> = lower.match_indices(".exe").map(|(i, _)| i + 4).collect();
-    if let Some(n) =
-        endings.iter().find(|n| k.is_char_boundary(**n) && Path::new(&k[..**n]).is_file()).or(endings.first())
-    {
+    if let Some(n) = endings.iter().find(|n| k.is_char_boundary(**n) && is_file(&k[..**n])).or(endings.first()) {
         let (exe, arg) = (&k[..*n], k[*n..].trim());
 
         let exe = if exe.contains('\\') {
@@ -161,7 +159,7 @@ pub fn generic_folder(name: &str) -> bool {
 }
 
 fn find_place(o: &Env, limits: &leftovers::Limits, recorded: &str, exe: &str, icon: &str) -> PathBuf {
-    let fits = |y: &Path| limits.safe(y) && y.is_dir();
+    let fits = |y: &Path| is_folder(y) && limits.safe(y);
     let y = clean_path(recorded);
     if fits(&y) {
         return y;
@@ -211,8 +209,11 @@ fn find_icon(o: &Env, recorded: &str, msi: Option<&str>, place: &Path, exe: &str
             .unwrap_or_default();
     }
 
-    let name = place.file_name().map(|a| place.join(format!("{}.exe", a.to_string_lossy()))).filter(|y| y.is_file());
-    name.map(|y| y.to_string_lossy().into_owned()).unwrap_or(exe.into())
+    let name = place
+        .file_name()
+        .map(|a| place.join(format!("{}.exe", a.to_string_lossy())))
+        .map(|y| y.to_string_lossy().into_owned());
+    name.filter(|y| is_file(y)).unwrap_or(exe.into())
 }
 
 fn read(o: &Env, limits: &leftovers::Limits, root: RootKey, key: &str, k: &Key) -> Option<Installed> {
@@ -262,7 +263,7 @@ fn read(o: &Env, limits: &leftovers::Limits, root: RootKey, key: &str, k: &Key) 
         date,
         icon: if hidden { String::new() } else { find_icon(o, &icon, msi, &place, &exe) },
         size: k.n("EstimatedSize").unwrap_or(0) as u64 * 1024,
-        lost: std::fs::symlink_metadata(&exe).is_err(),
+        lost: is_missing(&exe),
         system: is_component(&name, &s("Publisher")),
         place,
         exe,
@@ -298,6 +299,9 @@ pub fn all(o: &Env) -> Vec<Installed> {
 }
 
 fn steam_games(place: &Path) -> usize {
+    if !answers(place) {
+        return 0;
+    }
     std::fs::read_dir(place.join("steamapps"))
         .into_iter()
         .flatten()

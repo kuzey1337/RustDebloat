@@ -1,3 +1,4 @@
+use crate::common::answers;
 use std::path::Path;
 use std::sync::RwLock;
 
@@ -14,7 +15,8 @@ fn plain(y: &str) -> String {
 
 fn forms(y: &Path) -> Vec<String> {
     let mut l = vec![plain(&y.to_string_lossy())];
-    l.extend(std::fs::canonicalize(y).ok().map(|u| plain(&u.to_string_lossy())));
+    let whole = if answers(y) { std::fs::canonicalize(y).ok() } else { None };
+    l.extend(whole.map(|u| plain(&u.to_string_lossy())));
     l.dedup();
     l
 }

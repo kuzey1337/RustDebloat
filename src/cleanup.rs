@@ -301,11 +301,11 @@ pub fn paths(id: &str) -> Vec<PathBuf> {
         "wu" => vec![win("SoftwareDistribution\\Download")],
         _ => vec![],
     };
-    l.into_iter().filter(|y| y.is_absolute()).collect()
+    l.into_iter().filter(|y| y.is_absolute() && answers(y)).collect()
 }
 
 fn trash_bins() -> Vec<PathBuf> {
-    ('A'..='Z').map(|h| PathBuf::from(format!("{h}:\\$Recycle.Bin\\{}", sid()))).filter(|y| y.is_dir()).collect()
+    ('A'..='Z').map(|h| PathBuf::from(format!("{h}:\\$Recycle.Bin\\{}", sid()))).filter(|y| is_folder(y)).collect()
 }
 
 fn chromium(root: &Path) -> Vec<PathBuf> {

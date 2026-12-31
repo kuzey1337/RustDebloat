@@ -35,6 +35,7 @@ pub struct StartupItem {
     pub exe: String,
     pub app: Option<App>,
     pub is_open: bool,
+    pub lost: bool,
     pub cost: Option<Cost>,
 }
 impl StartupItem {
@@ -191,10 +192,14 @@ fn startup_programs(apps: &[App]) -> Vec<StartupItem> {
                     exe: String::new(),
                     app: Some(u.clone()),
                     is_open: d == 2 || d == 4,
+                    lost: false,
                     cost: None,
                 });
             }
         }
+    }
+    for b in l.iter_mut().filter(|b| !b.exe.is_empty()) {
+        b.lost = is_missing(&b.exe);
     }
     l.sort_by(|a, b| b.is_open.cmp(&a.is_open).then_with(|| sort_by_name(&a.name, &b.name)));
     l
@@ -225,6 +230,7 @@ fn key(l: &mut Vec<StartupItem>, root: &Key, path: &str, root_name: &str, sub: &
             is_open: is_approved(root, sub, &name),
             raw: format!("{root_name}/%CV%/Explorer/StartupApproved/{sub}|{name}|a|0"),
             app: None,
+            lost: false,
             cost: None,
             exe,
             name,
@@ -250,6 +256,7 @@ fn in_folder(l: &mut Vec<StartupItem>, path: &Path, root: &Key, root_name: &str)
             raw: format!("{root_name}/%CV%/Explorer/StartupApproved/StartupFolder|{name}|a|0"),
             exe: f.path().to_string_lossy().into_owned(),
             app: None,
+            lost: false,
             cost: None,
         });
     }
@@ -271,6 +278,9 @@ fn company(path: &str) -> Option<String> {
 }
 
 pub fn file_text(path: &str, field: &str) -> Option<String> {
+    if !answers(Path::new(path)) {
+        return None;
+    }
     let y = HSTRING::from(path);
     unsafe {
         let n = GetFileVersionInfoSizeW(&y, None);

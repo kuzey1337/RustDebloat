@@ -1,4 +1,6 @@
-use std::path::PathBuf;
+use std::path::{Component, Path, PathBuf, Prefix};
+use std::sync::Mutex;
+use std::time::{Duration, Instant};
 use windows::Win32::Foundation::*;
 use windows::Win32::Globalization::*;
 use windows::Win32::Security::Authorization::ConvertSidToStringSidW;
@@ -7,8 +9,13 @@ use windows::Win32::Security::Cryptography::{
     BCryptHashData,
 };
 use windows::Win32::Security::{GetTokenInformation, TOKEN_QUERY, TOKEN_USER, TokenUser};
+use windows::Win32::Storage::FileSystem::{
+    CreateFileW, FILE_FLAG_NO_BUFFERING, FILE_FLAGS_AND_ATTRIBUTES, FILE_SHARE_READ, FILE_SHARE_WRITE, OPEN_EXISTING,
+};
 use windows::Win32::System::Com::*;
 use windows::Win32::System::Environment::ExpandEnvironmentStringsW;
+use windows::Win32::System::IO::DeviceIoControl;
+use windows::Win32::System::Ioctl::IOCTL_STORAGE_CHECK_VERIFY2;
 use windows::Win32::System::SystemInformation::GetLocalTime;
 use windows::Win32::System::Threading::{GetCurrentProcess, OpenProcessToken};
 use windows::Win32::UI::Shell::*;
@@ -80,7 +87,7 @@ pub fn sha256(b: &[u8]) -> Res<String> {
     Ok(hex(&o))
 }
 
-pub fn sha256_file(path: &std::path::Path) -> Res<String> {
+pub fn sha256_file(path: &Path) -> Res<String> {
     use std::io::Read;
     let mut file = std::fs::File::open(path).map_err(io_error)?;
     let (mut hash, mut block, mut o) = (BCRYPT_HASH_HANDLE::default(), vec![0u8; 1 << 20], [0u8; 32]);
@@ -165,15 +172,11 @@ pub fn fold(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     for c in s.chars().flat_map(char::to_lowercase) {
         match c {
-            'ı' | 'î' | 'ï' | 'í' | 'ì' => out.push('i'),
-            'ç' | 'ć' | 'č' => out.push('c'),
-            'ğ' => out.push('g'),
-            'ş' | 'š' | 'ś' => out.push('s'),
-            'ö' | 'ô' | 'ó' | 'ò' | 'õ' | 'ø' => out.push('o'),
-            'ü' | 'û' | 'ú' | 'ù' => out.push('u'),
-            'â' | 'à' | 'á' | 'ä' | 'ã' | 'å' => out.push('a'),
-            'é' | 'è' | 'ê' | 'ë' => out.push('e'),
-            'ñ' => out.push('n'),
+            'ı' => out.push('i'),
+            'đ' => out.push('d'),
+            'ł' => out.push('l'),
+            'ø' => out.push('o'),
+            'ə' => out.push('e'),
             'ß' => out.push_str("ss"),
             'œ' => out.push_str("oe"),
             'æ' => out.push_str("ae"),
@@ -188,8 +191,132 @@ pub fn equal(a: &str, b: &str) -> bool {
     a.eq_ignore_ascii_case(b) || a.to_lowercase() == b.to_lowercase()
 }
 
+pub fn within<T: Send + 'static>(limit: Duration, work: impl FnOnce() -> T + Send + 'static) -> Option<T> {
+    let (tx, rx) = std::sync::mpsc::channel();
+    std::thread::spawn(move || tx.send(work()));
+    rx.recv_timeout(limit).ok()
+}
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Reply {
+    Fine,
+    Unknown,
+    Damaged,
+    Gone,
+}
+
+fn is_lost(code: u32) -> bool {
+    let lost =
+        [ERROR_NO_SUCH_DEVICE, ERROR_DEVICE_NOT_CONNECTED, ERROR_DEVICE_REMOVED, ERROR_NOT_READY, ERROR_DEV_NOT_EXIST];
+    lost.contains(&WIN32_ERROR(code))
+}
+
+fn has_left(drive: &str) -> bool {
+    let name = HSTRING::from(format!("\\\\.\\{drive}"));
+    let share = FILE_SHARE_READ | FILE_SHARE_WRITE;
+    unsafe {
+        let Ok(h) = CreateFileW(&name, 0, share, None, OPEN_EXISTING, FILE_FLAGS_AND_ATTRIBUTES(0), None) else {
+            return false;
+        };
+        let asked = DeviceIoControl(h, IOCTL_STORAGE_CHECK_VERIFY2, None, 0, None, 0, None, None);
+        let _ = CloseHandle(h);
+        asked.is_err_and(|e| is_lost(e.code().0 as u32 & 0xFFFF))
+    }
+}
+
+fn first_page(path: &Path) -> Reply {
+    use std::io::Read;
+    use std::os::windows::fs::OpenOptionsExt;
+    #[repr(align(4096))]
+    struct Page([u8; 4096]);
+    let mut page = Page([0; 4096]);
+    let opened = std::fs::OpenOptions::new().read(true).custom_flags(FILE_FLAG_NO_BUFFERING.0).open(path);
+    match opened.and_then(|mut f| f.read(&mut page.0)) {
+        Ok(_) => Reply::Fine,
+        Err(e) => match WIN32_ERROR(e.raw_os_error().unwrap_or(0) as u32) {
+            WIN32_ERROR(n) if is_lost(n) => Reply::Gone,
+            ERROR_IO_DEVICE | ERROR_CRC | ERROR_GEN_FAILURE => Reply::Damaged,
+            _ => Reply::Unknown,
+        },
+    }
+}
+
+pub fn answers(file: &Path) -> bool {
+    static DRIVES: Mutex<Vec<(String, Instant, bool)>> = Mutex::new(vec![]);
+    let Some(Component::Prefix(drive)) = file.components().next() else { return true };
+    let drive = match drive.kind() {
+        Prefix::Disk(c) | Prefix::VerbatimDisk(c) => format!("{}:", c.to_ascii_lowercase() as char),
+        _ => drive.as_os_str().to_string_lossy().to_lowercase(),
+    };
+    if std::env::var("SystemDrive").is_ok_and(|s| equal(&s, &drive)) {
+        return true;
+    }
+    #[cfg(feature = "selftest")]
+    if std::env::var("RUSTDEBLOAT_TEST_GONE").is_ok_and(|g| equal(&g, &drive)) {
+        return false;
+    }
+    let recent = |x: &&(String, Instant, bool)| x.0 == drive && x.1.elapsed() < Duration::from_secs(60);
+    if let Some(known) = DRIVES.lock().unwrap().iter().find(recent) {
+        return known.2;
+    }
+    let (path, name) = (file.to_path_buf(), drive.clone());
+    let ask = move || if has_left(&name) { Reply::Gone } else { first_page(&path) };
+    let reply = within(Duration::from_secs(8), ask).unwrap_or(Reply::Gone);
+    if matches!(reply, Reply::Fine | Reply::Gone) {
+        let mut l = DRIVES.lock().unwrap();
+        l.retain(|x| x.0 != drive);
+        l.push((drive, Instant::now(), reply == Reply::Fine));
+    }
+    matches!(reply, Reply::Fine | Reply::Unknown)
+}
+
+pub fn is_file(path: &str) -> bool {
+    answers(Path::new(path)) && Path::new(path).is_file()
+}
+
+pub fn is_folder(path: &Path) -> bool {
+    answers(path) && path.is_dir()
+}
+
+pub fn is_missing(path: &str) -> bool {
+    answers(Path::new(path)) && std::fs::symlink_metadata(path).is_err()
+}
+
 pub fn com() {
     unsafe {
         let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
     }
+}
+
+#[cfg(feature = "selftest")]
+pub fn check(r: &mut crate::selftest::Report) {
+    let slow = within(Duration::from_millis(60), || std::thread::sleep(Duration::from_secs(2)));
+    r.check(
+        slow.is_none() && within(Duration::from_secs(2), || 7) == Some(7),
+        "work that never ends is given up after a while",
+    );
+    let file = system32().join("notepad.exe");
+    let missing = system32().join("rustdebloat-no-such-file.exe");
+    r.check(
+        first_page(&file) == Reply::Fine && first_page(&missing) == Reply::Unknown && answers(&file),
+        "a drive that works is told apart from a file that is missing",
+    );
+    let before = std::env::var("RUSTDEBLOAT_TEST_GONE").unwrap_or_default();
+    unsafe { std::env::set_var("RUSTDEBLOAT_TEST_GONE", "q:") };
+    r.check(
+        !answers(Path::new("Q:\\a.exe"))
+            && !is_file("Q:\\a.exe")
+            && !is_folder(Path::new("\\\\?\\Q:\\a"))
+            && !is_missing("Q:\\a.exe")
+            && is_missing("C:\\no-such.exe"),
+        "nothing is said about files on a drive that doesn't answer",
+    );
+    unsafe { std::env::set_var("RUSTDEBLOAT_TEST_GONE", before) };
+    let begun = Instant::now();
+    r.check(
+        !has_left(&std::env::var("SystemDrive").unwrap()) && !has_left("q:") && begun.elapsed().as_millis() < 500,
+        "asking a drive whether it is there reads nothing from it",
+    );
+    let drives: Vec<String> = ('D'..='Z').map(|c| format!("{c}:\\")).filter(|d| Path::new(d).is_dir()).collect();
+    r.write(format!("  other drives here: {}", drives.join(" ")));
 }

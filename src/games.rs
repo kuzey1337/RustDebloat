@@ -63,14 +63,18 @@ fn steam_folders() -> Vec<PathBuf> {
     if l.is_empty() {
         l.push(home.join("steamapps"));
     }
+    l.retain(|k| files_in(k, "appmanifest_", ".acf").first().is_none_or(|f| answers(f)));
     l
 }
 
 pub fn steam_shaders() -> Vec<PathBuf> {
-    steam_folders().into_iter().map(|y| y.join("shadercache")).filter(|y| y.is_dir()).collect()
+    steam_folders().into_iter().map(|y| y.join("shadercache")).filter(|y| is_folder(y)).collect()
 }
 
 fn files_in(k: &Path, start: &str, end: &str) -> Vec<PathBuf> {
+    if !answers(k) {
+        return vec![];
+    }
     let fits = |y: &PathBuf| {
         let name = y.file_name().map(|n| n.to_string_lossy().to_lowercase()).unwrap_or_default();
         name.starts_with(start) && name.ends_with(end)
@@ -277,13 +281,13 @@ pub fn all(own: &[String]) -> Vec<Game> {
     l.extend(riot());
     l.extend(registry_games());
     l.extend(own.iter().filter_map(|y| own_game(y)));
-    l.retain(|g| !g.name.is_empty() && g.folder.is_dir());
+    l.retain(|g| !g.name.is_empty() && is_folder(&g.folder));
     for g in &mut l {
         if g.exe.is_empty() || g.store == "Epic Games" {
             g.exe = main_exe(&g.folder).unwrap_or(std::mem::take(&mut g.exe));
         }
     }
-    l.retain(|g| Path::new(&g.exe).is_file());
+    l.retain(|g| is_file(&g.exe));
     let mut seen = HashSet::new();
     l.retain(|g| seen.insert(g.id.clone()));
     l.sort_by(|a, b| sort_by_name(&a.name, &b.name));

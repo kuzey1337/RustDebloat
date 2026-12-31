@@ -144,7 +144,7 @@ fn lower(y: &Path) -> String {
     y.to_string_lossy().trim_end_matches('\\').to_lowercase()
 }
 fn long(y: &Path) -> Option<String> {
-    let u = std::fs::canonicalize(y).ok()?;
+    let u = if answers(y) { std::fs::canonicalize(y).ok()? } else { return None };
     let u = u.to_string_lossy();
     Some(u.strip_prefix(r"\\?\").unwrap_or(&u).trim_end_matches('\\').to_lowercase())
 }
@@ -459,7 +459,7 @@ struct Other {
 fn the_rest(o: &Env, trace: &Trace) -> Vec<Other> {
     installed::all(o)
         .into_iter()
-        .filter(|p| p.id != trace.id && (!p.lost || p.hidden || p.place.is_dir() && !trace.inside(&p.place)))
+        .filter(|p| p.id != trace.id && (!p.lost || p.hidden || is_folder(&p.place) && !trace.inside(&p.place)))
         .map(|p| {
             let mut paths = vec![p.place.clone()];
             if !p.lost && !p.exe.is_empty() && !inside(&p.exe, &o.win) {
@@ -776,7 +776,7 @@ pub fn lookup(trace: &Trace, o: &Env) -> Vec<Leftover> {
             && p.lost
             && !p.hidden
             && trace.inside(Path::new(&p.exe))
-            && (!p.place.is_dir() || trace.inside(&p.place))
+            && (!is_folder(&p.place) || trace.inside(&p.place))
     }) {
         if let Some((root, a)) = installed::parse(&p.id) {
             record(root, format!("{UNINSTALL}{a}"), &cf!("Dead entry left in the uninstall list: {0}", p.name), None);

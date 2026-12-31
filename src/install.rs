@@ -208,7 +208,7 @@ fn browsers() -> Vec<Entry> {
             let read = |path: &str| all.look(path).and_then(|k| k.s("")).unwrap_or_default();
             let exe = icon_path(&read(&format!("{key}\\shell\\open\\command")));
             let name = read(&key).trim().to_string();
-            if !name.is_empty() && Path::new(&exe).is_file() && !l.iter().any(|e| equal(&e.found.name, &name)) {
+            if !name.is_empty() && is_file(&exe) && !l.iter().any(|e| equal(&e.found.name, &name)) {
                 l.push(Entry::new(&key, Found { name, icon: exe, ..Default::default() }));
             }
         }
@@ -240,7 +240,7 @@ fn portable() -> Vec<Entry> {
         let command = expand_env(&k.s(&name)?);
         let exe = command.trim_start_matches('"').split('"').next()?;
         let end = exe.to_lowercase().find(".exe")? + 4;
-        let icon = exe.get(..end).filter(|y| Path::new(y).is_file())?.to_string();
+        let icon = exe.get(..end).filter(|y| is_file(y))?.to_string();
         Some(Entry::new("", Found { name, icon, ..Default::default() }))
     };
     k.names().into_iter().filter_map(entry).collect()

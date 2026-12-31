@@ -176,12 +176,12 @@ fn real_places() -> Vec<(PathBuf, usize)> {
     let mut l: Vec<(PathBuf, usize)> = [&FOLDERID_Desktop, &FOLDERID_Downloads, &FOLDERID_Documents]
         .iter()
         .map(|id| (folder(id), 2))
-        .filter(|p| p.0.is_absolute())
+        .filter(|p| p.0.is_absolute() && answers(&p.0))
         .collect();
     let drives = unsafe { GetLogicalDrives() };
     for n in (0..26u8).filter(|n| drives >> n & 1 == 1) {
         let root = format!("{}:\\", (b'A' + n) as char);
-        if unsafe { GetDriveTypeW(&HSTRING::from(&root)) } == FIXED {
+        if unsafe { GetDriveTypeW(&HSTRING::from(&root)) } == FIXED && answers(Path::new(&root)) {
             l.push((root.into(), 2));
         }
     }

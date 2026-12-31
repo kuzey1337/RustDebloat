@@ -463,7 +463,7 @@ impl Item {
 
     pub fn reveal_path(&self) -> Option<PathBuf> {
         if let Some(p) = self.desktop() {
-            return Some(p.place.clone()).filter(|y| y.is_dir());
+            return Some(p.place.clone()).filter(|y| is_folder(y));
         }
         let found = self.game.as_ref().map(|g| g.exe.clone().into());
         if let Some(y) = found.or(self.portable.as_ref().map(|p| p.exe.clone())) {
@@ -1154,7 +1154,8 @@ impl Ui {
     fn found_items(&self, s: &ScanResult) -> Vec<Item> {
         let updates = self.newer.iter().map(|x| update_item(s, x, self.prefs.holds(&x.id, &x.to)));
         let games = self.games.iter().flatten().map(|g| gaming::item(s, g));
-        let portable = self.portables.iter().flatten().filter(|p| p.target.exists()).map(portable::item);
+        let portable =
+            self.portables.iter().flatten().filter(|p| answers(&p.target) && p.target.exists()).map(portable::item);
         updates.chain(games).chain(portable).collect()
     }
 
@@ -1934,12 +1935,11 @@ impl Ui {
                     if b.cost.is_some() {
                         add(&mut info, c!("Measured"), lang::date(&last.impact_time), TEXT);
                     }
-                    let missing = !b.exe.is_empty() && !std::path::Path::new(&b.exe).exists();
                     add(
                         &mut info,
                         c!("File"),
-                        if missing { cf!("{0} (file missing)", b.exe) } else { b.exe.clone() },
-                        if missing { YELLOW } else { TEXT },
+                        if b.lost { cf!("{0} (file missing)", b.exe) } else { b.exe.clone() },
+                        if b.lost { YELLOW } else { TEXT },
                     );
                     add(&mut technical, c!("Source"), lang::translate(b.source).into(), TEXT);
                     add(
@@ -4286,7 +4286,7 @@ fn build_items(s: &ScanResult, awaiting: &HashMap<String, bool>) -> Vec<Item> {
         let desc = match (&b.app, b.exe.as_str()) {
             (Some(_), _) => c!("Store app").into(),
             (_, "") => c!("Empty command").into(),
-            (_, e) if !std::path::Path::new(e).exists() => c!("Its file is gone, entry does nothing").into(),
+            _ if b.lost => c!("Its file is gone, entry does nothing").into(),
             (_, e) if !b.company.is_empty() => format!("{}, {}", b.company, e.rsplit('\\').next().unwrap_or(e)),
             (_, e) => e.rsplit('\\').next().unwrap_or(e).into(),
         };
