@@ -45,6 +45,9 @@ const HELP: &str = "RustDebloat from the command line
   RustDebloat.exe --version
   RustDebloat.exe --help
 
+  RustDebloat.exe --setup [--quiet]      install it for this account
+  RustDebloat.exe --uninstall [--quiet]  and take it away again
+
 Windows asks for permission once, unless the console already runs as
 administrator. The exit code is 0 when all went well, 1 when something
 failed, 2 for a wrong command and 3 when permission wasn't given.
@@ -123,6 +126,12 @@ impl Output {
             let _ = f.write_all(format!("{}  {line}", timestamp()).as_bytes());
         }
     }
+}
+
+pub fn report(result: Res<()>) -> i32 {
+    let Err(e) = result else { return DONE };
+    Output::new().say(&e);
+    FAILED
 }
 
 struct Runner {

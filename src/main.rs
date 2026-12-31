@@ -97,8 +97,8 @@ fn main() {
         Some("--selftest") => selftest::run(&a),
         #[cfg(feature = "selftest")]
         Some("install" | "upgrade" | "show" | "list") => selftest_pages::winget(&a),
-        s => match setup::asked(&a) {
-            Some(step) => setup::run(step),
+        s => match setup::asked(&a, std::path::Path::new(&common::exe_path())) {
+            Some((step, quiet)) => setup::run(step, quiet),
             None => run_ui(s == Some("--watch"), s.map(PathBuf::from).filter(|y| a.len() == 1 && profile::is_file(y))),
         },
     };

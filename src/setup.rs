@@ -5,7 +5,7 @@ use crate::reg::{Key, RegValue};
 use crate::render::{Align, Painter, heading, rect};
 use crate::theme::{self, BACKDROP, MUTED, RED, TEXT};
 use crate::ui::{Action, Area};
-use crate::{admin, c, cf, command, executor, icon, lang, profile, task, update, window};
+use crate::{admin, c, cf, cli, command, executor, icon, lang, profile, task, update, window};
 use serde_json::json;
 use std::cell::RefCell;
 use std::os::windows::process::CommandExt;
@@ -62,12 +62,31 @@ fn same(a: &str, b: &Path) -> bool {
 
 impl Places {
     fn own() -> Places {
+        #[cfg(feature = "selftest")]
+        if let Some(f) = std::env::var_os("RUSTDEBLOAT_TEST_PLACES") {
+            return Places::under(Path::new(&f));
+        }
         Places {
             home: folder(&FOLDERID_LocalAppData).join("Programs").join(NAME),
             menu: folder(&FOLDERID_Programs),
             desktop: folder(&FOLDERID_Desktop),
             key: format!("Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{NAME}"),
             classes: "Software\\Classes".into(),
+        }
+    }
+    #[cfg(feature = "selftest")]
+    fn under(folder: &Path) -> Places {
+        let at = |name: &str| {
+            let f = folder.join(name);
+            let _ = std::fs::create_dir_all(&f);
+            f
+        };
+        Places {
+            home: at("home & co").join(NAME),
+            menu: at("menu"),
+            desktop: at("desktop"),
+            key: "Software\\RustDebloatTestSetup".into(),
+            classes: "Software\\RustDebloatTestClasses".into(),
         }
     }
     fn kind(&self) -> String {
@@ -93,13 +112,15 @@ impl Places {
     }
 }
 
-pub fn asked(a: &[String]) -> Option<Step> {
-    let exe = PathBuf::from(exe_path());
-    match a {
-        [one] if one == "--uninstall" => Some(Step::Remove),
-        [] if is_setup(&exe) => Some(Step::Language),
-        _ => None,
-    }
+pub fn asked(a: &[String], exe: &Path) -> Option<(Step, bool)> {
+    let rest: Vec<&str> = a.iter().map(String::as_str).filter(|m| *m != "--quiet").collect();
+    let step = match rest[..] {
+        ["--uninstall"] => Step::Remove,
+        ["--setup"] => Step::Language,
+        [] if is_setup(exe) => Step::Language,
+        _ => return None,
+    };
+    Some((step, rest.len() < a.len()))
 }
 pub fn is_setup(exe: &Path) -> bool {
     exe.file_stem().is_some_and(|s| s.to_string_lossy().to_lowercase().contains("setup"))
@@ -171,6 +192,7 @@ fn register(p: &Places, version: &str) -> Res<()> {
         ("DisplayIcon", exe.display().to_string()),
         ("InstallLocation", p.home.display().to_string()),
         ("UninstallString", format!("\"{}\" --uninstall", exe.display())),
+        ("QuietUninstallString", format!("\"{}\" --uninstall --quiet", exe.display())),
         ("URLInfoAbout", PAGE.to_string()),
     ] {
         k.write(name, &RegValue::string(1, &text))?;
@@ -492,10 +514,22 @@ fn size(h: HWND, dpi: u32) -> (i32, i32) {
     (r.right - r.left, r.bottom - r.top)
 }
 
-pub fn run(step: Step) -> i32 {
+fn work(p: &Places, step: Step) -> Res<()> {
+    match step {
+        Step::Remove if in_use() => Err(c!("Close RustDebloat and try again.").into()),
+        Step::Remove => remove(p, std::process::id()),
+        _ => install(p, &PathBuf::from(exe_path()), p.is_mine(&p.links()[1])),
+    }
+}
+
+pub fn run(step: Step, quiet: bool) -> i32 {
     com();
     Prefs::read();
-    match open(step, Places::own(), true) {
+    let places = Places::own();
+    if quiet {
+        return cli::report(work(&places, step));
+    }
+    match open(step, places, true) {
         Ok(_) => {
             let mut m = MSG::default();
             unsafe {
@@ -706,24 +740,70 @@ fn check_window(r: &mut crate::selftest::Report, places: Places) {
 }
 
 #[cfg(feature = "selftest")]
+fn waits(done: &dyn Fn() -> bool) -> bool {
+    let last = std::time::Instant::now() + std::time::Duration::from_secs(20);
+    while !done() && std::time::Instant::now() < last {
+        std::thread::sleep(std::time::Duration::from_millis(100));
+    }
+    done()
+}
+
+#[cfg(feature = "selftest")]
+fn check_quiet(r: &mut crate::selftest::Report, folder: &Path) {
+    let folder = folder.join("quiet");
+    let p = Places::under(&folder);
+    let start = |exe: &Path, a: &[&str]| {
+        let done = std::process::Command::new(exe).args(a).env("RUSTDEBLOAT_TEST_PLACES", &folder).output().unwrap();
+        (done.status.code().unwrap_or(-1), String::from_utf8_lossy(&done.stdout).trim().to_string())
+    };
+    let from = folder.join("kuzey1337.RustDebloat.exe");
+    std::fs::copy(exe_path(), &from).unwrap();
+    let first = start(&from, &["--setup", "--quiet"]);
+    let [menu, desktop] = p.links();
+    r.check(first == (0, String::new()) && p.exe().exists(), format!("it installs without a window {first:?}"));
+    r.check(p.is_mine(&menu) && !desktop.exists(), "a quiet setup leaves the desktop alone");
+    link(&desktop, &p.exe()).unwrap();
+    let again = start(&from, &["--setup", "--quiet"]);
+    r.check(again.0 == 0 && p.is_mine(&desktop), format!("a newer version keeps the desktop shortcut {again:?}"));
+    let command = Key::hkcu().look(&p.key).and_then(|k| k.s("QuietUninstallString")).unwrap_or_default();
+    r.check(
+        command == format!("\"{}\" --uninstall --quiet", p.exe().display()),
+        format!("Windows knows how: {command}"),
+    );
+    let busy = in_use();
+    let gone = start(&p.exe(), &["--uninstall", "--quiet"]);
+    if busy {
+        r.check(gone.0 == 1 && !gone.1.is_empty() && p.exe().exists(), format!("an open window stops it {gone:?}"));
+        r.check(remove(&p, 0).is_ok(), "and it goes afterwards");
+    } else {
+        r.check(gone == (0, String::new()), format!("it goes without a window {gone:?}"));
+    }
+    let nothing = || !p.home.exists() && !menu.exists() && !desktop.exists() && Key::hkcu().look(&p.key).is_none();
+    r.check(waits(&nothing), "and leaves nothing behind");
+}
+
+#[cfg(feature = "selftest")]
 pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
-    let at = |name: &str| {
-        let f = folder.join(name);
-        let _ = std::fs::create_dir_all(&f);
-        f
-    };
-    let key = "Software\\RustDebloatTestSetup".to_string();
-    let classes = "Software\\RustDebloatTestClasses".to_string();
-    let places = || Places {
-        home: at("home & co").join(NAME),
-        menu: at("menu"),
-        desktop: at("desktop"),
-        key: key.clone(),
-        classes: classes.clone(),
-    };
+    let places = || Places::under(folder);
+    let Places { key, classes, .. } = places();
     check_window(r, places());
     let names = [("RustDebloat-Setup.exe", true), ("rustdebloat-setup (1).exe", true), (FILE, false)];
     r.check(names.iter().all(|(n, yes)| is_setup(Path::new(n)) == *yes), "only the setup file opens the setup");
+
+    let read = |a: &[&str], exe: &str| asked(&a.iter().map(|m| m.to_string()).collect::<Vec<_>>(), Path::new(exe));
+    r.check(
+        read(&[], "RustDebloat-Setup.exe") == Some((Step::Language, false))
+            && read(&["--quiet"], "RustDebloat-Setup.exe") == Some((Step::Language, true))
+            && read(&["--setup", "--quiet"], "kuzey1337.RustDebloat.exe") == Some((Step::Language, true))
+            && read(&["--uninstall"], FILE) == Some((Step::Remove, false))
+            && read(&["--uninstall", "--quiet"], FILE) == Some((Step::Remove, true)),
+        "the setup is found by its name and by what it is told",
+    );
+    r.check(
+        [&["--quiet"][..], &[], &["--setup", "now"], &["--watch"]].iter().all(|a| read(a, FILE).is_none()),
+        "anything else opens the program",
+    );
+    check_quiet(r, folder);
 
     let from = folder.join("RustDebloat-Setup.exe");
     std::fs::copy(system32().join("ping.exe"), &from).unwrap();
@@ -820,15 +900,8 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     r.check(p.exe().exists(), "the file waits for the program to close");
     let _ = running.kill();
     let _ = running.wait();
-    let wait = |done: &dyn Fn() -> bool| {
-        let last = std::time::Instant::now() + std::time::Duration::from_secs(20);
-        while !done() && std::time::Instant::now() < last {
-            std::thread::sleep(std::time::Duration::from_millis(100));
-        }
-        done()
-    };
     let files = || std::fs::read_dir(&p.home).map(|l| l.count()).unwrap_or(0);
-    r.check(wait(&|| files() == 1), "only the file that isn't ours is left");
+    r.check(waits(&|| files() == 1), "only the file that isn't ours is left");
     let _ = std::fs::remove_file(p.home.join("notes.txt"));
     let other = |k: &str, text: &str| {
         let _ = Key::hkcu().make(&format!("{classes}\\{k}")).and_then(|k| k.write("", &RegValue::string(1, text)));
@@ -837,7 +910,7 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
         other(".rustdebloat", "Another.App");
         remove(&p, running.id())
     });
-    r.check(whole.is_ok() && wait(&|| !p.home.exists()), format!("nothing is left of it {whole:?}"));
+    r.check(whole.is_ok() && waits(&|| !p.home.exists()), format!("nothing is left of it {whole:?}"));
     r.check(of(".rustdebloat") == "Another.App", "a choice made for another program stays");
     let _ = Key::hkcu().delete_branch(&classes);
 }
