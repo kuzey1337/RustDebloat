@@ -620,7 +620,7 @@ fn with_winget(a: &StoreApp, notify: Notify) -> Res<End> {
     let exe = winget().ok_or_else(|| c!("WinGet isn't on this PC.").to_string())?;
     let id = a.item_id();
     let source = Source::ask(&exe, &a.id)?;
-    let (mut ready, mut fetched) = (false, vec![]);
+    let (mut ready, mut fetched, mut refused) = (false, vec![], None);
     if let Some(s) = source {
         for need in s.needs.iter().filter(|n| !stopped() && !on_this_pc(&exe, n)) {
             if let Ok(Some(other)) = Source::ask(&exe, need) {
@@ -630,7 +630,10 @@ fn with_winget(a: &StoreApp, notify: Notify) -> Res<End> {
         }
         if !stopped() {
             ready = match s.fetch(&id, &a.name, notify) {
-                Err(Trouble::Refused(n)) if n != 404 && n != 410 => false,
+                Err(t @ Trouble::Refused(_)) => {
+                    refused = Some(t.text());
+                    false
+                }
                 other => other.map_err(|t| t.text())?,
             };
         }
@@ -664,7 +667,8 @@ fn with_winget(a: &StoreApp, notify: Notify) -> Res<End> {
         -1 => return Err(output),
         _ => {}
     }
-    let (mut note, restart) = ending(code as u32, &output)?;
+    let result = ending(code as u32, &output);
+    let (mut note, restart) = result.map_err(|e| refused.filter(|_| !installing.get()).unwrap_or(e))?;
     if a.update && !note.is_empty() {
         note = c!("It was already up to date.").into();
     }

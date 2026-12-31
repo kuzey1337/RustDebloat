@@ -68,7 +68,7 @@ fn serve(mut link: TcpStream, log: &Mutex<Vec<String>>, base: &str) -> Option<()
         return head("404 Not Found", "Content-Length: 0\r\n".into());
     }
     if path.starts_with("/refused/") {
-        return head("403 Forbidden", "Content-Length: 0\r\n".into());
+        return head("404 Not Found", "Content-Length: 0\r\n".into());
     }
     if path.starts_with("/dead/") {
         return None;
