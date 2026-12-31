@@ -13,6 +13,7 @@ pub struct Image {
     pub width: u32,
     pub height: u32,
     pub bytes: Arc<Vec<u8>>,
+    packed: Option<&'static [u8]>,
 }
 
 thread_local! { static FACTORY: Option<IWICImagingFactory> = unsafe { CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER).ok() }; }
@@ -44,12 +45,24 @@ fn take(source: &IWICBitmapSource, most: u32) -> Result<Image> {
         }
         let mut b = vec![0u8; (width * height * 4) as usize];
         s.CopyPixels(std::ptr::null(), width * 4, &mut b)?;
-        Ok(Image { width, height, bytes: Arc::new(b) })
+        Ok(Image { width, height, bytes: Arc::new(b), packed: None })
     }
 }
 
 impl Image {
+    pub fn packed(bytes: &'static [u8]) -> Option<Image> {
+        let number = |from: usize| Some(u32::from_be_bytes(bytes.get(from..from + 4)?.try_into().ok()?));
+        Some(Image { width: number(16)?, height: number(20)?, bytes: Arc::default(), packed: Some(bytes) })
+    }
+
+    pub fn key(&self) -> usize {
+        self.packed.map_or(self.bytes.as_ptr(), |p| p.as_ptr()) as usize
+    }
+
     pub fn set_scale(&self, px: u32) -> Result<Image> {
+        if let Some(bytes) = self.packed {
+            return picture(bytes).ok_or_else(windows::core::Error::from_thread)?.set_scale(px);
+        }
         if self.width.max(self.height) <= px {
             return Ok(self.clone());
         }

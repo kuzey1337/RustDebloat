@@ -229,7 +229,8 @@ fn store(r: &mut Report, s: &mut Stage, folder: &Path) {
         format!("browsers here and in the list: {web:?}"),
     );
     s.shoot("1-browsers");
-    r.check(s.click(Action::Filter(10)) && s.rows().len() > 15, format!("{} apps written in Rust", s.rows().len()));
+    let rust = s.a.filters.iter().position(|f| f.0 == "Written in Rust").unwrap();
+    r.check(s.click(Action::Filter(rust)) && s.rows().len() > 15, format!("{} apps written in Rust", s.rows().len()));
     select(s, "HuhDept/WinRust");
     r.check(
         s.a.frame.regions.iter().any(|b| b.e == Action::Website)

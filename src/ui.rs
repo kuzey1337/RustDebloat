@@ -274,15 +274,17 @@ const STARTUP_FILTERS: [Filter; 5] = [
 ];
 
 pub const UPDATES: usize = 1;
-const STORE_FILTERS: [Filter; 13] = [
+const STORE_FILTERS: [Filter; 15] = [
     ("All", |k| !matches!(k.kind, "update" | "held")),
     ("Updates", |k| matches!(k.kind, "update" | "held")),
     ("Browsers", |k| k.tag == "web"),
     ("Chat", |k| k.tag == "chat"),
     ("Media", |k| k.tag == "media"),
-    ("Tools", |k| k.tag == "tools"),
-    ("Security", |k| k.tag == "security"),
+    ("Design", |k| k.tag == "design"),
     ("Office", |k| k.tag == "office"),
+    ("Tools", |k| k.tag == "tools"),
+    ("System", |k| k.tag == "system"),
+    ("Security", |k| k.tag == "security"),
     ("Developer", |k| k.tag == "dev"),
     ("Runtimes", |k| k.tag == "runtime"),
     ("Written in Rust", |k| k.store.as_ref().is_some_and(|a| a.rust)),
@@ -1400,7 +1402,7 @@ impl Ui {
                     IconJob::Package(k) => icon::package(&k),
                     IconJob::FromFile(y) => icon::file(&y),
                 };
-                h.send(Message::Image(n, i, r.or_else(|| own.and_then(icon::picture))));
+                h.send(Message::Image(n, i, r.or_else(|| own.and_then(Image::packed))));
             }
         });
     }

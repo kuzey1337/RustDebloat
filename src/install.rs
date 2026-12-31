@@ -19,13 +19,15 @@ use windows::core::{HSTRING, PCWSTR};
 pub const PREFIX: &str = "store:";
 pub const UPDATE: &str = "update:";
 const LOOKUP: &str = "--exact --source winget --accept-source-agreements --disable-interactivity";
-pub const TAGS: [(&str, &str, char); 9] = [
+pub const TAGS: [(&str, &str, char); 11] = [
     ("web", "Browsers", '\u{E774}'),
     ("chat", "Chat", '\u{E8BD}'),
     ("media", "Media", '\u{E768}'),
-    ("tools", "Tools", '\u{E90F}'),
-    ("security", "Security", '\u{E72E}'),
+    ("design", "Design", '\u{E790}'),
     ("office", "Office", '\u{E8A5}'),
+    ("tools", "Tools", '\u{E90F}'),
+    ("system", "System", '\u{E7F4}'),
+    ("security", "Security", '\u{E72E}'),
     ("dev", "Developer", '\u{E943}'),
     ("runtime", "Runtimes", '\u{E950}'),
     ("rust", "Written in Rust", '\u{E9F5}'),
@@ -765,7 +767,7 @@ pub fn perform(a: &StoreApp, notify: Notify) -> bool {
 pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     let cat = crate::engine::Catalog::load().unwrap();
     let ids: std::collections::HashSet<String> = cat.store.iter().map(|a| a.id.to_lowercase()).collect();
-    r.check(ids.len() == cat.store.len() && ids.len() > 200, format!("{} different apps to install", ids.len()));
+    r.check(ids.len() == cat.store.len() && ids.len() > 700, format!("{} different apps to install", ids.len()));
     r.check(
         TAGS.iter().all(|t| cat.store.iter().any(|a| a.tag == t.0)) && cat.store.iter().all(|a| !a.desc.is_empty()),
         "every group has apps and every app has a description",

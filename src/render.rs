@@ -428,7 +428,7 @@ impl Painter {
     }
     pub fn image(&mut self, original: &Image, k: Rect) {
         let px = (k.w.max(k.h) * self.scale).round() as u32;
-        let key = (original.bytes.as_ptr() as usize, px);
+        let key = (original.key(), px);
         if !self.images.contains_key(&key) {
             let (Some(h), Ok(r)) = (&self.target, original.set_scale(px)) else { return };
             let props = D2D1_BITMAP_PROPERTIES {
