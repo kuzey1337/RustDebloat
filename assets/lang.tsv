@@ -836,8 +836,6 @@ Radeon Anti-Lag	Radeon Anti-Lag	Radeon Anti-Lag	Radeon Anti-Lag	Radeon Anti-Lag
 Radeon Chill	Radeon Chill	Radeon Chill	Radeon Chill	Radeon Chill
 Radio	Radyo	Radio	Radio	Radio
 RAM	RAM	RAM	RAM	RAM
-RAM and processes also depend on the apps you have open.	RAM ve işlem sayısı açık olan uygulamalara da bağlı.	RAM und Prozesse hängen auch von den geöffneten Programmen ab.	La RAM y los procesos también dependen de las apps que tengas abiertas.	La RAM et les processus dépendent aussi des applis ouvertes.
-RAM in use	Kullanılan RAM	Belegter RAM	RAM en uso	RAM utilisée
 RAR and ZIP archives, trial version	RAR ve ZIP arşivleri, deneme sürümü	RAR- und ZIP-Archive, Testversion	Archivos RAR y ZIP, versión de prueba	Archives RAR et ZIP, version d'essai
 Read startup impact	Açılış etkisini oku	Startauswirkung lesen	Leer impacto de inicio	Lire l'impact au démarrage
 Reading how long Windows takes to start	Windows'un ne kadar sürede açıldığı okunuyor	Startzeit von Windows wird gelesen	Leyendo cuánto tarda Windows en arrancar	Lecture du temps de démarrage de Windows
@@ -911,7 +909,6 @@ Right-click menu or open command	Sağ tık menüsü ya da açma komutu	Rechtskli
 Risk	Risk	Risiko	Riesgo	Risque
 Risky	Riskli	Riskant	Arriesgado	Risqué
 Rules you or your programs added are removed, programs may ask for permission again.	Senin ya da programların eklediği kurallar silinir, programlar yeniden izin isteyebilir.	Regeln von dir oder deinen Programmen verschwinden, Programme fragen evtl. erneut.	Se quitan las reglas añadidas por ti o tus programas, que quizá vuelvan a pedir permiso.	Les règles ajoutées par vous ou vos programmes sont retirées, ils peuvent redemander l'autorisation.
-Running processes	Çalışan işlem	Laufende Prozesse	Procesos en ejecución	Processus en cours
 Runs a program shut off from the rest	Programı diğerlerinden ayrı çalıştırır	Startet Programme abgeschottet	Ejecuta programas aislados	Lance un programme isolé
 Runs AI models on this PC	Yapay zekâ modelini bu bilgisayarda çalıştırır	KI-Modelle auf diesem PC	Modelos de IA en este PC	Modèles d'IA sur ce PC
 Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Windows'un olduğu sürücüde çevrimiçi chkdsk taraması yapar. Yalnız kapalıyken düzelecek bir şey varsa söyler, zorlamaz.	Prüft das Windows-Laufwerk online mit chkdsk. Was nur offline zu beheben ist, wird gemeldet und nicht erzwungen.	Hace un análisis chkdsk en línea de la unidad de Windows. Si algo solo se arregla sin conexión, te lo dice y no fuerza nada.	Lance une analyse chkdsk en ligne du lecteur Windows. Si une erreur ne se corrige que hors ligne, vous en êtes informé et rien n'est forcé.

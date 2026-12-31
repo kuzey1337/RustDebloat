@@ -12,7 +12,7 @@ use crate::impact::Level;
 use crate::install::{self, Found, Newer, StoreApp};
 use crate::journal::{BACK, Record};
 use crate::leftovers::{self, Leftover, Trace};
-use crate::measure::Snapshot;
+
 use crate::own::{Kept, Opening};
 use crate::portable::{self, Portable};
 use crate::prefs::{self, Prefs, RESTORE_MODES, RestoreMode};
@@ -741,7 +741,7 @@ pub struct Ui {
     pub prefs: Prefs,
     pub contents: Vec<(&'static str, Vec<Part>)>,
     pub disk: Option<(u64, u64)>,
-    pub now: Option<Snapshot>,
+    pub free_disk: u64,
     pub bios: Option<Bios>,
     pub newer: Vec<Newer>,
     pub release: Option<Release>,
@@ -822,7 +822,7 @@ impl Ui {
             prefs,
             contents: vec![],
             disk: None,
-            now: None,
+            free_disk: 0,
             bios: None,
             newer: vec![],
             release: None,

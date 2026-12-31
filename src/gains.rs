@@ -1,6 +1,6 @@
 use crate::cleanup::format_size;
 use crate::frame::*;
-use crate::measure::{self, Before, Snapshot};
+use crate::measure::{self, Before};
 use crate::render::*;
 use crate::screens::MEDIUM;
 use crate::ui::*;
@@ -9,6 +9,7 @@ use serde_json::json;
 use std::collections::HashSet;
 
 const CELLS: f32 = 84.0;
+const DISK_NOISE: u64 = 100 << 20;
 
 pub struct Cell {
     name: &'static str,
@@ -23,25 +24,28 @@ pub struct Gains {
     pub cells: Vec<Cell>,
 }
 
+pub fn dropped(now: u64, was: u64) -> bool {
+    now + was.div_ceil(100) < was
+}
+
 fn seconds(ms: u32) -> String {
     cf!("{0} s", lang::decimal(format!("{:.1}", ms as f32 / 1000.0)))
 }
 
 impl Ui {
     pub fn note_before(&mut self) {
-        if let Some(s) = self.last.as_ref().filter(|_| self.prefs.before.is_empty()) {
-            self.prefs.before = Before::now(s.at_startup()).text();
+        if self.last.is_some() && self.prefs.before.is_empty() {
+            self.prefs.before = Before::now().text();
             self.prefs.write();
         }
     }
 
     pub fn measure_now(&mut self) {
-        self.now = self.last.as_ref().map(|s| Snapshot::take(s.at_startup()));
+        self.free_disk = measure::free_disk();
     }
 
     pub fn gains(&self) -> Option<Gains> {
-        let (s, now, before) = (self.last.as_ref()?, self.now?, Before::parse(&self.prefs.before)?);
-        let was = before.at;
+        let (s, now, before) = (self.last.as_ref()?, self.free_disk, Before::parse(&self.prefs.before)?);
         let cell = |name: &'static str, now: String, was: String, better: bool| Cell {
             name,
             now,
@@ -51,25 +55,19 @@ impl Ui {
         let (first, last) = measure::boot_times(s.journal.metrics.as_ref(), &before.utc);
         let text = |ms: Option<u32>| ms.map(seconds);
         let cells = vec![
-            cell(c!("RAM in use"), format_size(now.ram), format_size(was.ram), now.ram < was.ram),
-            cell(
-                c!("Running processes"),
-                now.processes.to_string(),
-                was.processes.to_string(),
-                now.processes < was.processes,
-            ),
             cell(
                 c!("Windows startup"),
                 text(last).unwrap_or("—".into()),
                 text(first).unwrap_or_default(),
-                first.zip(last).is_some_and(|(a, b)| b < a),
+                first.zip(last).is_some_and(|(a, b)| dropped(b as u64, a as u64)),
             ),
-            cell(c!("Free disk space"), format_size(now.disk), format_size(was.disk), now.disk > was.disk),
+            cell(c!("Free disk space"), format_size(now), format_size(before.disk), now > before.disk + DISK_NOISE),
         ];
-        let mut note = c!("RAM and processes also depend on the apps you have open.").to_string();
-        if last.is_none() {
-            note = format!("{} {note}", c!("For the startup time, restart the PC and press Measure again."));
-        }
+        let note = if last.is_none() {
+            c!("For the startup time, restart the PC and press Measure again.").into()
+        } else {
+            String::new()
+        };
         Some(Gains { since: lang::date(&before.when), note, cells })
     }
 
@@ -124,6 +122,9 @@ pub fn draw_gains(fr: &mut Frame, x: f32, top: f32, w: f32, g: &Gains) -> f32 {
         fr.c.write(&c.now, heading(1800), TEXT, rect(cx + 16.0, k.y + 28.0, inner, 26.0), Align::Leading);
         let color = if c.better { GREEN } else { MUTED };
         fr.c.write(&c.was, SMALL, color, rect(cx + 16.0, k.y + 57.0, inner, 18.0), Align::Leading);
+    }
+    if g.note.is_empty() {
+        return 42.0 + CELLS + 22.0;
     }
     let note = fr.c.write_wrapped(&g.note, SMALL, MUTED, x, k.bottom() + 8.0, w, Align::Leading);
     42.0 + CELLS + 8.0 + note + 22.0

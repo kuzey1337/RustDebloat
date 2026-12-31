@@ -884,19 +884,12 @@ pub mod info {
     use super::*;
     use std::sync::OnceLock;
 
-    fn memory() -> MEMORYSTATUSEX {
+    pub fn total_ram() -> u64 {
         let mut b = MEMORYSTATUSEX { dwLength: size_of::<MEMORYSTATUSEX>() as u32, ..Default::default() };
         unsafe {
             let _ = GlobalMemoryStatusEx(&mut b);
         }
-        b
-    }
-    pub fn total_ram() -> u64 {
-        memory().ullTotalPhys
-    }
-    pub fn used_ram() -> u64 {
-        let m = memory();
-        m.ullTotalPhys - m.ullAvailPhys
+        b.ullTotalPhys
     }
 
     fn version_key() -> Option<Key> {

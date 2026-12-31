@@ -4,7 +4,7 @@ use crate::games::{self, Config, Game};
 use crate::hosts;
 use crate::install::{self, Newer};
 use crate::iso::{After, Source};
-use crate::measure::{Before, Snapshot};
+use crate::measure::Before;
 use crate::prefs::Prefs;
 use crate::reg::{Key, RegValue};
 use crate::roster::{self, Listed};
@@ -478,12 +478,22 @@ fn windows_iso(r: &mut Report, s: &mut Stage, folder: &Path) {
 
 fn before_and_after(r: &mut Report, s: &mut Stage) {
     s.a.perform(Action::Cancel);
-    let at = Snapshot { ram: 200 << 30, processes: 9000, disk: 5 << 30, startup: 40 };
-    s.a.prefs.before = Before { when: "2026-12-30 16:00".into(), utc: "2026-12-30T13:00".into(), at }.text();
+    let before = Before { when: "2026-12-30 16:00".into(), utc: "2026-12-30T13:00".into(), disk: 5 << 30 };
+    s.a.prefs.before = before.text();
+    let boots = serde_json::json!({ "boots": [["2026-12-30T08:00", 42000], ["2026-12-31T08:00", 31000]] });
+    if let Some(l) = &mut s.a.last {
+        l.journal.metrics = Some(boots);
+    }
     s.go("overview");
     s.shoot("9-gains");
     let better = |s: &Stage| s.a.gains().map(|g| g.cells.iter().filter(|c| c.better).count());
-    r.check(better(s).is_some_and(|n| n >= 3), format!("Home shows what was gained {:?}", better(s)));
+    r.check(better(s) == Some(2), format!("Home shows what was gained {:?}", better(s)));
+    let cases = [(1000, 1000), (999, 1000), (990, 1000), (989, 1000), (283, 285), (281, 285), (9, 0)];
+    let counted: Vec<_> = cases.iter().map(|(now, was)| crate::gains::dropped(*now, *was)).collect();
+    r.check(
+        counted == [false, false, false, true, false, true, false],
+        format!("a small change is no gain {counted:?}"),
+    );
     r.check(s.click(Action::StartOver) && s.click(Action::Accept), "it can start over");
     r.check(better(s).is_none_or(|n| n == 0), format!("from now on {:?}", better(s)));
 }

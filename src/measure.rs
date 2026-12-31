@@ -1,28 +1,19 @@
 use crate::command;
 use crate::common::*;
-use crate::engine::{info, text_of};
+use crate::engine::text_of;
 use serde_json::{Value, json};
 use windows::Win32::Storage::FileSystem::GetDiskFreeSpaceExW;
-use windows::Win32::System::ProcessStatus::{K32GetPerformanceInfo, PERFORMANCE_INFORMATION};
 use windows::Win32::System::SystemInformation::GetSystemTime;
 use windows::core::HSTRING;
 
 const KEPT: usize = 40;
 const COMPARED: usize = 3;
 
-#[derive(Clone, Copy, Default, PartialEq, Debug)]
-pub struct Snapshot {
-    pub ram: u64,
-    pub processes: u32,
-    pub disk: u64,
-    pub startup: u32,
-}
-
 #[derive(Clone, Default, PartialEq, Debug)]
 pub struct Before {
     pub when: String,
     pub utc: String,
-    pub at: Snapshot,
+    pub disk: u64,
 }
 
 pub fn utc() -> String {
@@ -30,7 +21,7 @@ pub fn utc() -> String {
     format!("{:04}-{:02}-{:02}T{:02}:{:02}", t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute)
 }
 
-fn free_disk() -> u64 {
+pub fn free_disk() -> u64 {
     let root = system32().ancestors().last().map(|r| r.to_path_buf()).unwrap_or_default();
     let mut free = 0u64;
     unsafe {
@@ -39,37 +30,19 @@ fn free_disk() -> u64 {
     free
 }
 
-impl Snapshot {
-    pub fn take(startup: usize) -> Snapshot {
-        let mut p = PERFORMANCE_INFORMATION { cb: size_of::<PERFORMANCE_INFORMATION>() as u32, ..Default::default() };
-        unsafe {
-            let _ = K32GetPerformanceInfo(&mut p, p.cb);
-        }
-        Snapshot { ram: info::used_ram(), processes: p.ProcessCount, disk: free_disk(), startup: startup as u32 }
-    }
-}
-
 impl Before {
-    pub fn now(startup: usize) -> Before {
-        Before { when: timestamp(), utc: utc(), at: Snapshot::take(startup) }
+    pub fn now() -> Before {
+        Before { when: timestamp(), utc: utc(), disk: free_disk() }
     }
 
     pub fn text(&self) -> String {
-        let a = &self.at;
-        json!({ "when": self.when, "utc": self.utc, "ram": a.ram, "processes": a.processes, "disk": a.disk, "startup": a.startup })
-            .to_string()
+        json!({ "when": self.when, "utc": self.utc, "disk": self.disk }).to_string()
     }
 
     pub fn parse(text: &str) -> Option<Before> {
         let v: Value = serde_json::from_str(text).ok()?;
-        let n = |name: &str| v[name].as_u64();
-        let at = Snapshot {
-            ram: n("ram")?,
-            processes: n("processes")? as u32,
-            disk: n("disk")?,
-            startup: n("startup")? as u32,
-        };
-        Some(Before { when: text_of(&v, "when"), utc: text_of(&v, "utc"), at }).filter(|b| b.utc.len() == 16)
+        let disk = v["disk"].as_u64()?;
+        Some(Before { when: text_of(&v, "when"), utc: text_of(&v, "utc"), disk }).filter(|b| b.utc.len() == 16)
     }
 }
 
@@ -132,11 +105,12 @@ pub fn boot_times(metrics: Option<&Value>, since: &str) -> (Option<u32>, Option<
 
 #[cfg(feature = "selftest")]
 pub fn check(r: &mut crate::selftest::Report) {
-    let b = Before::now(7);
+    let b = Before::now();
     r.check(Before::parse(&b.text()).as_ref() == Some(&b), format!("a measurement comes back as it was saved: {b:?}"));
-    let sane = b.at.ram > 1 << 28 && b.at.ram < info::total_ram() && b.at.processes > 20 && b.at.disk > 0;
-    r.check(sane, "memory, processes and disk are read");
-    for broken in ["", "{}", "[]", "{\"ram\":1,\"processes\":2,\"disk\":3,\"startup\":4,\"utc\":\"x\"}"] {
+    r.check(b.disk > 0, "the free disk space is read");
+    let old = "{\"when\":\"2026-12-30 16:00\",\"utc\":\"2026-12-30T13:00\",\"ram\":1,\"processes\":2,\"disk\":3,\"startup\":4}";
+    r.check(Before::parse(old).is_some_and(|b| b.disk == 3), "a measurement of an older version is kept");
+    for broken in ["", "{}", "[]", "{\"disk\":3,\"utc\":\"x\"}"] {
         r.check(Before::parse(broken).is_none(), format!("{broken:?} is no measurement"));
     }
     let event = |when: &str, ms: &str| {

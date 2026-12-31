@@ -41,7 +41,7 @@ Leftovers of removed programs are only searched in the window, where you see the
 - Preferences are in `HKCU\Software\RustDebloat`.
 - A `.rustdebloat` file is JSON with the ids of what to apply (`selection`) and what to turn off (`off`). Saving this PC writes the applied settings, changed Windows features, removed apps and the installed apps that are in the catalogue. Opening one only selects, nothing is applied before the review. Your own presets are the same files in `%LOCALAPPDATA%\RustDebloat\presets`.
 - Suggested for this PC is the balanced preset plus and minus what the PC says: a battery, the graphics card, installed games, Xbox games, a printer, WSL. The reasons are shown next to it.
-- Before and after compares RAM, processes, startup time and free disk space with the first measurement, which is taken before the first change.
+- Before and after compares the startup time and the free disk space with the first measurement, which is taken before the first change. RAM is left out, it follows the apps that happen to be open.
 - AMD and Intel settings are read and written through the libraries that come with their drivers. A separate process does it, so a crash there doesn't take the window with it.
 - A game's own NVIDIA settings go into its driver profile. Pausing apps and the power plan only last while the game runs. What was paused is written down first, so the next start puts it back if something goes wrong. Launchers, drivers, anti-cheat and Windows itself are never paused.
 - The ISO tool reads your Windows ISO and writes a new one with an answer file, the app and your settings in it. The original isn't changed. At the first sign-in Windows runs the command line above and then locks `C:\RustDebloat` for everyone but administrators.
