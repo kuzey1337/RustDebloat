@@ -1,0 +1,2775 @@
+(Default)	(Standaard)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay en onderdelen waar oude software om vraagt
+1 to 10 minutes	1 tot 10 minuten
+10 to 40 minutes	10 tot 40 minuten
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	2D technisch tekenen
+30 seconds after you confirm. Save your work first.	30 seconden nadat je bevestigt. Sla eerst je werk op.
+3D Viewer	3D-viewer
+3D design for parts and machines	3D-ontwerp voor onderdelen en machines
+3D modelling and animation	3D-modellering en animatie
+3D models for buildings	3D-modellen voor gebouwen
+3D models written as code	3D-modellen geschreven als code
+3D printing	3D-printen
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip in het rechtsklikmenu van Windows 11
+8x	8x
+@accent-taskbar.desc	Ze krijgen de kleur die je in Windows hebt gekozen. Werkt met een donkere taakbalk.
+@accent-taskbar.name	Accentkleur op Start en de taakbalk
+@accent-titles.desc	Laat in één oogopslag zien welk venster vooraan staat.
+@accent-titles.name	Accentkleur op titelbalken
+@accent-wallpaper.desc	Windows kiest een nieuwe als de afbeelding verandert.
+@accent-wallpaper.name	Accentkleur uit de achtergrond halen
+@account-reminders.desc	Meldingen over het Microsoft-account in Start en Instellingen verdwijnen.
+@account-reminders.name	Accountherinneringen uitzetten
+@activity-history.desc	Bestanden en sites die je opent, worden niet naar je account geüpload.
+@activity-history.name	Activiteitengeschiedenis uitzetten
+@advertising-id.desc	Apps zien het gedeelde nummer niet dat jou voor advertenties herkent.
+@advertising-id.name	Reclame-ID uitzetten
+@ai-service.desc	WSAIFabricSvc draait alleen als het nodig is, niet bij het opstarten.
+@ai-service.name	AI-service niet vanzelf starten
+@ai-service.use	De service die AI-onderdelen beheert, zit vanaf het opstarten in het geheugen. Als hij alleen start wanneer een programma erom vraagt, blijft dat RAM vrij.
+@ai-settings-page.desc	De pagina met AI-onderdelen staat niet meer in de lijst.
+@ai-settings-page.name	AI-pagina in Instellingen verbergen
+@alt-tab-old.desc	Kleine pictogrammen zonder voorbeelden, zoals in Windows XP. Opent meteen.
+@alt-tab-old.name	Oude Alt+Tab-lijst gebruiken
+@alt-tab-tabs.desc	Alleen vensters staan in de lijst.
+@alt-tab-tabs.name	Geen tabbladen tonen in Alt+Tab
+@amd-aniso-16.desc	Het scherpst, kost op huidige kaarten bijna niets.
+@amd-aniso-16.name	Anisotrope filtering 16x
+@amd-aniso-8.desc	Verre vloeren en muren blijven scherp.
+@amd-aniso-8.name	Anisotrope filtering 8x
+@amd-aniso-game.desc	Elke game gebruikt zijn eigen instelling.
+@amd-aniso-game.name	Game laten beslissen over anisotrope filtering
+@amd-chill-off.desc	Games tekenen zoveel frames als ze kunnen.
+@amd-chill-off.name	Radeon Chill uit
+@amd-chill-on.breaks	Kan niet samen met Radeon Anti-Lag aan staan, en shooters voelen trager.
+@amd-chill-on.desc	De framerate zakt zolang je niet beweegt.
+@amd-chill-on.name	Radeon Chill aanzetten
+@amd-chill-on.use	Een koelere en stillere kaart in trage games.
+@amd-lag-off.desc	De game bepaalt hoeveel frames vooraf worden voorbereid.
+@amd-lag-off.name	Radeon Anti-Lag uit
+@amd-lag-on.breaks	Kan niet samen met Radeon Chill aan staan.
+@amd-lag-on.desc	De CPU bereidt geen frames vooraf voor.
+@amd-lag-on.name	Radeon Anti-Lag aanzetten
+@amd-lag-on.use	Minder vertraging tussen muis en scherm als de grafische kaart de trage factor is.
+@amd-sync-off.desc	Alleen VSync bepaalt of het beeld scheurt.
+@amd-sync-off.name	Enhanced Sync uit
+@amd-sync-on.breaks	Beweging kan ongelijkmatig lijken bij lagere framerates.
+@amd-sync-on.desc	Geen scheuren en weinig vertraging als frames veel sneller komen dan het scherm ze toont.
+@amd-sync-on.name	Enhanced Sync aanzetten
+@amd-tess-8.breaks	Ronde randen zien er iets ruwer uit.
+@amd-tess-8.desc	Gebogen oppervlakken krijgen minder driehoeken.
+@amd-tess-8.name	Tessellatie beperken tot 8x
+@amd-tess-8.use	Helpt in een paar oude games die er veel te veel gebruiken. Bijna geen verschil in de rest.
+@amd-tess-auto.desc	Het stuurprogramma heeft voor elke game een waarde.
+@amd-tess-auto.name	AMD laten beslissen over tessellatie
+@amd-tess-game.desc	Elke game gebruikt zijn eigen instelling.
+@amd-tess-game.name	Game laten beslissen over tessellatie
+@amd-vsync-game.desc	Elke game gebruikt zijn eigen instelling.
+@amd-vsync-game.name	Game laten beslissen over VSync
+@amd-vsync-off.breaks	Het beeld kan scheuren in snelle scènes.
+@amd-vsync-off.desc	Frames gaan zonder wachten naar het scherm.
+@amd-vsync-off.name	VSync uitzetten
+@amd-vsync-off.use	De laagste invoervertraging, de gebruikelijke keuze voor shooters.
+@amd-vsync-on.breaks	Muisbewegingen voelen later aan, tenzij je ook FreeSync en een framelimiet gebruikt.
+@amd-vsync-on.desc	Geen scheuren in welke game dan ook.
+@amd-vsync-on.name	VSync aanzetten
+@animations.desc	Vensters openen meteen en het systeem voelt vlotter.
+@animations.name	Animaties uitzetten
+@animations.use	Je wacht niet op overgangen als vensters openen en sluiten. De pc is niet echt sneller, maar het kleine wachten bij elke klik verdwijnt.
+@app-archiving.desc	Store-apps die je zelden opent, worden niet ingekort tot een downloadlink.
+@app-archiving.name	Ongebruikte apps niet archiveren
+@app-camera-mic.breaks	Geluid en video stoppen in WhatsApp, Camera en Teams uit de Store.
+@app-camera-mic.desc	Afgedwongen met een beleid, kan niet per app worden toegestaan.
+@app-camera-mic.name	Geen camera of microfoon voor Store-apps
+@app-diagnostics.desc	Store-apps zien niet welke andere apps draaien.
+@app-diagnostics.name	Diagnostische info verbergen voor apps
+@app-launch-tracking.breaks	De lijst met meestgebruikte apps in Start blijft leeg.
+@app-launch-tracking.desc	Windows houdt niet bij welke apps je opent en hoe vaak.
+@app-launch-tracking.name	App-tracering uitzetten
+@app-personal-data.breaks	Agenda en Koppeling met telefoon kunnen deze gegevens niet tonen.
+@app-personal-data.desc	Store-apps kunnen je contacten, agenda, mail en gespreksgeschiedenis niet lezen.
+@app-personal-data.name	Toegang tot contacten, agenda en berichten blokkeren
+@auto-encryption.breaks	Als de laptop wordt gestolen, kan de schijf worden gelezen.
+@auto-encryption.desc	Ontsleutelt niets dat al versleuteld is, voorkomt alleen nieuwe automatische versleuteling.
+@auto-encryption.name	Automatische versleuteling blokkeren
+@auto-restart.desc	Windows sluit je sessie niet af voor een update.
+@auto-restart.name	Niet opnieuw opstarten terwijl je bent aangemeld
+@autoplay.desc	Er opent niets vanzelf als je een USB-stick insteekt.
+@autoplay.name	AutoPlay uitzetten
+@background-apps.breaks	Store-apps zoals WhatsApp sturen geen meldingen als ze gesloten zijn.
+@background-apps.desc	Gesloten apps gebruiken geen RAM of batterij.
+@background-apps.name	Store-apps niet op de achtergrond uitvoeren
+@background-apps.use	Store-apps worden wakker voor meldingen en synchronisatie, ook als ze gesloten zijn. Dat blokkeren bespaart RAM, batterij en data. Gewone programma's merken er niets van.
+@battery-percent.desc	Op laptops staat het percentage naast het batterijpictogram.
+@battery-percent.name	Batterijpercentage tonen
+@bell-hidden.desc	Meldingen komen nog steeds binnen, Win+N opent ze.
+@bell-hidden.name	Meldingsbel verbergen
+@bing-search.desc	Zoeken in Start toont alleen wat op je pc staat en wordt sneller.
+@bing-search.name	Bing uit zoeken halen
+@bing-search.use	Elke letter die je in Start typt, gaat naar het internet en de resultaten wachten erop. Als dit uit staat, komt de lijst alleen van je pc. Het verschil is duidelijk bij traag internet.
+@bluetooth-ads.desc	De pc maakt zich niet bekend aan apparaten in de buurt voor advertenties.
+@bluetooth-ads.name	Bluetooth-reclame uitzetten
+@brave-extras.breaks	Als je de wallet van Brave gebruikt, verlies je de toegang ertoe. Instellingen toont 'beheerd door je organisatie'.
+@brave-extras.desc	Rewards, wallet, VPN, nieuws, Talk, Leo en statistieken gaan uit.
+@brave-extras.name	Extra's van Brave uitzetten
+@bsod-details.desc	Foutcode en parameters in plaats van een droevig gezicht.
+@bsod-details.name	Details op het blauwe scherm tonen
+@caret-wide.desc	Het knipperende streepje waar je typt, is makkelijker te vinden.
+@caret-wide.name	Dikkere tekstcursor
+@chat-button.desc	De Teams-snelkoppeling verdwijnt van de taakbalk.
+@chat-button.name	Chatknop verbergen
+@chrome-ai.breaks	De instellingen van Chrome tonen 'beheerd door je organisatie'.
+@chrome-ai.desc	Het lokale model wordt ook niet gedownload, dat scheelt een paar GB.
+@chrome-ai.name	AI in Chrome uitzetten
+@chrome-ai.use	Chrome downloadt zijn AI-model zonder te vragen en dat neemt een paar GB in. Met het beleid uit wordt het model verwijderd en komt het niet terug.
+@chrome-background.desc	Het blijft na het sluiten niet in het systeemvak.
+@chrome-background.name	Chrome niet op de achtergrond uitvoeren
+@chrome-background.use	Ook als je Chrome sluit, kan het open blijven voor extensies. Als dit uit staat, sluit Chrome echt en komt het gebruikte RAM vrij.
+@classic-context-menu.desc	Het volledige menu opent meteen, zonder 'Meer opties weergeven'.
+@classic-context-menu.name	Rechtermuisknopmenu van Windows 10 gebruiken
+@click-to-do.desc	Het AI-menu dat met Win+klik opent, werkt niet.
+@click-to-do.name	Click to Do uitzetten
+@clipboard-history.desc	Win+V toont de laatste dingen die je hebt gekopieerd. Het blijft op deze pc.
+@clipboard-history.name	Klembordgeschiedenis aanzetten
+@clock-big.desc	Klik op de datum om hem te zien, met seconden.
+@clock-big.name	Grote klok boven de agenda tonen
+@clock-hidden.desc	Tijd en datum verdwijnen van de taakbalk.
+@clock-hidden.name	Klok verbergen
+@clock-seconds.desc	De klok op de taakbalk toont ook seconden.
+@clock-seconds.name	Seconden op de klok tonen
+@cloud-clipboard.desc	Wat je kopieert, wordt niet met andere apparaten gesynchroniseerd. Win+V blijft werken.
+@cloud-clipboard.name	Klembord uit de cloud houden
+@cloud-search.desc	Zoeken kijkt niet in OneDrive en Outlook.
+@cloud-search.name	Zoeken in de cloud uitzetten
+@compact-view.desc	Minder ruimte tussen de rijen, zoals in Windows 10.
+@compact-view.name	Compacte bestandslijst
+@copilot.desc	De knop op de taakbalk, de regel in het rechtsklikmenu en de promoties verdwijnen.
+@copilot.name	Copilot uitzetten
+@cortana.desc	De oude spraakassistent wordt met een beleid uitgezet.
+@cortana.name	Cortana uitzetten
+@cpu-parking.breaks	Iets meer warmte en stroomverbruik.
+@cpu-parking.desc	Windows parkeert geen ongebruikte kernen.
+@cpu-parking.name	Alle CPU-kernen wakker houden
+@cpu-parking.use	Een geparkeerde kern heeft even nodig om wakker te worden, wat zich in games als een korte hapering kan tonen.
+@dark-bar-light-apps.desc	Start en de taakbalk worden donker, vensters blijven wit.
+@dark-bar-light-apps.name	Donkere taakbalk, lichte apps
+@dark-theme.desc	Windows en apps worden donker.
+@dark-theme.name	Overschakelen op donker thema
+@desktop-control-panel.desc	De klassieke instellingen zijn één dubbelklik weg.
+@desktop-control-panel.name	Configuratiescherm op het bureaublad tonen
+@desktop-icons-hidden.desc	De bestanden blijven in de map Bureaublad, je ziet alleen de achtergrond.
+@desktop-icons-hidden.name	Alle bureaubladpictogrammen verbergen
+@desktop-recycle-bin.desc	Verwijderde bestanden gaan er nog steeds heen, alleen het pictogram is verborgen.
+@desktop-recycle-bin.name	Prullenbak verbergen
+@desktop-spotlight.desc	De achtergrond is geen dagelijkse foto van Microsoft.
+@desktop-spotlight.name	Windows-spotlight op het bureaublad uitzetten
+@desktop-this-pc.desc	Het pictogram dat oude Windows-versies hadden.
+@desktop-this-pc.name	Deze pc op het bureaublad tonen
+@desktop-user-files.desc	De map met je documenten, afbeeldingen en downloads.
+@desktop-user-files.name	Je gebruikersmap op het bureaublad tonen
+@desktop-version.desc	Editie en buildnummer rechtsonder.
+@desktop-version.name	Windows-versie op het bureaublad zetten
+@developer-mode.breaks	App-pakketten zonder vertrouwde handtekening kunnen ook worden geïnstalleerd.
+@developer-mode.desc	Laat je eigen niet-ondertekende apps installeren en symbolische koppelingen maken.
+@developer-mode.name	Ontwikkelaarsmodus aanzetten
+@developer-telemetry.desc	De opdrachtregeltools melden niet hoe je ze gebruikt.
+@developer-telemetry.name	Telemetrie van PowerShell en .NET uitzetten
+@device-apps.desc	Een muis of printer aansluiten haalt de software van de maker niet op.
+@device-apps.name	Geen apps downloaden als een apparaat wordt aangesloten
+@device-resume.desc	Geen vraag om op de pc verder te gaan met wat je op de telefoon opende.
+@device-resume.name	Hervatten vanaf je telefoon uitzetten
+@diagnostic-logs.desc	Geheugendumps en gedetailleerde logboeken worden niet verstuurd.
+@diagnostic-logs.name	Diagnostische logboeken beperken
+@disk-sleep.desc	Harde schijven blijven draaien als er niets wordt gelezen.
+@disk-sleep.name	Schijf niet uitschakelen
+@disk-sleep.use	Geen paar seconden wachten als je een map op een tweede harde schijf opent. Maakt op een SSD geen verschil.
+@dns-adguard.breaks	Een paar sites die van advertentieservers afhangen, openen mogelijk niet goed.
+@dns-adguard.desc	94.140.14.14, blokkeert de meeste advertenties en trackers in elk programma.
+@dns-adguard.name	AdGuard DNS gebruiken
+@dns-adguard.use	Minder advertenties zonder add-on. YouTube-advertenties blijven.
+@dns-cloudflare.breaks	Apparaten met een naam op een bedrijfsnetwerk worden mogelijk niet gevonden.
+@dns-cloudflare.desc	1.1.1.1, meestal het snelst en bewaart geen logboeken met jouw adres.
+@dns-cloudflare.name	Cloudflare DNS gebruiken
+@dns-cloudflare.use	Sites worden sneller gevonden dan met de DNS van een trage provider. Downloadsnelheid en ping in games blijven gelijk.
+@dns-google.breaks	Google ziet welke sites je opzoekt.
+@dns-google.desc	8.8.8.8, werkt bijna overal.
+@dns-google.name	Google DNS gebruiken
+@dns-google.use	Een veilige keuze als de DNS van je provider vaak uitvalt.
+@dns-quad9.breaks	Apparaten met een naam op een bedrijfsnetwerk worden mogelijk niet gevonden.
+@dns-quad9.desc	9.9.9.9, opent geen bekende schadelijke sites.
+@dns-quad9.name	Quad9 DNS gebruiken
+@dns-quad9.use	Voor veiligheid meer dan voor snelheid. Beheerd door een stichting in Zwitserland.
+@drive-letter-first.desc	'(C:) Lokale schijf' in plaats van 'Lokale schijf (C:)'.
+@drive-letter-first.name	Stationsletter eerst tonen
+@driver-coinstallers.breaks	Bij sommige apparaten moet je extra functies met de hand installeren.
+@driver-coinstallers.desc	Installatieprogramma's zoals Razer Synapse openen niet als je een muis aansluit.
+@driver-coinstallers.name	Pop-ups van stuurprogramma-installaties blokkeren
+@driver-updates.breaks	Je installeert stuurprogramma's voor nieuwe hardware zelf.
+@driver-updates.desc	Een oudere versie overschrijft je grafische stuurprogramma niet.
+@driver-updates.name	Stuurprogramma's buiten updates houden
+@early-features.desc	Beveiligingspatches komen even snel.
+@early-features.name	Nieuwe functies niet vroeg ontvangen
+@edge-ads.breaks	De instellingen van Edge tonen 'beheerd door je organisatie'.
+@edge-ads.desc	Nieuwsfeed, winkelen, beloningen en abonnementsvakken verdwijnen.
+@edge-ads.name	Edge-advertenties uitzetten
+@edge-ai.desc	De zijbalk, het lezen van pagina's en de schrijfhulp gaan uit.
+@edge-ai.name	AI in Edge uitzetten
+@edge-background.desc	Hij sluit echt als je hem sluit en wordt niet vooraf geladen bij het opstarten.
+@edge-background.name	Edge niet op de achtergrond uitvoeren
+@edge-background.use	Edge laadt met Windows zodat het snel opent, en blijft na het sluiten. Dit uitzetten maakt RAM vrij, de eerste start van Edge duurt iets langer.
+@edge-shortcut.desc	De snelkoppeling die na updates verschijnt, komt niet meer.
+@edge-shortcut.name	Edge geen bureaubladsnelkoppeling laten maken
+@edge-telemetry.desc	Je surfgegevens worden niet verstuurd voor advertenties en diagnose.
+@edge-telemetry.name	Edge-telemetrie uitzetten
+@error-reporting.desc	Rapporten van gecrashte programma's gaan niet naar Microsoft.
+@error-reporting.name	Foutrapporten uitzetten
+@explorer-ads.desc	Promoties voor OneDrive en Microsoft 365 verschijnen niet in Verkenner.
+@explorer-ads.name	Advertenties in Verkenner uitzetten
+@explorer-colour-files.desc	Hun namen worden blauw of groen.
+@explorer-colour-files.name	Gecomprimeerde en versleutelde bestanden kleuren
+@explorer-copy-details.desc	Het kopieervenster opent met de grafiek in plaats van een kale balk.
+@explorer-copy-details.name	Snelheid en details tonen tijdens kopiëren
+@explorer-delete-ask.desc	De oude vraag komt terug, zodat een vergissing geen bestanden naar de Prullenbak stuurt.
+@explorer-delete-ask.name	Vragen voor een bestand wordt verwijderd
+@explorer-downloads.desc	De eerste map die je ziet, is Downloads.
+@explorer-downloads.name	Verkenner openen in Downloads
+@explorer-empty-drives.desc	Kaartlezers en dvd-stations zijn ook zonder schijf te zien.
+@explorer-empty-drives.name	Lege stations tonen
+@explorer-gallery.desc	Je map Afbeeldingen blijft waar hij is.
+@explorer-gallery.name	Galerie uit het menu halen
+@explorer-home.desc	De pagina met recente bestanden staat niet in het linkerdeelvenster.
+@explorer-home.name	Start uit het menu halen
+@explorer-icons-only.desc	Mappen vol foto's en video's openen sneller, vooral op een harde schijf.
+@explorer-icons-only.name	Pictogrammen tonen in plaats van voorbeelden
+@explorer-merge.desc	Als er al een map met dezelfde naam staat.
+@explorer-merge.name	Waarschuwen voor mappen worden samengevoegd
+@explorer-network.desc	Gedeelde mappen openen nog steeds als je hun adres typt.
+@explorer-network.name	Netwerk uit het linkerdeelvenster halen
+@explorer-number-sort.desc	10 komt voor 2, zoals bij oudere programma's en Linux.
+@explorer-number-sort.name	Getallen als tekst sorteren
+@explorer-onedrive.desc	Verbergt alleen de snelkoppeling, je bestanden en synchronisatie blijven ongemoeid.
+@explorer-onedrive.name	OneDrive uit het menu halen
+@explorer-online-files.desc	Bestanden uit je Microsoft-account en Office staan daar niet meer.
+@explorer-online-files.name	Onlinebestanden verbergen op de startpagina van Verkenner
+@explorer-own-process.desc	Als een mapvenster vastloopt, blijven taakbalk en bureaublad werken. Gebruikt iets meer RAM.
+@explorer-own-process.name	Mappen in een eigen proces openen
+@explorer-pane-all.desc	Configuratiescherm, Prullenbak en je gebruikersmap komen in de boom.
+@explorer-pane-all.name	Alle mappen in het linkerdeelvenster tonen
+@explorer-pane-follow.desc	De boom opent tot de map waar je bent.
+@explorer-pane-follow.name	Linkerdeelvenster volgt de open map
+@explorer-preload.breaks	Het eerste venster opent iets later.
+@explorer-preload.desc	Maakt het RAM vrij van de Verkenner die op de achtergrond wacht.
+@explorer-preload.name	Vooraf laden van Verkenner uitzetten
+@explorer-preload.use	Windows 11 houdt een verborgen Verkenner-venster open zodat het eerste snel verschijnt. Terugpakken loont met 8 GB RAM of minder, met meer hoeft het niet.
+@explorer-reopen.desc	De mapvensters die je open liet, komen terug.
+@explorer-reopen.name	Mappen heropenen na aanmelden
+@explorer-status-bar.desc	Er past een regel bestanden meer. Het aantal items verdwijnt.
+@explorer-status-bar.name	Balk onderaan verbergen
+@explorer-this-pc.desc	Stations staan er in plaats van de pagina Start.
+@explorer-this-pc.name	Verkenner openen in Deze pc
+@explorer-tips.desc	Geen vakje met grootte en datum als de muis op een bestand rust.
+@explorer-tips.name	Pop-uptips bij bestanden uitzetten
+@explorer-typing.desc	Letters gaan naar het zoekvak in plaats van naar een bestand te springen.
+@explorer-typing.name	Typen begint een zoekopdracht
+@fast-startup.breaks	Opstarten duurt op een ssd een paar seconden langer.
+@fast-startup.desc	Afsluiten sluit de pc echt af, met minder problemen met stuurprogramma's.
+@fast-startup.name	Snel opstarten uitzetten
+@fast-startup.use	Windows slaat bij het afsluiten zijn kern op de schijf op en gaat daar verder. Daarom wist uit- en aanzetten geen fouten van stuurprogramma's. Dit is voor stabiliteit, niet voor snelheid.
+@feedback-requests.desc	Windows vraagt niet meer naar je mening.
+@feedback-requests.name	Feedbackverzoeken uitzetten
+@file-extensions.desc	Je herkent vallen zoals factuur.pdf.exe.
+@file-extensions.name	Bestandsextensies tonen
+@find-my-device.breaks	Als de laptop wordt gestolen, kun je hem niet op een kaart vinden.
+@find-my-device.desc	De locatie van de pc wordt niet regelmatig naar Microsoft gestuurd.
+@find-my-device.name	Mijn apparaat zoeken uitzetten
+@firefox-telemetry.desc	Gebruiksgegevens en experimenten gaan uit.
+@firefox-telemetry.name	Firefox-telemetrie uitzetten
+@folder-type-discovery.desc	Grote mappen openen zonder dat hun inhoud wordt gescand, Downloads wordt sneller.
+@folder-type-discovery.name	Raden van het maptype uitzetten
+@folder-type-discovery.use	Als Verkenner een map opent, kijkt het of er foto's of muziek in staan. Dat veroorzaakt het wachten in mappen met duizenden bestanden. Geen verschil in kleine.
+@full-path-title.desc	Je ziet bij welke map een venster of tabblad hoort.
+@full-path-title.name	Volledig pad in de titel tonen
+@fullscreen-optimisations.breaks	Met Alt+Tab uit een game gaan wordt trager.
+@fullscreen-optimisations.desc	Oudere games krijgen weer echt exclusief volledig scherm.
+@fullscreen-optimisations.name	Schermvullende optimalisaties uitzetten
+@fullscreen-optimisations.use	Probeer het als een oude DirectX 9- of 11-game hapert. Nieuwe games merken er niets van.
+@game-bar.breaks	Win+G werkt niet meer.
+@game-bar.desc	De controllerknop opent hem niet, en de waarschuwing na het verwijderen van Game Bar verdwijnt ook.
+@game-bar.name	Game Bar niet vanzelf openen
+@game-bar.use	De middelste knop van de controller opent Game Bar over de game. Als Steam de controller regelt, openen ze allebei, en dit voorkomt dat.
+@game-dvr.breaks	Je kunt geen clips opnemen met Xbox Game Bar.
+@game-dvr.desc	Stopt Game DVR, dat het scherm blijft opnemen terwijl je speelt.
+@game-dvr.name	Opnemen van games op de achtergrond uitzetten
+@game-dvr.use	Met achtergrondopname aan blijft de grafische kaart naast de game video comprimeren, uitzetten haalt die last weg. Stond het al uit, dan verandert je framerate niet.
+@game-mode.desc	Updates en achtergrondwerk wachten terwijl je speelt.
+@game-mode.name	Gamemodus aanzetten
+@game-mode.use	Terwijl een game vooraan staat, wachten updates en stuurprogramma's en helpt de CPU eerst de game. Kleine winst op een sterke pc, meer op een zwakke CPU.
+@game-priority.desc	Er wordt minder CPU-tijd gereserveerd voor achtergrondwerk.
+@game-priority.name	Games meer CPU-prioriteit geven
+@game-priority.use	Alleen games die zich bij de multimediaplanner van Windows aanmelden, winnen hierbij, en de winst is klein.
+@gpu-scheduling.breaks	Kan haperingen geven met oude grafische stuurprogramma's.
+@gpu-scheduling.desc	Framegeneratie (DLSS 3 en later) heeft het nodig.
+@gpu-scheduling.name	GPU-planning aanzetten
+@gpu-scheduling.use	De grafische kaart beheert zijn eigen werkrij in plaats van de CPU. In de meeste games is de winst een paar procent, de echte reden is dat framegeneratie er niet zonder werkt.
+@hibernation.breaks	Op een laptop gaat open werk verloren als de batterij leeg raakt.
+@hibernation.desc	Maakt schijfruimte vrij van ongeveer 40 procent van je RAM.
+@hibernation.name	Sluimerstand uitzetten
+@hibernation.use	Het bestand hiberfil.sys, waar de pc zijn RAM wegschrijft, wordt verwijderd. Dat is ongeveer 6 GB bij 16 GB RAM. Snel opstarten gaat ook uit.
+@hidden-files.desc	Mappen zoals AppData staan er in een vale kleur.
+@hidden-files.name	Verborgen bestanden tonen
+@icon-spacing.desc	Er passen meer pictogrammen op het scherm.
+@icon-spacing.name	Bureaubladpictogrammen dichter bij elkaar zetten
+@in-aniso-16.desc	Het scherpst, kost op huidige kaarten bijna niets.
+@in-aniso-16.name	Anisotrope filtering 16x
+@in-aniso-8.desc	Verre vloeren en muren blijven scherp.
+@in-aniso-8.name	Anisotrope filtering 8x
+@in-aniso-game.desc	Elke game gebruikt zijn eigen instelling.
+@in-aniso-game.name	Game laten beslissen over anisotrope filtering
+@in-latency-boost.breaks	De kaart wordt warmer en verbruikt meer stroom.
+@in-latency-boost.desc	De kaart houdt ook zijn kloksnelheid hoog.
+@in-latency-boost.name	Modus voor lage latentie met boost
+@in-latency-boost.use	Iets stabieler dan de gewone modus voor lage latentie in lichte games.
+@in-latency-off.desc	De game bepaalt hoeveel frames vooraf worden voorbereid.
+@in-latency-off.name	Modus voor lage latentie uit
+@in-latency-on.desc	De CPU bereidt geen frames vooraf voor.
+@in-latency-on.name	Modus voor lage latentie aanzetten
+@in-latency-on.use	Minder vertraging tussen muis en scherm als de grafische kaart de trage factor is.
+@in-texture-fast.breaks	Verre grond en muren zien er iets slechter uit.
+@in-texture-fast.desc	De kwaliteit van textuurfiltering gaat naar Prestaties.
+@in-texture-fast.name	Texturen filteren voor snelheid
+@in-texture-fast.use	Een paar procent op oudere kaarten, bijna niets op nieuwe.
+@in-texture-normal.desc	Wat Intel voor elke kaart kiest.
+@in-texture-normal.name	Normale textuurfiltering
+@in-texture-sharp.breaks	Kost een paar procent framerate op oudere kaarten.
+@in-texture-sharp.desc	De zuiverste texturen.
+@in-texture-sharp.name	Texturen filteren voor kwaliteit
+@in-vsync-game.desc	Elke game gebruikt zijn eigen instelling.
+@in-vsync-game.name	Game laten beslissen over VSync
+@in-vsync-off.breaks	Het beeld kan scheuren in snelle scènes.
+@in-vsync-off.desc	Frames gaan zonder wachten naar het scherm.
+@in-vsync-off.name	VSync uitzetten
+@in-vsync-off.use	De laagste invoervertraging, de gebruikelijke keuze voor shooters.
+@in-vsync-on.breaks	Muisbewegingen voelen later aan.
+@in-vsync-on.desc	Geen scheuren in welke game dan ook.
+@in-vsync-on.name	VSync aanzetten
+@in-vsync-smooth.desc	De rand waar het beeld scheurt, wordt vervaagd, zonder extra vertraging.
+@in-vsync-smooth.name	Smooth Sync gebruiken
+@ipv6-off.breaks	Bij sommige providers valt de verbinding helemaal weg.
+@ipv6-off.desc	Microsoft raadt het af, alleen om een specifiek probleem op te lossen.
+@ipv6-off.name	IPv6 helemaal uitzetten
+@item-checkboxes.desc	Er verschijnt geen selectievakje naast een bestand dat je aanwijst.
+@item-checkboxes.name	Selectievakjes bij bestanden verbergen
+@language-list.desc	De lijst wordt gebruikt om browsers te herkennen.
+@language-list.name	Je taallijst verbergen voor sites
+@last-access.desc	Een bestand openen veroorzaakt geen kleine schrijfactie meer op de schijf.
+@last-access.name	Niet bijhouden wanneer bestanden zijn gelezen
+@last-access.use	Bespaart wat werk op harde schijven met veel kleine bestanden.
+@last-active-click.desc	Bij meerdere vensters opent het laatst gebruikte in plaats van miniaturen.
+@last-active-click.name	Klikken opent het laatste venster
+@licence-telemetry.desc	De activeringsstatus wordt niet als extra gegeven verstuurd. Je licentie blijft ongemoeid.
+@licence-telemetry.name	Licentietelemetrie uitzetten
+@location.breaks	Weer, kaarten en automatische tijdzone vinden je locatie niet.
+@location.desc	Geen enkele app kan zien waar je bent.
+@location.name	Locatie uitzetten
+@lock-screen-camera.desc	De camera is niet te gebruiken voor het aanmelden.
+@lock-screen-camera.name	Camera op het vergrendelingsscherm uitzetten
+@lock-screen-tips.desc	Weetjes en advertenties staan niet op het vergrendelingsscherm.
+@lock-screen-tips.name	Advertenties op het vergrendelingsscherm uitzetten
+@lock-screen.desc	Het wachtwoordscherm komt meteen, je wachtwoord blijft.
+@lock-screen.name	Vergrendelingsscherm overslaan
+@long-paths.desc	Heft de limiet van 260 tekens op, geen gedoe meer met node_modules.
+@long-paths.name	Lange bestandspaden toestaan
+@m365-ad.desc	De abonnementskaart op de startpagina van Instellingen verdwijnt.
+@m365-ad.name	Microsoft 365-advertentie uitzetten
+@memory-integrity.breaks	Een schadelijk stuurprogramma komt makkelijker in Windows, en sommige anti-cheats eisen deze bescherming.
+@memory-integrity.desc	Windows controleert stuurprogramma's niet meer in een beveiligd gebied.
+@memory-integrity.name	Geheugenintegriteit uitzetten
+@memory-integrity.use	De controle kost een paar procent in games, meer op CPU's ouder dan Ryzen 3000 en Intel 7e generatie.
+@menu-cast.desc	Casten werkt nog steeds vanuit de speler zelf.
+@menu-cast.name	Casten naar apparaat uit het rechtermuisknopmenu halen
+@menu-command.desc	Klik rechts in een map om daar een opdrachtvenster te openen. In het klassieke menu.
+@menu-command.name	Opdrachtprompt toevoegen aan mappen
+@menu-compatibility.desc	Het tabblad Compatibiliteit blijft in Eigenschappen.
+@menu-compatibility.name	Compatibiliteitsproblemen oplossen uit het rechtermuisknopmenu halen
+@menu-control-panel.desc	Klik rechts op het bureaublad om het te openen. In het klassieke menu.
+@menu-control-panel.name	Configuratiescherm toevoegen aan het bureaubladmenu
+@menu-copy-move.desc	Twee regels in het klassieke menu die vragen waar het bestand heen moet.
+@menu-copy-move.name	Kopiëren naar map en Verplaatsen naar map toevoegen
+@menu-delay.desc	Submenu's openen in 100 milliseconden in plaats van 400.
+@menu-delay.name	Menuvertraging verkorten
+@menu-delay.use	Windows wacht 0,4 seconden voor het een submenu opent, dat wordt 0,1. Je merkt het vooral in het klassieke rechtsklikmenu.
+@menu-give-access.desc	Delen in het netwerk werkt nog steeds via de mapeigenschappen.
+@menu-give-access.name	Toegang verlenen tot uit het rechtermuisknopmenu halen
+@menu-library.desc	Een korter menu als je geen bibliotheken gebruikt.
+@menu-library.name	Toevoegen aan bibliotheek uit het rechtermuisknopmenu halen
+@menu-notepad.desc	Kladblok blijft in Openen met.
+@menu-notepad.name	Bewerken in Kladblok uit het rechtermuisknopmenu halen
+@menu-paint.desc	Paint blijft in Openen met.
+@menu-paint.name	Bewerken met Paint uit het rechtermuisknopmenu halen
+@menu-photos.desc	Foto's blijft in Openen met.
+@menu-photos.name	Bewerken met Foto's uit het rechtermuisknopmenu halen
+@menu-scan.desc	De bescherming blijft aan, alleen de menuregel verdwijnt.
+@menu-scan.name	Scannen met Microsoft Defender uit het rechtermuisknopmenu halen
+@menu-share.desc	De regel Delen in het klassieke menu verdwijnt.
+@menu-share.name	Delen uit het rechtermuisknopmenu halen
+@menu-store.desc	De regel die een app in de Microsoft Store zoekt, verdwijnt.
+@menu-store.name	Store niet voorstellen bij Openen met
+@menu-task-manager.desc	Klik rechts op het bureaublad om het te openen. In het klassieke menu.
+@menu-task-manager.name	Taakbeheer toevoegen aan het bureaubladmenu
+@menu-terminal.desc	Terminal blijft in het Win+X-menu.
+@menu-terminal.name	Openen in Terminal uit het rechtermuisknopmenu halen
+@menu-versions.desc	Het tabblad Vorige versies in Eigenschappen verdwijnt ook.
+@menu-versions.name	Vorige versies terugzetten uit het rechtermuisknopmenu halen
+@mobile-suggestions.breaks	Als je telefoon al is gekoppeld, gaat de toegang tot het mobiele apparaat uit.
+@mobile-suggestions.desc	De vragen om je telefoon te koppelen stoppen.
+@mobile-suggestions.name	Suggesties voor mobiele apparaten uitzetten
+@mouse-acceleration.breaks	De muis voelt op het bureaublad de eerste dag vreemd aan.
+@mouse-acceleration.desc	De aanwijzer volgt precies je hand, richten wordt constant.
+@mouse-acceleration.name	Muisversnelling uitzetten
+@mouse-acceleration.use	Als je snel beweegt, duwt Windows de aanwijzer verder. Als dit uit staat, legt dezelfde handbeweging altijd dezelfde afstand af en bouw je een gewoonte op. Geen effect op de framerate.
+@mpo.breaks	Laat het met rust als je geen probleem hebt, het kan vertraging geven in games in een venster.
+@mpo.desc	Probeer het bij flikkeringen of zwarte schermen met meerdere monitoren.
+@mpo.name	MPO uitzetten
+@mpo.use	Windows geeft sommige vensters als aparte lagen aan de grafische kaart, wat bij sommige stuurprogramma's flikkert. Het is daar een oplossing voor, geen snelheidsinstelling.
+@network-throttling.desc	Windows remt het netwerkverkeer niet af terwijl geluid of video speelt.
+@network-throttling.name	Netwerkbeperking tijdens media uitzetten
+@network-throttling.use	Kan uitmaken bij gigabitdownloads terwijl er muziek speelt. Op een gewone verbinding merk je het niet.
+@notepad-ai.desc	De Copilot-knop en het herschrijven verdwijnen.
+@notepad-ai.name	AI in Kladblok uitzetten
+@notification-center.breaks	Het agendapaneel verdwijnt ook.
+@notification-center.desc	Op de klok klikken opent niets.
+@notification-center.name	Meldingscentrum en agenda verwijderen
+@notifications-off.breaks	Je mist meldingen van berichten en je agenda.
+@notifications-off.desc	Er verschijnt geen melding op het scherm.
+@notifications-off.name	Alle meldingen uitzetten
+@numlock.desc	Het numerieke toetsenblok is klaar als je je pincode typt.
+@numlock.name	Starten met NumLock aan
+@nv-aniso-16.desc	Het scherpst, kost op huidige kaarten bijna niets.
+@nv-aniso-16.name	Anisotrope filtering 16x
+@nv-aniso-8.desc	Verre vloeren en muren blijven scherp.
+@nv-aniso-8.name	Anisotrope filtering 8x
+@nv-aniso-game.desc	Elke game gebruikt zijn eigen instelling.
+@nv-aniso-game.name	Game laten beslissen over anisotrope filtering
+@nv-cache-100.desc	Ruimte voor tientallen games, maar met een grens.
+@nv-cache-100.name	Shadercache van 100 GB
+@nv-cache-normal.desc	Het stuurprogramma begrenst de cache zelf.
+@nv-cache-normal.name	Normale grootte van de shadercache
+@nv-cap-120.desc	Voor schermen van 120 Hz of meer.
+@nv-cap-120.name	Frames beperken tot 120
+@nv-cap-60.desc	Een koelere en stillere kaart, genoeg voor trage games.
+@nv-cap-60.name	Frames beperken tot 60
+@nv-cap-off.desc	Games tekenen zoveel frames als ze kunnen.
+@nv-cap-off.name	Geen framelimiet
+@nv-frame-cap.breaks	De framerate gaat niet boven de verversingssnelheid van je scherm.
+@nv-frame-cap.desc	De limiet wordt berekend uit je hoofdscherm.
+@nv-frame-cap.name	Frames net onder de verversingssnelheid beperken
+@nv-frame-cap.use	Houdt G-SYNC actief, verkort de framewachtrij en maakt de kaart stiller.
+@nv-latency-off.desc	De game bepaalt hoeveel frames vooraf worden voorbereid.
+@nv-latency-off.name	Modus voor lage latentie uit
+@nv-performance.breaks	De kaart wordt warmer en verbruikt meer stroom.
+@nv-performance.desc	De grafische kaart verlaagt zijn kloksnelheid niet tijdens een game.
+@nv-performance.name	Voorkeur voor maximale prestaties
+@nv-performance.use	Helpt vooral in lichte games, waar de kaart denkt dat er weinig te doen is en vertraagt.
+@nv-power-normal.desc	De kaart vertraagt als er weinig te doen is.
+@nv-power-normal.name	Energiemodus terug naar normaal
+@nv-prerendered.breaks	De framerate kan dalen op een trage CPU.
+@nv-prerendered.desc	De CPU bereidt geen frames vooraf voor.
+@nv-prerendered.name	Eén frame in de wachtrij houden
+@nv-prerendered.use	Minder vertraging tussen muis en scherm als de grafische kaart de trage factor is. Geen effect in DirectX 12- en Vulkan-games.
+@nv-refresh-game.desc	Elke game gebruikt zijn eigen instelling.
+@nv-refresh-game.name	Game de verversingssnelheid laten kiezen
+@nv-refresh.desc	Games op volledig scherm vallen niet terug naar 60 Hz.
+@nv-refresh.name	Altijd de hoogste verversingssnelheid gebruiken
+@nv-refresh.use	Handig voor oude games waarin je de verversingssnelheid niet kunt kiezen.
+@nv-shader-cache.breaks	Kan op de Windows-schijf groeien tot tientallen GB.
+@nv-shader-cache.desc	Gecompileerde shaders worden niet weggegooid als de cache vol raakt.
+@nv-shader-cache.name	Onbeperkte shadercache
+@nv-shader-cache.use	Minder haperingen in games waar je naar terugkeert, omdat shaders niet opnieuw gecompileerd hoeven te worden.
+@nv-telemetry.desc	Het stuurprogramma stuurt geen gebruiksgegevens naar NVIDIA.
+@nv-telemetry.name	NVIDIA-telemetrie uitzetten
+@nv-texture-normal.desc	Wat NVIDIA voor elke kaart kiest.
+@nv-texture-normal.name	Normale textuurfiltering
+@nv-texture-sharp.breaks	Kost een paar procent framerate op oudere kaarten.
+@nv-texture-sharp.desc	De zuiverste texturen.
+@nv-texture-sharp.name	Texturen filteren voor kwaliteit
+@nv-texture.breaks	Verre grond en muren zien er iets slechter uit.
+@nv-texture.desc	De kwaliteit van textuurfiltering gaat naar Hoge prestaties.
+@nv-texture.name	Texturen filteren voor snelheid
+@nv-texture.use	Een paar procent op oudere kaarten, bijna niets op nieuwe.
+@nv-threaded.desc	Het stuurprogramma verdeelt zijn werk over meerdere kernen.
+@nv-threaded.name	Threadoptimalisatie in OpenGL afdwingen
+@nv-threaded.use	Maakt alleen uit in OpenGL-games zoals Minecraft Java en oude emulators.
+@nv-threads-auto.desc	Het stuurprogramma beslist per game.
+@nv-threads-auto.name	Automatische OpenGL-threads
+@nv-threads-off.desc	Het proberen waard als een OpenGL-game hapert of crasht.
+@nv-threads-off.name	Threadoptimalisatie uitzetten
+@nv-vsync-fast.breaks	Beweging kan ongelijkmatig lijken bij lagere framerates.
+@nv-vsync-fast.desc	Geen scheuren en weinig vertraging als frames veel sneller komen dan het scherm ze toont.
+@nv-vsync-fast.name	Fast Sync gebruiken
+@nv-vsync-game.desc	Elke game gebruikt zijn eigen instelling.
+@nv-vsync-game.name	Game laten beslissen over VSync
+@nv-vsync-off.breaks	Het beeld kan scheuren in snelle scènes.
+@nv-vsync-off.desc	Frames gaan zonder wachten naar het scherm.
+@nv-vsync-off.name	VSync uitzetten
+@nv-vsync-off.use	De laagste invoervertraging, de gebruikelijke keuze voor shooters.
+@nv-vsync-on.breaks	Muisbewegingen voelen later aan, tenzij je ook G-SYNC en een framelimiet gebruikt.
+@nv-vsync-on.desc	Geen scheuren in welke game dan ook.
+@nv-vsync-on.name	VSync aanzetten
+@office-copilot.desc	De knoppen in Word, Excel, PowerPoint en OneNote verdwijnen.
+@office-copilot.name	Copilot in Office uitzetten
+@office-telemetry.desc	Word, Excel en de rest sturen geen gebruiksgegevens.
+@office-telemetry.name	Office-telemetrie uitzetten
+@online-speech.breaks	Spraakinvoer met Win+H werkt niet meer.
+@online-speech.desc	Je stem gaat niet naar de servers van Microsoft.
+@online-speech.name	Geen spraak meer naar de cloud sturen
+@paint-ai.breaks	De knop om de achtergrond te verwijderen verdwijnt ook.
+@paint-ai.desc	Cocreator, generatief vullen en wissen verdwijnen.
+@paint-ai.name	AI in Paint uitzetten
+@password-reveal.desc	Het oogpictogram verdwijnt uit de wachtwoordvakken van Windows.
+@password-reveal.name	Knop om wachtwoord te tonen verbergen
+@pcie-link.desc	De verbinding met de grafische kaart en SSD blijft op volle snelheid.
+@pcie-link.name	Energiebesparing van PCI Express uitzetten
+@pcie-link.use	Haalt de korte vertraging weg als de verbinding wakker wordt. Op sommige moederborden verhelpt het ook willekeurig vastlopen.
+@photo-viewer.desc	De lichte viewer uit Windows 7 verschijnt in Openen met.
+@photo-viewer.name	Windows Photo Viewer terugbrengen
+@plan-balanced.desc	De Windows-standaard, vertraagt de CPU als er weinig te doen is.
+@plan-balanced.name	Terug naar het schema Gebalanceerd
+@plan-balanced.use	De stilste en koelste keuze voor dagelijks gebruik.
+@plan-high.breaks	Verbruikt meer stroom, de batterij van een laptop is eerder leeg.
+@plan-high.desc	De CPU blijft op een hoge kloksnelheid in plaats van tussen taken te vertragen.
+@plan-high.name	Schema Hoge prestaties gebruiken
+@plan-high.use	Het schema Gebalanceerd verlaagt de kloksnelheid en verhoogt hem weer als het nodig is. Dat korte wachten verdwijnt. De winst is klein op een nieuwe desktop, groter op oude pc's.
+@plan-ultimate.breaks	Verbruikt meer stroom en wordt warm, ook zonder belasting.
+@plan-ultimate.desc	Het verborgen schema voor werkstations, onderdelen gaan nooit slapen.
+@plan-ultimate.name	Schema Ultieme prestaties gebruiken
+@plan-ultimate.use	Eén stap boven Hoge prestaties. Het verschil tussen de twee is meestal te klein om in games te meten.
+@pointer-black.desc	Beter te zien op witte pagina's. Zit in Windows.
+@pointer-black.name	Zwarte muisaanwijzer
+@pointer-inverted.desc	Zwart op wit, wit op zwart.
+@pointer-inverted.name	Muisaanwijzer die de kleur omkeert
+@power-throttling.breaks	Kortere batterijduur op laptops.
+@power-throttling.desc	Ook achtergrondprogramma's draaien op volle snelheid.
+@power-throttling.name	Energiebeperking uitzetten
+@power-throttling.use	Windows vertraagt vensters die je niet gebruikt om stroom te sparen. Handig als er op de achtergrond een render, server of downloadmanager werkt.
+@prefer-ipv4.desc	IPv6 blijft aan, maar IPv4 wordt eerst geprobeerd.
+@prefer-ipv4.name	Voorkeur voor IPv4
+@prefer-ipv4.use	Bij sommige providers werkt de IPv6-route slecht en openen sites laat. Eerst IPv4 proberen haalt dat wachten weg. Geen verschil als je dit probleem niet hebt.
+@previous-start.breaks	Experimenteel. Werkt niet meer zodra Microsoft de oude indeling verwijdert.
+@previous-start.desc	De oude indeling vervangt de nieuwe Start op één pagina.
+@previous-start.name	Terug naar de vorige indeling van Start
+@print-screen.desc	De toets opent het Knipprogramma niet. Win+Shift+S wel.
+@print-screen.name	Print Screen kopieert het hele scherm
+@program-inventory.desc	De lijst met geïnstalleerde programma's gaat niet naar Microsoft, Stappen opnemen staat uit.
+@program-inventory.name	Programma-inventaris uitzetten
+@recall.desc	Je scherm wordt niet vastgelegd en opgeslagen.
+@recall.name	Recall uitzetten
+@recent-files.desc	Bestanden en mappen die je opende, staan niet op de pagina Start.
+@recent-files.name	Geen recente bestanden tonen in Verkenner
+@remote-assistance.desc	Hoeft niet open te staan als je het niet gebruikt. Extern bureaublad blijft ongemoeid.
+@remote-assistance.name	Hulp op afstand uitzetten
+@remote-desktop.breaks	Als je van elders met Extern bureaublad verbinding maakt met deze pc, stopt dat.
+@remote-desktop.desc	Niemand kan via Extern bureaublad verbinding maken met deze pc.
+@remote-desktop.name	Extern bureaublad uit houden
+@reserved-storage.breaks	Een Windows-update kan mislukken als de schijf vol is.
+@reserved-storage.desc	Maakt ongeveer 7 GB schijfruimte vrij.
+@reserved-storage.name	Gereserveerde opslag vrijgeven
+@reserved-storage.use	Windows houdt ruimte vrij voor updates en die lijkt in gebruik. Vrijgeven geeft de ruimte aan jou. Handig op kleine schijven zoals 128 GB.
+@rgb-lights.desc	Het eigen programma van je toetsenbord of muis blijft de baas.
+@rgb-lights.name	Windows geen RGB-verlichting laten regelen
+@s3-sleep.breaks	Als je BIOS geen S3 ondersteunt, komt de pc niet uit de slaapstand.
+@s3-sleep.desc	Klassieke slaapstand wordt gebruikt in plaats van Modern Standby.
+@s3-sleep.name	Oude S3-slaapstand afdwingen
+@scroll-bars.desc	Ze krimpen en verdwijnen niet.
+@scroll-bars.name	Schuifbalken altijd tonen
+@search-box-hidden.desc	Zoeken werkt nog steeds als je op Win drukt en typt.
+@search-box-hidden.name	Zoekvak verbergen
+@search-box-icon.desc	Een klein vergrootglas vervangt het grote vak.
+@search-box-icon.name	Zoeken alleen als pictogram tonen
+@search-highlights.desc	De dagelijkse plaatjes en trends in het zoekvak verdwijnen.
+@search-highlights.name	Zoekhoogtepunten uitzetten
+@search-webview.breaks	Experimenteel. De volgende Windows-update kan het terugdraaien of zoeken kapotmaken.
+@search-webview.desc	Een verborgen schakelaar van Microsoft zonder documentatie.
+@search-webview.name	WebView2 in zoeken uitzetten
+@settings-home.desc	Instellingen opent meteen op de pagina Systeem.
+@settings-home.name	Startpagina van Instellingen verbergen
+@settings-suggestions.desc	De app Instellingen toont geen advertenties.
+@settings-suggestions.name	Suggesties in Instellingen uitzetten
+@settings-sync.breaks	Je instellingen gaan niet mee naar een nieuwe pc.
+@settings-sync.desc	Thema, taal en wachtwoorden worden niet naar je account geüpload.
+@settings-sync.name	Synchronisatie van instellingen uitzetten
+@share-suggestions.desc	Apps die niet geïnstalleerd zijn, staan niet in de deellijst.
+@share-suggestions.name	Suggesties bij delen uitzetten
+@shortcut-arrow.desc	Snelkoppelingen zien eruit als het pictogram van het programma zelf.
+@shortcut-arrow.name	Pijl van snelkoppelingen halen
+@shortcut-suffix.desc	Nieuwe snelkoppelingen dragen alleen de naam van het programma.
+@shortcut-suffix.name	Geen Snelkoppeling aan namen toevoegen
+@sign-in-blur.desc	De achtergrond is helder op het wachtwoordscherm.
+@sign-in-blur.name	Aanmeldscherm scherper maken
+@sign-in-picture.desc	De afbeelding verdwijnt, je accentkleur vult het scherm.
+@sign-in-picture.name	Effen kleur op het aanmeldscherm
+@silent-app-installs.desc	Gesponsorde apps zoals Candy Crush komen niet vanzelf.
+@silent-app-installs.name	Stille app-installaties blokkeren
+@sleep-network.breaks	Downloads en meldingen stoppen tijdens de slaapstand.
+@sleep-network.desc	Minder warmte in de tas en minder batterijverbruik in Modern Standby.
+@sleep-network.name	Netwerk verbreken tijdens slaapstand
+@sleep-network.use	In Modern Standby blijft de pc online terwijl hij slaapt en wordt hij af en toe wakker. Het netwerk afsluiten vermindert warmte in de tas en batterijverlies 's nachts.
+@sleep-never.breaks	De pc blijft aan tot je hem uitzet.
+@sleep-never.desc	Lange downloads en renders worden niet onderbroken. Het scherm gaat nog steeds uit.
+@sleep-never.name	Nooit vanzelf in slaapstand
+@snap-layouts.desc	De indelingsvakjes onder de aanwijzer verschijnen niet.
+@snap-layouts.name	Indelingen bij de maximaliseerknop uitzetten
+@snap-suggestions.desc	Een venster vastzetten vraagt niet naar de andere.
+@snap-suggestions.name	Uitlijnsuggesties uitzetten
+@spotlight-icon.desc	Het pictogram 'Meer informatie over deze afbeelding' verdwijnt.
+@spotlight-icon.name	Spotlight-pictogram op het bureaublad verbergen
+@start-all-grid.desc	Apps vormen een alfabetisch raster.
+@start-all-grid.name	Alle apps als raster tonen
+@start-all-hidden.breaks	Apps die je niet hebt vastgemaakt, moet je via zoeken openen.
+@start-all-hidden.desc	Start toont alleen wat je hebt vastgemaakt.
+@start-all-hidden.name	Sectie Alle apps verbergen
+@start-all-list.desc	Apps vormen de klassieke lijst.
+@start-all-list.name	Alle apps als lijst tonen
+@start-all-pins.desc	Start opent met alle vastgemaakte apps in plaats van twee rijen.
+@start-all-pins.name	Altijd alles tonen wat is vastgemaakt
+@start-folders.desc	Twee kleine pictogrammen onderaan Start. Ze vervangen andere mappen die je daar koos.
+@start-folders.name	Instellingen en Verkenner naast de aan/uit-knop
+@start-hibernate.desc	Slaat je open werk op de schijf op en gebruikt geen stroom. De sluimerstand moet aan staan.
+@start-hibernate.name	Sluimerstand in het energiemenu tonen
+@start-more-pins.desc	Het vastgemaakte deel groeit en het aanbevolen deel krimpt.
+@start-more-pins.name	Meer vastgemaakte apps tonen
+@start-most-used.desc	Start laat niet meer zien wat je het meest opent.
+@start-most-used.name	Meestgebruikte apps verbergen
+@start-phone-panel.desc	Het gedeelte Telefoonkoppeling aan de zijkant wordt niet getoond.
+@start-phone-panel.name	Telefoonpaneel in Start uitzetten
+@start-recently-added.desc	Nieuwe installaties staan niet meer bovenaan.
+@start-recently-added.name	Onlangs toegevoegde apps verbergen
+@start-recommended.breaks	Om het op Pro en Home te laten werken, krijgt Windows te horen dat dit een school-pc is.
+@start-recommended.desc	Meer ruimte voor vastgemaakte apps.
+@start-recommended.name	Sectie Aanbevolen verbergen
+@start-site-suggestions.desc	Er worden geen sites uit je browsergeschiedenis voorgesteld.
+@start-site-suggestions.name	Sitesuggesties in Start uitzetten
+@start-suggestions.desc	Voorgestelde apps en tips verschijnen niet.
+@start-suggestions.name	Suggesties in Start uitzetten
+@start-user-name.desc	Je accountgegevens zijn niet te zien als je je scherm deelt.
+@start-user-name.name	Je naam in Start verbergen
+@startup-delay.desc	Je programma's openen meteen zodra het bureaublad verschijnt.
+@startup-delay.name	Opstartvertraging verwijderen
+@startup-delay.use	Windows houdt opstartprogramma's een paar seconden tegen nadat het bureaublad verschijnt. Dat wachten verdwijnt. Op een harde schijf (HDD) kan het bureaublad eerst traag aanvoelen.
+@startup-sound.desc	Windows start geluidloos.
+@startup-sound.name	Opstartgeluid uitzetten
+@sticky-keys.desc	De sneltoets voor Plaktoetsen onderbreekt je game niet.
+@sticky-keys.name	Vraag over Plaktoetsen uitzetten
+@sticky-keys.use	Vijf keer op Shift drukken opent een vraag die de game minimaliseert. Daarom val je terug naar het bureaublad in games waar Shift sprinten is.
+@storage-sense.desc	Windows verwijdert tijdelijke bestanden niet uit zichzelf.
+@storage-sense.name	Opslaginzicht uitzetten
+@storage-sense.use	Als de schijf vol raakt, kan Windows tijdelijke bestanden en de Prullenbak legen zonder het te zeggen. Als dit uit staat, bepaal jij wat weg gaat. Het maakt niets sneller.
+@store-search.desc	Apps die niet geïnstalleerd zijn, staan niet in de resultaten.
+@store-search.name	Store-suggesties in zoeken uitzetten
+@sudo.desc	Voert één opdracht als administrator uit vanuit een gewone terminal, in een nieuw venster.
+@sudo.name	Opdracht sudo aanzetten
+@suggested-notifications.desc	'Back-up inschakelen' en dergelijke meldingen komen niet meer.
+@suggested-notifications.name	Voorgestelde meldingen uitzetten
+@svc-connection-sharing.breaks	Mobiele hotspot, WSL en netwerken in Hyper-V werken niet meer.
+@svc-connection-sharing.desc	De service SharedAccess draait niet.
+@svc-connection-sharing.name	Verbinding delen uitzetten
+@svc-error-reporting.desc	WerSvc start niet meer.
+@svc-error-reporting.name	Service voor foutrapporten uitzetten
+@svc-fax.desc	Onnodig als je geen faxen stuurt.
+@svc-fax.name	Faxservice uitzetten
+@svc-insider.breaks	Geen nieuwe builds uit het Insider-kanaal.
+@svc-insider.desc	Onnodig als je geen preview-builds krijgt.
+@svc-insider.name	Insider-service uitzetten
+@svc-inventory.desc	InventorySvc start niet met Windows.
+@svc-inventory.name	Compatibiliteitsinventaris tegenhouden
+@svc-inventory.use	De service scant soms je programma's en stuurprogramma's om te zien of ze bij de volgende grote versie passen. Uitgesteld zit die scan het opstarten niet in de weg.
+@svc-maps.desc	MapsBroker start niet met Windows.
+@svc-maps.name	Service voor kaartdownloads tegenhouden
+@svc-maps.use	Als je geen offlinekaarten hebt gedownload, heeft deze service niets te doen. Eén service minder bij het opstarten, verwacht geen zichtbaar verschil.
+@svc-media-sharing.desc	Je muziekbibliotheek wordt niet in het netwerk gedeeld.
+@svc-media-sharing.name	Netwerkdeling van Media Player uitzetten
+@svc-offline-files.desc	Alleen gebruikt in bedrijfsnetwerken.
+@svc-offline-files.name	Offlinebestanden uitzetten
+@svc-print.breaks	Afdrukken stopt, ook naar PDF.
+@svc-print.desc	Voor pc's zonder printer.
+@svc-print.name	Afdrukservice uitzetten
+@svc-print.use	Maakt een paar MB vrij en sluit een service die vaak beveiligingslekken had.
+@svc-remote-registry.desc	Het register is niet via het netwerk bereikbaar.
+@svc-remote-registry.name	Extern register uitzetten
+@svc-retail-demo.desc	RetailDemo is alleen voor demo-pc's in winkels.
+@svc-retail-demo.name	Winkeldemoservice uitzetten
+@svc-search.breaks	Zoeken in Start en Verkenner wordt duidelijk trager.
+@svc-search.desc	Schijf en CPU scannen geen bestanden op de achtergrond.
+@svc-search.name	Zoekindex uitzetten
+@svc-search.use	Windows blijft in je bestanden kijken om zoeken snel te maken. Uitzetten ontlast trage schijven en oude CPU's, in ruil wordt zoeken trager.
+@svc-sysmain.breaks	Geen verschil op een ssd, programma's starten de eerste keer misschien trager.
+@svc-sysmain.desc	Kan constant 100 procent gebruik op een harde schijf (HDD) oplossen.
+@svc-sysmain.name	SysMain uitzetten
+@svc-sysmain.use	SysMain laadt programma's die je vaak gebruikt vooraf in het RAM. Op een harde schijf kan dat lezen hem bezet houden. Op een SSD levert uitzetten niets op.
+@svc-telemetry.desc	DiagTrack is de service die de gegevens verzamelt en verstuurt.
+@svc-telemetry.name	Telemetrieservice stoppen
+@svc-telemetry.use	Zonder de service eindigt het verzamelen dat af en toe je schijf en internet gebruikt. Het snelheidsverschil is klein in dagelijks gebruik, de echte winst is privacy.
+@svc-xbox.breaks	Game Pass, Minecraft en games met Xbox-aanmelding openen niet.
+@svc-xbox.desc	Vier services tegelijk: aanmelden, opgeslagen games, netwerk, accessoires.
+@svc-xbox.name	Xbox-services uitzetten
+@svc-xbox.use	Deze services draaien vooral als er een Xbox-game opent. In het RAM merk je het niet, het is voor wie geen ongebruikte services wil.
+@svchost-grouping.breaks	Als één service crasht, crashen de andere in hetzelfde proces mee.
+@svchost-grouping.desc	Minder svchost-regels in Taakbeheer, er komt wat RAM vrij.
+@svchost-grouping.name	Services in één proces groeperen
+@svchost-grouping.use	Op pc's met meer dan 3,5 GB RAM geeft Windows elke service een eigen proces. Groeperen verkort de lijst en maakt hooguit een paar honderd MB vrij, de snelheid verandert niet.
+@tailored-experiences.desc	Microsoft maakt geen tips en advertenties van je diagnostische gegevens.
+@tailored-experiences.name	Suggesties op maat uitzetten
+@task-ceip.desc	De geplande taken die gebruiksgegevens verzamelen, stoppen.
+@task-ceip.name	Taken voor klantervaring uitzetten
+@task-compatibility.desc	CompatTelRunner, dat de CPU af en toe belast, draait niet.
+@task-compatibility.name	Compatibiliteitsscan uitzetten
+@task-compatibility.use	Eén keer per dag scant CompatTelRunner je programma's en schrijft een rapport, en schijf- en CPU-gebruik schieten omhoog. Met de taak uit komt die plotselinge vertraging niet.
+@task-disk-diagnostics.desc	Schijfgegevens gaan niet naar Microsoft. De eigen controle van de schijf gaat door.
+@task-disk-diagnostics.name	Geen schijfdiagnose meer sturen
+@task-error-reports.desc	Opgestapelde rapporten worden later niet verstuurd.
+@task-error-reports.name	Foutrapporten in de wachtrij uitzetten
+@task-feedback.desc	DmClient-taken draaien niet.
+@task-feedback.name	Feedbacktaken uitzetten
+@task-maps.desc	Meldingen over offlinekaarten komen niet.
+@task-maps.name	Kaartmeldingen uitzetten
+@task-view.desc	Win+Tab blijft werken.
+@task-view.name	Taakweergaveknop verbergen
+@taskbar-badges.desc	Het aantal ongelezen berichten staat niet meer op de taakbalk.
+@taskbar-badges.name	Nummerbadges op pictogrammen verbergen
+@taskbar-combine-full.desc	Vensters blijven apart tot de balk vol is.
+@taskbar-combine-full.name	Vensters combineren als de taakbalk vol is
+@taskbar-corner.desc	Het uiterste rechtereind van de taakbalk verbergt alle vensters, zoals in Windows 10.
+@taskbar-corner.name	Klik op de hoek om het bureaublad te tonen
+@taskbar-end-task.desc	Sluit een vastgelopen programma zonder Taakbeheer te openen.
+@taskbar-end-task.name	Taak beëindigen toevoegen aan het rechtermuisknopmenu
+@taskbar-flashing.desc	Een app die iets wil, blijft stil op de taakbalk.
+@taskbar-flashing.name	Pictogrammen niet laten knipperen
+@taskbar-left.desc	De startknop gaat terug naar zijn oude plek.
+@taskbar-left.name	Pictogrammen links uitlijnen
+@taskbar-never-combine.desc	Elk venster staat apart met zijn titel.
+@taskbar-never-combine.name	Vensters niet combineren
+@taskbar-one-screen.desc	De andere monitoren blijven er vrij van.
+@taskbar-one-screen.name	Taakbalk alleen op het hoofdscherm tonen
+@taskbar-other-combine.desc	Ook op andere monitoren blijven vensters apart met titels.
+@taskbar-other-combine.name	Vensters op andere schermen niet combineren
+@taskbar-own-screen.desc	Bij meerdere monitoren toont elke taakbalk zijn eigen vensters.
+@taskbar-own-screen.name	Pictogrammen op het scherm van het venster houden
+@taskbar-pen-keyboard.desc	Beide blijven werken, alleen de pictogrammen verdwijnen.
+@taskbar-pen-keyboard.name	Knoppen voor pen en schermtoetsenbord verbergen
+@taskbar-share.desc	De deelknop boven de voorbeelden verdwijnt tijdens gesprekken.
+@taskbar-share.name	Vensters niet delen vanaf de taakbalk
+@taskbar-small.desc	Er passen meer pictogrammen, de balk houdt zijn hoogte.
+@taskbar-small.name	Kleinere taakbalkpictogrammen gebruiken
+@taskbar-thin.desc	Kleine knoppen, meer ruimte voor vensters.
+@taskbar-thin.name	Taakbalk smaller maken
+@telemetry.breaks	Als je in het Insider-kanaal zit, komen er geen nieuwe previewbuilds meer.
+@telemetry.desc	Op Home en Pro niet helemaal uit te zetten, Windows verstuurt alleen de vereiste gegevens.
+@telemetry.name	Telemetrie tot het minimum beperken
+@teredo-off.breaks	Partychat kan stukgaan in oude Xbox-games.
+@teredo-off.desc	Zet de oude IPv6-tunnel uit.
+@teredo-off.name	Teredo uitzetten
+@teredo-off.use	Teredo is een oude brug voor netwerken zonder IPv6. Uitzetten geeft geen snelheid, het haalt één open weg naar buiten weg.
+@transparency.desc	Helpt op zwakke grafische kaarten.
+@transparency.name	Transparantie uitzetten
+@transparency.use	De grafische kaart berekent steeds de vervaging achter de taakbalk en menu's. Vensters worden iets vloeiender op geïntegreerde graphics, geen verschil op een aparte kaart.
+@tray-all.desc	Niets verstopt zich achter het pijltje.
+@tray-all.name	Altijd elk systeemvakpictogram tonen
+@typing-data.desc	Wat je typt, wordt niet verzameld of verstuurd voor een persoonlijk woordenboek.
+@typing-data.name	Niet meer verzamelen wat je typt
+@update-deferral.breaks	Nieuwe Windows-functies komen laat.
+@update-deferral.desc	Een kapotte update wordt gerepareerd voordat hij bij jou komt.
+@update-deferral.name	Grote releases 1 jaar uitstellen, patches 4 dagen
+@update-notify.breaks	Beveiligingspatches wachten ook tot jij ze toestaat.
+@update-notify.desc	Windows meldt dat er een update is en wacht op jou.
+@update-notify.name	Vragen voor updates worden gedownload
+@update-off.breaks	Geen beveiligingspatches, dus de pc wordt elke maand minder veilig. Store-apps en Windows-functies installeren mogelijk niet. Windows kan het weer aanzetten, laat Updatebewaking aan.
+@update-off.desc	Updates worden niet gedownload of geïnstalleerd tot je dit ongedaan maakt.
+@update-off.name	Windows Update uitzetten
+@update-sharing.desc	Je internet wordt niet gebruikt om Windows-updates naar anderen te sturen.
+@update-sharing.name	Updates delen uitzetten
+@update-sharing.use	Je pc stuurt ook stukjes gedownloade updates naar andere pc's. Als dit uit staat, is je uploadsnelheid van jou, en plotselinge lag in games kan afnemen.
+@usb-suspend.desc	Windows haalt de stroom niet van USB-poorten die niets lijken te doen.
+@usb-suspend.name	Usb-apparaten niet laten slapen
+@usb-suspend.use	Helpt als je muis, toetsenbord of headset een seconde wegvalt.
+@utc-clock.breaks	Raak dit niet aan zonder dualboot, je klok loopt dan verkeerd.
+@utc-clock.desc	Beëindigt de tijdsprong bij dualboot met Linux.
+@utc-clock.name	Hardwareklok als UTC behandelen
+@verbose-startup.desc	Toont de huidige stap in plaats van 'Een ogenblik geduld'.
+@verbose-startup.name	Tonen wat er tijdens het opstarten gebeurt
+@visual-studio-telemetry.desc	Verlaat het programma voor klantervaring.
+@visual-studio-telemetry.name	Telemetrie van Visual Studio uitzetten
+@voice-activation.desc	Apps luisteren niet op de achtergrond naar een trefwoord.
+@voice-activation.name	Spraakactivering uitzetten
+@volume-ducking.desc	Het volume van game en muziek blijft gelijk als je op Discord praat.
+@volume-ducking.name	Andere geluiden niet zachter zetten tijdens gesprekken
+@wallpaper-quality.desc	Windows comprimeert JPEG-achtergronden niet. Stel de afbeelding daarna opnieuw in.
+@wallpaper-quality.name	Achtergrond in volle kwaliteit houden
+@welcome-screen.desc	Het scherm 'Laten we het instellen van je apparaat voltooien' komt niet terug.
+@welcome-screen.name	Welkomstscherm na updates uitzetten
+@widgets.desc	Het paneel met nieuws en weer verdwijnt, de WebView2-processen ervan sluiten.
+@widgets.name	Widgets uitzetten
+@widgets.use	Zelfs met het paneel dicht blijven er een paar WebView2-processen achter open. Uitzetten sluit ze en maakt tot een paar honderd MB RAM vrij.
+@wifi-auto-connect.desc	Maakt niet uit zichzelf verbinding met voorgestelde openbare netwerken.
+@wifi-auto-connect.name	Niet automatisch verbinden met open wifi
+@wifi-power.desc	Zet de energiebesparing van de draadloze adapter uit.
+@wifi-power.name	Wifi op vol vermogen laten draaien
+@wifi-power.use	Stabielere ping op wifi. Doet niets op een kabel.
+@window-shake.desc	Houd de titelbalk vast en schud. Windows 11 had dit uitgezet.
+@window-shake.name	Venster schudden om de rest te verbergen
+@window-snapping.breaks	Win+pijltoetsen werken ook niet meer.
+@window-snapping.desc	Naar de rand slepen verandert de grootte van het venster niet.
+@window-snapping.name	Vensters uitlijnen helemaal uitzetten
+@windows-tips.desc	De meldingen met advies tijdens het gebruik stoppen.
+@windows-tips.name	Windows-tips uitzetten
+@wpbt.breaks	Software om een laptop te volgen werkt niet meer.
+@wpbt.desc	Software van de fabrikant kan zich na een schone installatie niet terugzetten.
+@wpbt.name	Software-installaties vanuit het BIOS blokkeren
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Een schone Windows in een venster om verdachte bestanden te proberen. Sluiten wist alles.
+A few seconds	Een paar seconden
+A larger one means fewer stutters	Een grotere geeft minder haperingen
+A newer version was already installed.	Er was al een nieuwere versie geïnstalleerd.
+A pending update will download again.	Een wachtende update wordt opnieuw gedownload.
+A rule on this PC blocks it.	Een regel op deze pc blokkeert het.
+A site or an address	Een site of een adres
+A small directory server for testing programs.	Een kleine directoryserver om programma's te testen.
+A wrong clock breaks sign-ins and secure sites.	Een verkeerde klok verstoort aanmelden en beveiligde sites.
+AI	AI
+AI assistant from OpenAI	AI-assistent van OpenAI
+AI that codes in the terminal	AI die in de terminal programmeert
+AMD	AMD
+AMD and Intel graphics settings	Grafische instellingen van AMD en Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS-schermdeling
+ASUS second screen	ASUS tweede scherm
+About a minute	Ongeveer een minuut
+About this app	Over deze app
+Account name	Accountnaam
+Accounts, groups and automatic sign-in	Accounts, groepen en automatisch aanmelden
+Acer registration form	Registratieformulier van Acer
+Acer support tool	Hulpprogramma van Acer
+Active plan	Actief schema
+Adapters, IP addresses and bridges	Adapters, IP-adressen en bruggen
+Add	Toevoegen
+Add a folder	Map toevoegen
+Add a game	Game toevoegen
+Add a program	Programma toevoegen
+Add to the right-click menu	Toevoegen aan het rechtermuisknopmenu
+Added	Toegevoegd
+Added by you	Door jou toegevoegd
+Adds web results to Start search	Voegt webresultaten toe aan zoeken in Start
+Adds your own programs to the menu of files, folders and the desktop	Voegt je eigen programma's toe aan het menu van bestanden, mappen en het bureaublad
+Administrator permission wasn't given.	Geen beheerdersrechten gekregen.
+Ads and suggestions	Advertenties en suggesties
+Advanced startup	Geavanceerd opstarten
+After Explorer restarts	Nadat Verkenner opnieuw start
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Open na een format de lijst en krijg je programma's in één keer terug. Bewaart namen en versies, niet je bestanden of instellingen.
+After a restart	Na opnieuw opstarten
+After signing out and in	Na afmelden en weer aanmelden
+Alarms, timer and focus	Wekkers, timer en focus
+All	Alles
+All accounts, new ones too.	Alle accounts, ook nieuwe.
+All of Microsoft's expert tools	Alle experttools van Microsoft
+Allowed programs and rules	Toegestane programma's en regels
+Always	Altijd
+Amazon cloud from the terminal	Amazon-cloud vanuit de terminal
+Android app development	Android-apps ontwikkelen
+Animations	Animaties
+Anisotropic filtering	Anisotrope filtering
+Another DNS address	Een ander DNS-adres
+Another install is running. Wait for it to finish.	Er loopt al een installatie. Wacht tot die klaar is.
+Another system inside Windows	Een ander systeem binnen Windows
+Anthropic's AI assistant	De AI-assistent van Anthropic
+Anti-cheat. Games that need it won't start without it.	Anti-cheat. Games die dit nodig hebben, starten niet zonder.
+Antivirus	Antivirus
+App	App
+App Installer {0}	App-installatieprogramma {0}
+App caches	App-caches
+App path	App-pad
+Appearance	Uiterlijk
+Applied	Toegepast
+Applied settings	Toegepaste instellingen
+Apply	Toepassen
+Apply recommended	Aanbevolen toepassen
+Apply what suits that PC	Toepassen wat bij die pc past
+Apply what this PC has now	Toepassen wat deze pc nu heeft
+Apply {0} change|Apply {0} changes	{0} wijziging toepassen|{0} wijzigingen toepassen
+Apply {0} setting|Apply {0} settings	{0} instelling toepassen|{0} instellingen toepassen
+Applying	Toepassen
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Apps worden geïnstalleerd met WinGet, een deel van Windows dat hier ontbreekt. RustDebloat kan het bij Microsoft ophalen. Je selectie blijft staan.
+Apps to install	Te installeren apps
+Apps to remove	Te verwijderen apps
+Apps to update	Bij te werken apps
+Archive	Archief
+Arranging windows	Vensters schikken
+Ask every time	Elke keer vragen
+Asking GitHub	Navragen bij GitHub
+Asking Windows which features are on	Windows vragen welke functies aan staan
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Vraagt bij elke start of RustDebloat (GitHub) of je apps (WinGet) een nieuwere versie hebben. Er wordt niets gedownload tot jij het zegt.
+At the first sign-in	Bij de eerste aanmelding
+Audio	Audio
+Auto	Auto
+Automatic	Automatisch
+Automatic registry backup	Automatische registerback-up
+BIOS	BIOS
+BIOS version	BIOS-versie
+Background part of Vantage	Achtergronddeel van Vantage
+Background services and scheduled tasks	Achtergrondservices en geplande taken
+Backs up the whole PC	Maakt een back-up van de hele pc
+Balanced	Gebalanceerd
+Balanced, adjusted to this PC and to what you use on it.	Gebalanceerd, aangepast aan deze pc en aan wat je erop gebruikt.
+Battery	Batterij
+Before and after	Voor en na
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Voor en na toont opstarttijd en vrije ruimte. RAM is weg, dat volgde alleen de apps die je open had
+Best picture	Beste beeld
+Better editing in Command Prompt	Beter bewerken in Opdrachtprompt
+Better looking folder listing	Mooiere maplijsten
+Bing Search	Bing Zoeken
+Bing Translator	Bing Vertalen
+Black	Zwart
+Blocked, {0}	Geblokkeerd, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Blokkeert een site voor de hele pc zonder extensie, of geeft een apparaat thuis een naam.
+Blocks ads and trackers by itself	Blokkeert zelf advertenties en trackers
+Blocks ads for the whole network	Blokkeert advertenties in het hele netwerk
+Blocks ads in every app	Blokkeert advertenties in elke app
+Blocks sites or sends a name to an address, in every browser and app	Blokkeert sites of stuurt een naam naar een adres, in elke browser en app
+Boost	Boost
+Boot mode	Opstartmodus
+Brightness for every monitor	Helderheid voor elke monitor
+Brings back the old taskbar and Start	Brengt de oude taakbalk en Start terug
+Browser caches	Browsercaches
+Browser driven by the keyboard	Browser die je met het toetsenbord bestuurt
+Browser made in Vietnam	Browser gemaakt in Vietnam
+Browser registration	Browserregistratie
+Browser with a side panel	Browser met een zijpaneel
+Browser with an AI assistant	Browser met een AI-assistent
+Browser with built-in notes	Browser met ingebouwde notities
+Browsers	Browsers
+Browses folders in the terminal	Bladert door mappen in de terminal
+Build	Build
+Building the ISO	ISO wordt gemaakt
+Builds .NET programs	Bouwt .NET-programma's
+Builds C and C++ projects	Bouwt C- en C++-projecten
+Builds an install ISO with your account, choices and settings in it	Maakt een installatie-ISO met je account, keuzes en instellingen erin
+Builds and runs Java programs	Bouwt en draait Java-programma's
+Builds websites from text	Bouwt websites uit tekst
+Burns disc images	Brandt schijfkopieën
+Business reports	Zakelijke rapporten
+C and C++ editor	Editor voor C en C++
+C# and game code editor	Editor voor C# en gamecode
+CPU	CPU
+Calculator	Rekenmachine
+Calendar	Agenda
+Calendar linked to Notion	Agenda gekoppeld aan Notion
+Calendars and tasks in one place	Agenda's en taken op één plek
+Camera	Camera
+Camera effects	Camera-effecten
+Can be installed	Kan worden geïnstalleerd
+Can be restored from the Recycle Bin.	Kan uit de Prullenbak worden teruggezet.
+Can block key combinations such as Ctrl+Alt+Del.	Kan toetscombinaties zoals Ctrl+Alt+Del blokkeren.
+Can limit its own CPU, RAM and network use	Kan het eigen CPU-, RAM- en netwerkgebruik beperken
+Can throw away every change on the disk at each restart.	Kan bij elke herstart alle wijzigingen op de schijf weggooien.
+Can't be measured without administrator rights	Kan niet worden gemeten zonder beheerdersrechten
+Can't be removed	Kan niet worden verwijderd
+Cancel	Annuleren
+Cancel the restart	Herstart annuleren
+Cancelled	Geannuleerd
+Cancelling	Annuleren
+Card games with ads	Kaartspellen met advertenties
+Catppuccin	Catppuccin
+Caution	Let op
+Changing them	Hoe je ze wijzigt
+Channels for work teams	Kanalen voor werkteams
+Charts and reports from data	Grafieken en rapporten uit gegevens
+Chat	Chat
+Chat and calls	Chat en bellen
+Chat on the open Matrix network	Chatten op het open Matrix-netwerk
+Chat that runs over e-mail	Chat die via e-mail loopt
+Chat without any user ID	Chat zonder gebruikers-ID
+Check RustDebloat now	RustDebloat nu controleren
+Check for updates	Zoeken naar updates
+Check the Windows drive	Windows-schijf controleren
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Aangevinkte items worden verwijderd. Mappen gaan naar de Prullenbak en van registervermeldingen wordt eerst een back-up gemaakt.
+Checking	Controleren
+Checking system files	Systeembestanden controleren
+Checking the Windows image	Windows-image controleren
+Checking {0}	{0} controleren
+Checks and formats Python code	Controleert en formatteert Python-code
+Checks and formats web code	Controleert en formatteert webcode
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Controleert de Windows-image met DISM, herstelt die via Windows Update als hij beschadigd is en controleert daarna elk systeembestand met SFC. Je eigen bestanden en programma's blijven onaangeroerd.
+Checks your English writing	Controleert je Engelse teksten
+Choose	Kiezen
+Choose your language	Kies je taal
+Chromium compiled for speed	Chromium gebouwd voor snelheid
+Chromium with an ad blocker	Chromium met een adblocker
+Chromium with more tab options	Chromium met meer tabopties
+Chromium without Google services	Chromium zonder Google-diensten
+Chromium-based, with a built-in translator	Op basis van Chromium, met ingebouwde vertaler
+Clang and other compiler tools	Clang en andere compilertools
+Classic Start menu	Klassiek startmenu
+Classic Windows tools	Klassieke Windows-hulpprogramma's
+Classic browser for older PCs	Klassieke browser voor oudere pc's
+Cleaning: {0}	Opschonen: {0}
+Cleans the disk	Maakt de schijf schoon
+Cleanup	Opschonen
+Cleanup finished	Opschonen klaar
+Clear	Wissen
+Clear history	Geschiedenis wissen
+Clear selection	Selectie wissen
+Clear the DNS cache	DNS-cache wissen
+Clear the print queue	Afdrukwachtrij wissen
+Clears standby memory	Maakt stand-bygeheugen leeg
+Click a group to see what's inside and pick items one by one.	Klik op een groep om te zien wat erin zit en kies items een voor een.
+Client for Apple Music	Client voor Apple Music
+Client for Facebook Messenger	Client voor Facebook Messenger
+Client for Soulseek	Client voor Soulseek
+Clipboard history with tabs	Klembordgeschiedenis met tabbladen
+Clock	Klok
+Clocks, meters and skins on the desktop	Klokken, meters en skins op het bureaublad
+Close	Sluiten
+Close RustDebloat and try again.	Sluit RustDebloat en probeer het opnieuw.
+Close the apps first. Windows may ask for permission for each one.	Sluit eerst de apps. Windows kan voor elke app om toestemming vragen.
+Cloud folder	Cloudmap
+Cloud folder on your own server	Cloudmap op je eigen server
+Cloud storage	Cloudopslag
+Cloudflare's free tunnel, 1.1.1.1	De gratis tunnel van Cloudflare, 1.1.1.1
+Code editor with AI	Code-editor met AI
+Code editor with add-ons	Code-editor met add-ons
+Codecs and the media base that many programs and games use.	Codecs en de mediabasis die veel programma's en games gebruiken.
+Collects and sorts design files	Verzamelt en ordent ontwerpbestanden
+Collects sources for papers	Verzamelt bronnen voor papers
+Colour theme	Kleurthema
+Coloured prompt for every shell	Gekleurde prompt voor elke shell
+Colours, animations and visual effects	Kleuren, animaties en visuele effecten
+Command	Opdracht
+Command line	Opdrachtregel
+Command line with tabs	Opdrachtregel met tabbladen
+Compares files and folders	Vergelijkt bestanden en mappen
+Compilers without the editor	Compilers zonder de editor
+Computer Management	Computerbeheer
+Connected adapters	Verbonden adapters
+Connects to cloud PCs	Verbindt met cloud-pc's
+Connects to printers by web address. Some network printers use it.	Verbindt met printers via een webadres. Sommige netwerkprinters gebruiken dit.
+Connects with .ovpn files	Maakt verbinding met .ovpn-bestanden
+Contact, calendar and file shortcuts	Snelkoppelingen voor contacten, agenda en bestanden
+Containers	Containers
+Containers and Kubernetes on your PC	Containers en Kubernetes op je pc
+Containers without Docker	Containers zonder Docker
+Containers, needs WSL or Hyper-V	Containers, heeft WSL of Hyper-V nodig
+Continue in background	Doorgaan op de achtergrond
+Control Panel	Configuratiescherm
+Control another PC from afar	Bestuur een andere pc op afstand
+Controls Kubernetes clusters	Bestuurt Kubernetes-clusters
+Controls lights of many brands	Bestuurt lampen van veel merken
+Controls processor core parking	Regelt het parkeren van processorkernen
+Converts and shrinks videos	Converteert en verkleint video's
+Converts between document formats	Converteert tussen documentformaten
+Converts many images at once	Converteert veel afbeeldingen tegelijk
+Converts sound and video by command	Converteert geluid en video met opdrachten
+Converts sound files and rips CDs	Converteert geluidsbestanden en ript cd's
+Converts video, sound and pictures	Converteert video, geluid en afbeeldingen
+Copies audio CDs without errors	Kopieert audio-cd's zonder fouten
+Copies files between clouds	Kopieert bestanden tussen clouds
+Copies files faster and checks them	Kopieert bestanden sneller en controleert ze
+Copies text out of pictures	Kopieert tekst uit afbeeldingen
+Copilot+ promo app	Copilot+-promo-app
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall en de AI-knoppen in apps
+Couldn't add the game	Kan de game niet toevoegen
+Couldn't build the ISO	Kan de ISO niet maken
+Couldn't delete	Kan niet verwijderen
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Kan niet verwijderen: {0}. Het is mogelijk in gebruik, start opnieuw op en zoek nogmaals via Geschiedenis.
+Couldn't look for leftovers	Kan niet naar resten zoeken
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Kan geen herstelpunt maken, er is niets gewijzigd. Windows meldt: {0}
+Couldn't open the Store	Kan de Store niet openen
+Couldn't open the folder	Kan de map niet openen
+Couldn't open the installer	Kan het installatieprogramma niet openen
+Couldn't open the page	Kan de pagina niet openen
+Couldn't open the window	Kan het venster niet openen
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Kan de map {0} niet voorbereiden. Als een beheerder die niet heeft gemaakt, kijk dan wat erin zit en verwijder hem.
+Couldn't read a value in the undo record: {0}	Kan een waarde in het herstelbestand niet lezen: {0}
+Couldn't read the file	Kan het bestand niet lezen
+Couldn't read the undo record: {0}	Kan het herstelbestand niet lezen: {0}
+Couldn't save	Kan niet opslaan
+Couldn't start the game	Kan de game niet starten
+Couldn't write the undo record: {0}	Kan het herstelbestand niet schrijven: {0}
+Crash dump	Crashdump
+Crash dumps	Crashdumps
+Creates and edits fonts	Maakt en bewerkt lettertypen
+Creates and fixes subtitles	Maakt en herstelt ondertitels
+Cross Device Experience	Ervaring op meerdere apparaten
+Customize	Aanpassen
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Pagina Aanpassen met 65 nieuwe instellingen: rechtermuisknopmenu, taakbalk, Start, Verkenner en het bureaublad
+Customizes the right-click menu	Past het rechtsklikmenu aan
+Cuts videos without quality loss	Knipt video's zonder kwaliteitsverlies
+DJ mixing	DJ-mixen
+DNS servers	DNS-servers
+DNS speed	DNS-snelheid
+DNS that blocks ads and trackers	DNS die advertenties en trackers blokkeert
+Data Center Bridging	Data Center Bridging
+Database client	Databaseclient
+Database server	Databaseserver
+Date and time	Datum en tijd
+Date, number and currency formats	Notatie van datum, getallen en valuta
+Dead entry left in the uninstall list: {0}	Dode vermelding in de verwijderlijst: {0}
+Debugger for Windows programs	Debugger voor Windows-programma's
+Default image viewer	Standaard afbeeldingsviewer
+Defender's tray icon. Protection stays on but you won't see its warnings.	Systeemvakpictogram van Defender. De bescherming blijft aan, maar je ziet de waarschuwingen niet.
+Delete	Verwijderen
+Delete selected	Selectie verwijderen
+Delete {0}	{0} verwijderen
+Delete {0}?	{0} verwijderen?
+Deletes files beyond recovery	Verwijdert bestanden onherstelbaar
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Verwijdert de opgeslagen pictogrammen en miniaturen. Windows tekent ze opnieuw als je mappen opent.
+Deleting	Verwijderen
+Deleting leftovers	Resten verwijderen
+Deleting {0} leftovers	Resten van {0} verwijderen
+Delivery Optimization cache	Cache van Delivery Optimization
+Dell drivers and support	Stuurprogramma's en ondersteuning van Dell
+Dell software delivery	Softwarelevering van Dell
+Design	Ontwerp
+Designs circuit boards	Ontwerpt printplaten
+Designs from ready templates	Ontwerpen op basis van sjablonen
+Desktop	Bureaublad
+Desktop shortcut	Bureaubladsnelkoppeling
+Detailed task manager	Gedetailleerd taakbeheer
+Developer	Ontwikkelaar
+Develops raw photos	Ontwikkelt raw-foto's
+Device Manager	Apparaatbeheer
+Devices and Printers	Apparaten en printers
+Different DNS servers for apps	Verschillende DNS-servers per app
+Digital painting	Digitaal schilderen
+DirectPlay	DirectPlay
+Discontinued chat app	Stopgezette chat-app
+Disk	Schijf
+Disk Management	Schijfbeheer
+Disk cleanup can't be undone.	Schijfopschoning kan niet ongedaan worden gemaakt.
+Disk image	Schijfimage
+Disk space	Schijfruimte
+Disk use as coloured blocks	Schijfgebruik als gekleurde blokken
+Disks, users, events and tasks in one window	Schijven, gebruikers, gebeurtenissen en taken in één venster
+Document	Document
+Documents	Documenten
+Documents from text, simpler than LaTeX	Documenten uit tekst, eenvoudiger dan LaTeX
+Documents, tables and slides	Documenten, tabellen en dia's
+Don't have one?	Heb je er geen?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Gedownload bij de uitgever, gecontroleerd en over de oude heen geïnstalleerd. Sluit eerst de app.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Gedownload bij de uitgever, gecontroleerd en zonder vragen geïnstalleerd. Windows kan om toestemming vragen.
+Downloaded update files	Gedownloade updatebestanden
+Downloading {0}	{0} downloaden
+Downloads	Downloads
+Downloads and chats with local AI models	Downloadt lokale AI-modellen en chat ermee
+Downloads many files from hosting sites	Downloadt veel bestanden van hostingsites
+Downloads videos from the command line	Downloadt video's vanaf de opdrachtregel
+Dracula	Dracula
+Drawing and simple editing	Tekenen en eenvoudig bewerken
+Drawing without distractions	Tekenen zonder afleiding
+Draws diagrams offline	Tekent diagrammen offline
+Draws graphs from text	Tekent grafen uit tekst
+Drive health and temperature	Gezondheid en temperatuur van schijven
+Driver default	Standaard
+Driver for Wacom tablets	Stuurprogramma voor Wacom-tablets
+Driver for many drawing tablets	Stuurprogramma voor veel tekentablets
+Driver settings for all games, the same ones as in AMD Software	Stuurprogramma-instellingen voor alle games, dezelfde als in AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Stuurprogramma-instellingen voor alle games, dezelfde als in Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Stuurprogramma-instellingen voor alle games, dezelfde als in het NVIDIA-configuratiescherm
+Driver. If you remove it, its hardware may not work properly.	Stuurprogramma. Als je het verwijdert, werkt de hardware mogelijk niet goed.
+Drivers and hardware	Stuurprogramma's en hardware
+Drivers and runtimes	Stuurprogramma's en runtimes
+During setup	Tijdens de installatie
+E-book library and converter	E-bookbibliotheek en -converter
+E-mail for several accounts	E-mail voor meerdere accounts
+E-mail, calendar and contacts	E-mail, agenda en contacten
+Each one says what it does and asks before it starts	Elk zegt wat het doet en vraagt het voor het begint
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Vroege versie en niet ondertekend, Windows kan waarschuwen. Neemt de plek van de taakbalk in tot je het afsluit.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Vroege versie en niet ondertekend. Zet Windows Search uit, verbergt de taakbalk en kan Verkenner vervangen. Maak eerst een herstelpunt.
+Easier control of the Windows firewall	Eenvoudiger beheer van de Windows-firewall
+Echo, daytime and similar test services.	Echo, daytime en vergelijkbare testservices.
+Edge isn't installed	Edge is niet geïnstalleerd
+Edit	Bewerken
+Editor for R	Editor voor R
+Editor for the terminal	Editor voor de terminal
+Edits and converts PDFs	Bewerkt en converteert PDF's
+Edits images from the command line	Bewerkt afbeeldingen vanaf de opdrachtregel
+Edits the tags of music files	Bewerkt de tags van muziekbestanden
+Empty command	Lege opdracht
+Encrypted backups to the cloud	Versleutelde back-ups naar de cloud
+Encrypted chat and calls	Versleuteld chatten en bellen
+Encrypted cloud storage	Versleutelde cloudopslag
+Encrypted e-mail	Versleutelde e-mail
+Encrypted mail app	App voor versleutelde mail
+Encrypted notes	Versleutelde notities
+Encrypted passwords and mail aliases	Versleutelde wachtwoorden en mailaliassen
+Encrypts cloud folders	Versleutelt cloudmappen
+Encrypts drives and folders	Versleutelt schijven en mappen
+Encrypts files and e-mail	Versleutelt bestanden en e-mail
+Encrypts single files	Versleutelt losse bestanden
+End-to-end encrypted messages and calls	End-to-end versleutelde berichten en gesprekken
+Engine for 2D games	Engine voor 2D-games
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Vergroot afbeeldingen met AI
+Environments for any language	Omgevingen voor elke taal
+Error and warning records of Windows	Fouten en waarschuwingen van Windows
+Errors on {0} were found and fixed	Fouten op {0} zijn gevonden en hersteld
+Event Viewer	Logboeken
+Every background service and how it starts	Elke achtergrondservice en hoe die start
+Every program in the list is already on this PC.	Elk programma in de lijst staat al op deze pc.
+Every sensor in the PC	Elke sensor in de pc
+Everyone	Iedereen
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Alles van Licht, plus Copilot, widgets en voorgeïnstalleerde apps verdwijnen.
+Everything in it is already applied or doesn't exist on this PC.	Alles erin is al toegepast of bestaat niet op deze pc.
+Everything in this selection is already applied.	Alles in deze selectie is al toegepast.
+Everything that starts with Windows	Alles wat met Windows start
+Everything waiting to be printed is deleted.	Alles wat op afdrukken wacht, wordt verwijderd.
+Experimental browser engine written in Rust	Experimentele browserengine geschreven in Rust
+Explorer must restart for the taskbar changes, open folders will close.	Verkenner moet opnieuw starten voor de taakbalkwijzigingen, open mappen worden gesloten.
+Explorer restarts and open folders close.	Verkenner start opnieuw en open mappen worden gesloten.
+Explorer's image previews. Rebuilt when needed.	Afbeeldingsvoorbeelden van Verkenner. Worden opnieuw gemaakt als het nodig is.
+Export	Exporteren
+Family	Gezin
+Fast	Snel
+Fast JavaScript runtime	Snelle JavaScript-runtime
+Fast VPN tunnel to your own server	Snelle VPN-tunnel naar je eigen server
+Fast code editor written in Rust	Snelle code-editor geschreven in Rust
+Fast remote desktop for games	Snel extern bureaublad voor games
+Faster downloads	Snellere downloads
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Sneller bestanden delen met RDMA-serverkaarten. Doet niets op een thuis-pc.
+Features and repair	Functies en reparatie
+Feedback Hub	Feedback-hub
+Fewer frames while nothing moves	Minder frames als er niets beweegt
+File	Bestand
+File Explorer	Verkenner
+File list, left pane and what opens first	Bestandslijst, linkerdeelvenster en wat eerst opent
+File manager in the terminal	Bestandsbeheer in de terminal
+File manager with columns	Bestandsbeheer met kolommen
+File manager with four panels	Bestandsbeheer met vier panelen
+File manager with tabs	Bestandsbeheer met tabbladen
+File manager with tabs and panes	Bestandsbeheer met tabbladen en deelvensters
+File manager with two panels	Bestandsbeheer met twee panelen
+File or link type	Bestands- of koppelingstype
+Files	Bestanden
+Files games compile for your graphics card.	Bestanden die games voor je grafische kaart compileren.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Bestanden in deze map kunnen niet worden gewijzigd: {0} Verplaats RustDebloat.exe naar een andere map en probeer het opnieuw.
+Files on a server over SFTP	Bestanden op een server via SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Bestanden die Discord, Steam en dergelijke opstapelen. Je blijft aangemeld.
+Files you deleted that still take up space.	Verwijderde bestanden die nog ruimte innemen.
+Files you downloaded. None are selected for you, you tick them one by one.	Bestanden die je hebt gedownload. Er is niets voor je geselecteerd, je vinkt ze een voor een aan.
+Films and series gathered in one place	Films en series op één plek verzameld
+Find leftovers	Resten zoeken
+Finds Intel driver updates	Vindt updates voor Intel-stuurprogramma's
+Finds and changes code by structure	Vindt en wijzigt code op structuur
+Finds and fixes music tags by itself	Vindt en herstelt zelf muziektags
+Finds anything in the terminal	Vindt alles in de terminal
+Finds damaged system files and puts healthy copies back.	Vindt beschadigde systeembestanden en zet goede kopieën terug.
+Finds duplicate files	Vindt dubbele bestanden
+Finds files as you type	Vindt bestanden terwijl je typt
+Finds files with a short command	Vindt bestanden met een korte opdracht
+Finds missing drivers	Vindt ontbrekende stuurprogramma's
+Finds what makes sound crackle	Vindt wat het geluid laat kraken
+Finds where a connection slows down	Vindt waar een verbinding vertraagt
+Firefox for older Windows versions	Firefox voor oudere Windows-versies
+Firefox with extra tools for web developers	Firefox met extra tools voor webontwikkelaars
+Firefox with slower, long-term updates	Firefox met tragere updates voor de lange termijn
+Firefox with telemetry removed	Firefox zonder telemetrie
+Firefox-based, blocks trackers	Op basis van Firefox, blokkeert trackers
+Firefox-based, keeps older add-ons working	Op basis van Firefox, houdt oudere add-ons werkend
+Firefox-based, with side panels and workspaces	Op basis van Firefox, met zijpanelen en werkruimten
+Firefox-based, with vertical tabs	Op basis van Firefox, met verticale tabbladen
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Vaste IP-adressen worden gewist en VPN-programma's moeten mogelijk opnieuw worden geïnstalleerd.
+Flash cards for memorising	Flashcards om te leren
+Folder	Map
+Folders	Mappen
+Food	Eten
+For Minecraft Java and old emulators	Voor Minecraft Java en oude emulators
+For Start or Explorer search that misses files.	Voor zoeken in Start of Verkenner dat bestanden mist.
+For Terraria-era games	Voor games uit de tijd van Terraria
+For a document that is stuck and blocks the printer.	Voor een document dat vastzit en de printer blokkeert.
+For a site that moved but still opens the old address.	Voor een site die is verhuisd maar nog het oude adres opent.
+For fullscreen games that can't choose it	Voor schermvullende games die dit niet kunnen kiezen
+For internet that is connected but doesn't work.	Voor internet dat verbonden is maar niet werkt.
+For modems and switches, or to test whether a port is open.	Voor modems en switches, of om te testen of een poort open is.
+For old web applications that run in IIS.	Voor oude webtoepassingen die in IIS draaien.
+For older programs, no longer updated	Voor oudere programma's, krijgt geen updates meer
+For printers that sit behind a Unix print server.	Voor printers achter een Unix-afdrukserver.
+For programs that can't connect because of an old rule.	Voor programma's die door een oude regel geen verbinding krijgen.
+For programs written with .NET 10	Voor programma's geschreven met .NET 10
+For programs written with .NET 8	Voor programma's geschreven met .NET 8
+For the startup time, restart the PC and press Measure again.	Start voor de opstarttijd de pc opnieuw en druk op Opnieuw meten.
+For this game only	Alleen voor deze game
+For updates that are stuck or keep failing.	Voor updates die vastzitten of blijven mislukken.
+For wrong, blank or old icons.	Voor verkeerde, lege of oude pictogrammen.
+Found on this PC, not in the list	Gevonden op deze pc, niet in de lijst
+Frame rate cap	Framelimiet
+Free Word, Excel and PowerPoint alternative	Gratis alternatief voor Word, Excel en PowerPoint
+Free disk space	Vrije schijfruimte
+Free music studio	Gratis muziekstudio
+Free video editor	Gratis video-editor
+Full environment for C#, C++ and games	Complete omgeving voor C#, C++ en games
+Full hardware and driver list	Volledige lijst van hardware en stuurprogramma's
+Fully gone after a restart.	Helemaal weg na een herstart.
+Gain	Winst
+Game	Game
+Game Pass and Xbox library	Game Pass en Xbox-bibliotheek
+Games	Games
+Games and other programs rely on this, some may stop opening if you remove it.	Games en andere programma's leunen hierop, sommige openen misschien niet meer als je dit verwijdert.
+Games may stutter on first launch, then it settles.	Games kunnen bij de eerste start haperen, daarna gaat het over.
+Gaming	Games
+Get Help	Hulp vragen
+Gets new Discord features early	Krijgt nieuwe Discord-functies vroeg
+Gets new Discord features first, may be unstable	Krijgt nieuwe Discord-functies als eerste, kan instabiel zijn
+Gets new VS Code features first	Krijgt nieuwe VS Code-functies als eerste
+Getting it back	Terugkrijgen
+Getting ready to restart	Herstart voorbereiden
+Git in the right-click menu	Git in het rechtsklikmenu
+Git in the terminal	Git in de terminal
+Git with windows and buttons	Git met vensters en knoppen
+GitHub from the command line	GitHub vanaf de opdrachtregel
+GitHub's request limit is reached. Try again at {0}.	De aanvraaglimiet van GitHub is bereikt. Probeer het opnieuw om {0}.
+Globe with satellite pictures	Wereldbol met satellietbeelden
+Go editor	Go-editor
+Go language	Programmeertaal Go
+Goes from Downloads to the Recycle Bin	Gaat van Downloads naar de Prullenbak
+Google cloud from the terminal	Google-cloud vanuit de terminal
+Google's cloud storage as a drive	Google's cloudopslag als station
+Graphics card clock, fan and in-game overlay	Kloksnelheid, ventilator en overlay in games voor de grafische kaart
+Graphics card details	Details van de grafische kaart
+Graphics driver	Grafisch stuurprogramma
+Graphite	Grafiet
+Groups desktop icons	Groepeert bureaubladpictogrammen
+Gruvbox	Gruvbox
+HOSTS file	HOSTS-bestand
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP-pauzeherinnering
+HP data permissions	HP-gegevenstoestemming
+HP device settings	HP-apparaatinstellingen
+HP drivers and support	Stuurprogramma's en ondersteuning van HP
+HP fan and light control	Ventilator- en lichtregeling van HP
+HP file transfer	HP-bestandsoverdracht
+HP hardware test	HP-hardwaretest
+HP promotion	HP-promotie
+HP registration form	Registratieformulier van HP
+HP security tool	HP-beveiligingsprogramma
+Hand-drawn 2D animation	Met de hand getekende 2D-animatie
+Handwriting and sketches	Handschrift en schetsen
+Handwriting on PDFs	Handschrift op PDF's
+Health	Gezondheid
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Helpt sommige oudere games die op volledig scherm haperen. Laat het uit als de jouwe goed draait.
+Hex editor	Hex-editor
+Hex editor for experts	Hex-editor voor experts
+Hidden driver settings for each game	Verborgen instellingen van het stuurprogramma per game
+Hides controllers from games	Verbergt controllers voor games
+Hides who you are and where you connect from	Verbergt wie je bent en waar je verbinding vandaan komt
+High	Hoog
+High CPU priority	Hoge CPU-prioriteit
+High impact	Grote invloed
+High performance power plan	Energieschema Hoge prestaties
+Highest	Hoogste
+History	Geschiedenis
+Home	Start
+How fine curved surfaces are in older games	Hoe fijn gebogen oppervlakken zijn in oudere games
+How it installs	Hoe het installeert
+How it updates	Hoe het bijwerkt
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Hoe lang elke server erover doet om deze pc te antwoorden, minder is beter. Het bepaalt hoe snel sites beginnen te openen, niet je downloadsnelheid.
+How long frames wait before they are drawn	Hoe lang frames wachten voor ze worden getekend
+How sharp distant floors and walls are	Hoe scherp verre vloeren en muren zijn
+How the internet connection is made	Hoe de internetverbinding wordt gemaakt
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL en Windows Sandbox hebben het nodig (SVM bij AMD, VT-x bij Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH en serveronderdelen
+ID	ID
+IRC chat client	IRC-chatclient
+ISO file	ISO-bestand
+Icons, shortcuts and wallpaper	Pictogrammen, snelkoppelingen en achtergrond
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Als de geheugenmodules als sneller zijn verkocht, zet dan het geheugenprofiel (XMP, EXPO of DOCP) aan in het BIOS.
+If you're investigating a crash, the evidence goes.	Als je een crash onderzoekt, verdwijnt het bewijs.
+Image	Afbeelding
+Image viewer with quick edits	Afbeeldingsviewer met snelle bewerkingen
+Image viewer without buttons	Afbeeldingsviewer zonder knoppen
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Afbeeldingen en scripts die websites opslaan. Je geschiedenis, wachtwoorden en open sessies blijven.
+In the Recycle Bin	In de Prullenbak
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Inclusief 2.0 en 3.0. Veel programma's van voor 2012 starten niet zonder.
+Independent browser with its own engine	Onafhankelijke browser met eigen engine
+Indexing takes much more CPU time.	Indexeren kost veel meer CPU-tijd.
+Informative prompt for any shell	Informatieve prompt voor elke shell
+Install	Installeren
+Install RustDebloat	RustDebloat installeren
+Install WinGet	WinGet installeren
+Install and update	Installeren en bijwerken
+Install apps needs WinGet. Use this if it's missing or gives errors.	Apps installeren heeft WinGet nodig. Gebruik dit als het ontbreekt of fouten geeft.
+Install folder	Installatiemap
+Install on PCs Windows 11 doesn't support	Installeren op pc's die Windows 11 niet ondersteunt
+Install {0}	{0} installeren
+Install {0} app|Install {0} apps	{0} app installeren|{0} apps installeren
+Installed	Geïnstalleerd
+Installed on	Geïnstalleerd op
+Installed on this PC	Geïnstalleerd op deze pc
+Installing apps	Apps installeren
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Door te installeren ga je akkoord met de licentievoorwaarden van elke app. Windows kan voor elke app om toestemming vragen.
+Installing means you accept its licence terms.	Door te installeren ga je akkoord met de licentievoorwaarden.
+Installing {0}	{0} installeren
+Installs IntelliJ, PyCharm, Rider and others	Installeert IntelliJ, PyCharm, Rider en andere
+Installs NVIDIA drivers without extras	Installeert NVIDIA-stuurprogramma's zonder extra's
+Installs Rust and keeps it current	Installeert Rust en houdt het bij
+Installs apps on Kubernetes	Installeert apps op Kubernetes
+Intel	Intel
+Interface design that works offline	Interfaceontwerp dat offline werkt
+Interface design with others	Interfaceontwerp samen met anderen
+Internet	Internet
+Internet phone calls	Bellen via internet
+Internet printing	Afdrukken via internet
+Invalid package name	Ongeldige pakketnaam
+It can't be installed as administrator.	Dit kan niet als administrator worden geïnstalleerd.
+It goes back to how it was before RustDebloat.	Het gaat terug naar hoe het voor RustDebloat was.
+It goes back to the value Windows comes with.	Het gaat terug naar de waarde waarmee Windows komt.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Het komt in je eigen gebruikersmap en het menu Start. Er zijn geen beheerdersrechten nodig.
+It had no uninstaller, leftovers were searched.	Het had geen verwijderprogramma, er is naar resten gezocht.
+It has no uninstaller, so only leftovers are searched.	Het heeft geen verwijderprogramma, dus er wordt alleen naar resten gezocht.
+It has to be installed as administrator.	Dit moet als administrator worden geïnstalleerd.
+It is removed for every account on this PC, and their folders can't be checked from here.	Het wordt voor elk account op deze pc verwijderd, en hun mappen kunnen van hieruit niet worden gecontroleerd.
+It needs {0} of free space there.	Daar is {0} vrije ruimte nodig.
+It was already installed.	Het was al geïnstalleerd.
+It was already up to date.	Het was al bijgewerkt.
+It's no longer in the WinGet catalogue.	Het staat niet meer in de WinGet-catalogus.
+It's on your protection list, so nothing selects, removes or changes it.	Het staat op je beschermingslijst, dus niets selecteert, verwijdert of wijzigt het.
+It's open, close it first.	Het is open, sluit het eerst.
+Items deleted here can't be recovered.	Hier verwijderde items kunnen niet worden teruggehaald.
+Its entry in the uninstall list	De vermelding in de verwijderlijst
+Its file is gone, entry does nothing	Het bestand is weg, de vermelding doet niets
+Its installer gave an error. Try the installer from its own site.	Het installatieprogramma gaf een fout. Probeer dat van de eigen site.
+Its installer is open, continue there.	Het installatieprogramma is open, ga daar verder.
+Its installer is running	Het installatieprogramma draait
+Its installer stopped with error {0}.	Het installatieprogramma stopte met fout {0}.
+Its own uninstaller runs without asking anything.	Het eigen verwijderprogramma draait zonder iets te vragen.
+Its own uninstaller window opens and you confirm there.	Het venster van het eigen verwijderprogramma opent en je bevestigt daar.
+Its project page has no file that can be checked, nothing was downloaded.	De projectpagina heeft geen bestand dat kan worden gecontroleerd, er is niets gedownload.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Het verwijderprogramma is weg. De achtergebleven bestanden worden gezocht en je wordt ernaar gevraagd.
+Its updates are no longer offered	Updates worden niet meer aangeboden
+Java and Kotlin editor	Editor voor Java en Kotlin
+Java and PHP editor	Editor voor Java en PHP
+Java for programs and Minecraft servers	Java voor programma's en Minecraft-servers
+JavaScript editor	JavaScript-editor
+JavaScript outside the browser, long support	JavaScript buiten de browser, lange ondersteuning
+JavaScript package manager	Pakketbeheer voor JavaScript
+Joins and splits MKV files	Voegt MKV-bestanden samen en splitst ze
+Joins your devices in one network	Verbindt je apparaten in één netwerk
+Joins, splits and shrinks PDFs	Voegt PDF's samen, splitst en verkleint ze
+Jumps to folders you use often	Springt naar mappen die je vaak gebruikt
+Keep in mind	Houd rekening met
+Keeps accounts	Houdt de boekhouding bij
+Keeps passwords in a local file	Bewaart wachtwoorden in een lokaal bestand
+Key at power-on	Toets bij het inschakelen
+Keyboard Filter	Toetsenbordfilter
+Keyboard lock	Toetsenbordvergrendeling
+Keyboard-driven text editor	Teksteditor die je met het toetsenbord bestuurt
+Kiosk and shared PCs	Kiosk- en gedeelde pc's
+LG monitor installer	Installatieprogramma voor LG-monitors
+LPD print server	LPD-afdrukserver
+LPR printer port	LPR-printerpoort
+LaTeX editor	LaTeX-editor
+LaTeX for Windows	LaTeX voor Windows
+LaTeX without writing code	LaTeX zonder code te schrijven
+Language	Taal
+Language for science and numbers	Taal voor wetenschap en getallen
+Language for statistics	Taal voor statistiek
+Language learning	Talen leren
+Laptop: battery settings are in, the ones that drain it are out	Laptop: batterij-instellingen zitten erin, die de batterij leegtrekken niet
+Large	Groot
+Largest	Grootste
+Last one: {0}	Laatste: {0}
+Last: {0}, {1}	Laatst: {0}, {1}
+Later	Later
+Launches apps and finds files	Start apps en vindt bestanden
+Learning games for children	Leerspellen voor kinderen
+Leave Windows as it is	Windows laten zoals het is
+Leave them	Laten staan
+Leftovers deleted	Resten verwijderd
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Resten van programma's. Bestanden die in de afgelopen 24 uur zijn gewijzigd, blijven staan.
+Legacy components	Oudere onderdelen
+Lenovo Vantage service	Lenovo Vantage-service
+Lenovo drivers and battery settings	Lenovo-stuurprogramma's en batterij-instellingen
+Less tearing without the delay of VSync	Minder tearing zonder de vertraging van VSync
+Lets Moonlight connect to this PC	Laat Moonlight verbinding maken met deze pc
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Laat VirtualBox, VMware en QEMU draaien terwijl Hyper-V aan staat.
+Lets any player open almost every video	Laat elke speler bijna elke video openen
+Lets only the programs you pick go online	Laat alleen de programma's die jij kiest online gaan
+Lets programs act as a controller	Laat programma's zich als controller gedragen
+Lets programs add their own drives	Laat programma's eigen stations toevoegen
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Hiermee zet je heel Windows terug naar vandaag, het maken duurt ongeveer een minuut. Ook zonder kun je instellingen een voor een ongedaan maken in Geschiedenis.
+Licence	Licentie
+Light	Licht
+Light Chromium with an ad blocker inside	Lichte Chromium met ingebouwde adblocker
+Light but complete recording studio	Lichte maar complete opnamestudio
+Light code editor	Lichte code-editor
+Light image viewer	Lichte afbeeldingsviewer
+Light music player	Lichte muziekspeler
+Light music player for your own files	Lichte muziekspeler voor je eigen bestanden
+Light screenshot tool	Lichte tool voor schermafbeeldingen
+Light theme	Licht thema
+Light torrent client	Lichte torrentclient
+Lighter Discord client	Lichtere Discord-client
+Lighter Discord client with add-ons	Lichtere Discord-client met add-ons
+Lightweight directory (AD LDS)	Lichte directory (AD LDS)
+Linked notes kept as plain files	Gekoppelde notities als gewone bestanden
+Links your phone and PC	Koppelt je telefoon en pc
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) wordt op deze pc gebruikt en heeft dit nodig.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) wordt gebruikt: de onderdelen voor virtuele machines blijven
+Linux commands for Windows	Linux-opdrachten voor Windows
+Linux tools and compilers for Windows	Linux-tools en compilers voor Windows
+Linux tools for Windows	Linux-tools voor Windows
+Listed as	In de lijst als
+Lists files with colours and icons	Toont bestanden met kleuren en pictogrammen
+Lists the devices on your network	Toont de apparaten in je netwerk
+Lists the parts of your PC	Toont de onderdelen van je pc
+Live streaming with ready layouts	Livestreamen met kant-en-klare indelingen
+Local web server with PHP	Lokale webserver met PHP
+Location	Locatie
+Lock screen, sign-in picture, sound and messages	Vergrendelingsscherm, aanmeldafbeelding, geluid en meldingen
+Locks for PCs in shops, schools and internet cafes	Vergrendeling voor pc's in winkels, scholen en internetcafés
+Looking for leftovers	Zoeken naar resten
+Looking for your games	Zoeken naar je games
+Looking for {0} leftovers	Zoeken naar resten van {0}
+Looks for file system errors while Windows keeps running.	Zoekt fouten in het bestandssysteem terwijl Windows blijft draaien.
+Low	Laag
+Low latency mode	Modus voor lage latentie
+Low-poly 3D models	Low-poly 3D-modellen
+MSI business tools	Zakelijke hulpprogramma's van MSI
+MSI fan and light control	Ventilator- en lichtregeling van MSI
+MSN finance news	MSN financieel nieuws
+MSN health	MSN gezondheid
+MSN news	MSN nieuws
+MSN recipes	MSN recepten
+MSN sports	MSN sport
+MSN travel	MSN reizen
+MSN weather	MSN weer
+Mail and Calendar	E-mail en Agenda
+Mail and calendar in one place	Mail en agenda op één plek
+Make a restore point first?	Eerst een herstelpunt maken?
+Makes a Windows installation USB stick	Maakt een USB-stick om Windows te installeren
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Maakt een gewijzigde kopie, je eigen ISO blijft zoals hij is. Typ een naam voor een lokaal account zonder wachtwoord, of laat het leeg en Windows vraagt het zoals gewoonlijk.
+Makes books from Markdown	Maakt boeken van Markdown
+Makes games without code	Maakt games zonder code
+Makes the taskbar transparent	Maakt de taakbalk doorzichtig
+Making a restore point	Herstelpunt maken
+Manages SQL Server	Beheert SQL Server
+Manages iPhone and iPad	Beheert iPhone en iPad
+Manages sources for papers	Beheert bronnen voor papers
+Manufacturer software	Software van de fabrikant
+Manufacturer tool, warranty and drivers	Hulpprogramma van de fabrikant, garantie en stuurprogramma's
+Manufacturer wallpaper	Achtergronden van de fabrikant
+Many AI models in one window	Veel AI-modellen in één venster
+Many ISO files on one USB stick	Veel ISO-bestanden op één USB-stick
+Many chat networks in one program	Veel chatnetwerken in één programma
+Many chat services in one window	Veel chatdiensten in één venster
+Many remote connections in tabs	Veel externe verbindingen in tabbladen
+Map editor for 2D games	Kaarteditor voor 2D-games
+Maps	Kaarten
+Maps and geographic data	Kaarten en geografische gegevens
+Markdown editor	Markdown-editor
+Maths and geometry	Wiskunde en meetkunde
+Matrix chat client	Matrix-chatclient
+Maximum	Maximum
+May contain your personal data: {0}	Kan je persoonlijke gegevens bevatten: {0}
+Measure	Meten
+Measure again	Opnieuw meten
+Measured	Gemeten
+Measures DNS servers from this PC and switches to the one you pick	Meet DNS-servers vanaf deze pc en schakelt over naar de gekozen server
+Measures drive speed	Meet de snelheid van schijven
+Measures internet speed	Meet de internetsnelheid
+Measures processor and graphics speed	Meet de snelheid van processor en graphics
+Measures processor speed	Meet de snelheid van de processor
+Measures the speed of the whole PC	Meet de snelheid van de hele pc
+Measuring	Meten
+Measuring leftover files	Achtergebleven bestanden meten
+Media	Media
+Media and printing	Media en afdrukken
+Media centre for the TV	Mediacenter voor de tv
+Media features	Mediafuncties
+Medium	Gemiddeld
+Meetings and chat for work and school	Vergaderingen en chat voor werk en school
+Memory	Geheugen
+Memory dumps and error reports from crashed programs.	Geheugendumps en foutrapporten van gecrashte programma's.
+Message queue (MSMQ)	Berichtenwachtrij (MSMQ)
+Messages and calls with your phone number	Berichten en gesprekken met je telefoonnummer
+Messages synced across devices	Berichten gesynchroniseerd tussen apparaten
+Messaging	Berichten
+Messenger that asks for no phone number	Messenger die niet om een telefoonnummer vraagt
+Microsoft 365 companions	Microsoft 365-hulpapps
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Microsoft-cloud vanuit de terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft ondersteunt dit niet buiten Europa. Koppelingen in Windows Zoeken en widgets openen niet, en een update kan Edge terugbrengen. Sluit eerst open Edge-vensters.
+Microsoft offers it for free on its own site.	Microsoft biedt het gratis aan op de eigen site.
+Microsoft's AI chat	AI-chat van Microsoft
+Microsoft's cleanup tool	Opschoonprogramma van Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsofts oude rivaal van PDF. Bijna niemand heeft het nodig.
+Microsoft's own virtual machines, with the manager window.	Microsofts eigen virtuele machines, met het beheervenster.
+Mind maps	Mindmaps
+Mixed Reality Portal	Mixed Reality Portal
+Mixes microphone, game and music sound	Mixt microfoon, game en muziek
+Mixes sound for streams	Mixt geluid voor streams
+Mixes the sound of apps and microphones	Mixt het geluid van apps en microfoons
+Mobile Plans	Mobiele abonnementen
+Modern terminal	Moderne terminal
+Modern, light image viewer	Moderne, lichte afbeeldingsviewer
+Modified	Gewijzigd
+Money	Geld
+Monitor brightness from the taskbar	Helderheid van de monitor vanaf de taakbalk
+More options for the taskbar	Meer opties voor de taakbalk
+Most Windows programs run on it. Leave it on.	De meeste Windows-programma's draaien hierop. Laat het aan.
+Most programs and games need it	De meeste programma's en games hebben het nodig
+Motherboard	Moederbord
+Mouse and keyboard	Muis en toetsenbord
+Moves files to servers and clouds	Verplaatst bestanden naar servers en clouds
+Moves windows with the Alt key	Verplaatst vensters met de Alt-toets
+Movies & TV	Films en tv
+Moving wallpapers	Bewegende achtergronden
+Music	Muziek
+Music and backups for iPhone	Muziek en back-ups voor iPhone
+Music player for large collections	Muziekspeler voor grote collecties
+Music player with an equaliser	Muziekspeler met een equalizer
+Music streaming	Muziek streamen
+MySQL and MariaDB manager	Beheer van MySQL en MariaDB
+NFS client	NFS-client
+NFS file access	NFS-bestandstoegang
+NFS management tools	NFS-beheerprogramma's
+NFS, old file sharing, Telnet and TFTP	NFS, oude bestandsdeling, Telnet en TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA-kaart: de prestatie-instellingen zitten erin
+NVIDIA driver	NVIDIA-stuurprogramma
+Name	Naam
+Name in the menu	Naam in het menu
+Nearly everything. A feature you use may go too.	Bijna alles. Een functie die je gebruikt, kan ook verdwijnen.
+Needed by apps made with .NET 7	Nodig voor apps gemaakt met .NET 7
+Needed by apps made with .NET 9	Nodig voor apps gemaakt met .NET 9
+Needed by apps made with .NET Core 3.1	Nodig voor apps gemaakt met .NET Core 3.1
+Needed by newer Windows apps	Nodig voor nieuwere Windows-apps
+Needed by older programs and games	Nodig voor oudere programma's en games
+Needed by some games and emulators	Nodig voor sommige games en emulators
+Needed by some web servers	Nodig voor sommige webservers
+Needed for Windows containers in Docker.	Nodig voor Windows-containers in Docker.
+Needs administrator rights	Beheerdersrechten nodig
+Network	Netwerk
+Network Speed Test	Netwerksnelheidstest
+Network adapters	Netwerkadapters
+Network backup	Netwerkback-up
+Network connections	Netwerkverbindingen
+Network features	Netwerkfuncties
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Netwerkspel in games uit de tijd van Windows 98 en XP. Age of Empires II en GTA San Andreas vragen erom.
+Never	Nooit
+Never selected, removed or changed	Nooit geselecteerd, verwijderd of gewijzigd
+Never update	Nooit bijwerken
+Never updated from here	Nooit bijgewerkt vanaf hier
+New Outlook	Nieuwe Outlook
+New desktop with a dock and tiling	Nieuw bureaublad met een dock en tegels
+New or another PC	Nieuwe of andere pc
+New version	Nieuwe versie
+Newer PowerShell beside the built-in one	Nieuwere PowerShell naast de ingebouwde
+News	Nieuws
+News feed in the widget panel	Nieuws in het widgetpaneel
+News reader	Nieuwslezer
+Next	Volgende
+No	Nee
+No errors on {0}	Geen fouten op {0}
+No games found. Add one with its .exe file.	Geen games gevonden. Voeg er een toe via het .exe-bestand.
+No leftovers to delete	Geen resten om te verwijderen
+No other browser is installed. Install one first or you won't be able to go online.	Er is geen andere browser geïnstalleerd. Installeer er eerst een, anders kun je niet meer online.
+No permission needed	Geen toestemming nodig
+No publisher given	Geen uitgever opgegeven
+No recent changes.	Geen recente wijzigingen.
+No such address	Dat adres bestaat niet
+No undo record for this	Hier is geen herstelgegeven voor
+None, deleted files can't be recovered.	Niet mogelijk, verwijderde bestanden zijn niet terug te halen.
+Nord	Nord
+Normal	Normaal
+Not applied	Niet toegepast
+Not chosen yet	Nog niet gekozen
+Not from here. It's either how Windows comes or its old value isn't known.	Niet van hieruit. Zo komt Windows, of de oude waarde is niet bekend.
+Not in WinGet, get these from their own site	Niet in WinGet, haal deze van de eigen site
+Not installed	Niet geïnstalleerd
+Not recognised, you may have installed it.	Niet herkend, mogelijk heb je het zelf geïnstalleerd.
+Notepad	Kladblok
+Notes and databases on your PC	Notities en databases op je pc
+Notes in a tree	Notities in een boom
+Notes in plain text files	Notities in gewone tekstbestanden
+Notes linked to each other	Aan elkaar gekoppelde notities
+Notes not saved to your account are deleted	Notities die niet in je account zijn opgeslagen, worden verwijderd
+Notes on all your devices	Notities op al je apparaten
+Notes with a pen	Notities met een pen
+Notes, tables and plans online	Notities, tabellen en plannen online
+Nothing here. What you change shows up on this page.	Hier staat niets. Wat je wijzigt, verschijnt op deze pagina.
+Nothing is added yet.	Er is nog niets toegevoegd.
+Nothing is missing	Er ontbreekt niets
+Nothing like that on this PC.	Zoiets staat niet op deze pc.
+Nothing matches this filter.	Niets past bij dit filter.
+Nothing special found, so it follows Balanced	Niets bijzonders gevonden, dus het volgt Gebalanceerd
+Nothing to do	Niets te doen
+Nothing to save	Niets om op te slaan
+Nothing was changed	Er is niets gewijzigd
+Off	Uit
+Offered again at the next version	Wordt bij de volgende versie weer aangeboden
+Office	Kantoor
+Office files with a familiar layout	Office-bestanden met een vertrouwde indeling
+Office promo shortcut, not Office itself	Promosnelkoppeling voor Office, niet Office zelf
+Old 3D modelling	Oude 3D-modellering
+Old DirectX 9 to 11 files for older games	Oude DirectX 9- tot 11-bestanden voor oudere games
+Old F8 recovery menu	Oud F8-herstelmenu
+Old OneNote version	Oude versie van OneNote
+Old SMS app	Oude sms-app
+Old Windows components	Oude Windows-onderdelen
+Old Xbox app	Oude Xbox-app
+Old chat app	Oude chat-app
+Old file sharing (SMB 1.0)	Oude bestandsdeling (SMB 1.0)
+Old files in C:\Windows\Temp.	Oude bestanden in C:\Windows\Temp.
+Old media player, PDF and network printers	Oude mediaspeler, PDF en netwerkprinters
+Old part of Game Bar	Oud deel van Game Bar
+Old programs and games	Oude programma's en games
+Old rules: {0}	Oude regels: {0}
+Old scripts and some installers still call it.	Oude scripts en sommige installatieprogramma's roepen dit nog aan.
+Old settings: {0}	Oude instellingen: {0}
+Old speed test	Oude snelheidstest
+Old video player	Oude videospeler
+Old windows that Settings no longer shows	Oude vensters die Instellingen niet meer toont
+On	Aan
+On files	Op bestanden
+On folders	Op mappen
+On the desktop	Op het bureaublad
+On this PC	Op deze pc
+On your protection list	Op je beschermingslijst
+One button brings back the Windows 10 look, right-click menu included	Eén knop brengt het uiterlijk van Windows 10 terug, rechtermuisknopmenu inbegrepen
+One mouse and keyboard for several PCs	Eén muis en toetsenbord voor meerdere pc's
+One of its files is in use. Close the program or restart the PC.	Een van de bestanden is in gebruik. Sluit het programma of start de pc opnieuw.
+OneDrive isn't installed	OneDrive is niet geïnstalleerd
+Only for very old NAS devices, printers and Windows XP.	Alleen voor heel oude NAS-apparaten, printers en Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Alleen voor jou, of voor alle accounts en ook nieuwe. Je kiest voor het begint.
+Only me	Alleen ik
+Only the list forgets it.	Alleen de lijst vergeet het.
+Only the preset goes. What it changed on this PC stays.	Alleen de voorinstelling verdwijnt. Wat die op deze pc wijzigde, blijft.
+Only this file goes to the Recycle Bin: {0}	Alleen dit bestand gaat naar de Prullenbak: {0}
+Only when you change something	Alleen als je iets wijzigt
+Open	Openen
+Open a backup	Back-up openen
+Open a file	Bestand openen
+Open a list	Lijst openen
+Open folder	Map openen
+Open history folder	Geschiedenismap openen
+Open in Store	Openen in Store
+Open it from Network backup when you want these settings back.	Open het via Netwerkback-up als je deze instellingen terug wilt.
+Open it from Program list after a format to install what is missing.	Open het na een format via Programmalijst om te installeren wat ontbreekt.
+Open page	Pagina openen
+Open project page	Projectpagina openen
+Open source game engine	Opensource-game-engine
+Open source notes with sync	Opensourcenotities met synchronisatie
+Open source video editor	Opensource-video-editor
+Open source virus scanner	Opensourcevirusscanner
+Open source voice chat for games	Opensourcespraakchat voor games
+OpenGL threads	OpenGL-threads
+Opens 3D models	Opent 3D-modellen
+Opens a door from the network. Use a strong password.	Opent een deur vanaf het netwerk. Gebruik een sterk wachtwoord.
+Opens a file or folder in the program you want with two clicks.	Opent een bestand of map met twee klikken in het programma dat je wilt.
+Opens a local site to the internet	Opent een lokale site naar het internet
+Opens a single program in place of the desktop.	Opent één programma in plaats van het bureaublad.
+Opens and creates archives	Opent en maakt archieven
+Opens and edits SQLite files	Opent en bewerkt SQLite-bestanden
+Opens and packs every archive type	Opent en maakt elk type archief
+Opens old test ports to the network.	Opent oude testpoorten naar het netwerk.
+Opens programs and files from a search box	Opent programma's en bestanden vanuit een zoekvak
+Opens shared folders on Linux servers and NAS devices.	Opent gedeelde mappen op Linux-servers en NAS-apparaten.
+Options	Opties
+Other accounts keep them.	Andere accounts houden ze.
+Other settings	Andere instellingen
+Others can open a terminal on this PC with your account.	Anderen kunnen op deze pc een terminal openen met jouw account.
+PC Manager (old)	PC Manager (oud)
+PC name, performance options and environment variables	Pc-naam, prestatieopties en omgevingsvariabelen
+PDF reader with comments	PDF-lezer met opmerkingen
+PHP editor	PHP-editor
+PHP language	Programmeertaal PHP
+Package	Pakket
+Page layout for print	Opmaak voor drukwerk
+Pages, groups and buttons move softly. Off means everything appears at once.	Pagina's, groepen en knoppen bewegen soepel. Uit betekent dat alles meteen verschijnt.
+Paid VPN	Betaalde VPN
+Paid archiver	Betaald archiefprogramma
+Paid password manager for families and teams	Betaalde wachtwoordbeheerder voor gezinnen en teams
+Parental controls	Ouderlijk toezicht
+Partial	Gedeeltelijk
+Partitions and drive letters	Partities en stationsletters
+Password manager	Wachtwoordbeheerder
+Passwords in a file on this PC	Wachtwoorden in een bestand op deze pc
+Passwords on all your devices	Wachtwoorden op al je apparaten
+Pause these apps while you play	Deze apps pauzeren terwijl je speelt
+People	Personen
+Performance	Prestaties
+Perl language with build tools	Programmeertaal Perl met bouwtools
+Permission	Toestemming
+Phone Link	Koppeling met telefoon
+Phone as camera and file sharing	Telefoon als camera en bestanden delen
+Photo editor, free Photoshop alternative	Foto-editor, gratis alternatief voor Photoshop
+Photo, vector and page design	Ontwerp van foto's, vectoren en pagina's
+Photos	Foto's
+Pick a program, a name and a place for it.	Kies een programma, een naam en een plek.
+Pick an area, draw on it, share it	Kies een gebied, teken erop, deel het
+Pick one and it fills in the rows below.	Kies er een en de rijen eronder worden ingevuld.
+Pick one by one	Zelf kiezen
+Pick the .exe file that starts the game.	Kies het .exe-bestand dat de game start.
+Pictures	Afbeeldingen
+Ping and packet loss	Ping en pakketverlies
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping is hoe lang een antwoord duurt en jitter hoe sterk dat wisselt. Verloren pakketten merk je als haperingen in games en gesprekken.
+Pins screenshots on the screen	Zet schermafbeeldingen vast op het scherm
+Pixel art editor	Pixelart-editor
+Plans projects	Plant projecten
+Plans, buttons and Fast Startup	Schema's, knoppen en snel opstarten
+Play	Spelen
+Playback and recording devices, sample rate, levels	Afspeel- en opnameapparaten, samplefrequentie, niveaus
+Plays from your Jellyfin server	Speelt af van je Jellyfin-server
+Plays nearly every video and audio file	Speelt bijna elk video- en audiobestand af
+Pointer, text cursor, NumLock and clipboard	Aanwijzer, tekstcursor, NumLock en klembord
+Portable	Draagbaar
+Portable programs	Draagbare programma's
+Portable programs are found and can be removed	Draagbare programma's worden gevonden en kunnen worden verwijderd
+Power	Energie
+Power mode	Energiemodus
+Power options	Energiebeheer
+Power plan	Energieschema
+Power plan, sleep and power saving of the parts	Energieschema, slaapstand en energiebesparing van onderdelen
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell stopte te vroeg ({0}): {1}
+Preinstalled PDF tool	Voorgeïnstalleerd PDF-programma
+Preinstalled drawing app	Voorgeïnstalleerde teken-app
+Preinstalled gambling game	Voorgeïnstalleerd gokspel
+Preinstalled game	Voorgeïnstalleerde game
+Preinstalled player	Voorgeïnstalleerde speler
+Preinstalled promo	Voorgeïnstalleerde promo
+Prepares models for 3D printing	Bereidt modellen voor op 3D-printen
+Preparing {0}	{0} voorbereiden
+Presentation tool	Presentatieprogramma
+Preset	Voorinstelling
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	F8 indrukken tijdens het opstarten opent weer de veilige modus, zoals in Windows 7.
+Prints files in colour	Toont bestanden in kleur in de terminal
+Privacy	Privacy
+Processor and memory details	Details van processor en geheugen
+Program	Programma
+Program data	Programmagegevens
+Program list	Programmalijst
+Program or installer	Programma of installatieprogramma
+Program settings	Programma-instellingen
+Programming and virtual machines	Programmeren en virtuele machines
+Programs	Programma's
+Programs Arduino boards	Programmeert Arduino-borden
+Programs and Features	Programma's en onderdelen
+Programs go with their own uninstaller, then you're asked about what's left behind.	Programma's verdwijnen met hun eigen verwijderprogramma, daarna wordt gevraagd wat er met de resten moet.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Promoties in Start, vergrendelingsscherm, Instellingen en Verkenner
+Protect	Beschermen
+Protected	Beschermd
+Protection list	Beschermingslijst
+Proxy client	Proxyclient
+Publisher	Uitgever
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Zet de regels van Windows Firewall terug naar hoe ze waren bij de installatie. De huidige regels worden eerst in een bestand opgeslagen.
+Puzzle	Puzzel
+Python editor	Python-editor
+Python environments, small install	Python-omgevingen, kleine installatie
+Python language	Programmeertaal Python
+Python with science packages	Python met wetenschappelijke pakketten
+Quality or speed of surfaces	Kwaliteit of snelheid van oppervlakken
+Quick Assist	Hulp op afstand (Quick Assist)
+Quick setup	Snelle instelling
+Quick video cutting and converting	Snel video knippen en converteren
+Quick video editor with ready effects	Snelle video-editor met kant-en-klare effecten
+RAM	RAM
+RAR and ZIP archives, trial version	RAR- en ZIP-archieven, proefversie
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Opstartinvloed lezen
+Reading how long Windows takes to start	Lezen hoe lang Windows over opstarten doet
+Reading startup impact	Opstartinvloed lezen
+Reading the installed programs, it takes a few seconds.	De geïnstalleerde programma's worden gelezen, dat duurt een paar seconden.
+Reading the settings of this game.	De instellingen van deze game worden gelezen.
+Reading this PC	Deze pc lezen
+Reads JSON in the terminal	Leest JSON in de terminal
+Reads PDFs and many other formats	Leest PDF's en veel andere formaten
+Reads books from Kobo	Leest boeken van Kobo
+Reads e-books	Leest e-books
+Reads the code of .NET programs	Leest de code van .NET-programma's
+Reads, fills and signs PDFs	Leest, vult in en ondertekent PDF's
+Reassigns keys in layers	Wijst toetsen in lagen opnieuw toe
+Rebuild the icon cache	Pictogramcache opnieuw opbouwen
+Rebuild the search index	Zoekindex opnieuw opbouwen
+Recommended	Aanbevolen
+Records and reads network traffic	Neemt netwerkverkeer op en leest het
+Records and shares screen videos	Neemt schermvideo's op en deelt ze
+Records the screen and games	Neemt het scherm en games op
+Records the screen as a GIF	Neemt het scherm op als GIF
+Recovers deleted files	Herstelt verwijderde bestanden
+Recovers lost partitions and files	Herstelt verloren partities en bestanden
+Recovery and BIOS	Herstel en BIOS
+Recycle Bin	Prullenbak
+Refresh rate	Verversingssnelheid
+Region	Regio
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Registreert de kopie die al op deze pc staat. Is die er niet, dan wordt App-installatieprogramma bij Microsoft gedownload, de handtekening gecontroleerd en geïnstalleerd.
+Registry	Register
+Registry backup: {0}	Registerback-up: {0}
+Registry entry	Registervermelding
+Reinstall	Opnieuw installeren
+Reinstall WinGet	WinGet opnieuw installeren
+Reinstall from the Store.	Installeer opnieuw vanuit de Store.
+Reinstall with Microsoft's installer.	Installeer opnieuw met het installatieprogramma van Microsoft.
+Remembers everything you copied	Onthoudt alles wat je hebt gekopieerd
+Remote Desktop (Store)	Extern bureaublad (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Extern bureaublad
+Remote help, free for personal use	Hulp op afstand, gratis voor persoonlijk gebruik
+Remote support, also used by scammers	Hulp op afstand, ook gebruikt door oplichters
+Remove	Verwijderen
+Remove the apps for	De apps verwijderen voor
+Removed	Verwijderd
+Removed from startup	Verwijderd uit opstarten
+Removes graphics drivers completely	Verwijdert grafische stuurprogramma's volledig
+Removes many programs at once	Verwijdert veel programma's tegelijk
+Removes programs and what they leave	Verwijdert programma's en wat ze achterlaten
+Removing {0}	{0} verwijderen
+Removing {0}. If its own window opens, continue there.	{0} wordt verwijderd. Als er een eigen venster opent, ga dan daar verder.
+Renames many files at once	Hernoemt veel bestanden tegelijk
+Repairing the Windows image	Windows-image herstellen
+Repairs	Reparaties
+Repairs 3D meshes	Repareert 3D-meshes
+Replace	Vervangen
+Replace {0}?	{0} vervangen?
+Replaces	Vervangt
+Replaces the Start menu	Vervangt het startmenu
+Reports bugs to Microsoft	Meldt fouten aan Microsoft
+Reset Windows Update	Windows Update opnieuw instellen
+Reset the firewall rules	Firewallregels opnieuw instellen
+Reset the network	Netwerk opnieuw instellen
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Stelt Winsock en TCP/IP opnieuw in, verwijdert de systeemproxy en wist de DNS-cache. De oude netwerkinstellingen worden eerst in een bestand opgeslagen.
+Resizes and moves partitions	Vergroot, verkleint en verplaatst partities
+Resource Monitor	Broncontrole
+Responsiveness	Reactiesnelheid
+Restart	Opnieuw opstarten
+Restart Explorer	Verkenner opnieuw starten
+Restart into advanced startup?	Opnieuw opstarten naar geavanceerd opstarten?
+Restart into the BIOS?	Opnieuw opstarten naar het BIOS?
+Restart the PC for some of these.	Start de pc opnieuw voor sommige hiervan.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Start opnieuw naar het blauwe menu met veilige modus, opstartherstel en opstarten via usb
+Restore	Terugzetten
+Restore point	Herstelpunt
+Restore the network	Netwerk terugzetten
+Restore {0} setting?|Restore {0} settings?	{0} instelling terugzetten?|{0} instellingen terugzetten?
+Retired 3D drawing app	Stopgezette 3D-teken-app
+Retired VR platform	Stopgezet VR-platform
+Retired contact list	Stopgezette contactenlijst
+Retired developer dashboard	Stopgezet ontwikkelaarsdashboard
+Retired mail app	Stopgezette mail-app
+Retired maps app	Stopgezette kaarten-app
+Retired phone link	Stopgezette telefoonkoppeling
+Retired voice assistant	Stopgezette spraakassistent
+Right away	Meteen
+Right now	Nu
+Right-click menu	Rechtermuisknopmenu
+Right-click menu or open command	Rechtermuisknopmenu of openopdracht
+Risk	Risico
+Risky	Riskant
+Ruby language with build tools	Programmeertaal Ruby met bouwtools
+Rules you or your programs added are removed, programs may ask for permission again.	Regels die jij of je programma's toevoegden, verdwijnen; programma's kunnen opnieuw om toestemming vragen.
+Runs AI models on this PC	Draait AI-modellen op deze pc
+Runs AI models on your PC	Draait AI-modellen op je pc
+Runs Android apps	Draait Android-apps
+Runs Java programs	Draait Java-programma's
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Draait Linux-programma's binnen Windows. WSL 2 heeft ook Virtual Machine Platform nodig.
+Runs a command when files change	Voert een opdracht uit als bestanden veranderen
+Runs a program shut off from the rest	Draait een programma afgesloten van de rest
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Voert een online chkdsk-scan uit op de schijf waar Windows op staat. Als iets alleen offline te herstellen is, wordt dat gemeld en niets geforceerd.
+Runs older Java programs	Draait oudere Java-programma's
+Runs saved project commands	Voert opgeslagen projectopdrachten uit
+Runs without being installed	Draait zonder installatie
+Runtime for widgets	Runtime voor widgets
+Runtimes	Runtimes
+RustDebloat file	RustDebloat-bestand
+RustDebloat hit an unexpected error	Er is een onverwachte fout opgetreden in RustDebloat
+RustDebloat is installed	RustDebloat is geïnstalleerd
+RustDebloat is uninstalled	RustDebloat is verwijderd
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} is uit, jij hebt {1}.
+SMB Direct	SMB Direct
+SSH client	SSH-client
+SSH connection	SSH-verbinding
+SSH on all your devices	SSH op al je apparaten
+SSH server	SSH-server
+SSH, files and remote windows	SSH, bestanden en externe vensters
+Safer JavaScript runtime	Veiligere JavaScript-runtime
+Same package for 32-bit programs	Hetzelfde pakket voor 32-bits programma's
+Samsung assistant	Samsung-assistent
+Samsung drawing community	Tekencommunity van Samsung
+Samsung file transfer	Samsung-bestandsoverdracht
+Samsung notes app	Notitie-app van Samsung
+Samsung photos	Samsung-foto's
+Samsung promotion	Samsung-promotie
+Samsung smart home	Samsung smart home
+Save	Opslaan
+Save as preset	Opslaan als voorinstelling
+Save it under another name, the original stays as it is.	Sla op onder een andere naam, het origineel blijft zoals het is.
+Save to a file	Opslaan in een bestand
+Saved	Opgeslagen
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Opgeslagen op {0}. Adressen, DNS, proxy en het HOSTS-bestand gaan hiernaar terug. Je kunt het ongedaan maken via Geschiedenis.
+Saves anything you can print as a PDF.	Slaat alles wat je kunt afdrukken op als PDF.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Slaat de instellingen van deze pc op, de apps die je hebt verwijderd en de apps uit de lijst die erop staan. Open het bestand na een nieuwe Windows-installatie of op een andere pc, bekijk het en pas het toe.
+Saves videos from the web	Slaat video's van het web op
+Saves what is installed, and installs what is missing from a saved list	Slaat op wat is geïnstalleerd en installeert wat ontbreekt uit een opgeslagen lijst
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Slaat je adressen, DNS, proxy en HOSTS-bestand op en zet ze terug
+Scan Windows for corruption	Windows op beschadiging scannen
+Scan failed	Scan mislukt
+Scanning this PC	Deze pc scannen
+Scans networks and ports	Scant netwerken en poorten
+Scheduled task	Geplande taak
+Screen recording and live streaming	Schermopname en livestreamen
+Screenshots and screen recording	Schermafbeeldingen en schermopname
+Screenshots with arrows and notes	Schermafbeeldingen met pijlen en notities
+Screenshots, recording and quick sharing	Schermafbeeldingen, opnemen en snel delen
+Screenshots, ruler and colour picker	Schermafbeeldingen, liniaal en kleurkiezer
+Search	Zoeken
+Search finds less until the index is ready, which can take hours.	Zoeken vindt minder tot de index klaar is, wat uren kan duren.
+Search inside TIFF scans	Zoeken in TIFF-scans
+Searchable command history	Doorzoekbare opdrachtgeschiedenis
+Searches inside files	Zoekt in bestanden
+Searches inside files very fast	Zoekt heel snel in bestanden
+Secure Boot	Secure Boot
+Security	Beveiliging
+Select all	Alles selecteren
+Select leftovers	Resten selecteren
+Select or apply a few things first.	Selecteer eerst iets of pas iets toe.
+Select recommended	Aanbevolen selecteren
+Selected	Geselecteerd
+Sells mobile data plans	Verkoopt mobiele databundels
+Sends and tests web requests	Verstuurt en test webverzoeken
+Sends files to your phone over Wi-Fi	Stuurt bestanden via wifi naar je telefoon
+Sends only the changed parts of files to some servers.	Stuurt alleen de gewijzigde delen van bestanden naar sommige servers.
+Series and films	Series en films
+Serves websites from this PC.	Biedt websites aan vanaf deze pc.
+Service	Service
+Services	Services
+Services and tasks	Services en taken
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Stel het één keer in. Spelen start de game, pauzeert de gekozen apps en zet alles terug als de game sluit.
+Set up	Instellen
+Sets fan speeds by temperature	Regelt ventilatoren op temperatuur
+Sets processor rules for apps	Stelt processorregels voor apps in
+Sets up Audient sound cards	Stelt Audient-geluidskaarten in
+Sets up Corsair devices	Stelt Corsair-apparaten in
+Sets up Elgato button panels	Stelt Elgato-knoppenpanelen in
+Sets up Elgato cameras	Stelt Elgato-camera's in
+Sets up Focusrite sound cards	Stelt Focusrite-geluidskaarten in
+Sets up Logitech mice and keyboards	Stelt Logitech-muizen en -toetsenborden in
+Sets up NZXT devices	Stelt NZXT-apparaten in
+Sets up YubiKeys	Stelt YubiKeys in
+Sets up mechanical keyboards	Stelt mechanische toetsenborden in
+Sets up servers from files	Stelt servers in vanuit bestanden
+Settings	Instellingen
+Settings for Logitech G devices	Instellingen voor Logitech G-apparaten
+Settings for Razer devices	Instellingen voor Razer-apparaten
+Settings for SteelSeries devices	Instellingen voor SteelSeries-apparaten
+Settings for each game, and background apps pause while you play	Instellingen per game, en achtergrondapps pauzeren terwijl je speelt
+Settings, removed apps and apps from the catalogue	Instellingen, verwijderde apps en apps uit de catalogus
+Setup packages of updates already installed.	Installatiepakketten van updates die al zijn geïnstalleerd.
+Shader cache	Shadercache
+Shared whiteboard	Gedeeld whiteboard
+Shares a folder as a web page	Deelt een map als webpagina
+Sharp	Scherp
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell die met tabellen werkt
+Short examples for commands	Korte voorbeelden van opdrachten
+Shortcuts	Snelkoppelingen
+Show in folder	In map weergeven
+Shows Linux windows on Windows	Toont Linux-vensters op Windows
+Shows a summary of a Git project	Toont een overzicht van een Git-project
+Shows and blocks each program's connections	Toont en blokkeert de verbindingen van elk programma
+Shows and controls an Android phone	Toont en bestuurt een Android-telefoon
+Shows phone notifications	Toont telefoonmeldingen
+Shows the codes of a YubiKey	Toont de codes van een YubiKey
+Shows the details of media files	Toont de details van mediabestanden
+Shows the difference between two files	Toont het verschil tussen twee bestanden
+Shows the night sky	Toont de sterrenhemel
+Shows the web traffic of apps	Toont het webverkeer van apps
+Shows web pages inside programs	Toont webpagina's in programma's
+Shows what caused a blue screen	Toont waardoor een blauw scherm kwam
+Shows what fills the disk	Toont wat de schijf vult
+Shows what fills the disk in seconds	Toont in seconden wat de schijf vult
+Shows what keeps a file locked	Toont wat een bestand vergrendeld houdt
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Laat zien waar een trage of haperende verbinding vandaan komt. Als je router al pakketten verliest, zit het probleem thuis en niet bij je provider.
+Shows which app uses the network	Toont welke app het netwerk gebruikt
+Shows which folder is big	Toont welke map groot is
+Shrinks PNG images	Verkleint PNG-afbeeldingen
+Shrinks image files	Verkleint afbeeldingsbestanden
+Side effect	Bijwerking
+Side panel and built-in ad blocker	Zijpaneel en ingebouwde adblocker
+Sign out and back in for some of these.	Meld je af en weer aan voor sommige hiervan.
+Sign-in part for old company programs.	Aanmeldonderdeel voor oude bedrijfsprogramma's.
+Simple TCP/IP services	Eenvoudige TCP/IP-services
+Simple audio recording	Eenvoudige geluidsopname
+Simple browser that blocks trackers	Eenvoudige browser die trackers blokkeert
+Simple image editor with layers	Eenvoudige afbeeldingseditor met lagen
+Simple notes on all your devices	Eenvoudige notities op al je apparaten
+Simple sound editor	Eenvoudige geluidseditor
+Simple video editor	Eenvoudige video-editor
+Sites load a little slower the first time.	Sites laden de eerste keer iets langzamer.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Met een server die snel antwoordt, beginnen sites eerder te openen. Downloads en ping in games blijven gelijk.
+Size	Grootte
+Skip the privacy questions	Privacyvragen overslaan
+Skip this version	Deze versie overslaan
+Skipped	Overgeslagen
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Slaat de controles op TPM, Secure Boot en geheugen over. Microsoft belooft geen updates voor zulke pc's.
+Small Kubernetes on your PC	Kleine Kubernetes op je pc
+Small and simple browser	Kleine en eenvoudige browser
+Small helpers for developers	Kleine hulpjes voor ontwikkelaars
+Small mods for Windows itself	Kleine aanpassingen voor Windows zelf
+Small, plain video player	Kleine, sobere videospeler
+Smooth	Vloeiend
+Snapping, shaking and Alt+Tab	Uitlijnen, schudden en Alt+Tab
+Snipping Tool	Knipprogramma
+Some features need a restart, you're told if so.	Sommige functies vereisen een herstart, dat wordt dan gemeld.
+Some games with anti-cheat want it on.	Sommige games met anti-cheat willen het aan hebben.
+Some old company programs need it.	Sommige oude bedrijfsprogramma's hebben het nodig.
+Something it depends on couldn't be installed.	Iets waar het van afhangt, kon niet worden geïnstalleerd.
+Something went wrong	Er ging iets mis
+Sorts and previews fonts	Ordent lettertypen en toont voorbeelden
+Sorts large photo collections	Ordent grote fotocollecties
+Sound	Geluid
+Sound Recorder	Geluidsrecorder
+Sound enhancer with an equaliser	Verbetert geluid met een equalizer
+Sound library some games ask for	Geluidsbibliotheek waar sommige games om vragen
+Sound recording and editing	Geluid opnemen en bewerken
+Source	Bron
+Space bar previews a file	De spatiebalk toont een voorbeeld van een bestand
+Speeds up	Versnelt
+Splits and joins PDFs	Splitst PDF's en voegt ze samen
+Splits the terminal into panes	Verdeelt de terminal in deelvensters
+Sports	Sport
+Standard and scientific calculator	Standaard en wetenschappelijke rekenmachine
+Start	Start
+Start and search	Start en zoeken
+Start menu layout and where search looks	Indeling van het menu Start en waar wordt gezocht
+Start menu shortcut	Snelkoppeling in Start
+Start over	Opnieuw beginnen
+Start over?	Opnieuw beginnen?
+Starting	Starten
+Starting {0} {1}	{0} {1} starten
+Starts a service that listens on port 80.	Start een service die op poort 80 luistert.
+Starts the Windows time service and gets the time from its server right away.	Start de Windows-tijdservice en haalt meteen de tijd van de server.
+Starts the game the same way, without opening RustDebloat.	Start de game op dezelfde manier, zonder RustDebloat te openen.
+Starts with Windows	Start met Windows
+Startup	Opstarten
+Startup and sign-in	Opstarten en aanmelden
+Startup entry	Opstartvermelding
+Startup folder	Opstartmap
+Startup impact	Opstartinvloed
+Startup impact is up to date	Opstartinvloed is bijgewerkt
+Startup time	Opstarttijd
+Startup, services and permissions	Opstarten, services en toestemmingen
+Startup, sleep, disk and remote access	Opstarten, slaapstand, schijf en externe toegang
+Status	Status
+Steadies video with gyro data	Stabiliseert video met gyrogegevens
+Steam game	Steam-game
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Het verwijderprogramma van Steam verwijdert ook de {0} geïnstalleerde game. Savegames die niet in de cloud staan, gaan mee.|Het verwijderprogramma van Steam verwijdert ook de {0} geïnstalleerde games. Savegames die niet in de cloud staan, gaan mee.
+Sticky Notes	Plaknotities
+Stop after this one	Hierna stoppen
+Stop protecting	Niet meer beschermen
+Stop waiting	Niet meer wachten
+Stopping after this one	Stopt hierna
+Stops the print service, deletes the waiting documents and starts it again.	Stopt de afdrukservice, verwijdert de wachtende documenten en start de service opnieuw.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Stopt de updateservices, zet de downloadmap en de handtekeningmap opzij en start de services weer. Windows maakt beide mappen opnieuw.
+Store	Store
+Store app	Store-app
+Store apps	Store-apps
+Streams games from another PC	Streamt games vanaf een andere pc
+Streams music	Streamt muziek
+Streams music from free sources	Streamt muziek uit gratis bronnen
+Streams music in high quality	Streamt muziek in hoge kwaliteit
+Streams your own films at home	Streamt je eigen films in huis
+Strong	Sterk
+Studio tool for 2D animation	Studiotool voor 2D-animatie
+Subversion in the right-click menu	Subversion in het rechtsklikmenu
+Suggested for removal	Voorgesteld om te verwijderen
+Suggested for this PC	Voorgesteld voor deze pc
+Suggestions for this PC, picked from its hardware and what you use	Suggesties voor deze pc, gekozen op basis van de hardware en wat je gebruikt
+Surface device settings	Surface-apparaatinstellingen
+Switches between Node.js versions	Wisselt tussen Node.js-versies
+Switches between tool versions	Wisselt tussen versies van tools
+Switches light and dark by the hour	Wisselt licht en donker op het uur
+Switches speakers with a shortcut	Wisselt van luidspreker met een sneltoets
+Synchronise the clock	Klok synchroniseren
+Syncs files with a company server. No use at home.	Synchroniseert bestanden met een bedrijfsserver. Thuis geen nut.
+Syncs folders between devices without a cloud	Synchroniseert mappen tussen apparaten zonder cloud
+Syncs with your own server	Synchroniseert met je eigen server
+Sysmon	Sysmon
+System	Systeem
+System Information	Systeeminformatie
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Vervangen systeembestanden. Gebruikt DISM, duurt 5 tot 20 minuten.
+System monitor in the terminal	Systeemmonitor in de terminal
+System properties	Systeemeigenschappen
+System registry	Systeemregister
+System registry, 32-bit	Systeemregister, 32-bits
+TFTP client	TFTP-client
+Tabs live in a side bar with spaces	Tabbladen staan in een zijbalk met ruimten
+Tabs, panels and shortcuts are all adjustable	Tabbladen, panelen en sneltoetsen zijn allemaal aanpasbaar
+Takes	Duurt
+Takes about a minute. Last one: {0}	Duurt ongeveer een minuut. Laatste: {0}
+Takes about a minute. Settings can be undone without it.	Duurt ongeveer een minuut. Instellingen kun je ook zonder ongedaan maken.
+Takes effect	Gaat in
+Task Manager with far more detail	Taakbeheer met veel meer details
+Task automation	Taakautomatisering
+Taskbar	Taakbalk
+Taskbar buttons, windows and notifications	Taakbalkknoppen, vensters en meldingen
+Taskbar shortcut	Taakbalksnelkoppeling
+Taskbar, Start and window switcher in Rust	Taakbalk, Start en vensterwisselaar in Rust
+Taskbars and wallpapers for several monitors	Taakbalken en achtergronden voor meerdere monitoren
+Tasks for teams	Taken voor teams
+Teaches programming to children	Leert kinderen programmeren
+Team chat sorted by topic	Teamchat gesorteerd op onderwerp
+Team chat you can host yourself	Teamchat die je zelf kunt hosten
+Teams (personal)	Teams (persoonlijk)
+Technical details	Technische details
+Telegram client with extra options	Telegram-client met extra opties
+Tells you if a Windows update turns something back on.	Meldt het als een Windows-update iets weer aanzet.
+Telnet client	Telnet-client
+Temperatures, fans and voltages	Temperaturen, ventilatoren en spanningen
+Temperatures, voltages and fans	Temperaturen, spanningen en ventilatoren
+Temporary files	Tijdelijke bestanden
+Terminal and files over SSH	Terminal en bestanden via SSH
+Terminal drawn by the graphics card	Terminal getekend door de grafische kaart
+Terminal editor that works without setup	Terminaleditor die zonder instellen werkt
+Terminal with AI and blocks	Terminal met AI en blokken
+Terminal with add-ons	Terminal met add-ons
+Terminal with tabs	Terminal met tabbladen
+Terminal with tabs and SSH	Terminal met tabbladen en SSH
+Terminal with tabs and splits	Terminal met tabbladen en deelvensters
+Tessellation	Tessellatie
+Test	Testen
+Test again	Opnieuw testen
+Tests stability under full load	Test de stabiliteit onder volle belasting
+Tests the graphics card under full load	Test de grafische kaart onder volle belasting
+Tests web APIs	Test web-API's
+Tests web APIs, works offline	Test web-API's, werkt offline
+Tests your router, the internet and any address you type	Test je router, het internet en elk adres dat je typt
+Text and interface size	Grootte van tekst en interface
+Text editor	Teksteditor
+Text editor with tabs	Teksteditor met tabbladen
+Text editor you can reprogram	Teksteditor die je kunt herprogrammeren
+Texture filtering	Textuurfiltering
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	Het BIOS van deze pc kan niet vanuit Windows worden geopend. Gebruik de toets die bij het opstarten wordt getoond.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Het verwijderprogramma van Edge stopte met code {0}, Edge is er nog.
+The ISO is ready	De ISO is klaar
+The NVIDIA driver refused the change (code {0}).	Het NVIDIA-stuurprogramma weigerde de wijziging (code {0}).
+The NVIDIA driver wants administrator rights for this.	Het NVIDIA-stuurprogramma wil hiervoor beheerdersrechten.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Het verwijderprogramma van OneDrive gaf code {0} terug, maar OneDrive is nog geïnstalleerd.
+The PC has to restart before this can be installed.	De pc moet opnieuw opstarten voor dit kan worden geïnstalleerd.
+The PC restarts 30 seconds after you confirm. Save your work first.	De pc start opnieuw op 30 seconden nadat je bevestigt. Sla eerst je werk op.
+The PC restarts in 30 seconds	De pc start over 30 seconden opnieuw op
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	De WinGet-catalogus is niet bereikbaar. Blijft dat zo, gebruik dan WinGet opnieuw installeren onder Functies en reparatie.
+The Windows 10 menu, your own programs and lines you don't need	Het Windows 10-menu, je eigen programma's en regels die je niet nodig hebt
+The Windows image is healthy.	De Windows-image is in orde.
+The Windows image was repaired.	De Windows-image is hersteld.
+The administrator part stopped early (code {0}).	Het beheerdersdeel stopte te vroeg (code {0}).
+The app loads a little slower the first time.	De app laadt de eerste keer iets langzamer.
+The base for WSL 2 and Android emulators.	De basis voor WSL 2 en Android-emulators.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	De browser zelf verdwijnt. WebView2 blijft, je bladwijzers en wachtwoorden blijven op de schijf.
+The browser that comes with Windows	De browser die bij Windows zit
+The built-in Remote Desktop stays	Het ingebouwde Extern bureaublad blijft
+The classic music player	De klassieke muziekspeler
+The commands mount, showmount and nfsadmin.	De opdrachten mount, showmount en nfsadmin.
+The disk is full.	De schijf is vol.
+The download address answered with error {0}.	Het downloadadres antwoordde met fout {0}.
+The download broke off, error {0}. Check the internet connection.	De download brak af, fout {0}. Controleer de internetverbinding.
+The download broke off. Check the internet connection.	De download brak af. Controleer de internetverbinding.
+The downloaded archive couldn't be opened.	Het gedownloade archief kon niet worden geopend.
+The downloaded file didn't pass the security check, so it wasn't opened.	Het gedownloade bestand kwam niet door de beveiligingscontrole en is niet geopend.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Het gedownloade bestand is niet het gecontroleerde bestand en is niet geopend. Misschien heeft de uitgever het net bijgewerkt, probeer het later opnieuw.
+The driver goes back to how it was before RustDebloat.	Het stuurprogramma gaat terug naar hoe het voor RustDebloat was.
+The driver is set up for speed.	Het stuurprogramma is ingesteld op snelheid.
+The driver is set up for the best picture.	Het stuurprogramma is ingesteld op het beste beeld.
+The driver uses its own values.	Het stuurprogramma gebruikt zijn eigen waarden.
+The extras in Edge, Chrome, Brave and Firefox	De extra's in Edge, Chrome, Brave en Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	De eerste meting, van {0}, wordt vervangen door hoe de pc nu is.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Het eerste deel werkt altijd. De rest werkt als je de game start met Spelen of de snelkoppeling, en stopt als hij sluit.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	De map {0} is niet door een beheerder gemaakt. Kijk wat erin zit en verwijder hem.
+The game goes first when background apps want the processor too.	De game gaat voor als achtergrondapps de processor ook willen.
+The graphics driver didn't answer.	Het grafische stuurprogramma antwoordde niet.
+The graphics driver refused the change (code {0}).	Het grafische stuurprogramma weigerde de wijziging (code {0}).
+The group that DirectPlay belongs to.	De groep waar DirectPlay bij hoort.
+The history is kept, so you can still undo your settings if you install it again.	De geschiedenis blijft bewaard, dus je kunt je instellingen nog ongedaan maken als je het opnieuw installeert.
+The leftover record is damaged	Het restenbestand is beschadigd
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	De lijst wordt geleegd. Je instellingen blijven zoals ze zijn en je kunt ze nog ongedaan maken op hun eigen pagina's.
+The list opens by itself in a few seconds.	De lijst opent vanzelf over een paar seconden.
+The most customizable file manager	Het meest aanpasbare bestandsbeheer
+The most frames a game may draw per second	De meeste frames die een game per seconde mag tekenen
+The most widely used browser	De meest gebruikte browser
+The new ISO file isn't complete.	Het nieuwe ISO-bestand is niet volledig.
+The newest Node.js	De nieuwste Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	De nieuwste release wordt van de projectpagina gedownload, met de controlesom daar vergeleken en gestart.
+The newest versions are installed. Installing means you accept each app's licence terms.	De nieuwste versies worden geïnstalleerd. Door te installeren ga je akkoord met de licentievoorwaarden van elke app.
+The old F8 menu, registry backup, restart into the BIOS	Het oude F8-menu, registerback-up, herstarten naar het BIOS
+The old page for printers and connected devices	De oude pagina voor printers en verbonden apparaten
+The old player from Windows 7. Some games open their videos with it.	De oude speler uit Windows 7. Sommige games spelen er hun video's mee af.
+The old script editor. No longer developed.	De oude scripteditor. Wordt niet meer ontwikkeld.
+The old settings window with every classic page	Het oude instellingenvenster met elke klassieke pagina
+The old uninstall list	De oude verwijderlijst
+The open source base of Chrome	De opensourcebasis van Chrome
+The part of the NFS client that connects drives.	Het deel van de NFS-client dat stations verbindt.
+The plan file changed after permission was given, stopped for safety.	Het planbestand is na de toestemming gewijzigd, voor de veiligheid gestopt.
+The program is open. Close it and try again.	Het programma is open. Sluit het en probeer het opnieuw.
+The program is open. Close it before removing.	Het programma is open. Sluit het voor je het verwijdert.
+The program is open. It is skipped unless you close it.	Het programma is open. Het wordt overgeslagen, tenzij je het sluit.
+The program no longer appears to be installed.	Het programma lijkt niet meer geïnstalleerd.
+The program stays, it just won't start with Windows.	Het programma blijft, het start alleen niet meer met Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	De uitgever heeft deze versie offline gehaald en WinGet kent de nieuwe nog niet. Probeer het over een paar dagen opnieuw.
+The same as Suggested for this PC on Home	Hetzelfde als Voorgesteld voor deze pc op Start
+The settings you applied stay as they are. To turn them back, undo them in History first.	De toegepaste instellingen blijven zoals ze zijn. Wil je ze terugdraaien, maak ze dan eerst ongedaan in Geschiedenis.
+The ssh and scp commands for connecting to servers.	De opdrachten ssh en scp om met servers te verbinden.
+The sync app goes. Your OneDrive folder and its files stay.	De synchronisatie-app verdwijnt. Je OneDrive-map en de bestanden blijven.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Het verwijderprogramma sloot met code {0}, maar het programma is nog geïnstalleerd. Als je niet hebt geannuleerd, sluit het programma dan en probeer het opnieuw.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Het verwijderprogramma was na 10 minuten niet klaar, het draait mogelijk nog.
+The uninstaller said it was done but Edge is still there.	Het verwijderprogramma meldde dat het klaar was, maar Edge is er nog.
+The update history list in Settings starts empty. Installed updates stay.	De lijst met updategeschiedenis in Instellingen begint leeg. Geïnstalleerde updates blijven.
+The whole folder goes to the Recycle Bin: {0}	De hele map gaat naar de Prullenbak: {0}
+Then you pick which of its leftovers to delete.	Daarna kies je welke resten je verwijdert.
+There is no NVIDIA driver on this PC.	Er is geen NVIDIA-stuurprogramma op deze pc.
+There is no internet connection.	Er is geen internetverbinding.
+There is no version of it for this PC.	Er is geen versie voor deze pc.
+There isn't enough memory.	Er is niet genoeg geheugen.
+They are answered with no.	Ze worden met nee beantwoord.
+Things that interrupt games or affect frame rate	Dingen die games onderbreken of de framerate beïnvloeden
+This PC	Deze pc
+This doesn't bring back removed apps.	Dit brengt verwijderde apps niet terug.
+This isn't a RustDebloat file.	Dit is geen RustDebloat-bestand.
+This isn't a Windows 10 or 11 install ISO.	Dit is geen installatie-ISO van Windows 10 of 11.
+This isn't a network backup of RustDebloat.	Dit is geen netwerkback-up van RustDebloat.
+This isn't a program list of RustDebloat.	Dit is geen programmalijst van RustDebloat.
+This name is already in the list.	Deze naam staat al in de lijst.
+This program can't be added.	Dit programma kan niet worden toegevoegd.
+This wasn't set with RustDebloat, so it stays.	Dit is niet met RustDebloat ingesteld, dus het blijft.
+Thumbnail cache	Miniaturencache
+Thunderbird with extra fixes	Thunderbird met extra verbeteringen
+Tiles windows by itself	Zet vensters vanzelf naast elkaar
+Tiling window manager by shortcut	Vensters naast elkaar met sneltoetsen
+Time zone and internet time	Tijdzone en internettijd
+Timed out	Time-out
+Tiny and quick PDF reader	Piepkleine en snelle PDF-lezer
+Tips	Tips
+To be deleted from disk	Van de schijf te verwijderen
+To-do list	Takenlijst
+To-do list on all your devices	Takenlijst op al je apparaten
+To-do list with time tracking	Takenlijst met tijdregistratie
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	De Chrome van morgen, kan instabiel zijn
+Tools	Hulpprogramma's
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Hulpprogramma's: DNS-snelheid, ping, HOSTS-bestand, netwerkback-up, programmalijst en Windows-ISO
+Tor Browser's protection without the Tor network	De bescherming van Tor Browser zonder het Tor-netwerk
+Torrent client with add-ons	Torrentclient met add-ons
+Torrent client without ads	Torrentclient zonder advertenties
+Traffic priorities for server network cards.	Verkeersprioriteiten voor servernetwerkkaarten.
+Translates selected text and screenshots	Vertaalt geselecteerde tekst en schermafbeeldingen
+Translates text	Vertaalt tekst
+Translator	Vertaler
+Travel	Reizen
+Try again	Opnieuw proberen
+Tunes laptop processors	Stelt laptopprocessors af
+Turn off	Uitzetten
+Turn off again	Weer uitzetten
+Turn off full screen optimisations	Schermvullende optimalisaties uitzetten
+Turn off {0}	{0} uitzetten
+Turn off {0} feature|Turn off {0} features	{0} functie uitzetten|{0} functies uitzetten
+Turn off {0} program|Turn off {0} programs	{0} programma uitzetten|{0} programma's uitzetten
+Turn on	Aanzetten
+Turn on {0}	{0} aanzetten
+Turn on {0} feature|Turn on {0} features	{0} functie aanzetten|{0} functies aanzetten
+Turn on {0} program|Turn on {0} programs	{0} programma aanzetten|{0} programma's aanzetten
+Turned back on: {0}	Weer aangezet: {0}
+Turning off	Uitzetten
+Turning on	Aanzetten
+Turning the watch off	Bewaking uitzetten
+Turning the watch on	Bewaking aanzetten
+Turns in-game chat into text	Zet chat in games om in tekst
+Turns off ads and telemetry, nothing you use daily goes missing.	Zet advertenties en telemetrie uit, niets wat je dagelijks gebruikt verdwijnt.
+Turns off interruptions, recording and background work during games.	Zet onderbrekingen, opname en achtergrondwerk uit tijdens games.
+Turns speech into text on your PC	Zet spraak om in tekst op je pc
+Twitch chat client	Chatclient voor Twitch
+Two-step codes with a backup	Tweestapscodes met een back-up
+Type	Type
+Type a site name, or an address and a name.	Typ een sitenaam, of een adres en een naam.
+Type the address in numbers, for example 9.9.9.9.	Typ het adres in cijfers, bijvoorbeeld 9.9.9.9.
+Types long text from a short word	Typt lange teksten vanuit een kort woord
+Types saved texts for you	Typt opgeslagen teksten voor je
+Types what you say	Typt wat je zegt
+Undo	Ongedaan maken
+Undo all	Alles ongedaan maken
+Undo {0} setting|Undo {0} settings	{0} instelling ongedaan maken|{0} instellingen ongedaan maken
+Undo: {0}	Ongedaan maken: {0}
+Undoing	Ongedaan maken
+Undone	Ongedaan gemaakt
+Unexpected location	Onverwachte locatie
+Unexpected location, left alone: {0}	Onverwachte locatie, niet aangeraakt: {0}
+Unexpected uninstall command: {0}	Onverwachte verwijderopdracht: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Verwijderen
+Uninstall RustDebloat	RustDebloat verwijderen
+Uninstall apps	Apps verwijderen
+Uninstall {0}	{0} verwijderen
+Uninstall {0} app|Uninstall {0} apps	{0} app verwijderen|{0} apps verwijderen
+Uninstaller	Verwijderprogramma
+Uninstaller is outside Program Files: {0}	Het verwijderprogramma staat buiten Program Files: {0}
+Uninstaller isn't where expected: {0}	Het verwijderprogramma staat niet op de verwachte plek: {0}
+Uninstalling	Verwijderen
+Unity game engine versions	Versies van de Unity-game-engine
+Unix and Linux computers print through this PC.	Unix- en Linux-computers drukken af via deze pc.
+Unknown	Onbekend
+Unknown cleanup	Onbekende opschoning
+Unknown program: {0}	Onbekend programma: {0}
+Unlimited	Onbeperkt
+Unselect all	Alles deselecteren
+Unselect leftovers	Resten deselecteren
+Update	Bijwerken
+Update RustDebloat to {0}	RustDebloat bijwerken naar {0}
+Update available	Update beschikbaar
+Update to {0}	Bijwerken naar {0}
+Update watch	Updatebewaking
+Update {0}	{0} bijwerken
+Update {0} app|Update {0} apps	{0} app bijwerken|{0} apps bijwerken
+Updates	Updates
+Updates drivers on Dell PCs	Werkt stuurprogramma's bij op Dell-pc's
+Updates drivers on Lenovo PCs	Werkt stuurprogramma's bij op Lenovo-pc's
+Updates kept to send to other PCs.	Updates die worden bewaard om naar andere pc's te sturen.
+Updating RustDebloat	RustDebloat bijwerken
+Updating apps	Apps bijwerken
+Updating {0}	{0} bijwerken
+Use the fast graphics card	De snelle grafische kaart gebruiken
+Use the same switch, or Undo in History.	Gebruik dezelfde schakelaar, of maak het ongedaan in Geschiedenis.
+Use this DNS	Deze DNS gebruiken
+Used by Git for very large repositories.	Gebruikt door Git voor heel grote opslagplaatsen.
+Used to load firmware onto routers.	Gebruikt om firmware op routers te zetten.
+User accounts	Gebruikersaccounts
+User registry	Gebruikersregister
+VPN	VPN
+VPN client of AirVPN	VPN-client van AirVPN
+VPN on your own server	VPN op je eigen server
+VPN with a free plan	VPN met een gratis abonnement
+VPN without an account	VPN zonder account
+VPN without an e-mail address	VPN zonder e-mailadres
+VS Code without Microsoft telemetry	VS Code zonder telemetrie van Microsoft
+VS Code-based editor with AI	Editor met AI op basis van VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Anti-cheat van Valorant. De game start mogelijk niet als dit uit staat.
+Values it changes	Waarden die het wijzigt
+Values restored by undo	Waarden die ongedaan maken terugzet
+Values that will change	Waarden die veranderen
+Vector animation	Vectoranimatie
+Vector drawing	Vectortekenen
+Version	Versie
+Version control	Versiebeheer
+Version control that works with Git	Versiebeheer dat met Git werkt
+Version {0}	Versie {0}
+Version {0}, you have {1}	Versie {0}, jij hebt {1}
+Very fast Python package manager	Heel snel pakketbeheer voor Python
+Very fast image viewer	Heel snelle afbeeldingsviewer
+Very fast text editor	Heel snelle teksteditor
+Very large	Heel groot
+Video	Video
+Video editor	Videobewerker
+Video meetings	Videovergaderingen
+Video meetings without an account	Videovergaderingen zonder account
+Video player	Videospeler
+Video player driven by the keyboard	Videospeler die je met het toetsenbord bestuurt
+Video player that remembers every setting	Videospeler die elke instelling onthoudt
+Video player with many settings	Videospeler met veel instellingen
+Videos	Video's
+Views and edits databases	Bekijkt en bewerkt databases
+Views and sorts almost every image format	Bekijkt en ordent bijna elk afbeeldingsformaat
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuele machines uit bestanden
+Virtual machines from the command line	Virtuele machines vanaf de opdrachtregel
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox en VMware worden trager en sommige anti-cheats klagen.
+VirtualBox and VMware get slower while it's on.	VirtualBox en VMware worden trager zolang het aan staat.
+Virtualization	Virtualisatie
+Voice servers with low delay	Spraakservers met weinig vertraging
+Voice, text and screen sharing with friends	Spraak, tekst en scherm delen met vrienden
+Voicemeeter with the most channels	Voicemeeter met de meeste kanalen
+Volume for each program from the tray	Volume per programma vanuit het systeemvak
+WMIC command	WMIC-opdracht
+Waiting	Wachten
+Waiting for the Windows permission prompt	Wachten op de toestemmingsvraag van Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry verspreidde zich hierdoor. Zet het weer uit als je klaar bent.
+Warmer screen colours at night	Warmere schermkleuren 's nachts
+Watch films in sync with friends	Kijk tegelijk films met vrienden
+Watch is off	Bewaking staat uit
+Watch is on	Bewaking staat aan
+Watches the health of drives	Bewaakt de gezondheid van schijven
+Weather	Weer
+Web server (IIS)	Webserver (IIS)
+Web-based mail with ads	Webmail met advertenties
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 lijkt ook weg te zijn. Als sommige apps niet openen, installeer het dan opnieuw via microsoft.com.
+Webcam app	Webcam-app
+What Windows and Microsoft apps collect about you	Wat Windows en Microsoft-apps over je verzamelen
+What it does	Wat het doet
+What it's for	Waar het voor is
+What this PC's BIOS is set to, and a restart straight into it	Hoe het BIOS van deze pc is ingesteld, en een herstart er rechtstreeks naartoe
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Wat je kiest, gaat naar de Prullenbak; de ruimte komt vrij als je die leegt.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Wat hier staat, wordt nooit geselecteerd, verwijderd of gewijzigd, en opschonen laat deze mappen met rust. Zet Beschermen aan in de details van een app of instelling om die toe te voegen. Het eigen verwijderprogramma van een programma kent deze lijst niet.
+What's new	Wat is er nieuw
+When GitHub is busy, you see when to try again and new versions are still found	Als GitHub druk is, zie je wanneer je het opnieuw kunt proberen en worden nieuwe versies nog steeds gevonden
+When and how updates arrive	Wanneer en hoe updates komen
+When removed	Na verwijderen
+When turned off	Na uitzetten
+When turned on	Na aanzetten
+Whether frames wait for the screen	Of frames op het scherm wachten
+Whether the card may slow down during a game	Of de kaart tijdens een game mag vertragen
+Which program uses the CPU, disk and network	Welk programma de CPU, schijf en het netwerk gebruikt
+While you play	Terwijl je speelt
+Whiteboard for teaching	Whiteboard om les te geven
+Whole Windows shell in Rust: taskbar, files, search	Complete Windows-shell in Rust: taakbalk, bestanden, zoeken
+Widget content	Widgetinhoud
+Widget panel	Widgetpaneel
+Widget platform	Widgetplatform
+Widgets	Widgets
+Wikipedia without internet	Wikipedia zonder internet
+Will be applied	Wordt toegepast
+Will be cleaned	Wordt opgeschoond
+Will be installed	Wordt geïnstalleerd
+Will be removed	Wordt verwijderd
+Will be removed from startup	Wordt uit opstarten verwijderd
+Will be turned off	Wordt uitgezet
+Will be turned on	Wordt aangezet
+Will be undone	Wordt ongedaan gemaakt
+Will be updated	Wordt bijgewerkt
+Win+G panel and clip recording	Win+G-paneel en clips opnemen
+Win+Shift+S relies on it	Win+Shift+S heeft het nodig
+WinGet isn't on this PC	WinGet staat niet op deze pc
+WinGet isn't on this PC.	WinGet staat niet op deze pc.
+WinGet stopped with error {0}.	WinGet stopte met fout {0}.
+WinGet, Microsoft's app catalogue	WinGet, de appcatalogus van Microsoft
+Window for Git	Venster voor Git
+Window for Kubernetes	Venster voor Kubernetes
+Window for MongoDB	Venster voor MongoDB
+Window for MySQL	Venster voor MySQL
+Window for Neovim with smooth scrolling	Venster voor Neovim met vloeiend scrollen
+Window for PostgreSQL	Venster voor PostgreSQL
+Window for Syncthing	Venster voor Syncthing
+Window for WinGet and other package managers	Venster voor WinGet en andere pakketbeheerders
+Window for yt-dlp	Venster voor yt-dlp
+Window layouts, colour picker, key remapping	Vensterindelingen, kleurkiezer, toetsen opnieuw toewijzen
+Windows 10 look	Uiterlijk van Windows 10
+Windows 10 or 11 ISO	Windows 10- of 11-ISO
+Windows Firewall	Windows Firewall
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows-ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player Legacy
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows-subsysteem voor Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows kon de benodigde bestanden niet downloaden. Controleer de internetverbinding en of Windows Update niet uit staat.
+Windows couldn't open this ISO file.	Windows kon dit ISO-bestand niet openen.
+Windows default: {0}	Windows-standaard: {0}
+Windows didn't accept the change	Windows accepteerde de wijziging niet
+Windows didn't list its features.	Windows gaf geen lijst van zijn functies.
+Windows didn't remove it	Windows heeft het niet verwijderd
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows zei niet waar je persoonlijke mappen staan, dus er is niets verwijderd.
+Windows doesn't allow this account name.	Windows staat deze accountnaam niet toe.
+Windows doesn't start the game on the power saving one.	Windows start de game niet op de zuinige kaart.
+Windows feature	Windows-functie
+Windows forgets the site addresses it remembered and asks for them again.	Windows vergeet de onthouden siteadressen en vraagt ze opnieuw op.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows heeft nog geen aanmelding gemeten. Start de pc opnieuw en probeer het nog eens.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows installeert met minder vragen en is bij de eerste aanmelding al ingesteld.
+Windows introduction	Introductie van Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows bewaart weer een kopie van het register in System32\config\RegBack. Sinds 2018 standaard uit.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows kijkt hier voor het DNS vraagt. Typ een site om die te blokkeren, of een adres en een naam.
+Windows may ask for permission again for some of them.	Windows kan voor sommige opnieuw om toestemming vragen.
+Windows may download the files it needs from Windows Update.	Windows kan de benodigde bestanden via Windows Update downloaden.
+Windows music and video player	Muziek- en videospeler van Windows
+Windows search reads the text in scanned fax and TIFF files.	Windows Zoeken leest de tekst in gescande faxen en TIFF-bestanden.
+Windows settings	Windows-instellingen
+Windows startup	Opstarten van Windows
+Windows temp folder	Tijdelijke map van Windows
+Windows throws the index away and builds it again in the background.	Windows gooit de index weg en bouwt die op de achtergrond opnieuw op.
+Windows troubleshooters use it	De probleemoplossers van Windows gebruiken het
+Windows turned these back on: {0}.	Windows heeft deze weer aangezet: {0}.
+Windows will ask for permission once.	Windows vraagt één keer om toestemming.
+With side effects	Met bijwerkingen
+Without it Minecraft and Game Pass games won't open	Zonder dit openen Minecraft en Game Pass-games niet
+Without it games with Xbox sign-in can't open invites	Zonder dit kunnen games met Xbox-aanmelding geen uitnodigingen openen
+Won't work without it: {0}.	Werkt niet zonder: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, licentie nodig
+Work Folders	Werkmappen
+Work and personal meetings	Zakelijke en persoonlijke vergaderingen
+Works on several Git branches at once	Werkt aan meerdere Git-branches tegelijk
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Handig voor een format of voor je netwerkinstellingen uitprobeert, dan hoef je ze niet opnieuw te typen.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Zet hem op een usb-stick en start de pc vanaf die stick. Setup wist alleen de schijf die je daar kiest.
+Writes change lists from Git	Schrijft wijzigingslijsten uit Git
+Writes every program start and connection to the event log.	Schrijft elke programmastart en verbinding naar het gebeurtenislogboek.
+Writes images to USB and SD cards	Schrijft images naar USB-sticks en SD-kaarten
+Writes sheet music	Schrijft bladmuziek
+Writes systems for Raspberry Pi	Schrijft systemen voor Raspberry Pi
+Writing for studies and research	Schrijven voor studie en onderzoek
+Written in Rust	Geschreven in Rust
+XMPP chat client	XMPP-chatclient
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Er zijn Xbox-games geïnstalleerd: Xbox-apps en -services blijven
+Xbox in-game overlay	Xbox-overlay in games
+Xbox in-game windows	Xbox-vensters in games
+Xbox sign-in	Xbox-aanmelding
+Xbox speech to text	Xbox-spraak naar tekst
+Yes	Ja
+You added this game	Jij hebt deze game toegevoegd
+You already have a preset with this name.	Je hebt al een voorinstelling met deze naam.
+You can change it later in Options.	Je kunt dit later wijzigen in Opties.
+You can find it in the Start menu. It tells you when a new version is out.	Je vindt het in het menu Start. Het meldt wanneer er een nieuwe versie uit is.
+You cancelled it, or permission wasn't given.	Je hebt geannuleerd of er is geen toestemming gegeven.
+You cancelled, the program is still installed.	Je hebt geannuleerd, het programma is nog geïnstalleerd.
+You have Xbox games installed, they need this.	Je hebt Xbox-games geïnstalleerd, die hebben dit nodig.
+You have a printer set up, it would stop printing.	Je hebt een printer ingesteld, die zou stoppen met afdrukken.
+You have the newest version.	Je hebt de nieuwste versie.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Je hebt {0}. De nieuwe wordt van GitHub gedownload, met de controlesom daar vergeleken en in plaats van deze geopend.
+You play games: the gaming settings are in	Je speelt games: de game-instellingen zitten erin
+You stopped it. The rest wasn't installed.	Je hebt het gestopt. De rest is niet geïnstalleerd.
+You stopped waiting, the uninstaller may still be running.	Je bent gestopt met wachten, het verwijderprogramma draait mogelijk nog.
+YouTube Music in its own window	YouTube Music in een eigen venster
+YouTube without ads or an account	YouTube zonder advertenties of account
+Your DNS	Jouw DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Je HOSTS-bestand is een heel lange lijst. Bewerk het in Kladblok.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Je adressen, DNS, proxy en HOSTS-bestand gaan in één bestand. Open het hier later om ze terug te zetten.
+Your devices in one private network	Je apparaten in één privénetwerk
+Your files are no longer backed up to the cloud.	Er wordt geen back-up van je bestanden meer in de cloud gemaakt.
+Your files are still there: {0}	Je bestanden staan er nog: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Je fabrikant beschrijft geen manier om dit vanuit Windows te doen. Forceren kan een pc opleveren die niet start, dus RustDebloat leest alleen.
+Your own	Van jezelf
+Your own film library on every device	Je eigen filmcollectie op elk apparaat
+Your own plan comes back when the game closes.	Je eigen schema komt terug als de game sluit.
+Your own programs in the menu	Je eigen programma's in het menu
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Je eigen programma's in het rechtermuisknopmenu. In Windows 11 staan ze onder Meer opties weergeven, tenzij je het klassieke menu gebruikt.
+Your own shortcuts and small scripts	Je eigen sneltoetsen en kleine scripts
+Your preset, {0}	Jouw voorinstelling, {0}
+Your router	Jouw router
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Je map {0} staat in OneDrive. Stop eerst de back-up in de OneDrive-instellingen, zodat je bestanden teruggaan naar hun plek.
+Zig language	Programmeertaal Zig
+Zooms and draws during presentations	Zoomt in en tekent tijdens presentaties
+adb and fastboot for Android	adb en fastboot voor Android
+already {0}	al {0}
+and {0} more	en nog {0}
+automatic	automatisch
+checking	controleren
+delayed	vertraagd
+disk cleanup	schijfopschoning
+driver default	standaard van stuurprogramma
+empty	leeg
+example.com, or 192.168.1.5 nas	example.com, of 192.168.1.5 nas
+high	hoog
+jitter {0}	jitter {0}
+low	laag
+manual	handmatig
+measuring	meten
+medium	gemiddeld
+no answer	geen antwoord
+none	geen
+not noticeable	niet merkbaar
+not on this PC	niet op deze pc
+not open	niet open
+not with this tool	niet met dit programma
+off	uit
+on	aan
+pauses {0} app|pauses {0} apps	pauzeert {0} app|pauzeert {0} apps
+since {0}	sinds {0}
+system	systeem
+the name doesn't match the program, look inside first	de naam past niet bij het programma, kijk eerst wat erin zit
+this may be the only copy of your data	dit is misschien de enige kopie van je gegevens
+unreadable	onleesbaar
+was {0}	was {0}
+your game saves may be here	je savegames staan hier misschien
+{0} (file missing)	{0} (bestand ontbreekt)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} module op {2} MT/s|{0} GB, {1} modules op {2} MT/s
+{0} Windows feature|{0} Windows features	{0} Windows-functie|{0} Windows-functies
+{0} and {1} more	{0} en nog {1}
+{0} app installed|{0} apps installed	{0} app geïnstalleerd|{0} apps geïnstalleerd
+{0} app to install|{0} apps to install	{0} app te installeren|{0} apps te installeren
+{0} app to remove|{0} apps to remove	{0} app te verwijderen|{0} apps te verwijderen
+{0} app to update|{0} apps to update	{0} app bij te werken|{0} apps bij te werken
+{0} app uninstalled|{0} apps uninstalled	{0} app verwijderd|{0} apps verwijderd
+{0} app updated|{0} apps updated	{0} app bijgewerkt|{0} apps bijgewerkt
+{0} applied	{0} toegepast
+{0} apps, {1} on this PC	{0} apps, {1} op deze pc
+{0} app|{0} apps	{0} app|{0} apps
+{0} can be freed: {1}	{0} vrij te maken: {1}
+{0} can't be removed right now	{0} kan nu niet worden verwijderd
+{0} change made|{0} changes made	{0} wijziging gemaakt|{0} wijzigingen gemaakt
+{0} change|{0} changes	{0} wijziging|{0} wijzigingen
+{0} cleanup	{0} opschonen
+{0} document deleted|{0} documents deleted	{0} document verwijderd|{0} documenten verwijderd
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} beschrijft een manier om ze op zakelijke pc's te wijzigen, maar die verschilt per model, dus RustDebloat leest alleen.
+{0} done, the rest stopped	{0} klaar, de rest gestopt
+{0} done, {1} failed	{0} klaar, {1} mislukt
+{0} entry|{0} entries	{0} vermelding|{0} vermeldingen
+{0} features on	{0} functies aan
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} bestand kon niet worden verwijderd, mogelijk gebruikt een ander programma het.|{0} bestanden konden niet worden verwijderd, mogelijk gebruikt een ander programma ze.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} bestand staat alleen in de cloud en opent niet op deze pc. Klik eerst met de rechtermuisknop op de map en kies 'Altijd behouden op dit apparaat', of download het van onedrive.com.|{0} bestanden staan alleen in de cloud en openen niet op deze pc. Klik eerst met de rechtermuisknop op de map en kies 'Altijd behouden op dit apparaat', of download ze van onedrive.com.
+{0} file type entry|{0} file type entries	{0} vermelding van een bestandstype|{0} vermeldingen van bestandstypen
+{0} file|{0} files	{0} bestand|{0} bestanden
+{0} firewall rule|{0} firewall rules	{0} firewallregel|{0} firewallregels
+{0} free	{0} vrij
+{0} free of {1}	{0} vrij van {1}
+{0} freed	{0} vrijgemaakt
+{0} freed, {1} files in use were left	{0} vrijgemaakt, {1} bestanden in gebruik zijn blijven staan
+{0} game|{0} games	{0} game|{0} games
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} heeft fouten die een herstart vereisen. Voer chkdsk {0} /spotfix uit als administrator.
+{0} installed	{0} geïnstalleerd
+{0} is a link, not safe.	{0} is een koppeling, niet veilig.
+{0} is on your protection list, left alone	{0} staat op je beschermingslijst, niet aangeraakt
+{0} is protected	{0} is beschermd
+{0} is set up: printing stays on	{0} is ingesteld: afdrukken blijft aan
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} item verwijderd, {1} staat in de Prullenbak.|{0} items verwijderd, {1} staat in de Prullenbak.
+{0} item deleted.|{0} items deleted.	{0} item verwijderd.|{0} items verwijderd.
+{0} item selected, {1}|{0} items selected, {1}	{0} item geselecteerd, {1}|{0} items geselecteerd, {1}
+{0} item selected|{0} items selected	{0} item geselecteerd|{0} items geselecteerd
+{0} item under 1 MB|{0} items under 1 MB	{0} item kleiner dan 1 MB|{0} items kleiner dan 1 MB
+{0} item|{0} items	{0} item|{0} items
+{0} left	nog {0}
+{0} left nothing behind	{0} liet niets achter
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} rest van de verwijderde programma's|{0} resten van de verwijderde programma's
+{0} leftovers	Resten van {0}
+{0} leftovers: {1}	Resten van {0}: {1}
+{0} line|{0} lines	{0} regel|{0} regels
+{0} may use it too	{0} gebruikt het misschien ook
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} naar de Prullenbak verplaatst
+{0} ms	{0} ms
+{0} of {1}	{0} van {1}
+{0} of {1} changed	{0} van {1} gewijzigd
+{0} older lines aren't shown, they stay in the file.	{0} oudere regels worden niet getoond, ze blijven in het bestand.
+{0} on	{0} aan
+{0} on, {1} off	{0} aan, {1} uit
+{0} paused	{0} gepauzeerd
+{0} program is missing|{0} programs are missing	{0} programma ontbreekt|{0} programma's ontbreken
+{0} program turned off|{0} programs turned off	{0} programma uitgezet|{0} programma's uitgezet
+{0} program turned on|{0} programs turned on	{0} programma aangezet|{0} programma's aangezet
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Er zijn {0} programma's geïnstalleerd, WinGet kan er {1} terugbrengen. Sla de lijst op en open die na een format om te installeren wat ontbreekt.
+{0} programs, was {1}	{0} programma's, was {1}
+{0} program|{0} programs	{0} programma|{0} programma's
+{0} removed	{0} verwijderd
+{0} result|{0} results	{0} resultaat|{0} resultaten
+{0} s	{0} s
+{0} selected	{0} geselecteerd
+{0} setting applied|{0} settings applied	{0} instelling toegepast|{0} instellingen toegepast
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} instelling kan op snelheid worden gezet|{0} instellingen kunnen op snelheid worden gezet
+{0} setting on|{0} settings on	{0} instelling aan|{0} instellingen aan
+{0} setting undone|{0} settings undone	{0} instelling ongedaan gemaakt|{0} instellingen ongedaan gemaakt
+{0} settings, {1} applied	{0} instellingen, {1} toegepast
+{0} setting|{0} settings	{0} instelling|{0} instellingen
+{0} startup program|{0} startup programs	{0} opstartprogramma|{0} opstartprogramma's
+{0} value changed|{0} values changed	{0} waarde gewijzigd|{0} waarden gewijzigd
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} waarde gekozen, nog niet toegepast|{0} waarden gekozen, nog niet toegepast
+{0} was skipped because it is open.	{0} is overgeslagen omdat het open is.
+{0}% lost	{0}% verloren
+{0}, in use	{0}, in gebruik
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s CPU-tijd en {2} schijfgebruik bij de laatste aanmelding
+{0}. It goes to Home, next to the ready ones.	{0}. Het komt op Start, naast de kant-en-klare.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Open het bestand na een nieuwe Windows-installatie of op een andere pc. Je ziet alles wat erin staat voor het wordt toegepast.
+{0}. Windows has no measurement for it.	{0}. Windows heeft er geen meting van.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows bewaart dit alleen voor beheerders, druk op Opstartinvloed lezen.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: back-up maken lukte niet, niet aangeraakt. {1}
+{0}: done	{0}: klaar
+725 apps to install, up from 209, with tabs for design and system tools	725 apps om te installeren in plaats van 209, met tabbladen voor ontwerp en systeemtools
+32 languages, and the setup asks which one you want	32 talen, en de installatie vraagt welke je wilt
+A drive that stops answering no longer keeps the window from opening	Een schijf die niet meer reageert, houdt het openen van het venster niet meer tegen

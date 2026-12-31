@@ -1,0 +1,2775 @@
+(Default)	(Predeterminat)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay i components que demana el programari antic
+1 to 10 minutes	D'1 a 10 minuts
+10 to 40 minutes	De 10 a 40 minuts
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Dibuix tècnic en 2D
+30 seconds after you confirm. Save your work first.	30 segons després de confirmar. Deseu primer la feina.
+3D Viewer	Visor 3D
+3D design for parts and machines	Disseny 3D de peces i màquines
+3D modelling and animation	Modelatge i animació 3D
+3D models for buildings	Models 3D d'edificis
+3D models written as code	Models 3D escrits com a codi
+3D printing	Impressió 3D
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip al menú del clic dret del Windows 11
+8x	8x
+@accent-taskbar.desc	Agafen el color que has triat al Windows. Funciona amb la barra de tasques fosca.
+@accent-taskbar.name	Color d'èmfasi a Inici i a la barra de tasques
+@accent-titles.desc	Mostra d'un cop d'ull quina finestra és al davant.
+@accent-titles.name	Color d'èmfasi a les barres de títol
+@accent-wallpaper.desc	El Windows en tria un de nou quan canvia la imatge.
+@accent-wallpaper.name	Agafa el color d'èmfasi del fons de pantalla
+@account-reminders.desc	Desapareixen els avisos del compte de Microsoft a Inici i Configuració.
+@account-reminders.name	Desactiva els recordatoris del compte
+@activity-history.desc	Els fitxers i llocs que obres no es pugen al teu compte.
+@activity-history.name	Desactiva l'historial d'activitat
+@advertising-id.desc	Les aplicacions no veuen el número compartit que t'identifica per als anuncis.
+@advertising-id.name	Desactiva l'identificador de publicitat
+@ai-service.desc	WSAIFabricSvc només s'executa quan cal, no a l'inici.
+@ai-service.name	No iniciïs sol el servei d'IA
+@ai-service.use	El servei que gestiona els components d'IA es queda a la memòria des de l'inici. Si només arrenca quan un programa ho demana, aquesta RAM queda lliure.
+@ai-settings-page.desc	La pàgina de components d'IA no surt.
+@ai-settings-page.name	Amaga la pàgina d'IA de Configuració
+@alt-tab-old.desc	Icones petites sense previsualització, com al Windows XP. S'obre a l'instant.
+@alt-tab-old.name	Fes servir l'antiga llista Alt+Tab
+@alt-tab-tabs.desc	Només es llisten les finestres.
+@alt-tab-tabs.name	No mostris pestanyes a Alt+Tab
+@amd-aniso-16.desc	El més nítid, a les targetes actuals gairebé no costa res.
+@amd-aniso-16.name	Filtratge anisotròpic 16x
+@amd-aniso-8.desc	Els terres i les parets llunyans es mantenen nítids.
+@amd-aniso-8.name	Filtratge anisotròpic 8x
+@amd-aniso-game.desc	Cada joc fa servir la seva pròpia opció.
+@amd-aniso-game.name	Deixa que el joc decideixi el filtratge anisotròpic
+@amd-chill-off.desc	Els jocs dibuixen tants fotogrames com poden.
+@amd-chill-off.name	Radeon Chill desactivat
+@amd-chill-on.breaks	No pot estar activat amb Radeon Anti-Lag, i els jocs de trets es noten més lents.
+@amd-chill-on.desc	Els fotogrames baixen mentre no et mous.
+@amd-chill-on.name	Activa Radeon Chill
+@amd-chill-on.use	Una targeta més fresca i silenciosa en jocs lents.
+@amd-lag-off.desc	El joc decideix quants fotogrames es preparen per endavant.
+@amd-lag-off.name	Radeon Anti-Lag desactivat
+@amd-lag-on.breaks	No pot estar activat amb Radeon Chill.
+@amd-lag-on.desc	La CPU no prepara fotogrames per endavant.
+@amd-lag-on.name	Activa Radeon Anti-Lag
+@amd-lag-on.use	Menys retard entre el ratolí i la pantalla quan la targeta gràfica és la part lenta.
+@amd-sync-off.desc	Només el VSync decideix sobre el tall de la imatge.
+@amd-sync-off.name	Enhanced Sync desactivat
+@amd-sync-on.breaks	El moviment es pot veure irregular amb pocs fotogrames.
+@amd-sync-on.desc	Sense talls i amb poc retard quan els fotogrames arriben molt més de pressa del que la pantalla els mostra.
+@amd-sync-on.name	Activa Enhanced Sync
+@amd-tess-8.breaks	Les vores arrodonides es veuen una mica més bastes.
+@amd-tess-8.desc	Les superfícies corbes reben menys triangles.
+@amd-tess-8.name	Limita la tessel·lació a 8x
+@amd-tess-8.use	Ajuda en alguns jocs antics que en fan servir massa. Gairebé cap diferència en els altres.
+@amd-tess-auto.desc	El controlador té un valor per a cada joc.
+@amd-tess-auto.name	Deixa que AMD decideixi la tessel·lació
+@amd-tess-game.desc	Cada joc fa servir la seva pròpia opció.
+@amd-tess-game.name	Deixa que el joc decideixi la tessel·lació
+@amd-vsync-game.desc	Cada joc fa servir la seva pròpia opció.
+@amd-vsync-game.name	Deixa que el joc decideixi el VSync
+@amd-vsync-off.breaks	La imatge es pot partir en escenes ràpides.
+@amd-vsync-off.desc	Els fotogrames van a la pantalla sense esperar.
+@amd-vsync-off.name	Desactiva el VSync
+@amd-vsync-off.use	El retard d'entrada més baix, la tria habitual per als jocs de trets.
+@amd-vsync-on.breaks	El ratolí es nota més endarrerit si no es fan servir alhora FreeSync i un límit de fotogrames.
+@amd-vsync-on.desc	Cap tall d'imatge en cap joc.
+@amd-vsync-on.name	Activa el VSync
+@animations.desc	Les finestres s'obren a l'instant i el sistema sembla més àgil.
+@animations.name	Desactiva les animacions
+@animations.use	No esperes transicions quan les finestres s'obren i es tanquen. El PC no és realment més ràpid, però desapareix la petita espera a cada clic.
+@app-archiving.desc	Les aplicacions de la Store que obres poc no es redueixen a un enllaç de baixada.
+@app-archiving.name	No arxivis les aplicacions que no es fan servir
+@app-camera-mic.breaks	L'àudio i el vídeo deixen de funcionar a WhatsApp, Càmera i Teams instal·lats des de la Store.
+@app-camera-mic.desc	Imposat per directiva, no es pot permetre per aplicació.
+@app-camera-mic.name	Sense càmera ni micròfon per a les aplicacions de la Store
+@app-diagnostics.desc	Les aplicacions de la Store no veuen quines altres s'executen.
+@app-diagnostics.name	Amaga la informació de diagnòstic a les aplicacions
+@app-launch-tracking.breaks	La llista de més usades d'Inici es queda buida.
+@app-launch-tracking.desc	El Windows no registra quines aplicacions obres ni amb quina freqüència.
+@app-launch-tracking.name	Desactiva el seguiment d'aplicacions
+@app-personal-data.breaks	Calendari i Enllaç al mòbil no poden mostrar aquestes dades.
+@app-personal-data.desc	Les aplicacions de la Store no llegeixen contactes, calendari, correu ni historial de trucades.
+@app-personal-data.name	Bloca l'accés a contactes, calendari i missatges
+@auto-encryption.breaks	Si us roben el portàtil, se'n pot llegir el disc.
+@auto-encryption.desc	No desxifra el que ja està xifrat, només evita nous xifratges automàtics.
+@auto-encryption.name	Bloca el xifratge automàtic
+@auto-restart.desc	El Windows no et tanca la sessió per una actualització.
+@auto-restart.name	No reiniciïs mentre la sessió està iniciada
+@autoplay.desc	Res no s'obre sol quan connectes una memòria USB.
+@autoplay.name	Desactiva la reproducció automàtica
+@background-apps.breaks	Aplicacions de la Store com WhatsApp no us avisen mentre estan tancades.
+@background-apps.desc	Les aplicacions tancades no gasten RAM ni bateria.
+@background-apps.name	No executis aplicacions de la Store en segon pla
+@background-apps.use	Les aplicacions de la Store es desperten per a notificacions i sincronització encara que estiguin tancades. Bloquejar-ho estalvia RAM, bateria i dades. Els programes d'escriptori no en queden afectats.
+@battery-percent.desc	Als portàtils el percentatge surt al costat de la icona de la bateria.
+@battery-percent.name	Mostra el percentatge de bateria
+@bell-hidden.desc	Les notificacions continuen arribant, Win+N les obre.
+@bell-hidden.name	Amaga la campana de notificacions
+@bing-search.desc	La cerca d'Inici mostra només el que hi ha al PC i va més ràpida.
+@bing-search.name	Treu el Bing de la cerca
+@bing-search.use	Cada lletra que escrius a Inici va a internet i els resultats l'esperen. Amb això desactivat la llista ve només del teu PC. La diferència és clara amb internet lent.
+@bluetooth-ads.desc	El PC no s'anuncia als dispositius propers per a publicitat.
+@bluetooth-ads.name	Desactiva la publicitat per Bluetooth
+@brave-extras.breaks	Si feu servir la cartera del Brave, hi perdeu l'accés. La configuració mostra 'gestionat per la vostra organització'.
+@brave-extras.desc	Rewards, cartera, VPN, notícies, Talk, Leo i estadístiques es desactiven.
+@brave-extras.name	Desactiva els extres del Brave
+@bsod-details.desc	Codi d'error i paràmetres en comptes de la cara trista.
+@bsod-details.name	Mostra detalls a la pantalla blava
+@caret-wide.desc	La ratlla que parpelleja on escrius és més fàcil de trobar.
+@caret-wide.name	Cursor de text més gruixut
+@chat-button.desc	La drecera del Teams desapareix de la barra de tasques.
+@chat-button.name	Amaga el botó Xat
+@chrome-ai.breaks	La configuració del Chrome mostra 'gestionat per la vostra organització'.
+@chrome-ai.desc	El model local tampoc no es baixa, i s'estalvien uns quants GB.
+@chrome-ai.name	Desactiva la IA del Chrome
+@chrome-ai.use	El Chrome es baixa el seu model d'IA sense preguntar i ocupa uns quants GB. Amb la directiva desactivada, el model se suprimeix i no torna.
+@chrome-background.desc	No es queda a la safata després de tancar-lo.
+@chrome-background.name	No executis el Chrome en segon pla
+@chrome-background.use	Encara que tanquis el Chrome, es pot quedar obert per les extensions. Amb això desactivat, es tanca de debò i la RAM que feia servir queda lliure.
+@classic-context-menu.desc	El menú complet s'obre de seguida, sense 'Mostra més opcions'.
+@classic-context-menu.name	Fes servir el menú contextual del Windows 10
+@click-to-do.desc	El menú d'IA que s'obre amb Win+clic no funciona.
+@click-to-do.name	Desactiva Click to Do
+@clipboard-history.desc	Win+V mostra les darreres coses que has copiat. Es queda en aquest PC.
+@clipboard-history.name	Activa l'historial del porta-retalls
+@clock-big.desc	Fes clic a la data per veure'l, amb segons.
+@clock-big.name	Mostra un rellotge gran damunt del calendari
+@clock-hidden.desc	L'hora i la data desapareixen de la barra de tasques.
+@clock-hidden.name	Amaga el rellotge
+@clock-seconds.desc	El rellotge de la barra de tasques inclou els segons.
+@clock-seconds.name	Mostra els segons al rellotge
+@cloud-clipboard.desc	El que copies no se sincronitza amb altres dispositius. Win+V continua funcionant.
+@cloud-clipboard.name	No enviïs el porta-retalls al núvol
+@cloud-search.desc	La cerca no mira el contingut de l'OneDrive ni de l'Outlook.
+@cloud-search.name	Desactiva la cerca al núvol
+@compact-view.desc	Menys espai entre files, com al Windows 10.
+@compact-view.name	Llista de fitxers compacta
+@copilot.desc	Desapareixen el botó de la barra, l'entrada del clic dret i les promocions.
+@copilot.name	Desactiva el Copilot
+@cortana.desc	L'antic assistent de veu es desactiva per directiva.
+@cortana.name	Desactiva la Cortana
+@cpu-parking.breaks	Una mica més de calor i de consum.
+@cpu-parking.desc	El Windows no aparca els nuclis inactius.
+@cpu-parking.name	Mantén desperts tots els nuclis de la CPU
+@cpu-parking.use	Un nucli aparcat necessita un moment per despertar-se, i als jocs es pot notar com una petita batzegada.
+@dark-bar-light-apps.desc	Inici i la barra de tasques es tornen foscos, les finestres queden blanques.
+@dark-bar-light-apps.name	Barra de tasques fosca, aplicacions clares
+@dark-theme.desc	El Windows i les aplicacions es tornen foscos.
+@dark-theme.name	Canvia al tema fosc
+@desktop-control-panel.desc	La configuració clàssica queda a un doble clic.
+@desktop-control-panel.name	Mostra el Tauler de control a l'escriptori
+@desktop-icons-hidden.desc	Els fitxers es queden a la carpeta Escriptori, només veus el fons.
+@desktop-icons-hidden.name	Amaga totes les icones de l'escriptori
+@desktop-recycle-bin.desc	Els fitxers suprimits hi continuen anant, només s'amaga la icona.
+@desktop-recycle-bin.name	Amaga la Paperera de reciclatge
+@desktop-spotlight.desc	El fons no és una imatge diària de Microsoft.
+@desktop-spotlight.name	Desactiva Spotlight a l'escriptori
+@desktop-this-pc.desc	La icona que tenien les versions antigues del Windows.
+@desktop-this-pc.name	Mostra Aquest PC a l'escriptori
+@desktop-user-files.desc	La carpeta amb els teus documents, imatges i baixades.
+@desktop-user-files.name	Mostra la vostra carpeta d'usuari a l'escriptori
+@desktop-version.desc	Edició i número de compilació a la cantonada inferior dreta.
+@desktop-version.name	Escriu la versió del Windows a l'escriptori
+@developer-mode.breaks	També es poden instal·lar paquets d'aplicacions sense una signatura de confiança.
+@developer-mode.desc	Et deixa instal·lar les teves aplicacions sense signar i crear enllaços simbòlics.
+@developer-mode.name	Activa el mode de desenvolupador
+@developer-telemetry.desc	Les eines de línia d'ordres no informen de com les fas servir.
+@developer-telemetry.name	Desactiva la telemetria del PowerShell i .NET
+@device-apps.desc	Connectar un ratolí o una impressora no baixa el programari del fabricant.
+@device-apps.name	No baixis aplicacions quan es connecta un dispositiu
+@device-resume.desc	Cap invitació a continuar al PC el que has obert al telèfon.
+@device-resume.name	Desactiva Reprèn des del mòbil
+@diagnostic-logs.desc	No s'envien bolcats de memòria ni registres detallats.
+@diagnostic-logs.name	Limita els registres de diagnòstic
+@disk-sleep.desc	Els discos durs continuen girant quan no es llegeix res.
+@disk-sleep.name	No apaguis el disc
+@disk-sleep.use	Cap espera d'uns segons quan obres una carpeta en un segon disc dur. En un SSD no canvia res.
+@dns-adguard.breaks	Alguns llocs que depenen de servidors d'anuncis potser no s'obren bé.
+@dns-adguard.desc	94.140.14.14, bloqueja la majoria d'anuncis i rastrejadors a tots els programes.
+@dns-adguard.name	Fes servir el DNS d'AdGuard
+@dns-adguard.use	Menys anuncis sense cap extensió. Els de YouTube continuen sortint.
+@dns-cloudflare.breaks	Potser no es troben els dispositius amb nom d'una xarxa d'empresa.
+@dns-cloudflare.desc	1.1.1.1, normalment el més ràpid i no desa registres amb la teva adreça.
+@dns-cloudflare.name	Fes servir el DNS de Cloudflare
+@dns-cloudflare.use	Els llocs es troben més de pressa que amb el DNS d'un proveïdor lent. La velocitat de baixada i el ping als jocs són els mateixos.
+@dns-google.breaks	Google veu quins llocs consulteu.
+@dns-google.desc	8.8.8.8, funciona gairebé a tot arreu.
+@dns-google.name	Fes servir el DNS de Google
+@dns-google.use	Una tria segura si el DNS del teu proveïdor falla sovint.
+@dns-quad9.breaks	Potser no es troben els dispositius amb nom d'una xarxa d'empresa.
+@dns-quad9.desc	9.9.9.9, no obre llocs coneguts com a perjudicials.
+@dns-quad9.name	Fes servir el DNS de Quad9
+@dns-quad9.use	Més per seguretat que per velocitat. El porta una entitat sense ànim de lucre a Suïssa.
+@drive-letter-first.desc	'(C:) Disc local' en comptes de 'Disc local (C:)'.
+@drive-letter-first.name	Mostra primer la lletra de la unitat
+@driver-coinstallers.breaks	Alguns dispositius necessiten que n'instal·leu a mà les funcions extra.
+@driver-coinstallers.desc	Instal·ladors com el Razer Synapse no s'obren quan connectes un ratolí.
+@driver-coinstallers.name	Bloca les finestres emergents d'instal·ladors de controladors
+@driver-updates.breaks	Els controladors del maquinari nou els instal·leu vós.
+@driver-updates.desc	Una versió més antiga no sobreescriurà el teu controlador gràfic.
+@driver-updates.name	Deixa els controladors fora de les actualitzacions
+@early-features.desc	Els pedaços de seguretat arriben a la mateixa velocitat.
+@early-features.name	No rebis funcions noves abans d'hora
+@edge-ads.breaks	La configuració de l'Edge mostra 'gestionat per la vostra organització'.
+@edge-ads.desc	Desapareixen les notícies, les compres, les recompenses i els quadres de subscripció.
+@edge-ads.name	Desactiva els anuncis de l'Edge
+@edge-ai.desc	La barra lateral, la lectura de pàgines i l'ajuda per escriure es desactiven.
+@edge-ai.name	Desactiva la IA de l'Edge
+@edge-background.desc	Es tanca de debò quan el tanques i no es precarrega a l'inici.
+@edge-background.name	No executis l'Edge en segon pla
+@edge-background.use	L'Edge es carrega amb el Windows per obrir-se de pressa i es queda després de tancar-lo. Desactivar-ho allibera RAM, la primera obertura de l'Edge triga una mica més.
+@edge-shortcut.desc	La drecera que surt després de les actualitzacions ja no ve.
+@edge-shortcut.name	Impedeix que l'Edge afegeixi una drecera a l'escriptori
+@edge-telemetry.desc	Les teves dades de navegació no s'envien per a anuncis ni diagnòstic.
+@edge-telemetry.name	Desactiva la telemetria de l'Edge
+@error-reporting.desc	Els informes de programes que han fallat no van a Microsoft.
+@error-reporting.name	Desactiva els informes d'errors
+@explorer-ads.desc	Les promocions de l'OneDrive i del Microsoft 365 no surten a l'Explorer.
+@explorer-ads.name	Desactiva els anuncis a l'Explorador
+@explorer-colour-files.desc	Els seus noms es tornen blaus o verds.
+@explorer-colour-files.name	Acoloreix els fitxers comprimits i xifrats
+@explorer-copy-details.desc	La finestra de còpia s'obre amb el gràfic en comptes d'una simple barra.
+@explorer-copy-details.name	Mostra la velocitat i els detalls en copiar
+@explorer-delete-ask.desc	Torna l'antiga pregunta, així un descuit no envia fitxers a la Paperera.
+@explorer-delete-ask.name	Pregunta abans de suprimir un fitxer
+@explorer-downloads.desc	La primera carpeta que veus és Baixades.
+@explorer-downloads.name	Obre l'Explorador a Baixades
+@explorer-empty-drives.desc	Els lectors de targetes i les unitats de DVD surten encara que no hi hagi disc.
+@explorer-empty-drives.name	Mostra les unitats buides
+@explorer-gallery.desc	La teva carpeta Imatges es queda on és.
+@explorer-gallery.name	Treu Galeria del menú
+@explorer-home.desc	La pàgina de fitxers recents no surt a la subfinestra esquerra.
+@explorer-home.name	Treu Inici del menú
+@explorer-icons-only.desc	Les carpetes plenes de fotos i vídeos s'obren més de pressa, sobretot en un disc dur.
+@explorer-icons-only.name	Mostra icones en lloc de visualitzacions prèvies
+@explorer-merge.desc	Quan ja hi ha una carpeta amb el mateix nom.
+@explorer-merge.name	Avisa abans de combinar carpetes
+@explorer-network.desc	Les carpetes compartides encara s'obren escrivint-ne l'adreça.
+@explorer-network.name	Treu Xarxa del tauler esquerre
+@explorer-number-sort.desc	10 va abans que 2, com fan els programes antics i el Linux.
+@explorer-number-sort.name	Ordena els números com a text
+@explorer-onedrive.desc	Només amaga la drecera, els teus fitxers i la sincronització no es toquen.
+@explorer-onedrive.name	Treu OneDrive del menú
+@explorer-online-files.desc	Els fitxers del teu compte de Microsoft i de l'Office ja no hi surten.
+@explorer-online-files.name	Amaga els fitxers en línia a la pàgina d'inici de l'Explorador
+@explorer-own-process.desc	Si una finestra de carpeta es penja, la barra de tasques i l'escriptori continuen funcionant. Gasta una mica més de RAM.
+@explorer-own-process.name	Obre les carpetes en un procés propi
+@explorer-pane-all.desc	El Tauler de control, la Paperera i la teva carpeta d'usuari s'afegeixen a l'arbre.
+@explorer-pane-all.name	Mostra totes les carpetes al tauler esquerre
+@explorer-pane-follow.desc	L'arbre s'obre fins a la carpeta on ets.
+@explorer-pane-follow.name	El tauler esquerre segueix la carpeta oberta
+@explorer-preload.breaks	La primera finestra s'obre una mica més tard.
+@explorer-preload.desc	Allibera la RAM de l'Explorer que espera en segon pla.
+@explorer-preload.name	Desactiva la precàrrega de l'Explorador
+@explorer-preload.use	El Windows 11 manté oberta una finestra amagada de l'Explorer perquè la primera surti de pressa. Val la pena recuperar-la amb 8 GB de RAM o menys, amb més no cal.
+@explorer-reopen.desc	Les finestres de carpetes que vas deixar obertes tornen.
+@explorer-reopen.name	Torna a obrir les carpetes en iniciar la sessió
+@explorer-status-bar.desc	Hi cap una línia de fitxers més. El recompte d'elements desapareix.
+@explorer-status-bar.name	Amaga la barra de baix
+@explorer-this-pc.desc	Surten les unitats en comptes de la pàgina Inici.
+@explorer-this-pc.name	Obre l'Explorador a Aquest PC
+@explorer-tips.desc	Cap quadre amb mida i data quan el ratolí s'atura sobre un fitxer.
+@explorer-tips.name	Desactiva els consells emergents dels fitxers
+@explorer-typing.desc	Les lletres van al quadre de cerca en comptes de saltar a un fitxer.
+@explorer-typing.name	Escriure comença una cerca
+@fast-startup.breaks	L'inici triga uns segons més en un SSD.
+@fast-startup.desc	Atura apaga de debò el PC, amb menys problemes de controladors.
+@fast-startup.name	Desactiva l'Inici ràpid
+@fast-startup.use	En apagar, el Windows desa el seu nucli al disc i continua des d'allà. Per això apagar i engegar no esborra els errors de controladors. Això és per estabilitat, no per velocitat.
+@feedback-requests.desc	El Windows no et tornarà a demanar l'opinió.
+@feedback-requests.name	Desactiva les peticions d'opinió
+@file-extensions.desc	Detectaràs paranys com factura.pdf.exe.
+@file-extensions.name	Mostra les extensions dels fitxers
+@find-my-device.breaks	Si us roben el portàtil, no el podreu trobar en un mapa.
+@find-my-device.desc	La ubicació del PC no s'envia regularment a Microsoft.
+@find-my-device.name	Desactiva Troba el meu dispositiu
+@firefox-telemetry.desc	Les dades d'ús i els experiments es desactiven.
+@firefox-telemetry.name	Desactiva la telemetria del Firefox
+@folder-type-discovery.desc	Les carpetes grans s'obren sense analitzar-ne el contingut, Baixades va més ràpida.
+@folder-type-discovery.name	Desactiva l'endevinació del tipus de carpeta
+@folder-type-discovery.use	Quan l'Explorer obre una carpeta comprova si té imatges o música. Això causa l'espera en carpetes amb milers de fitxers. En les petites no hi ha diferència.
+@full-path-title.desc	Veus a quina carpeta pertany una finestra o pestanya.
+@full-path-title.name	Mostra el camí complet al títol
+@fullscreen-optimisations.breaks	Sortir d'un joc amb Alt+Tab es fa més lent.
+@fullscreen-optimisations.desc	Els jocs antics tornen a tenir pantalla completa exclusiva de debò.
+@fullscreen-optimisations.name	Desactiva les optimitzacions de pantalla completa
+@fullscreen-optimisations.use	Prova-ho si un joc antic amb DirectX 9 o 11 va a batzegades. Els jocs nous no en queden afectats.
+@game-bar.breaks	Win+G deixa de funcionar.
+@game-bar.desc	El botó del comandament no l'obre, i l'avís després de treure la Game Bar també desapareix.
+@game-bar.name	No obris sola la Game Bar
+@game-bar.use	El botó central del comandament obre la Game Bar damunt del joc. Si el Steam porta el comandament, s'obren tots dos alhora, i això ho evita.
+@game-dvr.breaks	No podeu gravar clips amb la Xbox Game Bar.
+@game-dvr.desc	Atura el Game DVR, que va gravant la pantalla mentre jugues.
+@game-dvr.name	Desactiva la gravació de jocs en segon pla
+@game-dvr.use	Amb la gravació en segon pla activada, la targeta gràfica va comprimint vídeo al costat del joc, i desactivar-la treu aquesta càrrega. Si ja estava desactivada, els fotogrames no canvien.
+@game-mode.desc	Les actualitzacions i la feina en segon pla esperen mentre jugues.
+@game-mode.name	Activa el Mode de joc
+@game-mode.use	Mentre un joc és al davant, les actualitzacions i els controladors esperen i la CPU atén primer el joc. Guany petit en un PC potent, més gran en una CPU fluixa.
+@game-priority.desc	Es reserva menys temps de CPU per a la feina en segon pla.
+@game-priority.name	Dona més prioritat de CPU als jocs
+@game-priority.use	Només hi guanyen els jocs que es registren al planificador multimèdia del Windows, i el guany és petit.
+@gpu-scheduling.breaks	Pot causar estrebades amb controladors gràfics antics.
+@gpu-scheduling.desc	La generació de fotogrames (DLSS 3 i posteriors) ho necessita.
+@gpu-scheduling.name	Activa la planificació de la GPU
+@gpu-scheduling.use	La targeta gràfica gestiona la seva pròpia cua de feina en comptes de la CPU. En la majoria de jocs el guany és d'uns pocs per cent, la raó real és que la generació de fotogrames no funciona sense això.
+@hibernation.breaks	En un portàtil, la feina oberta es perd quan s'acaba la bateria.
+@hibernation.desc	Allibera espai de disc igual al 40 per cent de la teva RAM, més o menys.
+@hibernation.name	Desactiva la hibernació
+@hibernation.use	Se suprimeix el fitxer hiberfil.sys, on el PC escriu la RAM. Són uns 6 GB amb 16 GB de RAM. L'Inici ràpid es desactiva alhora.
+@hidden-files.desc	Carpetes com AppData surten en un color apagat.
+@hidden-files.name	Mostra els fitxers amagats
+@icon-spacing.desc	Hi caben més icones a la pantalla.
+@icon-spacing.name	Acosta les icones de l'escriptori
+@in-aniso-16.desc	El més nítid, a les targetes actuals gairebé no costa res.
+@in-aniso-16.name	Filtratge anisotròpic 16x
+@in-aniso-8.desc	Els terres i les parets llunyans es mantenen nítids.
+@in-aniso-8.name	Filtratge anisotròpic 8x
+@in-aniso-game.desc	Cada joc fa servir la seva pròpia opció.
+@in-aniso-game.name	Deixa que el joc decideixi el filtratge anisotròpic
+@in-latency-boost.breaks	La targeta s'escalfa més i consumeix més.
+@in-latency-boost.desc	La targeta també manté alta la freqüència.
+@in-latency-boost.name	Mode de baixa latència amb boost
+@in-latency-boost.use	Una mica més estable que el mode de baixa latència simple en jocs lleugers.
+@in-latency-off.desc	El joc decideix quants fotogrames es preparen per endavant.
+@in-latency-off.name	Mode de baixa latència desactivat
+@in-latency-on.desc	La CPU no prepara fotogrames per endavant.
+@in-latency-on.name	Activa el mode de baixa latència
+@in-latency-on.use	Menys retard entre el ratolí i la pantalla quan la targeta gràfica és la part lenta.
+@in-texture-fast.breaks	Els terres i les parets llunyans es veuen una mica pitjor.
+@in-texture-fast.desc	La qualitat del filtratge de textures passa a Rendiment.
+@in-texture-fast.name	Filtra les textures per velocitat
+@in-texture-fast.use	Uns pocs per cent en targetes antigues, gairebé res en les noves.
+@in-texture-normal.desc	El que Intel tria per a cada targeta.
+@in-texture-normal.name	Filtratge de textures normal
+@in-texture-sharp.breaks	Costa uns quants punts percentuals de fotogrames en targetes antigues.
+@in-texture-sharp.desc	Les textures més netes.
+@in-texture-sharp.name	Filtra les textures per qualitat
+@in-vsync-game.desc	Cada joc fa servir la seva pròpia opció.
+@in-vsync-game.name	Deixa que el joc decideixi el VSync
+@in-vsync-off.breaks	La imatge es pot partir en escenes ràpides.
+@in-vsync-off.desc	Els fotogrames van a la pantalla sense esperar.
+@in-vsync-off.name	Desactiva el VSync
+@in-vsync-off.use	El retard d'entrada més baix, la tria habitual per als jocs de trets.
+@in-vsync-on.breaks	El ratolí es nota més endarrerit.
+@in-vsync-on.desc	Cap tall d'imatge en cap joc.
+@in-vsync-on.name	Activa el VSync
+@in-vsync-smooth.desc	La vora on es talla la imatge es difumina, sense retard addicional.
+@in-vsync-smooth.name	Fes servir Smooth Sync
+@ipv6-off.breaks	Amb alguns proveïdors la connexió cau del tot.
+@ipv6-off.desc	Microsoft ho desaconsella, només per arreglar un problema concret.
+@ipv6-off.name	Desactiva completament IPv6
+@item-checkboxes.desc	No surt cap casella al costat del fitxer que assenyales.
+@item-checkboxes.name	Amaga les caselles dels fitxers
+@language-list.desc	La llista es fa servir per identificar el navegador.
+@language-list.name	Amaga la vostra llista d'idiomes als llocs web
+@last-access.desc	Obrir un fitxer ja no causa una petita escriptura al disc.
+@last-access.name	No registris quan es van llegir els fitxers
+@last-access.use	Estalvia una mica de feina en discos durs amb molts fitxers petits.
+@last-active-click.desc	Amb diverses finestres, s'obre l'última que vas fer servir en comptes de les miniatures.
+@last-active-click.name	El clic obre l'última finestra
+@licence-telemetry.desc	L'estat d'activació no s'envia com a dada extra. La teva llicència no es toca.
+@licence-telemetry.name	Desactiva la telemetria de llicències
+@location.breaks	El temps, els mapes i el fus horari automàtic no troben la vostra ubicació.
+@location.desc	Cap aplicació no pot veure on ets.
+@location.name	Desactiva la ubicació
+@lock-screen-camera.desc	La càmera no es pot fer servir abans d'iniciar la sessió.
+@lock-screen-camera.name	Desactiva la càmera a la pantalla de bloqueig
+@lock-screen-tips.desc	Curiositats i anuncis no surten a la pantalla de bloqueig.
+@lock-screen-tips.name	Desactiva els anuncis de la pantalla de bloqueig
+@lock-screen.desc	La pantalla de la contrasenya surt directament, la contrasenya es queda.
+@lock-screen.name	Omet la pantalla de bloqueig
+@long-paths.desc	Treu el límit de 260 caràcters, s'han acabat els problemes amb node_modules.
+@long-paths.name	Permet camins de fitxer llargs
+@m365-ad.desc	La targeta de subscripció a la pàgina inicial de Configuració desapareix.
+@m365-ad.name	Desactiva l'anunci de Microsoft 365
+@memory-integrity.breaks	Un controlador maliciós pot entrar més fàcilment al Windows, i alguns antitrampes exigeixen aquesta protecció.
+@memory-integrity.desc	El Windows deixa de comprovar els controladors dins d'una àrea protegida.
+@memory-integrity.name	Desactiva la integritat de memòria
+@memory-integrity.use	La comprovació costa uns pocs per cent als jocs, més en CPU anteriors a Ryzen 3000 i a la 7a generació d'Intel.
+@menu-cast.desc	Emetre continua funcionant des del mateix reproductor.
+@menu-cast.name	Treu Transmet al dispositiu del menú contextual
+@menu-command.desc	Clic dret dins d'una carpeta per obrir-hi una finestra d'ordres. Al menú clàssic.
+@menu-command.name	Afegeix el Símbol del sistema a les carpetes
+@menu-compatibility.desc	La pestanya Compatibilitat es queda a Propietats.
+@menu-compatibility.name	Treu Soluciona la compatibilitat del menú contextual
+@menu-control-panel.desc	Clic dret a l'escriptori per obrir-lo. Al menú clàssic.
+@menu-control-panel.name	Afegeix el Tauler de control al menú de l'escriptori
+@menu-copy-move.desc	Dues línies al menú clàssic que pregunten on ha d'anar el fitxer.
+@menu-copy-move.name	Afegeix Copia a la carpeta i Mou a la carpeta
+@menu-delay.desc	Els submenús s'obren en 100 mil·lisegons en comptes de 400.
+@menu-delay.name	Escurça el retard del menú
+@menu-delay.use	El Windows espera 0,4 segons abans d'obrir un submenú, això baixa a 0,1. Ho notaràs sobretot al menú clàssic del clic dret.
+@menu-give-access.desc	La compartició en xarxa continua funcionant des de les propietats de la carpeta.
+@menu-give-access.name	Treu Dona accés a del menú contextual
+@menu-library.desc	Un menú més curt si no fas servir biblioteques.
+@menu-library.name	Treu Inclou a la biblioteca del menú contextual
+@menu-notepad.desc	El Notepad es queda a Obre amb.
+@menu-notepad.name	Treu Edita al Bloc de notes del menú contextual
+@menu-paint.desc	El Paint es queda a Obre amb.
+@menu-paint.name	Treu Edita amb el Paint del menú contextual
+@menu-photos.desc	Fotos es queda a Obre amb.
+@menu-photos.name	Treu Edita amb Fotos del menú contextual
+@menu-scan.desc	La protecció continua activa, només desapareix la línia del menú.
+@menu-scan.name	Treu Analitza amb Microsoft Defender del menú contextual
+@menu-share.desc	La línia Comparteix del menú clàssic desapareix.
+@menu-share.name	Treu Comparteix del menú contextual
+@menu-store.desc	La línia que busca una aplicació a la Microsoft Store desapareix.
+@menu-store.name	No suggereixis la Store a Obre amb
+@menu-task-manager.desc	Clic dret a l'escriptori per obrir-lo. Al menú clàssic.
+@menu-task-manager.name	Afegeix l'Administrador de tasques al menú de l'escriptori
+@menu-terminal.desc	El Terminal es queda al menú Win+X.
+@menu-terminal.name	Treu Obre al Terminal del menú contextual
+@menu-versions.desc	La pestanya Versions anteriors de Propietats també desapareix.
+@menu-versions.name	Treu Restaura versions anteriors del menú contextual
+@mobile-suggestions.breaks	Si ja teniu el mòbil enllaçat, es desactiva l'accés als dispositius mòbils.
+@mobile-suggestions.desc	S'acaben les peticions per connectar el telèfon.
+@mobile-suggestions.name	Desactiva els suggeriments de dispositius mòbils
+@mouse-acceleration.breaks	El primer dia el ratolí es nota estrany a l'escriptori.
+@mouse-acceleration.desc	El punter segueix exactament la teva mà, la punteria es torna constant.
+@mouse-acceleration.name	Desactiva l'acceleració del ratolí
+@mouse-acceleration.use	Quan et mous de pressa, el Windows empeny el punter més lluny. Amb això desactivat, el mateix moviment sempre cobreix la mateixa distància i t'hi acostumes. Cap efecte en els fotogrames.
+@mpo.breaks	No ho toqueu si no teniu cap problema, pot afegir retard als jocs en finestra.
+@mpo.desc	Prova-ho si tens parpelleig o pantalles negres amb diversos monitors.
+@mpo.name	Desactiva MPO
+@mpo.use	El Windows dona algunes finestres a la targeta gràfica com a capes separades, i amb alguns controladors parpelleja. És un arranjament per a això, no una opció de velocitat.
+@network-throttling.desc	El Windows no frena el trànsit de xarxa mentre sona àudio o vídeo.
+@network-throttling.name	Desactiva la limitació de xarxa durant la reproducció
+@network-throttling.use	Pot importar en baixades de gigabit mentre sona música. Amb una connexió normal no ho notaràs.
+@notepad-ai.desc	Desapareixen el botó del Copilot i la reescriptura.
+@notepad-ai.name	Desactiva la IA del Bloc de notes
+@notification-center.breaks	També se'n va el tauler del calendari.
+@notification-center.desc	Fer clic al rellotge no obre res.
+@notification-center.name	Treu el centre de notificacions i el calendari
+@notifications-off.breaks	Us perdeu els avisos de missatges i del calendari.
+@notifications-off.desc	Cap notificació no surt a la pantalla.
+@notifications-off.name	Desactiva totes les notificacions
+@numlock.desc	El teclat numèric està a punt quan escrius el PIN.
+@numlock.name	Inicia amb Bloq Núm activat
+@nv-aniso-16.desc	El més nítid, a les targetes actuals gairebé no costa res.
+@nv-aniso-16.name	Filtratge anisotròpic 16x
+@nv-aniso-8.desc	Els terres i les parets llunyans es mantenen nítids.
+@nv-aniso-8.name	Filtratge anisotròpic 8x
+@nv-aniso-game.desc	Cada joc fa servir la seva pròpia opció.
+@nv-aniso-game.name	Deixa que el joc decideixi el filtratge anisotròpic
+@nv-cache-100.desc	Espai per a dotzenes de jocs, però amb un límit.
+@nv-cache-100.name	Memòria cau d'ombrejadors de 100 GB
+@nv-cache-normal.desc	El controlador limita la memòria cau tot sol.
+@nv-cache-normal.name	Mida normal de la memòria cau d'ombrejadors
+@nv-cap-120.desc	Per a pantalles de 120 Hz o més.
+@nv-cap-120.name	Limita els fotogrames a 120
+@nv-cap-60.desc	Una targeta més fresca i silenciosa, suficient per a jocs lents.
+@nv-cap-60.name	Limita els fotogrames a 60
+@nv-cap-off.desc	Els jocs dibuixen tants fotogrames com poden.
+@nv-cap-off.name	Sense límit de fotogrames
+@nv-frame-cap.breaks	Els fotogrames no passen de la freqüència d'actualització de la pantalla.
+@nv-frame-cap.desc	El límit es calcula a partir de la pantalla principal.
+@nv-frame-cap.name	Limita els fotogrames just per sota de la freqüència
+@nv-frame-cap.use	Manté actiu el G-SYNC, escurça la cua de fotogrames i fa la targeta més silenciosa.
+@nv-latency-off.desc	El joc decideix quants fotogrames es preparen per endavant.
+@nv-latency-off.name	Mode de baixa latència desactivat
+@nv-performance.breaks	La targeta s'escalfa més i consumeix més.
+@nv-performance.desc	La targeta gràfica no baixa la freqüència durant un joc.
+@nv-performance.name	Prefereix el màxim rendiment
+@nv-performance.use	Ajuda sobretot en jocs lleugers, on la targeta creu que hi ha poca feina i s'alenteix.
+@nv-power-normal.desc	La targeta s'alenteix quan hi ha poca feina.
+@nv-power-normal.name	Torna el mode d'energia a normal
+@nv-prerendered.breaks	Els fotogrames poden baixar amb una CPU lenta.
+@nv-prerendered.desc	La CPU no prepara fotogrames per endavant.
+@nv-prerendered.name	Mantén un fotograma a la cua
+@nv-prerendered.use	Menys retard entre el ratolí i la pantalla quan la targeta gràfica és la part lenta. Cap efecte en jocs DirectX 12 i Vulkan.
+@nv-refresh-game.desc	Cada joc fa servir la seva pròpia opció.
+@nv-refresh-game.name	Deixa que el joc triï la freqüència d'actualització
+@nv-refresh.desc	Els jocs a pantalla completa no tornen a 60 Hz.
+@nv-refresh.name	Fes servir sempre la freqüència més alta
+@nv-refresh.use	Útil per a jocs antics que no deixen triar la freqüència d'actualització.
+@nv-shader-cache.breaks	Pot créixer fins a desenes de GB a la unitat del Windows.
+@nv-shader-cache.desc	Els shaders compilats no es llencen quan s'omple la memòria cau.
+@nv-shader-cache.name	Memòria cau d'ombrejadors il·limitada
+@nv-shader-cache.use	Menys batzegades als jocs on tornes, ja que els shaders no s'han de compilar de nou.
+@nv-telemetry.desc	El controlador no envia dades d'ús a NVIDIA.
+@nv-telemetry.name	Desactiva la telemetria de NVIDIA
+@nv-texture-normal.desc	El que NVIDIA tria per a cada targeta.
+@nv-texture-normal.name	Filtratge de textures normal
+@nv-texture-sharp.breaks	Costa uns quants punts percentuals de fotogrames en targetes antigues.
+@nv-texture-sharp.desc	Les textures més netes.
+@nv-texture-sharp.name	Filtra les textures per qualitat
+@nv-texture.breaks	Els terres i les parets llunyans es veuen una mica pitjor.
+@nv-texture.desc	La qualitat del filtratge de textures passa a Alt rendiment.
+@nv-texture.name	Filtra les textures per velocitat
+@nv-texture.use	Uns pocs per cent en targetes antigues, gairebé res en les noves.
+@nv-threaded.desc	El controlador reparteix la feina entre diversos nuclis.
+@nv-threaded.name	Força l'optimització de fils a OpenGL
+@nv-threaded.use	Només importa en jocs OpenGL com Minecraft Java i emuladors antics.
+@nv-threads-auto.desc	El controlador decideix per a cada joc.
+@nv-threads-auto.name	Fils d'OpenGL automàtics
+@nv-threads-off.desc	Val la pena provar-ho quan un joc OpenGL va a batzegades o falla.
+@nv-threads-off.name	Desactiva l'optimització de fils
+@nv-vsync-fast.breaks	El moviment es pot veure irregular amb pocs fotogrames.
+@nv-vsync-fast.desc	Sense talls i amb poc retard quan els fotogrames arriben molt més de pressa del que la pantalla els mostra.
+@nv-vsync-fast.name	Fes servir Fast Sync
+@nv-vsync-game.desc	Cada joc fa servir la seva pròpia opció.
+@nv-vsync-game.name	Deixa que el joc decideixi el VSync
+@nv-vsync-off.breaks	La imatge es pot partir en escenes ràpides.
+@nv-vsync-off.desc	Els fotogrames van a la pantalla sense esperar.
+@nv-vsync-off.name	Desactiva el VSync
+@nv-vsync-off.use	El retard d'entrada més baix, la tria habitual per als jocs de trets.
+@nv-vsync-on.breaks	El ratolí es nota més endarrerit si no es fan servir alhora G-SYNC i un límit de fotogrames.
+@nv-vsync-on.desc	Cap tall d'imatge en cap joc.
+@nv-vsync-on.name	Activa el VSync
+@office-copilot.desc	Desapareixen els botons al Word, Excel, PowerPoint i OneNote.
+@office-copilot.name	Desactiva el Copilot a l'Office
+@office-telemetry.desc	El Word, l'Excel i la resta no envien dades d'ús.
+@office-telemetry.name	Desactiva la telemetria de l'Office
+@online-speech.breaks	El dictat amb Win+H deixa de funcionar.
+@online-speech.desc	La teva veu no va als servidors de Microsoft.
+@online-speech.name	Deixa d'enviar la veu al núvol
+@paint-ai.breaks	També se'n va el botó de treure el fons.
+@paint-ai.desc	Desapareixen Cocreator, l'emplenament i l'esborrament generatius.
+@paint-ai.name	Desactiva la IA del Paint
+@password-reveal.desc	La icona de l'ull desapareix dels quadres de contrasenya del Windows.
+@password-reveal.name	Amaga el botó de mostrar la contrasenya
+@pcie-link.desc	La connexió amb la targeta gràfica i el SSD es manté a tota velocitat.
+@pcie-link.name	Desactiva l'estalvi d'energia de PCI Express
+@pcie-link.use	Treu el petit retard quan la connexió es desperta. En algunes plaques també cura penjades aleatòries.
+@photo-viewer.desc	El visor lleuger del Windows 7 surt a Obre amb.
+@photo-viewer.name	Recupera el Visualitzador de fotos del Windows
+@plan-balanced.desc	El predeterminat del Windows, alenteix la CPU quan hi ha poca feina.
+@plan-balanced.name	Torna al pla Equilibrat
+@plan-balanced.use	La tria més silenciosa i fresca per al dia a dia.
+@plan-high.breaks	Gasta més energia, la bateria d'un portàtil s'acaba abans.
+@plan-high.desc	La CPU es manté a freqüència alta en comptes d'alentir-se entre tasques.
+@plan-high.name	Fes servir el pla Alt rendiment
+@plan-high.use	El pla Equilibrat baixa la freqüència i la torna a apujar quan cal. Aquesta petita espera desapareix. El guany és petit en un PC de sobretaula nou, més gran en PC antics.
+@plan-ultimate.breaks	Consumeix més i s'escalfa fins i tot en repòs.
+@plan-ultimate.desc	El pla amagat fet per a estacions de treball, els components no s'adormen mai.
+@plan-ultimate.name	Fes servir el pla Rendiment màxim
+@plan-ultimate.use	Un pas per sobre d'Alt rendiment. La diferència entre tots dos sol ser massa petita per mesurar-la en jocs.
+@pointer-black.desc	Més fàcil de veure en pàgines blanques. Ve amb el Windows.
+@pointer-black.name	Punter del ratolí negre
+@pointer-inverted.desc	Negre sobre blanc, blanc sobre negre.
+@pointer-inverted.name	Punter del ratolí que inverteix el color
+@power-throttling.breaks	Menys durada de bateria als portàtils.
+@power-throttling.desc	Els programes en segon pla també van a tota velocitat.
+@power-throttling.name	Desactiva la limitació d'energia
+@power-throttling.use	El Windows alenteix les finestres que no fas servir per estalviar energia. Útil si una renderització, un servidor o un gestor de baixades treballa en segon pla.
+@prefer-ipv4.desc	L'IPv6 continua activat, però es prova primer l'IPv4.
+@prefer-ipv4.name	Prefereix IPv4
+@prefer-ipv4.use	Amb alguns proveïdors la ruta IPv6 va malament i els llocs s'obren tard. Provar primer l'IPv4 treu aquesta espera. Cap diferència si no tens aquest problema.
+@previous-start.breaks	Experimental. Deixa de funcionar quan Microsoft elimini la disposició antiga.
+@previous-start.desc	La disposició antiga substitueix el nou Inici d'una sola pàgina.
+@previous-start.name	Torna a la disposició anterior d'Inici
+@print-screen.desc	La tecla no obre l'eina Retalls. Win+Shift+S continua fent-ho.
+@print-screen.name	Impr Pant copia tota la pantalla
+@program-inventory.desc	La llista de programes instal·lats no va a Microsoft, l'Enregistrador de passos està apagat.
+@program-inventory.name	Desactiva l'inventari de programes
+@recall.desc	La teva pantalla no es captura ni es desa.
+@recall.name	Desactiva Recall
+@recent-files.desc	Els fitxers i carpetes que has obert no surten a la pàgina Inici.
+@recent-files.name	No llistis fitxers recents a l'Explorador
+@remote-assistance.desc	No cal deixar-la oberta si no la fas servir. L'Escriptori remot no es toca.
+@remote-assistance.name	Desactiva l'Assistència remota
+@remote-desktop.breaks	Si us connecteu a aquest PC des d'un altre lloc amb l'Escriptori remot, deixa d'anar.
+@remote-desktop.desc	Ningú no es pot connectar a aquest PC per Escriptori remot.
+@remote-desktop.name	Mantén desactivat l'Escriptori remot
+@reserved-storage.breaks	Una actualització del Windows pot fallar quan el disc és ple.
+@reserved-storage.desc	Allibera uns 7 GB d'espai de disc.
+@reserved-storage.name	Allibera l'emmagatzematge reservat
+@reserved-storage.use	El Windows reserva espai per a actualitzacions i sembla ocupat. Alliberar-lo te'l dona a tu. Útil en discos petits com els de 128 GB.
+@rgb-lights.desc	El programa del teu teclat o ratolí continua al comandament.
+@rgb-lights.name	No deixis que el Windows controli els llums RGB
+@s3-sleep.breaks	Si el BIOS no admet S3, el PC no es desperta de la suspensió.
+@s3-sleep.desc	Es fa servir la suspensió clàssica en comptes de Modern Standby.
+@s3-sleep.name	Força l'antiga suspensió S3
+@scroll-bars.desc	No s'encongeixen ni desapareixen.
+@scroll-bars.name	Mostra sempre les barres de desplaçament
+@search-box-hidden.desc	La cerca continua funcionant quan prems Win i escrius.
+@search-box-hidden.name	Amaga el quadre de cerca
+@search-box-icon.desc	Una petita lupa substitueix el quadre gran.
+@search-box-icon.name	Mostra la cerca només com a icona
+@search-highlights.desc	Desapareixen les imatges diàries i les tendències del quadre de cerca.
+@search-highlights.name	Desactiva els destacats de cerca
+@search-webview.breaks	Experimental. La propera actualització del Windows pot desfer-ho o espatllar la cerca.
+@search-webview.desc	Un interruptor amagat de Microsoft sense documentació.
+@search-webview.name	Desactiva el WebView2 a la cerca
+@settings-home.desc	Configuració s'obre directament a la pàgina Sistema.
+@settings-home.name	Amaga la pàgina d'inici de Configuració
+@settings-suggestions.desc	L'aplicació Configuració no mostra anuncis.
+@settings-suggestions.name	Desactiva els suggeriments a Configuració
+@settings-sync.breaks	La configuració no us seguirà a un PC nou.
+@settings-sync.desc	El tema, l'idioma i les contrasenyes no es pugen al teu compte.
+@settings-sync.name	Desactiva la sincronització de la configuració
+@share-suggestions.desc	Les aplicacions no instal·lades no surten a la llista de compartir.
+@share-suggestions.name	Desactiva els suggeriments de Comparteix
+@shortcut-arrow.desc	Les dreceres es veuen com la icona del mateix programa.
+@shortcut-arrow.name	Treu la fletxa de les dreceres
+@shortcut-suffix.desc	Les dreceres noves només porten el nom del programa.
+@shortcut-suffix.name	No afegeixis Drecera als noms
+@sign-in-blur.desc	El fons es veu nítid a la pantalla de la contrasenya.
+@sign-in-blur.name	Fes nítida la pantalla d'inici de sessió
+@sign-in-picture.desc	La imatge desapareix, el teu color d'èmfasi omple la pantalla.
+@sign-in-picture.name	Color llis a la pantalla d'inici de sessió
+@silent-app-installs.desc	Aplicacions patrocinades com Candy Crush no arriben soles.
+@silent-app-installs.name	Bloca les instal·lacions silencioses d'aplicacions
+@sleep-network.breaks	Les baixades i les notificacions s'aturen durant la suspensió.
+@sleep-network.desc	Menys escalfor a la bossa i menys consum de bateria en Modern Standby.
+@sleep-network.name	Talla la xarxa durant la suspensió
+@sleep-network.use	En Modern Standby el PC continua en línia mentre dorm i es desperta de tant en tant. Tallar la xarxa redueix l'escalfor a la bossa i la pèrdua de bateria a la nit.
+@sleep-never.breaks	El PC es queda engegat fins que l'apagueu.
+@sleep-never.desc	Les baixades llargues i les renderitzacions no s'interrompen. La pantalla s'apaga igualment.
+@sleep-never.name	No entris mai sol en suspensió
+@snap-layouts.desc	Els quadres de disposició sota el punter no surten.
+@snap-layouts.name	Desactiva les disposicions del botó de maximitzar
+@snap-suggestions.desc	Acoblar una finestra no pregunta per les altres.
+@snap-suggestions.name	Desactiva els suggeriments d'acoblament
+@spotlight-icon.desc	La icona 'Més informació sobre aquesta imatge' desapareix.
+@spotlight-icon.name	Amaga la icona de Spotlight de l'escriptori
+@start-all-grid.desc	Les aplicacions formen una graella alfabètica.
+@start-all-grid.name	Mostra Totes les aplicacions en quadrícula
+@start-all-hidden.breaks	Heu de cercar per obrir les aplicacions que no heu ancorat.
+@start-all-hidden.desc	Inici mostra només el que has fixat.
+@start-all-hidden.name	Amaga la secció Totes les aplicacions
+@start-all-list.desc	Les aplicacions formen la llista clàssica.
+@start-all-list.name	Mostra Totes les aplicacions en llista
+@start-all-pins.desc	Inici s'obre amb totes les aplicacions fixades en comptes de dues files.
+@start-all-pins.name	Mostra sempre tots els elements ancorats
+@start-folders.desc	Dues icones petites a la part de baix d'Inici. Substitueixen altres carpetes que hi hagis triat.
+@start-folders.name	Configuració i Explorador al costat del botó d'engegada
+@start-hibernate.desc	Desa la feina oberta al disc i no gasta energia. La hibernació ha d'estar activada.
+@start-hibernate.name	Mostra Hiberna al menú d'energia
+@start-more-pins.desc	La part fixada creix i la recomanada s'encongeix.
+@start-more-pins.name	Mostra més aplicacions ancorades
+@start-most-used.desc	Inici ja no llista el que obres més.
+@start-most-used.name	Amaga les aplicacions més usades
+@start-phone-panel.desc	La secció lateral d'Enllaç Mòbil no es mostra.
+@start-phone-panel.name	Desactiva el tauler del mòbil a Inici
+@start-recently-added.desc	Les instal·lacions noves ja no surten a dalt.
+@start-recently-added.name	Amaga les aplicacions afegides fa poc
+@start-recommended.breaks	Perquè funcioni a Pro i Home, es diu al Windows que és un PC d'escola.
+@start-recommended.desc	Més espai per a les aplicacions fixades.
+@start-recommended.name	Amaga la secció Recomanat
+@start-site-suggestions.desc	No se suggereixen llocs a partir de l'historial del navegador.
+@start-site-suggestions.name	Desactiva els suggeriments de llocs a Inici
+@start-suggestions.desc	Les aplicacions suggerides i els consells no surten.
+@start-suggestions.name	Desactiva els suggeriments d'Inici
+@start-user-name.desc	Les dades del teu compte no es veuen quan comparteixes la pantalla.
+@start-user-name.name	Amaga el vostre nom a Inici
+@startup-delay.desc	Els teus programes s'obren tan bon punt surt l'escriptori.
+@startup-delay.name	Treu el retard d'inici
+@startup-delay.use	El Windows reté els programes d'inici uns segons després que surti l'escriptori. Aquesta espera desapareix. En un disc dur (HDD) l'escriptori pot semblar pesat al principi.
+@startup-sound.desc	El Windows s'inicia en silenci.
+@startup-sound.name	Desactiva el so d'inici
+@sticky-keys.desc	La drecera de les Tecles permanents no interromp el joc.
+@sticky-keys.name	Desactiva l'avís de Tecles enganxoses
+@sticky-keys.use	Prémer Shift cinc vegades obre una pregunta que minimitza el joc. Per això caus a l'escriptori en jocs on Shift és córrer.
+@storage-sense.desc	El Windows no suprimeix fitxers temporals pel seu compte.
+@storage-sense.name	Desactiva el Sensor d'emmagatzematge
+@storage-sense.use	Quan el disc s'omple, el Windows pot buidar fitxers temporals i la Paperera sense dir-t'ho. Amb això desactivat decideixes tu què se'n va. No afegeix velocitat.
+@store-search.desc	Les aplicacions no instal·lades no surten als resultats.
+@store-search.name	Desactiva els suggeriments de la Store a la cerca
+@sudo.desc	Executa una ordre com a administrador des d'un terminal normal, en una finestra nova.
+@sudo.name	Activa l'ordre sudo
+@suggested-notifications.desc	'Activa la còpia de seguretat' i notificacions semblants no arriben.
+@suggested-notifications.name	Desactiva les notificacions suggerides
+@svc-connection-sharing.breaks	Deixen de funcionar la zona amb cobertura mòbil, el WSL i la xarxa d'Hyper-V.
+@svc-connection-sharing.desc	El servei SharedAccess no s'executa.
+@svc-connection-sharing.name	Desactiva la compartició de connexió
+@svc-error-reporting.desc	WerSvc no es torna a iniciar.
+@svc-error-reporting.name	Desactiva el servei d'informes d'errors
+@svc-fax.desc	Innecessari si no envies faxos.
+@svc-fax.name	Desactiva el servei de fax
+@svc-insider.breaks	Sense compilacions noves del canal Insider.
+@svc-insider.desc	Innecessari si no reps versions preliminars.
+@svc-insider.name	Desactiva el servei Insider
+@svc-inventory.desc	InventorySvc no s'inicia amb el Windows.
+@svc-inventory.name	Reté l'inventari de compatibilitat
+@svc-inventory.use	El servei de vegades analitza els teus programes i controladors per veure si serveixen per a la propera gran versió. En espera, aquesta anàlisi no destorba l'inici.
+@svc-maps.desc	MapsBroker no s'inicia amb el Windows.
+@svc-maps.name	Reté el servei de baixada de mapes
+@svc-maps.use	Si no has baixat mapes fora de línia, aquest servei no té res a fer. Un servei menys a l'inici, no n'esperis una diferència visible.
+@svc-media-sharing.desc	La teva biblioteca de música no es comparteix a la xarxa.
+@svc-media-sharing.name	Desactiva la compartició en xarxa del Media Player
+@svc-offline-files.desc	Només es fa servir en xarxes d'empresa.
+@svc-offline-files.name	Desactiva els fitxers sense connexió
+@svc-print.breaks	La impressió s'atura, també a PDF.
+@svc-print.desc	Per a PC sense impressora.
+@svc-print.name	Desactiva el servei d'impressió
+@svc-print.use	Allibera uns quants MB i tanca un servei que sovint ha tingut forats de seguretat.
+@svc-remote-registry.desc	No es pot accedir al registre per la xarxa.
+@svc-remote-registry.name	Desactiva el registre remot
+@svc-retail-demo.desc	RetailDemo és només per a PC d'exposició a les botigues.
+@svc-retail-demo.name	Desactiva el servei de demostració de botiga
+@svc-search.breaks	La cerca a Inici i a l'Explorador es fa clarament més lenta.
+@svc-search.desc	El disc i la CPU no analitzen fitxers en segon pla.
+@svc-search.name	Desactiva l'índex de cerca
+@svc-search.use	El Windows va analitzant l'interior dels fitxers perquè la cerca sigui ràpida. Desactivar-ho alleuja discos lents i CPU antigues, a canvi la cerca va més lenta.
+@svc-sysmain.breaks	Cap diferència en un SSD, els programes poden iniciar-se més a poc a poc la primera vegada.
+@svc-sysmain.desc	Pot arreglar l'ús constant del 100 per cent en un disc dur (HDD).
+@svc-sysmain.name	Desactiva SysMain
+@svc-sysmain.use	SysMain carrega per endavant a la RAM els programes que fas servir sovint. En un disc dur aquesta lectura el pot tenir ocupat. En un SSD desactivar-lo no aporta res.
+@svc-telemetry.desc	DiagTrack és el servei que recull i envia les dades.
+@svc-telemetry.name	Atura el servei de telemetria
+@svc-telemetry.use	Sense el servei s'acaba la recollida que de tant en tant fa servir el disc i internet. La diferència de velocitat és petita en l'ús diari, el guany real és la privadesa.
+@svc-xbox.breaks	Game Pass, el Minecraft i els jocs amb inici de sessió de Xbox no s'obren.
+@svc-xbox.desc	Quatre serveis alhora: inici de sessió, partides desades, xarxa, accessoris.
+@svc-xbox.name	Desactiva els serveis de Xbox
+@svc-xbox.use	Aquests serveis gairebé només s'executen quan s'obre un joc d'Xbox. No ho notaràs a la RAM, és per a qui no vol serveis sense ús.
+@svchost-grouping.breaks	Si falla un servei, també fallen els altres del seu procés.
+@svchost-grouping.desc	Menys entrades svchost a l'Administrador de tasques, s'allibera una mica de RAM.
+@svchost-grouping.name	Agrupa els serveis en un procés
+@svchost-grouping.use	En PC amb més de 3,5 GB de RAM el Windows dona a cada servei el seu propi procés. Agrupar-los escurça la llista i allibera com a molt uns centenars de MB, la velocitat no canvia.
+@tailored-experiences.desc	Microsoft no fa consells ni anuncis a partir de les teves dades de diagnòstic.
+@tailored-experiences.name	Desactiva els suggeriments personalitzats
+@task-ceip.desc	S'aturen les tasques programades que recullen dades d'ús.
+@task-ceip.name	Desactiva les tasques d'experiència del client
+@task-compatibility.desc	CompatTelRunner, que carrega la CPU de tant en tant, no s'executa.
+@task-compatibility.name	Desactiva l'anàlisi de compatibilitat
+@task-compatibility.use	Un cop al dia CompatTelRunner analitza els programes i escriu un informe, i l'ús de disc i CPU es dispara. Amb la tasca desactivada, aquesta alentida sobtada no ve.
+@task-disk-diagnostics.desc	Les dades del disc no van a Microsoft. La comprovació de salut del mateix disc continua.
+@task-disk-diagnostics.name	Deixa d'enviar diagnòstics del disc
+@task-error-reports.desc	Els informes acumulats no s'envien més tard.
+@task-error-reports.name	Desactiva els informes d'errors en cua
+@task-feedback.desc	Les tasques de DmClient no s'executen.
+@task-feedback.name	Desactiva les tasques d'opinió
+@task-maps.desc	Els avisos de mapes fora de línia no arriben.
+@task-maps.name	Desactiva les notificacions de mapes
+@task-view.desc	Win+Tab continua funcionant.
+@task-view.name	Amaga el botó Visualització de tasques
+@taskbar-badges.desc	El nombre de missatges no llegits ja no surt a la barra de tasques.
+@taskbar-badges.name	Amaga els números de les icones
+@taskbar-combine-full.desc	Les finestres queden separades fins que la barra s'omple.
+@taskbar-combine-full.name	Combina les finestres quan la barra és plena
+@taskbar-corner.desc	L'extrem dret de la barra amaga totes les finestres, com al Windows 10.
+@taskbar-corner.name	Clic a la cantonada per mostrar l'escriptori
+@taskbar-end-task.desc	Tanca un programa penjat sense obrir l'Administrador de tasques.
+@taskbar-end-task.name	Afegeix Finalitza la tasca al menú contextual
+@taskbar-flashing.desc	Una aplicació que vol alguna cosa es queda quieta a la barra de tasques.
+@taskbar-flashing.name	No facis parpellejar les icones
+@taskbar-left.desc	El botó Inici torna al seu lloc antic.
+@taskbar-left.name	Alinea les icones a l'esquerra
+@taskbar-never-combine.desc	Cada finestra surt per separat amb el seu títol.
+@taskbar-never-combine.name	No combinis les finestres
+@taskbar-one-screen.desc	Els altres monitors en queden lliures.
+@taskbar-one-screen.name	Mostra la barra de tasques només a la pantalla principal
+@taskbar-other-combine.desc	Als altres monitors les finestres també queden separades amb títols.
+@taskbar-other-combine.name	No combinis les finestres a les altres pantalles
+@taskbar-own-screen.desc	Amb diversos monitors, cada barra mostra les seves finestres.
+@taskbar-own-screen.name	Mantén les icones a la pantalla de cada finestra
+@taskbar-pen-keyboard.desc	Tots dos continuen funcionant, només desapareixen les icones.
+@taskbar-pen-keyboard.name	Amaga els botons del llapis i del teclat tàctil
+@taskbar-share.desc	El botó de compartir sobre les previsualitzacions desapareix durant les trucades.
+@taskbar-share.name	No comparteixis finestres des de la barra de tasques
+@taskbar-small.desc	Hi caben més icones, la barra manté l'alçada.
+@taskbar-small.name	Fes servir icones més petites a la barra de tasques
+@taskbar-thin.desc	Botons petits, més espai per a les finestres.
+@taskbar-thin.name	Fes més prima la barra de tasques
+@telemetry.breaks	Si sou al canal Insider, deixen d'arribar les compilacions de prova.
+@telemetry.desc	Al Home i al Pro no es pot apagar del tot, el Windows envia només les dades obligatòries.
+@telemetry.name	Redueix la telemetria al mínim
+@teredo-off.breaks	El xat de grup pot fallar en jocs de Xbox antics.
+@teredo-off.desc	Desactiva l'antic túnel IPv6.
+@teredo-off.name	Desactiva Teredo
+@teredo-off.use	Teredo és un pont antic per a xarxes sense IPv6. Desactivar-lo no dona velocitat, treu un camí obert cap enfora.
+@transparency.desc	Ajuda en targetes gràfiques fluixes.
+@transparency.name	Desactiva la transparència
+@transparency.use	La targeta gràfica calcula contínuament el difuminat darrere la barra de tasques i els menús. Les finestres van una mica més fluides amb gràfics integrats, cap diferència amb una targeta dedicada.
+@tray-all.desc	Res no s'amaga darrere la fletxa.
+@tray-all.name	Mostra sempre totes les icones de la safata
+@typing-data.desc	El que escrius no es recull ni s'envia per a un diccionari personal.
+@typing-data.name	Deixa de recollir el que escriviu
+@update-deferral.breaks	Les funcions noves del Windows arriben tard.
+@update-deferral.desc	Una actualització defectuosa s'arregla abans d'arribar-te.
+@update-deferral.name	Endarrereix 1 any les versions grans i 4 dies els pedaços
+@update-notify.breaks	Els pedaços de seguretat també esperen fins que els permeteu.
+@update-notify.desc	El Windows t'avisa que hi ha una actualització i t'espera.
+@update-notify.name	Pregunta abans de baixar actualitzacions
+@update-off.breaks	Sense pedaços de seguretat, el PC és menys segur cada mes. Les aplicacions de la Store i les característiques del Windows potser no s'instal·len. El Windows ho pot tornar a activar, deixeu activada la Vigilància d'actualitzacions.
+@update-off.desc	Les actualitzacions no es baixen ni s'instal·len fins que no ho desfàs.
+@update-off.name	Desactiva el Windows Update
+@update-sharing.desc	La teva connexió no es fa servir per enviar actualitzacions del Windows a altres.
+@update-sharing.name	Desactiva la compartició d'actualitzacions
+@update-sharing.use	El teu PC també envia trossos d'actualitzacions baixades a altres PC. Amb això desactivat la velocitat de pujada és tota teva, i els retards sobtats als jocs poden baixar.
+@usb-suspend.desc	El Windows no talla el corrent als ports USB que semblen inactius.
+@usb-suspend.name	No deixis adormir els dispositius USB
+@usb-suspend.use	Ajuda si el ratolí, el teclat o els auriculars es desconnecten un segon.
+@utc-clock.breaks	No ho toqueu si no teniu arrencada dual, el rellotge anirà malament.
+@utc-clock.desc	Acaba amb el desfasament de l'hora en l'arrencada dual amb Linux.
+@utc-clock.name	Tracta el rellotge del maquinari com a UTC
+@verbose-startup.desc	Mostra el pas actual en comptes de 'Espereu'.
+@verbose-startup.name	Mostra què passa durant l'inici
+@visual-studio-telemetry.desc	Surt del programa d'experiència del client.
+@visual-studio-telemetry.name	Desactiva la telemetria del Visual Studio
+@voice-activation.desc	Les aplicacions no escolten una paraula clau en segon pla.
+@voice-activation.name	Desactiva l'activació per veu
+@volume-ducking.desc	El volum del joc i la música es manté quan parles al Discord.
+@volume-ducking.name	No abaixis els altres sons durant les trucades
+@wallpaper-quality.desc	El Windows no comprimeix els fons JPEG. Torna a posar la imatge després.
+@wallpaper-quality.name	Mantén el fons de pantalla a tota qualitat
+@welcome-screen.desc	La pantalla 'Acabem de configurar el dispositiu' no torna.
+@welcome-screen.name	Desactiva la pantalla de benvinguda després d'actualitzar
+@widgets.desc	Desapareix el tauler de notícies i temps, els seus processos WebView2 es tanquen.
+@widgets.name	Desactiva els ginys
+@widgets.use	Fins i tot amb el tauler tancat, alguns processos WebView2 queden oberts al darrere. Desactivar-lo els tanca i allibera fins a uns centenars de MB de RAM.
+@wifi-auto-connect.desc	No es connecta sol a xarxes públiques suggerides.
+@wifi-auto-connect.name	No et connectis sol a xarxes Wi-Fi obertes
+@wifi-power.desc	Desactiva l'estalvi d'energia de l'adaptador sense fil.
+@wifi-power.name	Fes anar la Wi-Fi a plena potència
+@wifi-power.use	Ping més estable sense fil. Amb cable no fa res.
+@window-shake.desc	Agafa la barra de títol i sacseja. El Windows 11 ho havia desactivat.
+@window-shake.name	Sacseja una finestra per amagar les altres
+@window-snapping.breaks	Win+fletxes també deixa de funcionar.
+@window-snapping.desc	Arrossegar a la vora no canvia la mida de la finestra.
+@window-snapping.name	Desactiva completament l'acoblament de finestres
+@windows-tips.desc	S'aturen les notificacions amb consells durant l'ús.
+@windows-tips.name	Desactiva els consells del Windows
+@wpbt.breaks	El programari de seguiment de portàtils deixa de funcionar.
+@wpbt.desc	El programari del fabricant no es pot tornar a posar sol després d'una instal·lació neta.
+@wpbt.name	Bloca les instal·lacions de programari des del BIOS
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Un Windows net dins d'una finestra per provar fitxers sospitosos. En tancar-lo s'esborra tot.
+A few seconds	Uns segons
+A larger one means fewer stutters	Més gran vol dir menys estrebades
+A newer version was already installed.	Ja hi havia instal·lada una versió més nova.
+A pending update will download again.	Una actualització pendent es tornarà a baixar.
+A rule on this PC blocks it.	Una regla d'aquest PC ho bloqueja.
+A site or an address	Un lloc web o una adreça
+A small directory server for testing programs.	Un petit servidor de directori per provar programes.
+A wrong clock breaks sign-ins and secure sites.	Un rellotge mal ajustat fa fallar els inicis de sessió i els llocs segurs.
+AI	IA
+AI assistant from OpenAI	Assistent d'IA d'OpenAI
+AI that codes in the terminal	IA que programa al terminal
+AMD	AMD
+AMD and Intel graphics settings	Configuració gràfica d'AMD i Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Compartició de pantalla d'ASUS
+ASUS second screen	Segona pantalla d'ASUS
+About a minute	Un minut, aproximadament
+About this app	Quant a aquesta aplicació
+Account name	Nom del compte
+Accounts, groups and automatic sign-in	Comptes, grups i inici de sessió automàtic
+Acer registration form	Formulari de registre d'Acer
+Acer support tool	Eina d'assistència d'Acer
+Active plan	Pla actiu
+Adapters, IP addresses and bridges	Adaptadors, adreces IP i ponts
+Add	Afegeix
+Add a folder	Afegeix una carpeta
+Add a game	Afegeix un joc
+Add a program	Afegeix un programa
+Add to the right-click menu	Afegeix al menú contextual
+Added	Afegit
+Added by you	Afegit per vós
+Adds web results to Start search	Afegeix resultats web a la cerca d'Inici
+Adds your own programs to the menu of files, folders and the desktop	Afegeix els vostres programes al menú dels fitxers, les carpetes i l'escriptori
+Administrator permission wasn't given.	No s'ha donat el permís d'administrador.
+Ads and suggestions	Anuncis i suggeriments
+Advanced startup	Inici avançat
+After Explorer restarts	Quan es reiniciï l'Explorador
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Després de formatar, obriu la llista i recupereu els programes de cop. Desa els noms i les versions, no els fitxers ni la configuració.
+After a restart	Després de reiniciar
+After signing out and in	Després de tancar la sessió i tornar-hi a entrar
+Alarms, timer and focus	Alarmes, temporitzador i concentració
+All	Tot
+All accounts, new ones too.	Tots els comptes, també els nous.
+All of Microsoft's expert tools	Totes les eines per a experts de Microsoft
+Allowed programs and rules	Programes i regles permesos
+Always	Sempre
+Amazon cloud from the terminal	El núvol d'Amazon des del terminal
+Android app development	Desenvolupament d'aplicacions Android
+Animations	Animacions
+Anisotropic filtering	Filtratge anisotròpic
+Another DNS address	Una altra adreça DNS
+Another install is running. Wait for it to finish.	Hi ha una altra instal·lació en marxa. Espereu que acabi.
+Another system inside Windows	Un altre sistema dins del Windows
+Anthropic's AI assistant	L'assistent d'IA d'Anthropic
+Anti-cheat. Games that need it won't start without it.	Antitrampes. Els jocs que el necessiten no s'inicien sense ell.
+Antivirus	Antivirus
+App	Aplicació
+App Installer {0}	Instal·lador d'aplicacions {0}
+App caches	Memòries cau d'aplicacions
+App path	Camí de l'aplicació
+Appearance	Aparença
+Applied	Aplicat
+Applied settings	Configuració aplicada
+Apply	Aplica
+Apply recommended	Aplica el recomanat
+Apply what suits that PC	Aplica el que convé a aquell PC
+Apply what this PC has now	Aplica el que té ara aquest PC
+Apply {0} change|Apply {0} changes	Aplica {0} canvi|Aplica {0} canvis
+Apply {0} setting|Apply {0} settings	Aplica {0} ajust|Aplica {0} ajustos
+Applying	S'està aplicant
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Les aplicacions s'instal·len amb WinGet, una part del Windows que aquí falta. El RustDebloat la pot obtenir de Microsoft. La selecció es conserva.
+Apps to install	Aplicacions per instal·lar
+Apps to remove	Aplicacions per eliminar
+Apps to update	Aplicacions per actualitzar
+Archive	Arxiu
+Arranging windows	Organització de finestres
+Ask every time	Pregunta-ho cada vegada
+Asking GitHub	S'està preguntant a GitHub
+Asking Windows which features are on	S'està preguntant al Windows quines característiques hi ha activades
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	A cada inici pregunta si el RustDebloat (GitHub) o les vostres aplicacions (WinGet) tenen una versió més nova. No es baixa res fins que ho digueu.
+At the first sign-in	Al primer inici de sessió
+Audio	Àudio
+Auto	Auto
+Automatic	Automàtic
+Automatic registry backup	Còpia automàtica del registre
+BIOS	BIOS
+BIOS version	Versió del BIOS
+Background part of Vantage	Part en segon pla de Vantage
+Background services and scheduled tasks	Serveis en segon pla i tasques programades
+Backs up the whole PC	Fa còpia de seguretat de tot el PC
+Balanced	Equilibrat
+Balanced, adjusted to this PC and to what you use on it.	Equilibrat, ajustat a aquest PC i al que hi feu servir.
+Battery	Bateria
+Before and after	Abans i després
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Abans i després mostra el temps d'inici i l'espai lliure. La RAM ja no hi és, només depenia de les aplicacions que teníeu obertes
+Best picture	Millor imatge
+Better editing in Command Prompt	Millor edició al Símbol del sistema
+Better looking folder listing	Llistat de carpetes més bonic
+Bing Search	Cerca del Bing
+Bing Translator	Traductor del Bing
+Black	Negre
+Blocked, {0}	Blocat, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Bloca un lloc a tot el PC sense cap extensió, o dona un nom a un dispositiu de casa.
+Blocks ads and trackers by itself	Bloqueja sol anuncis i rastrejadors
+Blocks ads for the whole network	Bloqueja anuncis a tota la xarxa
+Blocks ads in every app	Bloqueja anuncis a totes les aplicacions
+Blocks sites or sends a name to an address, in every browser and app	Bloca llocs o envia un nom a una adreça, en tots els navegadors i aplicacions
+Boost	Boost
+Boot mode	Mode d'arrencada
+Brightness for every monitor	Brillantor per a cada monitor
+Brings back the old taskbar and Start	Torna la barra de tasques i l'Inici antics
+Browser caches	Memòries cau dels navegadors
+Browser driven by the keyboard	Navegador controlat amb el teclat
+Browser made in Vietnam	Navegador fet al Vietnam
+Browser registration	Registre del navegador
+Browser with a side panel	Navegador amb tauler lateral
+Browser with an AI assistant	Navegador amb assistent d'IA
+Browser with built-in notes	Navegador amb notes integrades
+Browsers	Navegadors
+Browses folders in the terminal	Recorre carpetes al terminal
+Build	Compilació
+Building the ISO	S'està creant la ISO
+Builds .NET programs	Compila programes .NET
+Builds C and C++ projects	Compila projectes C i C++
+Builds an install ISO with your account, choices and settings in it	Crea una ISO d'instal·lació amb el vostre compte, les vostres opcions i la configuració a dins
+Builds and runs Java programs	Compila i executa programes Java
+Builds websites from text	Crea llocs web a partir de text
+Burns disc images	Grava imatges de disc
+Business reports	Informes empresarials
+C and C++ editor	Editor de C i C++
+C# and game code editor	Editor de C# i codi de jocs
+CPU	CPU
+Calculator	Calculadora
+Calendar	Calendari
+Calendar linked to Notion	Calendari enllaçat amb Notion
+Calendars and tasks in one place	Calendaris i tasques en un sol lloc
+Camera	Càmera
+Camera effects	Efectes de càmera
+Can be installed	Es pot instal·lar
+Can be restored from the Recycle Bin.	Es pot restaurar des de la Paperera de reciclatge.
+Can block key combinations such as Ctrl+Alt+Del.	Pot blocar combinacions de tecles com ara Ctrl+Alt+Supr.
+Can limit its own CPU, RAM and network use	Pot limitar el seu propi ús de CPU, RAM i xarxa
+Can throw away every change on the disk at each restart.	Pot descartar tots els canvis del disc a cada reinici.
+Can't be measured without administrator rights	No es pot mesurar sense drets d'administrador
+Can't be removed	No es pot eliminar
+Cancel	Cancel·la
+Cancel the restart	Cancel·la el reinici
+Cancelled	Cancel·lat
+Cancelling	S'està cancel·lant
+Card games with ads	Jocs de cartes amb anuncis
+Catppuccin	Catppuccin
+Caution	Precaució
+Changing them	Com es canvien
+Channels for work teams	Canals per a equips de feina
+Charts and reports from data	Gràfics i informes a partir de dades
+Chat	Xat
+Chat and calls	Xat i trucades
+Chat on the open Matrix network	Xat a la xarxa oberta Matrix
+Chat that runs over e-mail	Xat que va per correu electrònic
+Chat without any user ID	Xat sense cap identificador d'usuari
+Check RustDebloat now	Comprova el RustDebloat ara
+Check for updates	Cerca actualitzacions
+Check the Windows drive	Comprova la unitat del Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Els elements marcats se suprimeixen. Les carpetes van a la Paperera de reciclatge i de les entrades del registre se'n fa còpia abans.
+Checking	S'està comprovant
+Checking system files	S'estan comprovant els fitxers del sistema
+Checking the Windows image	S'està comprovant la imatge del Windows
+Checking {0}	S'està comprovant {0}
+Checks and formats Python code	Comprova i formata codi Python
+Checks and formats web code	Comprova i formata codi web
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Comprova la imatge del Windows amb DISM, la repara des del Windows Update si està malmesa i després comprova tots els fitxers del sistema amb SFC. Els vostres fitxers i programes no es toquen.
+Checks your English writing	Revisa el que escrius en anglès
+Choose	Trieu
+Choose your language	Trieu l'idioma
+Chromium compiled for speed	Chromium compilat per a la velocitat
+Chromium with an ad blocker	Chromium amb bloquejador d'anuncis
+Chromium with more tab options	Chromium amb més opcions de pestanyes
+Chromium without Google services	Chromium sense serveis de Google
+Chromium-based, with a built-in translator	Basat en Chromium, amb traductor integrat
+Clang and other compiler tools	Clang i altres eines de compilació
+Classic Start menu	Menú Inici clàssic
+Classic Windows tools	Eines clàssiques del Windows
+Classic browser for older PCs	Navegador clàssic per a PC antics
+Cleaning: {0}	S'està netejant: {0}
+Cleans the disk	Neteja el disc
+Cleanup	Neteja
+Cleanup finished	Neteja acabada
+Clear	Esborra
+Clear history	Esborra l'historial
+Clear selection	Esborra la selecció
+Clear the DNS cache	Esborra la memòria cau de DNS
+Clear the print queue	Buida la cua d'impressió
+Clears standby memory	Neteja la memòria en espera
+Click a group to see what's inside and pick items one by one.	Feu clic en un grup per veure què hi ha a dins i triar els elements un per un.
+Client for Apple Music	Client per a Apple Music
+Client for Facebook Messenger	Client per a Facebook Messenger
+Client for Soulseek	Client per a Soulseek
+Clipboard history with tabs	Historial del porta-retalls amb pestanyes
+Clock	Rellotge
+Clocks, meters and skins on the desktop	Rellotges, indicadors i temes a l'escriptori
+Close	Tanca
+Close RustDebloat and try again.	Tanqueu el RustDebloat i torneu-ho a provar.
+Close the apps first. Windows may ask for permission for each one.	Tanqueu primer les aplicacions. El Windows pot demanar permís per a cadascuna.
+Cloud folder	Carpeta al núvol
+Cloud folder on your own server	Carpeta al núvol al teu servidor
+Cloud storage	Emmagatzematge al núvol
+Cloudflare's free tunnel, 1.1.1.1	El túnel gratuït de Cloudflare, 1.1.1.1
+Code editor with AI	Editor de codi amb IA
+Code editor with add-ons	Editor de codi amb extensions
+Codecs and the media base that many programs and games use.	Còdecs i la base multimèdia que fan servir molts programes i jocs.
+Collects and sorts design files	Recull i ordena fitxers de disseny
+Collects sources for papers	Recull fonts per a articles
+Colour theme	Tema de color
+Coloured prompt for every shell	Indicador de colors per a qualsevol shell
+Colours, animations and visual effects	Colors, animacions i efectes visuals
+Command	Ordre
+Command line	Línia d'ordres
+Command line with tabs	Línia d'ordres amb pestanyes
+Compares files and folders	Compara fitxers i carpetes
+Compilers without the editor	Compiladors sense l'editor
+Computer Management	Administració de l'equip
+Connected adapters	Adaptadors connectats
+Connects to cloud PCs	Es connecta a PC al núvol
+Connects to printers by web address. Some network printers use it.	Es connecta a impressores per adreça web. Algunes impressores de xarxa ho fan servir.
+Connects with .ovpn files	Es connecta amb fitxers .ovpn
+Contact, calendar and file shortcuts	Dreceres de contactes, calendari i fitxers
+Containers	Contenidors
+Containers and Kubernetes on your PC	Contenidors i Kubernetes al teu PC
+Containers without Docker	Contenidors sense Docker
+Containers, needs WSL or Hyper-V	Contenidors, necessita WSL o Hyper-V
+Continue in background	Continua en segon pla
+Control Panel	Tauler de control
+Control another PC from afar	Controla un altre PC a distància
+Controls Kubernetes clusters	Controla clústers de Kubernetes
+Controls lights of many brands	Controla llums de moltes marques
+Controls processor core parking	Controla l'aparcament de nuclis del processador
+Converts and shrinks videos	Converteix i redueix vídeos
+Converts between document formats	Converteix entre formats de document
+Converts many images at once	Converteix moltes imatges alhora
+Converts sound and video by command	Converteix so i vídeo per ordres
+Converts sound files and rips CDs	Converteix fitxers de so i extreu CD
+Converts video, sound and pictures	Converteix vídeo, so i imatges
+Copies audio CDs without errors	Copia CD d'àudio sense errors
+Copies files between clouds	Copia fitxers entre núvols
+Copies files faster and checks them	Copia fitxers més de pressa i els comprova
+Copies text out of pictures	Copia el text de les imatges
+Copilot+ promo app	Aplicació promocional de Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall i els botons d'IA afegits a les aplicacions
+Couldn't add the game	No s'ha pogut afegir el joc
+Couldn't build the ISO	No s'ha pogut crear la ISO
+Couldn't delete	No s'ha pogut suprimir
+Couldn't delete: {0}. It may be in use, restart and search again from History.	No s'ha pogut suprimir: {0}. Pot ser que estigui en ús, reinicieu i torneu a cercar des d'Historial.
+Couldn't look for leftovers	No s'han pogut cercar les restes
+Couldn't make a restore point, nothing was changed. Windows says: {0}	No s'ha pogut crear un punt de restauració, no s'ha canviat res. El Windows diu: {0}
+Couldn't open the Store	No s'ha pogut obrir la Store
+Couldn't open the folder	No s'ha pogut obrir la carpeta
+Couldn't open the installer	No s'ha pogut obrir l'instal·lador
+Couldn't open the page	No s'ha pogut obrir la pàgina
+Couldn't open the window	No s'ha pogut obrir la finestra
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	No s'ha pogut preparar la carpeta {0}. Si no la va crear un administrador, mireu què hi ha a dins i suprimiu-la.
+Couldn't read a value in the undo record: {0}	No s'ha pogut llegir un valor del registre de desfer: {0}
+Couldn't read the file	No s'ha pogut llegir el fitxer
+Couldn't read the undo record: {0}	No s'ha pogut llegir el registre de desfer: {0}
+Couldn't save	No s'ha pogut desar
+Couldn't start the game	No s'ha pogut iniciar el joc
+Couldn't write the undo record: {0}	No s'ha pogut escriure el registre de desfer: {0}
+Crash dump	Bolcat d'error
+Crash dumps	Bolcats d'error
+Creates and edits fonts	Crea i edita tipus de lletra
+Creates and fixes subtitles	Crea i arregla subtítols
+Cross Device Experience	Experiència entre dispositius
+Customize	Personalitza
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Pàgina Personalitza amb 65 ajustos nous: menú contextual, barra de tasques, Inici, Explorador i escriptori
+Customizes the right-click menu	Personalitza el menú del clic dret
+Cuts videos without quality loss	Talla vídeos sense perdre qualitat
+DJ mixing	Mescla de DJ
+DNS servers	Servidors DNS
+DNS speed	Velocitat del DNS
+DNS that blocks ads and trackers	DNS que bloqueja anuncis i rastrejadors
+Data Center Bridging	Data Center Bridging
+Database client	Client de bases de dades
+Database server	Servidor de bases de dades
+Date and time	Data i hora
+Date, number and currency formats	Formats de data, nombre i moneda
+Dead entry left in the uninstall list: {0}	Entrada morta a la llista de desinstal·lació: {0}
+Debugger for Windows programs	Depurador per a programes del Windows
+Default image viewer	Visor d'imatges predeterminat
+Defender's tray icon. Protection stays on but you won't see its warnings.	Icona de Defender a la safata. La protecció continua activada, però no en veureu els avisos.
+Delete	Suprimeix
+Delete selected	Suprimeix els seleccionats
+Delete {0}	Suprimeix {0}
+Delete {0}?	Voleu suprimir {0}?
+Deletes files beyond recovery	Suprimeix fitxers sense recuperació possible
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Suprimeix les icones i les miniatures desades. El Windows les torna a dibuixar quan obriu carpetes.
+Deleting	S'està suprimint
+Deleting leftovers	S'estan suprimint les restes
+Deleting {0} leftovers	S'estan suprimint les restes de {0}
+Delivery Optimization cache	Memòria cau de l'optimització de distribució
+Dell drivers and support	Controladors i assistència de Dell
+Dell software delivery	Distribució de programari de Dell
+Design	Disseny
+Designs circuit boards	Dissenya plaques de circuit
+Designs from ready templates	Dissenys a partir de plantilles
+Desktop	Escriptori
+Desktop shortcut	Drecera a l'escriptori
+Detailed task manager	Administrador de tasques detallat
+Developer	Desenvolupament
+Develops raw photos	Revela fotos raw
+Device Manager	Administrador de dispositius
+Devices and Printers	Dispositius i impressores
+Different DNS servers for apps	Servidors DNS diferents per a aplicacions
+Digital painting	Pintura digital
+DirectPlay	DirectPlay
+Discontinued chat app	Aplicació de xat descatalogada
+Disk	Disc
+Disk Management	Administració de discs
+Disk cleanup can't be undone.	La neteja del disc no es pot desfer.
+Disk image	Imatge de disc
+Disk space	Espai de disc
+Disk use as coloured blocks	Ús del disc en blocs de colors
+Disks, users, events and tasks in one window	Discs, usuaris, esdeveniments i tasques en una finestra
+Document	Document
+Documents	Documents
+Documents from text, simpler than LaTeX	Documents a partir de text, més senzill que LaTeX
+Documents, tables and slides	Documents, taules i diapositives
+Don't have one?	No en teniu cap?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Es baixa del seu editor, es comprova i s'instal·la damunt de l'antiga. Tanqueu primer l'aplicació.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Es baixa del seu editor, es comprova i s'instal·la sense preguntes. El Windows pot demanar permís.
+Downloaded update files	Fitxers d'actualització baixats
+Downloading {0}	S'està baixant {0}
+Downloads	Baixades
+Downloads and chats with local AI models	Baixa models d'IA locals i hi xateja
+Downloads many files from hosting sites	Baixa molts fitxers de llocs d'allotjament
+Downloads videos from the command line	Baixa vídeos des de la línia d'ordres
+Dracula	Dracula
+Drawing and simple editing	Dibuix i edició senzilla
+Drawing without distractions	Dibuix sense distraccions
+Draws diagrams offline	Dibuixa diagrames fora de línia
+Draws graphs from text	Dibuixa grafs a partir de text
+Drive health and temperature	Salut i temperatura de les unitats
+Driver default	Predeterminat
+Driver for Wacom tablets	Controlador per a tauletes Wacom
+Driver for many drawing tablets	Controlador per a moltes tauletes gràfiques
+Driver settings for all games, the same ones as in AMD Software	Configuració del controlador per a tots els jocs, la mateixa que a AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Configuració del controlador per a tots els jocs, la mateixa que a Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Configuració del controlador per a tots els jocs, la mateixa que al Tauler de control de NVIDIA
+Driver. If you remove it, its hardware may not work properly.	Controlador. Si l'elimineu, el maquinari potser no funcionarà bé.
+Drivers and hardware	Controladors i maquinari
+Drivers and runtimes	Controladors i entorns d'execució
+During setup	Durant la instal·lació
+E-book library and converter	Biblioteca i convertidor de llibres electrònics
+E-mail for several accounts	Correu per a diversos comptes
+E-mail, calendar and contacts	Correu, calendari i contactes
+Each one says what it does and asks before it starts	Cada eina diu què fa i pregunta abans de començar
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Versió inicial i sense signar, el Windows pot avisar. Ocupa el lloc de la barra de tasques fins que la tanques.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Versió inicial i sense signar. Desactiva Windows Search, amaga la barra de tasques i pot substituir l'Explorer. Fes abans un punt de restauració.
+Easier control of the Windows firewall	Control més fàcil del tallafoc del Windows
+Echo, daytime and similar test services.	Echo, daytime i serveis de prova semblants.
+Edge isn't installed	L'Edge no està instal·lat
+Edit	Edita
+Editor for R	Editor d'R
+Editor for the terminal	Editor per al terminal
+Edits and converts PDFs	Edita i converteix PDF
+Edits images from the command line	Edita imatges des de la línia d'ordres
+Edits the tags of music files	Edita les etiquetes de fitxers de música
+Empty command	Ordre buida
+Encrypted backups to the cloud	Còpies de seguretat xifrades al núvol
+Encrypted chat and calls	Xat i trucades xifrats
+Encrypted cloud storage	Emmagatzematge xifrat al núvol
+Encrypted e-mail	Correu electrònic xifrat
+Encrypted mail app	Aplicació de correu xifrat
+Encrypted notes	Notes xifrades
+Encrypted passwords and mail aliases	Contrasenyes xifrades i àlies de correu
+Encrypts cloud folders	Xifra carpetes del núvol
+Encrypts drives and folders	Xifra unitats i carpetes
+Encrypts files and e-mail	Xifra fitxers i correu
+Encrypts single files	Xifra fitxers individuals
+End-to-end encrypted messages and calls	Missatges i trucades xifrats d'extrem a extrem
+Engine for 2D games	Motor per a jocs 2D
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Amplia imatges amb IA
+Environments for any language	Entorns per a qualsevol llenguatge
+Error and warning records of Windows	Registres d'errors i advertiments del Windows
+Errors on {0} were found and fixed	S'han trobat errors a {0} i s'han corregit
+Event Viewer	Visor d'esdeveniments
+Every background service and how it starts	Tots els serveis en segon pla i com s'inicien
+Every program in the list is already on this PC.	Tots els programes de la llista ja són en aquest PC.
+Every sensor in the PC	Tots els sensors del PC
+Everyone	Tothom
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Tot el que hi ha a Lleuger, i a més s'eliminen el Copilot, els ginys i les aplicacions preinstal·lades.
+Everything in it is already applied or doesn't exist on this PC.	Tot el que conté ja està aplicat o no existeix en aquest PC.
+Everything in this selection is already applied.	Tot el que hi ha en aquesta selecció ja està aplicat.
+Everything that starts with Windows	Tot el que s'inicia amb el Windows
+Everything waiting to be printed is deleted.	Se suprimeix tot el que espera per imprimir-se.
+Experimental browser engine written in Rust	Motor de navegador experimental escrit en Rust
+Explorer must restart for the taskbar changes, open folders will close.	L'Explorador s'ha de reiniciar pels canvis de la barra de tasques, les carpetes obertes es tancaran.
+Explorer restarts and open folders close.	L'Explorador es reinicia i les carpetes obertes es tanquen.
+Explorer's image previews. Rebuilt when needed.	Visualitzacions prèvies d'imatges de l'Explorador. Es tornen a crear quan calen.
+Export	Exporta
+Family	Família
+Fast	Ràpid
+Fast JavaScript runtime	Entorn JavaScript ràpid
+Fast VPN tunnel to your own server	Túnel VPN ràpid al teu servidor
+Fast code editor written in Rust	Editor de codi ràpid escrit en Rust
+Fast remote desktop for games	Escriptori remot ràpid per a jocs
+Faster downloads	Baixades més ràpides
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Compartició de fitxers més ràpida amb targetes de servidor RDMA. En un PC de casa no fa res.
+Features and repair	Característiques i reparació
+Feedback Hub	Centre d'opinions
+Fewer frames while nothing moves	Menys fotogrames quan no es mou res
+File	Fitxer
+File Explorer	Explorador de fitxers
+File list, left pane and what opens first	Llista de fitxers, tauler esquerre i què s'obre primer
+File manager in the terminal	Gestor de fitxers al terminal
+File manager with columns	Gestor de fitxers amb columnes
+File manager with four panels	Gestor de fitxers amb quatre taulers
+File manager with tabs	Gestor de fitxers amb pestanyes
+File manager with tabs and panes	Gestor de fitxers amb pestanyes i subfinestres
+File manager with two panels	Gestor de fitxers amb dos taulers
+File or link type	Tipus de fitxer o d'enllaç
+Files	Fitxers
+Files games compile for your graphics card.	Fitxers que els jocs compilen per a la targeta gràfica.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Els fitxers d'aquesta carpeta no es poden canviar: {0} Moveu RustDebloat.exe a una altra carpeta i torneu-ho a provar.
+Files on a server over SFTP	Fitxers en un servidor per SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Fitxers acumulats per Discord, Steam i aplicacions semblants. La sessió es manté iniciada.
+Files you deleted that still take up space.	Fitxers que heu suprimit però que encara ocupen espai.
+Files you downloaded. None are selected for you, you tick them one by one.	Fitxers que heu baixat. No se'n selecciona cap per vós, els marqueu un per un.
+Films and series gathered in one place	Pel·lícules i sèries aplegades en un sol lloc
+Find leftovers	Cerca restes
+Finds Intel driver updates	Troba actualitzacions de controladors Intel
+Finds and changes code by structure	Troba i canvia codi per estructura
+Finds and fixes music tags by itself	Troba i arregla sol etiquetes de música
+Finds anything in the terminal	Troba qualsevol cosa al terminal
+Finds damaged system files and puts healthy copies back.	Troba fitxers del sistema malmesos i hi torna a posar còpies bones.
+Finds duplicate files	Troba fitxers duplicats
+Finds files as you type	Troba fitxers mentre escrius
+Finds files with a short command	Troba fitxers amb una ordre curta
+Finds missing drivers	Troba controladors que falten
+Finds what makes sound crackle	Troba què fa espetegar el so
+Finds where a connection slows down	Troba on s'alenteix una connexió
+Firefox for older Windows versions	Firefox per a versions antigues del Windows
+Firefox with extra tools for web developers	Firefox amb eines extra per a desenvolupadors web
+Firefox with slower, long-term updates	Firefox amb actualitzacions més lentes i a llarg termini
+Firefox with telemetry removed	Firefox sense telemetria
+Firefox-based, blocks trackers	Basat en Firefox, bloqueja rastrejadors
+Firefox-based, keeps older add-ons working	Basat en Firefox, manté les extensions antigues
+Firefox-based, with side panels and workspaces	Basat en Firefox, amb taulers laterals i espais de treball
+Firefox-based, with vertical tabs	Basat en Firefox, amb pestanyes verticals
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	S'esborren les adreces IP fixes i potser caldrà reinstal·lar els programes de VPN.
+Flash cards for memorising	Targetes per memoritzar
+Folder	Carpeta
+Folders	Carpetes
+Food	Menjar
+For Minecraft Java and old emulators	Per al Minecraft Java i emuladors antics
+For Start or Explorer search that misses files.	Quan la cerca d'Inici o de l'Explorador no troba fitxers.
+For Terraria-era games	Per a jocs de l'època de Terraria
+For a document that is stuck and blocks the printer.	Per a un document encallat que bloqueja la impressora.
+For a site that moved but still opens the old address.	Per a un lloc que s'ha mudat però encara obre l'adreça antiga.
+For fullscreen games that can't choose it	Per a jocs a pantalla completa que no la poden triar
+For internet that is connected but doesn't work.	Quan internet està connectat però no funciona.
+For modems and switches, or to test whether a port is open.	Per a mòdems i commutadors, o per provar si un port està obert.
+For old web applications that run in IIS.	Per a aplicacions web antigues que s'executen a IIS.
+For older programs, no longer updated	Per a programes antics, ja no s'actualitza
+For printers that sit behind a Unix print server.	Per a impressores darrere d'un servidor d'impressió Unix.
+For programs that can't connect because of an old rule.	Per a programes que no es poden connectar per culpa d'una regla antiga.
+For programs written with .NET 10	Per a programes escrits amb .NET 10
+For programs written with .NET 8	Per a programes escrits amb .NET 8
+For the startup time, restart the PC and press Measure again.	Per al temps d'inici, reinicieu el PC i premeu Torna a mesurar.
+For this game only	Només per a aquest joc
+For updates that are stuck or keep failing.	Per a actualitzacions encallades o que no paren de fallar.
+For wrong, blank or old icons.	Per a icones equivocades, en blanc o antigues.
+Found on this PC, not in the list	Trobat en aquest PC, no és a la llista
+Frame rate cap	Límit de fotogrames
+Free Word, Excel and PowerPoint alternative	Alternativa gratuïta al Word, Excel i PowerPoint
+Free disk space	Espai lliure al disc
+Free music studio	Estudi de música gratuït
+Free video editor	Editor de vídeo gratuït
+Full environment for C#, C++ and games	Entorn complet per a C#, C++ i jocs
+Full hardware and driver list	Llista completa de maquinari i controladors
+Fully gone after a restart.	Desapareix del tot després de reiniciar.
+Gain	Guany
+Game	Joc
+Game Pass and Xbox library	Biblioteca de Game Pass i Xbox
+Games	Jocs
+Games and other programs rely on this, some may stop opening if you remove it.	Els jocs i altres programes en depenen, alguns poden deixar d'obrir-se si l'elimineu.
+Games may stutter on first launch, then it settles.	Els jocs poden fer estrebades la primera vegada, després s'estabilitza.
+Gaming	Jocs
+Get Help	Obtén ajuda
+Gets new Discord features early	Rep aviat les novetats del Discord
+Gets new Discord features first, may be unstable	Rep primer les novetats del Discord, pot ser inestable
+Gets new VS Code features first	Rep primer les novetats del VS Code
+Getting it back	Com es recupera
+Getting ready to restart	S'està preparant per reiniciar
+Git in the right-click menu	Git al menú del clic dret
+Git in the terminal	Git al terminal
+Git with windows and buttons	Git amb finestres i botons
+GitHub from the command line	GitHub des de la línia d'ordres
+GitHub's request limit is reached. Try again at {0}.	S'ha arribat al límit de peticions de GitHub. Torneu-ho a provar a les {0}.
+Globe with satellite pictures	Globus amb imatges de satèl·lit
+Go editor	Editor de Go
+Go language	Llenguatge Go
+Goes from Downloads to the Recycle Bin	Va de Baixades a la Paperera de reciclatge
+Google cloud from the terminal	El núvol de Google des del terminal
+Google's cloud storage as a drive	L'emmagatzematge al núvol de Google com a unitat
+Graphics card clock, fan and in-game overlay	Freqüència, ventilador i superposició en joc de la targeta gràfica
+Graphics card details	Detalls de la targeta gràfica
+Graphics driver	Controlador gràfic
+Graphite	Grafit
+Groups desktop icons	Agrupa icones de l'escriptori
+Gruvbox	Gruvbox
+HOSTS file	Fitxer HOSTS
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Recordatori de pauses d'HP
+HP data permissions	Permisos de dades d'HP
+HP device settings	Configuració de dispositius d'HP
+HP drivers and support	Controladors i assistència d'HP
+HP fan and light control	Control de ventiladors i llums d'HP
+HP file transfer	Transferència de fitxers d'HP
+HP hardware test	Prova de maquinari d'HP
+HP promotion	Promoció d'HP
+HP registration form	Formulari de registre d'HP
+HP security tool	Eina de seguretat d'HP
+Hand-drawn 2D animation	Animació 2D dibuixada a mà
+Handwriting and sketches	Escriptura a mà i esbossos
+Handwriting on PDFs	Escriptura a mà en PDF
+Health	Salut
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Ajuda alguns jocs antics que fan estrebades a pantalla completa. Deixeu-ho desactivat si el vostre va bé.
+Hex editor	Editor hexadecimal
+Hex editor for experts	Editor hexadecimal per a experts
+Hidden driver settings for each game	Opcions amagades del controlador per a cada joc
+Hides controllers from games	Amaga els comandaments als jocs
+Hides who you are and where you connect from	Amaga qui ets i des d'on et connectes
+High	Alt
+High CPU priority	Prioritat alta de CPU
+High impact	Impacte alt
+High performance power plan	Pla d'energia d'alt rendiment
+Highest	El més alt
+History	Historial
+Home	Inici
+How fine curved surfaces are in older games	Com de fines són les superfícies corbes en jocs antics
+How it installs	Com s'instal·la
+How it updates	Com s'actualitza
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Quant triga cada servidor a respondre des d'aquest PC, com menys millor. Canvia la rapidesa amb què els llocs comencen a obrir-se, no la velocitat de baixada.
+How long frames wait before they are drawn	Quant esperen els fotogrames abans de dibuixar-se
+How sharp distant floors and walls are	Com de nítids es veuen els terres i les parets llunyans
+How the internet connection is made	Com es fa la connexió a internet
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL i Windows Sandbox la necessiten (SVM a AMD, VT-x a Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH i components de servidor
+ID	ID
+IRC chat client	Client de xat IRC
+ISO file	Fitxer ISO
+Icons, shortcuts and wallpaper	Icones, dreceres i fons de pantalla
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Si els mòduls es venen com a més ràpids, activeu el perfil de memòria (XMP, EXPO o DOCP) al BIOS.
+If you're investigating a crash, the evidence goes.	Si esteu investigant un error, se'n van les proves.
+Image	Imatge
+Image viewer with quick edits	Visor d'imatges amb retocs ràpids
+Image viewer without buttons	Visor d'imatges sense botons
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Imatges i scripts desats per llocs web. L'historial, les contrasenyes i les sessions obertes es conserven.
+In the Recycle Bin	A la Paperera de reciclatge
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Inclou 2.0 i 3.0. Molts programes d'abans del 2012 no s'inicien sense això.
+Independent browser with its own engine	Navegador independent amb motor propi
+Indexing takes much more CPU time.	La indexació fa servir molt més temps de CPU.
+Informative prompt for any shell	Indicador informatiu per a qualsevol shell
+Install	Instal·la
+Install RustDebloat	Instal·la el RustDebloat
+Install WinGet	Instal·la WinGet
+Install and update	Instal·lar i actualitzar
+Install apps needs WinGet. Use this if it's missing or gives errors.	Instal·lar aplicacions necessita WinGet. Feu servir això si falta o dona errors.
+Install folder	Carpeta d'instal·lació
+Install on PCs Windows 11 doesn't support	Instal·la en PC que el Windows 11 no admet
+Install {0}	Instal·la {0}
+Install {0} app|Install {0} apps	Instal·la {0} aplicació|Instal·la {0} aplicacions
+Installed	Instal·lat
+Installed on	Instal·lat el
+Installed on this PC	Instal·lat en aquest PC
+Installing apps	S'estan instal·lant les aplicacions
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Instal·lar vol dir que accepteu els termes de llicència de cada aplicació. El Windows pot demanar permís per a cadascuna.
+Installing means you accept its licence terms.	Instal·lar vol dir que n'accepteu els termes de llicència.
+Installing {0}	S'està instal·lant {0}
+Installs IntelliJ, PyCharm, Rider and others	Instal·la IntelliJ, PyCharm, Rider i altres
+Installs NVIDIA drivers without extras	Instal·la controladors NVIDIA sense extres
+Installs Rust and keeps it current	Instal·la Rust i el manté al dia
+Installs apps on Kubernetes	Instal·la aplicacions a Kubernetes
+Intel	Intel
+Interface design that works offline	Disseny d'interfícies que funciona fora de línia
+Interface design with others	Disseny d'interfícies amb altres persones
+Internet	Internet
+Internet phone calls	Trucades telefòniques per internet
+Internet printing	Impressió per internet
+Invalid package name	Nom de paquet no vàlid
+It can't be installed as administrator.	No es pot instal·lar com a administrador.
+It goes back to how it was before RustDebloat.	Torna a com era abans del RustDebloat.
+It goes back to the value Windows comes with.	Torna al valor que porta el Windows de sèrie.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Va a la vostra carpeta d'usuari i al menú Inici. No cal permís d'administrador.
+It had no uninstaller, leftovers were searched.	No tenia desinstal·lador, se n'han cercat les restes.
+It has no uninstaller, so only leftovers are searched.	No té desinstal·lador, així que només se'n cerquen les restes.
+It has to be installed as administrator.	S'ha d'instal·lar com a administrador.
+It is removed for every account on this PC, and their folders can't be checked from here.	S'elimina per a tots els comptes d'aquest PC, i les seves carpetes no es poden comprovar des d'aquí.
+It needs {0} of free space there.	Hi calen {0} d'espai lliure.
+It was already installed.	Ja estava instal·lat.
+It was already up to date.	Ja estava actualitzat.
+It's no longer in the WinGet catalogue.	Ja no és al catàleg de WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	És a la vostra llista de protecció, així que res no ho selecciona, ho elimina ni ho canvia.
+It's open, close it first.	Està obert, tanqueu-lo primer.
+Items deleted here can't be recovered.	El que se suprimeix aquí no es pot recuperar.
+Its entry in the uninstall list	La seva entrada a la llista de desinstal·lació
+Its file is gone, entry does nothing	El fitxer ja no hi és, l'entrada no fa res
+Its installer gave an error. Try the installer from its own site.	El seu instal·lador ha donat un error. Proveu l'instal·lador del seu lloc web.
+Its installer is open, continue there.	El seu instal·lador està obert, continueu allà.
+Its installer is running	El seu instal·lador s'està executant
+Its installer stopped with error {0}.	El seu instal·lador s'ha aturat amb l'error {0}.
+Its own uninstaller runs without asking anything.	El seu desinstal·lador s'executa sense preguntar res.
+Its own uninstaller window opens and you confirm there.	S'obre la finestra del seu desinstal·lador i confirmeu allà.
+Its project page has no file that can be checked, nothing was downloaded.	La pàgina del projecte no té cap fitxer que es pugui comprovar, no s'ha baixat res.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	El desinstal·lador ja no hi és. Es troben els fitxers que han quedat i se us pregunta què feu.
+Its updates are no longer offered	Ja no se n'ofereixen actualitzacions
+Java and Kotlin editor	Editor de Java i Kotlin
+Java and PHP editor	Editor de Java i PHP
+Java for programs and Minecraft servers	Java per a programes i servidors de Minecraft
+JavaScript editor	Editor de JavaScript
+JavaScript outside the browser, long support	JavaScript fora del navegador, suport llarg
+JavaScript package manager	Gestor de paquets JavaScript
+Joins and splits MKV files	Uneix i divideix fitxers MKV
+Joins your devices in one network	Uneix els teus dispositius en una xarxa
+Joins, splits and shrinks PDFs	Uneix, divideix i redueix PDF
+Jumps to folders you use often	Salta a les carpetes que fas servir sovint
+Keep in mind	Tingueu en compte
+Keeps accounts	Porta la comptabilitat
+Keeps passwords in a local file	Desa contrasenyes en un fitxer local
+Key at power-on	Tecla en engegar
+Keyboard Filter	Filtre del teclat
+Keyboard lock	Bloqueig del teclat
+Keyboard-driven text editor	Editor de text controlat amb el teclat
+Kiosk and shared PCs	Quioscos i PC compartits
+LG monitor installer	Instal·lador de monitors LG
+LPD print server	Servidor d'impressió LPD
+LPR printer port	Port d'impressora LPR
+LaTeX editor	Editor de LaTeX
+LaTeX for Windows	LaTeX per al Windows
+LaTeX without writing code	LaTeX sense escriure codi
+Language	Idioma
+Language for science and numbers	Llenguatge per a ciència i números
+Language for statistics	Llenguatge per a estadística
+Language learning	Aprenentatge d'idiomes
+Laptop: battery settings are in, the ones that drain it are out	Portàtil: els ajustos de bateria hi són, els que la gasten no
+Large	Gran
+Largest	El més gran
+Last one: {0}	Últim: {0}
+Last: {0}, {1}	Últim: {0}, {1}
+Later	Més tard
+Launches apps and finds files	Obre aplicacions i troba fitxers
+Learning games for children	Jocs educatius per a nens
+Leave Windows as it is	Deixa el Windows com està
+Leave them	Deixa-les
+Leftovers deleted	Restes suprimides
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Restes de programes. Els fitxers canviats en les últimes 24 hores no es toquen.
+Legacy components	Components heretats
+Lenovo Vantage service	Servei Lenovo Vantage
+Lenovo drivers and battery settings	Controladors i configuració de bateria de Lenovo
+Less tearing without the delay of VSync	Menys imatge partida sense el retard del VSync
+Lets Moonlight connect to this PC	Permet que Moonlight es connecti a aquest PC
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Deixa que VirtualBox, VMware i QEMU funcionin amb Hyper-V activat.
+Lets any player open almost every video	Permet que qualsevol reproductor obri gairebé tots els vídeos
+Lets only the programs you pick go online	Deixa sortir a internet només els programes que triïs
+Lets programs act as a controller	Permet que els programes facin de comandament
+Lets programs add their own drives	Permet que els programes afegeixin les seves unitats
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Us permet tornar tot el Windows al dia d'avui i triga un minut a crear-se. Fins i tot sense, els ajustos es poden desfer un per un a Historial.
+Licence	Llicència
+Light	Lleuger
+Light Chromium with an ad blocker inside	Chromium lleuger amb bloquejador d'anuncis integrat
+Light but complete recording studio	Estudi de gravació lleuger però complet
+Light code editor	Editor de codi lleuger
+Light image viewer	Visor d'imatges lleuger
+Light music player	Reproductor de música lleuger
+Light music player for your own files	Reproductor de música lleuger per als teus fitxers
+Light screenshot tool	Eina de captures lleugera
+Light theme	Tema clar
+Light torrent client	Client de torrents lleuger
+Lighter Discord client	Client del Discord més lleuger
+Lighter Discord client with add-ons	Client del Discord més lleuger amb extensions
+Lightweight directory (AD LDS)	Directori lleuger (AD LDS)
+Linked notes kept as plain files	Notes enllaçades desades com a fitxers simples
+Links your phone and PC	Enllaça el telèfon i el PC
+Linux (WSL) is in use on this PC and needs this.	El Linux (WSL) es fa servir en aquest PC i necessita això.
+Linux (WSL) is in use: the virtual machine parts stay	El Linux (WSL) es fa servir: els components de màquina virtual es queden
+Linux commands for Windows	Ordres de Linux per al Windows
+Linux tools and compilers for Windows	Eines i compiladors de Linux per al Windows
+Linux tools for Windows	Eines de Linux per al Windows
+Listed as	Apareix com a
+Lists files with colours and icons	Llista fitxers amb colors i icones
+Lists the devices on your network	Llista els dispositius de la teva xarxa
+Lists the parts of your PC	Llista les peces del teu PC
+Live streaming with ready layouts	Emissió en directe amb dissenys a punt
+Local web server with PHP	Servidor web local amb PHP
+Location	Ubicació
+Lock screen, sign-in picture, sound and messages	Pantalla de bloqueig, imatge d'inici de sessió, so i missatges
+Locks for PCs in shops, schools and internet cafes	Bloquejos per a PC de botigues, escoles i cibercafès
+Looking for leftovers	S'estan cercant restes
+Looking for your games	S'estan cercant els vostres jocs
+Looking for {0} leftovers	S'estan cercant restes de {0}
+Looks for file system errors while Windows keeps running.	Cerca errors del sistema de fitxers mentre el Windows continua funcionant.
+Low	Baix
+Low latency mode	Mode de baixa latència
+Low-poly 3D models	Models 3D low-poly
+MSI business tools	Eines empresarials de MSI
+MSI fan and light control	Control de ventiladors i llums de MSI
+MSN finance news	MSN Finances
+MSN health	MSN Salut
+MSN news	MSN Notícies
+MSN recipes	MSN Receptes
+MSN sports	MSN Esports
+MSN travel	MSN Viatges
+MSN weather	MSN El temps
+Mail and Calendar	Correu i Calendari
+Mail and calendar in one place	Correu i calendari en un sol lloc
+Make a restore point first?	Voleu crear abans un punt de restauració?
+Makes a Windows installation USB stick	Fa una memòria USB d'instal·lació del Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Crea una còpia modificada, la vostra ISO es queda com està. Escriviu un nom per tenir un compte local sense contrasenya, o deixeu-ho buit i el Windows ho preguntarà com sempre.
+Makes books from Markdown	Fa llibres a partir de Markdown
+Makes games without code	Fa jocs sense codi
+Makes the taskbar transparent	Fa transparent la barra de tasques
+Making a restore point	S'està creant un punt de restauració
+Manages SQL Server	Gestiona SQL Server
+Manages iPhone and iPad	Gestiona iPhone i iPad
+Manages sources for papers	Gestiona fonts per a articles
+Manufacturer software	Programari del fabricant
+Manufacturer tool, warranty and drivers	Eina del fabricant, garantia i controladors
+Manufacturer wallpaper	Fons de pantalla del fabricant
+Many AI models in one window	Molts models d'IA en una finestra
+Many ISO files on one USB stick	Molts fitxers ISO en una memòria USB
+Many chat networks in one program	Moltes xarxes de xat en un programa
+Many chat services in one window	Molts serveis de xat en una finestra
+Many remote connections in tabs	Moltes connexions remotes en pestanyes
+Map editor for 2D games	Editor de mapes per a jocs 2D
+Maps	Mapes
+Maps and geographic data	Mapes i dades geogràfiques
+Markdown editor	Editor de Markdown
+Maths and geometry	Matemàtiques i geometria
+Matrix chat client	Client de xat Matrix
+Maximum	Màxim
+May contain your personal data: {0}	Pot contenir dades personals vostres: {0}
+Measure	Mesura
+Measure again	Torna a mesurar
+Measured	Mesurat
+Measures DNS servers from this PC and switches to the one you pick	Mesura els servidors DNS des d'aquest PC i canvia al que trieu
+Measures drive speed	Mesura la velocitat de les unitats
+Measures internet speed	Mesura la velocitat d'internet
+Measures processor and graphics speed	Mesura la velocitat del processador i els gràfics
+Measures processor speed	Mesura la velocitat del processador
+Measures the speed of the whole PC	Mesura la velocitat de tot el PC
+Measuring	S'està mesurant
+Measuring leftover files	S'estan mesurant els fitxers que han quedat
+Media	Multimèdia
+Media and printing	Multimèdia i impressió
+Media centre for the TV	Centre multimèdia per a la tele
+Media features	Característiques multimèdia
+Medium	Mitjà
+Meetings and chat for work and school	Reunions i xat per a la feina i l'escola
+Memory	Memòria
+Memory dumps and error reports from crashed programs.	Bolcats de memòria i informes d'error de programes que han fallat.
+Message queue (MSMQ)	Cua de missatges (MSMQ)
+Messages and calls with your phone number	Missatges i trucades amb el teu número de telèfon
+Messages synced across devices	Missatges sincronitzats entre dispositius
+Messaging	Missatgeria
+Messenger that asks for no phone number	Missatgeria que no demana número de telèfon
+Microsoft 365 companions	Complements de Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	El núvol de Microsoft des del terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft no ho admet fora d'Europa. Els enllaços de la cerca del Windows i dels ginys no s'obriran, i una actualització pot tornar a posar l'Edge. Tanqueu primer les finestres obertes de l'Edge.
+Microsoft offers it for free on its own site.	Microsoft l'ofereix de franc al seu lloc web.
+Microsoft's AI chat	Xat d'IA de Microsoft
+Microsoft's cleanup tool	Eina de neteja de Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Antic rival del PDF, de Microsoft. Gairebé ningú no el necessita.
+Microsoft's own virtual machines, with the manager window.	Les màquines virtuals de Microsoft, amb la finestra d'administració.
+Mind maps	Mapes mentals
+Mixed Reality Portal	Portal de realitat mixta
+Mixes microphone, game and music sound	Mescla el micròfon, el joc i la música
+Mixes sound for streams	Mescla el so per a emissions
+Mixes the sound of apps and microphones	Mescla el so d'aplicacions i micròfons
+Mobile Plans	Plans mòbils
+Modern terminal	Terminal modern
+Modern, light image viewer	Visor d'imatges modern i lleuger
+Modified	Modificat
+Money	Diners
+Monitor brightness from the taskbar	Brillantor del monitor des de la barra de tasques
+More options for the taskbar	Més opcions per a la barra de tasques
+Most Windows programs run on it. Leave it on.	Hi funcionen la majoria de programes del Windows. Deixeu-lo activat.
+Most programs and games need it	La majoria de programes i jocs el necessiten
+Motherboard	Placa base
+Mouse and keyboard	Ratolí i teclat
+Moves files to servers and clouds	Mou fitxers a servidors i núvols
+Moves windows with the Alt key	Mou finestres amb la tecla Alt
+Movies & TV	Pel·lícules i TV
+Moving wallpapers	Fons de pantalla animats
+Music	Música
+Music and backups for iPhone	Música i còpies de seguretat per a l'iPhone
+Music player for large collections	Reproductor de música per a col·leccions grans
+Music player with an equaliser	Reproductor de música amb equalitzador
+Music streaming	Música en streaming
+MySQL and MariaDB manager	Gestor de MySQL i MariaDB
+NFS client	Client NFS
+NFS file access	Accés a fitxers NFS
+NFS management tools	Eines d'administració NFS
+NFS, old file sharing, Telnet and TFTP	NFS, compartició de fitxers antiga, Telnet i TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Targeta NVIDIA: els seus ajustos de rendiment hi són
+NVIDIA driver	Controlador de NVIDIA
+Name	Nom
+Name in the menu	Nom al menú
+Nearly everything. A feature you use may go too.	Gairebé tot. També pot desaparèixer una funció que feu servir.
+Needed by apps made with .NET 7	El necessiten aplicacions fetes amb .NET 7
+Needed by apps made with .NET 9	El necessiten aplicacions fetes amb .NET 9
+Needed by apps made with .NET Core 3.1	El necessiten aplicacions fetes amb .NET Core 3.1
+Needed by newer Windows apps	El necessiten aplicacions més noves del Windows
+Needed by older programs and games	El necessiten programes i jocs antics
+Needed by some games and emulators	El necessiten alguns jocs i emuladors
+Needed by some web servers	El necessiten alguns servidors web
+Needed for Windows containers in Docker.	Cal per als contenidors del Windows a Docker.
+Needs administrator rights	Necessita drets d'administrador
+Network	Xarxa
+Network Speed Test	Prova de velocitat de la xarxa
+Network adapters	Adaptadors de xarxa
+Network backup	Còpia de la xarxa
+Network connections	Connexions de xarxa
+Network features	Característiques de xarxa
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Joc en xarxa en jocs de l'època del Windows 98 i XP. L'Age of Empires II i el GTA San Andreas ho demanen.
+Never	Mai
+Never selected, removed or changed	No se selecciona, s'elimina ni es canvia mai
+Never update	No l'actualitzis mai
+Never updated from here	No s'actualitza mai des d'aquí
+New Outlook	Outlook nou
+New desktop with a dock and tiling	Nou escriptori amb dock i finestres en mosaic
+New or another PC	PC nou o un altre
+New version	Versió nova
+Newer PowerShell beside the built-in one	PowerShell més nou al costat de l'integrat
+News	Notícies
+News feed in the widget panel	Notícies al tauler de ginys
+News reader	Lector de notícies
+Next	Següent
+No	No
+No errors on {0}	Cap error a {0}
+No games found. Add one with its .exe file.	No s'ha trobat cap joc. Afegiu-ne un amb el seu fitxer .exe.
+No leftovers to delete	No hi ha restes per suprimir
+No other browser is installed. Install one first or you won't be able to go online.	No hi ha cap altre navegador instal·lat. Instal·leu-ne un abans o no podreu navegar.
+No permission needed	No cal permís
+No publisher given	No s'indica cap editor
+No recent changes.	No hi ha canvis recents.
+No such address	No existeix aquesta adreça
+No undo record for this	No hi ha registre de desfer per a això
+None, deleted files can't be recovered.	Cap, els fitxers suprimits no es poden recuperar.
+Nord	Nord
+Normal	Normal
+Not applied	No aplicat
+Not chosen yet	Encara no s'ha triat
+Not from here. It's either how Windows comes or its old value isn't known.	No des d'aquí. O bé el Windows ve així, o bé no se'n sap el valor antic.
+Not in WinGet, get these from their own site	No és a WinGet, obteniu-los del seu lloc web
+Not installed	No instal·lat
+Not recognised, you may have installed it.	No reconegut, potser el vau instal·lar vós.
+Notepad	Bloc de notes
+Notes and databases on your PC	Notes i bases de dades al teu PC
+Notes in a tree	Notes en arbre
+Notes in plain text files	Notes en fitxers de text simples
+Notes linked to each other	Notes enllaçades entre si
+Notes not saved to your account are deleted	Se suprimeixen les notes que no s'hagin desat al compte
+Notes on all your devices	Notes a tots els teus dispositius
+Notes with a pen	Notes amb llapis
+Notes, tables and plans online	Notes, taules i plans en línia
+Nothing here. What you change shows up on this page.	Aquí no hi ha res. El que canvieu surt en aquesta pàgina.
+Nothing is added yet.	Encara no s'ha afegit res.
+Nothing is missing	No falta res
+Nothing like that on this PC.	No hi ha res d'això en aquest PC.
+Nothing matches this filter.	Res no coincideix amb aquest filtre.
+Nothing special found, so it follows Balanced	No s'ha trobat res d'especial, així que segueix Equilibrat
+Nothing to do	No hi ha res a fer
+Nothing to save	No hi ha res per desar
+Nothing was changed	No s'ha canviat res
+Off	Desactivat
+Offered again at the next version	Es torna a oferir a la versió següent
+Office	Oficina
+Office files with a familiar layout	Fitxers de l'Office amb un aspecte familiar
+Office promo shortcut, not Office itself	Drecera promocional de l'Office, no l'Office mateix
+Old 3D modelling	Modelatge 3D antic
+Old DirectX 9 to 11 files for older games	Fitxers antics de DirectX 9 a 11 per a jocs vells
+Old F8 recovery menu	Menú de recuperació F8 antic
+Old OneNote version	Versió antiga del OneNote
+Old SMS app	Aplicació de SMS antiga
+Old Windows components	Components antics del Windows
+Old Xbox app	Aplicació Xbox antiga
+Old chat app	Aplicació de xat antiga
+Old file sharing (SMB 1.0)	Compartició de fitxers antiga (SMB 1.0)
+Old files in C:\Windows\Temp.	Fitxers antics a C:\Windows\Temp.
+Old media player, PDF and network printers	Reproductor antic, PDF i impressores de xarxa
+Old part of Game Bar	Part antiga de la Game Bar
+Old programs and games	Programes i jocs antics
+Old rules: {0}	Regles antigues: {0}
+Old scripts and some installers still call it.	Els scripts antics i alguns instal·ladors encara el criden.
+Old settings: {0}	Configuració antiga: {0}
+Old speed test	Prova de velocitat antiga
+Old video player	Reproductor de vídeo antic
+Old windows that Settings no longer shows	Finestres antigues que Configuració ja no mostra
+On	Activat
+On files	Als fitxers
+On folders	A les carpetes
+On the desktop	A l'escriptori
+On this PC	En aquest PC
+On your protection list	A la vostra llista de protecció
+One button brings back the Windows 10 look, right-click menu included	Un botó recupera l'aspecte del Windows 10, menú contextual inclòs
+One mouse and keyboard for several PCs	Un ratolí i un teclat per a diversos PC
+One of its files is in use. Close the program or restart the PC.	Un dels seus fitxers està en ús. Tanqueu el programa o reinicieu el PC.
+OneDrive isn't installed	El OneDrive no està instal·lat
+Only for very old NAS devices, printers and Windows XP.	Només per a dispositius NAS molt antics, impressores i el Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Només per a vós, o per a tots els comptes i també els nous. Ho trieu abans que comenci.
+Only me	Només jo
+Only the list forgets it.	Només l'oblida la llista.
+Only the preset goes. What it changed on this PC stays.	Només se'n va el perfil. El que va canviar en aquest PC es queda.
+Only this file goes to the Recycle Bin: {0}	Només va a la Paperera de reciclatge aquest fitxer: {0}
+Only when you change something	Només quan canvieu alguna cosa
+Open	Obre
+Open a backup	Obre una còpia
+Open a file	Obre un fitxer
+Open a list	Obre una llista
+Open folder	Obre la carpeta
+Open history folder	Obre la carpeta de l'historial
+Open in Store	Obre a la Store
+Open it from Network backup when you want these settings back.	Obriu-la des de Còpia de la xarxa quan vulgueu recuperar aquesta configuració.
+Open it from Program list after a format to install what is missing.	Obriu-la des de Llista de programes després de formatar per instal·lar el que falti.
+Open page	Obre la pàgina
+Open project page	Obre la pàgina del projecte
+Open source game engine	Motor de jocs de codi obert
+Open source notes with sync	Notes de codi obert amb sincronització
+Open source video editor	Editor de vídeo de codi obert
+Open source virus scanner	Antivirus de codi obert
+Open source voice chat for games	Xat de veu de codi obert per a jocs
+OpenGL threads	Fils d'OpenGL
+Opens 3D models	Obre models 3D
+Opens a door from the network. Use a strong password.	Obre una porta des de la xarxa. Feu servir una contrasenya forta.
+Opens a file or folder in the program you want with two clicks.	Obre un fitxer o una carpeta amb el programa que vulgueu en dos clics.
+Opens a local site to the internet	Obre un lloc local a internet
+Opens a single program in place of the desktop.	Obre un sol programa en lloc de l'escriptori.
+Opens and creates archives	Obre i crea arxius comprimits
+Opens and edits SQLite files	Obre i edita fitxers SQLite
+Opens and packs every archive type	Obre i empaqueta tota mena d'arxius
+Opens old test ports to the network.	Obre ports de prova antics a la xarxa.
+Opens programs and files from a search box	Obre programes i fitxers des d'un quadre de cerca
+Opens shared folders on Linux servers and NAS devices.	Obre carpetes compartides en servidors Linux i dispositius NAS.
+Options	Opcions
+Other accounts keep them.	Els altres comptes les conserven.
+Other settings	Altres ajustos
+Others can open a terminal on this PC with your account.	Altres poden obrir un terminal en aquest PC amb el vostre compte.
+PC Manager (old)	PC Manager (antic)
+PC name, performance options and environment variables	Nom del PC, opcions de rendiment i variables d'entorn
+PDF reader with comments	Lector de PDF amb comentaris
+PHP editor	Editor de PHP
+PHP language	Llenguatge PHP
+Package	Paquet
+Page layout for print	Maquetació per a impressió
+Pages, groups and buttons move softly. Off means everything appears at once.	Les pàgines, els grups i els botons es mouen suaument. Desactivat vol dir que tot apareix de cop.
+Paid VPN	VPN de pagament
+Paid archiver	Compressor de pagament
+Paid password manager for families and teams	Gestor de contrasenyes de pagament per a famílies i equips
+Parental controls	Control parental
+Partial	Parcial
+Partitions and drive letters	Particions i lletres d'unitat
+Password manager	Gestor de contrasenyes
+Passwords in a file on this PC	Contrasenyes en un fitxer en aquest PC
+Passwords on all your devices	Contrasenyes a tots els teus dispositius
+Pause these apps while you play	Pausa aquestes aplicacions mentre jugueu
+People	Contactes
+Performance	Rendiment
+Perl language with build tools	Llenguatge Perl amb eines de compilació
+Permission	Permís
+Phone Link	Enllaç al mòbil
+Phone as camera and file sharing	El mòbil com a càmera i compartició de fitxers
+Photo editor, free Photoshop alternative	Editor de fotos, alternativa gratuïta al Photoshop
+Photo, vector and page design	Disseny de fotos, vectors i pàgines
+Photos	Fotos
+Pick a program, a name and a place for it.	Trieu un programa, un nom i on ha d'anar.
+Pick an area, draw on it, share it	Tria una àrea, dibuixa-hi, comparteix-la
+Pick one and it fills in the rows below.	Trieu-ne un i s'ompliran les files de sota.
+Pick one by one	Trieu un per un
+Pick the .exe file that starts the game.	Trieu el fitxer .exe que inicia el joc.
+Pictures	Imatges
+Ping and packet loss	Ping i pèrdua de paquets
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	El ping és el que triga una resposta i el jitter és quant varia. Els paquets perduts són el que noteu com a talls en jocs i trucades.
+Pins screenshots on the screen	Fixa captures a la pantalla
+Pixel art editor	Editor de pixel art
+Plans projects	Planifica projectes
+Plans, buttons and Fast Startup	Plans, botons i Inici ràpid
+Play	Juga
+Playback and recording devices, sample rate, levels	Dispositius de reproducció i gravació, freqüència de mostreig, nivells
+Plays from your Jellyfin server	Reprodueix des del teu servidor Jellyfin
+Plays nearly every video and audio file	Reprodueix gairebé tots els fitxers de vídeo i àudio
+Pointer, text cursor, NumLock and clipboard	Punter, cursor de text, Bloq Núm i porta-retalls
+Portable	Portàtil
+Portable programs	Programes portàtils
+Portable programs are found and can be removed	Es troben els programes portàtils i es poden eliminar
+Power	Energia
+Power mode	Mode d'energia
+Power options	Opcions d'energia
+Power plan	Pla d'energia
+Power plan, sleep and power saving of the parts	Pla d'energia, suspensió i estalvi d'energia dels components
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	El PowerShell s'ha aturat abans d'hora ({0}): {1}
+Preinstalled PDF tool	Eina de PDF preinstal·lada
+Preinstalled drawing app	Aplicació de dibuix preinstal·lada
+Preinstalled gambling game	Joc d'apostes preinstal·lat
+Preinstalled game	Joc preinstal·lat
+Preinstalled player	Reproductor preinstal·lat
+Preinstalled promo	Promoció preinstal·lada
+Prepares models for 3D printing	Prepara models per a impressió 3D
+Preparing {0}	S'està preparant {0}
+Presentation tool	Eina de presentacions
+Preset	Perfil
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Prémer F8 mentre s'engega el PC torna a obrir el mode segur, com al Windows 7.
+Prints files in colour	Mostra fitxers en color al terminal
+Privacy	Privadesa
+Processor and memory details	Detalls del processador i la memòria
+Program	Programa
+Program data	Dades de programes
+Program list	Llista de programes
+Program or installer	Programa o instal·lador
+Program settings	Configuració del programa
+Programming and virtual machines	Programació i màquines virtuals
+Programs	Programes
+Programs Arduino boards	Programa plaques Arduino
+Programs and Features	Programes i característiques
+Programs go with their own uninstaller, then you're asked about what's left behind.	Els programes se'n van amb el seu desinstal·lador i després se us pregunta pel que ha quedat.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Promocions a Inici, la pantalla de bloqueig, Configuració i l'Explorador
+Protect	Protegeix
+Protected	Protegit
+Protection list	Llista de protecció
+Proxy client	Client de proxy
+Publisher	Editor
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Torna les regles del tallafoc del Windows a com eren quan es va instal·lar el Windows. Abans es desen les regles actuals en un fitxer.
+Puzzle	Trencaclosques
+Python editor	Editor de Python
+Python environments, small install	Entorns de Python, instal·lació petita
+Python language	Llenguatge Python
+Python with science packages	Python amb paquets científics
+Quality or speed of surfaces	Qualitat o velocitat de les superfícies
+Quick Assist	Assistència ràpida
+Quick setup	Configuració ràpida
+Quick video cutting and converting	Tall i conversió ràpids de vídeo
+Quick video editor with ready effects	Editor de vídeo ràpid amb efectes a punt
+RAM	RAM
+RAR and ZIP archives, trial version	Arxius RAR i ZIP, versió de prova
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Ràdio
+Read startup impact	Llegeix l'impacte d'inici
+Reading how long Windows takes to start	S'està llegint quant triga a iniciar-se el Windows
+Reading startup impact	S'està llegint l'impacte d'inici
+Reading the installed programs, it takes a few seconds.	S'estan llegint els programes instal·lats, triga uns segons.
+Reading the settings of this game.	S'està llegint la configuració d'aquest joc.
+Reading this PC	S'està llegint aquest PC
+Reads JSON in the terminal	Llegeix JSON al terminal
+Reads PDFs and many other formats	Llegeix PDF i molts altres formats
+Reads books from Kobo	Llegeix llibres de Kobo
+Reads e-books	Llegeix llibres electrònics
+Reads the code of .NET programs	Llegeix el codi de programes .NET
+Reads, fills and signs PDFs	Llegeix, omple i signa PDF
+Reassigns keys in layers	Reassigna tecles per capes
+Rebuild the icon cache	Refés la memòria cau d'icones
+Rebuild the search index	Refés l'índex de cerca
+Recommended	Recomanat
+Records and reads network traffic	Registra i llegeix el trànsit de xarxa
+Records and shares screen videos	Grava i comparteix vídeos de la pantalla
+Records the screen and games	Grava la pantalla i jocs
+Records the screen as a GIF	Grava la pantalla com a GIF
+Recovers deleted files	Recupera fitxers suprimits
+Recovers lost partitions and files	Recupera particions i fitxers perduts
+Recovery and BIOS	Recuperació i BIOS
+Recycle Bin	Paperera de reciclatge
+Refresh rate	Freqüència d'actualització
+Region	Regió
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Registra la còpia que ja és en aquest PC. Si no n'hi ha cap, baixa l'Instal·lador d'aplicacions de Microsoft, en comprova la signatura i l'instal·la.
+Registry	Registre
+Registry backup: {0}	Còpia del registre: {0}
+Registry entry	Entrada del registre
+Reinstall	Reinstal·la
+Reinstall WinGet	Reinstal·la WinGet
+Reinstall from the Store.	Reinstal·leu-ho des de la Store.
+Reinstall with Microsoft's installer.	Reinstal·leu-ho amb l'instal·lador de Microsoft.
+Remembers everything you copied	Recorda tot el que has copiat
+Remote Desktop (Store)	Escriptori remot (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Escriptori remot
+Remote help, free for personal use	Ajuda remota, gratis per a ús personal
+Remote support, also used by scammers	Assistència remota, també la fan servir els estafadors
+Remove	Elimina
+Remove the apps for	Elimina les aplicacions per a
+Removed	Eliminat
+Removed from startup	Eliminat de l'inici
+Removes graphics drivers completely	Treu del tot els controladors gràfics
+Removes many programs at once	Treu molts programes alhora
+Removes programs and what they leave	Treu programes i el que deixen
+Removing {0}	S'està eliminant {0}
+Removing {0}. If its own window opens, continue there.	S'està eliminant {0}. Si s'obre la seva finestra, continueu allà.
+Renames many files at once	Canvia el nom de molts fitxers alhora
+Repairing the Windows image	S'està reparant la imatge del Windows
+Repairs	Reparacions
+Repairs 3D meshes	Repara malles 3D
+Replace	Substitueix
+Replace {0}?	Voleu substituir {0}?
+Replaces	Substitueix
+Replaces the Start menu	Substitueix el menú Inici
+Reports bugs to Microsoft	Informa d'errors a Microsoft
+Reset Windows Update	Restableix el Windows Update
+Reset the firewall rules	Restableix les regles del tallafoc
+Reset the network	Restableix la xarxa
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Restableix Winsock i TCP/IP, treu el servidor intermediari del sistema i esborra la memòria cau de DNS. Abans es desa la configuració de xarxa antiga en un fitxer.
+Resizes and moves partitions	Canvia la mida i mou particions
+Resource Monitor	Monitor de recursos
+Responsiveness	Resposta
+Restart	Reinicia
+Restart Explorer	Reinicia l'Explorador
+Restart into advanced startup?	Voleu reiniciar a l'inici avançat?
+Restart into the BIOS?	Voleu reiniciar al BIOS?
+Restart the PC for some of these.	Reinicieu el PC per a alguns d'aquests.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Reinicia al menú blau amb mode segur, reparació d'inici i arrencada des d'USB
+Restore	Restaura
+Restore point	Punt de restauració
+Restore the network	Restaura la xarxa
+Restore {0} setting?|Restore {0} settings?	Voleu restaurar {0} ajust?|Voleu restaurar {0} ajustos?
+Retired 3D drawing app	Aplicació de dibuix 3D retirada
+Retired VR platform	Plataforma de RV retirada
+Retired contact list	Llista de contactes retirada
+Retired developer dashboard	Tauler per a desenvolupadors retirat
+Retired mail app	Aplicació de correu retirada
+Retired maps app	Aplicació de mapes retirada
+Retired phone link	Enllaç al mòbil retirat
+Retired voice assistant	Assistent de veu retirat
+Right away	De seguida
+Right now	Ara mateix
+Right-click menu	Menú contextual
+Right-click menu or open command	Menú contextual o ordre d'obertura
+Risk	Risc
+Risky	Arriscat
+Ruby language with build tools	Llenguatge Ruby amb eines de compilació
+Rules you or your programs added are removed, programs may ask for permission again.	S'eliminen les regles que vàreu afegir vós o els vostres programes, els programes poden tornar a demanar permís.
+Runs AI models on this PC	Executa models d'IA en aquest PC
+Runs AI models on your PC	Executa models d'IA al teu PC
+Runs Android apps	Executa aplicacions Android
+Runs Java programs	Executa programes Java
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Executa eines de Linux dins del Windows. El WSL 2 també necessita Virtual Machine Platform.
+Runs a command when files change	Executa una ordre quan canvien els fitxers
+Runs a program shut off from the rest	Executa un programa aïllat de la resta
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Executa una anàlisi chkdsk a la unitat del Windows mentre està en ús. Si alguna cosa només es pot corregir fora del Windows, se us diu i no es força res.
+Runs older Java programs	Executa programes Java antics
+Runs saved project commands	Executa ordres de projecte desades
+Runs without being installed	S'executa sense instal·lar-se
+Runtime for widgets	Entorn d'execució dels ginys
+Runtimes	Entorns d'execució
+RustDebloat file	Fitxer del RustDebloat
+RustDebloat hit an unexpected error	El RustDebloat ha trobat un error inesperat
+RustDebloat is installed	El RustDebloat està instal·lat
+RustDebloat is uninstalled	El RustDebloat s'ha desinstal·lat
+RustDebloat {0} is out, you have {1}.	Ha sortit el RustDebloat {0}, teniu el {1}.
+SMB Direct	SMB Direct
+SSH client	Client SSH
+SSH connection	Connexió SSH
+SSH on all your devices	SSH a tots els teus dispositius
+SSH server	Servidor SSH
+SSH, files and remote windows	SSH, fitxers i finestres remotes
+Safer JavaScript runtime	Entorn JavaScript més segur
+Same package for 32-bit programs	El mateix paquet per a programes de 32 bits
+Samsung assistant	Assistent de Samsung
+Samsung drawing community	Comunitat de dibuix de Samsung
+Samsung file transfer	Transferència de fitxers de Samsung
+Samsung notes app	Aplicació de notes de Samsung
+Samsung photos	Fotos de Samsung
+Samsung promotion	Promoció de Samsung
+Samsung smart home	Llar intel·ligent de Samsung
+Save	Desa
+Save as preset	Desa com a perfil
+Save it under another name, the original stays as it is.	Deseu-la amb un altre nom, l'original es queda com està.
+Save to a file	Desa en un fitxer
+Saved	Desat
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Desat el {0}. Les adreces, el DNS, el servidor intermediari i el fitxer HOSTS tornen a això. Ho podeu desfer des d'Historial.
+Saves anything you can print as a PDF.	Desa en PDF qualsevol cosa que pugueu imprimir.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Desa la configuració d'aquest PC, les aplicacions que heu eliminat i les que té de la llista. Obriu el fitxer després d'una instal·lació nova del Windows o en un altre PC, reviseu-lo i apliqueu-lo.
+Saves videos from the web	Desa vídeos del web
+Saves what is installed, and installs what is missing from a saved list	Desa el que hi ha instal·lat i instal·la el que falta d'una llista desada
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Desa les adreces, el DNS, el servidor intermediari i el fitxer HOSTS, i els recupera
+Scan Windows for corruption	Analitza el Windows per si està malmès
+Scan failed	L'anàlisi ha fallat
+Scanning this PC	S'està analitzant aquest PC
+Scans networks and ports	Analitza xarxes i ports
+Scheduled task	Tasca programada
+Screen recording and live streaming	Gravació de pantalla i emissió en directe
+Screenshots and screen recording	Captures i gravació de pantalla
+Screenshots with arrows and notes	Captures amb fletxes i notes
+Screenshots, recording and quick sharing	Captures, gravació i compartició ràpida
+Screenshots, ruler and colour picker	Captures, regle i selector de colors
+Search	Cerca
+Search finds less until the index is ready, which can take hours.	La cerca troba menys coses fins que l'índex està a punt, i pot trigar hores.
+Search inside TIFF scans	Cerca dins d'escanejos TIFF
+Searchable command history	Historial d'ordres amb cerca
+Searches inside files	Cerca dins dels fitxers
+Searches inside files very fast	Cerca dins dels fitxers molt de pressa
+Secure Boot	Arrencada segura
+Security	Seguretat
+Select all	Selecciona-ho tot
+Select leftovers	Selecciona les restes
+Select or apply a few things first.	Seleccioneu o apliqueu abans alguna cosa.
+Select recommended	Selecciona el recomanat
+Selected	Seleccionat
+Sells mobile data plans	Ven plans de dades mòbils
+Sends and tests web requests	Envia i prova peticions web
+Sends files to your phone over Wi-Fi	Envia fitxers al telèfon per Wi-Fi
+Sends only the changed parts of files to some servers.	Envia a alguns servidors només les parts canviades dels fitxers.
+Series and films	Sèries i pel·lícules
+Serves websites from this PC.	Serveix llocs web des d'aquest PC.
+Service	Servei
+Services	Serveis
+Services and tasks	Serveis i tasques
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Configureu-ho un cop. Juga inicia el joc, pausa les aplicacions que heu triat i ho torna tot a lloc quan el joc es tanca.
+Set up	Configura
+Sets fan speeds by temperature	Ajusta els ventiladors segons la temperatura
+Sets processor rules for apps	Posa regles de processador a les aplicacions
+Sets up Audient sound cards	Configura targetes de so Audient
+Sets up Corsair devices	Configura dispositius Corsair
+Sets up Elgato button panels	Configura taulers de botons Elgato
+Sets up Elgato cameras	Configura càmeres Elgato
+Sets up Focusrite sound cards	Configura targetes de so Focusrite
+Sets up Logitech mice and keyboards	Configura ratolins i teclats Logitech
+Sets up NZXT devices	Configura dispositius NZXT
+Sets up YubiKeys	Configura YubiKeys
+Sets up mechanical keyboards	Configura teclats mecànics
+Sets up servers from files	Configura servidors a partir de fitxers
+Settings	Configuració
+Settings for Logitech G devices	Configuració per a dispositius Logitech G
+Settings for Razer devices	Configuració per a dispositius Razer
+Settings for SteelSeries devices	Configuració per a dispositius SteelSeries
+Settings for each game, and background apps pause while you play	Configuració per a cada joc, i les aplicacions en segon pla es pausen mentre jugueu
+Settings, removed apps and apps from the catalogue	Configuració, aplicacions eliminades i aplicacions del catàleg
+Setup packages of updates already installed.	Paquets d'instal·lació d'actualitzacions ja instal·lades.
+Shader cache	Memòria cau d'ombrejadors
+Shared whiteboard	Pissarra compartida
+Shares a folder as a web page	Comparteix una carpeta com a pàgina web
+Sharp	Nítid
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell que treballa amb taules
+Short examples for commands	Exemples curts d'ordres
+Shortcuts	Dreceres
+Show in folder	Mostra a la carpeta
+Shows Linux windows on Windows	Mostra finestres de Linux al Windows
+Shows a summary of a Git project	Mostra un resum d'un projecte Git
+Shows and blocks each program's connections	Mostra i bloqueja les connexions de cada programa
+Shows and controls an Android phone	Mostra i controla un telèfon Android
+Shows phone notifications	Mostra les notificacions del mòbil
+Shows the codes of a YubiKey	Mostra els codis d'una YubiKey
+Shows the details of media files	Mostra els detalls de fitxers multimèdia
+Shows the difference between two files	Mostra la diferència entre dos fitxers
+Shows the night sky	Mostra el cel nocturn
+Shows the web traffic of apps	Mostra el trànsit web de les aplicacions
+Shows web pages inside programs	Mostra pàgines web dins dels programes
+Shows what caused a blue screen	Mostra què ha causat una pantalla blava
+Shows what fills the disk	Mostra què omple el disc
+Shows what fills the disk in seconds	Mostra en segons què omple el disc
+Shows what keeps a file locked	Mostra què manté bloquejat un fitxer
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Mostra d'on ve una connexió lenta o que es talla. Si l'encaminador ja perd paquets, el problema és a casa i no al proveïdor.
+Shows which app uses the network	Mostra quina aplicació fa servir la xarxa
+Shows which folder is big	Mostra quina carpeta és gran
+Shrinks PNG images	Redueix imatges PNG
+Shrinks image files	Redueix fitxers d'imatge
+Side effect	Efecte secundari
+Side panel and built-in ad blocker	Tauler lateral i bloquejador d'anuncis integrat
+Sign out and back in for some of these.	Tanqueu la sessió i torneu-hi a entrar per a alguns d'aquests.
+Sign-in part for old company programs.	Part de l'inici de sessió per a programes d'empresa antics.
+Simple TCP/IP services	Serveis TCP/IP simples
+Simple audio recording	Gravació d'àudio senzilla
+Simple browser that blocks trackers	Navegador senzill que bloqueja rastrejadors
+Simple image editor with layers	Editor d'imatges senzill amb capes
+Simple notes on all your devices	Notes senzilles a tots els teus dispositius
+Simple sound editor	Editor de so senzill
+Simple video editor	Editor de vídeo senzill
+Sites load a little slower the first time.	Els llocs es carreguen una mica més a poc a poc la primera vegada.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Els llocs comencen a obrir-se abans amb un servidor que respon de pressa. Les baixades i el ping dels jocs es queden igual.
+Size	Mida
+Skip the privacy questions	Omet les preguntes de privadesa
+Skip this version	Omet aquesta versió
+Skipped	Omès
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Omet les comprovacions de TPM, arrencada segura i memòria. Microsoft no promet actualitzacions per a aquests PC.
+Small Kubernetes on your PC	Kubernetes petit al teu PC
+Small and simple browser	Navegador petit i senzill
+Small helpers for developers	Petites ajudes per a desenvolupadors
+Small mods for Windows itself	Petites modificacions per al mateix Windows
+Small, plain video player	Reproductor de vídeo petit i senzill
+Smooth	Fluid
+Snapping, shaking and Alt+Tab	Acoblament, sacsejada i Alt+Tab
+Snipping Tool	Eina Retalls
+Some features need a restart, you're told if so.	Algunes característiques necessiten un reinici, us avisarem si cal.
+Some games with anti-cheat want it on.	Alguns jocs amb antitrampes el volen activat.
+Some old company programs need it.	Alguns programes d'empresa antics el necessiten.
+Something it depends on couldn't be installed.	No s'ha pogut instal·lar una cosa de la qual depèn.
+Something went wrong	Alguna cosa ha anat malament
+Sorts and previews fonts	Ordena i previsualitza tipus de lletra
+Sorts large photo collections	Ordena grans col·leccions de fotos
+Sound	So
+Sound Recorder	Gravadora de sons
+Sound enhancer with an equaliser	Millora el so amb equalitzador
+Sound library some games ask for	Biblioteca de so que demanen alguns jocs
+Sound recording and editing	Gravació i edició de so
+Source	Origen
+Space bar previews a file	La barra d'espai previsualitza un fitxer
+Speeds up	Accelera
+Splits and joins PDFs	Divideix i uneix PDF
+Splits the terminal into panes	Divideix el terminal en subfinestres
+Sports	Esports
+Standard and scientific calculator	Calculadora estàndard i científica
+Start	Inici
+Start and search	Inici i cerca
+Start menu layout and where search looks	Disposició del menú Inici i on mira la cerca
+Start menu shortcut	Drecera al menú Inici
+Start over	Torna a començar
+Start over?	Voleu tornar a començar?
+Starting	S'està iniciant
+Starting {0} {1}	S'està iniciant {0} {1}
+Starts a service that listens on port 80.	Inicia un servei que escolta al port 80.
+Starts the Windows time service and gets the time from its server right away.	Inicia el servei d'hora del Windows i obté l'hora del seu servidor de seguida.
+Starts the game the same way, without opening RustDebloat.	Inicia el joc de la mateixa manera, sense obrir el RustDebloat.
+Starts with Windows	S'inicia amb el Windows
+Startup	Inici del sistema
+Startup and sign-in	Inici del sistema i de sessió
+Startup entry	Entrada d'inici
+Startup folder	Carpeta d'inici
+Startup impact	Impacte d'inici
+Startup impact is up to date	L'impacte d'inici està al dia
+Startup time	Temps d'inici
+Startup, services and permissions	Inici, serveis i permisos
+Startup, sleep, disk and remote access	Inici, suspensió, disc i accés remot
+Status	Estat
+Steadies video with gyro data	Estabilitza vídeo amb dades del giroscopi
+Steam game	Joc de Steam
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	El desinstal·lador de Steam també suprimeix el {0} joc instal·lat. Les partides que no siguin al núvol se'n van amb ell.|El desinstal·lador de Steam també suprimeix els {0} jocs instal·lats. Les partides que no siguin al núvol se'n van amb ells.
+Sticky Notes	Notes adhesives
+Stop after this one	Atura després d'aquest
+Stop protecting	Deixa de protegir
+Stop waiting	Deixa d'esperar
+Stopping after this one	S'aturarà després d'aquest
+Stops the print service, deletes the waiting documents and starts it again.	Atura el servei d'impressió, suprimeix els documents en espera i el torna a iniciar.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Atura els serveis d'actualització, aparta la carpeta de baixades i la de signatures i torna a iniciar els serveis. El Windows torna a crear les dues carpetes.
+Store	Store
+Store app	Aplicació de la Store
+Store apps	Aplicacions de la Store
+Streams games from another PC	Transmet jocs des d'un altre PC
+Streams music	Música en streaming
+Streams music from free sources	Música en streaming de fonts gratuïtes
+Streams music in high quality	Música en streaming d'alta qualitat
+Streams your own films at home	Transmet les teves pel·lícules a casa
+Strong	Fort
+Studio tool for 2D animation	Eina d'estudi per a animació 2D
+Subversion in the right-click menu	Subversion al menú del clic dret
+Suggested for removal	Suggerit per eliminar
+Suggested for this PC	Suggeriments per a aquest PC
+Suggestions for this PC, picked from its hardware and what you use	Suggeriments per a aquest PC, triats pel seu maquinari i pel que feu servir
+Surface device settings	Configuració de dispositius Surface
+Switches between Node.js versions	Canvia entre versions de Node.js
+Switches between tool versions	Canvia entre versions d'eines
+Switches light and dark by the hour	Canvia entre clar i fosc segons l'hora
+Switches speakers with a shortcut	Canvia d'altaveus amb una drecera
+Synchronise the clock	Sincronitza el rellotge
+Syncs files with a company server. No use at home.	Sincronitza fitxers amb un servidor d'empresa. A casa no serveix de res.
+Syncs folders between devices without a cloud	Sincronitza carpetes entre dispositius sense núvol
+Syncs with your own server	Se sincronitza amb el teu servidor
+Sysmon	Sysmon
+System	Sistema
+System Information	Informació del sistema
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Fitxers del sistema que s'han substituït. Fa servir DISM, triga de 5 a 20 minuts.
+System monitor in the terminal	Monitor del sistema al terminal
+System properties	Propietats del sistema
+System registry	Registre del sistema
+System registry, 32-bit	Registre del sistema, 32 bits
+TFTP client	Client TFTP
+Tabs live in a side bar with spaces	Les pestanyes viuen en una barra lateral amb espais
+Tabs, panels and shortcuts are all adjustable	Pestanyes, taulers i dreceres, tot ajustable
+Takes	Triga
+Takes about a minute. Last one: {0}	Triga un minut, aproximadament. Últim: {0}
+Takes about a minute. Settings can be undone without it.	Triga un minut, aproximadament. Els ajustos es poden desfer sense això.
+Takes effect	Té efecte
+Task Manager with far more detail	Administrador de tasques amb molt més detall
+Task automation	Automatització de tasques
+Taskbar	Barra de tasques
+Taskbar buttons, windows and notifications	Botons de la barra de tasques, finestres i notificacions
+Taskbar shortcut	Drecera a la barra de tasques
+Taskbar, Start and window switcher in Rust	Barra, Inici i canvi de finestres en Rust
+Taskbars and wallpapers for several monitors	Barres de tasques i fons per a diversos monitors
+Tasks for teams	Tasques per a equips
+Teaches programming to children	Ensenya programació als nens
+Team chat sorted by topic	Xat d'equip ordenat per tema
+Team chat you can host yourself	Xat d'equip que pots allotjar tu
+Teams (personal)	Teams (personal)
+Technical details	Detalls tècnics
+Telegram client with extra options	Client del Telegram amb opcions extra
+Tells you if a Windows update turns something back on.	Us avisa si una actualització del Windows torna a activar alguna cosa.
+Telnet client	Client Telnet
+Temperatures, fans and voltages	Temperatures, ventiladors i voltatges
+Temperatures, voltages and fans	Temperatures, voltatges i ventiladors
+Temporary files	Fitxers temporals
+Terminal and files over SSH	Terminal i fitxers per SSH
+Terminal drawn by the graphics card	Terminal dibuixat per la targeta gràfica
+Terminal editor that works without setup	Editor de terminal que funciona sense configurar
+Terminal with AI and blocks	Terminal amb IA i blocs
+Terminal with add-ons	Terminal amb extensions
+Terminal with tabs	Terminal amb pestanyes
+Terminal with tabs and SSH	Terminal amb pestanyes i SSH
+Terminal with tabs and splits	Terminal amb pestanyes i divisions
+Tessellation	Tessel·lació
+Test	Prova
+Test again	Torna a provar
+Tests stability under full load	Prova l'estabilitat a plena càrrega
+Tests the graphics card under full load	Prova la targeta gràfica a plena càrrega
+Tests web APIs	Prova API web
+Tests web APIs, works offline	Prova API web, funciona fora de línia
+Tests your router, the internet and any address you type	Prova l'encaminador, internet i qualsevol adreça que escriviu
+Text and interface size	Mida del text i de la interfície
+Text editor	Editor de text
+Text editor with tabs	Editor de text amb pestanyes
+Text editor you can reprogram	Editor de text que pots reprogramar
+Texture filtering	Filtratge de textures
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	El BIOS d'aquest PC no es pot obrir des del Windows. Feu servir la tecla que es mostra mentre s'engega.
+The Edge uninstaller stopped with code {0}, Edge is still there.	El desinstal·lador de l'Edge s'ha aturat amb el codi {0}, l'Edge encara hi és.
+The ISO is ready	La ISO és a punt
+The NVIDIA driver refused the change (code {0}).	El controlador de NVIDIA ha rebutjat el canvi (codi {0}).
+The NVIDIA driver wants administrator rights for this.	El controlador de NVIDIA demana drets d'administrador per a això.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	El desinstal·lador del OneDrive ha retornat el codi {0}, però el OneDrive continua instal·lat.
+The PC has to restart before this can be installed.	Cal reiniciar el PC abans de poder instal·lar això.
+The PC restarts 30 seconds after you confirm. Save your work first.	El PC es reinicia 30 segons després de confirmar. Deseu primer la feina.
+The PC restarts in 30 seconds	El PC es reiniciarà d'aquí a 30 segons
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	No es pot accedir al catàleg de WinGet. Si continua passant, feu servir Reinstal·la WinGet a Característiques i reparació.
+The Windows 10 menu, your own programs and lines you don't need	El menú del Windows 10, els vostres programes i les línies que no necessiteu
+The Windows image is healthy.	La imatge del Windows està bé.
+The Windows image was repaired.	S'ha reparat la imatge del Windows.
+The administrator part stopped early (code {0}).	La part d'administrador s'ha aturat abans d'hora (codi {0}).
+The app loads a little slower the first time.	L'aplicació es carrega una mica més a poc a poc la primera vegada.
+The base for WSL 2 and Android emulators.	La base del WSL 2 i dels emuladors d'Android.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Se'n va el navegador mateix. El WebView2 es queda, i les adreces d'interès i les contrasenyes continuen al disc.
+The browser that comes with Windows	El navegador que ve amb el Windows
+The built-in Remote Desktop stays	L'Escriptori remot integrat es queda
+The classic music player	El reproductor de música clàssic
+The commands mount, showmount and nfsadmin.	Les ordres mount, showmount i nfsadmin.
+The disk is full.	El disc és ple.
+The download address answered with error {0}.	L'adreça de baixada ha respost amb l'error {0}.
+The download broke off, error {0}. Check the internet connection.	La baixada s'ha interromput, error {0}. Comproveu la connexió a internet.
+The download broke off. Check the internet connection.	La baixada s'ha interromput. Comproveu la connexió a internet.
+The downloaded archive couldn't be opened.	No s'ha pogut obrir l'arxiu baixat.
+The downloaded file didn't pass the security check, so it wasn't opened.	El fitxer baixat no ha passat la comprovació de seguretat, així que no s'ha obert.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	El fitxer baixat no és el que es va comprovar, així que no s'ha obert. Potser l'editor l'acaba d'actualitzar, torneu-ho a provar més tard.
+The driver goes back to how it was before RustDebloat.	El controlador torna a com era abans del RustDebloat.
+The driver is set up for speed.	El controlador està configurat per a la velocitat.
+The driver is set up for the best picture.	El controlador està configurat per a la millor imatge.
+The driver uses its own values.	El controlador fa servir els seus propis valors.
+The extras in Edge, Chrome, Brave and Firefox	Els extres de l'Edge, el Chrome, el Brave i el Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	La primera mesura, del {0}, se substitueix per com està el PC ara.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	La primera part funciona sempre. La resta funciona quan inicieu el joc amb Juga o la drecera, i s'acaba quan es tanca.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	La carpeta {0} no la va crear un administrador. Mireu què hi ha a dins i suprimiu-la.
+The game goes first when background apps want the processor too.	El joc passa davant quan les aplicacions en segon pla també volen el processador.
+The graphics driver didn't answer.	El controlador gràfic no ha respost.
+The graphics driver refused the change (code {0}).	El controlador gràfic ha rebutjat el canvi (codi {0}).
+The group that DirectPlay belongs to.	El grup al qual pertany DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	L'historial es conserva, així que podreu desfer els ajustos si el torneu a instal·lar.
+The leftover record is damaged	El registre de restes està malmès
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	La llista es buida. Els ajustos es queden com estan i encara els podeu desfer a les seves pàgines.
+The list opens by itself in a few seconds.	La llista s'obre sola d'aquí a uns segons.
+The most customizable file manager	El gestor de fitxers més personalitzable
+The most frames a game may draw per second	El màxim de fotogrames per segon que pot dibuixar un joc
+The most widely used browser	El navegador més utilitzat
+The new ISO file isn't complete.	El fitxer ISO nou no està complet.
+The newest Node.js	El Node.js més nou
+The newest release is downloaded from its project page, compared with the checksum there and started.	Es baixa l'última versió de la pàgina del projecte, es compara amb la suma de verificació que hi ha i s'inicia.
+The newest versions are installed. Installing means you accept each app's licence terms.	S'instal·len les versions més noves. Instal·lar vol dir que accepteu els termes de llicència de cada aplicació.
+The old F8 menu, registry backup, restart into the BIOS	L'antic menú F8, la còpia del registre i el reinici al BIOS
+The old page for printers and connected devices	L'antiga pàgina d'impressores i dispositius connectats
+The old player from Windows 7. Some games open their videos with it.	L'antic reproductor del Windows 7. Alguns jocs hi obren els vídeos.
+The old script editor. No longer developed.	L'antic editor de scripts. Ja no es desenvolupa.
+The old settings window with every classic page	L'antiga finestra de configuració amb totes les pàgines clàssiques
+The old uninstall list	L'antiga llista de desinstal·lació
+The open source base of Chrome	La base de codi obert del Chrome
+The part of the NFS client that connects drives.	La part del client NFS que connecta unitats.
+The plan file changed after permission was given, stopped for safety.	El fitxer del pla va canviar després de donar el permís, s'ha aturat per seguretat.
+The program is open. Close it and try again.	El programa està obert. Tanqueu-lo i torneu-ho a provar.
+The program is open. Close it before removing.	El programa està obert. Tanqueu-lo abans d'eliminar-lo.
+The program is open. It is skipped unless you close it.	El programa està obert. S'ometrà si no el tanqueu.
+The program no longer appears to be installed.	El programa sembla que ja no està instal·lat.
+The program stays, it just won't start with Windows.	El programa es queda, només que no s'inicia amb el Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	L'editor ha retirat aquesta versió i WinGet encara no coneix la nova. Torneu-ho a provar d'aquí a uns dies.
+The same as Suggested for this PC on Home	El mateix que Suggeriments per a aquest PC a Inici
+The settings you applied stay as they are. To turn them back, undo them in History first.	Els ajustos que heu aplicat es queden com estan. Per tornar-los enrere, desfeu-los abans a Historial.
+The ssh and scp commands for connecting to servers.	Les ordres ssh i scp per connectar-se a servidors.
+The sync app goes. Your OneDrive folder and its files stay.	Se'n va l'aplicació de sincronització. La carpeta del OneDrive i els seus fitxers es queden.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	El desinstal·lador s'ha tancat amb el codi {0}, però el programa continua instal·lat. Si no l'heu cancel·lat, tanqueu el programa i torneu-ho a provar.
+The uninstaller didn't finish in 10 minutes, it may still be running.	El desinstal·lador no ha acabat en 10 minuts, potser encara s'executa.
+The uninstaller said it was done but Edge is still there.	El desinstal·lador ha dit que havia acabat, però l'Edge encara hi és.
+The update history list in Settings starts empty. Installed updates stay.	La llista de l'historial d'actualitzacions de Configuració comença buida. Les actualitzacions instal·lades es queden.
+The whole folder goes to the Recycle Bin: {0}	Tota la carpeta va a la Paperera de reciclatge: {0}
+Then you pick which of its leftovers to delete.	Després trieu quines restes voleu suprimir.
+There is no NVIDIA driver on this PC.	No hi ha cap controlador de NVIDIA en aquest PC.
+There is no internet connection.	No hi ha connexió a internet.
+There is no version of it for this PC.	No n'hi ha cap versió per a aquest PC.
+There isn't enough memory.	No hi ha prou memòria.
+They are answered with no.	Es responen amb un no.
+Things that interrupt games or affect frame rate	Coses que interrompen els jocs o afecten els fotogrames
+This PC	Aquest PC
+This doesn't bring back removed apps.	Això no recupera les aplicacions eliminades.
+This isn't a RustDebloat file.	Això no és un fitxer del RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	Això no és una ISO d'instal·lació del Windows 10 o 11.
+This isn't a network backup of RustDebloat.	Això no és una còpia de la xarxa del RustDebloat.
+This isn't a program list of RustDebloat.	Això no és una llista de programes del RustDebloat.
+This name is already in the list.	Aquest nom ja és a la llista.
+This program can't be added.	Aquest programa no es pot afegir.
+This wasn't set with RustDebloat, so it stays.	Això no es va establir amb el RustDebloat, així que es queda.
+Thumbnail cache	Memòria cau de miniatures
+Thunderbird with extra fixes	Thunderbird amb arranjaments extra
+Tiles windows by itself	Col·loca les finestres en mosaic tot sol
+Tiling window manager by shortcut	Finestres en mosaic amb dreceres
+Time zone and internet time	Fus horari i hora d'internet
+Timed out	S'ha esgotat el temps
+Tiny and quick PDF reader	Lector de PDF minúscul i ràpid
+Tips	Consells
+To be deleted from disk	Se suprimirà del disc
+To-do list	Llista de tasques
+To-do list on all your devices	Llista de tasques a tots els teus dispositius
+To-do list with time tracking	Llista de tasques amb control del temps
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	El Chrome de demà, pot ser inestable
+Tools	Eines
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Eines: velocitat del DNS, ping, fitxer HOSTS, còpia de la xarxa, llista de programes i ISO del Windows
+Tor Browser's protection without the Tor network	La protecció del Tor Browser sense la xarxa Tor
+Torrent client with add-ons	Client de torrents amb extensions
+Torrent client without ads	Client de torrents sense anuncis
+Traffic priorities for server network cards.	Prioritats de trànsit per a targetes de xarxa de servidor.
+Translates selected text and screenshots	Tradueix text seleccionat i captures
+Translates text	Tradueix textos
+Translator	Traductor
+Travel	Viatges
+Try again	Torna-ho a provar
+Tunes laptop processors	Ajusta processadors de portàtils
+Turn off	Desactiva
+Turn off again	Torna-ho a desactivar
+Turn off full screen optimisations	Desactiva les optimitzacions de pantalla completa
+Turn off {0}	Desactiva {0}
+Turn off {0} feature|Turn off {0} features	Desactiva {0} característica|Desactiva {0} característiques
+Turn off {0} program|Turn off {0} programs	Desactiva {0} programa|Desactiva {0} programes
+Turn on	Activa
+Turn on {0}	Activa {0}
+Turn on {0} feature|Turn on {0} features	Activa {0} característica|Activa {0} característiques
+Turn on {0} program|Turn on {0} programs	Activa {0} programa|Activa {0} programes
+Turned back on: {0}	Activat de nou: {0}
+Turning off	S'està desactivant
+Turning on	S'està activant
+Turning the watch off	S'està desactivant la vigilància
+Turning the watch on	S'està activant la vigilància
+Turns in-game chat into text	Converteix en text el xat de veu dels jocs
+Turns off ads and telemetry, nothing you use daily goes missing.	Desactiva els anuncis i la telemetria, no falta res del que feu servir cada dia.
+Turns off interruptions, recording and background work during games.	Desactiva les interrupcions, la gravació i la feina en segon pla durant els jocs.
+Turns speech into text on your PC	Converteix la veu en text al teu PC
+Twitch chat client	Client de xat de Twitch
+Two-step codes with a backup	Codis de dos passos amb còpia de seguretat
+Type	Tipus
+Type a site name, or an address and a name.	Escriviu el nom d'un lloc, o una adreça i un nom.
+Type the address in numbers, for example 9.9.9.9.	Escriviu l'adreça en números, per exemple 9.9.9.9.
+Types long text from a short word	Escriu textos llargs a partir d'una paraula curta
+Types saved texts for you	Escriu per tu textos desats
+Types what you say	Escriu el que dius
+Undo	Desfés
+Undo all	Desfés-ho tot
+Undo {0} setting|Undo {0} settings	Desfés {0} ajust|Desfés {0} ajustos
+Undo: {0}	Desfés: {0}
+Undoing	S'està desfent
+Undone	Desfet
+Unexpected location	Ubicació inesperada
+Unexpected location, left alone: {0}	Ubicació inesperada, no s'ha tocat: {0}
+Unexpected uninstall command: {0}	Ordre de desinstal·lació inesperada: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Desinstal·la
+Uninstall RustDebloat	Desinstal·la el RustDebloat
+Uninstall apps	Desinstal·la aplicacions
+Uninstall {0}	Desinstal·la {0}
+Uninstall {0} app|Uninstall {0} apps	Desinstal·la {0} aplicació|Desinstal·la {0} aplicacions
+Uninstaller	Desinstal·lador
+Uninstaller is outside Program Files: {0}	El desinstal·lador és fora de Program Files: {0}
+Uninstaller isn't where expected: {0}	El desinstal·lador no és on s'esperava: {0}
+Uninstalling	S'està desinstal·lant
+Unity game engine versions	Versions del motor de jocs Unity
+Unix and Linux computers print through this PC.	Els equips Unix i Linux imprimeixen a través d'aquest PC.
+Unknown	Desconegut
+Unknown cleanup	Neteja desconeguda
+Unknown program: {0}	Programa desconegut: {0}
+Unlimited	Il·limitat
+Unselect all	Desselecciona-ho tot
+Unselect leftovers	Desselecciona les restes
+Update	Actualitza
+Update RustDebloat to {0}	Actualitza el RustDebloat a {0}
+Update available	Actualització disponible
+Update to {0}	Actualitza a {0}
+Update watch	Vigilància d'actualitzacions
+Update {0}	Actualitza {0}
+Update {0} app|Update {0} apps	Actualitza {0} aplicació|Actualitza {0} aplicacions
+Updates	Actualitzacions
+Updates drivers on Dell PCs	Actualitza controladors en PC Dell
+Updates drivers on Lenovo PCs	Actualitza controladors en PC Lenovo
+Updates kept to send to other PCs.	Actualitzacions guardades per enviar-les a altres PC.
+Updating RustDebloat	S'està actualitzant el RustDebloat
+Updating apps	S'estan actualitzant les aplicacions
+Updating {0}	S'està actualitzant {0}
+Use the fast graphics card	Fes servir la targeta gràfica ràpida
+Use the same switch, or Undo in History.	Feu servir el mateix interruptor, o Desfés a Historial.
+Use this DNS	Fes servir aquest DNS
+Used by Git for very large repositories.	El fa servir el Git per a repositoris molt grans.
+Used to load firmware onto routers.	Serveix per carregar microprogramari als encaminadors.
+User accounts	Comptes d'usuari
+User registry	Registre de l'usuari
+VPN	VPN
+VPN client of AirVPN	Client VPN d'AirVPN
+VPN on your own server	VPN al teu servidor
+VPN with a free plan	VPN amb pla gratuït
+VPN without an account	VPN sense compte
+VPN without an e-mail address	VPN sense adreça de correu
+VS Code without Microsoft telemetry	VS Code sense la telemetria de Microsoft
+VS Code-based editor with AI	Editor amb IA basat en VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	L'antitrampes del Valorant. El joc es pot negar a iniciar-se si això està desactivat.
+Values it changes	Valors que canvia
+Values restored by undo	Valors que es recuperen en desfer
+Values that will change	Valors que canviaran
+Vector animation	Animació vectorial
+Vector drawing	Dibuix vectorial
+Version	Versió
+Version control	Control de versions
+Version control that works with Git	Control de versions que funciona amb Git
+Version {0}	Versió {0}
+Version {0}, you have {1}	Versió {0}, teniu la {1}
+Very fast Python package manager	Gestor de paquets Python molt ràpid
+Very fast image viewer	Visor d'imatges molt ràpid
+Very fast text editor	Editor de text molt ràpid
+Very large	Molt gran
+Video	Vídeo
+Video editor	Editor de vídeo
+Video meetings	Reunions per vídeo
+Video meetings without an account	Reunions per vídeo sense compte
+Video player	Reproductor de vídeo
+Video player driven by the keyboard	Reproductor de vídeo controlat amb el teclat
+Video player that remembers every setting	Reproductor de vídeo que recorda cada opció
+Video player with many settings	Reproductor de vídeo amb moltes opcions
+Videos	Vídeos
+Views and edits databases	Mostra i edita bases de dades
+Views and sorts almost every image format	Mostra i ordena gairebé tots els formats d'imatge
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Màquines virtuals a partir de fitxers
+Virtual machines from the command line	Màquines virtuals des de la línia d'ordres
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox i VMware van més lents i alguns antitrampes es queixen.
+VirtualBox and VMware get slower while it's on.	VirtualBox i VMware van més lents mentre està activat.
+Virtualization	Virtualització
+Voice servers with low delay	Servidors de veu amb poc retard
+Voice, text and screen sharing with friends	Veu, text i pantalla compartida amb amics
+Voicemeeter with the most channels	Voicemeeter amb més canals
+Volume for each program from the tray	Volum de cada programa des de la safata
+WMIC command	Ordre WMIC
+Waiting	En espera
+Waiting for the Windows permission prompt	S'està esperant la petició de permís del Windows
+WannaCry spread through this. Turn it off again once you're done.	El WannaCry es va escampar per aquí. Desactiveu-ho quan hàgiu acabat.
+Warmer screen colours at night	Colors de pantalla més càlids a la nit
+Watch films in sync with friends	Mira pel·lícules sincronitzades amb amics
+Watch is off	La vigilància està desactivada
+Watch is on	La vigilància està activada
+Watches the health of drives	Vigila la salut de les unitats
+Weather	El temps
+Web server (IIS)	Servidor web (IIS)
+Web-based mail with ads	Correu web amb anuncis
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Sembla que el WebView2 tampoc no hi és. Si alguna aplicació no s'obre, torneu-lo a instal·lar des de microsoft.com.
+Webcam app	Aplicació de càmera web
+What Windows and Microsoft apps collect about you	Què recullen de vós el Windows i les aplicacions de Microsoft
+What it does	Què fa
+What it's for	Per a què serveix
+What this PC's BIOS is set to, and a restart straight into it	Com està configurat el BIOS d'aquest PC, i un reinici directe per entrar-hi
+What you pick goes to the Recycle Bin, space is freed once you empty it.	El que trieu va a la Paperera de reciclatge, l'espai s'allibera quan la buideu.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	El que hi ha aquí no se selecciona, s'elimina ni es canvia mai, i la neteja no toca aquestes carpetes. Per afegir-hi una aplicació o un ajust, activeu Protegeix als seus detalls. El desinstal·lador propi d'un programa no coneix aquesta llista.
+What's new	Novetats
+When GitHub is busy, you see when to try again and new versions are still found	Quan GitHub està ocupat, veieu quan tornar-ho a provar i les versions noves es continuen trobant
+When and how updates arrive	Quan i com arriben les actualitzacions
+When removed	Quan s'elimina
+When turned off	Quan es desactiva
+When turned on	Quan s'activa
+Whether frames wait for the screen	Si els fotogrames esperen la pantalla
+Whether the card may slow down during a game	Si la targeta pot anar més lenta durant un joc
+Which program uses the CPU, disk and network	Quin programa fa servir la CPU, el disc i la xarxa
+While you play	Mentre jugueu
+Whiteboard for teaching	Pissarra per ensenyar
+Whole Windows shell in Rust: taskbar, files, search	Shell completa del Windows en Rust: barra, fitxers, cerca
+Widget content	Contingut de ginys
+Widget panel	Tauler de ginys
+Widget platform	Plataforma de ginys
+Widgets	Ginys
+Wikipedia without internet	Viquipèdia sense internet
+Will be applied	S'aplicarà
+Will be cleaned	Es netejarà
+Will be installed	S'instal·larà
+Will be removed	S'eliminarà
+Will be removed from startup	S'eliminarà de l'inici
+Will be turned off	Es desactivarà
+Will be turned on	S'activarà
+Will be undone	Es desfarà
+Will be updated	S'actualitzarà
+Win+G panel and clip recording	Tauler Win+G i gravació de clips
+Win+Shift+S relies on it	Win+Maj+S en depèn
+WinGet isn't on this PC	WinGet no és en aquest PC
+WinGet isn't on this PC.	WinGet no és en aquest PC.
+WinGet stopped with error {0}.	WinGet s'ha aturat amb l'error {0}.
+WinGet, Microsoft's app catalogue	WinGet, el catàleg d'aplicacions de Microsoft
+Window for Git	Finestra per a Git
+Window for Kubernetes	Finestra per a Kubernetes
+Window for MongoDB	Finestra per a MongoDB
+Window for MySQL	Finestra per a MySQL
+Window for Neovim with smooth scrolling	Finestra per a Neovim amb desplaçament suau
+Window for PostgreSQL	Finestra per a PostgreSQL
+Window for Syncthing	Finestra per a Syncthing
+Window for WinGet and other package managers	Finestra per a WinGet i altres gestors de paquets
+Window for yt-dlp	Finestra per a yt-dlp
+Window layouts, colour picker, key remapping	Disposicions de finestres, selector de colors, reassignació de tecles
+Windows 10 look	Aspecte del Windows 10
+Windows 10 or 11 ISO	ISO del Windows 10 o 11
+Windows Firewall	Tallafoc del Windows
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	ISO del Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player antic
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Subsistema de Windows per a Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	El Windows no ha pogut baixar els fitxers que necessita. Comproveu la connexió a internet i que el Windows Update no estigui desactivat.
+Windows couldn't open this ISO file.	El Windows no ha pogut obrir aquest fitxer ISO.
+Windows default: {0}	Predeterminat del Windows: {0}
+Windows didn't accept the change	El Windows no ha acceptat el canvi
+Windows didn't list its features.	El Windows no ha llistat les seves característiques.
+Windows didn't remove it	El Windows no ho ha eliminat
+Windows didn't say where your personal folders are, so nothing was deleted.	El Windows no ha dit on són les vostres carpetes personals, així que no s'ha suprimit res.
+Windows doesn't allow this account name.	El Windows no permet aquest nom de compte.
+Windows doesn't start the game on the power saving one.	El Windows no inicia el joc amb la targeta d'estalvi.
+Windows feature	Característica del Windows
+Windows forgets the site addresses it remembered and asks for them again.	El Windows oblida les adreces de llocs que recordava i les torna a demanar.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	El Windows encara no ha mesurat cap inici de sessió. Reinicieu el PC i torneu-ho a provar.
+Windows installs with fewer questions and is already set up at the first sign-in.	El Windows s'instal·la amb menys preguntes i ja està configurat al primer inici de sessió.
+Windows introduction	Introducció al Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	El Windows torna a guardar una còpia del registre a System32\config\RegBack. Desactivat per defecte des del 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	El Windows mira aquí abans de preguntar al DNS. Escriviu un lloc per blocar-lo, o una adreça i un nom.
+Windows may ask for permission again for some of them.	El Windows pot tornar a demanar permís per a alguns.
+Windows may download the files it needs from Windows Update.	El Windows pot baixar els fitxers que necessita del Windows Update.
+Windows music and video player	Reproductor de música i vídeo del Windows
+Windows search reads the text in scanned fax and TIFF files.	La cerca del Windows llegeix el text de faxos escanejats i fitxers TIFF.
+Windows settings	Configuració del Windows
+Windows startup	Inici del Windows
+Windows temp folder	Carpeta temporal del Windows
+Windows throws the index away and builds it again in the background.	El Windows llença l'índex i el torna a crear en segon pla.
+Windows troubleshooters use it	El fan servir els solucionadors de problemes del Windows
+Windows turned these back on: {0}.	El Windows ha tornat a activar això: {0}.
+Windows will ask for permission once.	El Windows demanarà permís una vegada.
+With side effects	Amb efectes secundaris
+Without it Minecraft and Game Pass games won't open	Sense això el Minecraft i els jocs de Game Pass no s'obren
+Without it games with Xbox sign-in can't open invites	Sense això els jocs amb inici de sessió de Xbox no poden obrir invitacions
+Won't work without it: {0}.	No funcionarà sense això: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, cal una llicència
+Work Folders	Carpetes de treball
+Work and personal meetings	Reunions de feina i personals
+Works on several Git branches at once	Treballa en diverses branques de Git alhora
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Val la pena fer-ho abans de formatar o de provar ajustos de xarxa, per no haver-los de tornar a escriure.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Escriviu-la en una memòria USB i engegueu el PC des d'allà. La instal·lació només esborra el disc que hi trieu.
+Writes change lists from Git	Escriu llistes de canvis a partir de Git
+Writes every program start and connection to the event log.	Escriu cada inici de programa i cada connexió al registre d'esdeveniments.
+Writes images to USB and SD cards	Grava imatges en memòries USB i targetes SD
+Writes sheet music	Escriu partitures
+Writes systems for Raspberry Pi	Grava sistemes per a Raspberry Pi
+Writing for studies and research	Escriptura per a estudis i recerca
+Written in Rust	Escrits en Rust
+XMPP chat client	Client de xat XMPP
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Hi ha jocs de Xbox instal·lats: les aplicacions i els serveis de Xbox es queden
+Xbox in-game overlay	Superposició de Xbox als jocs
+Xbox in-game windows	Finestres de Xbox als jocs
+Xbox sign-in	Inici de sessió de Xbox
+Xbox speech to text	Veu a text de Xbox
+Yes	Sí
+You added this game	Heu afegit aquest joc
+You already have a preset with this name.	Ja teniu un perfil amb aquest nom.
+You can change it later in Options.	Ho podeu canviar més tard a Opcions.
+You can find it in the Start menu. It tells you when a new version is out.	El trobareu al menú Inici. Us avisa quan surt una versió nova.
+You cancelled it, or permission wasn't given.	Ho heu cancel·lat, o no s'ha donat permís.
+You cancelled, the program is still installed.	Ho heu cancel·lat, el programa continua instal·lat.
+You have Xbox games installed, they need this.	Teniu jocs de Xbox instal·lats i necessiten això.
+You have a printer set up, it would stop printing.	Teniu una impressora configurada, deixaria d'imprimir.
+You have the newest version.	Teniu la versió més nova.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Teniu {0}. La nova es baixa de GitHub, es compara amb la suma de verificació que hi ha i s'obre en lloc d'aquesta.
+You play games: the gaming settings are in	Jugueu a jocs: els ajustos de joc hi són
+You stopped it. The rest wasn't installed.	Ho heu aturat. La resta no s'ha instal·lat.
+You stopped waiting, the uninstaller may still be running.	Heu deixat d'esperar, potser el desinstal·lador encara s'executa.
+YouTube Music in its own window	YouTube Music en una finestra pròpia
+YouTube without ads or an account	YouTube sense anuncis ni compte
+Your DNS	El vostre DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	El vostre fitxer HOSTS és una llista molt llarga. Editeu-lo al Bloc de notes.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Les adreces, el DNS, el servidor intermediari i el fitxer HOSTS van a un sol fitxer. Obriu-lo aquí més endavant per recuperar-los.
+Your devices in one private network	Els teus dispositius en una xarxa privada
+Your files are no longer backed up to the cloud.	Ja no es fa còpia dels vostres fitxers al núvol.
+Your files are still there: {0}	Els vostres fitxers encara hi són: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	El fabricant no documenta cap manera de fer-ho des del Windows. Forçar-ho pot deixar un PC que no engega, així que el RustDebloat només llegeix.
+Your own	Vostres
+Your own film library on every device	La teva col·lecció de pel·lícules a cada dispositiu
+Your own plan comes back when the game closes.	El vostre pla torna quan es tanca el joc.
+Your own programs in the menu	Els vostres programes al menú
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Els vostres programes al menú contextual. Al Windows 11 són a Mostra més opcions, si no feu servir el menú clàssic.
+Your own shortcuts and small scripts	Les teves dreceres i petits scripts
+Your preset, {0}	El vostre perfil, {0}
+Your router	El vostre encaminador
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	La carpeta {0} és dins del OneDrive. Atureu primer la còpia a la configuració del OneDrive perquè els fitxers tornin al seu lloc.
+Zig language	Llenguatge Zig
+Zooms and draws during presentations	Amplia i dibuixa durant les presentacions
+adb and fastboot for Android	adb i fastboot per a Android
+already {0}	ja {0}
+and {0} more	i {0} més
+automatic	automàtic
+checking	comprovant
+delayed	endarrerit
+disk cleanup	neteja del disc
+driver default	predeterminat del controlador
+empty	buit
+example.com, or 192.168.1.5 nas	example.com, o 192.168.1.5 nas
+high	alt
+jitter {0}	jitter {0}
+low	baix
+manual	manual
+measuring	mesurant
+medium	mitjà
+no answer	sense resposta
+none	cap
+not noticeable	no es nota
+not on this PC	no és en aquest PC
+not open	no és obert
+not with this tool	no amb aquesta eina
+off	desactivat
+on	activat
+pauses {0} app|pauses {0} apps	pausa {0} aplicació|pausa {0} aplicacions
+since {0}	des de {0}
+system	sistema
+the name doesn't match the program, look inside first	el nom no coincideix amb el programa, mireu abans què hi ha a dins
+this may be the only copy of your data	aquesta pot ser l'única còpia de les vostres dades
+unreadable	il·legible
+was {0}	era {0}
+your game saves may be here	aquí hi poden haver les vostres partides desades
+{0} (file missing)	{0} (falta el fitxer)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} mòdul a {2} MT/s|{0} GB, {1} mòduls a {2} MT/s
+{0} Windows feature|{0} Windows features	{0} característica del Windows|{0} característiques del Windows
+{0} and {1} more	{0} i {1} més
+{0} app installed|{0} apps installed	{0} aplicació instal·lada|{0} aplicacions instal·lades
+{0} app to install|{0} apps to install	{0} aplicació per instal·lar|{0} aplicacions per instal·lar
+{0} app to remove|{0} apps to remove	{0} aplicació per eliminar|{0} aplicacions per eliminar
+{0} app to update|{0} apps to update	{0} aplicació per actualitzar|{0} aplicacions per actualitzar
+{0} app uninstalled|{0} apps uninstalled	{0} aplicació desinstal·lada|{0} aplicacions desinstal·lades
+{0} app updated|{0} apps updated	{0} aplicació actualitzada|{0} aplicacions actualitzades
+{0} applied	{0} aplicats
+{0} apps, {1} on this PC	{0} aplicacions, {1} en aquest PC
+{0} app|{0} apps	{0} aplicació|{0} aplicacions
+{0} can be freed: {1}	{0} es poden alliberar: {1}
+{0} can't be removed right now	{0} no es pot eliminar ara mateix
+{0} change made|{0} changes made	{0} canvi fet|{0} canvis fets
+{0} change|{0} changes	{0} canvi|{0} canvis
+{0} cleanup	Neteja de {0}
+{0} document deleted|{0} documents deleted	{0} document suprimit|{0} documents suprimits
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} documenta una manera de canviar-los als seus PC d'empresa, però varia segons el model, així que el RustDebloat només llegeix.
+{0} done, the rest stopped	{0} fets, la resta s'ha aturat
+{0} done, {1} failed	{0} fets, {1} han fallat
+{0} entry|{0} entries	{0} entrada|{0} entrades
+{0} features on	{0} característiques activades
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fitxer no s'ha pogut suprimir, potser el fa servir un altre programa.|{0} fitxers no s'han pogut suprimir, potser els fa servir un altre programa.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fitxer només és al núvol i no s'obrirà en aquest PC. Primer feu clic amb el botó dret a la carpeta i trieu 'Conserva sempre en aquest dispositiu', o baixeu-lo d'onedrive.com.|{0} fitxers només són al núvol i no s'obriran en aquest PC. Primer feu clic amb el botó dret a la carpeta i trieu 'Conserva sempre en aquest dispositiu', o baixeu-los d'onedrive.com.
+{0} file type entry|{0} file type entries	{0} entrada de tipus de fitxer|{0} entrades de tipus de fitxer
+{0} file|{0} files	{0} fitxer|{0} fitxers
+{0} firewall rule|{0} firewall rules	{0} regla del tallafoc|{0} regles del tallafoc
+{0} free	{0} lliures
+{0} free of {1}	{0} lliures de {1}
+{0} freed	{0} alliberats
+{0} freed, {1} files in use were left	{0} alliberats, s'han deixat {1} fitxers en ús
+{0} game|{0} games	{0} joc|{0} jocs
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} té errors que necessiten un reinici per corregir-se. Executeu chkdsk {0} /spotfix com a administrador.
+{0} installed	{0} instal·lats
+{0} is a link, not safe.	{0} és un enllaç, no és segur.
+{0} is on your protection list, left alone	{0} és a la vostra llista de protecció, no s'ha tocat
+{0} is protected	{0} està protegit
+{0} is set up: printing stays on	{0} està configurada: la impressió es queda activada
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} element suprimit, {1} són a la Paperera de reciclatge.|{0} elements suprimits, {1} són a la Paperera de reciclatge.
+{0} item deleted.|{0} items deleted.	{0} element suprimit.|{0} elements suprimits.
+{0} item selected, {1}|{0} items selected, {1}	{0} element seleccionat, {1}|{0} elements seleccionats, {1}
+{0} item selected|{0} items selected	{0} element seleccionat|{0} elements seleccionats
+{0} item under 1 MB|{0} items under 1 MB	{0} element de menys d'1 MB|{0} elements de menys d'1 MB
+{0} item|{0} items	{0} element|{0} elements
+{0} left	Queden {0}
+{0} left nothing behind	{0} no ha deixat res
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} resta dels programes eliminats|{0} restes dels programes eliminats
+{0} leftovers	Restes de {0}
+{0} leftovers: {1}	Restes de {0}: {1}
+{0} line|{0} lines	{0} línia|{0} línies
+{0} may use it too	{0} també ho pot fer servir
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} moguts a la Paperera de reciclatge
+{0} ms	{0} ms
+{0} of {1}	{0} de {1}
+{0} of {1} changed	{0} de {1} canviats
+{0} older lines aren't shown, they stay in the file.	{0} línies més antigues no es mostren, es queden al fitxer.
+{0} on	{0} activats
+{0} on, {1} off	{0} activats, {1} desactivats
+{0} paused	{0} en pausa
+{0} program is missing|{0} programs are missing	Falta {0} programa|Falten {0} programes
+{0} program turned off|{0} programs turned off	{0} programa desactivat|{0} programes desactivats
+{0} program turned on|{0} programs turned on	{0} programa activat|{0} programes activats
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Hi ha {0} programes instal·lats, WinGet en pot recuperar {1}. Deseu la llista i obriu-la després de formatar per instal·lar el que falti.
+{0} programs, was {1}	{0} programes, n'hi havia {1}
+{0} program|{0} programs	{0} programa|{0} programes
+{0} removed	{0} eliminats
+{0} result|{0} results	{0} resultat|{0} resultats
+{0} s	{0} s
+{0} selected	{0} seleccionats
+{0} setting applied|{0} settings applied	{0} ajust aplicat|{0} ajustos aplicats
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} ajust es pot configurar per a la velocitat|{0} ajustos es poden configurar per a la velocitat
+{0} setting on|{0} settings on	{0} ajust activat|{0} ajustos activats
+{0} setting undone|{0} settings undone	{0} ajust desfet|{0} ajustos desfets
+{0} settings, {1} applied	{0} ajustos, {1} aplicats
+{0} setting|{0} settings	{0} ajust|{0} ajustos
+{0} startup program|{0} startup programs	{0} programa d'inici|{0} programes d'inici
+{0} value changed|{0} values changed	{0} valor canviat|{0} valors canviats
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} valor triat, encara sense aplicar|{0} valors triats, encara sense aplicar
+{0} was skipped because it is open.	{0} s'ha omès perquè està obert.
+{0}% lost	{0}% perduts
+{0}, in use	{0}, en ús
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s de temps de CPU i {2} d'ús de disc a l'últim inici de sessió
+{0}. It goes to Home, next to the ready ones.	{0}. Va a Inici, al costat dels que ja venen fets.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Obriu el fitxer després d'una instal·lació nova del Windows o en un altre PC. Veieu tot el que hi ha abans que s'apliqui.
+{0}. Windows has no measurement for it.	{0}. El Windows no en té cap mesura.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. El Windows només ho mostra als administradors, premeu Llegeix l'impacte d'inici.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: no se n'ha pogut fer còpia, no s'ha tocat. {1}
+{0}: done	{0}: fet
+725 apps to install, up from 209, with tabs for design and system tools	725 aplicacions per instal·lar en lloc de 209, amb pestanyes per a disseny i eines del sistema
+32 languages, and the setup asks which one you want	32 idiomes, i la instal·lació pregunta quin vols
+A drive that stops answering no longer keeps the window from opening	Una unitat que deixa de respondre ja no impedeix que s'obri la finestra

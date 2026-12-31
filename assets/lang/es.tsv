@@ -1,0 +1,2775 @@
+(Default)	(Predeterminado)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay y lo que pide el software antiguo
+1 to 10 minutes	De 1 a 10 minutos
+10 to 40 minutes	De 10 a 40 minutos
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Dibujo técnico en 2D
+30 seconds after you confirm. Save your work first.	30 segundos después de confirmar. Guarda antes tu trabajo.
+3D Viewer	Visor 3D
+3D design for parts and machines	Diseño 3D de piezas y máquinas
+3D modelling and animation	Modelado y animación 3D
+3D models for buildings	Modelos 3D de edificios
+3D models written as code	Modelos 3D escritos en código
+3D printing	Impresión 3D
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip en el menú de Windows 11
+8x	8x
+@accent-taskbar.desc	Toman el color que elegiste en Windows. Funciona con la barra oscura.
+@accent-taskbar.name	Color de énfasis en Inicio y la barra
+@accent-titles.desc	Se ve enseguida qué ventana está delante.
+@accent-titles.name	Color de énfasis en las barras de título
+@accent-wallpaper.desc	Windows elige otro cuando cambia la imagen.
+@accent-wallpaper.name	Tomar el color de énfasis del fondo
+@account-reminders.desc	Se quitan los avisos de cuenta Microsoft en Inicio y Configuración.
+@account-reminders.name	Desactivar los recordatorios de cuenta
+@activity-history.desc	Los archivos y webs que abres no se suben a tu cuenta.
+@activity-history.name	Desactivar el historial de actividad
+@advertising-id.desc	Las aplicaciones no ven el número común que te identifica para anuncios.
+@advertising-id.name	Desactivar el id. de publicidad
+@ai-service.desc	WSAIFabricSvc solo se ejecuta cuando hace falta, no al arrancar.
+@ai-service.name	Que el servicio de IA no arranque solo
+@ai-service.use	El servicio que gestiona los componentes de IA está en memoria desde el arranque. Si solo se inicia cuando un programa lo pide, esa RAM queda libre.
+@ai-settings-page.desc	La página de componentes de IA no sale en la lista.
+@ai-settings-page.name	Ocultar la página de IA en Configuración
+@alt-tab-old.desc	Iconos pequeños sin vistas previas, como en Windows XP. Se abre al instante.
+@alt-tab-old.name	Usar la lista antigua de Alt+Tab
+@alt-tab-tabs.desc	Solo salen ventanas.
+@alt-tab-tabs.name	No mostrar pestañas en Alt+Tab
+@amd-aniso-16.desc	El más nítido, apenas cuesta nada en tarjetas actuales.
+@amd-aniso-16.name	Filtrado anisotrópico 16x
+@amd-aniso-8.desc	Los suelos y paredes lejanos siguen nítidos.
+@amd-aniso-8.name	Filtrado anisotrópico 8x
+@amd-aniso-game.desc	Cada juego usa su propio ajuste.
+@amd-aniso-game.name	Que el juego decida el filtrado anisotrópico
+@amd-chill-off.desc	Los juegos dibujan todos los fotogramas que pueden.
+@amd-chill-off.name	Radeon Chill desactivado
+@amd-chill-on.breaks	No puede estar activo junto con Radeon Anti-Lag, y los shooters se sienten más lentos.
+@amd-chill-on.desc	Los FPS bajan cuando no te mueves.
+@amd-chill-on.name	Activar Radeon Chill
+@amd-chill-on.use	Una tarjeta más fresca y silenciosa en juegos tranquilos.
+@amd-lag-off.desc	El juego decide cuántos fotogramas se preparan por adelantado.
+@amd-lag-off.name	Radeon Anti-Lag desactivado
+@amd-lag-on.breaks	No puede estar activo junto con Radeon Chill.
+@amd-lag-on.desc	La CPU no prepara fotogramas por adelantado.
+@amd-lag-on.name	Activar Radeon Anti-Lag
+@amd-lag-on.use	Menos retraso entre el ratón y la pantalla cuando la tarjeta gráfica es la parte lenta.
+@amd-sync-off.desc	Solo VSync decide sobre el tearing.
+@amd-sync-off.name	Enhanced Sync desactivado
+@amd-sync-on.breaks	Con pocos FPS el movimiento puede verse irregular.
+@amd-sync-on.desc	Sin cortes y con poco retardo cuando los fotogramas llegan mucho más rápido de lo que la pantalla muestra.
+@amd-sync-on.name	Activar Enhanced Sync
+@amd-tess-8.breaks	Los bordes redondos se ven algo más toscos.
+@amd-tess-8.desc	Las superficies curvas usan menos triángulos.
+@amd-tess-8.name	Limitar la teselación a 8x
+@amd-tess-8.use	Ayuda en algunos juegos antiguos que usan demasiados. En los demás apenas se nota.
+@amd-tess-auto.desc	El controlador tiene un valor para cada juego.
+@amd-tess-auto.name	Que AMD decida la teselación
+@amd-tess-game.desc	Cada juego usa su propio ajuste.
+@amd-tess-game.name	Que el juego decida la teselación
+@amd-vsync-game.desc	Cada juego usa su propio ajuste.
+@amd-vsync-game.name	Que el juego decida la sincronización vertical
+@amd-vsync-off.breaks	La imagen puede cortarse en escenas rápidas.
+@amd-vsync-off.desc	Los fotogramas llegan a la pantalla sin esperar.
+@amd-vsync-off.name	Desactivar la sincronización vertical
+@amd-vsync-off.use	El menor retardo, lo habitual en shooters.
+@amd-vsync-on.breaks	El ratón se siente con retraso, salvo que se use con FreeSync y un límite de FPS.
+@amd-vsync-on.desc	Sin cortes de imagen en ningún juego.
+@amd-vsync-on.name	Activar la sincronización vertical
+@animations.desc	Las ventanas se abren al instante y todo parece más ágil.
+@animations.name	Desactivar las animaciones
+@animations.use	No esperas a que acaben las transiciones. El equipo no va más rápido de verdad, pero desaparece la pequeña espera de cada clic.
+@app-archiving.desc	Las apps de la Store poco usadas no quedan en un enlace de descarga.
+@app-archiving.name	No archivar apps sin usar
+@app-camera-mic.breaks	WhatsApp, Cámara y Teams de la Store se quedan sin audio ni vídeo.
+@app-camera-mic.desc	Se impone por directiva, no se puede permitir por aplicación.
+@app-camera-mic.name	Sin cámara ni micrófono para aplicaciones de la Store
+@app-diagnostics.desc	Las aplicaciones de la Store no ven qué otras están abiertas.
+@app-diagnostics.name	Ocultar datos de diagnóstico a las aplicaciones
+@app-launch-tracking.breaks	La lista de más usadas en Inicio queda vacía.
+@app-launch-tracking.desc	Windows no anota qué aplicaciones abres ni cuántas veces.
+@app-launch-tracking.name	Desactivar el seguimiento de aplicaciones
+@app-personal-data.breaks	Calendario y Enlace Móvil no pueden mostrar esos datos.
+@app-personal-data.desc	Las aplicaciones de la Store no leen contactos, calendario, correo ni llamadas.
+@app-personal-data.name	Bloquear acceso a contactos, calendario y mensajes
+@auto-encryption.breaks	Si te roban el portátil, podrán leer su disco.
+@auto-encryption.desc	No descifra lo cifrado, solo evita un nuevo cifrado automático.
+@auto-encryption.name	Impedir el cifrado automático
+@auto-restart.desc	Windows no cierra tu sesión para actualizar.
+@auto-restart.name	No reiniciar con la sesión abierta
+@autoplay.desc	No se abre nada solo al conectar un USB.
+@autoplay.name	Desactivar la reproducción automática
+@background-apps.breaks	Aplicaciones de la Store como WhatsApp no avisan si están cerradas.
+@background-apps.desc	Las aplicaciones cerradas no gastan RAM ni batería.
+@background-apps.name	Que las aplicaciones de la Store no sigan de fondo
+@background-apps.use	Las aplicaciones de la Store se despiertan para avisos y sincronización aunque estén cerradas. Al bloquearlo ahorran RAM, batería y datos. No afecta a los programas de escritorio.
+@battery-percent.desc	En portátiles, el porcentaje sale junto al icono de batería.
+@battery-percent.name	Mostrar el porcentaje de batería
+@bell-hidden.desc	Las notificaciones siguen llegando, se abren con Win+N.
+@bell-hidden.name	Ocultar la campana de notificaciones
+@bing-search.desc	La búsqueda de Inicio solo muestra lo de tu equipo y va más rápida.
+@bing-search.name	Quitar Bing de la búsqueda
+@bing-search.use	Cada letra que escribes en Inicio va a internet y los resultados esperan la respuesta. Sin eso, la lista sale solo de tu equipo. Con internet lento se nota mucho.
+@bluetooth-ads.desc	El equipo no se anuncia a dispositivos cercanos con fines publicitarios.
+@bluetooth-ads.name	Desactivar los anuncios por Bluetooth
+@brave-extras.breaks	Si usas la cartera de Brave, pierdes el acceso. En los ajustes pone 'administrado por tu organización'.
+@brave-extras.desc	Se apagan recompensas, cartera, VPN, noticias, Talk, Leo y estadísticas.
+@brave-extras.name	Desactivar los extras de Brave
+@bsod-details.desc	Código de error y parámetros en vez de la cara triste.
+@bsod-details.name	Mostrar detalles en la pantalla azul
+@caret-wide.desc	La línea que parpadea al escribir se encuentra mejor.
+@caret-wide.name	Cursor de texto más grueso
+@chat-button.desc	Se quita el acceso a Teams de la barra de tareas.
+@chat-button.name	Ocultar el botón Chat
+@chrome-ai.breaks	En los ajustes de Chrome pone 'administrado por tu organización'.
+@chrome-ai.desc	Tampoco se descarga el modelo local, ahorra unos GB.
+@chrome-ai.name	Desactivar la IA de Chrome
+@chrome-ai.use	Chrome descarga su modelo de IA sin preguntar y ocupa unos GB. Al desactivarlo por directiva, el modelo se borra y no vuelve.
+@chrome-background.desc	No se queda en la bandeja al cerrarlo.
+@chrome-background.name	Que Chrome no siga en segundo plano
+@chrome-background.use	Aunque cierres Chrome, puede seguir abierto por las extensiones. Con esto se cierra de verdad y libera la RAM que usaba.
+@classic-context-menu.desc	El menú completo se abre al momento, sin 'Mostrar más opciones'.
+@classic-context-menu.name	Usar el menú contextual de Windows 10
+@click-to-do.desc	El menú de IA que se abre con Win+clic deja de funcionar.
+@click-to-do.name	Desactivar Click to Do
+@clipboard-history.desc	Win+V muestra lo último copiado. Se queda en este PC.
+@clipboard-history.name	Activar el historial del portapapeles
+@clock-big.desc	Al pulsar la fecha aparece, con segundos.
+@clock-big.name	Mostrar un reloj grande sobre el calendario
+@clock-hidden.desc	La hora y la fecha desaparecen de la barra.
+@clock-hidden.name	Ocultar el reloj
+@clock-seconds.desc	El reloj de la barra incluye los segundos.
+@clock-seconds.name	Mostrar los segundos en el reloj
+@cloud-clipboard.desc	Lo que copias no se sincroniza con otros dispositivos. Win+V sigue funcionando.
+@cloud-clipboard.name	No enviar el portapapeles a la nube
+@cloud-search.desc	La búsqueda no mira en OneDrive ni Outlook.
+@cloud-search.name	Desactivar la búsqueda en la nube
+@compact-view.desc	Menos espacio entre filas, como en Windows 10.
+@compact-view.name	Lista de archivos compacta
+@copilot.desc	Se quitan el botón de la barra, la entrada del menú y las promociones.
+@copilot.name	Desactivar Copilot
+@cortana.desc	El antiguo asistente de voz se apaga por directiva.
+@cortana.name	Desactivar Cortana
+@cpu-parking.breaks	Algo más de calor y consumo.
+@cpu-parking.desc	Windows no aparca los núcleos inactivos.
+@cpu-parking.name	Mantener despiertos todos los núcleos
+@cpu-parking.use	Un núcleo aparcado tarda un instante en despertar y en un juego puede verse como un tirón.
+@dark-bar-light-apps.desc	Inicio y la barra se oscurecen, las ventanas siguen blancas.
+@dark-bar-light-apps.name	Barra oscura, aplicaciones claras
+@dark-theme.desc	Windows y las aplicaciones se ven oscuros.
+@dark-theme.name	Pasar al tema oscuro
+@desktop-control-panel.desc	La configuración clásica, a un doble clic.
+@desktop-control-panel.name	Mostrar el Panel de control en el escritorio
+@desktop-icons-hidden.desc	Los archivos siguen en la carpeta Escritorio, solo ves el fondo.
+@desktop-icons-hidden.name	Ocultar todos los iconos del escritorio
+@desktop-recycle-bin.desc	Lo borrado sigue yendo allí, solo se oculta el icono.
+@desktop-recycle-bin.name	Ocultar la papelera
+@desktop-spotlight.desc	El fondo deja de ser una imagen diaria de Microsoft.
+@desktop-spotlight.name	Desactivar Contenido destacado en el escritorio
+@desktop-this-pc.desc	El icono de los Windows antiguos.
+@desktop-this-pc.name	Mostrar Este equipo en el escritorio
+@desktop-user-files.desc	La carpeta con tus documentos, imágenes y descargas.
+@desktop-user-files.name	Mostrar tu carpeta de usuario en el escritorio
+@desktop-version.desc	Edición y número de compilación abajo a la derecha.
+@desktop-version.name	Escribir la versión de Windows en el escritorio
+@developer-mode.breaks	También se podrán instalar paquetes sin firma de confianza.
+@developer-mode.desc	Permite instalar tus apps sin firmar y crear enlaces simbólicos.
+@developer-mode.name	Activar el modo de desarrollador
+@developer-telemetry.desc	Las herramientas de consola no informan de tu uso.
+@developer-telemetry.name	Desactivar la telemetría de PowerShell y .NET
+@device-apps.desc	Al conectar un ratón o impresora no llega el programa del fabricante.
+@device-apps.name	No descargar programas al conectar un dispositivo
+@device-resume.desc	Sin avisos para seguir en el PC lo que abriste en el móvil.
+@device-resume.name	Desactivar Reanudar desde el móvil
+@diagnostic-logs.desc	No se envían volcados de memoria ni registros detallados.
+@diagnostic-logs.name	Limitar los registros de diagnóstico
+@disk-sleep.desc	El disco duro sigue girando aunque no se lea nada.
+@disk-sleep.name	No apagar el disco
+@disk-sleep.use	No esperas unos segundos al abrir una carpeta del segundo disco. En SSD no cambia nada.
+@dns-adguard.breaks	Alguna web que depende de servidores de anuncios puede fallar.
+@dns-adguard.desc	94.140.14.14, bloquea la mayoría de anuncios y rastreadores en todo.
+@dns-adguard.name	Usar el DNS de AdGuard
+@dns-adguard.use	Menos anuncios sin extensión. Los de YouTube siguen.
+@dns-cloudflare.breaks	Puede no encontrar equipos por nombre en la red de la empresa.
+@dns-cloudflare.desc	1.1.1.1, suele ser el más rápido y no guarda tu dirección.
+@dns-cloudflare.name	Usar el DNS de Cloudflare
+@dns-cloudflare.use	Encuentra las webs antes que el DNS lento de un proveedor. La descarga y el ping no cambian.
+@dns-google.breaks	Google ve qué webs consultas.
+@dns-google.desc	8.8.8.8, funciona casi en todas partes.
+@dns-google.name	Usar el DNS de Google
+@dns-google.use	Buena opción si el DNS de tu proveedor falla a menudo.
+@dns-quad9.breaks	Puede no encontrar equipos por nombre en la red de la empresa.
+@dns-quad9.desc	9.9.9.9, no abre webs dañinas conocidas.
+@dns-quad9.name	Usar el DNS de Quad9
+@dns-quad9.use	Por seguridad más que por velocidad. Lo gestiona una entidad sin ánimo de lucro en Suiza.
+@drive-letter-first.desc	'(C:) Disco local' en vez de 'Disco local (C:)'.
+@drive-letter-first.name	Mostrar primero la letra del disco
+@driver-coinstallers.breaks	En algunos dispositivos tendrás que instalar a mano las funciones extra.
+@driver-coinstallers.desc	Instaladores como Razer Synapse no se abren al conectar el ratón.
+@driver-coinstallers.name	Impedir las ventanas de instalación de controladores
+@driver-updates.breaks	Los controladores de hardware nuevo los instalas tú.
+@driver-updates.desc	Una versión antigua no pisará tu controlador gráfico.
+@driver-updates.name	Sin controladores en las actualizaciones
+@early-features.desc	Los parches de seguridad llegan igual de rápido.
+@early-features.name	No recibir novedades antes de tiempo
+@edge-ads.breaks	En los ajustes de Edge pone 'administrado por tu organización'.
+@edge-ads.desc	Se quitan noticias, compras, recompensas y suscripciones.
+@edge-ads.name	Desactivar los anuncios de Edge
+@edge-ai.desc	Se apagan la barra lateral, la lectura de páginas y la ayuda al escribir.
+@edge-ai.name	Desactivar la IA de Edge
+@edge-background.desc	Se cierra de verdad y no se precarga al arrancar.
+@edge-background.name	Que Edge no siga en segundo plano
+@edge-background.use	Edge se carga con Windows para abrir rápido y sigue tras cerrarlo. Al apagarlo se libera RAM, y Edge tarda un poco más en abrirse la primera vez.
+@edge-shortcut.desc	No vuelve el acceso directo que sale tras actualizar.
+@edge-shortcut.name	Que Edge no ponga un acceso en el escritorio
+@edge-telemetry.desc	Tus datos de navegación no se envían para anuncios ni diagnóstico.
+@edge-telemetry.name	Desactivar la telemetría de Edge
+@error-reporting.desc	Los informes de programas que fallan no van a Microsoft.
+@error-reporting.name	Desactivar los informes de errores
+@explorer-ads.desc	No salen promociones de OneDrive ni Microsoft 365.
+@explorer-ads.name	Desactivar los anuncios del Explorador
+@explorer-colour-files.desc	Sus nombres salen en azul o verde.
+@explorer-colour-files.name	Colorear archivos comprimidos y cifrados
+@explorer-copy-details.desc	La ventana de copia se abre con la gráfica en vez de una barra.
+@explorer-copy-details.name	Mostrar velocidad y detalles al copiar
+@explorer-delete-ask.desc	Vuelve la pregunta, un descuido no manda archivos a la papelera.
+@explorer-delete-ask.name	Preguntar antes de borrar un archivo
+@explorer-downloads.desc	La primera carpeta que se abre es Descargas.
+@explorer-downloads.name	Abrir el Explorador en Descargas
+@explorer-empty-drives.desc	Lectores de tarjetas y de DVD se ven aunque no tengan nada.
+@explorer-empty-drives.name	Mostrar unidades vacías
+@explorer-gallery.desc	Tu carpeta Imágenes sigue en su sitio.
+@explorer-gallery.name	Quitar Galería del menú
+@explorer-home.desc	La página de archivos recientes no sale en el panel izquierdo.
+@explorer-home.name	Quitar Inicio del menú
+@explorer-icons-only.desc	Las carpetas con fotos y vídeos se abren antes, sobre todo en un disco duro.
+@explorer-icons-only.name	Mostrar iconos en vez de vistas previas
+@explorer-merge.desc	Cuando ya hay una carpeta con ese nombre.
+@explorer-merge.name	Avisar antes de combinar carpetas
+@explorer-network.desc	Las carpetas compartidas siguen abriéndose con su dirección.
+@explorer-network.name	Quitar Red del panel izquierdo
+@explorer-number-sort.desc	El 10 va antes que el 2, como en programas antiguos y Linux.
+@explorer-number-sort.name	Ordenar los números como texto
+@explorer-onedrive.desc	Solo oculta el acceso, no toca tus archivos ni la sincronización.
+@explorer-onedrive.name	Quitar OneDrive del menú
+@explorer-online-files.desc	Los archivos de tu cuenta Microsoft y Office ya no salen ahí.
+@explorer-online-files.name	Ocultar archivos en línea en el inicio del Explorador
+@explorer-own-process.desc	Si una carpeta se cuelga, la barra y el escritorio siguen funcionando. Usa algo más de RAM.
+@explorer-own-process.name	Abrir las carpetas en su propio proceso
+@explorer-pane-all.desc	Se añaden el Panel de control, la papelera y tu carpeta de usuario.
+@explorer-pane-all.name	Mostrar todas las carpetas en el panel izquierdo
+@explorer-pane-follow.desc	El árbol se abre hasta la carpeta en la que estás.
+@explorer-pane-follow.name	El panel izquierdo sigue la carpeta abierta
+@explorer-preload.breaks	La primera ventana tarda un poco más.
+@explorer-preload.desc	Libera la RAM del Explorador que espera en segundo plano.
+@explorer-preload.name	Desactivar la precarga del Explorador
+@explorer-preload.use	Windows 11 mantiene oculta una ventana del Explorador para que la primera salga rápido. Compensa con 8 GB de RAM o menos, con más no hace falta.
+@explorer-reopen.desc	Vuelven las ventanas de carpeta que dejaste abiertas.
+@explorer-reopen.name	Volver a abrir las carpetas al iniciar sesión
+@explorer-status-bar.desc	Cabe una fila más. Se va el número de elementos.
+@explorer-status-bar.name	Ocultar la barra inferior
+@explorer-this-pc.desc	Salen los discos en vez de la página de Inicio.
+@explorer-this-pc.name	Abrir el Explorador en Este equipo
+@explorer-tips.desc	Sin el recuadro de tamaño y fecha al dejar el ratón sobre un archivo.
+@explorer-tips.name	Desactivar los globos de información
+@explorer-typing.desc	Las letras van al buscador en vez de saltar a un archivo.
+@explorer-typing.name	Escribir inicia una búsqueda
+@fast-startup.breaks	Con SSD, el arranque tarda unos segundos más.
+@fast-startup.desc	Al apagar, el equipo se apaga de verdad y hay menos fallos de controladores.
+@fast-startup.name	Desactivar el inicio rápido
+@fast-startup.use	Al apagar, Windows guarda su núcleo en disco y sigue desde ahí. Por eso apagar y encender no limpia los errores de controladores. Es por estabilidad, no por velocidad.
+@feedback-requests.desc	Windows no vuelve a pedirte tu opinión.
+@feedback-requests.name	Desactivar las peticiones de opinión
+@file-extensions.desc	Verás trampas como factura.pdf.exe.
+@file-extensions.name	Mostrar las extensiones de archivo
+@find-my-device.breaks	Si te roban el portátil, no podrás verlo en el mapa.
+@find-my-device.desc	La ubicación del equipo no se envía a Microsoft cada cierto tiempo.
+@find-my-device.name	Desactivar Encontrar mi dispositivo
+@firefox-telemetry.desc	Se apagan los datos de uso y los experimentos.
+@firefox-telemetry.name	Desactivar la telemetría de Firefox
+@folder-type-discovery.desc	Las carpetas grandes se abren sin analizarlas, Descargas va más rápida.
+@folder-type-discovery.name	No adivinar el tipo de carpeta
+@folder-type-discovery.use	Al abrir una carpeta, el Explorador mira si tiene fotos o música. De ahí la espera en carpetas con miles de archivos. En las pequeñas no se nota.
+@full-path-title.desc	Ves a qué carpeta pertenece cada ventana o pestaña.
+@full-path-title.name	Mostrar la ruta completa en el título
+@fullscreen-optimisations.breaks	Salir del juego con Alt+Tab tarda más.
+@fullscreen-optimisations.desc	Los juegos antiguos vuelven a la pantalla completa exclusiva.
+@fullscreen-optimisations.name	Desactivar optimizaciones de pantalla completa
+@fullscreen-optimisations.use	Pruébalo si un juego viejo de DirectX 9 u 11 va a tirones. A los nuevos no les afecta.
+@game-bar.breaks	Win+G deja de funcionar.
+@game-bar.desc	El botón del mando no la abre, y tampoco sale el aviso si la has quitado.
+@game-bar.name	Que Game Bar no se abra sola
+@game-bar.use	El botón central del mando abre Game Bar sobre el juego. Si Steam controla el mando, se abren las dos cosas a la vez, y esto lo evita.
+@game-dvr.breaks	No podrás grabar clips con Xbox Game Bar.
+@game-dvr.desc	Para Game DVR, que graba la pantalla sin parar mientras juegas.
+@game-dvr.name	Desactivar la grabación de juegos en segundo plano
+@game-dvr.use	Con la grabación activa, la gráfica comprime vídeo sin parar junto al juego, y esa carga desaparece. Si ya la tenías apagada, los fps no cambian.
+@game-mode.desc	Las actualizaciones y tareas de fondo esperan mientras juegas.
+@game-mode.name	Activar el Modo de juego
+@game-mode.use	Con un juego delante, las actualizaciones y los controladores esperan y el procesador atiende antes al juego. Poco en un equipo potente, más con un procesador flojo.
+@game-priority.desc	Se reserva menos CPU para el trabajo de fondo.
+@game-priority.name	Dar más prioridad a los juegos
+@game-priority.use	Solo lo aprovechan juegos que usan el planificador multimedia, y es poco.
+@gpu-scheduling.breaks	Puede dar tirones con controladores gráficos antiguos.
+@gpu-scheduling.desc	La generación de fotogramas (DLSS 3 o posterior) lo necesita.
+@gpu-scheduling.name	Activar la programación de GPU
+@gpu-scheduling.use	La gráfica gestiona su propia cola de trabajo en lugar del procesador. En casi todos los juegos gana un poco por ciento, el motivo real es que sin esto no hay generación de fotogramas.
+@hibernation.breaks	En un portátil, pierdes lo abierto si se agota la batería.
+@hibernation.desc	Libera en disco cerca del 40 por ciento de tu RAM.
+@hibernation.name	Desactivar la hibernación
+@hibernation.use	Se borra hiberfil.sys, donde el equipo guarda su RAM. Con 16 GB de RAM son unos 6 GB. También se apaga el inicio rápido.
+@hidden-files.desc	Carpetas como AppData se ven atenuadas.
+@hidden-files.name	Mostrar los archivos ocultos
+@icon-spacing.desc	Caben más iconos en la pantalla.
+@icon-spacing.name	Juntar más los iconos del escritorio
+@in-aniso-16.desc	El más nítido, apenas cuesta nada en tarjetas actuales.
+@in-aniso-16.name	Filtrado anisotrópico 16x
+@in-aniso-8.desc	Los suelos y paredes lejanos siguen nítidos.
+@in-aniso-8.name	Filtrado anisotrópico 8x
+@in-aniso-game.desc	Cada juego usa su propio ajuste.
+@in-aniso-game.name	Que el juego decida el filtrado anisotrópico
+@in-latency-boost.breaks	La tarjeta se calienta y gasta más.
+@in-latency-boost.desc	La tarjeta también mantiene alta su frecuencia.
+@in-latency-boost.name	Modo de baja latencia con refuerzo
+@in-latency-boost.use	Algo más estable que el modo normal en juegos ligeros.
+@in-latency-off.desc	El juego decide cuántos fotogramas se preparan por adelantado.
+@in-latency-off.name	Desactivar el modo de baja latencia
+@in-latency-on.desc	La CPU no prepara fotogramas por adelantado.
+@in-latency-on.name	Activar el modo de baja latencia
+@in-latency-on.use	Menos retraso entre el ratón y la pantalla cuando la tarjeta gráfica es la parte lenta.
+@in-texture-fast.breaks	El suelo y las paredes lejanas se ven algo peor.
+@in-texture-fast.desc	La calidad del filtrado de texturas pasa a Rendimiento.
+@in-texture-fast.name	Filtrar texturas para ir más rápido
+@in-texture-fast.use	Un poco por ciento en tarjetas viejas, casi nada en nuevas.
+@in-texture-normal.desc	Lo que Intel elige para cada tarjeta.
+@in-texture-normal.name	Filtrado de texturas normal
+@in-texture-sharp.breaks	Cuesta un poco por ciento de FPS en tarjetas viejas.
+@in-texture-sharp.desc	Las texturas más limpias.
+@in-texture-sharp.name	Filtrar texturas con más calidad
+@in-vsync-game.desc	Cada juego usa su propio ajuste.
+@in-vsync-game.name	Que el juego decida la sincronización vertical
+@in-vsync-off.breaks	La imagen puede cortarse en escenas rápidas.
+@in-vsync-off.desc	Los fotogramas llegan a la pantalla sin esperar.
+@in-vsync-off.name	Desactivar la sincronización vertical
+@in-vsync-off.use	El menor retardo, lo habitual en shooters.
+@in-vsync-on.breaks	El ratón se siente con retraso.
+@in-vsync-on.desc	Sin cortes de imagen en ningún juego.
+@in-vsync-on.name	Activar la sincronización vertical
+@in-vsync-smooth.desc	Se difumina la línea donde se corta la imagen, sin más retraso.
+@in-vsync-smooth.name	Usar Smooth Sync
+@ipv6-off.breaks	Con algunos proveedores te quedas sin conexión.
+@ipv6-off.desc	Microsoft no lo recomienda, solo para resolver un problema concreto.
+@ipv6-off.name	Desactivar IPv6 por completo
+@item-checkboxes.desc	No aparece una casilla junto al archivo.
+@item-checkboxes.name	Ocultar las casillas de los archivos
+@language-list.desc	La lista se usa para identificar navegadores.
+@language-list.name	Ocultar tu lista de idiomas a las webs
+@last-access.desc	Abrir un archivo ya no provoca una escritura en el disco.
+@last-access.name	No registrar el último acceso a archivos
+@last-access.use	Ahorra algo de trabajo en discos duros con muchos archivos pequeños.
+@last-active-click.desc	Con varias ventanas, se abre la última usada en vez de las miniaturas.
+@last-active-click.name	Un clic abre la última ventana
+@licence-telemetry.desc	El estado de activación no se envía como dato extra. No toca tu licencia.
+@licence-telemetry.name	Desactivar la telemetría de licencias
+@location.breaks	El tiempo, los mapas y la zona horaria automática no encuentran tu ubicación.
+@location.desc	Ninguna aplicación ve dónde estás.
+@location.name	Desactivar la ubicación
+@lock-screen-camera.desc	La cámara no se puede usar sin iniciar sesión.
+@lock-screen-camera.name	Desactivar la cámara en la pantalla de bloqueo
+@lock-screen-tips.desc	No se ven textos informativos ni anuncios al bloquear.
+@lock-screen-tips.name	Desactivar los anuncios de la pantalla de bloqueo
+@lock-screen.desc	Sale directamente la contraseña, que sigue igual.
+@lock-screen.name	Saltar la pantalla de bloqueo
+@long-paths.desc	Quita el límite de 260 caracteres, adiós a los líos de node_modules.
+@long-paths.name	Permitir rutas de archivo largas
+@m365-ad.desc	Se quita la tarjeta de suscripción de Configuración.
+@m365-ad.name	Desactivar el anuncio de Microsoft 365
+@memory-integrity.breaks	Un controlador malicioso entra más fácil y algunos antitrampas exigen esta protección.
+@memory-integrity.desc	Windows deja de comprobar los controladores en una zona protegida.
+@memory-integrity.name	Desactivar la integridad de memoria
+@memory-integrity.use	La comprobación cuesta un poco de rendimiento, más en CPU anteriores a Ryzen 3000 e Intel 7.ª gen.
+@menu-cast.desc	Desde el propio reproductor sigue funcionando.
+@menu-cast.name	Quitar Transmitir en dispositivo del clic derecho
+@menu-command.desc	Clic derecho dentro de una carpeta para abrir allí la consola. En el menú clásico.
+@menu-command.name	Añadir el símbolo del sistema a las carpetas
+@menu-compatibility.desc	La pestaña Compatibilidad sigue en Propiedades.
+@menu-compatibility.name	Quitar Solucionar problemas de compatibilidad del clic derecho
+@menu-control-panel.desc	Se abre con clic derecho en el escritorio. En el menú clásico.
+@menu-control-panel.name	Añadir el Panel de control al menú del escritorio
+@menu-copy-move.desc	Dos líneas en el menú clásico que preguntan el destino del archivo.
+@menu-copy-move.name	Añadir Copiar y Mover a una carpeta
+@menu-delay.desc	Los submenús se abren en 100 milisegundos en vez de 400.
+@menu-delay.name	Acortar el retraso de los menús
+@menu-delay.use	Windows espera 0,4 segundos antes de abrir un submenú, y pasa a 0,1. Se nota sobre todo en el menú contextual clásico.
+@menu-give-access.desc	Se puede seguir compartiendo desde las propiedades de la carpeta.
+@menu-give-access.name	Quitar Conceder acceso a del clic derecho
+@menu-library.desc	Un menú más corto si no usas bibliotecas.
+@menu-library.name	Quitar Incluir en biblioteca del clic derecho
+@menu-notepad.desc	El Bloc de notas sigue en Abrir con.
+@menu-notepad.name	Quitar Editar en el Bloc de notas del clic derecho
+@menu-paint.desc	Paint sigue en Abrir con.
+@menu-paint.name	Quitar Editar con Paint del clic derecho
+@menu-photos.desc	Fotos sigue en Abrir con.
+@menu-photos.name	Quitar Editar con Fotos del clic derecho
+@menu-scan.desc	La protección sigue activa, solo desaparece la línea.
+@menu-scan.name	Quitar Analizar con Microsoft Defender del clic derecho
+@menu-share.desc	Se quita la línea Compartir del menú clásico.
+@menu-share.name	Quitar Compartir del clic derecho
+@menu-store.desc	Desaparece la línea que busca una aplicación en Microsoft Store.
+@menu-store.name	No sugerir la Store en Abrir con
+@menu-task-manager.desc	Se abre con clic derecho en el escritorio. En el menú clásico.
+@menu-task-manager.name	Añadir el Administrador de tareas al menú del escritorio
+@menu-terminal.desc	Terminal sigue en el menú Win+X.
+@menu-terminal.name	Quitar Abrir en Terminal del clic derecho
+@menu-versions.desc	También desaparece la pestaña Versiones anteriores.
+@menu-versions.name	Quitar Restaurar versiones anteriores del clic derecho
+@mobile-suggestions.breaks	Si tu móvil ya está conectado, se corta el acceso.
+@mobile-suggestions.desc	Dejan de salir avisos para conectar el móvil.
+@mobile-suggestions.name	Desactivar las sugerencias de móvil
+@mouse-acceleration.breaks	El primer día el ratón se siente raro en el escritorio.
+@mouse-acceleration.desc	El puntero sigue tu mano tal cual y apuntar es más constante.
+@mouse-acceleration.name	Desactivar la aceleración del ratón
+@mouse-acceleration.use	Al mover rápido, Windows empuja más el puntero. Sin eso, el mismo gesto recorre siempre la misma distancia y te acostumbras. No afecta a los fps.
+@mpo.breaks	Si no tienes problemas, no lo toques, puede aumentar el retardo en juegos en ventana.
+@mpo.desc	Pruébalo si tienes parpadeos o pantalla negra con varios monitores.
+@mpo.name	Desactivar MPO
+@mpo.use	Windows entrega algunas ventanas a la gráfica como capas aparte, y con ciertos controladores parpadea. Es un arreglo, no un ajuste de velocidad.
+@network-throttling.desc	Windows no frena la red mientras suena audio o vídeo.
+@network-throttling.name	Desactivar la limitación de red con multimedia
+@network-throttling.use	Puede notarse en descargas de un gigabit con música. En una conexión normal no.
+@notepad-ai.desc	Se quitan el botón de Copilot y la reescritura.
+@notepad-ai.name	Desactivar la IA del Bloc de notas
+@notification-center.breaks	También se va el panel del calendario.
+@notification-center.desc	Al pulsar el reloj no se abre nada.
+@notification-center.name	Quitar el centro de notificaciones y el calendario
+@notifications-off.breaks	Te perderás avisos de mensajes y calendario.
+@notifications-off.desc	No sale ninguna notificación en pantalla.
+@notifications-off.name	Desactivar todas las notificaciones
+@numlock.desc	El teclado numérico está listo para el PIN.
+@numlock.name	Arrancar con Bloq Núm activado
+@nv-aniso-16.desc	El más nítido, apenas cuesta nada en tarjetas actuales.
+@nv-aniso-16.name	Filtrado anisotrópico 16x
+@nv-aniso-8.desc	Los suelos y paredes lejanos siguen nítidos.
+@nv-aniso-8.name	Filtrado anisotrópico 8x
+@nv-aniso-game.desc	Cada juego usa su propio ajuste.
+@nv-aniso-game.name	Que el juego decida el filtrado anisotrópico
+@nv-cache-100.desc	Espacio para decenas de juegos, pero con un tope.
+@nv-cache-100.name	Caché de sombreadores de 100 GB
+@nv-cache-normal.desc	El controlador limita la caché por sí mismo.
+@nv-cache-normal.name	Caché de sombreadores normal
+@nv-cap-120.desc	Para pantallas de 120 Hz o más.
+@nv-cap-120.name	Limitar a 120 fotogramas
+@nv-cap-60.desc	Tarjeta más fría y silenciosa, suficiente para juegos tranquilos.
+@nv-cap-60.name	Limitar a 60 fotogramas
+@nv-cap-off.desc	Los juegos dibujan todos los fotogramas que pueden.
+@nv-cap-off.name	Sin límite de fotogramas
+@nv-frame-cap.breaks	Los FPS no superan la frecuencia de tu pantalla.
+@nv-frame-cap.desc	El límite se calcula según tu pantalla principal.
+@nv-frame-cap.name	Limitar los fotogramas justo bajo la frecuencia
+@nv-frame-cap.use	Mantiene G-SYNC activo, acorta la cola de fotogramas y hace menos ruido.
+@nv-latency-off.desc	El juego decide cuántos fotogramas se preparan por adelantado.
+@nv-latency-off.name	Desactivar el modo de baja latencia
+@nv-performance.breaks	La tarjeta se calienta y gasta más.
+@nv-performance.desc	La gráfica no baja su velocidad durante el juego.
+@nv-performance.name	Preferir el máximo rendimiento
+@nv-performance.use	Se nota sobre todo en juegos ligeros, donde la tarjeta se frena.
+@nv-power-normal.desc	La tarjeta se frena cuando hay poco que hacer.
+@nv-power-normal.name	Modo de energía normal
+@nv-prerendered.breaks	Con una CPU lenta pueden bajar los FPS.
+@nv-prerendered.desc	La CPU no prepara fotogramas por adelantado.
+@nv-prerendered.name	Un solo fotograma en cola
+@nv-prerendered.use	Menos retardo cuando la gráfica es el freno. Sin efecto en DirectX 12 y Vulkan.
+@nv-refresh-game.desc	Cada juego usa su propio ajuste.
+@nv-refresh-game.name	Que el juego elija la frecuencia
+@nv-refresh.desc	Los juegos a pantalla completa no bajan a 60 Hz.
+@nv-refresh.name	Usar siempre la frecuencia más alta
+@nv-refresh.use	Útil en juegos antiguos que no dejan elegir la frecuencia.
+@nv-shader-cache.breaks	Puede ocupar decenas de GB en la unidad de Windows.
+@nv-shader-cache.desc	Los sombreadores compilados no se borran al llenarse la caché.
+@nv-shader-cache.name	Caché de sombreadores ilimitada
+@nv-shader-cache.use	Menos tirones en juegos a los que vuelves.
+@nv-telemetry.desc	El controlador no envía datos de uso a NVIDIA.
+@nv-telemetry.name	Desactivar la telemetría de NVIDIA
+@nv-texture-normal.desc	Lo que NVIDIA elige para todas las tarjetas.
+@nv-texture-normal.name	Filtrado de texturas normal
+@nv-texture-sharp.breaks	Cuesta un poco por ciento de FPS en tarjetas viejas.
+@nv-texture-sharp.desc	Las texturas más limpias.
+@nv-texture-sharp.name	Filtrar texturas con más calidad
+@nv-texture.breaks	El suelo y las paredes lejanas se ven algo peor.
+@nv-texture.desc	La calidad de filtrado pasa a Alto rendimiento.
+@nv-texture.name	Filtrar texturas para ir más rápido
+@nv-texture.use	Un poco por ciento en tarjetas viejas, casi nada en nuevas.
+@nv-threaded.desc	El controlador reparte su trabajo entre varios núcleos.
+@nv-threaded.name	Forzar la optimización multihilo en OpenGL
+@nv-threaded.use	Solo importa en juegos OpenGL como Minecraft Java y emuladores antiguos.
+@nv-threads-auto.desc	El controlador decide para cada juego.
+@nv-threads-auto.name	Hilos de OpenGL automáticos
+@nv-threads-off.desc	Vale la pena probarlo si un juego OpenGL va a tirones o se cierra.
+@nv-threads-off.name	Desactivar la optimización multihilo
+@nv-vsync-fast.breaks	Con pocos FPS el movimiento puede verse irregular.
+@nv-vsync-fast.desc	Sin cortes y con poco retardo cuando los fotogramas llegan mucho más rápido de lo que la pantalla muestra.
+@nv-vsync-fast.name	Usar Fast Sync
+@nv-vsync-game.desc	Cada juego usa su propio ajuste.
+@nv-vsync-game.name	Que el juego decida la sincronización vertical
+@nv-vsync-off.breaks	La imagen puede cortarse en escenas rápidas.
+@nv-vsync-off.desc	Los fotogramas llegan a la pantalla sin esperar.
+@nv-vsync-off.name	Desactivar la sincronización vertical
+@nv-vsync-off.use	El menor retardo, lo habitual en shooters.
+@nv-vsync-on.breaks	El ratón responde más tarde, salvo con G-SYNC y límite de fotogramas.
+@nv-vsync-on.desc	Sin cortes de imagen en ningún juego.
+@nv-vsync-on.name	Activar la sincronización vertical
+@office-copilot.desc	Se quitan los botones de Word, Excel, PowerPoint y OneNote.
+@office-copilot.name	Desactivar Copilot en Office
+@office-telemetry.desc	Word, Excel y los demás no envían datos de uso.
+@office-telemetry.name	Desactivar la telemetría de Office
+@online-speech.breaks	El dictado con Win+H deja de funcionar.
+@online-speech.desc	Tu voz no va a los servidores de Microsoft.
+@online-speech.name	No enviar la voz a la nube
+@paint-ai.breaks	También se va el botón de quitar el fondo.
+@paint-ai.desc	Se quitan Cocreator, el relleno y el borrado generativos.
+@paint-ai.name	Desactivar la IA de Paint
+@password-reveal.desc	El icono del ojo desaparece de los campos de contraseña de Windows.
+@password-reveal.name	Ocultar el botón de mostrar contraseña
+@pcie-link.desc	El enlace con la gráfica y el SSD se mantiene al máximo.
+@pcie-link.name	Desactivar el ahorro de PCI Express
+@pcie-link.use	Quita el pequeño retardo al despertar. En algunas placas también cura bloqueos aleatorios.
+@photo-viewer.desc	El visor ligero de Windows 7 aparece en Abrir con.
+@photo-viewer.name	Recuperar el Visualizador de fotos de Windows
+@plan-balanced.desc	El predeterminado de Windows, frena la CPU cuando hay poco que hacer.
+@plan-balanced.name	Volver al plan Equilibrado
+@plan-balanced.use	La opción más silenciosa y fresca para el día a día.
+@plan-high.breaks	Gasta más energía, la batería del portátil dura menos.
+@plan-high.desc	La CPU se mantiene rápida en vez de bajar entre tareas.
+@plan-high.name	Usar el plan de alto rendimiento
+@plan-high.use	El plan Equilibrado baja la velocidad y la sube al necesitarla. Esa espera desaparece. En un PC nuevo se nota poco, en uno antiguo más.
+@plan-ultimate.breaks	Gasta más y se calienta incluso en reposo.
+@plan-ultimate.desc	El plan oculto para estaciones de trabajo, nada entra en reposo.
+@plan-ultimate.name	Usar el plan de máximo rendimiento
+@plan-ultimate.use	Un paso por encima de Alto rendimiento. En juegos la diferencia casi nunca se puede medir.
+@pointer-black.desc	Se ve mejor en páginas blancas. Viene con Windows.
+@pointer-black.name	Puntero del ratón negro
+@pointer-inverted.desc	Negro sobre blanco, blanco sobre negro.
+@pointer-inverted.name	Puntero que invierte el color
+@power-throttling.breaks	Menos batería en portátiles.
+@power-throttling.desc	Los programas en segundo plano también van a toda velocidad.
+@power-throttling.name	Desactivar la limitación de energía
+@power-throttling.use	Windows frena las ventanas que no usas para ahorrar. Útil si dejas un render, un servidor o descargas de fondo.
+@prefer-ipv4.desc	IPv6 sigue activo, pero se prueba antes IPv4.
+@prefer-ipv4.name	Dar prioridad a IPv4
+@prefer-ipv4.use	Con algunos proveedores IPv6 va mal y las webs tardan en abrir. Al probar antes IPv4 esa espera se quita. Si no te pasa, no se nota.
+@previous-start.breaks	Experimental. Dejará de funcionar cuando Microsoft quite el diseño antiguo.
+@previous-start.desc	Vuelve el diseño antiguo en lugar del nuevo de una página.
+@previous-start.name	Volver al diseño anterior de Inicio
+@print-screen.desc	La tecla no abre Recortes. Win+Mayús+S sigue haciéndolo.
+@print-screen.name	Impr Pant copia toda la pantalla
+@program-inventory.desc	La lista de programas no se envía a Microsoft y se apaga la Grabación de acciones.
+@program-inventory.name	Desactivar el inventario de programas
+@recall.desc	No se captura ni se guarda tu pantalla.
+@recall.name	Desactivar Recall
+@recent-files.desc	Lo que abriste no aparece en la página de inicio.
+@recent-files.name	No listar archivos recientes en el Explorador
+@remote-assistance.desc	Si no la usas, no hace falta tenerla abierta. No toca Escritorio remoto.
+@remote-assistance.name	Desactivar la Asistencia remota
+@remote-desktop.breaks	Si te conectas a este PC por Escritorio remoto, dejará de funcionar.
+@remote-desktop.desc	Nadie puede conectarse a este PC por Escritorio remoto.
+@remote-desktop.name	Mantener apagado Escritorio remoto
+@reserved-storage.breaks	Con el disco lleno puede fallar una actualización de Windows.
+@reserved-storage.desc	Libera unos 7 GB de disco.
+@reserved-storage.name	Liberar el almacenamiento reservado
+@reserved-storage.use	Windows aparta espacio para actualizaciones y parece ocupado. Al liberarlo es tuyo. Útil en discos pequeños, como los de 128 GB.
+@rgb-lights.desc	Manda el programa propio del teclado o del ratón.
+@rgb-lights.name	Que Windows no controle las luces RGB
+@s3-sleep.breaks	Si tu BIOS no admite S3, el equipo no despierta.
+@s3-sleep.desc	Usa la suspensión clásica en vez de Modern Standby.
+@s3-sleep.name	Forzar la suspensión S3 clásica
+@scroll-bars.desc	No se afinan ni desaparecen.
+@scroll-bars.name	Mostrar siempre las barras de desplazamiento
+@search-box-hidden.desc	Puedes seguir buscando con Win y escribiendo.
+@search-box-hidden.name	Ocultar el cuadro de búsqueda
+@search-box-icon.desc	Una lupa pequeña en lugar del cuadro grande.
+@search-box-icon.name	Búsqueda solo como icono
+@search-highlights.desc	Se quitan las imágenes diarias y tendencias del cuadro de búsqueda.
+@search-highlights.name	Desactivar lo destacado de la búsqueda
+@search-webview.breaks	Experimental. La próxima actualización puede anularlo o romper la búsqueda.
+@search-webview.desc	Un interruptor oculto de Microsoft, sin documentación.
+@search-webview.name	Desactivar WebView2 en la búsqueda
+@settings-home.desc	Configuración se abre directamente en Sistema.
+@settings-home.name	Ocultar la página principal de Configuración
+@settings-suggestions.desc	La aplicación Configuración no muestra anuncios.
+@settings-suggestions.name	Desactivar las sugerencias de Configuración
+@settings-sync.breaks	Tus ajustes no llegan solos a un equipo nuevo.
+@settings-sync.desc	Tema, idioma y contraseñas no se suben a tu cuenta.
+@settings-sync.name	Desactivar la sincronización de ajustes
+@share-suggestions.desc	Las aplicaciones no instaladas no salen en la lista de compartir.
+@share-suggestions.name	Desactivar las sugerencias al compartir
+@shortcut-arrow.desc	Los accesos directos se ven como el icono del programa.
+@shortcut-arrow.name	Quitar la flecha de los accesos directos
+@shortcut-suffix.desc	Los accesos nuevos llevan solo el nombre del programa.
+@shortcut-suffix.name	No añadir Acceso directo al nombre
+@sign-in-blur.desc	El fondo se ve nítido en la pantalla de contraseña.
+@sign-in-blur.name	Quitar el desenfoque al iniciar sesión
+@sign-in-picture.desc	La imagen se va, tu color de énfasis llena la pantalla.
+@sign-in-picture.name	Color liso en la pantalla de inicio de sesión
+@silent-app-installs.desc	Las aplicaciones patrocinadas como Candy Crush no llegan solas.
+@silent-app-installs.name	Impedir instalaciones silenciosas
+@sleep-network.breaks	Las descargas y avisos se paran en suspensión.
+@sleep-network.desc	Menos calor en la mochila y menos gasto de batería en Modern Standby.
+@sleep-network.name	Cortar la red en suspensión
+@sleep-network.use	En Modern Standby el equipo sigue conectado mientras duerme y se despierta a ratos. Sin red se calienta menos en la mochila y gasta menos batería por la noche.
+@sleep-never.breaks	El PC sigue encendido hasta que lo apagues.
+@sleep-never.desc	Las descargas y renders largos no se cortan. La pantalla sí se apaga.
+@sleep-never.name	No suspender por sí solo
+@snap-layouts.desc	No salen los recuadros de diseño bajo el puntero.
+@snap-layouts.name	Desactivar los diseños del botón maximizar
+@snap-suggestions.desc	Al acoplar una ventana no pregunta por las demás.
+@snap-suggestions.name	Desactivar las sugerencias al acoplar
+@spotlight-icon.desc	Se quita el icono 'Más información sobre esta imagen'.
+@spotlight-icon.name	Ocultar el icono de Contenido destacado
+@start-all-grid.desc	Las aplicaciones salen en cuadrícula por orden alfabético.
+@start-all-grid.name	Todas las aplicaciones en cuadrícula
+@start-all-hidden.breaks	Para abrir lo que no has anclado tendrás que buscarlo.
+@start-all-hidden.desc	Inicio solo muestra lo que has anclado.
+@start-all-hidden.name	Ocultar la sección Todas las aplicaciones
+@start-all-list.desc	Las aplicaciones salen en la lista clásica.
+@start-all-list.name	Todas las aplicaciones en lista
+@start-all-pins.desc	Inicio se abre con todo lo anclado en vez de dos filas.
+@start-all-pins.name	Mostrar siempre todo lo anclado
+@start-folders.desc	Dos iconos pequeños al pie de Inicio. Sustituyen a las demás carpetas elegidas.
+@start-folders.name	Configuración y Explorador junto al botón de apagado
+@start-hibernate.desc	Guarda tu trabajo en el disco y no gasta energía. La hibernación debe estar activada.
+@start-hibernate.name	Mostrar Hibernar en el menú de apagado
+@start-more-pins.desc	Crece la parte anclada y se reduce la recomendada.
+@start-more-pins.name	Mostrar más aplicaciones ancladas
+@start-most-used.desc	Inicio ya no muestra lo que más abres.
+@start-most-used.name	Ocultar las aplicaciones más usadas
+@start-phone-panel.desc	No se ve la sección lateral de Enlace Móvil.
+@start-phone-panel.name	Desactivar el panel del móvil en Inicio
+@start-recently-added.desc	Lo recién instalado ya no sale arriba.
+@start-recently-added.name	Ocultar las aplicaciones recién añadidas
+@start-recommended.breaks	Para que funcione en Pro y Home, se le dice a Windows que es un equipo escolar.
+@start-recommended.desc	Más sitio para las aplicaciones ancladas.
+@start-recommended.name	Ocultar la sección Recomendado
+@start-site-suggestions.desc	No se sugieren webs de tu historial.
+@start-site-suggestions.name	Desactivar las webs sugeridas en Inicio
+@start-suggestions.desc	No aparecen aplicaciones sugeridas ni consejos.
+@start-suggestions.name	Desactivar las sugerencias de Inicio
+@start-user-name.desc	Tus datos de cuenta no se ven al compartir pantalla.
+@start-user-name.name	Ocultar tu nombre en Inicio
+@startup-delay.desc	Tus programas se abren en cuanto sale el escritorio.
+@startup-delay.name	Quitar el retraso del arranque
+@startup-delay.use	Windows retiene unos segundos los programas de arranque tras salir el escritorio. Esa espera se quita. Con disco duro (HDD) el escritorio puede ir pesado al principio.
+@startup-sound.desc	Windows arranca en silencio.
+@startup-sound.name	Desactivar el sonido de inicio
+@sticky-keys.desc	El atajo de teclas especiales no interrumpe el juego.
+@sticky-keys.name	Desactivar el aviso de teclas especiales
+@sticky-keys.use	Pulsar Mayús cinco veces abre un aviso que minimiza el juego. Por eso acabas en el escritorio en juegos donde se corre con Mayús.
+@storage-sense.desc	Windows no borra archivos temporales por su cuenta.
+@storage-sense.name	Desactivar el Sensor de almacenamiento
+@storage-sense.use	Cuando el disco se llena, Windows puede vaciar los temporales y la papelera sin avisar. Sin esto decides tú. No da velocidad.
+@store-search.desc	Las aplicaciones no instaladas no salen en los resultados.
+@store-search.name	Desactivar las sugerencias de la Store al buscar
+@sudo.desc	Ejecuta un comando como administrador desde la terminal, en otra ventana.
+@sudo.name	Activar el comando sudo
+@suggested-notifications.desc	No llegan avisos como 'Activa la copia de seguridad'.
+@suggested-notifications.name	Desactivar las notificaciones sugeridas
+@svc-connection-sharing.breaks	Dejan de ir la zona wifi móvil y la red de WSL e Hyper-V.
+@svc-connection-sharing.desc	El servicio SharedAccess no se ejecuta.
+@svc-connection-sharing.name	Desactivar la conexión compartida
+@svc-error-reporting.desc	WerSvc no vuelve a iniciarse.
+@svc-error-reporting.name	Desactivar el servicio de informes de errores
+@svc-fax.desc	Innecesario si no envías faxes.
+@svc-fax.name	Desactivar el servicio de fax
+@svc-insider.breaks	No llegan versiones nuevas del canal Insider.
+@svc-insider.desc	Innecesario si no recibes versiones de prueba.
+@svc-insider.name	Desactivar el servicio Insider
+@svc-inventory.desc	InventorySvc no se inicia con Windows.
+@svc-inventory.name	Que espere el inventario de compatibilidad
+@svc-inventory.use	El servicio revisa a ratos si tus programas y controladores valen para la próxima versión. En espera, ese análisis no estorba al arrancar.
+@svc-maps.desc	MapsBroker no se inicia con Windows.
+@svc-maps.name	Que espere la descarga de mapas
+@svc-maps.use	Si no tienes mapas sin conexión, este servicio no hace nada. Un servicio menos al arrancar, no esperes una diferencia visible.
+@svc-media-sharing.desc	Tu música no se comparte en la red.
+@svc-media-sharing.name	Desactivar el uso compartido del Media Player
+@svc-offline-files.desc	Solo se usan en redes de empresa.
+@svc-offline-files.name	Desactivar los archivos sin conexión
+@svc-print.breaks	Deja de imprimir, también a PDF.
+@svc-print.desc	Para equipos sin impresora.
+@svc-print.name	Desactivar el servicio de impresión
+@svc-print.use	Libera unos MB y cierra un servicio que ha tenido muchos fallos de seguridad.
+@svc-remote-registry.desc	No se puede acceder al registro por la red.
+@svc-remote-registry.name	Desactivar el registro remoto
+@svc-retail-demo.desc	RetailDemo es solo para equipos de escaparate.
+@svc-retail-demo.name	Desactivar el servicio de demostración
+@svc-search.breaks	La búsqueda en Inicio y el Explorador va bastante más lenta.
+@svc-search.desc	El disco y el procesador no analizan archivos de fondo.
+@svc-search.name	Desactivar el índice de búsqueda
+@svc-search.use	Windows revisa sin parar el contenido de tus archivos para buscar rápido. Sin eso se alivian los discos lentos y procesadores viejos, a cambio de buscar más despacio.
+@svc-sysmain.breaks	Con SSD no se nota, y los programas pueden abrir más lentos la primera vez.
+@svc-sysmain.desc	Puede resolver el uso constante al 100 por cien en discos duros (HDD).
+@svc-sysmain.name	Desactivar SysMain
+@svc-sysmain.use	SysMain carga en RAM por adelantado los programas que más usas. En un disco duro eso puede tenerlo siempre ocupado. Con SSD no ganas nada al apagarlo.
+@svc-telemetry.desc	DiagTrack es el servicio que recopila y envía los datos.
+@svc-telemetry.name	Parar el servicio de telemetría
+@svc-telemetry.use	Sin el servicio termina la recopilación que usa a ratos el disco e internet. A diario la diferencia de velocidad es pequeña, lo que ganas es privacidad.
+@svc-xbox.breaks	Game Pass, Minecraft y los juegos con cuenta Xbox no se abren.
+@svc-xbox.desc	Cuatro servicios a la vez: inicio de sesión, partidas, red y mandos.
+@svc-xbox.name	Desactivar los servicios de Xbox
+@svc-xbox.use	Estos servicios casi solo funcionan al abrir un juego de Xbox. En la RAM no se nota, es para quien no quiere servicios sin usar.
+@svchost-grouping.breaks	Si un servicio falla, caen los que comparten su proceso.
+@svchost-grouping.desc	Menos svchost en el Administrador de tareas y algo de RAM libre.
+@svchost-grouping.name	Agrupar servicios en un proceso
+@svchost-grouping.use	Con más de 3,5 GB de RAM, Windows da un proceso a cada servicio. Agruparlos acorta la lista y libera como mucho unos cientos de MB, la velocidad no cambia.
+@tailored-experiences.desc	Microsoft no crea consejos ni anuncios con tus datos de diagnóstico.
+@tailored-experiences.name	Desactivar sugerencias personalizadas
+@task-ceip.desc	Se paran las tareas programadas que recopilan datos de uso.
+@task-ceip.name	Desactivar las tareas de experiencia del cliente
+@task-compatibility.desc	No se ejecuta CompatTelRunner, que a ratos carga el procesador.
+@task-compatibility.name	Desactivar el análisis de compatibilidad
+@task-compatibility.use	Una vez al día CompatTelRunner analiza tus programas y hace un informe, y suben el disco y el procesador. Sin la tarea no llega ese frenazo.
+@task-disk-diagnostics.desc	Los datos del disco no van a Microsoft. Su propio control de salud sigue.
+@task-disk-diagnostics.name	No enviar el diagnóstico del disco
+@task-error-reports.desc	Los informes acumulados no se envían después.
+@task-error-reports.name	Desactivar los informes de errores pendientes
+@task-feedback.desc	Las tareas DmClient no se ejecutan.
+@task-feedback.name	Desactivar las tareas de opinión
+@task-maps.desc	No llegan avisos de mapas sin conexión.
+@task-maps.name	Desactivar los avisos de mapas
+@task-view.desc	Win+Tab sigue funcionando.
+@task-view.name	Ocultar el botón Vista de tareas
+@taskbar-badges.desc	La barra ya no muestra los mensajes sin leer.
+@taskbar-badges.name	Ocultar los números sobre los iconos
+@taskbar-combine-full.desc	Las ventanas van separadas hasta que se llena la barra.
+@taskbar-combine-full.name	Combinar ventanas cuando no quepan
+@taskbar-corner.desc	El extremo derecho de la barra oculta todas las ventanas, como en Windows 10.
+@taskbar-corner.name	Mostrar el escritorio al pulsar la esquina
+@taskbar-end-task.desc	Cierra un programa bloqueado sin abrir el Administrador de tareas.
+@taskbar-end-task.name	Añadir Finalizar tarea al clic derecho
+@taskbar-flashing.desc	La aplicación que pide algo se queda quieta en la barra.
+@taskbar-flashing.name	No hacer parpadear los iconos
+@taskbar-left.desc	El botón Inicio vuelve a su sitio de siempre.
+@taskbar-left.name	Alinear los iconos a la izquierda
+@taskbar-never-combine.desc	Cada ventana sale por separado con su título.
+@taskbar-never-combine.name	No combinar ventanas
+@taskbar-one-screen.desc	Los demás monitores quedan libres.
+@taskbar-one-screen.name	Mostrar la barra solo en la pantalla principal
+@taskbar-other-combine.desc	En los otros monitores las ventanas también van separadas.
+@taskbar-other-combine.name	No combinar ventanas en otras pantallas
+@taskbar-own-screen.desc	Con varios monitores, cada barra muestra sus ventanas.
+@taskbar-own-screen.name	Icono en la pantalla de su ventana
+@taskbar-pen-keyboard.desc	Ambos siguen funcionando, solo se van los iconos.
+@taskbar-pen-keyboard.name	Ocultar los botones de lápiz y teclado táctil
+@taskbar-share.desc	El botón de compartir de las vistas previas desaparece en las llamadas.
+@taskbar-share.name	No compartir ventanas desde la barra
+@taskbar-small.desc	Caben más iconos, la barra mantiene su altura.
+@taskbar-small.name	Usar iconos más pequeños en la barra
+@taskbar-thin.desc	Botones pequeños, más sitio para las ventanas.
+@taskbar-thin.name	Hacer la barra más fina
+@telemetry.breaks	Si estás en el canal Insider, dejan de llegar versiones de prueba.
+@telemetry.desc	En Home y Pro no se apaga del todo, Windows envía solo lo obligatorio.
+@telemetry.name	Reducir la telemetría al mínimo
+@teredo-off.breaks	Puede fallar el chat de grupo en juegos antiguos de Xbox.
+@teredo-off.desc	Apaga el antiguo túnel IPv6.
+@teredo-off.name	Desactivar Teredo
+@teredo-off.use	Teredo es un puente antiguo para redes sin IPv6. Apagarlo no da velocidad, quita una vía abierta al exterior.
+@transparency.desc	Ayuda con tarjetas gráficas flojas.
+@transparency.name	Desactivar la transparencia
+@transparency.use	La tarjeta gráfica calcula sin parar el desenfoque tras la barra y los menús. Con gráficos integrados va algo más fluido, con una tarjeta dedicada no se nota.
+@tray-all.desc	Nada se esconde tras la flecha.
+@tray-all.name	Mostrar todos los iconos de la bandeja
+@typing-data.desc	Lo que escribes no se guarda ni se envía para un diccionario personal.
+@typing-data.name	No recopilar lo que escribes
+@update-deferral.breaks	Las novedades de Windows llegan tarde.
+@update-deferral.desc	Una actualización defectuosa llega ya corregida.
+@update-deferral.name	Retrasar versiones 1 año y parches 4 días
+@update-notify.breaks	Los parches de seguridad también esperan tu permiso.
+@update-notify.desc	Windows avisa de que hay una actualización y te espera.
+@update-notify.name	Preguntar antes de descargar actualizaciones
+@update-off.breaks	Sin parches de seguridad, el PC es menos seguro cada mes. Puede fallar la instalación de apps de la Store y funciones de Windows. Windows puede reactivarlo, deja puesta la vigilancia.
+@update-off.desc	No se descarga ni instala nada hasta que lo deshagas.
+@update-off.name	Desactivar Windows Update
+@update-sharing.desc	Tu internet no se usa para enviar actualizaciones a otros.
+@update-sharing.name	No compartir actualizaciones
+@update-sharing.use	Tu equipo también envía a otros trozos de las actualizaciones. Sin eso la subida es toda tuya y puede haber menos picos de retardo al jugar.
+@usb-suspend.desc	Windows no corta la energía de los puertos USB que parecen inactivos.
+@usb-suspend.name	No dormir los dispositivos USB
+@usb-suspend.use	Ayuda si el ratón, el teclado o los auriculares se cortan un segundo.
+@utc-clock.breaks	Si no tienes arranque dual, no lo toques, el reloj irá mal.
+@utc-clock.desc	Acaba con el desfase horario si también arrancas Linux.
+@utc-clock.name	Tratar el reloj del equipo como UTC
+@verbose-startup.desc	Muestra el paso actual en vez de 'Espere'.
+@verbose-startup.name	Mostrar qué pasa al arrancar
+@visual-studio-telemetry.desc	Sale del programa de experiencia del cliente.
+@visual-studio-telemetry.name	Desactivar la telemetría de Visual Studio
+@voice-activation.desc	Las aplicaciones no esperan una palabra clave en segundo plano.
+@voice-activation.name	Desactivar la activación por voz
+@volume-ducking.desc	El juego y la música no bajan al hablar por Discord.
+@volume-ducking.name	No bajar otros sonidos en las llamadas
+@wallpaper-quality.desc	Windows no comprime los fondos JPEG. Vuelve a poner la imagen después.
+@wallpaper-quality.name	Fondo de pantalla a máxima calidad
+@welcome-screen.desc	La pantalla para terminar de configurar el dispositivo no vuelve.
+@welcome-screen.name	Desactivar la bienvenida tras actualizar
+@widgets.desc	Se quita el panel de noticias y tiempo, y se cierran sus procesos WebView2.
+@widgets.name	Desactivar los widgets
+@widgets.use	Aunque el panel esté cerrado, quedan abiertos varios procesos WebView2. Al desactivarlo se cierran y liberan hasta unos cientos de MB de RAM.
+@wifi-auto-connect.desc	No se conecta por su cuenta a redes públicas sugeridas.
+@wifi-auto-connect.name	No conectar solo a redes wifi abiertas
+@wifi-power.desc	Desactiva el ahorro del adaptador inalámbrico.
+@wifi-power.name	Wi-Fi a máxima potencia
+@wifi-power.use	Ping más estable por Wi-Fi. Con cable no hace nada.
+@window-shake.desc	Sujeta la barra de título y agita. Windows 11 lo desactivó.
+@window-shake.name	Agitar una ventana oculta las demás
+@window-snapping.breaks	Win+flechas tampoco funciona.
+@window-snapping.desc	Arrastrar al borde no cambia el tamaño de la ventana.
+@window-snapping.name	Desactivar del todo el acoplado de ventanas
+@windows-tips.desc	Dejan de salir avisos con consejos mientras usas el equipo.
+@windows-tips.name	Desactivar los consejos de Windows
+@wpbt.breaks	Deja de funcionar el software de rastreo del portátil.
+@wpbt.desc	El software del fabricante no vuelve solo tras formatear.
+@wpbt.name	Impedir que la BIOS instale programas
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Un Windows limpio en una ventana para probar archivos dudosos. Al cerrarlo se borra todo.
+A few seconds	Unos segundos
+A larger one means fewer stutters	Más grande, menos tirones
+A newer version was already installed.	Ya había una versión más reciente.
+A pending update will download again.	Si hay una actualización pendiente, se vuelve a descargar.
+A rule on this PC blocks it.	Una regla de este PC lo bloquea.
+A site or an address	Un sitio o una dirección
+A small directory server for testing programs.	Un pequeño servidor de directorio para pruebas.
+A wrong clock breaks sign-ins and secure sites.	Una hora incorrecta rompe inicios de sesión y sitios seguros.
+AI	IA
+AI assistant from OpenAI	Asistente de IA de OpenAI
+AI that codes in the terminal	IA que programa en la terminal
+AMD	AMD
+AMD and Intel graphics settings	Ajustes para gráficas AMD e Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Pantalla compartida de ASUS
+ASUS second screen	Segunda pantalla de ASUS
+About a minute	Alrededor de un minuto
+About this app	Sobre esta app
+Account name	Nombre de la cuenta
+Accounts, groups and automatic sign-in	Cuentas, grupos e inicio de sesión automático
+Acer registration form	Formulario de registro de Acer
+Acer support tool	Herramienta de soporte de Acer
+Active plan	Plan activo
+Adapters, IP addresses and bridges	Adaptadores, direcciones IP y puentes
+Add	Añadir
+Add a folder	Añadir una carpeta
+Add a game	Añadir juego
+Add a program	Añadir programa
+Add to the right-click menu	Añadir al menú contextual
+Added	Añadido
+Added by you	Añadido por ti
+Adds web results to Start search	Añade resultados web a la búsqueda de Inicio
+Adds your own programs to the menu of files, folders and the desktop	Añade tus programas al menú de archivos, carpetas y escritorio
+Administrator permission wasn't given.	No diste permiso de administrador.
+Ads and suggestions	Anuncios y sugerencias
+Advanced startup	Inicio avanzado
+After Explorer restarts	Al reiniciar el Explorador
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Tras formatear, abre la lista y recupera tus programas de una vez. Guarda nombres y versiones, no tus archivos ni ajustes.
+After a restart	Al reiniciar el equipo
+After signing out and in	Al cerrar sesión y volver a entrar
+Alarms, timer and focus	Alarmas, temporizador y concentración
+All	Todo
+All accounts, new ones too.	Todas las cuentas, también las nuevas.
+All of Microsoft's expert tools	Todas las herramientas expertas de Microsoft
+Allowed programs and rules	Programas permitidos y reglas
+Always	Siempre
+Amazon cloud from the terminal	La nube de Amazon desde la terminal
+Android app development	Desarrollo para Android
+Animations	Animaciones
+Anisotropic filtering	Filtrado anisotrópico
+Another DNS address	Otra dirección DNS
+Another install is running. Wait for it to finish.	Hay otra instalación en curso. Espera a que termine.
+Another system inside Windows	Otro sistema dentro de Windows
+Anthropic's AI assistant	Asistente de IA de Anthropic
+Anti-cheat. Games that need it won't start without it.	Antitrampas. Los juegos que lo necesitan no se abren sin él.
+Antivirus	Antivirus
+App	Aplicación
+App Installer {0}	Instalador de aplicación {0}
+App caches	Cachés de aplicaciones
+App path	Ruta de la aplicación
+Appearance	Apariencia
+Applied	Aplicado
+Applied settings	Ajustes aplicados
+Apply	Aplicar
+Apply recommended	Aplicar los recomendados
+Apply what suits that PC	Aplicar lo que le va a ese equipo
+Apply what this PC has now	Aplicar lo que tiene ahora este equipo
+Apply {0} change|Apply {0} changes	Aplicar {0} cambio|Aplicar {0} cambios
+Apply {0} setting|Apply {0} settings	Aplicar {0} ajuste|Aplicar {0} ajustes
+Applying	Aplicando
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Las apps se instalan con WinGet, una parte de Windows que falta aquí. RustDebloat puede traerla de Microsoft. Tu selección se queda.
+Apps to install	Apps para instalar
+Apps to remove	Aplicaciones que se quitan
+Apps to update	Apps para actualizar
+Archive	Archivo comprimido
+Arranging windows	Disposición de ventanas
+Ask every time	Preguntar siempre
+Asking GitHub	Consultando GitHub
+Asking Windows which features are on	Preguntando a Windows qué está activado
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Pregunta en cada inicio si RustDebloat (GitHub) o tus apps (WinGet) tienen una versión nueva. No se descarga nada hasta que lo pidas.
+At the first sign-in	En el primer inicio de sesión
+Audio	Audio
+Auto	Auto
+Automatic	Automático
+Automatic registry backup	Copia automática del registro
+BIOS	BIOS
+BIOS version	Versión de la BIOS
+Background part of Vantage	Parte en segundo plano de Vantage
+Background services and scheduled tasks	Servicios en segundo plano y tareas programadas
+Backs up the whole PC	Hace copia de todo el PC
+Balanced	Equilibrado
+Balanced, adjusted to this PC and to what you use on it.	Equilibrado, ajustado a este equipo y a lo que usas en él.
+Battery	Batería
+Before and after	Antes y después
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Antes y después muestra el arranque y el espacio libre. La RAM se fue, solo dependía de las apps abiertas
+Best picture	Mejor imagen
+Better editing in Command Prompt	Mejor edición en el Símbolo del sistema
+Better looking folder listing	Listado de carpetas más claro
+Bing Search	Búsqueda de Bing
+Bing Translator	Traductor de Bing
+Black	Negro
+Blocked, {0}	Bloqueado, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Bloquea un sitio en todo el equipo sin extensiones, o le pone nombre a un dispositivo de casa.
+Blocks ads and trackers by itself	Bloquea anuncios y rastreadores solo
+Blocks ads for the whole network	Bloquea anuncios en toda la red
+Blocks ads in every app	Bloquea anuncios en todas las apps
+Blocks sites or sends a name to an address, in every browser and app	Bloquea sitios o dirige un nombre a una dirección, en todos los navegadores y apps
+Boost	Refuerzo
+Boot mode	Modo de arranque
+Brightness for every monitor	Brillo de cada monitor
+Brings back the old taskbar and Start	Devuelve la barra de tareas y el Inicio antiguos
+Browser caches	Cachés de navegadores
+Browser driven by the keyboard	Navegador manejado con el teclado
+Browser made in Vietnam	Navegador hecho en Vietnam
+Browser registration	Registro de navegador
+Browser with a side panel	Navegador con panel lateral
+Browser with an AI assistant	Navegador con asistente de IA
+Browser with built-in notes	Navegador con notas integradas
+Browsers	Navegadores
+Browses folders in the terminal	Recorre carpetas en la terminal
+Build	Crear
+Building the ISO	Creando la ISO
+Builds .NET programs	Compila programas .NET
+Builds C and C++ projects	Compila proyectos en C y C++
+Builds an install ISO with your account, choices and settings in it	Crea una ISO de instalación con tu cuenta, tus decisiones y tus ajustes
+Builds and runs Java programs	Compila y ejecuta programas Java
+Builds websites from text	Crea sitios web a partir de texto
+Burns disc images	Graba imágenes de disco
+Business reports	Informes de empresa
+C and C++ editor	Editor de C y C++
+C# and game code editor	Editor de C# y código de juegos
+CPU	Procesador
+Calculator	Calculadora
+Calendar	Calendario
+Calendar linked to Notion	Calendario vinculado a Notion
+Calendars and tasks in one place	Calendarios y tareas en un solo lugar
+Camera	Cámara
+Camera effects	Efectos de cámara
+Can be installed	Se puede instalar
+Can be restored from the Recycle Bin.	Se puede recuperar de la papelera.
+Can block key combinations such as Ctrl+Alt+Del.	Puede bloquear combinaciones como Ctrl+Alt+Supr.
+Can limit its own CPU, RAM and network use	Puede limitar CPU, RAM y red
+Can throw away every change on the disk at each restart.	Puede descartar todos los cambios del disco en cada reinicio.
+Can't be measured without administrator rights	No se puede medir sin permiso de administrador
+Can't be removed	No se puede quitar
+Cancel	Cancelar
+Cancel the restart	Cancelar el reinicio
+Cancelled	Cancelado
+Cancelling	Cancelando
+Card games with ads	Juegos de cartas con anuncios
+Catppuccin	Catppuccin
+Caution	Cuidado
+Changing them	Cambiarlos
+Channels for work teams	Canales para equipos de trabajo
+Charts and reports from data	Gráficos e informes a partir de datos
+Chat	Chat
+Chat and calls	Chat y llamadas
+Chat on the open Matrix network	Chat en la red abierta Matrix
+Chat that runs over e-mail	Chat que funciona por correo
+Chat without any user ID	Chat sin identificador de usuario
+Check RustDebloat now	Comprobar RustDebloat ahora
+Check for updates	Buscar actualizaciones
+Check the Windows drive	Comprobar la unidad de Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Se borra lo marcado. Las carpetas van a la papelera y se guarda copia de lo que se quite del registro.
+Checking	Comprobando
+Checking system files	Comprobando archivos del sistema
+Checking the Windows image	Comprobando la imagen de Windows
+Checking {0}	Comprobando {0}
+Checks and formats Python code	Revisa y formatea código Python
+Checks and formats web code	Revisa y formatea código web
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Comprueba la imagen de Windows con DISM, la repara desde Windows Update si está dañada y luego revisa todos los archivos del sistema con SFC. No toca tus archivos ni programas.
+Checks your English writing	Revisa lo que escribes en inglés
+Choose	Elegir
+Choose your language	Elige tu idioma
+Chromium compiled for speed	Chromium compilado para ir rápido
+Chromium with an ad blocker	Chromium con bloqueador de anuncios
+Chromium with more tab options	Chromium con más opciones de pestañas
+Chromium without Google services	Chromium sin servicios de Google
+Chromium-based, with a built-in translator	Basado en Chromium, con traductor
+Clang and other compiler tools	Clang y otras herramientas de compilación
+Classic Start menu	Menú Inicio clásico
+Classic Windows tools	Herramientas clásicas de Windows
+Classic browser for older PCs	Navegador clásico para PC antiguos
+Cleaning: {0}	Limpiando: {0}
+Cleans the disk	Limpia el disco
+Cleanup	Limpieza
+Cleanup finished	Limpieza terminada
+Clear	Vaciar
+Clear history	Vaciar el historial
+Clear selection	Borrar selección
+Clear the DNS cache	Vaciar la caché de DNS
+Clear the print queue	Vaciar la cola de impresión
+Clears standby memory	Vacía la memoria en espera
+Click a group to see what's inside and pick items one by one.	Pulsa un grupo para ver su contenido y elegir uno a uno.
+Client for Apple Music	Cliente de Apple Music
+Client for Facebook Messenger	Cliente de Facebook Messenger
+Client for Soulseek	Cliente de Soulseek
+Clipboard history with tabs	Historial del portapapeles con pestañas
+Clock	Reloj
+Clocks, meters and skins on the desktop	Relojes y medidores en el escritorio
+Close	Cerrar
+Close RustDebloat and try again.	Cierra RustDebloat e inténtalo de nuevo.
+Close the apps first. Windows may ask for permission for each one.	Cierra antes las apps. Windows puede pedir permiso para cada una.
+Cloud folder	Carpeta en la nube
+Cloud folder on your own server	Carpeta en tu propia nube
+Cloud storage	Almacenamiento en la nube
+Cloudflare's free tunnel, 1.1.1.1	Túnel gratuito de Cloudflare, 1.1.1.1
+Code editor with AI	Editor de código con IA
+Code editor with add-ons	Editor de código con extensiones
+Codecs and the media base that many programs and games use.	Códecs y base multimedia que usan muchos programas y juegos.
+Collects and sorts design files	Reúne y ordena archivos de diseño
+Collects sources for papers	Reúne fuentes para trabajos
+Colour theme	Tema de color
+Coloured prompt for every shell	Línea de comandos en color para cualquier shell
+Colours, animations and visual effects	Colores, animaciones y efectos
+Command	Comando
+Command line	Línea de comandos
+Command line with tabs	Línea de comandos con pestañas
+Compares files and folders	Compara archivos y carpetas
+Compilers without the editor	Compiladores sin el editor
+Computer Management	Administración de equipos
+Connected adapters	Adaptadores conectados
+Connects to cloud PCs	Conexión a equipos en la nube
+Connects to printers by web address. Some network printers use it.	Conecta con impresoras por dirección web. La usan algunas impresoras de red.
+Connects with .ovpn files	Se conecta con archivos .ovpn
+Contact, calendar and file shortcuts	Accesos a contactos, calendario y archivos
+Containers	Contenedores
+Containers and Kubernetes on your PC	Contenedores y Kubernetes en tu PC
+Containers without Docker	Contenedores sin Docker
+Containers, needs WSL or Hyper-V	Contenedores, necesita WSL o Hyper-V
+Continue in background	Seguir en segundo plano
+Control Panel	Panel de control
+Control another PC from afar	Controla otro PC a distancia
+Controls Kubernetes clusters	Controla clústeres de Kubernetes
+Controls lights of many brands	Controla luces de muchas marcas
+Controls processor core parking	Controla el aparcado de núcleos del procesador
+Converts and shrinks videos	Convierte y reduce vídeos
+Converts between document formats	Convierte entre formatos de documento
+Converts many images at once	Convierte muchas imágenes a la vez
+Converts sound and video by command	Convierte audio y vídeo por comandos
+Converts sound files and rips CDs	Convierte audio y extrae CD
+Converts video, sound and pictures	Convierte vídeo, sonido e imágenes
+Copies audio CDs without errors	Copia CD de audio sin errores
+Copies files between clouds	Copia archivos entre nubes
+Copies files faster and checks them	Copia archivos más rápido y los comprueba
+Copies text out of pictures	Copia texto de las imágenes
+Copilot+ promo app	Aplicación promocional de Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall y los botones de IA añadidos a los programas
+Couldn't add the game	No se pudo añadir el juego
+Couldn't build the ISO	No se pudo crear la ISO
+Couldn't delete	No se pudo borrar
+Couldn't delete: {0}. It may be in use, restart and search again from History.	No se pudo borrar: {0}. Puede estar en uso, reinicia y vuelve a buscar desde Historial.
+Couldn't look for leftovers	No se pudieron buscar restos
+Couldn't make a restore point, nothing was changed. Windows says: {0}	No se pudo crear el punto de restauración, no se ha cambiado nada. Windows dice: {0}
+Couldn't open the Store	No se pudo abrir la Store
+Couldn't open the folder	No se pudo abrir la carpeta
+Couldn't open the installer	No se pudo abrir el instalador
+Couldn't open the page	No se pudo abrir la página
+Couldn't open the window	No se pudo abrir la ventana
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	No se pudo preparar la carpeta {0}. Si no la creó un administrador, mira dentro y bórrala.
+Couldn't read a value in the undo record: {0}	No se pudo leer un valor del registro para deshacer: {0}
+Couldn't read the file	No se pudo leer el archivo
+Couldn't read the undo record: {0}	No se pudo leer el registro para deshacer: {0}
+Couldn't save	No se pudo guardar
+Couldn't start the game	No se pudo abrir el juego
+Couldn't write the undo record: {0}	No se pudo escribir el registro para deshacer: {0}
+Crash dump	Volcado de error
+Crash dumps	Volcados de errores
+Creates and edits fonts	Crea y edita fuentes
+Creates and fixes subtitles	Crea y corrige subtítulos
+Cross Device Experience	Experiencia entre dispositivos
+Customize	Personalizar
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Página Personalizar con 65 ajustes nuevos: menú contextual, barra de tareas, Inicio, Explorador y escritorio
+Customizes the right-click menu	Personaliza el menú contextual
+Cuts videos without quality loss	Corta vídeos sin perder calidad
+DJ mixing	Mezclas de DJ
+DNS servers	Servidores DNS
+DNS speed	Velocidad del DNS
+DNS that blocks ads and trackers	DNS que bloquea anuncios y rastreadores
+Data Center Bridging	Puente de centro de datos
+Database client	Cliente de bases de datos
+Database server	Servidor de bases de datos
+Date and time	Fecha y hora
+Date, number and currency formats	Formatos de fecha, número y moneda
+Dead entry left in the uninstall list: {0}	Entrada muerta en la lista de desinstalación: {0}
+Debugger for Windows programs	Depurador de programas de Windows
+Default image viewer	Visor de imágenes predeterminado
+Defender's tray icon. Protection stays on but you won't see its warnings.	El icono de Defender. La protección sigue, pero no verás sus avisos.
+Delete	Borrar
+Delete selected	Borrar lo seleccionado
+Delete {0}	Borrar {0}
+Delete {0}?	¿Borrar {0}?
+Deletes files beyond recovery	Borra archivos sin posibilidad de recuperarlos
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Borra los iconos y miniaturas guardados. Windows los vuelve a crear al abrir carpetas.
+Deleting	Borrando
+Deleting leftovers	Eliminando restos
+Deleting {0} leftovers	Eliminando restos de {0}
+Delivery Optimization cache	Caché de Optimización de distribución
+Dell drivers and support	Controladores y soporte de Dell
+Dell software delivery	Entrega de software de Dell
+Design	Diseño
+Designs circuit boards	Diseña placas de circuito
+Designs from ready templates	Diseños a partir de plantillas
+Desktop	Escritorio
+Desktop shortcut	Acceso directo en el escritorio
+Detailed task manager	Administrador de tareas detallado
+Developer	Desarrollo
+Develops raw photos	Revela fotos RAW
+Device Manager	Administrador de dispositivos
+Devices and Printers	Dispositivos e impresoras
+Different DNS servers for apps	Servidores DNS distintos para cada app
+Digital painting	Pintura digital
+DirectPlay	DirectPlay
+Discontinued chat app	Aplicación de chat cerrada
+Disk	Disco
+Disk Management	Administración de discos
+Disk cleanup can't be undone.	La limpieza de disco no se puede deshacer.
+Disk image	Imagen de disco
+Disk space	Espacio en disco
+Disk use as coloured blocks	Uso del disco en bloques de color
+Disks, users, events and tasks in one window	Discos, usuarios, eventos y tareas en una ventana
+Document	Documento
+Documents	Documentos
+Documents from text, simpler than LaTeX	Documentos desde texto, más fácil que LaTeX
+Documents, tables and slides	Documentos, hojas de cálculo y diapositivas
+Don't have one?	¿No tienes una?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Se descarga de su editor, se comprueba y se instala sobre la anterior. Cierra antes la app.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Se descarga de su editor, se verifica y se instala sin preguntas. Windows puede pedir permiso.
+Downloaded update files	Archivos de actualización descargados
+Downloading {0}	Descargando {0}
+Downloads	Descargas
+Downloads and chats with local AI models	Descarga y usa modelos de IA locales
+Downloads many files from hosting sites	Descarga muchos archivos de una vez
+Downloads videos from the command line	Descarga vídeos por comandos
+Dracula	Dracula
+Drawing and simple editing	Dibujo y edición sencilla
+Drawing without distractions	Dibujo sin distracciones
+Draws diagrams offline	Dibuja diagramas sin conexión
+Draws graphs from text	Dibuja grafos a partir de texto
+Drive health and temperature	Salud y temperatura del disco
+Driver default	Valores del driver
+Driver for Wacom tablets	Controlador para tabletas Wacom
+Driver for many drawing tablets	Controlador para muchas tabletas gráficas
+Driver settings for all games, the same ones as in AMD Software	Ajustes del controlador para todos los juegos, los mismos de AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Ajustes del controlador para todos los juegos, los mismos de Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Ajustes del controlador para todos los juegos, los mismos del Panel de control de NVIDIA
+Driver. If you remove it, its hardware may not work properly.	Controlador. Si lo quitas, su hardware puede no funcionar bien.
+Drivers and hardware	Controladores y hardware
+Drivers and runtimes	Controladores y componentes
+During setup	Durante la instalación
+E-book library and converter	Biblioteca y conversor de libros
+E-mail for several accounts	Correo para varias cuentas
+E-mail, calendar and contacts	Correo, calendario y contactos
+Each one says what it does and asks before it starts	Cada una dice qué hace y pregunta antes de empezar
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Versión temprana y sin firmar, Windows puede avisar. Ocupa el lugar de la barra de tareas hasta que lo cierres.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Versión temprana y sin firmar. Desactiva Windows Search, oculta la barra de tareas y puede reemplazar el Explorador. Crea antes un punto de restauración.
+Easier control of the Windows firewall	Control más fácil del firewall de Windows
+Echo, daytime and similar test services.	Echo, daytime y otros servicios de prueba.
+Edge isn't installed	Edge no está instalado
+Edit	Editar
+Editor for R	Editor de R
+Editor for the terminal	Editor para la terminal
+Edits and converts PDFs	Edita y convierte PDF
+Edits images from the command line	Edita imágenes desde la línea de comandos
+Edits the tags of music files	Edita las etiquetas de la música
+Empty command	Comando vacío
+Encrypted backups to the cloud	Copias cifradas en la nube
+Encrypted chat and calls	Chat y llamadas cifrados
+Encrypted cloud storage	Almacenamiento cifrado en la nube
+Encrypted e-mail	Correo cifrado
+Encrypted mail app	Correo cifrado
+Encrypted notes	Notas cifradas
+Encrypted passwords and mail aliases	Contraseñas cifradas y alias de correo
+Encrypts cloud folders	Cifra carpetas en la nube
+Encrypts drives and folders	Cifra discos y carpetas
+Encrypts files and e-mail	Cifra archivos y correos
+Encrypts single files	Cifra archivos sueltos
+End-to-end encrypted messages and calls	Mensajes y llamadas cifrados
+Engine for 2D games	Motor para juegos 2D
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Amplía imágenes con IA
+Environments for any language	Entornos para cualquier lenguaje
+Error and warning records of Windows	Registros de errores y avisos de Windows
+Errors on {0} were found and fixed	Se encontraron y corrigieron errores en {0}
+Event Viewer	Visor de eventos
+Every background service and how it starts	Todos los servicios en segundo plano y cómo se inician
+Every program in the list is already on this PC.	Todos los programas de la lista ya están en este equipo.
+Every sensor in the PC	Todos los sensores del PC
+Everyone	Todos
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Todo lo de Ligero, y además se van Copilot, los widgets y las apps preinstaladas.
+Everything in it is already applied or doesn't exist on this PC.	Todo lo que contiene ya está aplicado o no existe en este equipo.
+Everything in this selection is already applied.	Todo lo de esta selección ya está aplicado.
+Everything that starts with Windows	Todo lo que arranca con Windows
+Everything waiting to be printed is deleted.	Se borra todo lo que espera para imprimirse.
+Experimental browser engine written in Rust	Motor de navegador experimental en Rust
+Explorer must restart for the taskbar changes, open folders will close.	Para la barra de tareas hay que reiniciar el Explorador, las carpetas abiertas se cierran.
+Explorer restarts and open folders close.	El Explorador se reinicia y se cierran las carpetas abiertas.
+Explorer's image previews. Rebuilt when needed.	Vistas previas del Explorador. Se crean de nuevo cuando hacen falta.
+Export	Exportar
+Family	Family
+Fast	Rápido
+Fast JavaScript runtime	Entorno JavaScript rápido
+Fast VPN tunnel to your own server	Túnel rápido a tu servidor
+Fast code editor written in Rust	Editor de código rápido en Rust
+Fast remote desktop for games	Escritorio remoto rápido para juegos
+Faster downloads	Descargas más rápidas
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Uso compartido más rápido con tarjetas RDMA. En casa no hace nada.
+Features and repair	Extras y reparación
+Feedback Hub	Centro de opiniones
+Fewer frames while nothing moves	Menos fotogramas cuando nada se mueve
+File	Archivo
+File Explorer	Explorador de archivos
+File list, left pane and what opens first	Lista de archivos, panel izquierdo y carpeta inicial
+File manager in the terminal	Explorador en la terminal
+File manager with columns	Gestor de archivos con columnas
+File manager with four panels	Gestor de archivos con cuatro paneles
+File manager with tabs	Gestor de archivos con pestañas
+File manager with tabs and panes	Explorador con pestañas y paneles
+File manager with two panels	Gestor de archivos con dos paneles
+File or link type	Tipo de archivo o enlace
+Files	Archivos
+Files games compile for your graphics card.	Archivos que los juegos compilan para tu tarjeta gráfica.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	No se pueden cambiar los archivos de esta carpeta: {0} Mueve RustDebloat.exe a otra carpeta e inténtalo de nuevo.
+Files on a server over SFTP	Archivos del servidor por SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Archivos acumulados por Discord, Steam y similares. Tus sesiones siguen abiertas.
+Files you deleted that still take up space.	Archivos borrados que aún ocupan espacio.
+Files you downloaded. None are selected for you, you tick them one by one.	Los archivos que has descargado. Ninguno se elige por ti, los marcas uno a uno.
+Films and series gathered in one place	Películas y series en un sitio
+Find leftovers	Buscar restos
+Finds Intel driver updates	Busca actualizaciones de controladores Intel
+Finds and changes code by structure	Busca y cambia código por su estructura
+Finds and fixes music tags by itself	Busca y corrige solo las etiquetas de música
+Finds anything in the terminal	Encuentra cualquier cosa en la terminal
+Finds damaged system files and puts healthy copies back.	Encuentra archivos del sistema dañados y pone copias sanas.
+Finds duplicate files	Encuentra archivos duplicados
+Finds files as you type	Encuentra archivos mientras escribes
+Finds files with a short command	Encuentra archivos con un comando corto
+Finds missing drivers	Encuentra controladores que faltan
+Finds what makes sound crackle	Encuentra por qué cruje el sonido
+Finds where a connection slows down	Encuentra dónde se frena una conexión
+Firefox for older Windows versions	Firefox para versiones antiguas de Windows
+Firefox with extra tools for web developers	Firefox con herramientas para desarrolladores web
+Firefox with slower, long-term updates	Firefox con actualizaciones más espaciadas
+Firefox with telemetry removed	Firefox sin telemetría
+Firefox-based, blocks trackers	Basado en Firefox, bloquea rastreadores
+Firefox-based, keeps older add-ons working	Basado en Firefox, admite complementos antiguos
+Firefox-based, with side panels and workspaces	Basado en Firefox, con paneles y espacios
+Firefox-based, with vertical tabs	Basado en Firefox, con pestañas verticales
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Se borran las IP fijas y quizá haya que reinstalar los programas de VPN.
+Flash cards for memorising	Tarjetas para memorizar
+Folder	Carpeta
+Folders	Carpetas
+Food	Cocina
+For Minecraft Java and old emulators	Minecraft Java y emuladores
+For Start or Explorer search that misses files.	Si la búsqueda de Inicio o del Explorador no encuentra archivos.
+For Terraria-era games	Para juegos de la época de Terraria
+For a document that is stuck and blocks the printer.	Para un documento atascado que bloquea la impresora.
+For a site that moved but still opens the old address.	Para un sitio que se ha mudado y sigue abriendo la dirección antigua.
+For fullscreen games that can't choose it	Para juegos sin esa opción
+For internet that is connected but doesn't work.	Para cuando hay conexión pero Internet no funciona.
+For modems and switches, or to test whether a port is open.	Para módems y switches, o para probar si un puerto está abierto.
+For old web applications that run in IIS.	Para aplicaciones web antiguas en IIS.
+For older programs, no longer updated	Para programas antiguos, sin actualizaciones
+For printers that sit behind a Unix print server.	Para impresoras tras un servidor de impresión Unix.
+For programs that can't connect because of an old rule.	Para programas que no conectan por una regla antigua.
+For programs written with .NET 10	Para programas con .NET 10
+For programs written with .NET 8	Para programas con .NET 8
+For the startup time, restart the PC and press Measure again.	Para el tiempo de inicio, reinicia el equipo y pulsa Medir de nuevo.
+For this game only	Solo para este juego
+For updates that are stuck or keep failing.	Para actualizaciones atascadas o que fallan siempre.
+For wrong, blank or old icons.	Para iconos erróneos, en blanco o antiguos.
+Found on this PC, not in the list	Está en este PC, no en la lista
+Frame rate cap	Límite de fotogramas
+Free Word, Excel and PowerPoint alternative	Alternativa libre a Word y Excel
+Free disk space	Espacio libre en disco
+Free music studio	Estudio de música gratuito
+Free video editor	Editor de vídeo gratuito
+Full environment for C#, C++ and games	Entorno completo para C#, C++ y juegos
+Full hardware and driver list	Lista completa de hardware y controladores
+Fully gone after a restart.	Desaparece del todo al reiniciar.
+Gain	Mejora
+Game	Juego
+Game Pass and Xbox library	Game Pass y biblioteca de Xbox
+Games	Juegos
+Games and other programs rely on this, some may stop opening if you remove it.	Juegos y otros programas dependen de esto, alguno podría dejar de abrirse.
+Games may stutter on first launch, then it settles.	Los juegos pueden ir a tirones la primera vez, luego se arregla.
+Gaming	Juegos
+Get Help	Obtener ayuda
+Gets new Discord features early	Recibe antes las novedades de Discord
+Gets new Discord features first, may be unstable	Recibe primero las novedades de Discord, puede ser inestable
+Gets new VS Code features first	Recibe primero las novedades de VS Code
+Getting it back	Recuperación
+Getting ready to restart	Preparando el reinicio
+Git in the right-click menu	Git en el menú contextual
+Git in the terminal	Git en la terminal
+Git with windows and buttons	Git con ventanas y botones
+GitHub from the command line	GitHub por comandos
+GitHub's request limit is reached. Try again at {0}.	Límite de consultas de GitHub alcanzado. Prueba de nuevo a las {0}.
+Globe with satellite pictures	Globo terráqueo con imágenes de satélite
+Go editor	Editor de Go
+Go language	Lenguaje Go
+Goes from Downloads to the Recycle Bin	Va de Descargas a la papelera
+Google cloud from the terminal	La nube de Google desde la terminal
+Google's cloud storage as a drive	La nube de Google como unidad
+Graphics card clock, fan and in-game overlay	Reloj, ventilador y datos en el juego
+Graphics card details	Detalles de la gráfica
+Graphics driver	Controlador gráfico
+Graphite	Grafito
+Groups desktop icons	Agrupa los iconos del escritorio
+Gruvbox	Gruvbox
+HOSTS file	Archivo HOSTS
+HP PC Hardware Diagnostics	Diagnóstico de hardware HP
+HP break reminder	Recordatorio de descansos de HP
+HP data permissions	Permisos de datos de HP
+HP device settings	Ajustes de dispositivos HP
+HP drivers and support	Controladores y soporte de HP
+HP fan and light control	Ventiladores y luces de HP
+HP file transfer	Transferencia de archivos de HP
+HP hardware test	Prueba de hardware de HP
+HP promotion	Promoción de HP
+HP registration form	Formulario de registro de HP
+HP security tool	Herramienta de seguridad de HP
+Hand-drawn 2D animation	Animación 2D dibujada a mano
+Handwriting and sketches	Escritura a mano y bocetos
+Handwriting on PDFs	Escritura a mano sobre PDF
+Health	Salud
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Ayuda a algunos juegos antiguos que van a tirones a pantalla completa. Déjalo apagado si el tuyo va bien.
+Hex editor	Editor hexadecimal
+Hex editor for experts	Editor hexadecimal para expertos
+Hidden driver settings for each game	Ajustes ocultos del controlador por juego
+Hides controllers from games	Oculta mandos a los juegos
+Hides who you are and where you connect from	Oculta quién eres y desde dónde te conectas
+High	Alto
+High CPU priority	Prioridad alta de CPU
+High impact	Impacto alto
+High performance power plan	Plan de energía de alto rendimiento
+Highest	Máxima
+History	Historial
+Home	Inicio
+How fine curved surfaces are in older games	Lo finas que son las superficies curvas en juegos antiguos
+How it installs	Instalación
+How it updates	Cómo se actualiza
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Lo que tarda cada servidor en responder a este equipo, menos es mejor. Cambia lo rápido que empiezan a abrirse las webs, no tu velocidad de descarga.
+How long frames wait before they are drawn	Cuánto espera cada fotograma
+How sharp distant floors and walls are	La nitidez de lo lejano
+How the internet connection is made	Cómo se establece la conexión a internet
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL y Windows Sandbox la necesitan (SVM en AMD, VT-x en Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH y partes de servidor
+ID	Identificador
+IRC chat client	Cliente de chat IRC
+ISO file	Archivo ISO
+Icons, shortcuts and wallpaper	Iconos, accesos directos y fondo
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Si los módulos se venden como más rápidos, activa el perfil de memoria (XMP, EXPO o DOCP) en la BIOS.
+If you're investigating a crash, the evidence goes.	Si investigas un fallo, se pierden las pruebas.
+Image	Imagen
+Image viewer with quick edits	Visor de imágenes con edición rápida
+Image viewer without buttons	Visor de imágenes sin botones
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Imágenes y scripts guardados por las webs. Tu historial, contraseñas y sesiones se quedan.
+In the Recycle Bin	En la papelera
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Incluye 2.0 y 3.0. Muchos programas anteriores a 2012 no abren sin él.
+Independent browser with its own engine	Navegador independiente con motor propio
+Indexing takes much more CPU time.	La indexación consume mucha más CPU.
+Informative prompt for any shell	Prompt informativo para cualquier shell
+Install	Instalar
+Install RustDebloat	Instalar RustDebloat
+Install WinGet	Instalar WinGet
+Install and update	Instalar y actualizar
+Install apps needs WinGet. Use this if it's missing or gives errors.	Instalar apps necesita WinGet. Úsalo si falta o da errores.
+Install folder	Carpeta de instalación
+Install on PCs Windows 11 doesn't support	Instalar en equipos no compatibles con Windows 11
+Install {0}	Instalar {0}
+Install {0} app|Install {0} apps	Instalar {0} aplicación|Instalar {0} aplicaciones
+Installed	Instalado
+Installed on	Instalado el
+Installed on this PC	Instalada en este PC
+Installing apps	Instalando apps
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Al instalar aceptas la licencia de cada app. Windows puede pedir permiso para cada una.
+Installing means you accept its licence terms.	Al instalarla aceptas su licencia.
+Installing {0}	Instalando {0}
+Installs IntelliJ, PyCharm, Rider and others	Instala IntelliJ, PyCharm, Rider
+Installs NVIDIA drivers without extras	Instala controladores NVIDIA sin añadidos
+Installs Rust and keeps it current	Instala Rust y lo mantiene al día
+Installs apps on Kubernetes	Instala apps en Kubernetes
+Intel	Intel
+Interface design that works offline	Diseño de interfaces sin conexión
+Interface design with others	Diseño de interfaces en equipo
+Internet	Internet
+Internet phone calls	Llamadas telefónicas por internet
+Internet printing	Impresión por Internet
+Invalid package name	Nombre de paquete no válido
+It can't be installed as administrator.	No se puede instalar como administrador.
+It goes back to how it was before RustDebloat.	Vuelve a como estaba antes de RustDebloat.
+It goes back to the value Windows comes with.	Vuelve al valor original de Windows.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Va a tu carpeta de usuario y al menú Inicio. No hace falta permiso de administrador.
+It had no uninstaller, leftovers were searched.	No tenía desinstalador, se buscaron sus restos.
+It has no uninstaller, so only leftovers are searched.	No tiene desinstalador, se buscan directamente sus restos.
+It has to be installed as administrator.	Hay que instalarlo como administrador.
+It is removed for every account on this PC, and their folders can't be checked from here.	Se quita de todas las cuentas del equipo, y sus carpetas no se pueden comprobar desde aquí.
+It needs {0} of free space there.	Necesita {0} libres ahí.
+It was already installed.	Ya estaba instalado.
+It was already up to date.	Ya estaba actualizada.
+It's no longer in the WinGet catalogue.	Ya no está en el catálogo de WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	Está en tu lista de protección, así que nada lo selecciona, quita ni cambia.
+It's open, close it first.	Está abierto, ciérralo antes.
+Items deleted here can't be recovered.	Lo que se borra aquí no se recupera.
+Its entry in the uninstall list	Su entrada en la lista de desinstalación
+Its file is gone, entry does nothing	Su archivo no existe, la entrada no hace nada
+Its installer gave an error. Try the installer from its own site.	Su instalador dio un error. Prueba con el de su propio sitio.
+Its installer is open, continue there.	Su instalador está abierto, continúa allí.
+Its installer is running	Su instalador está en marcha
+Its installer stopped with error {0}.	Su instalador se detuvo con el error {0}.
+Its own uninstaller runs without asking anything.	Su propio desinstalador funciona sin preguntar.
+Its own uninstaller window opens and you confirm there.	Se abre la ventana de su propio desinstalador y confirmas ahí.
+Its project page has no file that can be checked, nothing was downloaded.	Su página no tiene un archivo verificable, no se descargó nada.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Su desinstalador ya no existe. Se buscan los archivos que quedan y se te pregunta.
+Its updates are no longer offered	No se ofrecen más actualizaciones
+Java and Kotlin editor	Editor de Java y Kotlin
+Java and PHP editor	Editor de Java y PHP
+Java for programs and Minecraft servers	Java para programas y servidores Minecraft
+JavaScript editor	Editor de JavaScript
+JavaScript outside the browser, long support	JavaScript fuera del navegador
+JavaScript package manager	Gestor de paquetes de JavaScript
+Joins and splits MKV files	Une y divide archivos MKV
+Joins your devices in one network	Une tus dispositivos en una red
+Joins, splits and shrinks PDFs	Une, divide y reduce PDF
+Jumps to folders you use often	Salta a tus carpetas frecuentes
+Keep in mind	Ten en cuenta
+Keeps accounts	Lleva las cuentas
+Keeps passwords in a local file	Guarda contraseñas en un archivo local
+Key at power-on	Tecla al encender
+Keyboard Filter	Filtro de teclado
+Keyboard lock	Bloqueo del teclado
+Keyboard-driven text editor	Editor de texto manejado con el teclado
+Kiosk and shared PCs	Quioscos y equipos compartidos
+LG monitor installer	Instalador de monitores LG
+LPD print server	Servidor de impresión LPD
+LPR printer port	Puerto de impresora LPR
+LaTeX editor	Editor de LaTeX
+LaTeX for Windows	LaTeX para Windows
+LaTeX without writing code	LaTeX sin escribir código
+Language	Idioma
+Language for science and numbers	Lenguaje para ciencia y números
+Language for statistics	Lenguaje para estadística
+Language learning	Aprender idiomas
+Laptop: battery settings are in, the ones that drain it are out	Portátil: entran los ajustes de batería y salen los que la gastan
+Large	Grande
+Largest	Los más grandes
+Last one: {0}	El último: {0}
+Last: {0}, {1}	Último: {0}, {1}
+Later	Más tarde
+Launches apps and finds files	Abre apps y busca archivos
+Learning games for children	Juegos educativos para niños
+Leave Windows as it is	Dejar Windows como está
+Leave them	Dejarlo así
+Leftovers deleted	Restos eliminados
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Restos de programas. No toca lo cambiado en las últimas 24 horas.
+Legacy components	Componentes heredados
+Lenovo Vantage service	Servicio de Lenovo Vantage
+Lenovo drivers and battery settings	Controladores y batería de Lenovo
+Less tearing without the delay of VSync	Menos tearing sin el retraso de VSync
+Lets Moonlight connect to this PC	Permite que Moonlight se conecte a este PC
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Permite usar VirtualBox, VMware y QEMU con Hyper-V activo.
+Lets any player open almost every video	Hace que cualquier reproductor abra casi todo
+Lets only the programs you pick go online	Solo salen a internet los que elijas
+Lets programs act as a controller	Permite que un programa actúe como mando
+Lets programs add their own drives	Permite que los programas añadan unidades
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Permite devolver todo Windows al día de hoy y tarda un minuto en crearse. Sin él, los ajustes también se deshacen uno a uno en Historial.
+Licence	Licencia
+Light	Ligero
+Light Chromium with an ad blocker inside	Chromium ligero con bloqueador
+Light but complete recording studio	Estudio de grabación ligero pero completo
+Light code editor	Editor de código ligero
+Light image viewer	Visor de imágenes ligero
+Light music player	Reproductor de música ligero
+Light music player for your own files	Reproductor ligero para tu música
+Light screenshot tool	Capturas de pantalla ligeras
+Light theme	Claro
+Light torrent client	Cliente de torrents ligero
+Lighter Discord client	Cliente de Discord más ligero
+Lighter Discord client with add-ons	Cliente de Discord más ligero con extras
+Lightweight directory (AD LDS)	Directorio ligero (AD LDS)
+Linked notes kept as plain files	Notas enlazadas en archivos simples
+Links your phone and PC	Conecta tu teléfono y tu PC
+Linux (WSL) is in use on this PC and needs this.	En este equipo se usa Linux (WSL) y lo necesita.
+Linux (WSL) is in use: the virtual machine parts stay	Se usa Linux (WSL): las piezas de máquina virtual se quedan
+Linux commands for Windows	Comandos de Linux para Windows
+Linux tools and compilers for Windows	Herramientas y compiladores de Linux para Windows
+Linux tools for Windows	Herramientas de Linux para Windows
+Listed as	Aparece como
+Lists files with colours and icons	Lista archivos con colores e iconos
+Lists the devices on your network	Lista los dispositivos de tu red
+Lists the parts of your PC	Lista los componentes de tu PC
+Live streaming with ready layouts	Directos con diseños listos para usar
+Local web server with PHP	Servidor web local con PHP
+Location	Ubicación
+Lock screen, sign-in picture, sound and messages	Pantalla de bloqueo, imagen, sonido y mensajes
+Locks for PCs in shops, schools and internet cafes	Bloqueos para equipos de tiendas, escuelas y cibercafés
+Looking for leftovers	Buscando restos
+Looking for your games	Buscando tus juegos
+Looking for {0} leftovers	Buscando restos de {0}
+Looks for file system errors while Windows keeps running.	Busca errores del sistema de archivos sin parar Windows.
+Low	Bajo
+Low latency mode	Modo de baja latencia
+Low-poly 3D models	Modelos 3D de pocos polígonos
+MSI business tools	Herramientas de trabajo de MSI
+MSI fan and light control	Ventiladores y luces de MSI
+MSN finance news	Noticias financieras de MSN
+MSN health	Salud de MSN
+MSN news	Noticias de MSN
+MSN recipes	Recetas de MSN
+MSN sports	Deportes de MSN
+MSN travel	Viajes de MSN
+MSN weather	El tiempo de MSN
+Mail and Calendar	Correo y Calendario
+Mail and calendar in one place	Correo y calendario juntos
+Make a restore point first?	¿Crear antes un punto de restauración?
+Makes a Windows installation USB stick	Crea un USB de instalación
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Hace una copia modificada, tu ISO se queda como está. Escribe un nombre para tener una cuenta local sin contraseña, o déjalo vacío y Windows preguntará como siempre.
+Makes books from Markdown	Crea libros a partir de Markdown
+Makes games without code	Crea juegos sin código
+Makes the taskbar transparent	Hace transparente la barra de tareas
+Making a restore point	Creando punto de restauración
+Manages SQL Server	Administra SQL Server
+Manages iPhone and iPad	Administra el iPhone y el iPad
+Manages sources for papers	Gestiona fuentes para trabajos
+Manufacturer software	Software del fabricante
+Manufacturer tool, warranty and drivers	Herramienta del fabricante, garantía y controladores
+Manufacturer wallpaper	Fondo del fabricante
+Many AI models in one window	Muchos modelos de IA en una ventana
+Many ISO files on one USB stick	Varias ISO en un solo USB
+Many chat networks in one program	Muchas redes de chat en un programa
+Many chat services in one window	Muchos servicios de chat en una ventana
+Many remote connections in tabs	Muchas conexiones remotas en pestañas
+Map editor for 2D games	Editor de mapas para juegos 2D
+Maps	Mapas
+Maps and geographic data	Mapas y datos geográficos
+Markdown editor	Editor de Markdown
+Maths and geometry	Matemáticas y geometría
+Matrix chat client	Cliente de chat Matrix
+Maximum	Máximo
+May contain your personal data: {0}	Puede contener datos tuyos: {0}
+Measure	Medir
+Measure again	Medir de nuevo
+Measured	Medido
+Measures DNS servers from this PC and switches to the one you pick	Mide servidores DNS desde este equipo y cambia al que elijas
+Measures drive speed	Mide la velocidad del disco
+Measures internet speed	Mide la velocidad de internet
+Measures processor and graphics speed	Mide la velocidad del procesador y los gráficos
+Measures processor speed	Mide la velocidad del procesador
+Measures the speed of the whole PC	Mide la velocidad de todo el PC
+Measuring	Midiendo
+Measuring leftover files	Midiendo archivos sobrantes
+Media	Multimedia
+Media and printing	Multimedia e impresión
+Media centre for the TV	Centro multimedia para la tele
+Media features	Características multimedia
+Medium	Medio
+Meetings and chat for work and school	Reuniones para trabajo y estudios
+Memory	Memoria
+Memory dumps and error reports from crashed programs.	Copias de memoria e informes de programas que fallaron.
+Message queue (MSMQ)	Cola de mensajes (MSMQ)
+Messages and calls with your phone number	Mensajes y llamadas con tu número
+Messages synced across devices	Mensajes sincronizados entre dispositivos
+Messaging	Mensajes
+Messenger that asks for no phone number	Mensajería sin número de teléfono
+Microsoft 365 companions	Complementos de Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	La nube de Microsoft desde la terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft no lo admite fuera de Europa. Los enlaces de la búsqueda y los widgets no se abren, y una actualización puede traer Edge de vuelta. Cierra antes las ventanas de Edge.
+Microsoft offers it for free on its own site.	Microsoft la ofrece gratis en su web.
+Microsoft's AI chat	Chat de IA de Microsoft
+Microsoft's cleanup tool	Limpiador de Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	El viejo rival de Microsoft para PDF. Casi nadie lo necesita.
+Microsoft's own virtual machines, with the manager window.	Las máquinas virtuales de Microsoft, con su administrador.
+Mind maps	Mapas mentales
+Mixed Reality Portal	Portal de realidad mixta
+Mixes microphone, game and music sound	Mezcla micro, juego y música
+Mixes sound for streams	Mezcla el sonido para directos
+Mixes the sound of apps and microphones	Mezcla el sonido de apps y micrófonos
+Mobile Plans	Planes móviles
+Modern terminal	Terminal moderna
+Modern, light image viewer	Visor de imágenes moderno y ligero
+Modified	Modificado
+Money	Dinero
+Monitor brightness from the taskbar	Brillo del monitor desde la barra
+More options for the taskbar	Más opciones para la barra de tareas
+Most Windows programs run on it. Leave it on.	La mayoría de programas funcionan con él. Déjalo activado.
+Most programs and games need it	Lo piden casi todos los programas
+Motherboard	Placa base
+Mouse and keyboard	Ratón y teclado
+Moves files to servers and clouds	Mueve archivos a servidores y nubes
+Moves windows with the Alt key	Mueve ventanas con la tecla Alt
+Movies & TV	Películas y TV
+Moving wallpapers	Fondos de pantalla animados
+Music	Música
+Music and backups for iPhone	Música y copias para iPhone
+Music player for large collections	Reproductor para grandes colecciones de música
+Music player with an equaliser	Reproductor de música con ecualizador
+Music streaming	Música en streaming
+MySQL and MariaDB manager	Gestor de MySQL y MariaDB
+NFS client	Cliente NFS
+NFS file access	Acceso a archivos NFS
+NFS management tools	Herramientas de administración NFS
+NFS, old file sharing, Telnet and TFTP	NFS, uso compartido antiguo, Telnet y TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Tarjeta NVIDIA: entran sus ajustes de rendimiento
+NVIDIA driver	Controlador NVIDIA
+Name	Nombre
+Name in the menu	Nombre en el menú
+Nearly everything. A feature you use may go too.	Casi todo. Puede irse también algo que usas.
+Needed by apps made with .NET 7	Lo necesitan las apps hechas con .NET 7
+Needed by apps made with .NET 9	Lo necesitan las apps hechas con .NET 9
+Needed by apps made with .NET Core 3.1	Lo necesitan las apps hechas con .NET Core 3.1
+Needed by newer Windows apps	Lo necesitan las apps nuevas de Windows
+Needed by older programs and games	Lo necesitan programas y juegos antiguos
+Needed by some games and emulators	Lo necesitan algunos juegos y emuladores
+Needed by some web servers	Lo necesitan algunos servidores web
+Needed for Windows containers in Docker.	Necesario para contenedores de Windows en Docker.
+Needs administrator rights	Necesita permiso de administrador
+Network	Red
+Network Speed Test	Prueba de velocidad de red
+Network adapters	Adaptadores de red
+Network backup	Copia de la red
+Network connections	Conexiones de red
+Network features	Funciones de red
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	El juego en red de la época de Windows 98 y XP. Lo piden Age of Empires II y GTA San Andreas.
+Never	Nunca
+Never selected, removed or changed	Nunca se quita ni se cambia
+Never update	No actualizar nunca
+Never updated from here	Nunca se actualiza desde aquí
+New Outlook	Nuevo Outlook
+New desktop with a dock and tiling	Escritorio nuevo con dock y mosaico
+New or another PC	Equipo nuevo u otro
+New version	Versión nueva
+Newer PowerShell beside the built-in one	PowerShell más nuevo junto al incluido
+News	Noticias
+News feed in the widget panel	Noticias del panel de widgets
+News reader	Lector de noticias
+Next	Siguiente
+No	No
+No errors on {0}	Sin errores en {0}
+No games found. Add one with its .exe file.	No se han encontrado juegos. Añade uno con su archivo .exe.
+No leftovers to delete	No hay sobrantes que borrar
+No other browser is installed. Install one first or you won't be able to go online.	No hay otro navegador instalado. Instala uno antes o no podrás entrar en internet.
+No permission needed	No necesita permiso
+No publisher given	Sin editor indicado
+No recent changes.	Sin cambios recientes.
+No such address	Esa dirección no existe
+No undo record for this	No hay registro para deshacer
+None, deleted files can't be recovered.	Ninguna, lo borrado no se recupera.
+Nord	Nord
+Normal	Normal
+Not applied	Sin aplicar
+Not chosen yet	Sin elegir
+Not from here. It's either how Windows comes or its old value isn't known.	Desde aquí no. O Windows ya viene así o no se conoce el valor anterior.
+Not in WinGet, get these from their own site	No están en WinGet, descárgalos de su web
+Not installed	No instalada
+Not recognised, you may have installed it.	No la reconozco, quizá la instalaste tú.
+Notepad	Bloc de notas
+Notes and databases on your PC	Notas y bases de datos en tu PC
+Notes in a tree	Notas en forma de árbol
+Notes in plain text files	Notas en archivos de texto
+Notes linked to each other	Notas enlazadas entre sí
+Notes not saved to your account are deleted	Se borran las notas que no estén en tu cuenta
+Notes on all your devices	Notas en todos tus dispositivos
+Notes with a pen	Notas con lápiz
+Notes, tables and plans online	Notas, tablas y planes en línea
+Nothing here. What you change shows up on this page.	No hay nada. Lo que cambies aparecerá en esta página.
+Nothing is added yet.	Aún no hay nada añadido.
+Nothing is missing	No falta nada
+Nothing like that on this PC.	No hay nada parecido en este equipo.
+Nothing matches this filter.	Nada coincide con este filtro.
+Nothing special found, so it follows Balanced	Nada especial, así que sigue a Equilibrado
+Nothing to do	No hay nada que hacer
+Nothing to save	No hay nada que guardar
+Nothing was changed	No se ha cambiado nada
+Off	Desactivado
+Offered again at the next version	Vuelve con la próxima versión
+Office	Oficina
+Office files with a familiar layout	Archivos de Office con aspecto conocido
+Office promo shortcut, not Office itself	Acceso promocional de Office, no es Office
+Old 3D modelling	Modelado 3D antiguo
+Old DirectX 9 to 11 files for older games	Archivos antiguos de DirectX para juegos
+Old F8 recovery menu	Antiguo menú de recuperación F8
+Old OneNote version	Versión antigua de OneNote
+Old SMS app	Aplicación de SMS antigua
+Old Windows components	Componentes antiguos de Windows
+Old Xbox app	Aplicación de Xbox antigua
+Old chat app	Aplicación de chat antigua
+Old file sharing (SMB 1.0)	Uso compartido antiguo (SMB 1.0)
+Old files in C:\Windows\Temp.	Archivos antiguos de C:\Windows\Temp.
+Old media player, PDF and network printers	Reproductor antiguo, PDF e impresoras de red
+Old part of Game Bar	Parte antigua de Game Bar
+Old programs and games	Programas y juegos antiguos
+Old rules: {0}	Reglas anteriores: {0}
+Old scripts and some installers still call it.	Scripts viejos y algunos instaladores aún lo usan.
+Old settings: {0}	Ajustes anteriores: {0}
+Old speed test	Prueba de velocidad antigua
+Old video player	Reproductor de vídeo antiguo
+Old windows that Settings no longer shows	Ventanas antiguas que Configuración ya no muestra
+On	Activado
+On files	En archivos
+On folders	En carpetas
+On the desktop	En el escritorio
+On this PC	En este PC
+On your protection list	En tu lista de protección
+One button brings back the Windows 10 look, right-click menu included	Un botón devuelve el aspecto de Windows 10, con su menú contextual
+One mouse and keyboard for several PCs	Un ratón y un teclado para varios PC
+One of its files is in use. Close the program or restart the PC.	Uno de sus archivos está en uso. Cierra el programa o reinicia el PC.
+OneDrive isn't installed	OneDrive no está instalado
+Only for very old NAS devices, printers and Windows XP.	Solo para NAS e impresoras muy viejos y Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Solo para ti o para todas las cuentas, también las nuevas. Lo eliges antes de empezar.
+Only me	Solo yo
+Only the list forgets it.	Solo se quita de la lista.
+Only the preset goes. What it changed on this PC stays.	Solo se borra la selección. Lo que cambió en este equipo se queda.
+Only this file goes to the Recycle Bin: {0}	Solo va a la papelera este archivo: {0}
+Only when you change something	Solo cuando cambias algo
+Open	Abrir
+Open a backup	Abrir una copia
+Open a file	Abrir un archivo
+Open a list	Abrir una lista
+Open folder	Abrir carpeta
+Open history folder	Abrir carpeta del historial
+Open in Store	Abrir en la Store
+Open it from Network backup when you want these settings back.	Ábrelo desde Copia de la red cuando quieras recuperar estos ajustes.
+Open it from Program list after a format to install what is missing.	Ábrela desde Lista de programas tras formatear para instalar lo que falte.
+Open page	Abrir página
+Open project page	Abrir la página del proyecto
+Open source game engine	Motor de juegos libre
+Open source notes with sync	Notas libres con sincronización
+Open source video editor	Editor de vídeo libre
+Open source virus scanner	Antivirus de código abierto
+Open source voice chat for games	Chat de voz libre para juegos
+OpenGL threads	Hilos de OpenGL
+Opens 3D models	Abre modelos 3D
+Opens a door from the network. Use a strong password.	Abre una puerta desde la red. Usa una contraseña fuerte.
+Opens a file or folder in the program you want with two clicks.	Abre un archivo o carpeta en el programa que quieras con dos clics.
+Opens a local site to the internet	Abre un sitio local a internet
+Opens a single program in place of the desktop.	Abre un único programa en lugar del escritorio.
+Opens and creates archives	Abre y crea archivos comprimidos
+Opens and edits SQLite files	Abre y edita archivos SQLite
+Opens and packs every archive type	Abre y crea todo tipo de archivos
+Opens old test ports to the network.	Abre puertos de prueba antiguos a la red.
+Opens programs and files from a search box	Abre programas desde un buscador
+Opens shared folders on Linux servers and NAS devices.	Abre carpetas compartidas de servidores Linux y NAS.
+Options	Opciones
+Other accounts keep them.	Las demás cuentas las conservan.
+Other settings	Otros ajustes
+Others can open a terminal on this PC with your account.	Otros equipos pueden abrir una terminal en este PC con tu cuenta.
+PC Manager (old)	PC Manager (antiguo)
+PC name, performance options and environment variables	Nombre del PC, rendimiento y variables de entorno
+PDF reader with comments	Lector de PDF con comentarios
+PHP editor	Editor de PHP
+PHP language	Lenguaje PHP
+Package	Paquete
+Page layout for print	Maquetación para imprenta
+Pages, groups and buttons move softly. Off means everything appears at once.	Las páginas, los grupos y los botones se mueven con suavidad. Desactivado, todo aparece al instante.
+Paid VPN	VPN de pago
+Paid archiver	Compresor de pago
+Paid password manager for families and teams	Gestor de contraseñas de pago
+Parental controls	Control parental
+Partial	A medias
+Partitions and drive letters	Particiones y letras de unidad
+Password manager	Gestor de contraseñas
+Passwords in a file on this PC	Contraseñas en un archivo local
+Passwords on all your devices	Contraseñas en todos tus dispositivos
+Pause these apps while you play	Pausar estas apps mientras juegas
+People	Contactos
+Performance	Rendimiento
+Perl language with build tools	Lenguaje Perl con herramientas de compilación
+Permission	Permiso
+Phone Link	Enlace Móvil
+Phone as camera and file sharing	Móvil como cámara y envío de archivos
+Photo editor, free Photoshop alternative	Editor de fotos, alternativa a Photoshop
+Photo, vector and page design	Diseño de fotos, vectores y páginas
+Photos	Fotos
+Pick a program, a name and a place for it.	Elige un programa, un nombre y un lugar.
+Pick an area, draw on it, share it	Elige una zona, anota y comparte
+Pick one and it fills in the rows below.	Elige uno y rellena las filas de abajo.
+Pick one by one	Elegir uno a uno
+Pick the .exe file that starts the game.	Elige el archivo .exe que abre el juego.
+Pictures	Imágenes
+Ping and packet loss	Ping y pérdida de paquetes
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	El ping es lo que tarda una respuesta y el jitter cuánto varía. Los paquetes perdidos son los tirones que notas en juegos y llamadas.
+Pins screenshots on the screen	Fija capturas en la pantalla
+Pixel art editor	Editor de pixel art
+Plans projects	Planifica proyectos
+Plans, buttons and Fast Startup	Planes, botones e Inicio rápido
+Play	Jugar
+Playback and recording devices, sample rate, levels	Dispositivos de reproducción y grabación, muestreo, niveles
+Plays from your Jellyfin server	Reproduce desde tu servidor Jellyfin
+Plays nearly every video and audio file	Reproduce casi cualquier vídeo y audio
+Pointer, text cursor, NumLock and clipboard	Puntero, cursor, Bloq Num y portapapeles
+Portable	Portátiles
+Portable programs	Programas portátiles
+Portable programs are found and can be removed	Se encuentran los programas portátiles y se pueden quitar
+Power	Energía
+Power mode	Modo de energía
+Power options	Opciones de energía
+Power plan	Plan de energía
+Power plan, sleep and power saving of the parts	Plan de energía, suspensión y ahorro del hardware
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell se interrumpió ({0}): {1}
+Preinstalled PDF tool	Herramienta PDF preinstalada
+Preinstalled drawing app	Dibujo preinstalado
+Preinstalled gambling game	Juego de azar preinstalado
+Preinstalled game	Juego preinstalado
+Preinstalled player	Reproductor preinstalado
+Preinstalled promo	Promoción preinstalada
+Prepares models for 3D printing	Prepara modelos para impresión 3D
+Preparing {0}	Preparando {0}
+Presentation tool	Herramienta de presentaciones
+Preset	Selecciones
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Pulsar F8 al arrancar vuelve a abrir el modo seguro, como en Windows 7.
+Prints files in colour	Muestra archivos en color
+Privacy	Privacidad
+Processor and memory details	Detalles de CPU y memoria
+Program	Programa
+Program data	Datos del programa
+Program list	Lista de programas
+Program or installer	Programa o instalador
+Program settings	Ajustes del programa
+Programming and virtual machines	Desarrollo y máquinas virtuales
+Programs	Programas
+Programs Arduino boards	Programa placas Arduino
+Programs and Features	Programas y características
+Programs go with their own uninstaller, then you're asked about what's left behind.	Los programas se quitan con su propio desinstalador y luego se te pregunta por los restos.
+Projected File System	Sistema de archivos proyectado
+Promotions in Start, lock screen, Settings and Explorer	Promociones en Inicio, pantalla de bloqueo, Configuración y Explorador
+Protect	Proteger
+Protected	Protegido
+Protection list	Lista de protección
+Proxy client	Cliente de proxy
+Publisher	Editor
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Devuelve las reglas del firewall de Windows a como estaban al instalarlo. Antes guarda las reglas actuales en un archivo.
+Puzzle	Pasatiempos
+Python editor	Editor de Python
+Python environments, small install	Entornos de Python, instalación pequeña
+Python language	Lenguaje Python
+Python with science packages	Python con paquetes científicos
+Quality or speed of surfaces	Calidad o velocidad
+Quick Assist	Asistencia rápida
+Quick setup	Ajuste rápido
+Quick video cutting and converting	Corte y conversión rápidos de vídeo
+Quick video editor with ready effects	Editor de vídeo rápido con efectos
+RAM	RAM
+RAR and ZIP archives, trial version	Archivos RAR y ZIP, versión de prueba
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Leer impacto de inicio
+Reading how long Windows takes to start	Leyendo cuánto tarda Windows en arrancar
+Reading startup impact	Leyendo el impacto de inicio
+Reading the installed programs, it takes a few seconds.	Leyendo los programas instalados, tarda unos segundos.
+Reading the settings of this game.	Leyendo los ajustes de este juego.
+Reading this PC	Leyendo este equipo
+Reads JSON in the terminal	Lee JSON en la terminal
+Reads PDFs and many other formats	Lee PDF y muchos otros formatos
+Reads books from Kobo	Lee libros de Kobo
+Reads e-books	Lee libros electrónicos
+Reads the code of .NET programs	Lee el código de programas .NET
+Reads, fills and signs PDFs	Lee, rellena y firma PDF
+Reassigns keys in layers	Reasigna teclas por capas
+Rebuild the icon cache	Rehacer la caché de iconos
+Rebuild the search index	Rehacer el índice de búsqueda
+Recommended	Recomendado
+Records and reads network traffic	Graba y lee el tráfico de red
+Records and shares screen videos	Graba y comparte vídeos de la pantalla
+Records the screen and games	Graba la pantalla y los juegos
+Records the screen as a GIF	Graba la pantalla como GIF
+Recovers deleted files	Recupera archivos borrados
+Recovers lost partitions and files	Recupera particiones y archivos perdidos
+Recovery and BIOS	Recuperación y BIOS
+Recycle Bin	Papelera de reciclaje
+Refresh rate	Frecuencia de actualización
+Region	Región
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Registra la copia que ya está en el PC. Si no hay, descarga el Instalador de aplicación de Microsoft, comprueba su firma y lo instala.
+Registry	Registro
+Registry backup: {0}	Copia del registro: {0}
+Registry entry	Entrada del registro
+Reinstall	Reinstalar
+Reinstall WinGet	Reinstalar WinGet
+Reinstall from the Store.	Se vuelve a instalar desde la Store.
+Reinstall with Microsoft's installer.	Se vuelve a instalar con el instalador de Microsoft.
+Remembers everything you copied	Recuerda todo lo que copiaste
+Remote Desktop (Store)	Escritorio remoto (Store)
+Remote Differential Compression	Compresión diferencial remota
+Remote desktop	Escritorio remoto
+Remote help, free for personal use	Ayuda remota, gratis para uso personal
+Remote support, also used by scammers	Soporte remoto, también lo usan estafadores
+Remove	Quitar
+Remove the apps for	Quitar las apps para
+Removed	Quitado
+Removed from startup	Quitado del arranque
+Removes graphics drivers completely	Elimina del todo los controladores gráficos
+Removes many programs at once	Quita muchos programas a la vez
+Removes programs and what they leave	Quita programas y lo que dejan
+Removing {0}	Quitando {0}
+Removing {0}. If its own window opens, continue there.	Quitando {0}. Si se abre su propia ventana, sigue ahí.
+Renames many files at once	Cambia el nombre de muchos archivos a la vez
+Repairing the Windows image	Reparando la imagen de Windows
+Repairs	Reparaciones
+Repairs 3D meshes	Repara mallas 3D
+Replace	Reemplazar
+Replace {0}?	¿Reemplazar {0}?
+Replaces	Sustituye a
+Replaces the Start menu	Sustituye el menú Inicio
+Reports bugs to Microsoft	Envía errores a Microsoft
+Reset Windows Update	Restablecer Windows Update
+Reset the firewall rules	Restablecer las reglas del firewall
+Reset the network	Restablecer la red
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Restablece Winsock y TCP/IP, quita el proxy del sistema y vacía la caché de DNS. Antes guarda los ajustes de red en un archivo.
+Resizes and moves partitions	Redimensiona y mueve particiones
+Resource Monitor	Monitor de recursos
+Responsiveness	Respuesta
+Restart	Reiniciar
+Restart Explorer	Reiniciar el Explorador
+Restart into advanced startup?	¿Reiniciar en el inicio avanzado?
+Restart into the BIOS?	¿Reiniciar en la BIOS?
+Restart the PC for some of these.	Algunos necesitan reiniciar el equipo.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Reinicia en el menú azul con modo seguro, reparación de inicio y arranque USB
+Restore	Restaurar
+Restore point	Punto de restauración
+Restore the network	Restaurar la red
+Restore {0} setting?|Restore {0} settings?	¿Devolver {0} ajuste a como estaba?|¿Devolver {0} ajustes a como estaban?
+Retired 3D drawing app	Dibujo 3D retirado
+Retired VR platform	Plataforma de RV retirada
+Retired contact list	Lista de contactos retirada
+Retired developer dashboard	Panel de desarrollo retirado
+Retired mail app	Aplicación de correo retirada
+Retired maps app	Aplicación de mapas retirada
+Retired phone link	Conexión de móvil retirada
+Retired voice assistant	Asistente de voz retirado
+Right away	Al momento
+Right now	Ahora mismo
+Right-click menu	Menú contextual
+Right-click menu or open command	Menú contextual u orden de abrir
+Risk	Riesgo
+Risky	Arriesgado
+Ruby language with build tools	Lenguaje Ruby con herramientas de compilación
+Rules you or your programs added are removed, programs may ask for permission again.	Se quitan las reglas añadidas por ti o tus programas, que quizá vuelvan a pedir permiso.
+Runs AI models on this PC	Modelos de IA en este PC
+Runs AI models on your PC	Ejecuta modelos de IA en tu PC
+Runs Android apps	Ejecuta apps de Android
+Runs Java programs	Ejecuta programas Java
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Ejecuta herramientas de Linux en Windows. WSL 2 necesita también la Plataforma de máquina virtual.
+Runs a command when files change	Ejecuta un comando cuando cambian archivos
+Runs a program shut off from the rest	Ejecuta programas aislados
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Hace un análisis chkdsk en línea de la unidad de Windows. Si algo solo se arregla sin conexión, te lo dice y no fuerza nada.
+Runs older Java programs	Ejecuta programas Java antiguos
+Runs saved project commands	Ejecuta comandos guardados del proyecto
+Runs without being installed	Funciona sin instalarse
+Runtime for widgets	Entorno de ejecución de los widgets
+Runtimes	Entornos de ejecución
+RustDebloat file	Archivo de RustDebloat
+RustDebloat hit an unexpected error	RustDebloat ha tenido un error inesperado
+RustDebloat is installed	RustDebloat está instalado
+RustDebloat is uninstalled	RustDebloat está desinstalado
+RustDebloat {0} is out, you have {1}.	Ya está RustDebloat {0}, tienes la {1}.
+SMB Direct	SMB Direct
+SSH client	Cliente SSH
+SSH connection	Conexión SSH
+SSH on all your devices	SSH en todos tus dispositivos
+SSH server	Servidor SSH
+SSH, files and remote windows	SSH, archivos y ventanas remotas
+Safer JavaScript runtime	Entorno de JavaScript más seguro
+Same package for 32-bit programs	El mismo paquete para 32 bits
+Samsung assistant	Asistente de Samsung
+Samsung drawing community	Comunidad de dibujo de Samsung
+Samsung file transfer	Transferencia de archivos de Samsung
+Samsung notes app	Aplicación de notas de Samsung
+Samsung photos	Fotos de Samsung
+Samsung promotion	Promoción de Samsung
+Samsung smart home	Hogar inteligente de Samsung
+Save	Guardar
+Save as preset	Guardar selección
+Save it under another name, the original stays as it is.	Guárdala con otro nombre, la original se queda como está.
+Save to a file	Guardar en un archivo
+Saved	Guardado
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Guardado el {0}. Direcciones, DNS, proxy y archivo HOSTS vuelven a esto. Puedes deshacerlo desde Historial.
+Saves anything you can print as a PDF.	Guarda como PDF todo lo que se pueda imprimir.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Guarda los ajustes de este equipo, las apps que quitaste y las de la lista que tiene. Abre el archivo tras reinstalar Windows o en otro equipo, revísalo y aplícalo.
+Saves videos from the web	Guarda vídeos de la web
+Saves what is installed, and installs what is missing from a saved list	Guarda lo que está instalado e instala lo que falte de una lista guardada
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Guarda tus direcciones, DNS, proxy y archivo HOSTS, y los recupera
+Scan Windows for corruption	Buscar daños en Windows
+Scan failed	No se pudo analizar
+Scanning this PC	Analizando el equipo
+Scans networks and ports	Analiza redes y puertos
+Scheduled task	Tarea programada
+Screen recording and live streaming	Grabación de pantalla y directos
+Screenshots and screen recording	Capturas y grabación de pantalla
+Screenshots with arrows and notes	Capturas con flechas y notas
+Screenshots, recording and quick sharing	Capturas, grabación y envío rápido
+Screenshots, ruler and colour picker	Capturas, regla y selector de color
+Search	Buscar
+Search finds less until the index is ready, which can take hours.	La búsqueda encuentra menos hasta que el índice esté listo, puede tardar horas.
+Search inside TIFF scans	Buscar dentro de escaneos TIFF
+Searchable command history	Historial de comandos con búsqueda
+Searches inside files	Busca dentro de los archivos
+Searches inside files very fast	Busca dentro de archivos muy rápido
+Secure Boot	Arranque seguro
+Security	Seguridad
+Select all	Seleccionar todo
+Select leftovers	Elegir sobrantes
+Select or apply a few things first.	Elige o aplica algo primero.
+Select recommended	Elegir recomendados
+Selected	Elegidos
+Sells mobile data plans	Venta de tarifas de datos
+Sends and tests web requests	Envía y prueba peticiones web
+Sends files to your phone over Wi-Fi	Envía archivos al móvil por Wi-Fi
+Sends only the changed parts of files to some servers.	Envía a algunos servidores solo las partes modificadas.
+Series and films	Series y películas
+Serves websites from this PC.	Publica sitios web desde este PC.
+Service	Servicio
+Services	Servicios
+Services and tasks	Servicios y tareas
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Prepáralo una vez. Jugar abre el juego, pausa las apps que elegiste y lo deja todo como estaba al cerrarlo.
+Set up	Preparar
+Sets fan speeds by temperature	Ajusta los ventiladores según la temperatura
+Sets processor rules for apps	Pone reglas de procesador a las apps
+Sets up Audient sound cards	Configura tarjetas de sonido Audient
+Sets up Corsair devices	Configura dispositivos Corsair
+Sets up Elgato button panels	Configura los paneles de botones Elgato
+Sets up Elgato cameras	Configura cámaras Elgato
+Sets up Focusrite sound cards	Configura tarjetas de sonido Focusrite
+Sets up Logitech mice and keyboards	Configura ratones y teclados Logitech
+Sets up NZXT devices	Configura dispositivos NZXT
+Sets up YubiKeys	Configura llaves YubiKey
+Sets up mechanical keyboards	Configura teclados mecánicos
+Sets up servers from files	Configura servidores a partir de archivos
+Settings	Ajustes
+Settings for Logitech G devices	Ajustes de dispositivos Logitech G
+Settings for Razer devices	Ajustes de dispositivos Razer
+Settings for SteelSeries devices	Ajustes de dispositivos SteelSeries
+Settings for each game, and background apps pause while you play	Ajustes para cada juego, y las apps de fondo se pausan mientras juegas
+Settings, removed apps and apps from the catalogue	Ajustes, apps quitadas y apps del catálogo
+Setup packages of updates already installed.	Paquetes de actualizaciones ya instaladas.
+Shader cache	Caché de sombreadores
+Shared whiteboard	Pizarra compartida
+Shares a folder as a web page	Comparte una carpeta como página web
+Sharp	Nítido
+Shell Launcher	Iniciador de shell
+Shell that works with tables	Shell que trabaja con tablas
+Short examples for commands	Ejemplos breves de comandos
+Shortcuts	Accesos directos
+Show in folder	Mostrar en la carpeta
+Shows Linux windows on Windows	Muestra ventanas de Linux en Windows
+Shows a summary of a Git project	Muestra un resumen de un proyecto Git
+Shows and blocks each program's connections	Muestra y corta las conexiones
+Shows and controls an Android phone	Muestra y controla un teléfono Android
+Shows phone notifications	Muestra las notificaciones del móvil
+Shows the codes of a YubiKey	Muestra los códigos de una YubiKey
+Shows the details of media files	Muestra los detalles de archivos multimedia
+Shows the difference between two files	Muestra diferencias entre archivos
+Shows the night sky	Muestra el cielo nocturno
+Shows the web traffic of apps	Muestra el tráfico web de las apps
+Shows web pages inside programs	Muestra páginas web en programas
+Shows what caused a blue screen	Muestra qué causó una pantalla azul
+Shows what fills the disk	Muestra qué llena el disco
+Shows what fills the disk in seconds	Muestra en segundos qué llena el disco
+Shows what keeps a file locked	Muestra qué bloquea un archivo
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Muestra de dónde viene una conexión lenta o a tirones. Si tu router ya pierde paquetes, el problema está en casa y no en tu proveedor.
+Shows which app uses the network	Muestra qué app usa la red
+Shows which folder is big	Muestra qué carpeta ocupa más
+Shrinks PNG images	Reduce imágenes PNG
+Shrinks image files	Reduce archivos de imagen
+Side effect	Efecto secundario
+Side panel and built-in ad blocker	Panel lateral y bloqueador integrado
+Sign out and back in for some of these.	Algunos necesitan cerrar sesión y volver a entrar.
+Sign-in part for old company programs.	Inicio de sesión de programas antiguos de empresa.
+Simple TCP/IP services	Servicios simples de TCP/IP
+Simple audio recording	Grabación de audio sencilla
+Simple browser that blocks trackers	Navegador sencillo que bloquea rastreadores
+Simple image editor with layers	Editor sencillo con capas
+Simple notes on all your devices	Notas sencillas en todos tus dispositivos
+Simple sound editor	Editor de sonido sencillo
+Simple video editor	Editor de vídeo sencillo
+Sites load a little slower the first time.	Las webs cargan algo más lentas la primera vez.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Con un servidor rápido las webs empiezan a abrirse antes. Las descargas y el ping en juegos siguen igual.
+Size	Tamaño
+Skip the privacy questions	Saltar las preguntas de privacidad
+Skip this version	Saltar esta versión
+Skipped	Saltadas
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Se salta las comprobaciones de TPM, arranque seguro y memoria. Microsoft no promete actualizaciones en esos equipos.
+Small Kubernetes on your PC	Pequeño Kubernetes en tu PC
+Small and simple browser	Navegador pequeño y sencillo
+Small helpers for developers	Pequeñas ayudas para desarrolladores
+Small mods for Windows itself	Pequeños mods para Windows
+Small, plain video player	Reproductor pequeño y sencillo
+Smooth	Suave
+Snapping, shaking and Alt+Tab	Acoplar, agitar y Alt+Tab
+Snipping Tool	Recortes
+Some features need a restart, you're told if so.	Algunas necesitan reiniciar, se te avisa si es así.
+Some games with anti-cheat want it on.	Algunos juegos con antitrampas lo piden activado.
+Some old company programs need it.	La necesitan algunos programas antiguos de empresa.
+Something it depends on couldn't be installed.	No se pudo instalar algo de lo que depende.
+Something went wrong	Algo ha salido mal
+Sorts and previews fonts	Ordena fuentes y las muestra
+Sorts large photo collections	Ordena grandes colecciones de fotos
+Sound	Sonido
+Sound Recorder	Grabadora de sonidos
+Sound enhancer with an equaliser	Mejora el sonido, con ecualizador
+Sound library some games ask for	Biblioteca de sonido para algunos juegos
+Sound recording and editing	Grabación y edición de sonido
+Source	Origen
+Space bar previews a file	La barra espaciadora previsualiza
+Speeds up	Aceleran
+Splits and joins PDFs	Divide y une PDF
+Splits the terminal into panes	Divide la terminal en paneles
+Sports	Deportes
+Standard and scientific calculator	Calculadora estándar y científica
+Start	Iniciar
+Start and search	Inicio y búsqueda
+Start menu layout and where search looks	Diseño del menú Inicio y dónde busca la búsqueda
+Start menu shortcut	Acceso directo del menú Inicio
+Start over	Empezar de nuevo
+Start over?	¿Empezar de nuevo?
+Starting	Empezando
+Starting {0} {1}	Iniciando {0} {1}
+Starts a service that listens on port 80.	Inicia un servicio que escucha en el puerto 80.
+Starts the Windows time service and gets the time from its server right away.	Inicia el servicio de hora de Windows y toma la hora del servidor al momento.
+Starts the game the same way, without opening RustDebloat.	Abre el juego igual, sin abrir RustDebloat.
+Starts with Windows	Se inicia con Windows
+Startup	Arranque
+Startup and sign-in	Arranque e inicio de sesión
+Startup entry	Entrada de inicio
+Startup folder	Carpeta de inicio
+Startup impact	Impacto de inicio
+Startup impact is up to date	El impacto de inicio está al día
+Startup time	Arranque
+Startup, services and permissions	Inicio, servicios y permisos
+Startup, sleep, disk and remote access	Inicio, suspensión, disco y acceso remoto
+Status	Estado
+Steadies video with gyro data	Estabiliza vídeo con datos del giroscopio
+Steam game	Juego de Steam
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	El desinstalador de Steam también borra {0} juego instalado. Las partidas que no estén en la nube se pierden.|El desinstalador de Steam también borra {0} juegos instalados. Las partidas que no estén en la nube se pierden.
+Sticky Notes	Notas rápidas
+Stop after this one	Parar después de esta
+Stop protecting	Dejar de proteger
+Stop waiting	Dejar de esperar
+Stopping after this one	Parará después de esta
+Stops the print service, deletes the waiting documents and starts it again.	Detiene el servicio de impresión, borra los documentos en espera y lo reinicia.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Detiene los servicios de actualización, aparta las carpetas de descargas y de firmas y los reinicia. Windows vuelve a crear ambas carpetas.
+Store	Store
+Store app	Aplicación de la Store
+Store apps	Aplicaciones de la Store
+Streams games from another PC	Transmite juegos desde otro PC
+Streams music	Música en streaming
+Streams music from free sources	Música en streaming de fuentes gratuitas
+Streams music in high quality	Música en streaming de alta calidad
+Streams your own films at home	Transmite tus películas por casa
+Strong	Fuerte
+Studio tool for 2D animation	Herramienta de estudio para animación 2D
+Subversion in the right-click menu	Subversion en el menú contextual
+Suggested for removal	Recomendadas para quitar
+Suggested for this PC	Recomendado para este equipo
+Suggestions for this PC, picked from its hardware and what you use	Sugerencias para este equipo, según su hardware y lo que usas
+Surface device settings	Ajustes de dispositivos Surface
+Switches between Node.js versions	Cambia entre versiones de Node.js
+Switches between tool versions	Cambia entre versiones de herramientas
+Switches light and dark by the hour	Cambia entre claro y oscuro según la hora
+Switches speakers with a shortcut	Cambia de altavoces con un atajo
+Synchronise the clock	Sincronizar el reloj
+Syncs files with a company server. No use at home.	Sincroniza archivos con un servidor de empresa. En casa no sirve.
+Syncs folders between devices without a cloud	Sincroniza carpetas sin nube
+Syncs with your own server	Sincroniza con tu propio servidor
+Sysmon	Sysmon
+System	Sistema
+System Information	Información del sistema
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Archivos del sistema ya sustituidos. Usa DISM, tarda de 5 a 20 minutos.
+System monitor in the terminal	Monitor del sistema en terminal
+System properties	Propiedades del sistema
+System registry	Registro del sistema
+System registry, 32-bit	Registro del sistema, 32 bits
+TFTP client	Cliente TFTP
+Tabs live in a side bar with spaces	Pestañas en una barra lateral con espacios
+Tabs, panels and shortcuts are all adjustable	Pestañas, paneles y atajos a tu gusto
+Takes	Duración
+Takes about a minute. Last one: {0}	Tarda un minuto. El último: {0}
+Takes about a minute. Settings can be undone without it.	Tarda un minuto. Los ajustes se pueden deshacer sin él.
+Takes effect	Cuándo
+Task Manager with far more detail	Administrador de tareas con mucho más detalle
+Task automation	Automatización de tareas
+Taskbar	Barra de tareas
+Taskbar buttons, windows and notifications	Botones, ventanas y notificaciones de la barra de tareas
+Taskbar shortcut	Acceso directo de la barra de tareas
+Taskbar, Start and window switcher in Rust	Barra de tareas, Inicio y cambio de ventanas en Rust
+Taskbars and wallpapers for several monitors	Barras de tareas y fondos para varios monitores
+Tasks for teams	Tareas para equipos
+Teaches programming to children	Enseña a programar a los niños
+Team chat sorted by topic	Chat de equipo ordenado por temas
+Team chat you can host yourself	Chat de equipo que puedes alojar tú
+Teams (personal)	Teams (personal)
+Technical details	Detalles técnicos
+Telegram client with extra options	Cliente de Telegram con más opciones
+Tells you if a Windows update turns something back on.	Avisa si una actualización de Windows vuelve a activar algo.
+Telnet client	Cliente Telnet
+Temperatures, fans and voltages	Temperaturas, ventiladores y voltajes
+Temperatures, voltages and fans	Temperaturas, voltajes y ventiladores
+Temporary files	Archivos temporales
+Terminal and files over SSH	Terminal y archivos por SSH
+Terminal drawn by the graphics card	Terminal dibujada por la gráfica
+Terminal editor that works without setup	Editor de terminal sin configuración
+Terminal with AI and blocks	Terminal con IA y bloques
+Terminal with add-ons	Terminal con complementos
+Terminal with tabs	Terminal con pestañas
+Terminal with tabs and SSH	Terminal con pestañas y SSH
+Terminal with tabs and splits	Terminal con pestañas y divisiones
+Tessellation	Teselación
+Test	Probar
+Test again	Probar de nuevo
+Tests stability under full load	Prueba la estabilidad a plena carga
+Tests the graphics card under full load	Prueba la tarjeta gráfica a plena carga
+Tests web APIs	Prueba API web
+Tests web APIs, works offline	Prueba API web, funciona sin conexión
+Tests your router, the internet and any address you type	Prueba tu router, internet y la dirección que escribas
+Text and interface size	Tamaño del texto y la interfaz
+Text editor	Editor de texto
+Text editor with tabs	Editor de texto con pestañas
+Text editor you can reprogram	Editor de texto que puedes reprogramar
+Texture filtering	Filtrado de texturas
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	La BIOS de este PC no se puede abrir desde Windows. Usa la tecla que aparece al arrancar.
+The Edge uninstaller stopped with code {0}, Edge is still there.	El desinstalador de Edge paró con el código {0}, Edge sigue ahí.
+The ISO is ready	La ISO está lista
+The NVIDIA driver refused the change (code {0}).	El controlador NVIDIA rechazó el cambio (código {0}).
+The NVIDIA driver wants administrator rights for this.	El controlador NVIDIA pide permisos de administrador para esto.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	El desinstalador de OneDrive devolvió el código {0}, pero OneDrive sigue instalado.
+The PC has to restart before this can be installed.	Hay que reiniciar el PC antes de instalarlo.
+The PC restarts 30 seconds after you confirm. Save your work first.	El PC se reinicia 30 segundos después de confirmar. Guarda antes tu trabajo.
+The PC restarts in 30 seconds	El PC se reinicia en 30 segundos
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	No se puede acceder al catálogo de WinGet. Si sigue pasando, usa Reinstalar WinGet en Extras y reparación.
+The Windows 10 menu, your own programs and lines you don't need	El menú de Windows 10, tus programas y las líneas que sobran
+The Windows image is healthy.	La imagen de Windows está bien.
+The Windows image was repaired.	Se reparó la imagen de Windows.
+The administrator part stopped early (code {0}).	La parte de administrador se interrumpió (código {0}).
+The app loads a little slower the first time.	La aplicación carga algo más lenta la primera vez.
+The base for WSL 2 and Android emulators.	La base de WSL 2 y de los emuladores de Android.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Se quita el navegador. WebView2 se queda, tus marcadores y contraseñas siguen en el disco.
+The browser that comes with Windows	El navegador que trae Windows
+The built-in Remote Desktop stays	El Escritorio remoto integrado se queda
+The classic music player	El reproductor de música clásico
+The commands mount, showmount and nfsadmin.	Los comandos mount, showmount y nfsadmin.
+The disk is full.	El disco está lleno.
+The download address answered with error {0}.	La dirección de descarga respondió con el error {0}.
+The download broke off, error {0}. Check the internet connection.	La descarga se cortó, error {0}. Comprueba la conexión a Internet.
+The download broke off. Check the internet connection.	La descarga se cortó. Revisa la conexión a Internet.
+The downloaded archive couldn't be opened.	No se pudo abrir el archivo comprimido descargado.
+The downloaded file didn't pass the security check, so it wasn't opened.	El archivo descargado no pasó el control de seguridad y no se abrió.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	El archivo descargado no es el que se verificó y no se abrió. Quizá lo acaban de actualizar, prueba más tarde.
+The driver goes back to how it was before RustDebloat.	El controlador vuelve a como estaba antes de RustDebloat.
+The driver is set up for speed.	El controlador está ajustado para ir rápido.
+The driver is set up for the best picture.	El driver está ajustado para la mejor imagen.
+The driver uses its own values.	El controlador usa sus propios valores.
+The extras in Edge, Chrome, Brave and Firefox	Lo que sobra en Edge, Chrome, Brave y Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	La primera medición, del {0}, se sustituye por el estado actual del equipo.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	La primera parte funciona siempre. El resto funciona al abrir el juego con Jugar o el acceso directo, y termina al cerrarlo.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	La carpeta {0} no la creó un administrador. Mira dentro y bórrala.
+The game goes first when background apps want the processor too.	El juego va primero cuando otras apps también quieren el procesador.
+The graphics driver didn't answer.	El controlador gráfico no respondió.
+The graphics driver refused the change (code {0}).	El controlador gráfico rechazó el cambio (código {0}).
+The group that DirectPlay belongs to.	El grupo al que pertenece DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	El historial se guarda, así que podrás deshacer tus ajustes si lo instalas otra vez.
+The leftover record is damaged	El registro de restos está dañado
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	La lista se vacía. Tus ajustes se quedan como están y aún puedes deshacerlos en sus páginas.
+The list opens by itself in a few seconds.	La lista se abre sola en unos segundos.
+The most customizable file manager	El gestor de archivos más personalizable
+The most frames a game may draw per second	Máximo de FPS en los juegos
+The most widely used browser	El navegador más usado
+The new ISO file isn't complete.	El nuevo archivo ISO no está completo.
+The newest Node.js	El Node.js más reciente
+The newest release is downloaded from its project page, compared with the checksum there and started.	Se descarga la última versión de su página, se compara con la suma de verificación y se inicia.
+The newest versions are installed. Installing means you accept each app's licence terms.	Se instalan las versiones más recientes. Al instalar aceptas los términos de licencia de cada app.
+The old F8 menu, registry backup, restart into the BIOS	El antiguo menú F8, copia del registro, reinicio a la BIOS
+The old page for printers and connected devices	La página antigua de impresoras y dispositivos
+The old player from Windows 7. Some games open their videos with it.	El reproductor de Windows 7. Algunos juegos abren sus vídeos con él.
+The old script editor. No longer developed.	El antiguo editor de scripts. Ya no se desarrolla.
+The old settings window with every classic page	La antigua ventana de ajustes con todas sus páginas
+The old uninstall list	La lista antigua para desinstalar
+The open source base of Chrome	La base de código abierto de Chrome
+The part of the NFS client that connects drives.	La parte del cliente NFS que conecta unidades.
+The plan file changed after permission was given, stopped for safety.	El archivo del plan cambió después del permiso, se ha parado por seguridad.
+The program is open. Close it and try again.	El programa está abierto. Ciérralo y prueba otra vez.
+The program is open. Close it before removing.	El programa está abierto. Ciérralo antes de quitarlo.
+The program is open. It is skipped unless you close it.	El programa está abierto. Si no lo cierras, se salta.
+The program no longer appears to be installed.	El programa ya no aparece instalado.
+The program stays, it just won't start with Windows.	El programa se queda, solo deja de abrirse con Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	El editor retiró esta versión y WinGet aún no conoce la nueva. Inténtalo dentro de unos días.
+The same as Suggested for this PC on Home	Lo mismo que Recomendado para este equipo en Inicio
+The settings you applied stay as they are. To turn them back, undo them in History first.	Los ajustes que aplicaste se quedan como están. Si los quieres como antes, deshazlos primero en el Historial.
+The ssh and scp commands for connecting to servers.	Los comandos ssh y scp para conectar con servidores.
+The sync app goes. Your OneDrive folder and its files stay.	Se quita el programa de sincronización. Tu carpeta de OneDrive y sus archivos se quedan.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	El desinstalador se cerró con el código {0}, pero el programa sigue instalado. Si no cancelaste, ciérralo e inténtalo de nuevo.
+The uninstaller didn't finish in 10 minutes, it may still be running.	El desinstalador no terminó en 10 minutos, puede que siga en segundo plano.
+The uninstaller said it was done but Edge is still there.	El desinstalador dice que ha terminado, pero Edge sigue ahí.
+The update history list in Settings starts empty. Installed updates stay.	El historial de actualizaciones empieza vacío. Las instaladas se quedan.
+The whole folder goes to the Recycle Bin: {0}	Toda la carpeta va a la papelera: {0}
+Then you pick which of its leftovers to delete.	Después eliges qué restos borrar.
+There is no NVIDIA driver on this PC.	No hay controlador NVIDIA en este PC.
+There is no internet connection.	No hay conexión a Internet.
+There is no version of it for this PC.	No hay ninguna versión para este PC.
+There isn't enough memory.	No hay memoria suficiente.
+They are answered with no.	Se responden con no.
+Things that interrupt games or affect frame rate	Lo que interrumpe los juegos o afecta a los fps
+This PC	Este equipo
+This doesn't bring back removed apps.	Las aplicaciones quitadas no vuelven con esto.
+This isn't a RustDebloat file.	Este no es un archivo de RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	No es una ISO de instalación de Windows 10 u 11.
+This isn't a network backup of RustDebloat.	No es una copia de red de RustDebloat.
+This isn't a program list of RustDebloat.	No es una lista de programas de RustDebloat.
+This name is already in the list.	Ese nombre ya está en la lista.
+This program can't be added.	No se puede añadir este programa.
+This wasn't set with RustDebloat, so it stays.	Esto no se ajustó con RustDebloat, así que se queda.
+Thumbnail cache	Caché de miniaturas
+Thunderbird with extra fixes	Thunderbird con correcciones añadidas
+Tiles windows by itself	Coloca las ventanas en mosaico
+Tiling window manager by shortcut	Mosaico de ventanas por atajos
+Time zone and internet time	Zona horaria y hora de Internet
+Timed out	Tiempo agotado
+Tiny and quick PDF reader	Lector de PDF mínimo y rápido
+Tips	Sugerencias
+To be deleted from disk	Se borrará del disco
+To-do list	Lista de tareas
+To-do list on all your devices	Lista de tareas en todos tus dispositivos
+To-do list with time tracking	Lista de tareas con control de tiempo
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	El Chrome de mañana, puede ser inestable
+Tools	Herramientas
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Herramientas: velocidad DNS, ping, archivo HOSTS, copia de red, lista de programas e ISO de Windows
+Tor Browser's protection without the Tor network	La protección de Tor sin la red Tor
+Torrent client with add-ons	Cliente de torrents con complementos
+Torrent client without ads	Cliente torrent sin anuncios
+Traffic priorities for server network cards.	Prioridades de tráfico para tarjetas de red de servidor.
+Translates selected text and screenshots	Traduce texto seleccionado y capturas
+Translates text	Traduce texto
+Translator	Traductor
+Travel	Viajes
+Try again	Reintentar
+Tunes laptop processors	Ajusta procesadores de portátiles
+Turn off	Desactivar
+Turn off again	Volver a desactivar
+Turn off full screen optimisations	Desactivar las optimizaciones de pantalla completa
+Turn off {0}	Desactivar {0}
+Turn off {0} feature|Turn off {0} features	Desactivar {0} función|Desactivar {0} funciones
+Turn off {0} program|Turn off {0} programs	Desactivar {0} programa|Desactivar {0} programas
+Turn on	Activar
+Turn on {0}	Activar {0}
+Turn on {0} feature|Turn on {0} features	Activar {0} función|Activar {0} funciones
+Turn on {0} program|Turn on {0} programs	Activar {0} programa|Activar {0} programas
+Turned back on: {0}	Activado de nuevo: {0}
+Turning off	Desactivando
+Turning on	Activando
+Turning the watch off	Quitando la vigilancia
+Turning the watch on	Activando la vigilancia
+Turns in-game chat into text	Convierte en texto el chat del juego
+Turns off ads and telemetry, nothing you use daily goes missing.	Apaga anuncios y telemetría, no echarás nada en falta.
+Turns off interruptions, recording and background work during games.	Apaga avisos, grabación y tareas de fondo que molestan al jugar.
+Turns speech into text on your PC	Convierte voz en texto en tu PC
+Twitch chat client	Cliente de chat de Twitch
+Two-step codes with a backup	Códigos de dos pasos con copia de seguridad
+Type	Tipo
+Type a site name, or an address and a name.	Escribe el nombre de un sitio, o una dirección y un nombre.
+Type the address in numbers, for example 9.9.9.9.	Escribe la dirección en números, por ejemplo 9.9.9.9.
+Types long text from a short word	Escribe textos largos con un atajo
+Types saved texts for you	Escribe por ti textos guardados
+Types what you say	Escribe lo que dices
+Undo	Deshacer
+Undo all	Deshacer todo
+Undo {0} setting|Undo {0} settings	Deshacer {0} ajuste|Deshacer {0} ajustes
+Undo: {0}	Deshacer: {0}
+Undoing	Deshaciendo
+Undone	Deshecho
+Unexpected location	Ubicación inesperada
+Unexpected location, left alone: {0}	Ubicación inesperada, no se ha tocado: {0}
+Unexpected uninstall command: {0}	Orden de desinstalación inesperada: {0}
+Unified Write Filter	Filtro de escritura unificado
+Uninstall	Desinstalar
+Uninstall RustDebloat	Desinstalar RustDebloat
+Uninstall apps	Desinstalar apps
+Uninstall {0}	Desinstalar {0}
+Uninstall {0} app|Uninstall {0} apps	Desinstalar {0} app|Desinstalar {0} apps
+Uninstaller	Desinstalador
+Uninstaller is outside Program Files: {0}	El desinstalador está fuera de Program Files: {0}
+Uninstaller isn't where expected: {0}	El desinstalador no está donde debería: {0}
+Uninstalling	Desinstalando
+Unity game engine versions	Versiones del motor Unity
+Unix and Linux computers print through this PC.	Los equipos Unix y Linux imprimen a través de este PC.
+Unknown	Desconocido
+Unknown cleanup	Limpieza desconocida
+Unknown program: {0}	Programa desconocido: {0}
+Unlimited	Ilimitada
+Unselect all	Quitar selección
+Unselect leftovers	Quitar sobrantes
+Update	Actualizar
+Update RustDebloat to {0}	Actualizar RustDebloat a la {0}
+Update available	Actualización disponible
+Update to {0}	Actualizar a la {0}
+Update watch	Vigilar actualizaciones
+Update {0}	Actualizar {0}
+Update {0} app|Update {0} apps	Actualizar {0} app|Actualizar {0} apps
+Updates	Actualizaciones
+Updates drivers on Dell PCs	Actualiza los controladores en PC Dell
+Updates drivers on Lenovo PCs	Actualiza los controladores en PC Lenovo
+Updates kept to send to other PCs.	Actualizaciones guardadas para enviarlas a otros equipos.
+Updating RustDebloat	Actualizando RustDebloat
+Updating apps	Actualizando apps
+Updating {0}	Actualizando {0}
+Use the fast graphics card	Usar la tarjeta gráfica rápida
+Use the same switch, or Undo in History.	Usa el mismo interruptor o Deshacer en el Historial.
+Use this DNS	Usar este DNS
+Used by Git for very large repositories.	Lo usa Git con repositorios muy grandes.
+Used to load firmware onto routers.	Sirve para cargar firmware en routers.
+User accounts	Cuentas de usuario
+User registry	Registro del usuario
+VPN	VPN
+VPN client of AirVPN	Cliente VPN de AirVPN
+VPN on your own server	VPN en tu propio servidor
+VPN with a free plan	VPN con plan gratuito
+VPN without an account	VPN sin cuenta
+VPN without an e-mail address	VPN sin correo electrónico
+VS Code without Microsoft telemetry	VS Code sin telemetría de Microsoft
+VS Code-based editor with AI	Editor basado en VS Code con IA
+VSync	Sincronización vertical
+Valorant's anti-cheat. The game may refuse to start if this is off.	El antitrampas de Valorant. Sin él, el juego puede dar problemas al abrirse.
+Values it changes	Valores que cambia
+Values restored by undo	Valores que vuelven al deshacer
+Values that will change	Valores que cambiarán
+Vector animation	Animación vectorial
+Vector drawing	Dibujo vectorial
+Version	Versión
+Version control	Control de versiones
+Version control that works with Git	Control de versiones compatible con Git
+Version {0}	Versión {0}
+Version {0}, you have {1}	Versión {0}, tienes la {1}
+Very fast Python package manager	Gestor de paquetes de Python muy rápido
+Very fast image viewer	Visor de imágenes muy rápido
+Very fast text editor	Editor de texto muy rápido
+Very large	Muy grande
+Video	Vídeo
+Video editor	Editor de vídeo
+Video meetings	Reuniones por vídeo
+Video meetings without an account	Videollamadas sin cuenta
+Video player	Reproductor de vídeo
+Video player driven by the keyboard	Reproductor que se maneja con teclado
+Video player that remembers every setting	Reproductor de vídeo que recuerda cada ajuste
+Video player with many settings	Reproductor con muchas opciones
+Videos	Vídeos
+Views and edits databases	Consulta y edita bases de datos
+Views and sorts almost every image format	Muestra y ordena casi cualquier formato de imagen
+Virtual Machine Platform	Plataforma de máquina virtual
+Virtual machines from files	Máquinas virtuales a partir de archivos
+Virtual machines from the command line	Máquinas virtuales desde la línea de comandos
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox y VMware van más lentos y algún antitrampas protesta.
+VirtualBox and VMware get slower while it's on.	VirtualBox y VMware van más lentos mientras está activa.
+Virtualization	Virtualización
+Voice servers with low delay	Servidores de voz con poco retardo
+Voice, text and screen sharing with friends	Voz, texto y pantalla con amigos
+Voicemeeter with the most channels	Voicemeeter con más canales
+Volume for each program from the tray	Volumen por programa
+WMIC command	Comando WMIC
+Waiting	En espera
+Waiting for the Windows permission prompt	Esperando el permiso de Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry se propagó así. Desactívalo al terminar.
+Warmer screen colours at night	Colores de pantalla más cálidos de noche
+Watch films in sync with friends	Ver películas a la vez con amigos
+Watch is off	Vigilancia desactivada
+Watch is on	Vigilancia activada
+Watches the health of drives	Vigila la salud de las unidades
+Weather	El tiempo
+Web server (IIS)	Servidor web (IIS)
+Web-based mail with ads	Correo web con anuncios
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Parece que WebView2 también se ha ido. Si alguna aplicación no abre, instálalo desde microsoft.com.
+Webcam app	Aplicación de la webcam
+What Windows and Microsoft apps collect about you	Lo que Windows y los programas de Microsoft recopilan sobre ti
+What it does	Qué hace
+What it's for	Para qué sirve
+What this PC's BIOS is set to, and a restart straight into it	Cómo está la BIOS de este PC y reinicio directo a ella
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Lo que elijas va a la papelera, el espacio se libera al vaciarla.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Lo que está aquí nunca se selecciona, quita ni cambia, y la limpieza no toca estas carpetas. Para añadir algo, activa Proteger en los detalles de la app o del ajuste. El desinstalador de cada programa no conoce esta lista.
+What's new	Novedades
+When GitHub is busy, you see when to try again and new versions are still found	Si GitHub está saturado, ves cuándo reintentar y las versiones nuevas se encuentran igualmente
+When and how updates arrive	Cuándo y cómo llegan las actualizaciones
+When removed	Al quitarla
+When turned off	Al desactivarlo
+When turned on	Al activarla
+Whether frames wait for the screen	Si esperan a la pantalla
+Whether the card may slow down during a game	Si la tarjeta puede frenarse
+Which program uses the CPU, disk and network	Qué programa usa la CPU, el disco y la red
+While you play	Mientras juegas
+Whiteboard for teaching	Pizarra para enseñar
+Whole Windows shell in Rust: taskbar, files, search	Un escritorio de Windows completo en Rust: barra, archivos, búsqueda
+Widget content	Contenido de widgets
+Widget panel	Panel de widgets
+Widget platform	Plataforma de widgets
+Widgets	Widgets
+Wikipedia without internet	Wikipedia sin internet
+Will be applied	Se aplicará
+Will be cleaned	Se limpiará
+Will be installed	Se instalará
+Will be removed	Se quitará
+Will be removed from startup	Se quitan del arranque
+Will be turned off	Se desactivará
+Will be turned on	Se activará
+Will be undone	Se deshará
+Will be updated	Se actualizará
+Win+G panel and clip recording	Panel de Win+G y grabación de clips
+Win+Shift+S relies on it	Win+Mayús+S depende de ella
+WinGet isn't on this PC	WinGet no está en este PC
+WinGet isn't on this PC.	WinGet no está en este PC.
+WinGet stopped with error {0}.	WinGet se detuvo con el error {0}.
+WinGet, Microsoft's app catalogue	WinGet, el catálogo de apps de Microsoft
+Window for Git	Ventana para Git
+Window for Kubernetes	Ventana para Kubernetes
+Window for MongoDB	Ventana para MongoDB
+Window for MySQL	Ventana para MySQL
+Window for Neovim with smooth scrolling	Ventana para Neovim con desplazamiento suave
+Window for PostgreSQL	Ventana para PostgreSQL
+Window for Syncthing	Ventana para Syncthing
+Window for WinGet and other package managers	Ventana para WinGet y otros gestores de paquetes
+Window for yt-dlp	Ventana para yt-dlp
+Window layouts, colour picker, key remapping	Ventanas, selector de color, teclas
+Windows 10 look	Aspecto de Windows 10
+Windows 10 or 11 ISO	ISO de Windows 10 u 11
+Windows Firewall	Firewall de Windows
+Windows Hypervisor Platform	Plataforma del hipervisor de Windows
+Windows ISO	ISO de Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Reproductor de Windows Media clásico
+Windows Sandbox	Espacio aislado de Windows (Sandbox)
+Windows Subsystem for Linux (WSL)	Subsistema de Windows para Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows no pudo descargar los archivos que necesita. Revisa Internet y que Windows Update no esté desactivado.
+Windows couldn't open this ISO file.	Windows no pudo abrir este archivo ISO.
+Windows default: {0}	Valor de Windows: {0}
+Windows didn't accept the change	Windows no aceptó el cambio
+Windows didn't list its features.	Windows no mostró la lista de características.
+Windows didn't remove it	Windows no lo quitó
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows no ha dicho dónde están tus carpetas personales, así que no se ha borrado nada.
+Windows doesn't allow this account name.	Windows no permite ese nombre de cuenta.
+Windows doesn't start the game on the power saving one.	Windows no abre el juego en la de bajo consumo.
+Windows feature	Característica de Windows
+Windows forgets the site addresses it remembered and asks for them again.	Windows olvida las direcciones guardadas y vuelve a pedirlas.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows aún no ha medido un inicio de sesión. Reinicia el PC e inténtalo de nuevo.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows se instala con menos preguntas y ya está listo en el primer inicio de sesión.
+Windows introduction	Presentación de Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows vuelve a guardar una copia del registro en System32\config\RegBack. Desactivado de fábrica desde 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows mira aquí antes de preguntar al DNS. Escribe un sitio para bloquearlo, o una dirección y un nombre.
+Windows may ask for permission again for some of them.	Para algunos, Windows puede volver a pedir permiso.
+Windows may download the files it needs from Windows Update.	Windows puede descargar los archivos que necesita de Windows Update.
+Windows music and video player	Reproductor de música y vídeo de Windows
+Windows search reads the text in scanned fax and TIFF files.	La búsqueda de Windows lee el texto de faxes y TIFF escaneados.
+Windows settings	Ajustes de Windows
+Windows startup	Inicio de Windows
+Windows temp folder	Carpeta temporal de Windows
+Windows throws the index away and builds it again in the background.	Windows descarta el índice y lo rehace en segundo plano.
+Windows troubleshooters use it	La usan los solucionadores de Windows
+Windows turned these back on: {0}.	Windows ha vuelto a activar: {0}.
+Windows will ask for permission once.	Windows pedirá permiso una vez.
+With side effects	Con efectos secundarios
+Without it Minecraft and Game Pass games won't open	Sin ella no se abren Minecraft ni los juegos de Game Pass
+Without it games with Xbox sign-in can't open invites	Sin ella los juegos con cuenta Xbox no abren invitaciones
+Won't work without it: {0}.	No funcionará sin esto: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, con licencia
+Work Folders	Carpetas de trabajo
+Work and personal meetings	Reuniones de trabajo y personales
+Works on several Git branches at once	Trabaja en varias ramas de Git a la vez
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Conviene antes de formatear o de probar ajustes de red, así no tienes que escribirlos otra vez.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Grábala en un USB y arranca el equipo desde él. La instalación solo borra el disco que elijas ahí.
+Writes change lists from Git	Escribe listas de cambios desde Git
+Writes every program start and connection to the event log.	Anota cada inicio de programa y conexión en el registro de eventos.
+Writes images to USB and SD cards	Graba imágenes en USB y SD
+Writes sheet music	Escribe partituras
+Writes systems for Raspberry Pi	Graba sistemas para Raspberry Pi
+Writing for studies and research	Escritura para estudios e investigación
+Written in Rust	Hechas en Rust
+XMPP chat client	Cliente de chat XMPP
+XPS Document Writer	Escritor de documentos XPS
+Xbox games are installed: Xbox apps and services stay	Hay juegos de Xbox: sus apps y servicios se quedan
+Xbox in-game overlay	Superposición de Xbox en el juego
+Xbox in-game windows	Ventanas de Xbox en el juego
+Xbox sign-in	Inicio de sesión de Xbox
+Xbox speech to text	Voz a texto de Xbox
+Yes	Sí
+You added this game	Añadiste este juego
+You already have a preset with this name.	Ya tienes una selección con este nombre.
+You can change it later in Options.	Puedes cambiarlo después en Opciones.
+You can find it in the Start menu. It tells you when a new version is out.	Lo encuentras en el menú Inicio. Te avisa cuando sale una versión nueva.
+You cancelled it, or permission wasn't given.	Lo cancelaste o no se dio permiso.
+You cancelled, the program is still installed.	Cancelaste, el programa sigue instalado.
+You have Xbox games installed, they need this.	Tienes juegos de Xbox instalados y lo necesitan.
+You have a printer set up, it would stop printing.	Tienes una impresora configurada, dejaría de imprimir.
+You have the newest version.	Tienes la última versión.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Tienes la {0}. La nueva se descarga de GitHub, se compara con su suma de verificación y se abre en lugar de esta.
+You play games: the gaming settings are in	Juegas: entran los ajustes de juego
+You stopped it. The rest wasn't installed.	Lo detuviste. El resto no se instaló.
+You stopped waiting, the uninstaller may still be running.	Dejaste de esperar, puede que el desinstalador siga en segundo plano.
+YouTube Music in its own window	YouTube Music en su ventana
+YouTube without ads or an account	YouTube sin anuncios ni cuenta
+Your DNS	Tu DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Tu archivo HOSTS es una lista muy larga. Edítalo en el Bloc de notas.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Tus direcciones, DNS, proxy y archivo HOSTS van a un solo archivo. Ábrelo aquí más tarde para recuperarlos.
+Your devices in one private network	Tus dispositivos en una red privada
+Your files are no longer backed up to the cloud.	Tus archivos ya no se guardan en la nube.
+Your files are still there: {0}	Tus archivos siguen ahí: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Tu fabricante no documenta cómo hacerlo desde Windows. Forzarlo puede dejar un PC que no arranca, así que RustDebloat solo lee.
+Your own	El tuyo
+Your own film library on every device	Tu videoteca en cualquier dispositivo
+Your own plan comes back when the game closes.	Tu plan vuelve al cerrar el juego.
+Your own programs in the menu	Tus programas en el menú
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Tus programas en el menú contextual. En Windows 11 están en Mostrar más opciones, salvo que uses el menú clásico.
+Your own shortcuts and small scripts	Tus atajos y pequeños scripts
+Your preset, {0}	Tu selección, {0}
+Your router	Tu router
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Tu carpeta {0} está dentro de OneDrive. Detén antes la copia de seguridad en los ajustes de OneDrive para que los archivos vuelvan a su sitio.
+Zig language	Lenguaje Zig
+Zooms and draws during presentations	Amplía y dibuja en presentaciones
+adb and fastboot for Android	adb y fastboot para Android
+already {0}	ya {0}
+and {0} more	y {0} más
+automatic	automático
+checking	comprobando
+delayed	retrasado
+disk cleanup	limpieza de disco
+driver default	valor del controlador
+empty	vacío
+example.com, or 192.168.1.5 nas	example.com, o 192.168.1.5 nas
+high	notable
+jitter {0}	jitter {0}
+low	poca
+manual	manual
+measuring	midiendo
+medium	media
+no answer	sin respuesta
+none	ninguno
+not noticeable	imperceptible
+not on this PC	no está en este equipo
+not open	no está abierta
+not with this tool	no con esta herramienta
+off	desactivado
+on	activado
+pauses {0} app|pauses {0} apps	pausa {0} app|pausa {0} apps
+since {0}	desde {0}
+system	sistema
+the name doesn't match the program, look inside first	el nombre no se parece al programa, mira dentro antes
+this may be the only copy of your data	puede que tus datos solo estén aquí
+unreadable	ilegible
+was {0}	antes {0}
+your game saves may be here	tus partidas guardadas pueden estar aquí
+{0} (file missing)	{0} (no existe)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} módulo a {2} MT/s|{0} GB, {1} módulos a {2} MT/s
+{0} Windows feature|{0} Windows features	{0} característica de Windows|{0} características de Windows
+{0} and {1} more	{0} y {1} más
+{0} app installed|{0} apps installed	{0} app instalada|{0} apps instaladas
+{0} app to install|{0} apps to install	{0} app para instalar|{0} apps para instalar
+{0} app to remove|{0} apps to remove	{0} app para quitar|{0} apps para quitar
+{0} app to update|{0} apps to update	{0} app para actualizar|{0} apps para actualizar
+{0} app uninstalled|{0} apps uninstalled	{0} app desinstalada|{0} apps desinstaladas
+{0} app updated|{0} apps updated	{0} app actualizada|{0} apps actualizadas
+{0} applied	{0} aplicado|{0} aplicados
+{0} apps, {1} on this PC	{0} apps, {1} en este PC
+{0} app|{0} apps	{0} aplicación|{0} aplicaciones
+{0} can be freed: {1}	Se pueden liberar {0}: {1}
+{0} can't be removed right now	Ahora no se puede quitar {0}
+{0} change made|{0} changes made	{0} cambio hecho|{0} cambios hechos
+{0} change|{0} changes	{0} cambio|{0} cambios
+{0} cleanup	{0} de limpieza
+{0} document deleted|{0} documents deleted	{0} documento borrado|{0} documentos borrados
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} documenta un método para sus PC de empresa, pero cambia según el modelo, así que RustDebloat solo lee.
+{0} done, the rest stopped	{0} hechos, el resto se paró
+{0} done, {1} failed	{0} hechos, {1} fallidos
+{0} entry|{0} entries	{0} entrada|{0} entradas
+{0} features on	{0} activadas
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	No se pudo borrar {0} archivo, quizá lo usa otro programa.|No se pudieron borrar {0} archivos, quizá los usa otro programa.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} archivo está solo en la nube y no se abrirá en este equipo. Antes haz clic derecho en la carpeta y elige 'Mantener siempre en este dispositivo', o descárgalo de onedrive.com.|{0} archivos están solo en la nube y no se abrirán en este equipo. Antes haz clic derecho en la carpeta y elige 'Mantener siempre en este dispositivo', o descárgalos de onedrive.com.
+{0} file type entry|{0} file type entries	{0} entrada de tipo de archivo|{0} entradas de tipos de archivo
+{0} file|{0} files	{0} archivo|{0} archivos
+{0} firewall rule|{0} firewall rules	{0} regla del cortafuegos|{0} reglas del cortafuegos
+{0} free	{0} libres
+{0} free of {1}	{0} libres de {1}
+{0} freed	{0} liberados
+{0} freed, {1} files in use were left	{0} liberados, quedan {1} archivos en uso
+{0} game|{0} games	{0} juego|{0} juegos
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} tiene errores que necesitan un reinicio. Ejecuta chkdsk {0} /spotfix como administrador.
+{0} installed	{0} instaladas
+{0} is a link, not safe.	{0} es un enlace, no es seguro.
+{0} is on your protection list, left alone	{0} está en tu lista de protección, no se ha tocado
+{0} is protected	{0} está protegido
+{0} is set up: printing stays on	{0} está configurada: la impresión sigue activa
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} elemento borrado, {1} en la papelera.|{0} elementos borrados, {1} en la papelera.
+{0} item deleted.|{0} items deleted.	{0} elemento borrado.|{0} elementos borrados.
+{0} item selected, {1}|{0} items selected, {1}	{0} elemento seleccionado, {1}|{0} elementos seleccionados, {1}
+{0} item selected|{0} items selected	{0} elemento seleccionado|{0} elementos seleccionados
+{0} item under 1 MB|{0} items under 1 MB	{0} elemento de menos de 1 MB|{0} elementos de menos de 1 MB
+{0} item|{0} items	{0} elemento|{0} elementos
+{0} left	quedan {0}
+{0} left nothing behind	{0} no dejó nada
+{0} leftover from the removed programs|{0} leftovers from the removed programs	Queda {0} resto de los programas quitados|Quedan {0} restos de los programas quitados
+{0} leftovers	Restos de {0}
+{0} leftovers: {1}	Restos de {0}: {1}
+{0} line|{0} lines	{0} línea|{0} líneas
+{0} may use it too	{0} también puede usarlo
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} a la papelera
+{0} ms	{0} ms
+{0} of {1}	{0} de {1}
+{0} of {1} changed	{0} de {1} cambiados
+{0} older lines aren't shown, they stay in the file.	{0} líneas antiguas no se muestran, siguen en el archivo.
+{0} on	{0} activadas
+{0} on, {1} off	{0} activados, {1} desactivados
+{0} paused	{0} en pausa
+{0} program is missing|{0} programs are missing	Falta {0} programa|Faltan {0} programas
+{0} program turned off|{0} programs turned off	{0} programa desactivado|{0} programas desactivados
+{0} program turned on|{0} programs turned on	{0} programa activado|{0} programas activados
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Hay {0} programas instalados, WinGet puede recuperar {1}. Guarda la lista y ábrela tras formatear para instalar lo que falte.
+{0} programs, was {1}	{0} programas, antes {1}
+{0} program|{0} programs	{0} programa|{0} programas
+{0} removed	{0} quitado
+{0} result|{0} results	{0} resultado|{0} resultados
+{0} s	{0} s
+{0} selected	{0} elegido|{0} elegidos
+{0} setting applied|{0} settings applied	{0} ajuste aplicado|{0} ajustes aplicados
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} ajuste se puede cambiar para ir más rápido|{0} ajustes se pueden cambiar para ir más rápido
+{0} setting on|{0} settings on	{0} ajuste activo|{0} ajustes activos
+{0} setting undone|{0} settings undone	{0} ajuste deshecho|{0} ajustes deshechos
+{0} settings, {1} applied	{0} ajustes, {1} aplicados
+{0} setting|{0} settings	{0} ajuste|{0} ajustes
+{0} startup program|{0} startup programs	{0} programa de arranque|{0} programas de arranque
+{0} value changed|{0} values changed	{0} valor cambiado|{0} valores cambiados
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} valor elegido, sin aplicar|{0} valores elegidos, sin aplicar
+{0} was skipped because it is open.	{0} está abierto y se ha saltado.
+{0}% lost	{0} % perdido
+{0}, in use	{0}, en uso
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s de CPU y {2} de disco en el último inicio de sesión
+{0}. It goes to Home, next to the ready ones.	{0}. Aparece en Inicio, junto a las que ya vienen.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Abre el archivo tras reinstalar Windows o en otro equipo. Verás todo su contenido antes de aplicarlo.
+{0}. Windows has no measurement for it.	{0}. Windows no tiene mediciones de este programa.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows solo lo muestra a administradores, pulsa Leer impacto de inicio.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: no se pudo hacer copia, no se tocó. {1}
+{0}: done	{0}: hecho
+725 apps to install, up from 209, with tabs for design and system tools	725 aplicaciones para instalar en vez de 209, con pestañas para diseño y herramientas del sistema
+32 languages, and the setup asks which one you want	32 idiomas, y el instalador pregunta cuál quieres
+A drive that stops answering no longer keeps the window from opening	Una unidad que deja de responder ya no impide que se abra la ventana

@@ -10,6 +10,7 @@ pub const HALF: Style = bold(1400);
 pub const SMALL: Style = style(1250);
 pub const NAME: Style = style(1500);
 pub const ROUND: f32 = 6.0;
+pub const ENTRY: f32 = 34.0;
 
 #[derive(Default, Clone)]
 pub struct Scroll {
@@ -328,6 +329,36 @@ impl Frame {
             cx += dw + 6.0;
         }
         cy + 36.0 - y
+    }
+    pub fn choices(&mut self, k: Rect, area: Area, scroll: &mut Scroll, selected: Action, l: &[(&str, Action)]) {
+        let q = rect(k.x + 4.0, k.y + 4.0, k.w - 8.0, k.h - 8.0);
+        let fresh = scroll.viewport == 0.0;
+        scroll.measure(l.len() as f32 * ENTRY, q.h);
+        if fresh {
+            let row = l.iter().position(|x| x.1 == selected).unwrap_or(0) as f32;
+            scroll.go((row - (q.h / ENTRY / 2.0).floor()) * ENTRY);
+            scroll.pos = scroll.target;
+        }
+        self.c.filled(k, ROUND, SURFACE);
+        self.c.outline(k, ROUND, WINDOW_RIM, 1.0);
+        self.clip(q);
+        for (i, (name, e)) in l.iter().enumerate() {
+            let r = rect(q.x, q.y + i as f32 * ENTRY - scroll.pos, q.w - 12.0, ENTRY);
+            if r.bottom() <= q.y + 0.5 || r.y >= q.bottom() - 0.5 {
+                continue;
+            }
+            let hovered = self.region(r, *e, true);
+            let (glow, line) = (self.glow(*e, hovered), rect(r.x, r.y + 1.0, r.w, r.h - 2.0));
+            self.c.filled_opaque(line, ROUND, HIGH, glow);
+            if *e == selected {
+                self.c.filled(line, ROUND, ACTIVE);
+                self.c.glyph('\u{E73E}', 1200, ACCENT, rect(r.right() - 32.0, r.y, 20.0, r.h));
+            }
+            self.c.write(name, NORMAL, TEXT, rect(r.x + 12.0, r.y - 0.5, r.w - 48.0, r.h), Align::Leading);
+            self.draw_focus(line, *e);
+        }
+        self.clipping();
+        self.bar(area, scroll, rect(q.right() - 10.0, q.y, 12.0, q.h));
     }
     pub fn segment_width(&mut self, l: &[&str]) -> f32 {
         l.iter().map(|m| self.c.width(m, NORMAL) + 36.0).sum::<f32>() - 6.0

@@ -313,7 +313,16 @@ fn texts() -> Vec<String> {
 
 fn lang_list(r: &mut Report, folder: &Path) {
     let k = Catalog::load().unwrap();
-    let t = lang::table();
+    let tables: Vec<(&str, _)> = lang::LANGS
+        .iter()
+        .enumerate()
+        .skip(1)
+        .map(|(n, l)| {
+            lang::select(n);
+            (l.0, lang::table())
+        })
+        .collect();
+    lang::select(0);
 
     let mut needed: Vec<(String, String)> = texts().into_iter().map(|m| (m.clone(), m)).collect();
     for x in &k.categories {
@@ -321,7 +330,7 @@ fn lang_list(r: &mut Report, folder: &Path) {
     }
     for a in &k.apps {
         needed.push((a.desc.clone(), a.desc.clone()));
-        if t.contains_key(a.name.as_str()) {
+        if tables[0].1.contains_key(a.name.as_str()) {
             needed.push((a.name.clone(), a.name.clone()));
         }
     }
@@ -341,21 +350,17 @@ fn lang_list(r: &mut Report, folder: &Path) {
     let mut missing = vec![];
     let place = |m: &str| (0..4).filter(|i| m.contains(&format!("{{{i}}}"))).collect::<Vec<_>>();
     for (key, english) in &needed {
-        let Some(c) = t.get(key.as_str()) else {
-            missing.push(format!("{key}\t{english}"));
-            continue;
-        };
-        for (i, m) in c.iter().enumerate() {
-            let name = lang::LANGS[i + 1].0;
-            if m.is_empty() {
-                missing.push(format!("{key}\t{name} is empty"));
-            }
+        for (name, t) in &tables {
+            let Some(m) = t.get(key.as_str()) else {
+                missing.push(format!("{name}\t{key}\t{english}"));
+                continue;
+            };
 
             if place(m.rsplit('|').next().unwrap()) != place(english.rsplit('|').next().unwrap()) {
                 r.check(false, format!("{name} placeholders differ: {key} -> {m}"));
             }
 
-            if name != "tr" && m.contains(['ğ', 'ş', 'ı', 'İ', 'Ğ', 'Ş']) {
+            if !matches!(*name, "tr" | "az") && m.contains(['ğ', 'ş', 'ı', 'İ', 'Ğ', 'Ş']) {
                 r.check(false, format!("{name} still has Turkish: {key} -> {m}"));
             }
             if m.contains('\u{2014}') {
@@ -364,16 +369,32 @@ fn lang_list(r: &mut Report, folder: &Path) {
         }
     }
     let _ = std::fs::write(folder.join("missing.tsv"), missing.join("\n"));
+    let whole: Vec<String> = needed.iter().map(|x| format!("{}\t{}", x.0, x.1)).collect();
+    let _ = std::fs::write(folder.join("needed.tsv"), whole.join("\n"));
     r.check(missing.is_empty(), format!("{} texts exist in every language, missing {}", needed.len(), missing.len()));
     let present: HashSet<&str> = needed.iter().map(|x| x.0.as_str()).collect();
     let names: HashSet<&str> = k.apps.iter().map(|a| a.name.as_str()).collect();
-    let mut excess: Vec<&str> = t.keys().copied().filter(|a| !present.contains(a) && !names.contains(a)).collect();
+    let mut excess: Vec<&str> = tables.iter().flat_map(|t| t.1.keys().copied()).collect();
+    excess.retain(|a| !present.contains(a) && !names.contains(a));
     excess.sort();
+    excess.dedup();
     r.check(excess.is_empty(), format!("no unused translations {excess:?}"));
-    r.check(
-        include_str!("../assets/lang.tsv").lines().filter(|s| !s.is_empty()).count() == t.len(),
-        "no broken or repeated lines in the language file",
-    );
+    let locales = [
+        ("pt-BR", "pt-br"),
+        ("pt-AO", "pt-pt"),
+        ("zh-Hant-HK", "zh-tw"),
+        ("zh-SG", "zh-cn"),
+        ("nn-NO", "nb"),
+        ("sr-Latn-RS", "sr"),
+        ("xx-YY", "en"),
+    ];
+    let wrong: Vec<_> = locales.iter().filter(|l| lang::LANGS[lang::closest(l.0)].0 != l.1).collect();
+    r.check(wrong.is_empty(), format!("Windows languages find their translation {wrong:?}"));
+    let forms = [("ru", [0, 1, 2, 2, 0]), ("pl", [0, 1, 2, 2, 2]), ("de", [0, 1, 1, 1, 1])];
+    for (short, expected) in forms {
+        lang::select(lang::locate(short).unwrap());
+        r.check([1, 3, 5, 12, 21].map(lang::form) == expected, format!("{short} counts with the right words"));
+    }
 
     lang::select(0);
     r.check(try_cf(1) != try_cf(3), format!("singular and plural differ: {} / {}", try_cf(1), try_cf(3)));

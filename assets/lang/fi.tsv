@@ -1,0 +1,2775 @@
+(Default)	(Oletus)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay ja osat, joita vanhat ohjelmat pyytävät
+1 to 10 minutes	1-10 minuuttia
+10 to 40 minutes	10-40 minuuttia
+100 GB	100 Gt
+120	120
+16x	16x
+2D technical drawing	Tekninen piirtäminen 2D:nä
+30 seconds after you confirm. Save your work first.	30 sekuntia vahvistuksen jälkeen. Tallenna työsi ensin.
+3D Viewer	3D-katselin
+3D design for parts and machines	Osien ja koneiden 3D-suunnittelu
+3D modelling and animation	3D-mallinnus ja animaatio
+3D models for buildings	Rakennusten 3D-malleja
+3D models written as code	Koodilla kuvattuja 3D-malleja
+3D printing	3D-tulostus
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip Windows 11:n kakkospainikkeen valikossa
+8x	8x
+@accent-taskbar.desc	Ne ottavat Windowsissa valitsemasi värin. Toimii tumman tehtäväpalkin kanssa.
+@accent-taskbar.name	Korostusväri Käynnistä-valikossa ja tehtäväpalkissa
+@accent-titles.desc	Näet heti, mikä ikkuna on edessä.
+@accent-titles.name	Korostusväri otsikkopalkeissa
+@accent-wallpaper.desc	Windows valitsee uuden, kun kuva vaihtuu.
+@accent-wallpaper.name	Ota korostusväri taustakuvasta
+@account-reminders.desc	Microsoft-tilin ilmoitukset katoavat Käynnistä-valikosta ja Asetuksista.
+@account-reminders.name	Poista tilin muistutukset
+@activity-history.desc	Avaamiasi tiedostoja ja sivustoja ei lähetetä tilillesi.
+@activity-history.name	Poista toimintahistoria käytöstä
+@advertising-id.desc	Sovellukset eivät näe yhteistä numeroa, josta mainokset tunnistavat sinut.
+@advertising-id.name	Poista mainostunnus käytöstä
+@ai-service.desc	WSAIFabricSvc toimii vain tarvittaessa, ei käynnistyksestä asti.
+@ai-service.name	Älä käynnistä tekoälypalvelua itsestään
+@ai-service.use	Tekoälyosien palvelu istuu muistissa käynnistyksestä asti. Kun se käynnistyy vain ohjelman pyynnöstä, tämä RAM pysyy vapaana.
+@ai-settings-page.desc	Tekoälyosien sivua ei näytetä.
+@ai-settings-page.name	Piilota Asetusten tekoälysivu
+@alt-tab-old.desc	Pienet kuvakkeet ilman pikkukuvia, kuten Windows XP:ssä. Avautuu heti.
+@alt-tab-old.name	Käytä vanhaa Alt+Tab-luetteloa
+@alt-tab-tabs.desc	Luettelossa on vain ikkunoita.
+@alt-tab-tabs.name	Älä näytä välilehtiä Alt+Tabissa
+@amd-aniso-16.desc	Terävin, eikä maksa nykykorteilla juuri mitään.
+@amd-aniso-16.name	Anisotrooppinen suodatus 16x
+@amd-aniso-8.desc	Kaukaiset lattiat ja seinät pysyvät terävinä.
+@amd-aniso-8.name	Anisotrooppinen suodatus 8x
+@amd-aniso-game.desc	Jokainen peli käyttää omaa asetustaan.
+@amd-aniso-game.name	Anna pelin päättää anisotrooppisesta suodatuksesta
+@amd-chill-off.desc	Pelit piirtävät niin monta ruutua kuin pystyvät.
+@amd-chill-off.name	Radeon Chill pois
+@amd-chill-on.breaks	Ei voi olla päällä yhdessä Radeon Anti-Lagin kanssa, ja räiskintäpelit tuntuvat hitaammilta.
+@amd-chill-on.desc	Ruutunopeus laskee, kun et liiku.
+@amd-chill-on.name	Ota Radeon Chill käyttöön
+@amd-chill-on.use	Kortti on viileämpi ja hiljaisempi hitaammissa peleissä.
+@amd-lag-off.desc	Peli päättää itse, montako ruutua valmistellaan etukäteen.
+@amd-lag-off.name	Radeon Anti-Lag pois
+@amd-lag-on.breaks	Ei voi olla päällä yhdessä Radeon Chillin kanssa.
+@amd-lag-on.desc	Suoritin ei valmistele ruutuja etukäteen.
+@amd-lag-on.name	Ota Radeon Anti-Lag käyttöön
+@amd-lag-on.use	Pienempi viive hiiren ja näytön välillä, kun näytönohjain on hitain.
+@amd-sync-off.desc	Vain VSync ratkaisee kuvan repeämisen.
+@amd-sync-off.name	Enhanced Sync pois
+@amd-sync-on.breaks	Liike voi näyttää epätasaiselta pienemmillä ruutunopeuksilla.
+@amd-sync-on.desc	Ei repeämistä ja pieni viive, kun ruutuja on paljon enemmän kuin näyttö näyttää.
+@amd-sync-on.name	Ota Enhanced Sync käyttöön
+@amd-tess-8.breaks	Pyöristetyt reunat näyttävät hieman karkeammilta.
+@amd-tess-8.desc	Kaarevat pinnat saavat vähemmän kolmioita.
+@amd-tess-8.name	Rajoita tesselaatio 8x:ään
+@amd-tess-8.use	Auttaa muutamassa vanhemmassa pelissä, joka käyttää sitä liikaa. Muissa ei juuri eroa.
+@amd-tess-auto.desc	Ajurilla on arvo jokaiselle pelille.
+@amd-tess-auto.name	Anna AMD:n päättää tesselaatiosta
+@amd-tess-game.desc	Jokainen peli käyttää omaa asetustaan.
+@amd-tess-game.name	Anna pelin päättää tesselaatiosta
+@amd-vsync-game.desc	Jokainen peli käyttää omaa asetustaan.
+@amd-vsync-game.name	Anna pelin päättää VSyncistä
+@amd-vsync-off.breaks	Kuva voi repeillä nopeissa kohtauksissa.
+@amd-vsync-off.desc	Ruudut menevät näytölle odottamatta.
+@amd-vsync-off.name	Poista VSync käytöstä
+@amd-vsync-off.use	Pienin syöttöviive, tavallinen valinta räiskintäpeleihin.
+@amd-vsync-on.breaks	Hiiren liike tuntuu viiveisemmältä, ellei sen kanssa käytetä FreeSynciä ja ruutunopeuden kattoa.
+@amd-vsync-on.desc	Ei kuvan repeämistä missään pelissä.
+@amd-vsync-on.name	Ota VSync käyttöön
+@animations.desc	Ikkunat avautuvat heti, järjestelmä tuntuu nopeammalta.
+@animations.name	Poista animaatiot käytöstä
+@animations.use	Et odota siirtymiä, kun ikkunat avautuvat ja sulkeutuvat. Kone ei nopeudu, mutta pieni odotus joka napsautuksella katoaa.
+@app-archiving.desc	Harvoin avattuja Store-sovelluksia ei kutisteta latauslinkiksi.
+@app-archiving.name	Älä arkistoi käyttämättömiä sovelluksia
+@app-camera-mic.breaks	Ääni ja video lakkaavat toimimasta Storesta asennetuissa WhatsAppissa, Kamerassa ja Teamsissa.
+@app-camera-mic.desc	Asetetaan käytännöllä, yksittäistä sovellusta ei voi sallia.
+@app-camera-mic.name	Ei kameraa tai mikrofonia Store-sovelluksille
+@app-diagnostics.desc	Store-sovellukset eivät näe, mitä muuta on käynnissä.
+@app-diagnostics.name	Piilota diagnostiikkatiedot sovelluksilta
+@app-launch-tracking.breaks	Käynnistä-valikon eniten käytettyjen luettelo pysyy tyhjänä.
+@app-launch-tracking.desc	Windows ei tallenna, mitä sovelluksia avaat ja kuinka usein.
+@app-launch-tracking.name	Poista sovellusten seuranta käytöstä
+@app-personal-data.breaks	Kalenteri ja Puhelinlinkki eivät voi näyttää näitä tietoja.
+@app-personal-data.desc	Store-sovellukset eivät voi lukea yhteystietoja, kalenteria, postia tai puheluhistoriaa.
+@app-personal-data.name	Estä pääsy yhteystietoihin, kalenteriin ja viesteihin
+@auto-encryption.breaks	Jos kannettava varastetaan, sen levyn voi lukea.
+@auto-encryption.desc	Ei pura jo salattua, estää vain salausta käynnistymästä itsestään.
+@auto-encryption.name	Estä automaattinen salaus
+@auto-restart.desc	Windows ei sulje istuntoasi päivityksen takia.
+@auto-restart.name	Älä käynnistä uudelleen, kun olet kirjautuneena
+@autoplay.desc	Mikään ei avaudu itsestään, kun liität muistitikun.
+@autoplay.name	Poista automaattinen toisto käytöstä
+@background-apps.breaks	Store-sovellukset, kuten WhatsApp, eivät ilmoita sinulle suljettuina.
+@background-apps.desc	Suljetut sovellukset eivät käytä RAM-muistia eivätkä akkua.
+@background-apps.name	Älä suorita Store-sovelluksia taustalla
+@background-apps.use	Store-sovellukset heräävät ilmoituksiin ja synkronointiin myös suljettuina. Esto säästää RAM-muistia, akkua ja dataa. Tavallisiin ohjelmiin se ei vaikuta.
+@battery-percent.desc	Kannettavissa prosentti näkyy akkukuvakkeen vieressä.
+@battery-percent.name	Näytä akun prosentti
+@bell-hidden.desc	Ilmoitukset tulevat yhä, Win+N avaa ne.
+@bell-hidden.name	Piilota ilmoituskello
+@bing-search.desc	Käynnistä-valikon haku näyttää vain koneella olevat asiat ja toimii nopeammin.
+@bing-search.name	Poista Bing hausta
+@bing-search.use	Jokainen Käynnistä-valikkoon kirjoitettu kirjain menee internetiin, ja tulokset odottavat vastausta. Ilman sitä luettelo tulee vain koneelta. Hitaalla yhteydellä ero tuntuu.
+@bluetooth-ads.desc	Kone ei ilmoittaudu lähellä oleville laitteille mainoksia varten.
+@bluetooth-ads.name	Poista Bluetooth-mainonta käytöstä
+@brave-extras.breaks	Jos käytät Braven lompakkoa, menetät pääsyn siihen. Asetuksissa lukee ”organisaatiosi hallinnoima”.
+@brave-extras.desc	Palkinnot, lompakko, VPN, uutiset, Talk, Leo ja tilastot kytkeytyvät pois.
+@brave-extras.name	Poista Braven lisät käytöstä
+@bsod-details.desc	Virhekoodi ja parametrit surullisen naaman sijaan.
+@bsod-details.name	Näytä tiedot sinisessä ruudussa
+@caret-wide.desc	Vilkkuva viiva on helpompi löytää tekstistä.
+@caret-wide.name	Paksumpi tekstikohdistin
+@chat-button.desc	Teamsin pikakuvake katoaa tehtäväpalkista.
+@chat-button.name	Piilota Keskustelu-painike
+@chrome-ai.breaks	Chromen asetuksissa lukee ”organisaatiosi hallinnoima”.
+@chrome-ai.desc	Paikallista malliakaan ei ladata, mikä säästää useita gigatavuja.
+@chrome-ai.name	Poista tekoäly käytöstä Chromessa
+@chrome-ai.use	Chrome lataa kysymättä usean gigatavun tekoälymallin. Kun käytäntö estää sen, malli poistetaan eikä se palaa.
+@chrome-background.desc	Se ei jää ilmoitusalueelle sulkemisen jälkeen.
+@chrome-background.name	Älä suorita Chromea taustalla
+@chrome-background.use	Chrome voi jäädä muistiin laajennusten takia suljettunakin. Ilman tätä se sulkeutuu oikeasti ja vapauttaa RAM-muistin.
+@classic-context-menu.desc	Koko valikko avautuu heti ilman vaihetta 'Näytä lisää vaihtoehtoja'.
+@classic-context-menu.name	Käytä Windows 10:n kakkospainikkeen valikkoa
+@click-to-do.desc	Win+napsautuksen tekoälyvalikko ei toimi.
+@click-to-do.name	Poista Click to Do käytöstä
+@clipboard-history.desc	Win+V näyttää viimeksi kopioidut asiat. Kaikki pysyy tällä koneella.
+@clipboard-history.name	Ota leikepöydän historia käyttöön
+@clock-big.desc	Napsauta päivämäärää, niin näet sen sekunteineen.
+@clock-big.name	Näytä suuri kello kalenterin yllä
+@clock-hidden.desc	Kello ja päivämäärä katoavat tehtäväpalkista.
+@clock-hidden.name	Piilota kello
+@clock-seconds.desc	Tehtäväpalkin kello näyttää sekunnit.
+@clock-seconds.name	Näytä sekunnit kellossa
+@cloud-clipboard.desc	Kopioituja asioita ei synkronoida muihin laitteisiin. Win+V toimii yhä.
+@cloud-clipboard.name	Pidä leikepöytä poissa pilvestä
+@cloud-search.desc	Haku ei katso OneDriveen eikä Outlookiin.
+@cloud-search.name	Poista pilvihaku käytöstä
+@compact-view.desc	Vähemmän tilaa rivien välissä, kuten Windows 10:ssä.
+@compact-view.name	Tiivis tiedostoluettelo
+@copilot.desc	Tehtäväpalkin painike, kakkospainikkeen valinta ja mainokset katoavat.
+@copilot.name	Poista Copilot käytöstä
+@cortana.desc	Vanha puheavustaja on poistettu käytöstä käytännöllä.
+@cortana.name	Poista Cortana käytöstä
+@cpu-parking.breaks	Hieman enemmän lämpöä ja virrankulutusta.
+@cpu-parking.desc	Windows ei pysäköi joutilaita ytimiä.
+@cpu-parking.name	Pidä kaikki suorittimen ytimet hereillä
+@cpu-parking.use	Pysäköity ydin tarvitsee hetken herätäkseen, mikä voi näkyä peleissä lyhyenä nykäyksenä.
+@dark-bar-light-apps.desc	Käynnistä ja tehtäväpalkki tummuvat, ikkunat pysyvät valkoisina.
+@dark-bar-light-apps.name	Tumma tehtäväpalkki, vaaleat sovellukset
+@dark-theme.desc	Windows ja sovellukset tummuvat.
+@dark-theme.name	Vaihda tummaan teemaan
+@desktop-control-panel.desc	Vanhat asetukset ovat yhden kaksoisnapsautuksen päässä.
+@desktop-control-panel.name	Näytä Ohjauspaneeli työpöydällä
+@desktop-icons-hidden.desc	Tiedostot pysyvät Työpöytä-kansiossa, näet vain taustakuvan.
+@desktop-icons-hidden.name	Piilota kaikki työpöydän kuvakkeet
+@desktop-recycle-bin.desc	Poistetut tiedostot menevät yhä sinne, vain kuvake on piilossa.
+@desktop-recycle-bin.name	Piilota roskakori
+@desktop-spotlight.desc	Tausta ei vaihdu joka päivä Microsoftin kuvaan.
+@desktop-spotlight.name	Poista työpöydän Windowsin valokeila käytöstä
+@desktop-this-pc.desc	Kuvake, joka vanhemmissa Windowseissa oli.
+@desktop-this-pc.name	Näytä Tämä tietokone työpöydällä
+@desktop-user-files.desc	Kansio, jossa ovat asiakirjasi, kuvasi ja latauksesi.
+@desktop-user-files.name	Näytä käyttäjäkansiosi työpöydällä
+@desktop-version.desc	Versio ja koontinumero oikeassa alakulmassa.
+@desktop-version.name	Kirjoita Windowsin versio työpöydälle
+@developer-mode.breaks	Myös sovelluspaketteja ilman luotettua allekirjoitusta voi asentaa.
+@developer-mode.desc	Voit asentaa omia allekirjoittamattomia sovelluksia ja luoda symbolisia linkkejä.
+@developer-mode.name	Ota kehittäjätila käyttöön
+@developer-telemetry.desc	Komentorivin työkalut eivät kerro, miten käytät niitä.
+@developer-telemetry.name	Poista PowerShellin ja .NETin telemetria käytöstä
+@device-apps.desc	Kun liität hiiren tai tulostimen, valmistajan ohjelmaa ei ladata.
+@device-apps.name	Älä lataa sovelluksia, kun laite liitetään
+@device-resume.desc	Ei tarjousta jatkaa koneella sitä, mikä puhelimessa on auki.
+@device-resume.name	Poista Jatka puhelimesta käytöstä
+@diagnostic-logs.desc	Muistivedoksia ja tarkkoja lokeja ei lähetetä.
+@diagnostic-logs.name	Rajoita diagnostiikkalokeja
+@disk-sleep.desc	Kiintolevyt pyörivät silloinkin, kun mitään ei lueta.
+@disk-sleep.name	Älä sammuta levyä
+@disk-sleep.use	Toisella kiintolevyllä oleva kansio avautuu ilman muutaman sekunnin odotusta. SSD-levyllä ei eroa.
+@dns-adguard.breaks	Muutama mainospalvelimia tarvitseva sivusto ei ehkä avaudu kunnolla.
+@dns-adguard.desc	94.140.14.14, estää useimmat mainokset ja seurannan kaikissa ohjelmissa.
+@dns-adguard.name	Käytä AdGuardin DNS:ää
+@dns-adguard.use	Vähemmän mainoksia ilman laajennusta. YouTuben mainokset jäävät.
+@dns-cloudflare.breaks	Yritysverkon nimettyjä laitteita ei ehkä löydy.
+@dns-cloudflare.desc	1.1.1.1, yleensä nopein eikä säilytä lokeja osoitteestasi.
+@dns-cloudflare.name	Käytä Cloudflaren DNS:ää
+@dns-cloudflare.use	Sivustot löytyvät nopeammin kuin hitaan palveluntarjoajan DNS:llä. Latausnopeus ja pelien ping eivät muutu.
+@dns-google.breaks	Google näkee, mitä sivustoja haet.
+@dns-google.desc	8.8.8.8, toimii melkein kaikkialla.
+@dns-google.name	Käytä Googlen DNS:ää
+@dns-google.use	Luotettava valinta, jos palveluntarjoajasi DNS pettää usein.
+@dns-quad9.breaks	Yritysverkon nimettyjä laitteita ei ehkä löydy.
+@dns-quad9.desc	9.9.9.9, ei avaa tunnettuja haitallisia sivustoja.
+@dns-quad9.name	Käytä Quad9:n DNS:ää
+@dns-quad9.use	Enemmän turvallisuutta kuin nopeutta varten. Ylläpitäjä on sveitsiläinen voittoa tavoittelematon järjestö.
+@drive-letter-first.desc	'(C:) Paikallinen levy' eikä 'Paikallinen levy (C:)'.
+@drive-letter-first.name	Näytä asemakirjain ensin
+@driver-coinstallers.breaks	Joidenkin laitteiden lisäominaisuudet on asennettava käsin.
+@driver-coinstallers.desc	Razer Synapsen kaltaiset asennusohjelmat eivät avaudu, kun liität hiiren.
+@driver-coinstallers.name	Estä ajurien asennusohjelmien ponnahdusikkunat
+@driver-updates.breaks	Asennat uuden laitteiston ajurit itse.
+@driver-updates.desc	Vanhempi versio ei korvaa näytönohjaimesi ajuria.
+@driver-updates.name	Pidä ajurit poissa päivityksistä
+@early-features.desc	Tietoturvakorjaukset tulevat yhtä nopeasti.
+@early-features.name	Älä hanki uusia ominaisuuksia etuajassa
+@edge-ads.breaks	Edgen asetuksissa lukee ”organisaatiosi hallinnoima”.
+@edge-ads.desc	Uutissyöte, ostokset, palkinnot ja tilausikkunat katoavat.
+@edge-ads.name	Poista Edgen mainokset
+@edge-ai.desc	Sivupalkki, sivujen lukeminen ja kirjoitusapu kytkeytyvät pois.
+@edge-ai.name	Poista tekoäly käytöstä Edgessä
+@edge-background.desc	Se sulkeutuu oikeasti eikä lataudu etukäteen käynnistyksessä.
+@edge-background.name	Älä suorita Edgeä taustalla
+@edge-background.use	Edge latautuu Windowsin mukana, jotta se avautuisi nopeasti, ja jää sulkemisen jälkeen. Poisto vapauttaa RAM-muistia, Edgen ensimmäinen avaus kestää hieman kauemmin.
+@edge-shortcut.desc	Päivitysten jälkeen ilmestyvää pikakuvaketta ei tule.
+@edge-shortcut.name	Estä Edgeä lisäämästä työpöydän pikakuvaketta
+@edge-telemetry.desc	Selaustietoja ei lähetetä mainoksiin ja diagnostiikkaan.
+@edge-telemetry.name	Poista Edgen telemetria käytöstä
+@error-reporting.desc	Raportit ohjelmien kaatumisista eivät mene Microsoftille.
+@error-reporting.name	Poista virheraportit käytöstä
+@explorer-ads.desc	OneDriven ja Microsoft 365:n mainoksia ei näytetä Resurssienhallinnassa.
+@explorer-ads.name	Poista Resurssienhallinnan mainokset
+@explorer-colour-files.desc	Niiden nimet muuttuvat sinisiksi tai vihreiksi.
+@explorer-colour-files.name	Väritä pakatut ja salatut tiedostot
+@explorer-copy-details.desc	Kopiointi-ikkuna avautuu kaavion kanssa pelkän palkin sijaan.
+@explorer-copy-details.name	Näytä nopeus ja tiedot kopioitaessa
+@explorer-delete-ask.desc	Vanha kysymys palaa, vahinkopainallus ei lähetä tiedostoja roskakoriin.
+@explorer-delete-ask.name	Kysy ennen tiedoston poistamista
+@explorer-downloads.desc	Lataukset-kansio avautuu ensin.
+@explorer-downloads.name	Avaa Resurssienhallinta Latauksiin
+@explorer-empty-drives.desc	Kortinlukijat ja levyasemat näkyvät myös ilman levyä.
+@explorer-empty-drives.name	Näytä tyhjät asemat
+@explorer-gallery.desc	Kuvat-kansio pysyy paikallaan.
+@explorer-gallery.name	Poista Galleria valikosta
+@explorer-home.desc	Viimeisimpien tiedostojen sivua ei näytetä vasemmassa ruudussa.
+@explorer-home.name	Poista Aloitus valikosta
+@explorer-icons-only.desc	Kansiot, joissa on paljon kuvia ja videoita, avautuvat nopeammin, varsinkin kiintolevyllä.
+@explorer-icons-only.name	Näytä kuvakkeet esikatselun sijaan
+@explorer-merge.desc	Kun samanniminen kansio on jo olemassa.
+@explorer-merge.name	Varoita ennen kansioiden yhdistämistä
+@explorer-network.desc	Jaetut kansiot avautuvat yhä osoitteella.
+@explorer-network.name	Poista Verkko vasemmasta ruudusta
+@explorer-number-sort.desc	10 tulee ennen lukua 2, kuten vanhoissa ohjelmissa ja Linuxissa.
+@explorer-number-sort.name	Lajittele numerot tekstinä
+@explorer-onedrive.desc	Piilottaa vain linkin, tiedostoihin ja synkronointiin ei kosketa.
+@explorer-onedrive.name	Poista OneDrive valikosta
+@explorer-online-files.desc	Microsoft-tilisi ja Officen tiedostot eivät enää näy siellä.
+@explorer-online-files.name	Piilota verkkotiedostot Resurssienhallinnan aloitussivulta
+@explorer-own-process.desc	Jos kansioikkuna jumiutuu, tehtäväpalkki ja työpöytä toimivat edelleen. Käyttää hieman enemmän RAM-muistia.
+@explorer-own-process.name	Avaa kansiot omissa prosesseissaan
+@explorer-pane-all.desc	Ohjauspaneeli, roskakori ja oma kansiosi tulevat puunäkymään.
+@explorer-pane-all.name	Näytä kaikki kansiot vasemmassa ruudussa
+@explorer-pane-follow.desc	Puu avautuu siihen kansioon, jossa olet.
+@explorer-pane-follow.name	Vasen ruutu seuraa avointa kansiota
+@explorer-preload.breaks	Ensimmäinen ikkuna avautuu hieman myöhemmin.
+@explorer-preload.desc	Vapauttaa taustalla odottavan Resurssienhallinnan RAM-muistin.
+@explorer-preload.name	Poista Resurssienhallinnan esilataus käytöstä
+@explorer-preload.use	Windows 11 pitää piilossa Resurssienhallinnan ikkunaa, jotta ensimmäinen avautuisi nopeasti. Jos RAM-muistia on 8 Gt tai vähemmän, muisti kannattaa ottaa takaisin, muuten ei tarvitse.
+@explorer-reopen.desc	Avoimet kansiot palaavat kirjautumisen jälkeen.
+@explorer-reopen.name	Avaa kansiot uudelleen kirjautumisen jälkeen
+@explorer-status-bar.desc	Mahtuu yksi tiedostorivi lisää. Kohteiden määrä katoaa.
+@explorer-status-bar.name	Piilota alareunan palkki
+@explorer-this-pc.desc	Alku-sivun sijaan näkyvät asemat.
+@explorer-this-pc.name	Avaa Resurssienhallinta Tähän tietokoneeseen
+@explorer-tips.desc	Ei kuplaa koosta ja päivämäärästä, kun hiiri on tiedoston päällä.
+@explorer-tips.name	Poista tiedostojen ponnahdusvihjeet
+@explorer-typing.desc	Kirjaimet menevät hakukenttään eivätkä hyppää tiedostoon.
+@explorer-typing.name	Kirjoittaminen aloittaa haun
+@fast-startup.breaks	Käynnistys kestää SSD:llä muutaman sekunnin kauemmin.
+@fast-startup.desc	Sammutus sammuttaa koneen oikeasti, ajuriongelmia on vähemmän.
+@fast-startup.name	Poista Nopea käynnistys käytöstä
+@fast-startup.use	Sammutettaessa Windows tallentaa ytimen levylle ja jatkaa siitä myöhemmin. Siksi sammutus ja käynnistys eivät poista ajurivirheitä. Kyse on vakaudesta, ei nopeudesta.
+@feedback-requests.desc	Windows ei enää kysy mielipidettäsi.
+@feedback-requests.name	Poista palautepyynnöt käytöstä
+@file-extensions.desc	Huomaat ansat, kuten invoice.pdf.exe.
+@file-extensions.name	Näytä tiedostotunnisteet
+@find-my-device.breaks	Jos kannettava varastetaan, et löydä sitä kartalta.
+@find-my-device.desc	Koneen sijaintia ei lähetetä säännöllisesti Microsoftille.
+@find-my-device.name	Poista Paikanna laitteeni käytöstä
+@firefox-telemetry.desc	Käyttötiedot ja kokeilut kytkeytyvät pois.
+@firefox-telemetry.name	Poista Firefoxin telemetria käytöstä
+@folder-type-discovery.desc	Suuret kansiot avautuvat sisältöä tutkimatta, Lataukset nopeutuu.
+@folder-type-discovery.name	Poista kansiotyypin arvaus käytöstä
+@folder-type-discovery.use	Kun avaat kansion, Resurssienhallinta tutkii, onko siinä kuvia tai musiikkia. Siitä johtuu odotus tuhansien tiedostojen kansioissa. Pienissä ei eroa.
+@full-path-title.desc	Näet, mihin kansioon ikkuna tai välilehti kuuluu.
+@full-path-title.name	Näytä koko polku otsikossa
+@fullscreen-optimisations.breaks	Siirtyminen pois pelistä Alt+Tabilla hidastuu.
+@fullscreen-optimisations.desc	Vanhemmat pelit saavat taas oikean koko näytön tilan.
+@fullscreen-optimisations.name	Poista koko näytön optimoinnit käytöstä
+@fullscreen-optimisations.use	Kokeile, jos vanha DirectX 9- tai 11-peli nykii. Uusiin peleihin tämä ei vaikuta.
+@game-bar.breaks	Win+G lakkaa toimimasta.
+@game-bar.desc	Ohjaimen painike ei avaa sitä, ja Game Barin poiston jälkeinen varoitus katoaa myös.
+@game-bar.name	Älä avaa Game Baria itsestään
+@game-bar.use	Ohjaimen keskipainike avaa Game Barin pelin päälle. Jos Steam hallitsee ohjainta, molemmat avautuvat, ja tämä estää sen.
+@game-dvr.breaks	Et voi tallentaa leikkeitä Xbox Game Barilla.
+@game-dvr.desc	Pysäyttää Game DVR:n, joka tallentaa näyttöä pelatessasi.
+@game-dvr.name	Poista pelien taustatallennus käytöstä
+@game-dvr.use	Taustatallennuksessa näytönohjain pakkaa koko ajan videota pelin rinnalla, ja poisto vie tämän kuorman. Jos tallennus oli jo pois, ruutunopeus ei muutu.
+@game-mode.desc	Päivitykset ja taustatyö odottavat, kun pelaat.
+@game-mode.name	Ota pelitila käyttöön
+@game-mode.use	Kun peli on edessä, päivitykset ja ajurit odottavat ja suoritin palvelee ensin peliä. Tehokkaalla koneella hyöty on pieni, heikolla suorittimella suurempi.
+@game-priority.desc	Taustatyö saa vähemmän suoritinaikaa.
+@game-priority.name	Anna peleille enemmän CPU-prioriteettia
+@game-priority.use	Vain pelit, jotka ilmoittautuvat Windowsin multimedia-ajoittimelle, hyötyvät, ja hyöty on pieni.
+@gpu-scheduling.breaks	Voi aiheuttaa nykimistä vanhoilla näytönohjaimen ajureilla.
+@gpu-scheduling.desc	Ruutujen generointi (DLSS 3 ja uudemmat) tarvitsee tämän.
+@gpu-scheduling.name	Ota GPU-ajoitus käyttöön
+@gpu-scheduling.use	Näytönohjain hoitaa jononsa itse suorittimen sijaan. Useimmissa peleissä kyse on muutamasta prosentista, pääsyy on, ettei ruutujen generointi toimi ilman tätä.
+@hibernation.breaks	Kannettavassa avoin työ katoaa, kun akku tyhjenee.
+@hibernation.desc	Vapauttaa levytilaa noin 40 prosenttia RAM-muistin määrästä.
+@hibernation.name	Poista horrostila käytöstä
+@hibernation.use	Poistaa tiedoston hiberfil.sys, johon kone kirjoittaa RAM-muistin. Se on noin 6 Gt, kun muistia on 16 Gt. Samalla pikakäynnistys kytkeytyy pois.
+@hidden-files.desc	AppDatan kaltaiset kansiot näkyvät haaleina.
+@hidden-files.name	Näytä piilotetut tiedostot
+@icon-spacing.desc	Näytölle mahtuu enemmän kuvakkeita.
+@icon-spacing.name	Aseta työpöydän kuvakkeet lähemmäs toisiaan
+@in-aniso-16.desc	Terävin, eikä maksa nykykorteilla juuri mitään.
+@in-aniso-16.name	Anisotrooppinen suodatus 16x
+@in-aniso-8.desc	Kaukaiset lattiat ja seinät pysyvät terävinä.
+@in-aniso-8.name	Anisotrooppinen suodatus 8x
+@in-aniso-game.desc	Jokainen peli käyttää omaa asetustaan.
+@in-aniso-game.name	Anna pelin päättää anisotrooppisesta suodatuksesta
+@in-latency-boost.breaks	Kortti käy kuumempana ja kuluttaa enemmän virtaa.
+@in-latency-boost.desc	Myös kortti pitää kellotaajuutensa korkealla.
+@in-latency-boost.name	Pienen viiveen tila ja boost
+@in-latency-boost.use	Hieman tasaisempi kuin tavallinen pienen viiveen tila kevyissä peleissä.
+@in-latency-off.desc	Peli päättää itse, montako ruutua valmistellaan etukäteen.
+@in-latency-off.name	Pienen viiveen tila pois
+@in-latency-on.desc	Suoritin ei valmistele ruutuja etukäteen.
+@in-latency-on.name	Ota pienen viiveen tila käyttöön
+@in-latency-on.use	Pienempi viive hiiren ja näytön välillä, kun näytönohjain on hitain.
+@in-texture-fast.breaks	Kaukainen maasto ja seinät näyttävät hieman huonommilta.
+@in-texture-fast.desc	Pintakuvioiden suodatus siirtyy arvoon Suorituskyky.
+@in-texture-fast.name	Suodata tekstuurit nopeutta varten
+@in-texture-fast.use	Muutama prosentti vanhemmilla korteilla, uusilla tuskin mitään.
+@in-texture-normal.desc	Se, minkä Intel valitsee kullekin kortille.
+@in-texture-normal.name	Normaali tekstuurien suodatus
+@in-texture-sharp.breaks	Vie vanhemmilla korteilla muutaman prosentin ruutunopeudesta.
+@in-texture-sharp.desc	Puhtaimmat pintakuviot.
+@in-texture-sharp.name	Suodata tekstuurit laatua varten
+@in-vsync-game.desc	Jokainen peli käyttää omaa asetustaan.
+@in-vsync-game.name	Anna pelin päättää VSyncistä
+@in-vsync-off.breaks	Kuva voi repeillä nopeissa kohtauksissa.
+@in-vsync-off.desc	Ruudut menevät näytölle odottamatta.
+@in-vsync-off.name	Poista VSync käytöstä
+@in-vsync-off.use	Pienin syöttöviive, tavallinen valinta räiskintäpeleihin.
+@in-vsync-on.breaks	Hiiren liike tuntuu viiveisemmältä.
+@in-vsync-on.desc	Ei kuvan repeämistä missään pelissä.
+@in-vsync-on.name	Ota VSync käyttöön
+@in-vsync-smooth.desc	Repeämän reuna sumennetaan ilman lisäviivettä.
+@in-vsync-smooth.name	Käytä Smooth Synciä
+@ipv6-off.breaks	Joillakin palveluntarjoajilla yhteys katkeaa kokonaan.
+@ipv6-off.desc	Microsoft ei suosittele tätä, vain tietyn ongelman ratkaisuun.
+@ipv6-off.name	Poista IPv6 kokonaan käytöstä
+@item-checkboxes.desc	Osoittimen alla olevan tiedoston viereen ei tule valintaruutua.
+@item-checkboxes.name	Piilota tiedostojen valintaruudut
+@language-list.desc	Tästä luettelosta selaimesi voidaan tunnistaa.
+@language-list.name	Piilota kieliluettelosi sivustoilta
+@last-access.desc	Tiedoston avaaminen ei enää aiheuta pientä kirjoitusta levylle.
+@last-access.name	Älä kirjaa, milloin tiedostoja on viimeksi luettu
+@last-access.use	Helpottaa hieman kiintolevyjä, joilla on paljon pieniä tiedostoja.
+@last-active-click.desc	Kun ikkunoita on useita, viimeisin avautuu pikkukuvien sijaan.
+@last-active-click.name	Napsautus avaa viimeisen ikkunan
+@licence-telemetry.desc	Aktivoinnin tilaa ei lähetetä ylimääräisenä tietona. Lisenssiisi tämä ei vaikuta.
+@licence-telemetry.name	Poista lisenssitelemetria käytöstä
+@location.breaks	Sää, kartat ja automaattinen aikavyöhyke eivät löydä sijaintiasi.
+@location.desc	Mikään sovellus ei näe, missä olet.
+@location.name	Poista sijainti käytöstä
+@lock-screen-camera.desc	Kameraa ei voi käyttää ennen kirjautumista.
+@lock-screen-camera.name	Poista lukitusnäytön kamera käytöstä
+@lock-screen-tips.desc	Tietoiskuja ja mainoksia ei näytetä lukitusnäytössä.
+@lock-screen-tips.name	Poista lukitusnäytön mainokset
+@lock-screen.desc	Salasananäyttö tulee heti, salasana säilyy.
+@lock-screen.name	Ohita lukitusnäyttö
+@long-paths.desc	Poistaa 260 merkin rajan, ei enää ongelmia node_modules-kansion kanssa.
+@long-paths.name	Salli pitkät tiedostopolut
+@m365-ad.desc	Asetusten aloitussivun tilauskortti katoaa.
+@m365-ad.name	Poista Microsoft 365 -mainos
+@memory-integrity.breaks	Haitallinen ajuri pääsee helpommin Windowsiin, ja jotkin huijauksenestot vaativat tämän suojauksen.
+@memory-integrity.desc	Windows lakkaa tarkistamasta ajureita suojatulla alueella.
+@memory-integrity.name	Poista muistin eheys käytöstä
+@memory-integrity.use	Tarkistus maksaa peleissä muutaman prosentin, enemmän Ryzen 3000:ta ja 7. sukupolven Inteliä vanhemmilla suorittimilla.
+@menu-cast.desc	Lähettäminen toimii yhä itse soittimesta.
+@menu-cast.name	Poista Suoratoista laitteeseen kakkospainikkeen valikosta
+@menu-command.desc	Kakkospainike kansiossa avaa siellä komentoikkunan. Vanhassa valikossa.
+@menu-command.name	Lisää komentokehote kansioihin
+@menu-compatibility.desc	Yhteensopivuus-välilehti pysyy Ominaisuuksissa.
+@menu-compatibility.name	Poista Yhteensopivuuden vianmääritys kakkospainikkeen valikosta
+@menu-control-panel.desc	Avautuu työpöydän kakkospainikkeella. Vanhassa valikossa.
+@menu-control-panel.name	Lisää Ohjauspaneeli työpöydän valikkoon
+@menu-copy-move.desc	Kaksi vanhan valikon riviä, jotka kysyvät, minne tiedosto menee.
+@menu-copy-move.name	Lisää Kopioi kansioon ja Siirrä kansioon
+@menu-delay.desc	Alivalikot avautuvat 100 millisekunnissa 400:n sijaan.
+@menu-delay.name	Lyhennä valikon viivettä
+@menu-delay.use	Windows odottaa 0,4 sekuntia ennen alivalikon avaamista, muutoksen jälkeen 0,1. Eniten sen huomaa vanhassa kakkospainikkeen valikossa.
+@menu-give-access.desc	Verkkojako toimii yhä kansion ominaisuuksista.
+@menu-give-access.name	Poista Anna käyttöoikeus kakkospainikkeen valikosta
+@menu-library.desc	Lyhyempi valikko, jos et käytä kirjastoja.
+@menu-library.name	Poista Lisää kirjastoon kakkospainikkeen valikosta
+@menu-notepad.desc	Muistio pysyy Avaa sovelluksessa -kohdassa.
+@menu-notepad.name	Poista Muokkaa Muistiossa kakkospainikkeen valikosta
+@menu-paint.desc	Paint pysyy Avaa sovelluksessa -kohdassa.
+@menu-paint.name	Poista Muokkaa Paintissa kakkospainikkeen valikosta
+@menu-photos.desc	Valokuvat pysyy Avaa sovelluksessa -kohdassa.
+@menu-photos.name	Poista Muokkaa Valokuvissa kakkospainikkeen valikosta
+@menu-scan.desc	Suojaus pysyy päällä, vain valikon rivi katoaa.
+@menu-scan.name	Poista Microsoft Defender -tarkistus kakkospainikkeen valikosta
+@menu-share.desc	Vanhan valikon Jaa-rivi katoaa.
+@menu-share.name	Poista Jaa kakkospainikkeen valikosta
+@menu-store.desc	Rivi, joka etsii sovellusta Microsoft Storesta, katoaa.
+@menu-store.name	Älä ehdota Storea Avaa sovelluksessa -kohdassa
+@menu-task-manager.desc	Avautuu työpöydän kakkospainikkeella. Vanhassa valikossa.
+@menu-task-manager.name	Lisää Tehtävienhallinta työpöydän valikkoon
+@menu-terminal.desc	Pääte pysyy Win+X-valikossa.
+@menu-terminal.name	Poista Avaa Päätteessä kakkospainikkeen valikosta
+@menu-versions.desc	Myös Ominaisuuksien Aiemmat versiot -välilehti katoaa.
+@menu-versions.name	Poista Palauta edelliset versiot kakkospainikkeen valikosta
+@mobile-suggestions.breaks	Jos puhelimesi on jo linkitetty, mobiililaitteen käyttö poistuu käytöstä.
+@mobile-suggestions.desc	Ehdotukset puhelimen yhdistämisestä loppuvat.
+@mobile-suggestions.name	Poista mobiililaite-ehdotukset
+@mouse-acceleration.breaks	Hiiri tuntuu työpöydällä oudolta ensimmäisen päivän.
+@mouse-acceleration.desc	Osoitin seuraa kättäsi tarkasti, tähtäys tasaantuu.
+@mouse-acceleration.name	Poista hiiren kiihdytys käytöstä
+@mouse-acceleration.use	Nopeassa liikkeessä Windows työntää osoitinta pidemmälle. Ilman tätä sama käden liike kulkee aina saman matkan, ja siihen tottuu. Ruutunopeuteen ei vaikutusta.
+@mpo.breaks	Jätä rauhaan, jos sinulla ei ole ongelmaa, se voi lisätä viivettä ikkunoiduissa peleissä.
+@mpo.desc	Kokeile, jos näyttö välkkyy tai pimenee usean näytön kanssa.
+@mpo.name	Poista MPO käytöstä
+@mpo.use	Windows antaa joitakin ikkunoita näytönohjaimelle erillisinä kerroksina, ja osalla ajureista se välkkyy. Tämä on korjaus, ei nopeutus.
+@network-throttling.desc	Windows ei hidasta verkkoliikennettä äänen tai videon toiston aikana.
+@network-throttling.name	Poista verkon rajoitus median toiston aikana
+@network-throttling.use	Voi merkitä gigabitin latauksissa musiikin soidessa. Tavallisella yhteydellä et huomaa eroa.
+@notepad-ai.desc	Copilot-painike ja uudelleenkirjoitus katoavat.
+@notepad-ai.name	Poista tekoäly käytöstä Muistiossa
+@notification-center.breaks	Myös kalenteripaneeli lähtee.
+@notification-center.desc	Kellon napsautus ei avaa mitään.
+@notification-center.name	Poista ilmoituskeskus ja kalenteri
+@notifications-off.breaks	Viestien ja kalenterin ilmoitukset jäävät näkemättä.
+@notifications-off.desc	Ilmoitukset eivät ponnahda näytölle.
+@notifications-off.name	Poista kaikki ilmoitukset käytöstä
+@numlock.desc	Numeronäppäimistö on valmiina, kun kirjoitat PIN-koodia.
+@numlock.name	Käynnistä NumLock päällä
+@nv-aniso-16.desc	Terävin, eikä maksa nykykorteilla juuri mitään.
+@nv-aniso-16.name	Anisotrooppinen suodatus 16x
+@nv-aniso-8.desc	Kaukaiset lattiat ja seinät pysyvät terävinä.
+@nv-aniso-8.name	Anisotrooppinen suodatus 8x
+@nv-aniso-game.desc	Jokainen peli käyttää omaa asetustaan.
+@nv-aniso-game.name	Anna pelin päättää anisotrooppisesta suodatuksesta
+@nv-cache-100.desc	Tilaa kymmenille peleille, mutta rajalla.
+@nv-cache-100.name	100 Gt:n varjostinvälimuisti
+@nv-cache-normal.desc	Ajuri rajoittaa välimuistin itse.
+@nv-cache-normal.name	Normaali varjostinvälimuistin koko
+@nv-cap-120.desc	Vähintään 120 Hz:n näytöille.
+@nv-cap-120.name	Rajoita ruudut 120:een
+@nv-cap-60.desc	Kortti on viileämpi ja hiljaisempi, hitaammille peleille tämä riittää.
+@nv-cap-60.name	Rajoita ruudut 60:een
+@nv-cap-off.desc	Pelit piirtävät niin monta ruutua kuin pystyvät.
+@nv-cap-off.name	Ei ruutunopeuden kattoa
+@nv-frame-cap.breaks	Ruutunopeus ei ylitä näyttösi virkistystaajuutta.
+@nv-frame-cap.desc	Raja lasketaan päänäytöstäsi.
+@nv-frame-cap.name	Rajoita ruudut juuri virkistystaajuuden alle
+@nv-frame-cap.use	Pitää G-SYNCin käytössä, lyhentää ruutujonoa ja hiljentää korttia.
+@nv-latency-off.desc	Peli päättää itse, montako ruutua valmistellaan etukäteen.
+@nv-latency-off.name	Pienen viiveen tila pois
+@nv-performance.breaks	Kortti käy kuumempana ja kuluttaa enemmän virtaa.
+@nv-performance.desc	Näytönohjain ei laske kellotaajuuttaan pelin aikana.
+@nv-performance.name	Suosi suurinta suorituskykyä
+@nv-performance.use	Auttaa eniten kevyissä peleissä, joissa kortti luulee tekemistä olevan vähän ja hidastuu.
+@nv-power-normal.desc	Kortti hidastuu, kun tekemistä on vähän.
+@nv-power-normal.name	Virtatila takaisin normaaliksi
+@nv-prerendered.breaks	Ruutunopeus voi laskea hitaalla suorittimella.
+@nv-prerendered.desc	Suoritin ei valmistele ruutuja etukäteen.
+@nv-prerendered.name	Pidä yksi ruutu jonossa
+@nv-prerendered.use	Pienempi viive hiiren ja näytön välillä, kun näytönohjain on hitain. DirectX 12- ja Vulkan-peleissä ei vaikutusta.
+@nv-refresh-game.desc	Jokainen peli käyttää omaa asetustaan.
+@nv-refresh-game.name	Anna pelin valita virkistystaajuus
+@nv-refresh.desc	Koko näytön pelit eivät putoa 60 hertsiin.
+@nv-refresh.name	Käytä aina suurinta virkistystaajuutta
+@nv-refresh.use	Hyödyllinen vanhemmissa peleissä, joissa virkistystaajuutta ei voi valita.
+@nv-shader-cache.breaks	Voi kasvaa kymmeniin gigatavuihin Windowsin asemalla.
+@nv-shader-cache.desc	Valmiita varjostimia ei heitetä pois, kun välimuisti täyttyy.
+@nv-shader-cache.name	Rajoittamaton varjostinvälimuisti
+@nv-shader-cache.use	Vähemmän nykimistä peleissä, joihin palaat, koska varjostimia ei tarvitse rakentaa uudelleen.
+@nv-telemetry.desc	Ajuri ei lähetä käyttötietoja NVIDIAlle.
+@nv-telemetry.name	Poista NVIDIAn telemetria käytöstä
+@nv-texture-normal.desc	Se, minkä NVIDIA valitsee kullekin kortille.
+@nv-texture-normal.name	Normaali tekstuurien suodatus
+@nv-texture-sharp.breaks	Vie vanhemmilla korteilla muutaman prosentin ruutunopeudesta.
+@nv-texture-sharp.desc	Puhtaimmat pintakuviot.
+@nv-texture-sharp.name	Suodata tekstuurit laatua varten
+@nv-texture.breaks	Kaukainen maasto ja seinät näyttävät hieman huonommilta.
+@nv-texture.desc	Pintakuvioiden suodatus siirtyy arvoon Korkea suorituskyky.
+@nv-texture.name	Suodata tekstuurit nopeutta varten
+@nv-texture.use	Muutama prosentti vanhemmilla korteilla, uusilla tuskin mitään.
+@nv-threaded.desc	Ajuri jakaa työn usealle ytimelle.
+@nv-threaded.name	Pakota säikeistetty optimointi OpenGL:ssä
+@nv-threaded.use	Merkitsee vain OpenGL-peleissä, kuten Minecraft Javassa, ja vanhemmissa emulaattoreissa.
+@nv-threads-auto.desc	Ajuri päättää pelikohtaisesti.
+@nv-threads-auto.name	Automaattiset OpenGL-säikeet
+@nv-threads-off.desc	Kannattaa kokeilla, jos OpenGL-peli nykii tai kaatuu.
+@nv-threads-off.name	Poista säikeistetty optimointi käytöstä
+@nv-vsync-fast.breaks	Liike voi näyttää epätasaiselta pienemmillä ruutunopeuksilla.
+@nv-vsync-fast.desc	Ei repeämistä ja pieni viive, kun ruutuja on paljon enemmän kuin näyttö näyttää.
+@nv-vsync-fast.name	Käytä Fast Synciä
+@nv-vsync-game.desc	Jokainen peli käyttää omaa asetustaan.
+@nv-vsync-game.name	Anna pelin päättää VSyncistä
+@nv-vsync-off.breaks	Kuva voi repeillä nopeissa kohtauksissa.
+@nv-vsync-off.desc	Ruudut menevät näytölle odottamatta.
+@nv-vsync-off.name	Poista VSync käytöstä
+@nv-vsync-off.use	Pienin syöttöviive, tavallinen valinta räiskintäpeleihin.
+@nv-vsync-on.breaks	Hiiren liike tuntuu viiveisemmältä, ellei sen kanssa käytetä G-SYNCiä ja ruutunopeuden kattoa.
+@nv-vsync-on.desc	Ei kuvan repeämistä missään pelissä.
+@nv-vsync-on.name	Ota VSync käyttöön
+@office-copilot.desc	Painikkeet katoavat Wordista, Excelistä, PowerPointista ja OneNotesta.
+@office-copilot.name	Poista Copilot käytöstä Officessa
+@office-telemetry.desc	Word, Excel ja muut eivät lähetä käyttötietoja.
+@office-telemetry.name	Poista Officen telemetria käytöstä
+@online-speech.breaks	Äänikirjoitus Win+H:lla lakkaa toimimasta.
+@online-speech.desc	Äänesi ei mene Microsoftin palvelimille.
+@online-speech.name	Lopeta äänen lähettäminen pilveen
+@paint-ai.breaks	Myös taustan poistopainike lähtee.
+@paint-ai.desc	Cocreator, generatiivinen täyttö ja pyyhkiminen katoavat.
+@paint-ai.name	Poista tekoäly käytöstä Paintissa
+@password-reveal.desc	Silmäkuvake katoaa Windowsin salasanakentistä.
+@password-reveal.name	Piilota Näytä salasana -painike
+@pcie-link.desc	Yhteys näytönohjaimeen ja SSD-levyyn pysyy täydessä nopeudessa.
+@pcie-link.name	Poista PCI Expressin virransäästö käytöstä
+@pcie-link.use	Poistaa lyhyen viiveen, kun yhteys herää. Joillakin emolevyillä korjaa myös satunnaiset jumit.
+@photo-viewer.desc	Windows 7:n kevyt katseluohjelma tulee Avaa sovelluksessa -kohtaan.
+@photo-viewer.name	Tuo Windowsin valokuvien katseluohjelma takaisin
+@plan-balanced.desc	Windowsin vakio, hidastaa suoritinta, kun tekemistä on vähän.
+@plan-balanced.name	Palaa Tasapainoinen-suunnitelmaan
+@plan-balanced.use	Hiljaisin ja viilein valinta arkeen.
+@plan-high.breaks	Kuluttaa enemmän virtaa, kannettavan akku tyhjenee nopeammin.
+@plan-high.desc	Suoritin pitää kellotaajuutensa korkealla eikä hidastu tehtävien välillä.
+@plan-high.name	Käytä Suuri suorituskyky -suunnitelmaa
+@plan-high.use	Tasapainoinen suunnitelma laskee kellotaajuutta ja nostaa sen tarvittaessa. Tämä lyhyt odotus katoaa. Uudella koneella hyöty on pieni, vanhemmilla suurempi.
+@plan-ultimate.breaks	Kuluttaa enemmän virtaa ja lämpenee myös joutilaana.
+@plan-ultimate.desc	Piilotettu suunnitelma työasemille, osat eivät koskaan nuku.
+@plan-ultimate.name	Käytä Paras suorituskyky -suunnitelmaa
+@plan-ultimate.use	Askel korkeaa suorituskykyä ylempänä. Ero on yleensä liian pieni peleissä mitattavaksi.
+@pointer-black.desc	Helpompi nähdä valkoisilla sivuilla. Kuuluu Windowsiin.
+@pointer-black.name	Musta hiiren osoitin
+@pointer-inverted.desc	Musta valkoisella, valkoinen mustalla.
+@pointer-inverted.name	Värit kääntävä hiiren osoitin
+@power-throttling.breaks	Lyhyempi akunkesto kannettavissa.
+@power-throttling.desc	Myös taustaohjelmat toimivat täydellä nopeudella.
+@power-throttling.name	Poista virranrajoitus käytöstä
+@power-throttling.use	Windows hidastaa ikkunoita, joita et käytä, säästääkseen virtaa. Hyödyllinen, jos taustalla on renderöinti, palvelin tai lataustenhallinta.
+@prefer-ipv4.desc	IPv6 pysyy päällä, mutta IPv4:ää kokeillaan ensin.
+@prefer-ipv4.name	Suosi IPv4:ää
+@prefer-ipv4.use	Joillakin palveluntarjoajilla IPv6 toimii huonosti ja sivustot avautuvat myöhään. Kun IPv4:ää kokeillaan ensin, odotus katoaa. Ilman tätä ongelmaa ei eroa.
+@previous-start.breaks	Kokeellinen. Lakkaa toimimasta, kun Microsoft poistaa vanhan asettelun.
+@previous-start.desc	Vanha ulkoasu korvaa uuden yksisivuisen Käynnistä-valikon.
+@previous-start.name	Palaa edelliseen Käynnistä-asetteluun
+@print-screen.desc	Näppäin ei avaa Kuvakaappaustyökalua. Win+Shift+S avaa.
+@print-screen.name	Print Screen kopioi koko näytön
+@program-inventory.desc	Asennettujen ohjelmien luettelo ei mene Microsoftille, vaiheiden tallennus on pois.
+@program-inventory.name	Poista ohjelmaluettelointi käytöstä
+@recall.desc	Näyttöäsi ei kuvata eikä tallenneta.
+@recall.name	Poista Recall käytöstä
+@recent-files.desc	Avaamasi tiedostot ja kansiot eivät näy Alku-sivulla.
+@recent-files.name	Älä luettele viimeaikaisia tiedostoja Resurssienhallinnassa
+@remote-assistance.desc	Sen ei tarvitse olla auki, jos et käytä sitä. Etätyöpöytään tämä ei vaikuta.
+@remote-assistance.name	Poista Etätuki käytöstä
+@remote-desktop.breaks	Jos yhdistät tähän tietokoneeseen muualta etätyöpöydällä, se lakkaa.
+@remote-desktop.desc	Kukaan ei voi yhdistää tähän koneeseen etätyöpöydällä.
+@remote-desktop.name	Pidä etätyöpöytä pois päältä
+@reserved-storage.breaks	Windows-päivityksen asennus voi epäonnistua, kun levy on täynnä.
+@reserved-storage.desc	Vapauttaa levyltä noin 7 Gt.
+@reserved-storage.name	Vapauta varattu tallennustila
+@reserved-storage.use	Windows varaa tilaa päivityksille, ja se näyttää varatulta. Vapautus antaa sen takaisin. Hyödyllinen pienillä levyillä, kuten 128 Gt.
+@rgb-lights.desc	Näppäimistön tai hiiren oma ohjelma ohjaa edelleen.
+@rgb-lights.name	Älä anna Windowsin ohjata RGB-valoja
+@s3-sleep.breaks	Jos BIOS ei tue S3:a, tietokone ei herää lepotilasta.
+@s3-sleep.desc	Modern Standbyn sijaan käytetään tavallista lepotilaa.
+@s3-sleep.name	Pakota vanha S3-lepotila
+@scroll-bars.desc	Ne eivät kutistu eivätkä katoa.
+@scroll-bars.name	Näytä vierityspalkit aina
+@search-box-hidden.desc	Haku toimii yhä, kun painat Win-näppäintä ja kirjoitat.
+@search-box-hidden.name	Piilota hakukenttä
+@search-box-icon.desc	Pieni suurennuslasi korvaa ison kentän.
+@search-box-icon.name	Näytä haku vain kuvakkeena
+@search-highlights.desc	Hakukentän päivän kuvat ja trendit katoavat.
+@search-highlights.name	Poista haun korostukset käytöstä
+@search-webview.breaks	Kokeellinen. Seuraava Windows-päivitys voi kumota sen tai rikkoa haun.
+@search-webview.desc	Microsoftin piilotettu ominaisuuskytkin ilman ohjeita.
+@search-webview.name	Poista WebView2 käytöstä haussa
+@settings-home.desc	Asetukset avautuu suoraan Järjestelmä-sivulle.
+@settings-home.name	Piilota Asetusten aloitussivu
+@settings-suggestions.desc	Asetukset-sovellus ei näytä mainoksia.
+@settings-suggestions.name	Poista ehdotukset Asetuksissa
+@settings-sync.breaks	Asetuksesi eivät seuraa sinua uuteen tietokoneeseen.
+@settings-sync.desc	Teemaa, kieltä ja salasanoja ei lähetetä tilillesi.
+@settings-sync.name	Poista asetusten synkronointi käytöstä
+@share-suggestions.desc	Asentamattomat sovellukset eivät näy Jaa-luettelossa.
+@share-suggestions.name	Poista Jaa-ikkunan ehdotukset
+@shortcut-arrow.desc	Pikakuvakkeet näyttävät ohjelman omalta kuvakkeelta.
+@shortcut-arrow.name	Poista nuoli pikakuvakkeista
+@shortcut-suffix.desc	Uudet pikakuvakkeet saavat vain ohjelman nimen.
+@shortcut-suffix.name	Älä lisää Pikakuvake-sanaa nimiin
+@sign-in-blur.desc	Salasananäytön tausta on terävä.
+@sign-in-blur.name	Terävöitä kirjautumisnäyttö
+@sign-in-picture.desc	Kuva katoaa, korostusväri täyttää näytön.
+@sign-in-picture.name	Yksivärinen kirjautumisnäyttö
+@silent-app-installs.desc	Candy Crushin kaltaiset mainossovellukset eivät ilmesty itsestään.
+@silent-app-installs.name	Estä sovellusten hiljaiset asennukset
+@sleep-network.breaks	Lataukset ja ilmoitukset pysähtyvät lepotilan ajaksi.
+@sleep-network.desc	Vähemmän lämpöä laukussa ja akun kulutusta Modern Standbyssa.
+@sleep-network.name	Katkaise verkko lepotilan ajaksi
+@sleep-network.use	Modern Standbyssa kone nukkuu verkko päällä ja herää välillä. Ilman verkkoa laukussa on vähemmän lämpöä ja akku kuluu yöllä vähemmän.
+@sleep-never.breaks	Tietokone pysyy päällä, kunnes sammutat sen.
+@sleep-never.desc	Pitkät lataukset ja renderöinnit eivät keskeydy. Näyttö sammuu yhä.
+@sleep-never.name	Älä koskaan siirry lepotilaan itsestään
+@snap-layouts.desc	Asettelukaaviot eivät ilmesty osoittimen alle.
+@snap-layouts.name	Poista suurennuspainikkeen asettelut käytöstä
+@snap-suggestions.desc	Kun kiinnität ikkunan, muista ei kysytä.
+@snap-suggestions.name	Poista kiinnitysehdotukset käytöstä
+@spotlight-icon.desc	Kuvake 'Lue lisää tästä kuvasta' katoaa.
+@spotlight-icon.name	Piilota valokeilan työpöytäkuvake
+@start-all-grid.desc	Sovellukset ovat ruudukossa aakkosjärjestyksessä.
+@start-all-grid.name	Näytä Kaikki sovellukset ruudukkona
+@start-all-hidden.breaks	Kiinnittämättömät sovellukset on avattava haun kautta.
+@start-all-hidden.desc	Käynnistä-valikossa on vain se, minkä olet kiinnittänyt.
+@start-all-hidden.name	Piilota Kaikki sovellukset -osio
+@start-all-list.desc	Sovellukset ovat vanhassa luettelossa.
+@start-all-list.name	Näytä Kaikki sovellukset luettelona
+@start-all-pins.desc	Käynnistä avautuu kaikkien kiinnitettyjen sovellusten kanssa kahden rivin sijaan.
+@start-all-pins.name	Näytä aina kaikki kiinnitykset
+@start-folders.desc	Kaksi pientä kuvaketta Käynnistä-valikon alareunassa. Ne korvaavat muut siellä valitut kansiot.
+@start-folders.name	Asetukset ja Resurssienhallinta virtapainikkeen viereen
+@start-hibernate.desc	Tallentaa avoimen työn levylle eikä kuluta virtaa. Horrostilan on oltava päällä.
+@start-hibernate.name	Näytä Horrostila virtavalikossa
+@start-more-pins.desc	Kiinnitetty osa kasvaa, suositeltu kutistuu.
+@start-more-pins.name	Näytä enemmän kiinnitettyjä sovelluksia
+@start-most-used.desc	Käynnistä ei enää näytä, mitä avaat eniten.
+@start-most-used.name	Piilota eniten käytetyt sovellukset
+@start-phone-panel.desc	Sivulla olevaa Puhelinlinkki-osaa ei näytetä.
+@start-phone-panel.name	Poista puhelinpaneeli Käynnistä-valikosta
+@start-recently-added.desc	Uudet asennukset eivät enää näy ylhäällä.
+@start-recently-added.name	Piilota äskettäin lisätyt sovellukset
+@start-recommended.breaks	Jotta se toimisi Pro- ja Home-versioissa, Windowsille kerrotaan tämän olevan koulun tietokone.
+@start-recommended.desc	Enemmän tilaa kiinnitetyille sovelluksille.
+@start-recommended.name	Piilota Suositukset-osio
+@start-site-suggestions.desc	Selaimen historian sivustoja ei ehdoteta.
+@start-site-suggestions.name	Poista sivustoehdotukset Käynnistä-valikosta
+@start-suggestions.desc	Ehdotettuja sovelluksia ja vinkkejä ei ilmesty.
+@start-suggestions.name	Poista Käynnistä-valikon ehdotukset
+@start-user-name.desc	Tilisi tiedot eivät näy, kun esität näyttöäsi.
+@start-user-name.name	Piilota nimesi Käynnistä-valikossa
+@startup-delay.desc	Ohjelmat avautuvat heti, kun työpöytä ilmestyy.
+@startup-delay.name	Poista käynnistysviive
+@startup-delay.use	Windows pidättää käynnistysohjelmia muutaman sekunnin työpöydän ilmestyttyä. Tämä odotus katoaa. Kiintolevyllä (HDD) työpöytä voi olla aluksi hidas.
+@startup-sound.desc	Windows käynnistyy hiljaa.
+@startup-sound.name	Poista käynnistysääni
+@sticky-keys.desc	Alas jäävien näppäinten pikanäppäin ei keskeytä peliä.
+@sticky-keys.name	Poista Alas jäävät näppäimet -kysely
+@sticky-keys.use	Viisi Shift-painallusta avaa kysymyksen, joka pienentää pelin. Siksi päädyt työpöydälle peleissä, joissa Shift on juoksu.
+@storage-sense.desc	Windows ei poista väliaikaisia tiedostoja itse.
+@storage-sense.name	Poista tallennustilan seuranta käytöstä
+@storage-sense.use	Kun levy täyttyy, Windows voi hiljaa tyhjentää väliaikaiset tiedostot ja roskakorin. Ilman tätä päätät itse, mitä poistetaan. Nopeutta se ei lisää.
+@store-search.desc	Asentamattomat sovellukset eivät näy tuloksissa.
+@store-search.name	Poista Store-ehdotukset hausta
+@sudo.desc	Suorittaa yhden komennon järjestelmänvalvojana tavallisesta päätteestä, uudessa ikkunassa.
+@sudo.name	Ota sudo-komento käyttöön
+@suggested-notifications.desc	'Ota varmuuskopiointi käyttöön' ja vastaavat ilmoitukset eivät tule.
+@suggested-notifications.name	Poista ehdotetut ilmoitukset käytöstä
+@svc-connection-sharing.breaks	Mobiilihotspot, WSL ja Hyper-V:n verkko lakkaavat toimimasta.
+@svc-connection-sharing.desc	SharedAccess-palvelu ei ole käynnissä.
+@svc-connection-sharing.name	Poista yhteyden jakaminen käytöstä
+@svc-error-reporting.desc	WerSvc ei enää käynnisty.
+@svc-error-reporting.name	Poista virheraportointipalvelu käytöstä
+@svc-fax.desc	Ei tarpeen, jos et lähetä fakseja.
+@svc-fax.name	Poista faksipalvelu käytöstä
+@svc-insider.breaks	Ei uusia koontiversioita Insider-kanavalta.
+@svc-insider.desc	Ei tarpeen, jos et saa esiversioita.
+@svc-insider.name	Poista Insider-palvelu käytöstä
+@svc-inventory.desc	InventorySvc ei käynnisty Windowsin mukana.
+@svc-inventory.name	Pidätä yhteensopivuusluettelointi
+@svc-inventory.use	Palvelu tarkistaa välillä, sopivatko ohjelmasi ja ajurisi seuraavaan isoon versioon. Pysäytettynä se ei tee tarkistusta käynnistyksessä.
+@svc-maps.desc	MapsBroker ei käynnisty Windowsin mukana.
+@svc-maps.name	Pidätä karttojen latauspalvelu
+@svc-maps.use	Jos et ole ladannut offline-karttoja, tällä palvelulla ei ole tekemistä. Yksi palvelu vähemmän käynnistyksessä, älä odota näkyvää eroa.
+@svc-media-sharing.desc	Musiikkiasi ei jaeta verkossa.
+@svc-media-sharing.name	Poista Media Playerin verkkojako käytöstä
+@svc-offline-files.desc	Käytetään vain yritysten verkoissa.
+@svc-offline-files.name	Poista offline-tiedostot käytöstä
+@svc-print.breaks	Tulostus lakkaa, myös PDF:ksi.
+@svc-print.desc	Koneille, joissa ei ole tulostinta.
+@svc-print.name	Poista tulostuspalvelu käytöstä
+@svc-print.use	Vapauttaa muutaman megatavun ja sulkee palvelun, josta on usein löytynyt aukkoja.
+@svc-remote-registry.desc	Rekisteriin ei voi yhdistää verkon kautta.
+@svc-remote-registry.name	Poista etärekisteri käytöstä
+@svc-retail-demo.desc	RetailDemo on vain kauppojen esittelykoneille.
+@svc-retail-demo.name	Poista myymäläesittelypalvelu käytöstä
+@svc-search.breaks	Käynnistä-haku ja Resurssienhallinnan haku hidastuvat selvästi.
+@svc-search.desc	Levy ja suoritin eivät käy tiedostoja läpi taustalla.
+@svc-search.name	Poista hakuindeksi käytöstä
+@svc-search.use	Windows käy jatkuvasti läpi tiedostojen sisältöä nopeaa hakua varten. Poisto helpottaa hitaita levyjä ja vanhoja suorittimia, mutta haku hidastuu.
+@svc-sysmain.breaks	Ei eroa SSD:llä, ohjelmat voivat käynnistyä ensimmäisellä kerralla hitaammin.
+@svc-sysmain.desc	Voi poistaa kiintolevyn (HDD) jatkuvan 100 prosentin käytön.
+@svc-sysmain.name	Poista SysMain käytöstä
+@svc-sysmain.use	SysMain lataa usein käyttämäsi ohjelmat RAM-muistiin etukäteen. Kiintolevyllä tämä luku voi viedä koko levyn. SSD-levyllä poistosta ei ole hyötyä.
+@svc-telemetry.desc	DiagTrack on palvelu, joka kerää ja lähettää tietoja.
+@svc-telemetry.name	Pysäytä telemetriapalvelu
+@svc-telemetry.use	Ilman tätä palvelua loppuu keruu, joka joskus varaa levyn ja internetin. Nopeusero on pieni, todellinen hyöty on yksityisyys.
+@svc-xbox.breaks	Game Pass, Minecraft ja Xbox-kirjautumista käyttävät pelit eivät avaudu.
+@svc-xbox.desc	Neljä palvelua kerralla: kirjautuminen, tallennukset, verkko, lisälaitteet.
+@svc-xbox.name	Poista Xbox-palvelut käytöstä
+@svc-xbox.use	Nämä palvelut toimivat yleensä vain, kun Xbox-peli on auki. RAM-muistissa et huomaa sitä, tämä on niille, jotka eivät halua turhia palveluja.
+@svchost-grouping.breaks	Jos yksi palvelu kaatuu, muutkin sen prosessissa kaatuvat.
+@svchost-grouping.desc	Vähemmän svchost-rivejä Tehtävienhallinnassa, hieman RAM-muistia vapautuu.
+@svchost-grouping.name	Ryhmitä palvelut yhteen prosessiin
+@svchost-grouping.use	Jos RAM-muistia on yli 3,5 Gt, Windows antaa jokaiselle palvelulle oman prosessin. Ryhmittely lyhentää luetteloa ja vapauttaa enintään muutaman sata megatavua, nopeus ei muutu.
+@tailored-experiences.desc	Microsoft ei tee vinkkejä ja mainoksia diagnostiikkatiedoista.
+@tailored-experiences.name	Poista räätälöidyt ehdotukset käytöstä
+@task-ceip.desc	Tietoja keräävät ajoitetut tehtävät pysähtyvät.
+@task-ceip.name	Poista asiakaskokemustehtävät käytöstä
+@task-compatibility.desc	CompatTelRunner, joka joskus kuormittaa suoritinta, ei ole käynnissä.
+@task-compatibility.name	Poista yhteensopivuustarkistus käytöstä
+@task-compatibility.use	Kerran päivässä CompatTelRunner käy läpi ohjelmasi ja kirjoittaa raportin, ja levyn ja suorittimen käyttö hyppää. Ilman tehtävää äkillistä hidastumista ei tule.
+@task-disk-diagnostics.desc	Levytiedot eivät mene Microsoftille. Levyn oma tarkistus jatkuu.
+@task-disk-diagnostics.name	Lopeta levyn diagnostiikan lähettäminen
+@task-error-reports.desc	Odottavia raportteja ei lähetetä myöhemmin.
+@task-error-reports.name	Poista jonossa olevat virheraportit käytöstä
+@task-feedback.desc	DmClient-tehtävät eivät ole käynnissä.
+@task-feedback.name	Poista palautetehtävät käytöstä
+@task-maps.desc	Offline-karttojen muistutukset eivät tule.
+@task-maps.name	Poista karttailmoitukset käytöstä
+@task-view.desc	Win+Tab toimii yhä.
+@task-view.name	Piilota Tehtävänäkymä-painike
+@taskbar-badges.desc	Lukemattomien määrä ei enää näy tehtäväpalkissa.
+@taskbar-badges.name	Piilota kuvakkeiden numeromerkit
+@taskbar-combine-full.desc	Ikkunat pysyvät erillään, kunnes palkki täyttyy.
+@taskbar-combine-full.name	Yhdistä ikkunat, kun tehtäväpalkki on täynnä
+@taskbar-corner.desc	Tehtäväpalkin oikea reuna piilottaa kaikki ikkunat, kuten Windows 10:ssä.
+@taskbar-corner.name	Näytä työpöytä napsauttamalla kulmaa
+@taskbar-end-task.desc	Sulkee jumiutuneen ohjelman ilman Tehtävienhallintaa.
+@taskbar-end-task.name	Lisää Lopeta tehtävä kakkospainikkeen valikkoon
+@taskbar-flashing.desc	Sovellus, joka haluaa jotain, ei vilku tehtäväpalkissa.
+@taskbar-flashing.name	Älä vilkuta kuvakkeita
+@taskbar-left.desc	Käynnistä-painike palaa vanhalle paikalleen.
+@taskbar-left.name	Tasaa kuvakkeet vasemmalle
+@taskbar-never-combine.desc	Jokainen ikkuna näkyy erikseen otsikon kanssa.
+@taskbar-never-combine.name	Älä yhdistä ikkunoita
+@taskbar-one-screen.desc	Muilla näytöillä sitä ei ole.
+@taskbar-one-screen.name	Näytä tehtäväpalkki vain päänäytöllä
+@taskbar-other-combine.desc	Myös muilla näytöillä ikkunat ovat erillään otsikoineen.
+@taskbar-other-combine.name	Älä yhdistä ikkunoita muilla näytöillä
+@taskbar-own-screen.desc	Usean näytön kanssa jokainen palkki näyttää omat ikkunansa.
+@taskbar-own-screen.name	Pidä kuvakkeet ikkunan omalla näytöllä
+@taskbar-pen-keyboard.desc	Molemmat ominaisuudet toimivat yhä, vain kuvakkeet katoavat.
+@taskbar-pen-keyboard.name	Piilota kynä- ja kosketusnäppäimistöpainikkeet
+@taskbar-share.desc	Pikkukuvien yläpuolinen jakopainike katoaa puheluiden aikana.
+@taskbar-share.name	Älä jaa ikkunoita tehtäväpalkista
+@taskbar-small.desc	Mahtuu enemmän kuvakkeita, palkin korkeus ei muutu.
+@taskbar-small.name	Käytä pienempiä tehtäväpalkin kuvakkeita
+@taskbar-thin.desc	Pienet painikkeet, enemmän tilaa ikkunoille.
+@taskbar-thin.name	Ohenna tehtäväpalkkia
+@telemetry.breaks	Jos olet Insider-kanavalla, uusia esiversioita ei enää tule.
+@telemetry.desc	Home- ja Pro-versioissa sitä ei voi poistaa kokonaan, Windows lähettää vain pakolliset tiedot.
+@telemetry.name	Vähennä telemetria minimiin
+@teredo-off.breaks	Ryhmäkeskustelu voi lakata toimimasta vanhoissa Xbox-peleissä.
+@teredo-off.desc	Poistaa käytöstä vanhan IPv6-tunnelin.
+@teredo-off.name	Poista Teredo käytöstä
+@teredo-off.use	Teredo on vanha silta verkkoihin ilman IPv6:ta. Poisto ei nopeuta, vaan sulkee yhden reitin ulos.
+@transparency.desc	Auttaa heikoilla näytönohjaimilla.
+@transparency.name	Poista läpinäkyvyys käytöstä
+@transparency.use	Näytönohjain laskee jatkuvasti sumennusta tehtäväpalkin ja valikkojen taakse. Integroidulla grafiikalla ikkunat sulavoituvat hieman, erillisellä kortilla ei eroa.
+@tray-all.desc	Mitään ei piiloudu nuolen taakse.
+@tray-all.name	Näytä aina kaikki kellon vieressä olevat kuvakkeet
+@typing-data.desc	Kirjoitettua tekstiä ei kerätä eikä lähetetä omaan sanastoon.
+@typing-data.name	Lopeta kirjoittamasi kerääminen
+@update-deferral.breaks	Windowsin uudet ominaisuudet tulevat myöhässä.
+@update-deferral.desc	Viallinen päivitys korjataan ennen kuin se ehtii sinulle.
+@update-deferral.name	Viivästä suuria versioita 1 vuosi, korjauksia 4 päivää
+@update-notify.breaks	Myös tietoturvakorjaukset odottavat, kunnes sallit ne.
+@update-notify.desc	Windows kertoo päivityksestä ja odottaa sinua.
+@update-notify.name	Kysy ennen päivitysten lataamista
+@update-off.breaks	Ei tietoturvakorjauksia, joten tietokoneen turvallisuus heikkenee joka kuukausi. Store-sovellukset ja Windowsin ominaisuudet eivät ehkä asennu. Windows voi kytkeä sen takaisin päälle, pidä Päivitysten seuranta päällä.
+@update-off.desc	Päivityksiä ei ladata eikä asenneta, ennen kuin kumoat tämän.
+@update-off.name	Poista Windows Update käytöstä
+@update-sharing.desc	Yhteytesi ei jaa Windows-päivityksiä muille.
+@update-sharing.name	Poista päivitysten jakaminen käytöstä
+@update-sharing.use	Koneesi lähettää osia ladatuista päivityksistä muille. Ilman tätä lähetysnopeus jää sinulle, ja äkilliset viiveet peleissä voivat vähentyä.
+@usb-suspend.desc	Windows ei katkaise virtaa joutilailta näyttävistä USB-porteista.
+@usb-suspend.name	Älä anna USB-laitteiden nukahtaa
+@usb-suspend.use	Auttaa, kun hiiri, näppäimistö tai kuulokkeet katoavat sekunniksi.
+@utc-clock.breaks	Älä koske ilman kaksoiskäynnistystä, kellosi käy väärin.
+@utc-clock.desc	Loppu väärälle kellonajalle, kun rinnalla on Linux.
+@utc-clock.name	Käsittele laitteistokelloa UTC-aikana
+@verbose-startup.desc	Näyttää nykyisen vaiheen 'Odota'-tekstin sijaan.
+@verbose-startup.name	Näytä, mitä käynnistyksen aikana tapahtuu
+@visual-studio-telemetry.desc	Poistut parannusohjelmasta.
+@visual-studio-telemetry.name	Poista Visual Studion telemetria käytöstä
+@voice-activation.desc	Sovellukset eivät kuuntele avainsanaa taustalla.
+@voice-activation.name	Poista ääniaktivointi käytöstä
+@volume-ducking.desc	Pelin ja musiikin äänenvoimakkuus ei muutu, kun puhut Discordissa.
+@volume-ducking.name	Älä hiljennä muita ääniä puheluiden aikana
+@wallpaper-quality.desc	Windows ei pakkaa JPEG-taustakuvia. Valitse kuva tämän jälkeen uudelleen.
+@wallpaper-quality.name	Pidä taustakuva täysilaatuisena
+@welcome-screen.desc	Näyttö 'Viimeistellään laitteen asetukset' ei palaa.
+@welcome-screen.name	Poista päivitysten jälkeinen tervetulonäyttö
+@widgets.desc	Uutis- ja sääruutu katoaa, sen WebView2-prosessit sulkeutuvat.
+@widgets.name	Poista pienoissovellukset käytöstä
+@widgets.use	Suljetunkin ruudun taakse jää muutama WebView2-prosessi. Poisto sulkee ne ja vapauttaa jopa muutaman sata megatavua RAM-muistia.
+@wifi-auto-connect.desc	Ei yhdistä itsestään ehdotettuihin julkisiin verkkoihin.
+@wifi-auto-connect.name	Älä liity avoimeen Wi-Fiin automaattisesti
+@wifi-power.desc	Poistaa langattoman sovittimen virransäästön.
+@wifi-power.name	Käytä Wi-Fiä täydellä teholla
+@wifi-power.use	Tasaisempi ping langattomassa verkossa. Kaapelilla ei hyötyä.
+@window-shake.desc	Tartu ikkunan otsikkoon ja ravista. Windows 11:ssä tämä oli pois päältä.
+@window-shake.name	Piilota muut ikkunat ravistamalla yhtä
+@window-snapping.breaks	Myös Win+nuolinäppäimet lakkaavat toimimasta.
+@window-snapping.desc	Reunaan vetäminen ei muuta ikkunan kokoa.
+@window-snapping.name	Poista ikkunoiden kiinnitys kokonaan käytöstä
+@windows-tips.desc	Vinkki-ilmoitukset työn aikana loppuvat.
+@windows-tips.name	Poista Windowsin vinkit käytöstä
+@wpbt.breaks	Kannettavan jäljitysohjelma lakkaa toimimasta.
+@wpbt.desc	Valmistajan ohjelmat eivät palaa puhtaan asennuksen jälkeen.
+@wpbt.name	Estä ohjelmistojen asennukset BIOSista
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Puhdas Windows ikkunassa epäilyttävien tiedostojen kokeiluun. Sulkeminen pyyhkii kaiken.
+A few seconds	Muutama sekunti
+A larger one means fewer stutters	Suurempi tarkoittaa vähemmän nykimistä
+A newer version was already installed.	Uudempi versio oli jo asennettuna.
+A pending update will download again.	Odottava päivitys ladataan uudelleen.
+A rule on this PC blocks it.	Sääntö tällä tietokoneella estää sen.
+A site or an address	Sivusto tai osoite
+A small directory server for testing programs.	Pieni hakemistopalvelin ohjelmien testaamiseen.
+A wrong clock breaks sign-ins and secure sites.	Väärä kellonaika rikkoo kirjautumiset ja suojatut sivustot.
+AI	Tekoäly
+AI assistant from OpenAI	OpenAI:n tekoälyavustaja
+AI that codes in the terminal	Tekoäly, joka kirjoittaa koodia päätteessä
+AMD	AMD
+AMD and Intel graphics settings	AMD:n ja Intelin näytönohjaimen asetukset
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUSin näytönjako
+ASUS second screen	ASUSin toinen näyttö
+About a minute	Noin minuutti
+About this app	Tietoja sovelluksesta
+Account name	Tilin nimi
+Accounts, groups and automatic sign-in	Tilit, ryhmät ja automaattinen kirjautuminen
+Acer registration form	Acerin rekisteröintilomake
+Acer support tool	Acerin tukityökalu
+Active plan	Käytössä oleva suunnitelma
+Adapters, IP addresses and bridges	Sovittimet, IP-osoitteet ja sillat
+Add	Lisää
+Add a folder	Lisää kansio
+Add a game	Lisää peli
+Add a program	Lisää ohjelma
+Add to the right-click menu	Lisää hiiren kakkospainikkeen valikkoon
+Added	Lisätty
+Added by you	Sinun lisäämäsi
+Adds web results to Start search	Lisää verkkotulokset Käynnistä-hakuun
+Adds your own programs to the menu of files, folders and the desktop	Lisää omat ohjelmasi tiedostojen, kansioiden ja työpöydän valikkoon
+Administrator permission wasn't given.	Järjestelmänvalvojan lupaa ei annettu.
+Ads and suggestions	Mainokset ja ehdotukset
+Advanced startup	Käynnistyksen lisäasetukset
+After Explorer restarts	Kun Resurssienhallinta käynnistyy uudelleen
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Avaa luettelo alustuksen jälkeen ja saat ohjelmasi takaisin yhdellä kertaa. Se säilyttää nimet ja versiot, ei tiedostojasi tai asetuksiasi.
+After a restart	Uudelleenkäynnistyksen jälkeen
+After signing out and in	Uloskirjautumisen ja sisäänkirjautumisen jälkeen
+Alarms, timer and focus	Hälytykset, ajastin ja keskittyminen
+All	Kaikki
+All accounts, new ones too.	Kaikki tilit, myös uudet.
+All of Microsoft's expert tools	Kaikki Microsoftin työkalut ammattilaisille
+Allowed programs and rules	Sallitut ohjelmat ja säännöt
+Always	Aina
+Amazon cloud from the terminal	Amazonin pilvi päätteestä
+Android app development	Android-sovellusten kehitys
+Animations	Animaatiot
+Anisotropic filtering	Anisotrooppinen suodatus
+Another DNS address	Toinen DNS-osoite
+Another install is running. Wait for it to finish.	Toinen asennus on käynnissä. Odota, että se valmistuu.
+Another system inside Windows	Toinen järjestelmä Windowsin sisällä
+Anthropic's AI assistant	Anthropicin tekoälyavustaja
+Anti-cheat. Games that need it won't start without it.	Huijauksenesto. Sitä tarvitsevat pelit eivät käynnisty ilman sitä.
+Antivirus	Virustorjunta
+App	Sovellus
+App Installer {0}	Sovelluksen asennusohjelma {0}
+App caches	Sovellusten välimuistit
+App path	Sovelluksen polku
+Appearance	Ulkoasu
+Applied	Käytössä
+Applied settings	Käyttöön otetut asetukset
+Apply	Ota käyttöön
+Apply recommended	Ota suositellut käyttöön
+Apply what suits that PC	Ota käyttöön siihen tietokoneeseen sopivat
+Apply what this PC has now	Ota käyttöön tämän tietokoneen nykyiset
+Apply {0} change|Apply {0} changes	Tee {0} muutos|Tee {0} muutosta
+Apply {0} setting|Apply {0} settings	Ota käyttöön {0} asetus|Ota käyttöön {0} asetusta
+Applying	Otetaan käyttöön
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Sovellukset asennetaan WinGetillä, Windowsin osalla, joka puuttuu täältä. RustDebloat voi hakea sen Microsoftilta. Valintasi säilyy.
+Apps to install	Asennettavat sovellukset
+Apps to remove	Poistettavat sovellukset
+Apps to update	Päivitettävät sovellukset
+Archive	Arkisto
+Arranging windows	Ikkunoiden järjestely
+Ask every time	Kysy joka kerta
+Asking GitHub	Kysytään GitHubilta
+Asking Windows which features are on	Kysytään Windowsilta, mitkä ominaisuudet ovat päällä
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Kysyy joka käynnistyksessä, onko RustDebloatista (GitHub) tai sovelluksistasi (WinGet) uudempaa versiota. Mitään ei ladata ennen kuin käsket.
+At the first sign-in	Ensimmäisellä kirjautumiskerralla
+Audio	Ääni
+Auto	Auto
+Automatic	Automaattinen
+Automatic registry backup	Automaattinen rekisterin varmuuskopio
+BIOS	BIOS
+BIOS version	BIOS-versio
+Background part of Vantage	Vantagen taustaosa
+Background services and scheduled tasks	Taustapalvelut ja ajoitetut tehtävät
+Backs up the whole PC	Varmuuskopioi koko koneen
+Balanced	Tasapainoinen
+Balanced, adjusted to this PC and to what you use on it.	Tasapainoinen, sovitettu tähän tietokoneeseen ja siihen, mitä sillä käytät.
+Battery	Akku
+Before and after	Ennen ja jälkeen
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Ennen ja jälkeen näyttää käynnistysajan ja vapaan tilan. RAM on poissa, se seurasi vain avoimia sovelluksia
+Best picture	Paras kuva
+Better editing in Command Prompt	Parempi muokkaus komentorivillä
+Better looking folder listing	Kauniimpia kansioluetteloita
+Bing Search	Bing-haku
+Bing Translator	Bing-kääntäjä
+Black	Musta
+Blocked, {0}	Estetty, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Estää sivuston koko tietokoneelta ilman laajennusta tai antaa kodin laitteelle nimen.
+Blocks ads and trackers by itself	Estää mainokset ja seurannan itse
+Blocks ads for the whole network	Estää mainokset koko verkossa
+Blocks ads in every app	Estää mainokset kaikissa sovelluksissa
+Blocks sites or sends a name to an address, in every browser and app	Estää sivustoja tai ohjaa nimen osoitteeseen, kaikissa selaimissa ja sovelluksissa
+Boost	Boost
+Boot mode	Käynnistystila
+Brightness for every monitor	Jokaisen näytön kirkkaus
+Brings back the old taskbar and Start	Palauttaa vanhan tehtäväpalkin ja Käynnistä-valikon
+Browser caches	Selainten välimuistit
+Browser driven by the keyboard	Näppäimistöllä ohjattava selain
+Browser made in Vietnam	Selain Vietnamista
+Browser registration	Selaimen rekisteröinti
+Browser with a side panel	Selain, jossa on sivupalkki
+Browser with an AI assistant	Selain, jossa on tekoälyavustaja
+Browser with built-in notes	Selain, jossa on muistiinpanot
+Browsers	Selaimet
+Browses folders in the terminal	Kansioiden selaus päätteessä
+Build	Koontiversio
+Building the ISO	Luodaan ISOa
+Builds .NET programs	Kääntää .NET-sovelluksia
+Builds C and C++ projects	Kääntää C- ja C++-projekteja
+Builds an install ISO with your account, choices and settings in it	Luo asennus-ISOn, jossa ovat tilisi, valintasi ja asetuksesi
+Builds and runs Java programs	Kääntää ja suorittaa Java-ohjelmia
+Builds websites from text	Tekee verkkosivuja tekstistä
+Burns disc images	Polttaa levykuvia
+Business reports	Yritysraportit
+C and C++ editor	Muokkain C:lle ja C++:lle
+C# and game code editor	Muokkain C#:lle ja pelikoodille
+CPU	CPU
+Calculator	Laskin
+Calendar	Kalenteri
+Calendar linked to Notion	Notioniin yhdistetty kalenteri
+Calendars and tasks in one place	Kalenterit ja tehtävät yhdessä paikassa
+Camera	Kamera
+Camera effects	Kameratehosteet
+Can be installed	Voidaan asentaa
+Can be restored from the Recycle Bin.	Voidaan palauttaa roskakorista.
+Can block key combinations such as Ctrl+Alt+Del.	Voi estää näppäinyhdistelmiä, kuten Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Voi rajoittaa omaa suoritinta, RAM-muistia ja verkkoa
+Can throw away every change on the disk at each restart.	Voi hylätä kaikki levyn muutokset joka uudelleenkäynnistyksessä.
+Can't be measured without administrator rights	Ei voi mitata ilman järjestelmänvalvojan oikeuksia
+Can't be removed	Ei voi poistaa
+Cancel	Peruuta
+Cancel the restart	Peruuta uudelleenkäynnistys
+Cancelled	Peruutettu
+Cancelling	Peruutetaan
+Card games with ads	Korttipelejä mainoksilla
+Catppuccin	Catppuccin
+Caution	Varoen
+Changing them	Niiden muuttaminen
+Channels for work teams	Kanavia työryhmille
+Charts and reports from data	Kaavioita ja raportteja tiedoista
+Chat	Keskustelu
+Chat and calls	Keskustelu ja puhelut
+Chat on the open Matrix network	Keskustelu avoimessa Matrix-verkossa
+Chat that runs over e-mail	Sähköpostin kautta toimiva keskustelu
+Chat without any user ID	Keskustelu ilman mitään tunnistetta
+Check RustDebloat now	Tarkista RustDebloat nyt
+Check for updates	Tarkista päivitykset
+Check the Windows drive	Tarkista Windows-asema
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Merkityt kohteet poistetaan. Kansiot siirtyvät roskakoriin, ja rekisterimerkinnät varmuuskopioidaan ensin.
+Checking	Tarkistetaan
+Checking system files	Tarkistetaan järjestelmätiedostoja
+Checking the Windows image	Tarkistetaan Windows-levykuvaa
+Checking {0}	Tarkistetaan: {0}
+Checks and formats Python code	Tarkistaa ja muotoilee Python-koodia
+Checks and formats web code	Tarkistaa ja muotoilee verkkokoodia
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Tarkistaa Windows-levykuvan DISMillä, korjaa sen Windows Updatesta, jos se on vioittunut, ja tarkistaa sitten jokaisen järjestelmätiedoston SFC:llä. Omiin tiedostoihisi ja ohjelmiisi ei kosketa.
+Checks your English writing	Tarkistaa englanninkielisen tekstisi
+Choose	Valitse
+Choose your language	Valitse kieli
+Chromium compiled for speed	Nopeutta varten rakennettu Chromium
+Chromium with an ad blocker	Chromium, jossa on mainosten esto
+Chromium with more tab options	Chromium, jossa on lisää välilehtiasetuksia
+Chromium without Google services	Chromium ilman Googlen palveluja
+Chromium-based, with a built-in translator	Chromium-pohjainen, sisäinen kääntäjä
+Clang and other compiler tools	Clang ja muita kääntäjän työkaluja
+Classic Start menu	Vanha Käynnistä-valikko
+Classic Windows tools	Perinteiset Windows-työkalut
+Classic browser for older PCs	Perinteinen selain vanhemmille koneille
+Cleaning: {0}	Siivotaan: {0}
+Cleans the disk	Puhdistaa levyn
+Cleanup	Siivous
+Cleanup finished	Siivous valmis
+Clear	Tyhjennä
+Clear history	Tyhjennä historia
+Clear selection	Tyhjennä valinta
+Clear the DNS cache	Tyhjennä DNS-välimuisti
+Clear the print queue	Tyhjennä tulostusjono
+Clears standby memory	Puhdistaa valmiustilan muistin
+Click a group to see what's inside and pick items one by one.	Napsauta ryhmää nähdäksesi sen sisällön ja valitse kohteita yksitellen.
+Client for Apple Music	Sovellus Apple Musicille
+Client for Facebook Messenger	Sovellus Facebook Messengerille
+Client for Soulseek	Sovellus Soulseekille
+Clipboard history with tabs	Leikepöydän historia välilehdillä
+Clock	Kello
+Clocks, meters and skins on the desktop	Kelloja, mittareita ja teemoja työpöydällä
+Close	Sulje
+Close RustDebloat and try again.	Sulje RustDebloat ja yritä uudelleen.
+Close the apps first. Windows may ask for permission for each one.	Sulje sovellukset ensin. Windows voi pyytää lupaa jokaiselle.
+Cloud folder	Pilvikansio
+Cloud folder on your own server	Pilvikansio omalla palvelimella
+Cloud storage	Pilvitallennus
+Cloudflare's free tunnel, 1.1.1.1	Cloudflaren ilmainen tunneli, 1.1.1.1
+Code editor with AI	Koodimuokkain, jossa on tekoäly
+Code editor with add-ons	Koodimuokkain laajennuksilla
+Codecs and the media base that many programs and games use.	Koodekit ja mediapohja, jota monet ohjelmat ja pelit käyttävät.
+Collects and sorts design files	Kerää ja lajittelee suunnittelutiedostoja
+Collects sources for papers	Kerää lähteitä artikkeleihin
+Colour theme	Väriteema
+Coloured prompt for every shell	Värikäs kehote mihin tahansa komentotulkkiin
+Colours, animations and visual effects	Värit, animaatiot ja visuaaliset tehosteet
+Command	Komento
+Command line	Komentorivi
+Command line with tabs	Komentorivi välilehdillä
+Compares files and folders	Vertaa tiedostoja ja kansioita
+Compilers without the editor	Kääntäjät ilman muokkainta
+Computer Management	Tietokoneen hallinta
+Connected adapters	Yhdistetyt sovittimet
+Connects to cloud PCs	Yhdistää pilvitietokoneisiin
+Connects to printers by web address. Some network printers use it.	Yhdistää tulostimiin verkko-osoitteen kautta. Jotkin verkkotulostimet käyttävät sitä.
+Connects with .ovpn files	Yhdistää .ovpn-tiedostoilla
+Contact, calendar and file shortcuts	Yhteystietojen, kalenterin ja tiedostojen pikakuvakkeet
+Containers	Säilöt
+Containers and Kubernetes on your PC	Säilöjä ja Kubernetes koneellasi
+Containers without Docker	Säilöjä ilman Dockeria
+Containers, needs WSL or Hyper-V	Säilöjä, vaatii WSL:n tai Hyper-V:n
+Continue in background	Jatka taustalla
+Control Panel	Ohjauspaneeli
+Control another PC from afar	Toisen koneen ohjaus etänä
+Controls Kubernetes clusters	Ohjaa Kubernetes-klustereita
+Controls lights of many brands	Ohjaa monen merkin valoja
+Controls processor core parking	Ohjaa suorittimen ytimien pysäköintiä
+Converts and shrinks videos	Muuntaa ja pienentää videoita
+Converts between document formats	Muuntaa asiakirjamuotoja
+Converts many images at once	Muuntaa monta kuvaa kerralla
+Converts sound and video by command	Muuntaa ääntä ja videota komennoilla
+Converts sound files and rips CDs	Muuntaa ääntä ja kopioi CD-levyjä
+Converts video, sound and pictures	Muuntaa videoita, ääntä ja kuvia
+Copies audio CDs without errors	Kopioi ääni-CD:t virheettä
+Copies files between clouds	Kopioi tiedostoja pilvien välillä
+Copies files faster and checks them	Kopioi tiedostot nopeammin ja tarkistaa ne
+Copies text out of pictures	Kopioi tekstiä kuvista
+Copilot+ promo app	Copilot+-mainossovellus
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall ja sovelluksiin lisätyt tekoälypainikkeet
+Couldn't add the game	Peliä ei voitu lisätä
+Couldn't build the ISO	ISOa ei voitu luoda
+Couldn't delete	Ei voitu poistaa
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Ei voitu poistaa: {0}. Se voi olla käytössä, käynnistä tietokone uudelleen ja etsi uudelleen Historiasta.
+Couldn't look for leftovers	Jäänteitä ei voitu etsiä
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Palautuspistettä ei voitu luoda, mitään ei muutettu. Windows ilmoittaa: {0}
+Couldn't open the Store	Storea ei voitu avata
+Couldn't open the folder	Kansiota ei voitu avata
+Couldn't open the installer	Asennusohjelmaa ei voitu avata
+Couldn't open the page	Sivua ei voitu avata
+Couldn't open the window	Ikkunaa ei voitu avata
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Kansiota {0} ei voitu valmistella. Jos sitä ei ole luonut järjestelmänvalvoja, tarkista sisältö ja poista se.
+Couldn't read a value in the undo record: {0}	Arvoa ei voitu lukea kumoamistiedoista: {0}
+Couldn't read the file	Tiedostoa ei voitu lukea
+Couldn't read the undo record: {0}	Kumoamistietoja ei voitu lukea: {0}
+Couldn't save	Ei voitu tallentaa
+Couldn't start the game	Peliä ei voitu käynnistää
+Couldn't write the undo record: {0}	Kumoamistietoja ei voitu kirjoittaa: {0}
+Crash dump	Kaatumisvedos
+Crash dumps	Kaatumisvedokset
+Creates and edits fonts	Luo ja muokkaa fontteja
+Creates and fixes subtitles	Luo ja korjaa tekstityksiä
+Cross Device Experience	Laitteidenvälinen käyttökokemus
+Customize	Mukauta
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Mukauta-sivu ja 65 uutta asetusta: kakkospainikkeen valikko, tehtäväpalkki, Käynnistä, Resurssienhallinta ja työpöytä
+Customizes the right-click menu	Mukauttaa kakkospainikkeen valikkoa
+Cuts videos without quality loss	Leikkaa videota laatua heikentämättä
+DJ mixing	DJ-miksaus
+DNS servers	DNS-palvelimet
+DNS speed	DNS-nopeus
+DNS that blocks ads and trackers	DNS, joka estää mainokset ja seurannan
+Data Center Bridging	Data Center Bridging
+Database client	Tietokantasovellus
+Database server	Tietokantapalvelin
+Date and time	Päivämäärä ja aika
+Date, number and currency formats	Päivämäärän, lukujen ja valuutan muodot
+Dead entry left in the uninstall list: {0}	Poistoluetteloon jäänyt kuollut merkintä: {0}
+Debugger for Windows programs	Virheenjäljitin Windows-ohjelmille
+Default image viewer	Oletuskuvankatselin
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defenderin kuvake kellon vieressä. Suojaus pysyy päällä, mutta et näe sen varoituksia.
+Delete	Poista
+Delete selected	Poista valitut
+Delete {0}	Poista {0}
+Delete {0}?	Poistetaanko {0}?
+Deletes files beyond recovery	Poistaa tiedostot niin, ettei niitä voi palauttaa
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Poistaa tallennetut kuvakkeet ja pikkukuvat. Windows piirtää ne uudelleen, kun avaat kansioita.
+Deleting	Poistetaan
+Deleting leftovers	Poistetaan jäänteitä
+Deleting {0} leftovers	Poistetaan jäänteitä: {0}
+Delivery Optimization cache	Toimituksen optimoinnin välimuisti
+Dell drivers and support	Dellin ajurit ja tuki
+Dell software delivery	Dellin ohjelmistojakelu
+Design	Suunnittelu
+Designs circuit boards	Suunnittelee piirilevyjä
+Designs from ready templates	Suunnittelua valmiista malleista
+Desktop	Työpöytä
+Desktop shortcut	Työpöydän pikakuvake
+Detailed task manager	Yksityiskohtainen tehtävienhallinta
+Developer	Kehitys
+Develops raw photos	Kehittää RAW-kuvia
+Device Manager	Laitehallinta
+Devices and Printers	Laitteet ja tulostimet
+Different DNS servers for apps	Eri DNS-palvelimet sovelluksille
+Digital painting	Digitaalinen maalaus
+DirectPlay	DirectPlay
+Discontinued chat app	Lopetettu keskustelusovellus
+Disk	Levy
+Disk Management	Levynhallinta
+Disk cleanup can't be undone.	Levyn siivousta ei voi kumota.
+Disk image	Levykuva
+Disk space	Levytila
+Disk use as coloured blocks	Levyn käyttö värillisinä lohkoina
+Disks, users, events and tasks in one window	Levyt, käyttäjät, tapahtumat ja tehtävät yhdessä ikkunassa
+Document	Asiakirja
+Documents	Asiakirjat
+Documents from text, simpler than LaTeX	Asiakirjoja tekstistä, helpompi kuin LaTeX
+Documents, tables and slides	Asiakirjoja, taulukoita ja dioja
+Don't have one?	Eikö sinulla ole sellaista?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Ladataan julkaisijalta, tarkistetaan ja asennetaan vanhan päälle. Sulje sovellus ensin.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Ladataan julkaisijalta, tarkistetaan ja asennetaan kyselemättä. Windows voi pyytää lupaa.
+Downloaded update files	Ladatut päivitystiedostot
+Downloading {0}	Ladataan: {0}
+Downloads	Lataukset
+Downloads and chats with local AI models	Lataa paikallisia tekoälymalleja ja keskustelee niiden kanssa
+Downloads many files from hosting sites	Lataa monta tiedostoa jakopalveluista
+Downloads videos from the command line	Lataa videoita komentoriviltä
+Dracula	Dracula
+Drawing and simple editing	Piirtäminen ja yksinkertainen muokkaus
+Drawing without distractions	Piirtämistä ilman häiriöitä
+Draws diagrams offline	Piirtää kaavioita ilman internetiä
+Draws graphs from text	Piirtää verkkoja tekstistä
+Drive health and temperature	Asemien kunto ja lämpötila
+Driver default	Oletus
+Driver for Wacom tablets	Ajuri Wacomin piirtopöydille
+Driver for many drawing tablets	Ajuri monille piirtopöydille
+Driver settings for all games, the same ones as in AMD Software	Ajurin asetukset kaikille peleille, samat kuin AMD Softwaressa
+Driver settings for all games, the same ones as in Intel Graphics Software	Ajurin asetukset kaikille peleille, samat kuin Intel Graphics Softwaressa
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Ajurin asetukset kaikille peleille, samat kuin NVIDIAn ohjauspaneelissa
+Driver. If you remove it, its hardware may not work properly.	Ajuri. Jos poistat sen, laite ei ehkä toimi oikein.
+Drivers and hardware	Ajurit ja laitteisto
+Drivers and runtimes	Ajurit ja ajonaikaiset ympäristöt
+During setup	Asennuksen aikana
+E-book library and converter	E-kirjojen kirjasto ja muunnin
+E-mail for several accounts	Sähköposti usealle tilille
+E-mail, calendar and contacts	Sähköposti, kalenteri ja yhteystiedot
+Each one says what it does and asks before it starts	Jokainen kertoo, mitä se tekee, ja kysyy ennen aloittamista
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Varhainen versio ilman allekirjoitusta, Windows voi varoittaa. Vie tehtäväpalkin paikan, kunnes poistut.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Varhainen versio ilman allekirjoitusta. Poistaa Windows Searchin käytöstä, piilottaa tehtäväpalkin ja voi korvata Resurssienhallinnan. Tee ensin palautuspiste.
+Easier control of the Windows firewall	Windowsin palomuurin helpompi hallinta
+Echo, daytime and similar test services.	Echo, daytime ja vastaavat testipalvelut.
+Edge isn't installed	Edgeä ei ole asennettu
+Edit	Muokkaa
+Editor for R	Muokkain R:lle
+Editor for the terminal	Muokkain päätteeseen
+Edits and converts PDFs	Muokkaa ja muuntaa PDF-tiedostoja
+Edits images from the command line	Muokkaa kuvia komentoriviltä
+Edits the tags of music files	Muokkaa musiikkitiedostojen tunnisteita
+Empty command	Tyhjä komento
+Encrypted backups to the cloud	Salattuja kopioita pilveen
+Encrypted chat and calls	Salattu keskustelu ja puhelut
+Encrypted cloud storage	Salattu pilvitallennus
+Encrypted e-mail	Salattu sähköposti
+Encrypted mail app	Sovellus salatulle sähköpostille
+Encrypted notes	Salatut muistiinpanot
+Encrypted passwords and mail aliases	Salatut salasanat ja sähköpostialiakset
+Encrypts cloud folders	Salaa pilvikansiot
+Encrypts drives and folders	Salaa levyt ja kansiot
+Encrypts files and e-mail	Salaa tiedostot ja sähköpostin
+Encrypts single files	Salaa yksittäisiä tiedostoja
+End-to-end encrypted messages and calls	Päästä päähän salatut viestit ja puhelut
+Engine for 2D games	Moottori 2D-peleille
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Suurentaa kuvia tekoälyllä
+Environments for any language	Ympäristöt joka kielelle
+Error and warning records of Windows	Windowsin virhe- ja varoitusmerkinnät
+Errors on {0} were found and fixed	Aseman {0} virheet löydettiin ja korjattiin
+Event Viewer	Tapahtumienvalvonta
+Every background service and how it starts	Kaikki taustapalvelut ja niiden käynnistystapa
+Every program in the list is already on this PC.	Kaikki luettelon ohjelmat ovat jo tällä tietokoneella.
+Every sensor in the PC	Koneen jokainen anturi
+Everyone	Kaikki käyttäjät
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Kaikki Kevyestä, ja lisäksi Copilot, pienoissovellukset ja esiasennetut sovellukset lähtevät.
+Everything in it is already applied or doesn't exist on this PC.	Kaikki siinä on jo käytössä tai puuttuu tältä tietokoneelta.
+Everything in this selection is already applied.	Kaikki tässä valinnassa on jo käytössä.
+Everything that starts with Windows	Kaikki, mikä käynnistyy Windowsin mukana
+Everything waiting to be printed is deleted.	Kaikki tulostusta odottava poistetaan.
+Experimental browser engine written in Rust	Kokeellinen selainmoottori Rustilla
+Explorer must restart for the taskbar changes, open folders will close.	Resurssienhallinnan on käynnistyttävä uudelleen tehtäväpalkin muutosten vuoksi, avoimet kansiot sulkeutuvat.
+Explorer restarts and open folders close.	Resurssienhallinta käynnistyy uudelleen ja avoimet kansiot sulkeutuvat.
+Explorer's image previews. Rebuilt when needed.	Resurssienhallinnan esikatselukuvat. Luodaan uudelleen tarvittaessa.
+Export	Vie
+Family	Perhe
+Fast	Nopea
+Fast JavaScript runtime	Nopea JavaScript-ympäristö
+Fast VPN tunnel to your own server	Nopea VPN-tunneli omalle palvelimelle
+Fast code editor written in Rust	Nopea koodimuokkain Rustilla
+Fast remote desktop for games	Nopea etätyöpöytä peleihin
+Faster downloads	Nopeampia latauksia
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Nopeampi tiedostojako palvelinten RDMA-korteilla. Kotikoneella siitä ei ole hyötyä.
+Features and repair	Ominaisuudet ja korjaus
+Feedback Hub	Palautekeskus
+Fewer frames while nothing moves	Vähemmän ruutuja, kun mikään ei liiku
+File	Tiedosto
+File Explorer	Resurssienhallinta
+File list, left pane and what opens first	Tiedostoluettelo, vasen ruutu ja mitä avautuu ensin
+File manager in the terminal	Tiedostonhallinta päätteessä
+File manager with columns	Tiedostonhallinta sarakkeilla
+File manager with four panels	Tiedostonhallinta neljällä ruudulla
+File manager with tabs	Tiedostonhallinta välilehdillä
+File manager with tabs and panes	Tiedostonhallinta välilehdillä ja ruuduilla
+File manager with two panels	Tiedostonhallinta kahdella ruudulla
+File or link type	Tiedosto- tai linkkityyppi
+Files	Tiedostot
+Files games compile for your graphics card.	Tiedostot, jotka pelit kääntävät näytönohjaimellesi.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Tämän kansion tiedostoja ei voi muuttaa: {0} Siirrä RustDebloat.exe toiseen kansioon ja yritä uudelleen.
+Files on a server over SFTP	Tiedostot palvelimella SFTP:llä
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Discordin, Steamin ja vastaavien sovellusten kerryttämät tiedostot. Pysyt kirjautuneena.
+Files you deleted that still take up space.	Poistamasi tiedostot, jotka vievät yhä tilaa.
+Files you downloaded. None are selected for you, you tick them one by one.	Lataamasi tiedostot. Mitään ei ole valittu puolestasi, merkitset ne yksitellen.
+Films and series gathered in one place	Elokuvat ja sarjat yhdessä paikassa
+Find leftovers	Etsi jäänteitä
+Finds Intel driver updates	Löytää päivitykset Intelin ajureille
+Finds and changes code by structure	Löytää ja muuttaa koodia rakenteen mukaan
+Finds and fixes music tags by itself	Löytää ja korjaa musiikin tunnisteet itse
+Finds anything in the terminal	Löytää mitä tahansa päätteessä
+Finds damaged system files and puts healthy copies back.	Etsii vioittuneet järjestelmätiedostot ja palauttaa ehjät kopiot.
+Finds duplicate files	Löytää tuplatiedostot
+Finds files as you type	Löytää tiedostot kirjoittaessasi
+Finds files with a short command	Löytää tiedostot lyhyellä komennolla
+Finds missing drivers	Löytää puuttuvat ajurit
+Finds what makes sound crackle	Löytää äänen rätinän syyn
+Finds where a connection slows down	Löytää, missä yhteys hidastuu
+Firefox for older Windows versions	Firefox vanhemmille Windowseille
+Firefox with extra tools for web developers	Firefox verkkokehittäjän työkaluilla
+Firefox with slower, long-term updates	Firefox harvoilla pitkän tuen päivityksillä
+Firefox with telemetry removed	Firefox ilman telemetriaa
+Firefox-based, blocks trackers	Firefox-pohjainen, estää seurannan
+Firefox-based, keeps older add-ons working	Firefox-pohjainen, tukee vanhoja lisäosia
+Firefox-based, with side panels and workspaces	Firefox-pohjainen, sivuruudut ja tilat
+Firefox-based, with vertical tabs	Firefox-pohjainen, pystysuorat välilehdet
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Kiinteät IP-osoitteet tyhjennetään, ja VPN-ohjelmat voi joutua asentamaan uudelleen.
+Flash cards for memorising	Muistikortteja opiskeluun
+Folder	Kansio
+Folders	Kansiot
+Food	Ruoka
+For Minecraft Java and old emulators	Minecraft Javalle ja vanhoille emulaattoreille
+For Start or Explorer search that misses files.	Kun Käynnistä-haku tai Resurssienhallinnan haku ei löydä tiedostoja.
+For Terraria-era games	Terrarian aikaisille peleille
+For a document that is stuck and blocks the printer.	Kun jumiutunut asiakirja tukkii tulostimen.
+For a site that moved but still opens the old address.	Kun sivusto on muuttanut mutta avautuu yhä vanhasta osoitteesta.
+For fullscreen games that can't choose it	Koko näytön peleille, jotka eivät voi valita sitä
+For internet that is connected but doesn't work.	Kun internet on yhdistetty mutta ei toimi.
+For modems and switches, or to test whether a port is open.	Modeemeille ja kytkimille, tai portin aukiolon testaamiseen.
+For old web applications that run in IIS.	Vanhoille verkkosovelluksille, jotka toimivat IIS:ssä.
+For older programs, no longer updated	Vanhemmille sovelluksille, ei enää päivity
+For printers that sit behind a Unix print server.	Unix-tulostuspalvelimen takana oleville tulostimille.
+For programs that can't connect because of an old rule.	Ohjelmille, jotka eivät saa yhteyttä vanhan säännön vuoksi.
+For programs written with .NET 10	.NET 10 -sovelluksille
+For programs written with .NET 8	.NET 8 -sovelluksille
+For the startup time, restart the PC and press Measure again.	Saat käynnistysajan käynnistämällä tietokoneen uudelleen ja painamalla Mittaa uudelleen.
+For this game only	Vain tälle pelille
+For updates that are stuck or keep failing.	Päivityksille, jotka ovat jumissa tai epäonnistuvat toistuvasti.
+For wrong, blank or old icons.	Väärille, tyhjille tai vanhoille kuvakkeille.
+Found on this PC, not in the list	Löytyi tältä tietokoneelta, ei ole luettelossa
+Frame rate cap	Ruutunopeuden katto
+Free Word, Excel and PowerPoint alternative	Ilmainen korvaaja Wordille, Excelille ja PowerPointille
+Free disk space	Vapaa levytila
+Free music studio	Ilmainen musiikkistudio
+Free video editor	Ilmainen videomuokkain
+Full environment for C#, C++ and games	Täysi ympäristö C#:lle, C++:lle ja peleille
+Full hardware and driver list	Täysi laitteisto- ja ajuriluettelo
+Fully gone after a restart.	Kokonaan poissa uudelleenkäynnistyksen jälkeen.
+Gain	Hyöty
+Game	Peli
+Game Pass and Xbox library	Game Pass- ja Xbox-kirjasto
+Games	Pelit
+Games and other programs rely on this, some may stop opening if you remove it.	Pelit ja muut ohjelmat tarvitsevat tätä, osa voi lakata avautumasta, jos poistat sen.
+Games may stutter on first launch, then it settles.	Pelit voivat nykiä ensimmäisellä käynnistyksellä, sitten se tasaantuu.
+Gaming	Pelaaminen
+Get Help	Hanki ohjeita
+Gets new Discord features early	Saa Discordin uutuudet varhain
+Gets new Discord features first, may be unstable	Saa Discordin uutuudet ensin, voi olla epävakaa
+Gets new VS Code features first	Saa VS Coden uutuudet ensin
+Getting it back	Miten saat sen takaisin
+Getting ready to restart	Valmistaudutaan uudelleenkäynnistykseen
+Git in the right-click menu	Git kakkospainikkeen valikossa
+Git in the terminal	Git päätteessä
+Git with windows and buttons	Git ikkunoilla ja painikkeilla
+GitHub from the command line	GitHub komentoriviltä
+GitHub's request limit is reached. Try again at {0}.	GitHubin pyyntöraja on täynnä. Yritä uudelleen klo {0}.
+Globe with satellite pictures	Maapallo satelliittikuvilla
+Go editor	Muokkain Go:lle
+Go language	Go-kieli
+Goes from Downloads to the Recycle Bin	Siirtyy Latauksista roskakoriin
+Google cloud from the terminal	Googlen pilvi päätteestä
+Google's cloud storage as a drive	Googlen tallennustila levynä
+Graphics card clock, fan and in-game overlay	Näytönohjaimen kello ja tuuletin, tiedot pelin päällä
+Graphics card details	Näytönohjaimen tiedot
+Graphics driver	Näytönohjaimen ajuri
+Graphite	Grafiitti
+Groups desktop icons	Ryhmittelee työpöydän kuvakkeet
+Gruvbox	Gruvbox
+HOSTS file	HOSTS-tiedosto
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP:n taukomuistutus
+HP data permissions	HP:n tietoluvat
+HP device settings	HP:n laiteasetukset
+HP drivers and support	HP:n ajurit ja tuki
+HP fan and light control	HP:n tuulettimien ja valojen ohjaus
+HP file transfer	HP:n tiedostonsiirto
+HP hardware test	HP:n laitteistotesti
+HP promotion	HP:n mainos
+HP registration form	HP:n rekisteröintilomake
+HP security tool	HP:n suojaustyökalu
+Hand-drawn 2D animation	Käsin piirretty 2D-animaatio
+Handwriting and sketches	Käsinkirjoitus ja luonnokset
+Handwriting on PDFs	Käsin tehdyt merkinnät PDF-tiedostoihin
+Health	Terveys
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Auttaa joitakin vanhempia pelejä, jotka nykivät koko näytössä. Jätä pois päältä, jos omasi toimii hyvin.
+Hex editor	Heksamuokkain
+Hex editor for experts	Heksamuokkain asiantuntijoille
+Hidden driver settings for each game	Ajurin piilotetut asetukset pelikohtaisesti
+Hides controllers from games	Piilottaa ohjaimet peleiltä
+Hides who you are and where you connect from	Piilottaa, kuka olet ja mistä yhdistät
+High	Korkea
+High CPU priority	Korkea CPU-prioriteetti
+High impact	Suuri vaikutus
+High performance power plan	Suuren suorituskyvyn virrankäyttösuunnitelma
+Highest	Korkein
+History	Historia
+Home	Alku
+How fine curved surfaces are in older games	Kuinka tarkkoja kaarevat pinnat ovat vanhemmissa peleissä
+How it installs	Miten se asentuu
+How it updates	Miten se päivittyy
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Kuinka kauan kukin palvelin vastaa tältä tietokoneelta, vähemmän on parempi. Se vaikuttaa siihen, kuinka nopeasti sivustot alkavat avautua, ei latausnopeuteen.
+How long frames wait before they are drawn	Kuinka kauan ruudut odottavat ennen piirtämistä
+How sharp distant floors and walls are	Kuinka teräviä kaukaiset lattiat ja seinät ovat
+How the internet connection is made	Miten internetyhteys muodostetaan
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL ja Windows Sandbox tarvitsevat sitä (SVM AMD:llä, VT-x Intelillä).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH ja palvelinosat
+ID	Tunnus
+IRC chat client	IRC-keskustelusovellus
+ISO file	ISO-tiedosto
+Icons, shortcuts and wallpaper	Kuvakkeet, pikakuvakkeet ja taustakuva
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Jos kammat myydään nopeampina, ota muistiprofiili (XMP, EXPO tai DOCP) käyttöön BIOSissa.
+If you're investigating a crash, the evidence goes.	Jos tutkit kaatumista, todisteet katoavat.
+Image	Kuva
+Image viewer with quick edits	Kuvien katselu nopealla muokkauksella
+Image viewer without buttons	Kuvien katselu ilman painikkeita
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Sivustojen tallentamat kuvat ja komentosarjat. Historia, salasanat ja avoimet istunnot säilyvät.
+In the Recycle Bin	Roskakorissa
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Sisältää versiot 2.0 ja 3.0. Monet ennen vuotta 2012 tehdyt ohjelmat eivät käynnisty ilman sitä.
+Independent browser with its own engine	Riippumaton selain omalla moottorilla
+Indexing takes much more CPU time.	Indeksointi vie paljon enemmän suoritinaikaa.
+Informative prompt for any shell	Informatiivinen kehote mihin tahansa komentotulkkiin
+Install	Asenna
+Install RustDebloat	Asenna RustDebloat
+Install WinGet	Asenna WinGet
+Install and update	Asenna ja päivitä
+Install apps needs WinGet. Use this if it's missing or gives errors.	Sovellusten asennus tarvitsee WinGetin. Käytä tätä, jos se puuttuu tai antaa virheitä.
+Install folder	Asennuskansio
+Install on PCs Windows 11 doesn't support	Asenna tietokoneille, joita Windows 11 ei tue
+Install {0}	Asenna {0}
+Install {0} app|Install {0} apps	Asenna {0} sovellus|Asenna {0} sovellusta
+Installed	Asennettu
+Installed on	Asennettu
+Installed on this PC	Asennettu tälle tietokoneelle
+Installing apps	Asennetaan sovelluksia
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Asentamalla hyväksyt kunkin sovelluksen käyttöehdot. Windows voi pyytää lupaa jokaiselle.
+Installing means you accept its licence terms.	Asentamalla hyväksyt sen käyttöehdot.
+Installing {0}	Asennetaan: {0}
+Installs IntelliJ, PyCharm, Rider and others	Asentaa IntelliJ:n, PyCharmin, Riderin ja muut
+Installs NVIDIA drivers without extras	Asentaa NVIDIA-ajurit ilman lisukkeita
+Installs Rust and keeps it current	Asentaa Rustin ja pitää sen ajan tasalla
+Installs apps on Kubernetes	Asentaa sovelluksia Kubernetesiin
+Intel	Intel
+Interface design that works offline	Käyttöliittymien suunnittelu ilman internetiä
+Interface design with others	Käyttöliittymien suunnittelu muiden kanssa
+Internet	Internet
+Internet phone calls	Puheluja internetin kautta
+Internet printing	Internet-tulostus
+Invalid package name	Virheellinen paketin nimi
+It can't be installed as administrator.	Sitä ei voi asentaa järjestelmänvalvojana.
+It goes back to how it was before RustDebloat.	Se palaa siihen, mitä se oli ennen RustDebloatia.
+It goes back to the value Windows comes with.	Se palaa Windowsin mukana tulevaan arvoon.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Se menee omaan käyttäjäkansioosi ja Käynnistä-valikkoon. Järjestelmänvalvojan lupaa ei tarvita.
+It had no uninstaller, leftovers were searched.	Sillä ei ollut poisto-ohjelmaa, jäänteet etsittiin.
+It has no uninstaller, so only leftovers are searched.	Sillä ei ole poisto-ohjelmaa, joten vain jäänteet etsitään.
+It has to be installed as administrator.	Se on asennettava järjestelmänvalvojana.
+It is removed for every account on this PC, and their folders can't be checked from here.	Se poistetaan kaikilta tämän tietokoneen tileiltä, eikä niiden kansioita voi tarkistaa täältä.
+It needs {0} of free space there.	Se tarvitsee sinne {0} vapaata tilaa.
+It was already installed.	Se oli jo asennettu.
+It was already up to date.	Se oli jo ajan tasalla.
+It's no longer in the WinGet catalogue.	Se ei ole enää WinGetin luettelossa.
+It's on your protection list, so nothing selects, removes or changes it.	Se on suojausluettelossasi, joten mikään ei valitse, poista tai muuta sitä.
+It's open, close it first.	Se on auki, sulje se ensin.
+Items deleted here can't be recovered.	Täällä poistettuja kohteita ei voi palauttaa.
+Its entry in the uninstall list	Sen merkintä poistoluettelossa
+Its file is gone, entry does nothing	Sen tiedosto on poissa, merkintä ei tee mitään
+Its installer gave an error. Try the installer from its own site.	Sen asennusohjelma antoi virheen. Kokeile sen oman sivuston asennusohjelmaa.
+Its installer is open, continue there.	Sen asennusohjelma on auki, jatka siinä.
+Its installer is running	Sen asennusohjelma on käynnissä
+Its installer stopped with error {0}.	Sen asennusohjelma pysähtyi virheeseen {0}.
+Its own uninstaller runs without asking anything.	Sen oma poisto-ohjelma toimii kysymättä mitään.
+Its own uninstaller window opens and you confirm there.	Sen oman poisto-ohjelman ikkuna avautuu, ja vahvistat siinä.
+Its project page has no file that can be checked, nothing was downloaded.	Projektin sivulla ei ole tarkistettavaa tiedostoa, mitään ei ladattu.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Sen poisto-ohjelma on poissa. Jääneet tiedostot etsitään ja niistä kysytään.
+Its updates are no longer offered	Sen päivityksiä ei enää tarjota
+Java and Kotlin editor	Muokkain Javalle ja Kotlinille
+Java and PHP editor	Muokkain Javalle ja PHP:lle
+Java for programs and Minecraft servers	Java ohjelmille ja Minecraft-palvelimille
+JavaScript editor	Muokkain JavaScriptille
+JavaScript outside the browser, long support	JavaScript selaimen ulkopuolella, pitkä tuki
+JavaScript package manager	JavaScript-pakettien hallinta
+Joins and splits MKV files	Yhdistää ja jakaa MKV-tiedostoja
+Joins your devices in one network	Yhdistää laitteesi yhteen verkkoon
+Joins, splits and shrinks PDFs	Yhdistää, jakaa ja pienentää PDF-tiedostoja
+Jumps to folders you use often	Hyppää usein käytettyihin kansioihin
+Keep in mind	Pidä mielessä
+Keeps accounts	Pitää kirjanpitoa
+Keeps passwords in a local file	Pitää salasanat paikallisessa tiedostossa
+Key at power-on	Näppäin käynnistettäessä
+Keyboard Filter	Näppäimistösuodatin
+Keyboard lock	Näppäimistön lukitus
+Keyboard-driven text editor	Näppäimistöllä ohjattava tekstimuokkain
+Kiosk and shared PCs	Kioskit ja jaetut tietokoneet
+LG monitor installer	LG:n näyttöjen asennusohjelma
+LPD print server	LPD-tulostuspalvelin
+LPR printer port	LPR-tulostinportti
+LaTeX editor	LaTeX-muokkain
+LaTeX for Windows	LaTeX Windowsille
+LaTeX without writing code	LaTeX ilman koodin kirjoittamista
+Language	Kieli
+Language for science and numbers	Kieli tieteeseen ja laskentaan
+Language for statistics	Kieli tilastoihin
+Language learning	Kielten opiskelu
+Laptop: battery settings are in, the ones that drain it are out	Kannettava: akkuasetukset ovat mukana, akkua kuluttavat eivät
+Large	Suuri
+Largest	Suurin
+Last one: {0}	Viimeisin: {0}
+Last: {0}, {1}	Viimeksi: {0}, {1}
+Later	Myöhemmin
+Launches apps and finds files	Käynnistää sovelluksia ja löytää tiedostoja
+Learning games for children	Oppimispelejä lapsille
+Leave Windows as it is	Jätä Windows ennalleen
+Leave them	Jätä ne
+Leftovers deleted	Jäänteet poistettu
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Ohjelmien jäänteet. Viimeisten 24 tunnin aikana muuttuneisiin tiedostoihin ei kosketa.
+Legacy components	Vanhentuneet osat
+Lenovo Vantage service	Lenovo Vantage -palvelu
+Lenovo drivers and battery settings	Lenovon ajurit ja akkuasetukset
+Less tearing without the delay of VSync	Vähemmän kuvan repeilyä ilman VSyncin viivettä
+Lets Moonlight connect to this PC	Antaa Moonlightin yhdistää tähän koneeseen
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Antaa VirtualBoxin, VMwaren ja QEMUn toimia, kun Hyper-V on päällä.
+Lets any player open almost every video	Antaa minkä tahansa soittimen avata melkein minkä tahansa videon
+Lets only the programs you pick go online	Päästää verkkoon vain valitut ohjelmat
+Lets programs act as a controller	Antaa ohjelmien toimia peliohjaimena
+Lets programs add their own drives	Antaa ohjelmien lisätä omia levyjä
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Sen avulla voit palauttaa koko Windowsin tähän päivään, ja sen luominen kestää noin minuutin. Ilman sitäkin asetukset voi kumota yksitellen Historiassa.
+Licence	Lisenssi
+Light	Kevyt
+Light Chromium with an ad blocker inside	Kevyt Chromium sisäisellä estolla
+Light but complete recording studio	Kevyt mutta täysi äänitysstudio
+Light code editor	Kevyt koodimuokkain
+Light image viewer	Kevyt kuvien katselu
+Light music player	Kevyt musiikkisoitin
+Light music player for your own files	Kevyt soitin omalle musiikille
+Light screenshot tool	Kevyet kuvakaappaukset
+Light theme	Vaalea teema
+Light torrent client	Kevyt torrent-ohjelma
+Lighter Discord client	Kevyempi Discord-sovellus
+Lighter Discord client with add-ons	Kevyempi Discord-sovellus lisäosilla
+Lightweight directory (AD LDS)	Kevyt hakemisto (AD LDS)
+Linked notes kept as plain files	Linkitetyt muistiinpanot tavallisissa tiedostoissa
+Links your phone and PC	Yhdistää puhelimen ja koneen
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) on käytössä tällä tietokoneella ja tarvitsee tätä.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) on käytössä: virtuaalikoneen osat jäävät
+Linux commands for Windows	Linux-komentoja Windowsille
+Linux tools and compilers for Windows	Linuxin työkaluja ja kääntäjiä Windowsille
+Linux tools for Windows	Linuxin työkaluja Windowsille
+Listed as	Luettelossa nimellä
+Lists files with colours and icons	Luettelee tiedostot väreillä ja kuvakkeilla
+Lists the devices on your network	Näyttää verkkosi laitteet
+Lists the parts of your PC	Näyttää koneen osat
+Live streaming with ready layouts	Suoria lähetyksiä valmiilla asetteluilla
+Local web server with PHP	Paikallinen verkkopalvelin ja PHP
+Location	Sijainti
+Lock screen, sign-in picture, sound and messages	Lukitusnäyttö, kirjautumiskuva, ääni ja viestit
+Locks for PCs in shops, schools and internet cafes	Lukituksia kauppojen, koulujen ja nettikahviloiden koneille
+Looking for leftovers	Etsitään jäänteitä
+Looking for your games	Etsitään pelejäsi
+Looking for {0} leftovers	Etsitään jäänteitä: {0}
+Looks for file system errors while Windows keeps running.	Etsii tiedostojärjestelmän virheitä Windowsin ollessa käynnissä.
+Low	Matala
+Low latency mode	Pienen viiveen tila
+Low-poly 3D models	Low poly -3D-malleja
+MSI business tools	MSI:n yritystyökalut
+MSI fan and light control	MSI:n tuulettimien ja valojen ohjaus
+MSN finance news	MSN Talous
+MSN health	MSN Terveys
+MSN news	MSN Uutiset
+MSN recipes	MSN Reseptit
+MSN sports	MSN Urheilu
+MSN travel	MSN Matkailu
+MSN weather	MSN Sää
+Mail and Calendar	Sähköposti ja Kalenteri
+Mail and calendar in one place	Sähköposti ja kalenteri yhdessä paikassa
+Make a restore point first?	Luodaanko ensin palautuspiste?
+Makes a Windows installation USB stick	Tekee Windowsin asennustikun
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Tekee muutetun kopion, oma ISOsi pysyy ennallaan. Kirjoita nimi, niin saat paikallisen tilin ilman salasanaa, tai jätä tyhjäksi, niin Windows kysyy tavalliseen tapaan.
+Makes books from Markdown	Tekee kirjoja Markdownista
+Makes games without code	Tekee pelejä ilman koodia
+Makes the taskbar transparent	Tekee tehtäväpalkista läpinäkyvän
+Making a restore point	Luodaan palautuspistettä
+Manages SQL Server	Hallitsee SQL Serveriä
+Manages iPhone and iPad	Hallitsee iPhoneja ja iPadeja
+Manages sources for papers	Hallitsee artikkelien lähteitä
+Manufacturer software	Valmistajan ohjelmisto
+Manufacturer tool, warranty and drivers	Valmistajan työkalu, takuu ja ajurit
+Manufacturer wallpaper	Valmistajan taustakuva
+Many AI models in one window	Monta tekoälymallia yhdessä ikkunassa
+Many ISO files on one USB stick	Monta ISO-tiedostoa yhdellä muistitikulla
+Many chat networks in one program	Monta keskusteluverkkoa yhdessä ohjelmassa
+Many chat services in one window	Monta keskustelupalvelua yhdessä ikkunassa
+Many remote connections in tabs	Monta etäyhteyttä välilehdillä
+Map editor for 2D games	Karttamuokkain 2D-peleille
+Maps	Kartat
+Maps and geographic data	Kartat ja paikkatiedot
+Markdown editor	Markdown-muokkain
+Maths and geometry	Matematiikkaa ja geometriaa
+Matrix chat client	Matrix-keskustelusovellus
+Maximum	Enintään
+May contain your personal data: {0}	Voi sisältää henkilökohtaisia tietojasi: {0}
+Measure	Mittaa
+Measure again	Mittaa uudelleen
+Measured	Mitattu
+Measures DNS servers from this PC and switches to the one you pick	Mittaa DNS-palvelimet tältä tietokoneelta ja vaihtaa valitsemaasi
+Measures drive speed	Mittaa levyjen nopeuden
+Measures internet speed	Mittaa internetin nopeuden
+Measures processor and graphics speed	Mittaa suorittimen ja grafiikan nopeuden
+Measures processor speed	Mittaa suorittimen nopeuden
+Measures the speed of the whole PC	Mittaa koko koneen nopeuden
+Measuring	Mitataan
+Measuring leftover files	Mitataan jäänteiden kokoa
+Media	Media
+Media and printing	Media ja tulostus
+Media centre for the TV	Mediakeskus televisiolle
+Media features	Mediaominaisuudet
+Medium	Keskitaso
+Meetings and chat for work and school	Kokoukset ja keskustelu työhön ja kouluun
+Memory	Muisti
+Memory dumps and error reports from crashed programs.	Kaatuneiden ohjelmien muistivedokset ja virheraportit.
+Message queue (MSMQ)	Viestijono (MSMQ)
+Messages and calls with your phone number	Viestit ja puhelut puhelinnumerollasi
+Messages synced across devices	Viestit kaikilla laitteilla
+Messaging	Viestit
+Messenger that asks for no phone number	Viestisovellus, joka ei tarvitse puhelinnumeroa
+Microsoft 365 companions	Microsoft 365 -kumppanit
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Microsoftin pilvi päätteestä
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft ei tue tätä Euroopan ulkopuolella. Windows-haun ja pienoissovellusten linkit eivät avaudu, ja päivitys voi tuoda Edgen takaisin. Sulje avoimet Edge-ikkunat ensin.
+Microsoft offers it for free on its own site.	Microsoft tarjoaa sen ilmaiseksi omalla sivustollaan.
+Microsoft's AI chat	Microsoftin tekoälykeskustelu
+Microsoft's cleanup tool	Microsoftin siivoustyökalu
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsoftin vanha PDF:n kilpailija. Juuri kukaan ei tarvitse sitä.
+Microsoft's own virtual machines, with the manager window.	Microsoftin omat virtuaalikoneet hallintaikkunan kanssa.
+Mind maps	Miellekarttoja
+Mixed Reality Portal	Mixed Reality -portaali
+Mixes microphone, game and music sound	Miksaa mikrofonin, pelin ja musiikin äänen
+Mixes sound for streams	Miksaa äänen lähetyksiin
+Mixes the sound of apps and microphones	Miksaa sovellusten ja mikrofonien äänen
+Mobile Plans	Mobiililiittymät
+Modern terminal	Nykyaikainen pääte
+Modern, light image viewer	Nykyaikainen, kevyt kuvien katselu
+Modified	Muutettu
+Money	Raha
+Monitor brightness from the taskbar	Näytön kirkkaus tehtäväpalkista
+More options for the taskbar	Lisää tehtäväpalkin asetuksia
+Most Windows programs run on it. Leave it on.	Useimmat Windows-ohjelmat toimivat sen varassa. Jätä päälle.
+Most programs and games need it	Useimmat sovellukset ja pelit tarvitsevat tämän
+Motherboard	Emolevy
+Mouse and keyboard	Hiiri ja näppäimistö
+Moves files to servers and clouds	Siirtää tiedostoja palvelimille ja pilviin
+Moves windows with the Alt key	Siirtää ikkunoita Alt-näppäimellä
+Movies & TV	Elokuvat ja TV
+Moving wallpapers	Liikkuvia taustakuvia
+Music	Musiikki
+Music and backups for iPhone	Musiikki ja varmuuskopiot iPhonelle
+Music player for large collections	Soitin suurille musiikkikokoelmille
+Music player with an equaliser	Soitin, jossa on taajuuskorjain
+Music streaming	Musiikkia internetistä
+MySQL and MariaDB manager	MySQL:n ja MariaDB:n hallinta
+NFS client	NFS-asiakas
+NFS file access	NFS-tiedostojen käyttö
+NFS management tools	NFS:n hallintatyökalut
+NFS, old file sharing, Telnet and TFTP	NFS, vanha tiedostojako, Telnet ja TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA-kortti: sen suorituskykyasetukset ovat mukana
+NVIDIA driver	NVIDIA-ajuri
+Name	Nimi
+Name in the menu	Nimi valikossa
+Nearly everything. A feature you use may go too.	Lähes kaikki. Myös käyttämäsi ominaisuus voi lähteä.
+Needed by apps made with .NET 7	.NET 7 -sovellukset tarvitsevat tämän
+Needed by apps made with .NET 9	.NET 9 -sovellukset tarvitsevat tämän
+Needed by apps made with .NET Core 3.1	.NET Core 3.1 -sovellukset tarvitsevat tämän
+Needed by newer Windows apps	Uudemmat Windows-sovellukset tarvitsevat tämän
+Needed by older programs and games	Vanhemmat sovellukset ja pelit tarvitsevat tämän
+Needed by some games and emulators	Jotkin pelit ja emulaattorit tarvitsevat tämän
+Needed by some web servers	Jotkin verkkopalvelimet tarvitsevat tämän
+Needed for Windows containers in Docker.	Tarvitaan Dockerin Windows-säilöihin.
+Needs administrator rights	Vaatii järjestelmänvalvojan oikeudet
+Network	Verkko
+Network Speed Test	Verkon nopeustesti
+Network adapters	Verkkosovittimet
+Network backup	Verkon varmuuskopio
+Network connections	Verkkoyhteydet
+Network features	Verkko-ominaisuudet
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Verkkopeli Windows 98:n ja XP:n aikojen peleissä. Age of Empires II ja GTA San Andreas pyytävät sitä.
+Never	Ei koskaan
+Never selected, removed or changed	Ei koskaan valita, poisteta tai muuteta
+Never update	Älä koskaan päivitä
+Never updated from here	Ei koskaan päivitetä täältä
+New Outlook	Uusi Outlook
+New desktop with a dock and tiling	Uusi työpöytä, telakka ja ikkunoiden asettelu
+New or another PC	Uusi tai toinen tietokone
+New version	Uusi versio
+Newer PowerShell beside the built-in one	Uudempi PowerShell sisäisen rinnalle
+News	Uutiset
+News feed in the widget panel	Uutissyöte pienoissovellusten paneelissa
+News reader	Uutistenlukuohjelma
+Next	Seuraava
+No	Ei
+No errors on {0}	Ei virheitä: {0}
+No games found. Add one with its .exe file.	Pelejä ei löytynyt. Lisää peli sen .exe-tiedostolla.
+No leftovers to delete	Ei poistettavia jäänteitä
+No other browser is installed. Install one first or you won't be able to go online.	Muuta selainta ei ole asennettu. Asenna sellainen ensin, muuten et pääse verkkoon.
+No permission needed	Lupaa ei tarvita
+No publisher given	Julkaisijaa ei ilmoitettu
+No recent changes.	Ei viimeaikaisia muutoksia.
+No such address	Osoitetta ei ole
+No undo record for this	Tälle ei ole kumoamistietoja
+None, deleted files can't be recovered.	Ei mitään, poistettuja tiedostoja ei voi palauttaa.
+Nord	Nord
+Normal	Normaali
+Not applied	Ei käytössä
+Not chosen yet	Ei vielä valittu
+Not from here. It's either how Windows comes or its old value isn't known.	Ei täältä. Joko Windows tulee näin tai vanhaa arvoa ei tiedetä.
+Not in WinGet, get these from their own site	Ei WinGetissä, hae nämä niiden omilta sivuilta
+Not installed	Ei asennettu
+Not recognised, you may have installed it.	Ei tunnistettu, olet ehkä asentanut sen itse.
+Notepad	Muistio
+Notes and databases on your PC	Muistiinpanoja ja tietokantoja koneellasi
+Notes in a tree	Muistiinpanot puuna
+Notes in plain text files	Muistiinpanot tavallisissa tekstitiedostoissa
+Notes linked to each other	Toisiinsa linkitetyt muistiinpanot
+Notes not saved to your account are deleted	Tilillesi tallentamattomat muistiinpanot poistetaan
+Notes on all your devices	Muistiinpanot kaikilla laitteilla
+Notes with a pen	Muistiinpanot kynällä
+Notes, tables and plans online	Muistiinpanoja, taulukoita ja suunnitelmia verkossa
+Nothing here. What you change shows up on this page.	Täällä ei ole mitään. Muutoksesi näkyvät tällä sivulla.
+Nothing is added yet.	Mitään ei ole vielä lisätty.
+Nothing is missing	Mitään ei puutu
+Nothing like that on this PC.	Tällä tietokoneella ei ole sellaista.
+Nothing matches this filter.	Mikään ei vastaa tätä suodatinta.
+Nothing special found, so it follows Balanced	Mitään erityistä ei löytynyt, joten se noudattaa Tasapainoista
+Nothing to do	Ei tehtävää
+Nothing to save	Ei tallennettavaa
+Nothing was changed	Mitään ei muutettu
+Off	Pois
+Offered again at the next version	Tarjotaan taas seuraavan version kohdalla
+Office	Toimisto
+Office files with a familiar layout	Office-tiedostot tutussa ulkoasussa
+Office promo shortcut, not Office itself	Officen mainospikakuvake, ei itse Office
+Old 3D modelling	Vanha 3D-mallinnus
+Old DirectX 9 to 11 files for older games	Vanhat DirectX 9-11 -tiedostot vanhemmille peleille
+Old F8 recovery menu	Vanha F8-palautusvalikko
+Old OneNote version	Vanha OneNote-versio
+Old SMS app	Vanha tekstiviestisovellus
+Old Windows components	Vanhat Windowsin osat
+Old Xbox app	Vanha Xbox-sovellus
+Old chat app	Vanha keskustelusovellus
+Old file sharing (SMB 1.0)	Vanha tiedostojako (SMB 1.0)
+Old files in C:\Windows\Temp.	Vanhat tiedostot kansiossa C:\Windows\Temp.
+Old media player, PDF and network printers	Vanha mediasoitin, PDF ja verkkotulostimet
+Old part of Game Bar	Game Barin vanha osa
+Old programs and games	Vanhat ohjelmat ja pelit
+Old rules: {0}	Vanhat säännöt: {0}
+Old scripts and some installers still call it.	Vanhat komentosarjat ja jotkin asennusohjelmat kutsuvat sitä yhä.
+Old settings: {0}	Vanhat asetukset: {0}
+Old speed test	Vanha nopeustesti
+Old video player	Vanha videosoitin
+Old windows that Settings no longer shows	Vanhat ikkunat, joita Asetukset ei enää näytä
+On	Päällä
+On files	Tiedostoissa
+On folders	Kansioissa
+On the desktop	Työpöydällä
+On this PC	Tällä tietokoneella
+On your protection list	Suojausluettelossasi
+One button brings back the Windows 10 look, right-click menu included	Yksi painike tuo takaisin Windows 10:n ulkoasun, myös kakkospainikkeen valikon
+One mouse and keyboard for several PCs	Yksi hiiri ja näppäimistö usealle koneelle
+One of its files is in use. Close the program or restart the PC.	Yksi sen tiedostoista on käytössä. Sulje ohjelma tai käynnistä tietokone uudelleen.
+OneDrive isn't installed	OneDrivea ei ole asennettu
+Only for very old NAS devices, printers and Windows XP.	Vain hyvin vanhoille NAS-laitteille, tulostimille ja Windows XP:lle.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Vain sinulle tai kaikille tileille, myös uusille. Valitset ennen kuin se alkaa.
+Only me	Vain minä
+Only the list forgets it.	Vain luettelo unohtaa sen.
+Only the preset goes. What it changed on this PC stays.	Vain esiasetus lähtee. Sen tekemät muutokset pysyvät tällä tietokoneella.
+Only this file goes to the Recycle Bin: {0}	Vain tämä tiedosto siirtyy roskakoriin: {0}
+Only when you change something	Vain kun muutat jotain
+Open	Avaa
+Open a backup	Avaa varmuuskopio
+Open a file	Avaa tiedosto
+Open a list	Avaa luettelo
+Open folder	Avaa kansio
+Open history folder	Avaa historiakansio
+Open in Store	Avaa Storessa
+Open it from Network backup when you want these settings back.	Avaa se Verkon varmuuskopiosta, kun haluat nämä asetukset takaisin.
+Open it from Program list after a format to install what is missing.	Avaa se Ohjelmaluettelosta alustuksen jälkeen, niin puuttuvat asennetaan.
+Open page	Avaa sivu
+Open project page	Avaa projektin sivu
+Open source game engine	Avoimen lähdekoodin pelimoottori
+Open source notes with sync	Avoimen lähdekoodin muistiinpanot synkronoinnilla
+Open source video editor	Avoimen lähdekoodin videomuokkain
+Open source virus scanner	Avoimen lähdekoodin virusskanneri
+Open source voice chat for games	Avoimen lähdekoodin puhekeskustelu peleihin
+OpenGL threads	OpenGL-säikeet
+Opens 3D models	Avaa 3D-malleja
+Opens a door from the network. Use a strong password.	Avaa oven verkosta. Käytä vahvaa salasanaa.
+Opens a file or folder in the program you want with two clicks.	Avaa tiedoston tai kansion haluamassasi ohjelmassa kahdella napsautuksella.
+Opens a local site to the internet	Avaa paikallisen sivuston internetiin
+Opens a single program in place of the desktop.	Avaa työpöydän sijaan yhden ohjelman.
+Opens and creates archives	Avaa ja luo arkistoja
+Opens and edits SQLite files	Avaa ja muokkaa SQLite-tiedostoja
+Opens and packs every archive type	Avaa ja pakkaa kaikenlaisia arkistoja
+Opens old test ports to the network.	Avaa vanhat testiportit verkkoon.
+Opens programs and files from a search box	Avaa ohjelmia ja tiedostoja hakukentästä
+Opens shared folders on Linux servers and NAS devices.	Avaa Linux-palvelinten ja NAS-laitteiden jaettuja kansioita.
+Options	Valinnat
+Other accounts keep them.	Muut tilit säilyttävät ne.
+Other settings	Muut asetukset
+Others can open a terminal on this PC with your account.	Muut voivat avata päätteen tällä tietokoneella sinun tililläsi.
+PC Manager (old)	PC Manager (vanha)
+PC name, performance options and environment variables	Tietokoneen nimi, suorituskykyasetukset ja ympäristömuuttujat
+PDF reader with comments	PDF-lukija kommenteilla
+PHP editor	Muokkain PHP:lle
+PHP language	PHP-kieli
+Package	Paketti
+Page layout for print	Sivujen taitto painoon
+Pages, groups and buttons move softly. Off means everything appears at once.	Sivut, ryhmät ja painikkeet liikkuvat pehmeästi. Pois päältä kaikki ilmestyy kerralla.
+Paid VPN	Maksullinen VPN
+Paid archiver	Maksullinen pakkausohjelma
+Paid password manager for families and teams	Maksullinen salasanojen hallinta perheille ja tiimeille
+Parental controls	Lapsilukko
+Partial	Osittain
+Partitions and drive letters	Osiot ja asemakirjaimet
+Password manager	Salasanojen hallinta
+Passwords in a file on this PC	Salasanat tiedostossa tällä koneella
+Passwords on all your devices	Salasanat kaikilla laitteilla
+Pause these apps while you play	Keskeytä nämä sovellukset pelin ajaksi
+People	Ihmiset
+Performance	Suorituskyky
+Perl language with build tools	Perl-kieli ja käännöstyökalut
+Permission	Lupa
+Phone Link	Puhelinlinkki
+Phone as camera and file sharing	Puhelin kamerana ja tiedostojen jako
+Photo editor, free Photoshop alternative	Kuvankäsittely, ilmainen korvaaja Photoshopille
+Photo, vector and page design	Kuvien, vektorien ja sivujen suunnittelu
+Photos	Valokuvat
+Pick a program, a name and a place for it.	Valitse ohjelma, nimi ja paikka sille.
+Pick an area, draw on it, share it	Valitse alue, piirrä, jaa
+Pick one and it fills in the rows below.	Valitse yksi, niin se täyttää alla olevat rivit.
+Pick one by one	Valitse yksitellen
+Pick the .exe file that starts the game.	Valitse .exe-tiedosto, joka käynnistää pelin.
+Pictures	Kuvat
+Ping and packet loss	Ping ja pakettien katoaminen
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping on vastauksen kesto ja jitter kertoo, kuinka paljon se vaihtelee. Kadonneet paketit huomaat nykimisenä peleissä ja puheluissa.
+Pins screenshots on the screen	Kiinnittää kaappaukset näytölle
+Pixel art editor	Pikseligrafiikan muokkain
+Plans projects	Suunnittelee projekteja
+Plans, buttons and Fast Startup	Suunnitelmat, painikkeet ja Nopea käynnistys
+Play	Pelaa
+Playback and recording devices, sample rate, levels	Toisto- ja tallennuslaitteet, näytetaajuus, tasot
+Plays from your Jellyfin server	Toistaa Jellyfin-palvelimeltasi
+Plays nearly every video and audio file	Toistaa melkein minkä tahansa videon ja äänen
+Pointer, text cursor, NumLock and clipboard	Osoitin, tekstikohdistin, NumLock ja leikepöytä
+Portable	Siirrettävä
+Portable programs	Siirrettävät ohjelmat
+Portable programs are found and can be removed	Siirrettävät ohjelmat löytyvät ja ne voi poistaa
+Power	Virta
+Power mode	Virtatila
+Power options	Virranhallinta-asetukset
+Power plan	Virrankäyttösuunnitelma
+Power plan, sleep and power saving of the parts	Virrankäyttösuunnitelma, lepotila ja osien virransäästö
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell pysähtyi kesken ({0}): {1}
+Preinstalled PDF tool	Esiasennettu PDF-työkalu
+Preinstalled drawing app	Esiasennettu piirtosovellus
+Preinstalled gambling game	Esiasennettu rahapeli
+Preinstalled game	Esiasennettu peli
+Preinstalled player	Esiasennettu soitin
+Preinstalled promo	Esiasennettu mainos
+Prepares models for 3D printing	Valmistelee malleja 3D-tulostukseen
+Preparing {0}	Valmistellaan: {0}
+Presentation tool	Esitystyökalu
+Preset	Esiasetus
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	F8:n painaminen tietokoneen käynnistyessä avaa taas vikasietotilan, kuten Windows 7:ssä.
+Prints files in colour	Näyttää tiedostot päätteessä väreissä
+Privacy	Yksityisyys
+Processor and memory details	Suorittimen ja muistin tiedot
+Program	Ohjelma
+Program data	Ohjelman tiedot
+Program list	Ohjelmaluettelo
+Program or installer	Ohjelma tai asennusohjelma
+Program settings	Ohjelman asetukset
+Programming and virtual machines	Ohjelmointi ja virtuaalikoneet
+Programs	Ohjelmat
+Programs Arduino boards	Ohjelmoi Arduino-levyjä
+Programs and Features	Ohjelmat ja toiminnot
+Programs go with their own uninstaller, then you're asked about what's left behind.	Ohjelmat lähtevät omalla poisto-ohjelmallaan, ja sitten kysytään jälkeen jääneistä.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Mainokset Käynnistä-valikossa, lukitusnäytössä, Asetuksissa ja Resurssienhallinnassa
+Protect	Suojaa
+Protected	Suojattu
+Protection list	Suojausluettelo
+Proxy client	Välityspalvelinsovellus
+Publisher	Julkaisija
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Palauttaa Windowsin palomuurisäännöt samoiksi kuin Windowsia asennettaessa. Nykyiset säännöt tallennetaan ensin tiedostoon.
+Puzzle	Pulmapeli
+Python editor	Muokkain Pythonille
+Python environments, small install	Python-ympäristöt, pieni asennus
+Python language	Python-kieli
+Python with science packages	Python tieteellisillä paketeilla
+Quality or speed of surfaces	Pintojen laatu tai nopeus
+Quick Assist	Pika-apu
+Quick setup	Pika-asetus
+Quick video cutting and converting	Nopeaa videon leikkausta ja muuntamista
+Quick video editor with ready effects	Nopea videomuokkain valmiilla tehosteilla
+RAM	RAM
+RAR and ZIP archives, trial version	RAR- ja ZIP-arkistoja, kokeiluversio
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Lue käynnistysvaikutus
+Reading how long Windows takes to start	Luetaan, kuinka kauan Windowsin käynnistys kestää
+Reading startup impact	Luetaan käynnistysvaikutusta
+Reading the installed programs, it takes a few seconds.	Luetaan asennettuja ohjelmia, se kestää muutaman sekunnin.
+Reading the settings of this game.	Luetaan tämän pelin asetuksia.
+Reading this PC	Luetaan tätä tietokonetta
+Reads JSON in the terminal	Lukee JSON-tiedostoja päätteessä
+Reads PDFs and many other formats	Lukee PDF:n ja monta muuta muotoa
+Reads books from Kobo	Lukee Kobon kirjoja
+Reads e-books	Lukee e-kirjoja
+Reads the code of .NET programs	Lukee .NET-ohjelmien koodia
+Reads, fills and signs PDFs	Lukee, täyttää ja allekirjoittaa PDF-tiedostoja
+Reassigns keys in layers	Määrittää näppäimet uudelleen kerroksissa
+Rebuild the icon cache	Luo kuvakevälimuisti uudelleen
+Rebuild the search index	Luo hakuindeksi uudelleen
+Recommended	Suositeltu
+Records and reads network traffic	Tallentaa ja lukee verkkoliikennettä
+Records and shares screen videos	Tallentaa näyttövideoita ja jakaa ne
+Records the screen and games	Tallentaa näyttöä ja pelejä
+Records the screen as a GIF	Tallentaa näytön GIF-kuvaksi
+Recovers deleted files	Palauttaa poistettuja tiedostoja
+Recovers lost partitions and files	Palauttaa kadonneita osioita ja tiedostoja
+Recovery and BIOS	Palautus ja BIOS
+Recycle Bin	Roskakori
+Refresh rate	Virkistystaajuus
+Region	Alue
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Rekisteröi kopion, joka on jo tällä tietokoneella. Jos sitä ei ole, lataa Sovelluksen asennusohjelman Microsoftilta, tarkistaa sen allekirjoituksen ja asentaa sen.
+Registry	Rekisteri
+Registry backup: {0}	Rekisterin varmuuskopio: {0}
+Registry entry	Rekisterimerkintä
+Reinstall	Asenna uudelleen
+Reinstall WinGet	Asenna WinGet uudelleen
+Reinstall from the Store.	Asenna uudelleen Storesta.
+Reinstall with Microsoft's installer.	Asenna uudelleen Microsoftin asennusohjelmalla.
+Remembers everything you copied	Muistaa kaiken, mitä kopioit
+Remote Desktop (Store)	Etätyöpöytä (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Etätyöpöytä
+Remote help, free for personal use	Etätuki, ilmainen omaan käyttöön
+Remote support, also used by scammers	Etätuki, jota myös huijarit käyttävät
+Remove	Poista
+Remove the apps for	Poista sovellukset:
+Removed	Poistettu
+Removed from startup	Poistettu käynnistyksestä
+Removes graphics drivers completely	Poistaa näytönohjaimen ajurit kokonaan
+Removes many programs at once	Poistaa monta sovellusta kerralla
+Removes programs and what they leave	Poistaa ohjelmat ja sen, mitä niistä jää
+Removing {0}	Poistetaan: {0}
+Removing {0}. If its own window opens, continue there.	Poistetaan: {0}. Jos sen oma ikkuna avautuu, jatka siinä.
+Renames many files at once	Nimeää monta tiedostoa uudelleen kerralla
+Repairing the Windows image	Korjataan Windows-levykuvaa
+Repairs	Korjaukset
+Repairs 3D meshes	Korjaa 3D-verkkoja
+Replace	Korvaa
+Replace {0}?	Korvataanko {0}?
+Replaces	Korvaa
+Replaces the Start menu	Korvaa Käynnistä-valikon
+Reports bugs to Microsoft	Ilmoittaa virheistä Microsoftille
+Reset Windows Update	Nollaa Windows Update
+Reset the firewall rules	Nollaa palomuurisäännöt
+Reset the network	Nollaa verkko
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Nollaa Winsockin ja TCP/IP:n, poistaa järjestelmän välityspalvelimen ja tyhjentää DNS-välimuistin. Vanhat verkkoasetukset tallennetaan ensin tiedostoon.
+Resizes and moves partitions	Muuttaa osioiden kokoa ja siirtää niitä
+Resource Monitor	Resurssienvalvonta
+Responsiveness	Vasteherkkyys
+Restart	Käynnistä uudelleen
+Restart Explorer	Käynnistä Resurssienhallinta uudelleen
+Restart into advanced startup?	Käynnistetäänkö käynnistyksen lisäasetuksiin?
+Restart into the BIOS?	Käynnistetäänkö BIOSiin?
+Restart the PC for some of these.	Käynnistä tietokone uudelleen joidenkin näiden vuoksi.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Käynnistää siniseen valikkoon, jossa on vikasietotila, käynnistyksen korjaus ja käynnistys USB:ltä
+Restore	Palauta
+Restore point	Palautuspiste
+Restore the network	Palauta verkko
+Restore {0} setting?|Restore {0} settings?	Palautetaanko {0} asetus?|Palautetaanko {0} asetusta?
+Retired 3D drawing app	Lopetettu 3D-piirtosovellus
+Retired VR platform	Lopetettu VR-alusta
+Retired contact list	Lopetettu yhteystietoluettelo
+Retired developer dashboard	Lopetettu kehittäjän koontinäyttö
+Retired mail app	Lopetettu sähköpostisovellus
+Retired maps app	Lopetettu karttasovellus
+Retired phone link	Lopetettu puhelinlinkki
+Retired voice assistant	Lopetettu ääniavustaja
+Right away	Heti
+Right now	Juuri nyt
+Right-click menu	Kakkospainikkeen valikko
+Right-click menu or open command	Kakkospainikkeen valikko tai avauskomento
+Risk	Riski
+Risky	Riskialtis
+Ruby language with build tools	Ruby-kieli ja käännöstyökalut
+Rules you or your programs added are removed, programs may ask for permission again.	Sinun tai ohjelmiesi lisäämät säännöt poistetaan, ohjelmat voivat pyytää lupaa uudelleen.
+Runs AI models on this PC	Suorittaa tekoälymalleja tällä koneella
+Runs AI models on your PC	Suorittaa tekoälymalleja koneellasi
+Runs Android apps	Suorittaa Android-sovelluksia
+Runs Java programs	Suorittaa Java-ohjelmia
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Käyttää Linux-työkaluja Windowsissa. WSL 2 tarvitsee myös Virtual Machine Platformin.
+Runs a command when files change	Suorittaa komennon, kun tiedostot muuttuvat
+Runs a program shut off from the rest	Suorittaa ohjelman erillään muusta
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Tarkistaa Windowsin aseman chkdskillä aseman ollessa käytössä. Jos jonkin voi korjata vain Windowsin ulkopuolella, siitä kerrotaan eikä mitään pakoteta.
+Runs older Java programs	Suorittaa vanhempia Java-ohjelmia
+Runs saved project commands	Suorittaa projektin tallennetut komennot
+Runs without being installed	Toimii asentamatta
+Runtime for widgets	Pienoissovellusten ajonaikainen ympäristö
+Runtimes	Ajonaikaiset ympäristöt
+RustDebloat file	RustDebloat-tiedosto
+RustDebloat hit an unexpected error	RustDebloat kohtasi odottamattoman virheen
+RustDebloat is installed	RustDebloat on asennettu
+RustDebloat is uninstalled	RustDebloat on poistettu
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} on julkaistu, sinulla on {1}.
+SMB Direct	SMB Direct
+SSH client	SSH-asiakas
+SSH connection	SSH-yhteys
+SSH on all your devices	SSH kaikilla laitteilla
+SSH server	SSH-palvelin
+SSH, files and remote windows	SSH, tiedostot ja etäikkunat
+Safer JavaScript runtime	Turvallisempi JavaScript-ympäristö
+Same package for 32-bit programs	Sama paketti 32-bittisille ohjelmille
+Samsung assistant	Samsungin avustaja
+Samsung drawing community	Samsungin piirtoyhteisö
+Samsung file transfer	Samsungin tiedostonsiirto
+Samsung notes app	Samsungin muistiinpanosovellus
+Samsung photos	Samsungin valokuvat
+Samsung promotion	Samsungin mainos
+Samsung smart home	Samsungin älykoti
+Save	Tallenna
+Save as preset	Tallenna esiasetukseksi
+Save it under another name, the original stays as it is.	Tallenna se toisella nimellä, alkuperäinen pysyy ennallaan.
+Save to a file	Tallenna tiedostoon
+Saved	Tallennettu
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Tallennettu {0}. Osoitteet, DNS, välityspalvelin ja HOSTS-tiedosto palaavat tähän. Voit kumota sen Historiasta.
+Saves anything you can print as a PDF.	Tallentaa PDF-tiedostoksi kaiken, minkä voit tulostaa.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Tallentaa tämän tietokoneen asetukset, poistamasi sovellukset ja luettelosta löytyvät sovellukset. Avaa tiedosto uuden Windows-asennuksen jälkeen tai toisella tietokoneella, katso se läpi ja ota käyttöön.
+Saves videos from the web	Tallentaa videoita verkosta
+Saves what is installed, and installs what is missing from a saved list	Tallentaa asennetut ohjelmat ja asentaa puuttuvat tallennetusta luettelosta
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Tallentaa osoitteesi, DNS:n, välityspalvelimen ja HOSTS-tiedoston ja tuo ne takaisin
+Scan Windows for corruption	Tarkista Windowsin vioittumat
+Scan failed	Tarkistus epäonnistui
+Scanning this PC	Tarkistetaan tätä tietokonetta
+Scans networks and ports	Tutkii verkkoja ja portteja
+Scheduled task	Ajoitettu tehtävä
+Screen recording and live streaming	Näytön tallennus ja suorat lähetykset
+Screenshots and screen recording	Kuvakaappaukset ja näytön tallennus
+Screenshots with arrows and notes	Kuvakaappaukset nuolilla ja merkinnöillä
+Screenshots, recording and quick sharing	Kuvakaappaukset, tallennus ja nopea lähetys
+Screenshots, ruler and colour picker	Kuvakaappaukset, viivain ja väripipetti
+Search	Haku
+Search finds less until the index is ready, which can take hours.	Haku löytää vähemmän, kunnes indeksi on valmis, mikä voi kestää tunteja.
+Search inside TIFF scans	Hae TIFF-skannausten sisältä
+Searchable command history	Haettava komentohistoria
+Searches inside files	Hakee tiedostojen sisältä
+Searches inside files very fast	Hakee erittäin nopeasti tiedostojen sisältä
+Secure Boot	Suojattu käynnistys
+Security	Suojaus
+Select all	Valitse kaikki
+Select leftovers	Valitse jäänteet
+Select or apply a few things first.	Valitse tai ota ensin jotain käyttöön.
+Select recommended	Valitse suositellut
+Selected	Valittu
+Sells mobile data plans	Myy mobiilidatan liittymiä
+Sends and tests web requests	Lähettää ja testaa verkkopyyntöjä
+Sends files to your phone over Wi-Fi	Lähettää tiedostoja puhelimeen Wi-Fillä
+Sends only the changed parts of files to some servers.	Lähettää joillekin palvelimille vain tiedostojen muuttuneet osat.
+Series and films	Sarjat ja elokuvat
+Serves websites from this PC.	Jakaa verkkosivustoja tältä tietokoneelta.
+Service	Palvelu
+Services	Palvelut
+Services and tasks	Palvelut ja tehtävät
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Määritä se kerran. Pelaa käynnistää pelin, keskeyttää valitsemasi sovellukset ja palauttaa kaiken, kun peli sulkeutuu.
+Set up	Määritä
+Sets fan speeds by temperature	Säätää tuulettimia lämpötilan mukaan
+Sets processor rules for apps	Antaa sovelluksille suoritinsääntöjä
+Sets up Audient sound cards	Säätää Audient-äänikortteja
+Sets up Corsair devices	Säätää Corsair-laitteita
+Sets up Elgato button panels	Säätää Elgaton painikepaneeleja
+Sets up Elgato cameras	Säätää Elgato-kameroita
+Sets up Focusrite sound cards	Säätää Focusrite-äänikortteja
+Sets up Logitech mice and keyboards	Säätää Logitechin hiiriä ja näppäimistöjä
+Sets up NZXT devices	Säätää NZXT-laitteita
+Sets up YubiKeys	Säätää YubiKey-avaimia
+Sets up mechanical keyboards	Säätää mekaanisia näppäimistöjä
+Sets up servers from files	Asettaa palvelimia tiedostoista
+Settings	Asetukset
+Settings for Logitech G devices	Logitech G -laitteiden asetukset
+Settings for Razer devices	Razer-laitteiden asetukset
+Settings for SteelSeries devices	SteelSeries-laitteiden asetukset
+Settings for each game, and background apps pause while you play	Asetukset joka pelille, ja taustasovellukset keskeytyvät pelin ajaksi
+Settings, removed apps and apps from the catalogue	Asetukset, poistetut sovellukset ja luettelon sovellukset
+Setup packages of updates already installed.	Jo asennettujen päivitysten asennuspaketit.
+Shader cache	Varjostinvälimuisti
+Shared whiteboard	Jaettu valkotaulu
+Shares a folder as a web page	Näyttää kansion verkkosivuna
+Sharp	Terävä
+Shell Launcher	Shell Launcher
+Shell that works with tables	Taulukoilla toimiva komentotulkki
+Short examples for commands	Lyhyitä komentoesimerkkejä
+Shortcuts	Pikakuvakkeet
+Show in folder	Näytä kansiossa
+Shows Linux windows on Windows	Näyttää Linux-ikkunoita Windowsissa
+Shows a summary of a Git project	Näyttää Git-projektin yhteenvedon
+Shows and blocks each program's connections	Näyttää ja estää jokaisen ohjelman yhteydet
+Shows and controls an Android phone	Näyttää Android-puhelimen ja ohjaa sitä
+Shows phone notifications	Näyttää puhelimen ilmoitukset
+Shows the codes of a YubiKey	Näyttää YubiKeyn koodit
+Shows the details of media files	Näyttää mediatiedostojen tiedot
+Shows the difference between two files	Näyttää kahden tiedoston eron
+Shows the night sky	Näyttää yötaivaan
+Shows the web traffic of apps	Näyttää sovellusten verkkoliikenteen
+Shows web pages inside programs	Näyttää verkkosivuja sovellusten sisällä
+Shows what caused a blue screen	Näyttää sinisen ruudun syyn
+Shows what fills the disk	Näyttää, mikä täyttää levyn
+Shows what fills the disk in seconds	Näyttää sekunneissa, mikä täyttää levyn
+Shows what keeps a file locked	Näyttää, mikä pitää tiedostoa varattuna
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Näyttää, mistä hidas tai nykivä yhteys johtuu. Jos jo reitittimesi hukkaa paketteja, vika on kotona eikä palveluntarjoajassa.
+Shows which app uses the network	Näyttää, mikä sovellus käyttää verkkoa
+Shows which folder is big	Näyttää, mikä kansio on suuri
+Shrinks PNG images	Pienentää PNG-kuvia
+Shrinks image files	Pienentää kuvatiedostoja
+Side effect	Sivuvaikutus
+Side panel and built-in ad blocker	Sivupalkki ja sisäinen mainosten esto
+Sign out and back in for some of these.	Kirjaudu ulos ja takaisin sisään joidenkin näiden vuoksi.
+Sign-in part for old company programs.	Vanhojen yritysohjelmien kirjautumisosa.
+Simple TCP/IP services	Yksinkertaiset TCP/IP-palvelut
+Simple audio recording	Yksinkertainen äänitallennus
+Simple browser that blocks trackers	Yksinkertainen selain, joka estää seurannan
+Simple image editor with layers	Yksinkertainen kuvamuokkain tasoilla
+Simple notes on all your devices	Yksinkertaiset muistiinpanot kaikilla laitteilla
+Simple sound editor	Yksinkertainen äänimuokkain
+Simple video editor	Yksinkertainen videomuokkain
+Sites load a little slower the first time.	Sivustot latautuvat ensimmäisellä kerralla hieman hitaammin.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Sivustot alkavat avautua nopeammin, kun palvelin vastaa ripeästi. Lataukset ja pelien ping pysyvät samoina.
+Size	Koko
+Skip the privacy questions	Ohita yksityisyyskysymykset
+Skip this version	Ohita tämä versio
+Skipped	Ohitettu
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Ohittaa TPM:n, suojatun käynnistyksen ja muistin tarkistukset. Microsoft ei lupaa päivityksiä tällaisille tietokoneille.
+Small Kubernetes on your PC	Pieni Kubernetes koneellasi
+Small and simple browser	Pieni ja yksinkertainen selain
+Small helpers for developers	Pieniä apureita kehittäjille
+Small mods for Windows itself	Pieniä muutoksia itse Windowsiin
+Small, plain video player	Pieni, yksinkertainen videosoitin
+Smooth	Tasainen
+Snapping, shaking and Alt+Tab	Kiinnitys, ravistus ja Alt+Tab
+Snipping Tool	Kuvakaappaustyökalu
+Some features need a restart, you're told if so.	Jotkin ominaisuudet vaativat uudelleenkäynnistyksen, siitä kerrotaan.
+Some games with anti-cheat want it on.	Jotkin huijauksenestoa käyttävät pelit haluavat sen päälle.
+Some old company programs need it.	Jotkin vanhat yritysohjelmat tarvitsevat sitä.
+Something it depends on couldn't be installed.	Jotain sen tarvitsemaa ei voitu asentaa.
+Something went wrong	Jokin meni vikaan
+Sorts and previews fonts	Lajittelee ja näyttää fontteja
+Sorts large photo collections	Lajittelee suuria valokuvakokoelmia
+Sound	Ääni
+Sound Recorder	Ääninauhuri
+Sound enhancer with an equaliser	Parantaa ääntä, taajuuskorjain
+Sound library some games ask for	Äänikirjasto, jota jotkin pelit pyytävät
+Sound recording and editing	Äänitys ja äänen muokkaus
+Source	Lähde
+Space bar previews a file	Välilyönti näyttää tiedoston
+Speeds up	Nopeuttaa
+Splits and joins PDFs	Jakaa ja yhdistää PDF-tiedostoja
+Splits the terminal into panes	Jakaa päätteen ruutuihin
+Sports	Urheilu
+Standard and scientific calculator	Tavallinen ja tieteislaskin
+Start	Käynnistä
+Start and search	Käynnistä ja haku
+Start menu layout and where search looks	Käynnistä-valikon asettelu ja mistä haku etsii
+Start menu shortcut	Käynnistä-valikon pikakuvake
+Start over	Aloita alusta
+Start over?	Aloitetaanko alusta?
+Starting	Käynnistetään
+Starting {0} {1}	Käynnistetään {0} {1}
+Starts a service that listens on port 80.	Käynnistää palvelun, joka kuuntelee porttia 80.
+Starts the Windows time service and gets the time from its server right away.	Käynnistää Windowsin aikapalvelun ja hakee ajan sen palvelimelta heti.
+Starts the game the same way, without opening RustDebloat.	Käynnistää pelin samalla tavalla avaamatta RustDebloatia.
+Starts with Windows	Käynnistyy Windowsin mukana
+Startup	Käynnistys
+Startup and sign-in	Käynnistys ja kirjautuminen
+Startup entry	Käynnistysmerkintä
+Startup folder	Käynnistyskansio
+Startup impact	Käynnistysvaikutus
+Startup impact is up to date	Käynnistysvaikutus on ajan tasalla
+Startup time	Käynnistysaika
+Startup, services and permissions	Käynnistys, palvelut ja luvat
+Startup, sleep, disk and remote access	Käynnistys, lepotila, levy ja etäkäyttö
+Status	Tila
+Steadies video with gyro data	Vakauttaa videota gyroskoopin tiedoilla
+Steam game	Steam-peli
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steamin poisto-ohjelma poistaa myös {0} asennetun pelin. Pilven ulkopuoliset tallennukset menevät sen mukana.|Steamin poisto-ohjelma poistaa myös {0} asennettua peliä. Pilven ulkopuoliset tallennukset menevät niiden mukana.
+Sticky Notes	Muistilaput
+Stop after this one	Lopeta tämän jälkeen
+Stop protecting	Lopeta suojaaminen
+Stop waiting	Lopeta odottaminen
+Stopping after this one	Lopetetaan tämän jälkeen
+Stops the print service, deletes the waiting documents and starts it again.	Pysäyttää tulostuspalvelun, poistaa odottavat asiakirjat ja käynnistää sen uudelleen.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Pysäyttää päivityspalvelut, siirtää lataus- ja allekirjoituskansion syrjään ja käynnistää palvelut uudelleen. Windows luo molemmat kansiot uudelleen.
+Store	Store
+Store app	Store-sovellus
+Store apps	Store-sovellukset
+Streams games from another PC	Suoratoistaa pelejä toiselta koneelta
+Streams music	Musiikkia verkossa
+Streams music from free sources	Musiikkia ilmaisista lähteistä
+Streams music in high quality	Musiikkia verkossa korkealla laadulla
+Streams your own films at home	Elokuvasi kodin joka näytöllä
+Strong	Vahva
+Studio tool for 2D animation	Studiotyökalu 2D-animaatioon
+Subversion in the right-click menu	Subversion kakkospainikkeen valikossa
+Suggested for removal	Ehdotettu poistettavaksi
+Suggested for this PC	Ehdotukset tälle tietokoneelle
+Suggestions for this PC, picked from its hardware and what you use	Ehdotuksia tälle tietokoneelle laitteiston ja käyttösi perusteella
+Surface device settings	Surface-laitteiden asetukset
+Switches between Node.js versions	Vaihtaa Node.js-versioita
+Switches between tool versions	Vaihtaa työkalujen versioita
+Switches light and dark by the hour	Vaihtaa vaalean ja tumman teeman kellon mukaan
+Switches speakers with a shortcut	Vaihtaa kaiuttimia pikanäppäimellä
+Synchronise the clock	Synkronoi kello
+Syncs files with a company server. No use at home.	Synkronoi tiedostoja yrityksen palvelimen kanssa. Kotona siitä ei ole hyötyä.
+Syncs folders between devices without a cloud	Synkronoi kansiot laitteiden välillä ilman pilveä
+Syncs with your own server	Synkronoi oman palvelimesi kanssa
+Sysmon	Sysmon
+System	Järjestelmä
+System Information	Järjestelmätiedot
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Korvatut järjestelmätiedostot. Käyttää DISMiä, kestää 5-20 minuuttia.
+System monitor in the terminal	Järjestelmän valvonta päätteessä
+System properties	Järjestelmän ominaisuudet
+System registry	Järjestelmän rekisteri
+System registry, 32-bit	Järjestelmän rekisteri, 32-bittinen
+TFTP client	TFTP-asiakas
+Tabs live in a side bar with spaces	Välilehdet sivulla, tiloilla
+Tabs, panels and shortcuts are all adjustable	Välilehdet, ruudut ja näppäimet täysin muokattavissa
+Takes	Kestää
+Takes about a minute. Last one: {0}	Kestää noin minuutin. Viimeisin: {0}
+Takes about a minute. Settings can be undone without it.	Kestää noin minuutin. Asetukset voi kumota ilman sitäkin.
+Takes effect	Tulee voimaan
+Task Manager with far more detail	Tehtävienhallinta paljon tarkemmilla tiedoilla
+Task automation	Tehtävien automatisointi
+Taskbar	Tehtäväpalkki
+Taskbar buttons, windows and notifications	Tehtäväpalkin painikkeet, ikkunat ja ilmoitukset
+Taskbar shortcut	Tehtäväpalkin pikakuvake
+Taskbar, Start and window switcher in Rust	Tehtäväpalkki, Käynnistä ja ikkunan vaihto Rustilla
+Taskbars and wallpapers for several monitors	Tehtäväpalkit ja taustakuvat usealle näytölle
+Tasks for teams	Tehtäviä tiimeille
+Teaches programming to children	Opettaa lapsia ohjelmoimaan
+Team chat sorted by topic	Tiimikeskustelu aiheittain
+Team chat you can host yourself	Tiimikeskustelu omalla palvelimella
+Teams (personal)	Teams (henkilökohtainen)
+Technical details	Tekniset tiedot
+Telegram client with extra options	Telegram-sovellus lisäasetuksilla
+Tells you if a Windows update turns something back on.	Kertoo, jos Windows-päivitys kytkee jotain takaisin päälle.
+Telnet client	Telnet-asiakas
+Temperatures, fans and voltages	Lämpötilat, tuulettimet ja jännitteet
+Temperatures, voltages and fans	Lämpötilat, jännitteet ja tuulettimet
+Temporary files	Väliaikaiset tiedostot
+Terminal and files over SSH	Pääte ja tiedostot SSH:lla
+Terminal drawn by the graphics card	Pääte, jonka näytönohjain piirtää
+Terminal editor that works without setup	Muokkain päätteessä, toimii ilman säätöjä
+Terminal with AI and blocks	Pääte tekoälyllä ja lohkoilla
+Terminal with add-ons	Pääte laajennuksilla
+Terminal with tabs	Pääte välilehdillä
+Terminal with tabs and SSH	Pääte välilehdillä ja SSH:lla
+Terminal with tabs and splits	Pääte välilehdillä ja ruuduilla
+Tessellation	Tesselaatio
+Test	Testaa
+Test again	Testaa uudelleen
+Tests stability under full load	Testaa vakautta täydellä kuormalla
+Tests the graphics card under full load	Testaa näytönohjainta täydellä kuormalla
+Tests web APIs	Testaa verkkorajapintoja
+Tests web APIs, works offline	Testaa verkkorajapintoja, toimii ilman internetiä
+Tests your router, the internet and any address you type	Testaa reitittimesi, internetin ja minkä tahansa kirjoittamasi osoitteen
+Text and interface size	Tekstin ja käyttöliittymän koko
+Text editor	Tekstieditori
+Text editor with tabs	Tekstimuokkain välilehdillä
+Text editor you can reprogram	Tekstimuokkain, jonka voit ohjelmoida uudelleen
+Texture filtering	Tekstuurien suodatus
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	Tämän tietokoneen BIOSia ei voi avata Windowsista. Käytä käynnistyksen aikana näkyvää näppäintä.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Edgen poisto-ohjelma pysähtyi koodilla {0}, Edge on yhä paikallaan.
+The ISO is ready	ISO on valmis
+The NVIDIA driver refused the change (code {0}).	NVIDIA-ajuri hylkäsi muutoksen (koodi {0}).
+The NVIDIA driver wants administrator rights for this.	NVIDIA-ajuri vaatii tähän järjestelmänvalvojan oikeudet.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	OneDriven poisto-ohjelma palautti koodin {0}, mutta OneDrive on yhä asennettu.
+The PC has to restart before this can be installed.	Tietokone on käynnistettävä uudelleen ennen kuin tämän voi asentaa.
+The PC restarts 30 seconds after you confirm. Save your work first.	Tietokone käynnistyy uudelleen 30 sekuntia vahvistuksen jälkeen. Tallenna työsi ensin.
+The PC restarts in 30 seconds	Tietokone käynnistyy uudelleen 30 sekunnin kuluttua
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGetin luetteloon ei saada yhteyttä. Jos tämä toistuu, käytä kohtaa Asenna WinGet uudelleen sivulla Ominaisuudet ja korjaus.
+The Windows 10 menu, your own programs and lines you don't need	Windows 10:n valikko, omat ohjelmasi ja rivit, joita et tarvitse
+The Windows image is healthy.	Windows-levykuva on kunnossa.
+The Windows image was repaired.	Windows-levykuva korjattiin.
+The administrator part stopped early (code {0}).	Järjestelmänvalvojan osa pysähtyi kesken (koodi {0}).
+The app loads a little slower the first time.	Sovellus latautuu ensimmäisellä kerralla hieman hitaammin.
+The base for WSL 2 and Android emulators.	WSL 2:n ja Android-emulaattorien pohja.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Itse selain lähtee. WebView2 jää, ja kirjanmerkkisi ja salasanasi pysyvät levyllä.
+The browser that comes with Windows	Windowsin mukana tuleva selain
+The built-in Remote Desktop stays	Sisäänrakennettu etätyöpöytä jää
+The classic music player	Klassinen musiikkisoitin
+The commands mount, showmount and nfsadmin.	Komennot mount, showmount ja nfsadmin.
+The disk is full.	Levy on täynnä.
+The download address answered with error {0}.	Latausosoite vastasi virheellä {0}.
+The download broke off, error {0}. Check the internet connection.	Lataus katkesi, virhe {0}. Tarkista internetyhteys.
+The download broke off. Check the internet connection.	Lataus katkesi. Tarkista internetyhteys.
+The downloaded archive couldn't be opened.	Ladattua arkistoa ei voitu avata.
+The downloaded file didn't pass the security check, so it wasn't opened.	Ladattu tiedosto ei läpäissyt turvatarkistusta, joten sitä ei avattu.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Ladattu tiedosto ei ole se, joka tarkistettiin, joten sitä ei avattu. Julkaisija on ehkä juuri päivittänyt sen, yritä myöhemmin uudelleen.
+The driver goes back to how it was before RustDebloat.	Ajuri palaa siihen, mitä se oli ennen RustDebloatia.
+The driver is set up for speed.	Ajuri on säädetty nopeutta varten.
+The driver is set up for the best picture.	Ajuri on säädetty parasta kuvaa varten.
+The driver uses its own values.	Ajuri käyttää omia arvojaan.
+The extras in Edge, Chrome, Brave and Firefox	Edgen, Chromen, Braven ja Firefoxin lisät
+The first measurement, from {0}, is replaced by how the PC is now.	Ensimmäinen mittaus ({0}) korvataan tietokoneen nykytilalla.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Ensimmäinen osa toimii aina. Loput toimii, kun käynnistät pelin Pelaa-painikkeella tai pikakuvakkeella, ja päättyy pelin sulkeutuessa.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Kansiota {0} ei ole luonut järjestelmänvalvoja. Tarkista sisältö ja poista se.
+The game goes first when background apps want the processor too.	Peli menee edelle, kun myös taustasovellukset haluavat suoritinta.
+The graphics driver didn't answer.	Näytönohjaimen ajuri ei vastannut.
+The graphics driver refused the change (code {0}).	Näytönohjaimen ajuri hylkäsi muutoksen (koodi {0}).
+The group that DirectPlay belongs to.	Ryhmä, johon DirectPlay kuuluu.
+The history is kept, so you can still undo your settings if you install it again.	Historia säilyy, joten voit yhä kumota asetuksesi, jos asennat sen uudelleen.
+The leftover record is damaged	Jäänteiden tiedot ovat vioittuneet
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Luettelo tyhjennetään. Asetuksesi pysyvät ennallaan, ja voit yhä kumota ne niiden omilla sivuilla.
+The list opens by itself in a few seconds.	Luettelo avautuu itsestään muutamassa sekunnissa.
+The most customizable file manager	Eniten asetuksia tarjoava tiedostonhallinta
+The most frames a game may draw per second	Enimmäismäärä ruutuja, jonka peli saa piirtää sekunnissa
+The most widely used browser	Käytetyin selain
+The new ISO file isn't complete.	Uusi ISO-tiedosto ei ole täydellinen.
+The newest Node.js	Uusin Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Uusin julkaisu ladataan projektin sivulta, sitä verrataan siellä olevaan tarkistussummaan ja se käynnistetään.
+The newest versions are installed. Installing means you accept each app's licence terms.	Uusimmat versiot asennetaan. Asentamalla hyväksyt kunkin sovelluksen käyttöehdot.
+The old F8 menu, registry backup, restart into the BIOS	Vanha F8-valikko, rekisterin varmuuskopio, käynnistys BIOSiin
+The old page for printers and connected devices	Vanha tulostimien ja yhdistettyjen laitteiden sivu
+The old player from Windows 7. Some games open their videos with it.	Vanha Windows 7:n soitin. Jotkin pelit avaavat videonsa sillä.
+The old script editor. No longer developed.	Vanha komentosarjaeditori. Ei enää kehitetä.
+The old settings window with every classic page	Vanha asetusikkuna kaikkine perinteisine sivuineen
+The old uninstall list	Vanha poistoluettelo
+The open source base of Chrome	Chromen avoin pohja
+The part of the NFS client that connects drives.	NFS-asiakkaan osa, joka yhdistää asemia.
+The plan file changed after permission was given, stopped for safety.	Suunnitelmatiedosto muuttui luvan antamisen jälkeen, pysäytettiin turvallisuussyistä.
+The program is open. Close it and try again.	Ohjelma on auki. Sulje se ja yritä uudelleen.
+The program is open. Close it before removing.	Ohjelma on auki. Sulje se ennen poistamista.
+The program is open. It is skipped unless you close it.	Ohjelma on auki. Se ohitetaan, ellet sulje sitä.
+The program no longer appears to be installed.	Ohjelma ei näytä enää olevan asennettuna.
+The program stays, it just won't start with Windows.	Ohjelma jää, se ei vain käynnisty Windowsin mukana.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Julkaisija poisti tämän version, eikä WinGet vielä tunne uutta. Yritä uudelleen muutaman päivän kuluttua.
+The same as Suggested for this PC on Home	Sama kuin Ehdotukset tälle tietokoneelle Alku-sivulla
+The settings you applied stay as they are. To turn them back, undo them in History first.	Käyttöön ottamasi asetukset pysyvät ennallaan. Jos haluat ne takaisin, kumoa ne ensin Historiassa.
+The ssh and scp commands for connecting to servers.	Komennot ssh ja scp palvelimiin yhdistämiseen.
+The sync app goes. Your OneDrive folder and its files stay.	Synkronointisovellus lähtee. OneDrive-kansiosi ja sen tiedostot jäävät.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Poisto-ohjelma sulkeutui koodilla {0}, mutta ohjelma on yhä asennettu. Jos et peruuttanut, sulje ohjelma ja yritä uudelleen.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Poisto-ohjelma ei valmistunut 10 minuutissa, se voi olla yhä käynnissä.
+The uninstaller said it was done but Edge is still there.	Poisto-ohjelma ilmoitti olevansa valmis, mutta Edge on yhä paikallaan.
+The update history list in Settings starts empty. Installed updates stay.	Asetusten päivityshistoria alkaa tyhjänä. Asennetut päivitykset pysyvät.
+The whole folder goes to the Recycle Bin: {0}	Koko kansio siirtyy roskakoriin: {0}
+Then you pick which of its leftovers to delete.	Sitten valitset, mitkä sen jäänteistä poistetaan.
+There is no NVIDIA driver on this PC.	Tällä tietokoneella ei ole NVIDIA-ajuria.
+There is no internet connection.	Internetyhteyttä ei ole.
+There is no version of it for this PC.	Siitä ei ole versiota tälle tietokoneelle.
+There isn't enough memory.	Muisti ei riitä.
+They are answered with no.	Niihin vastataan ei.
+Things that interrupt games or affect frame rate	Asiat, jotka keskeyttävät pelejä tai vaikuttavat ruutunopeuteen
+This PC	Tämä tietokone
+This doesn't bring back removed apps.	Tämä ei tuo takaisin poistettuja sovelluksia.
+This isn't a RustDebloat file.	Tämä ei ole RustDebloat-tiedosto.
+This isn't a Windows 10 or 11 install ISO.	Tämä ei ole Windows 10:n tai 11:n asennus-ISO.
+This isn't a network backup of RustDebloat.	Tämä ei ole RustDebloatin verkon varmuuskopio.
+This isn't a program list of RustDebloat.	Tämä ei ole RustDebloatin ohjelmaluettelo.
+This name is already in the list.	Tämä nimi on jo luettelossa.
+This program can't be added.	Tätä ohjelmaa ei voi lisätä.
+This wasn't set with RustDebloat, so it stays.	Tätä ei ole asetettu RustDebloatilla, joten se jää.
+Thumbnail cache	Pikkukuvien välimuisti
+Thunderbird with extra fixes	Thunderbird lisäkorjauksilla
+Tiles windows by itself	Asettelee ikkunat rinnakkain itse
+Tiling window manager by shortcut	Asettelee ikkunat pikanäppäimillä
+Time zone and internet time	Aikavyöhyke ja internet-aika
+Timed out	Aikakatkaisu
+Tiny and quick PDF reader	Pikkuruinen ja nopea PDF-lukija
+Tips	Vinkkejä
+To be deleted from disk	Poistetaan levyltä
+To-do list	Tehtävälista
+To-do list on all your devices	Tehtävälista kaikilla laitteilla
+To-do list with time tracking	Tehtävälista ajanseurannalla
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Huomisen Chrome, voi olla epävakaa
+Tools	Työkalut
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Työkalut: DNS-nopeus, ping, HOSTS-tiedosto, verkon varmuuskopio, ohjelmaluettelo ja Windows-ISO
+Tor Browser's protection without the Tor network	Tor Browserin suoja ilman Tor-verkkoa
+Torrent client with add-ons	Torrent-ohjelma laajennuksilla
+Torrent client without ads	Torrent-ohjelma ilman mainoksia
+Traffic priorities for server network cards.	Liikenteen prioriteetit palvelinten verkkokorteille.
+Translates selected text and screenshots	Kääntää valitun tekstin ja kuvakaappaukset
+Translates text	Kääntää tekstiä
+Translator	Kääntäjä
+Travel	Matkailu
+Try again	Yritä uudelleen
+Tunes laptop processors	Virittää kannettavien suorittimia
+Turn off	Poista käytöstä
+Turn off again	Poista taas käytöstä
+Turn off full screen optimisations	Poista koko näytön optimoinnit käytöstä
+Turn off {0}	Poista käytöstä {0}
+Turn off {0} feature|Turn off {0} features	Poista {0} ominaisuus käytöstä|Poista {0} ominaisuutta käytöstä
+Turn off {0} program|Turn off {0} programs	Poista {0} ohjelma käytöstä|Poista {0} ohjelmaa käytöstä
+Turn on	Ota käyttöön
+Turn on {0}	Ota käyttöön {0}
+Turn on {0} feature|Turn on {0} features	Ota {0} ominaisuus käyttöön|Ota {0} ominaisuutta käyttöön
+Turn on {0} program|Turn on {0} programs	Ota {0} ohjelma käyttöön|Ota {0} ohjelmaa käyttöön
+Turned back on: {0}	Kytketty takaisin päälle: {0}
+Turning off	Poistetaan käytöstä
+Turning on	Otetaan käyttöön
+Turning the watch off	Poistetaan seuranta käytöstä
+Turning the watch on	Otetaan seuranta käyttöön
+Turns in-game chat into text	Muuttaa pelin puheen tekstiksi
+Turns off ads and telemetry, nothing you use daily goes missing.	Poistaa mainokset ja telemetrian, mitään päivittäin käyttämääsi ei katoa.
+Turns off interruptions, recording and background work during games.	Poistaa keskeytykset, tallennuksen ja taustatyön pelien ajaksi.
+Turns speech into text on your PC	Muuttaa puheen tekstiksi koneellasi
+Twitch chat client	Twitch-keskustelusovellus
+Two-step codes with a backup	Kaksivaiheisen kirjautumisen koodit varmuuskopiolla
+Type	Tyyppi
+Type a site name, or an address and a name.	Kirjoita sivuston nimi, tai osoite ja nimi.
+Type the address in numbers, for example 9.9.9.9.	Kirjoita osoite numeroina, esimerkiksi 9.9.9.9.
+Types long text from a short word	Kirjoittaa pitkän tekstin lyhyestä sanasta
+Types saved texts for you	Kirjoittaa tallennetut tekstit puolestasi
+Types what you say	Kirjoittaa sen, mitä sanot
+Undo	Kumoa
+Undo all	Kumoa kaikki
+Undo {0} setting|Undo {0} settings	Kumoa {0} asetus|Kumoa {0} asetusta
+Undo: {0}	Kumoa: {0}
+Undoing	Kumotaan
+Undone	Kumottu
+Unexpected location	Odottamaton sijainti
+Unexpected location, left alone: {0}	Odottamaton sijainti, jätettiin rauhaan: {0}
+Unexpected uninstall command: {0}	Odottamaton poistokomento: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Poista asennus
+Uninstall RustDebloat	Poista RustDebloatin asennus
+Uninstall apps	Poista sovelluksia
+Uninstall {0}	Poista {0}
+Uninstall {0} app|Uninstall {0} apps	Poista {0} sovellus|Poista {0} sovellusta
+Uninstaller	Poisto-ohjelma
+Uninstaller is outside Program Files: {0}	Poisto-ohjelma on Program Files -kansion ulkopuolella: {0}
+Uninstaller isn't where expected: {0}	Poisto-ohjelma ei ole odotetussa paikassa: {0}
+Uninstalling	Poistetaan asennusta
+Unity game engine versions	Unity-pelimoottorin versiot
+Unix and Linux computers print through this PC.	Unix- ja Linux-tietokoneet tulostavat tämän tietokoneen kautta.
+Unknown	Tuntematon
+Unknown cleanup	Tuntematon siivous
+Unknown program: {0}	Tuntematon ohjelma: {0}
+Unlimited	Rajoittamaton
+Unselect all	Poista kaikki valinnat
+Unselect leftovers	Poista jäänteiden valinta
+Update	Päivitä
+Update RustDebloat to {0}	Päivitä RustDebloat versioon {0}
+Update available	Päivitys saatavilla
+Update to {0}	Päivitä versioon {0}
+Update watch	Päivitysten seuranta
+Update {0}	Päivitä {0}
+Update {0} app|Update {0} apps	Päivitä {0} sovellus|Päivitä {0} sovellusta
+Updates	Päivitykset
+Updates drivers on Dell PCs	Päivittää Dell-koneiden ajurit
+Updates drivers on Lenovo PCs	Päivittää Lenovo-koneiden ajurit
+Updates kept to send to other PCs.	Muille tietokoneille lähetettäväksi säilytetyt päivitykset.
+Updating RustDebloat	Päivitetään RustDebloatia
+Updating apps	Päivitetään sovelluksia
+Updating {0}	Päivitetään: {0}
+Use the fast graphics card	Käytä nopeaa näytönohjainta
+Use the same switch, or Undo in History.	Käytä samaa kytkintä tai Kumoa-painiketta Historiassa.
+Use this DNS	Käytä tätä DNS:ää
+Used by Git for very large repositories.	Git käyttää sitä hyvin suurissa tietovarastoissa.
+Used to load firmware onto routers.	Käytetään laiteohjelmiston lataamiseen reitittimiin.
+User accounts	Käyttäjätilit
+User registry	Käyttäjän rekisteri
+VPN	VPN
+VPN client of AirVPN	VPN-sovellus AirVPN:lle
+VPN on your own server	VPN omalla palvelimella
+VPN with a free plan	VPN ilmaisella paketilla
+VPN without an account	VPN ilman tiliä
+VPN without an e-mail address	VPN ilman sähköpostiosoitetta
+VS Code without Microsoft telemetry	VS Code ilman Microsoftin telemetriaa
+VS Code-based editor with AI	VS Codeen perustuva muokkain tekoälyllä
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorantin huijauksenesto. Peli voi kieltäytyä käynnistymästä, jos tämä on pois päältä.
+Values it changes	Muuttuvat arvot
+Values restored by undo	Kumoamisen palauttamat arvot
+Values that will change	Arvot, jotka muuttuvat
+Vector animation	Vektorianimaatio
+Vector drawing	Vektoripiirtäminen
+Version	Versio
+Version control	Versionhallinta
+Version control that works with Git	Versionhallinta, joka toimii Gitin kanssa
+Version {0}	Versio {0}
+Version {0}, you have {1}	Versio {0}, sinulla on {1}
+Very fast Python package manager	Erittäin nopea Python-pakettien hallinta
+Very fast image viewer	Erittäin nopea kuvien katselu
+Very fast text editor	Erittäin nopea tekstimuokkain
+Very large	Hyvin suuri
+Video	Video
+Video editor	Videoeditori
+Video meetings	Videokokoukset
+Video meetings without an account	Videokokoukset ilman tiliä
+Video player	Videosoitin
+Video player driven by the keyboard	Näppäimistöllä ohjattava videosoitin
+Video player that remembers every setting	Videosoitin, joka muistaa joka asetuksen
+Video player with many settings	Videosoitin monilla asetuksilla
+Videos	Videot
+Views and edits databases	Tietokantojen katselu ja muokkaus
+Views and sorts almost every image format	Katselee ja lajittelee melkein mitä tahansa kuvia
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuaalikoneita tiedostoista
+Virtual machines from the command line	Virtuaalikoneita komentoriviltä
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox ja VMware hidastuvat, ja jotkin huijauksenestot valittavat.
+VirtualBox and VMware get slower while it's on.	VirtualBox ja VMware hidastuvat, kun se on päällä.
+Virtualization	Virtualisointi
+Voice servers with low delay	Puhepalvelimia pienellä viiveellä
+Voice, text and screen sharing with friends	Puhe, teksti ja näytön jako kavereille
+Voicemeeter with the most channels	Voicemeeter, jossa on eniten kanavia
+Volume for each program from the tray	Joka ohjelman äänenvoimakkuus ilmoitusalueelta
+WMIC command	WMIC-komento
+Waiting	Odotetaan
+Waiting for the Windows permission prompt	Odotetaan Windowsin lupakyselyä
+WannaCry spread through this. Turn it off again once you're done.	WannaCry levisi tämän kautta. Poista se taas käytöstä, kun olet valmis.
+Warmer screen colours at night	Lämpimämmät näytön värit yöllä
+Watch films in sync with friends	Elokuvia kavereiden kanssa samaan aikaan
+Watch is off	Seuranta on pois päältä
+Watch is on	Seuranta on päällä
+Watches the health of drives	Vahtii asemien kuntoa
+Weather	Sää
+Web server (IIS)	Verkkopalvelin (IIS)
+Web-based mail with ads	Verkkosähköposti mainoksilla
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Myös WebView2 näyttää puuttuvan. Jos jotkin sovellukset eivät avaudu, asenna se uudelleen osoitteesta microsoft.com.
+Webcam app	Verkkokamerasovellus
+What Windows and Microsoft apps collect about you	Mitä Windows ja Microsoftin sovellukset keräävät sinusta
+What it does	Mitä se tekee
+What it's for	Mihin se on
+What this PC's BIOS is set to, and a restart straight into it	Miten tämän tietokoneen BIOS on säädetty, ja käynnistys suoraan siihen
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Valitsemasi siirtyy roskakoriin, tila vapautuu, kun tyhjennät sen.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Mikään ei valitse, poista tai muuta täällä olevia, ja siivous jättää nämä kansiot rauhaan. Lisää kohde ottamalla Suojaa käyttöön sovelluksen tai asetuksen tiedoissa. Ohjelman oma poisto-ohjelma ei tunne tätä luetteloa.
+What's new	Uutta
+When GitHub is busy, you see when to try again and new versions are still found	Kun GitHub on ruuhkainen, näet milloin yrittää uudelleen, ja uudet versiot löytyvät silti
+When and how updates arrive	Milloin ja miten päivitykset tulevat
+When removed	Poistettuna
+When turned off	Kun pois käytöstä
+When turned on	Kun käytössä
+Whether frames wait for the screen	Odottavatko ruudut näyttöä
+Whether the card may slow down during a game	Saako kortti hidastua pelin aikana
+Which program uses the CPU, disk and network	Mikä ohjelma käyttää suoritinta, levyä ja verkkoa
+While you play	Pelin aikana
+Whiteboard for teaching	Taulu oppitunneille
+Whole Windows shell in Rust: taskbar, files, search	Koko Windowsin kuori Rustilla: tehtäväpalkki, tiedostot, haku
+Widget content	Pienoissovellusten sisältö
+Widget panel	Pienoissovellusten paneeli
+Widget platform	Pienoissovellusten alusta
+Widgets	Pienoissovellukset
+Wikipedia without internet	Wikipedia ilman internetiä
+Will be applied	Otetaan käyttöön
+Will be cleaned	Siivotaan
+Will be installed	Asennetaan
+Will be removed	Poistetaan
+Will be removed from startup	Poistetaan käynnistyksestä
+Will be turned off	Poistetaan käytöstä
+Will be turned on	Kytketään päälle
+Will be undone	Kumotaan
+Will be updated	Päivitetään
+Win+G panel and clip recording	Win+G-paneeli ja leikkeiden tallennus
+Win+Shift+S relies on it	Win+Shift+S tarvitsee sitä
+WinGet isn't on this PC	WinGet ei ole tällä tietokoneella
+WinGet isn't on this PC.	WinGet ei ole tällä tietokoneella.
+WinGet stopped with error {0}.	WinGet pysähtyi virheeseen {0}.
+WinGet, Microsoft's app catalogue	WinGet, Microsoftin sovellusluettelo
+Window for Git	Ikkuna Gitille
+Window for Kubernetes	Ikkuna Kubernetesille
+Window for MongoDB	Ikkuna MongoDB:lle
+Window for MySQL	Ikkuna MySQL:lle
+Window for Neovim with smooth scrolling	Ikkuna Neovimille, sulava vieritys
+Window for PostgreSQL	Ikkuna PostgreSQL:lle
+Window for Syncthing	Ikkuna Syncthingille
+Window for WinGet and other package managers	Ikkuna WinGetille ja muille pakettien hallinnoille
+Window for yt-dlp	Ikkuna yt-dlp:lle
+Window layouts, colour picker, key remapping	Ikkunoiden asettelut, väripipetti, näppäinten vaihto
+Windows 10 look	Windows 10:n ulkoasu
+Windows 10 or 11 ISO	Windows 10:n tai 11:n ISO
+Windows Firewall	Windowsin palomuuri
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows-ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player (vanha)
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windowsin Linux-alijärjestelmä (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows ei voinut ladata tarvitsemiaan tiedostoja. Tarkista internetyhteys ja ettei Windows Update ole pois päältä.
+Windows couldn't open this ISO file.	Windows ei voinut avata tätä ISO-tiedostoa.
+Windows default: {0}	Windowsin oletus: {0}
+Windows didn't accept the change	Windows ei hyväksynyt muutosta
+Windows didn't list its features.	Windows ei luetellut ominaisuuksiaan.
+Windows didn't remove it	Windows ei poistanut sitä
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows ei kertonut, missä henkilökohtaiset kansiosi ovat, joten mitään ei poistettu.
+Windows doesn't allow this account name.	Windows ei salli tätä tilin nimeä.
+Windows doesn't start the game on the power saving one.	Windows ei käynnistä peliä säästävällä kortilla.
+Windows feature	Windowsin ominaisuus
+Windows forgets the site addresses it remembered and asks for them again.	Windows unohtaa muistamansa sivustojen osoitteet ja kysyy ne uudelleen.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows ei ole vielä mitannut kirjautumista. Käynnistä tietokone uudelleen ja yritä sitten.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows asentuu vähemmillä kysymyksillä ja on valmiiksi säädetty ensimmäisellä kirjautumisella.
+Windows introduction	Windowsin esittely
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows säilyttää taas rekisterin kopion kansiossa System32\config\RegBack. Oletuksena pois päältä vuodesta 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows katsoo tänne ennen kuin kysyy DNS:ltä. Kirjoita sivusto estääksesi sen, tai osoite ja nimi.
+Windows may ask for permission again for some of them.	Windows voi pyytää lupaa uudelleen joillekin niistä.
+Windows may download the files it needs from Windows Update.	Windows voi ladata tarvitsemansa tiedostot Windows Updatesta.
+Windows music and video player	Windowsin musiikki- ja videosoitin
+Windows search reads the text in scanned fax and TIFF files.	Windows-haku lukee skannattujen faksien ja TIFF-tiedostojen tekstin.
+Windows settings	Windowsin asetukset
+Windows startup	Windowsin käynnistys
+Windows temp folder	Windowsin temp-kansio
+Windows throws the index away and builds it again in the background.	Windows heittää indeksin pois ja luo sen uudelleen taustalla.
+Windows troubleshooters use it	Windowsin vianmääritykset käyttävät sitä
+Windows turned these back on: {0}.	Windows kytki nämä takaisin päälle: {0}.
+Windows will ask for permission once.	Windows pyytää lupaa kerran.
+With side effects	Sivuvaikutuksia
+Without it Minecraft and Game Pass games won't open	Ilman sitä Minecraft ja Game Pass -pelit eivät avaudu
+Without it games with Xbox sign-in can't open invites	Ilman sitä Xbox-kirjautumista käyttävät pelit eivät voi avata kutsuja
+Won't work without it: {0}.	Ei toimi ilman tätä: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, vaatii lisenssin
+Work Folders	Työkansiot
+Work and personal meetings	Työn ja vapaa-ajan kokoukset
+Works on several Git branches at once	Työskentelee monella Git-haaralla yhtä aikaa
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Kannattaa tehdä ennen alustusta tai verkkoasetusten kokeilua, niin niitä ei tarvitse kirjoittaa uudelleen.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Kirjoita se USB-asemalle ja käynnistä tietokone siltä. Asennus tyhjentää vain siellä valitsemasi levyn.
+Writes change lists from Git	Kirjoittaa muutosluetteloja Gitistä
+Writes every program start and connection to the event log.	Kirjaa jokaisen ohjelman käynnistyksen ja yhteyden tapahtumalokiin.
+Writes images to USB and SD cards	Kirjoittaa levykuvia muistitikuille ja SD-korteille
+Writes sheet music	Kirjoittaa nuotteja
+Writes systems for Raspberry Pi	Kirjoittaa järjestelmiä Raspberry Pi:lle
+Writing for studies and research	Kirjoittamista kouluun ja tutkimukseen
+Written in Rust	Kirjoitettu Rustilla
+XMPP chat client	XMPP-keskustelusovellus
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox-pelejä on asennettu: Xbox-sovellukset ja -palvelut jäävät
+Xbox in-game overlay	Xboxin pelinaikainen peitekuva
+Xbox in-game windows	Xboxin pelinaikaiset ikkunat
+Xbox sign-in	Xbox-kirjautuminen
+Xbox speech to text	Xboxin puhe tekstiksi
+Yes	Kyllä
+You added this game	Lisäsit tämän pelin
+You already have a preset with this name.	Sinulla on jo samanniminen esiasetus.
+You can change it later in Options.	Voit muuttaa sen myöhemmin Valinnoissa.
+You can find it in the Start menu. It tells you when a new version is out.	Löydät sen Käynnistä-valikosta. Se kertoo, kun uusi versio julkaistaan.
+You cancelled it, or permission wasn't given.	Peruutit sen, tai lupaa ei annettu.
+You cancelled, the program is still installed.	Peruutit, ohjelma on yhä asennettu.
+You have Xbox games installed, they need this.	Sinulla on asennettuna Xbox-pelejä, ne tarvitsevat tätä.
+You have a printer set up, it would stop printing.	Sinulla on tulostin käytössä, se lakkaisi tulostamasta.
+You have the newest version.	Sinulla on uusin versio.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Sinulla on {0}. Uusi ladataan GitHubista, sitä verrataan siellä olevaan tarkistussummaan ja se avataan tämän tilalle.
+You play games: the gaming settings are in	Pelaat pelejä: peliasetukset ovat mukana
+You stopped it. The rest wasn't installed.	Pysäytit sen. Loppuja ei asennettu.
+You stopped waiting, the uninstaller may still be running.	Lopetit odottamisen, poisto-ohjelma voi olla yhä käynnissä.
+YouTube Music in its own window	YouTube Music omassa ikkunassa
+YouTube without ads or an account	YouTube ilman mainoksia ja tiliä
+Your DNS	Sinun DNS:si
+Your HOSTS file is a very long list. Edit it in Notepad instead.	HOSTS-tiedostosi on hyvin pitkä luettelo. Muokkaa sitä Muistiossa.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Osoitteesi, DNS, välityspalvelin ja HOSTS-tiedosto menevät yhteen tiedostoon. Avaa se täällä myöhemmin tuodaksesi ne takaisin.
+Your devices in one private network	Laitteesi yhdessä yksityisessä verkossa
+Your files are no longer backed up to the cloud.	Tiedostojasi ei enää varmuuskopioida pilveen.
+Your files are still there: {0}	Tiedostosi ovat yhä tallella: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Laitteesi valmistaja ei kuvaa tapaa tehdä tätä Windowsista. Pakottaminen voi jättää tietokoneen, joka ei käynnisty, joten RustDebloat vain lukee.
+Your own	Omat
+Your own film library on every device	Elokuvasi millä tahansa laitteella
+Your own plan comes back when the game closes.	Oma suunnitelmasi palaa, kun peli sulkeutuu.
+Your own programs in the menu	Omat ohjelmasi valikossa
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Omat ohjelmasi kakkospainikkeen valikossa. Windows 11:ssä ne ovat kohdassa Näytä lisää vaihtoehtoja, ellet käytä perinteistä valikkoa.
+Your own shortcuts and small scripts	Omia pikanäppäimiä ja pieniä skriptejä
+Your preset, {0}	Esiasetuksesi, {0}
+Your router	Reitittimesi
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Kansiosi {0} on OneDriven sisällä. Lopeta varmuuskopiointi ensin OneDriven asetuksissa, jotta tiedostosi palaavat paikoilleen.
+Zig language	Zig-kieli
+Zooms and draws during presentations	Suurentaa ja piirtää esitysten aikana
+adb and fastboot for Android	adb ja fastboot Androidille
+already {0}	jo {0}
+and {0} more	ja {0} muuta
+automatic	automaattinen
+checking	tarkistetaan
+delayed	viivästetty
+disk cleanup	levyn siivous
+driver default	ajurin oletus
+empty	tyhjä
+example.com, or 192.168.1.5 nas	example.com, tai 192.168.1.5 nas
+high	korkea
+jitter {0}	jitter {0}
+low	matala
+manual	manuaalinen
+measuring	mitataan
+medium	keskitaso
+no answer	ei vastausta
+none	ei mitään
+not noticeable	ei huomattava
+not on this PC	ei tällä tietokoneella
+not open	ei auki
+not with this tool	ei tällä työkalulla
+off	pois
+on	päällä
+pauses {0} app|pauses {0} apps	keskeyttää {0} sovelluksen|keskeyttää {0} sovellusta
+since {0}	{0} lähtien
+system	järjestelmä
+the name doesn't match the program, look inside first	nimi ei vastaa ohjelmaa, katso ensin sisälle
+this may be the only copy of your data	tämä voi olla tietojesi ainoa kopio
+unreadable	ei luettavissa
+was {0}	oli {0}
+your game saves may be here	pelitallennuksesi voivat olla täällä
+{0} (file missing)	{0} (tiedosto puuttuu)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} Gt, {1} kampa, {2} MT/s|{0} Gt, {1} kampaa, {2} MT/s
+{0} Windows feature|{0} Windows features	{0} Windowsin ominaisuus|{0} Windowsin ominaisuutta
+{0} and {1} more	{0} ja {1} muuta
+{0} app installed|{0} apps installed	{0} sovellus asennettu|{0} sovellusta asennettu
+{0} app to install|{0} apps to install	{0} asennettava sovellus|{0} asennettavaa sovellusta
+{0} app to remove|{0} apps to remove	{0} poistettava sovellus|{0} poistettavaa sovellusta
+{0} app to update|{0} apps to update	{0} päivitettävä sovellus|{0} päivitettävää sovellusta
+{0} app uninstalled|{0} apps uninstalled	{0} sovellus poistettu|{0} sovellusta poistettu
+{0} app updated|{0} apps updated	{0} sovellus päivitetty|{0} sovellusta päivitetty
+{0} applied	{0} käytössä
+{0} apps, {1} on this PC	{0} sovellusta, {1} tällä tietokoneella
+{0} app|{0} apps	{0} sovellus|{0} sovellusta
+{0} can be freed: {1}	{0} voidaan vapauttaa: {1}
+{0} can't be removed right now	{0}: ei voi poistaa juuri nyt
+{0} change made|{0} changes made	{0} muutos tehty|{0} muutosta tehty
+{0} change|{0} changes	{0} muutos|{0} muutosta
+{0} cleanup	Siivous: {0}
+{0} document deleted|{0} documents deleted	{0} asiakirja poistettu|{0} asiakirjaa poistettu
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} kuvaa tavan muuttaa niitä yritystietokoneissaan, mutta se vaihtelee malleittain, joten RustDebloat vain lukee.
+{0} done, the rest stopped	{0} valmis, loput pysäytetty
+{0} done, {1} failed	{0} valmis, {1} epäonnistui
+{0} entry|{0} entries	{0} merkintä|{0} merkintää
+{0} features on	{0} ominaisuutta päällä
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} tiedostoa ei voitu poistaa, toinen ohjelma voi käyttää sitä.|{0} tiedostoa ei voitu poistaa, toinen ohjelma voi käyttää niitä.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} tiedosto on vain pilvessä eikä avaudu tällä tietokoneella. Napsauta ensin kansiota hiiren kakkospainikkeella ja valitse ”Säilytä aina tällä laitteella”, tai lataa se osoitteesta onedrive.com.|{0} tiedostoa on vain pilvessä eivätkä ne avaudu tällä tietokoneella. Napsauta ensin kansiota hiiren kakkospainikkeella ja valitse ”Säilytä aina tällä laitteella”, tai lataa ne osoitteesta onedrive.com.
+{0} file type entry|{0} file type entries	{0} tiedostotyypin merkintä|{0} tiedostotyypin merkintää
+{0} file|{0} files	{0} tiedosto|{0} tiedostoa
+{0} firewall rule|{0} firewall rules	{0} palomuurisääntö|{0} palomuurisääntöä
+{0} free	{0} vapaana
+{0} free of {1}	{0} vapaana, yhteensä {1}
+{0} freed	{0} vapautettu
+{0} freed, {1} files in use were left	{0} vapautettu, {1} käytössä olevaa tiedostoa jätettiin
+{0} game|{0} games	{0} peli|{0} peliä
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	Asemalla {0} on virheitä, joiden korjaus vaatii uudelleenkäynnistyksen. Suorita chkdsk {0} /spotfix järjestelmänvalvojana.
+{0} installed	{0} asennettu
+{0} is a link, not safe.	{0} on linkki, ei turvallinen.
+{0} is on your protection list, left alone	{0} on suojausluettelossasi, jätettiin rauhaan
+{0} is protected	{0} on suojattu
+{0} is set up: printing stays on	{0} on määritetty: tulostus pysyy päällä
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} kohde poistettu, {1} on roskakorissa.|{0} kohdetta poistettu, {1} on roskakorissa.
+{0} item deleted.|{0} items deleted.	{0} kohde poistettu.|{0} kohdetta poistettu.
+{0} item selected, {1}|{0} items selected, {1}	{0} kohde valittu, {1}|{0} kohdetta valittu, {1}
+{0} item selected|{0} items selected	{0} kohde valittu|{0} kohdetta valittu
+{0} item under 1 MB|{0} items under 1 MB	{0} alle 1 Mt:n kohde|{0} alle 1 Mt:n kohdetta
+{0} item|{0} items	{0} kohde|{0} kohdetta
+{0} left	{0} jäljellä
+{0} left nothing behind	{0} ei jättänyt mitään jälkeensä
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} jäänne poistetuista ohjelmista|{0} jäännettä poistetuista ohjelmista
+{0} leftovers	Jäänteet: {0}
+{0} leftovers: {1}	Jäänteet, {0}: {1}
+{0} line|{0} lines	{0} rivi|{0} riviä
+{0} may use it too	Myös {0} voi käyttää sitä
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} siirretty roskakoriin
+{0} ms	{0} ms
+{0} of {1}	{0} / {1}
+{0} of {1} changed	{0} / {1} muutettu
+{0} older lines aren't shown, they stay in the file.	{0} vanhempaa riviä ei näytetä, ne pysyvät tiedostossa.
+{0} on	{0} päällä
+{0} on, {1} off	{0} päällä, {1} pois
+{0} paused	{0} keskeytetty
+{0} program is missing|{0} programs are missing	{0} ohjelma puuttuu|{0} ohjelmaa puuttuu
+{0} program turned off|{0} programs turned off	{0} ohjelma poistettu käytöstä|{0} ohjelmaa poistettu käytöstä
+{0} program turned on|{0} programs turned on	{0} ohjelma otettu käyttöön|{0} ohjelmaa otettu käyttöön
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} ohjelmaa on asennettu, WinGet voi tuoda takaisin {1} niistä. Tallenna luettelo ja avaa se alustuksen jälkeen, niin puuttuvat asennetaan.
+{0} programs, was {1}	{0} ohjelmaa, oli {1}
+{0} program|{0} programs	{0} ohjelma|{0} ohjelmaa
+{0} removed	{0} poistettu
+{0} result|{0} results	{0} tulos|{0} tulosta
+{0} s	{0} s
+{0} selected	{0} valittu
+{0} setting applied|{0} settings applied	{0} asetus otettu käyttöön|{0} asetusta otettu käyttöön
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} asetuksen voi säätää nopeutta varten|{0} asetusta voi säätää nopeutta varten
+{0} setting on|{0} settings on	{0} asetus päällä|{0} asetusta päällä
+{0} setting undone|{0} settings undone	{0} asetus kumottu|{0} asetusta kumottu
+{0} settings, {1} applied	{0} asetusta, {1} käytössä
+{0} setting|{0} settings	{0} asetus|{0} asetusta
+{0} startup program|{0} startup programs	{0} käynnistysohjelma|{0} käynnistysohjelmaa
+{0} value changed|{0} values changed	{0} arvo muutettu|{0} arvoa muutettu
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} arvo valittu, ei vielä käytössä|{0} arvoa valittu, ei vielä käytössä
+{0} was skipped because it is open.	{0} ohitettiin, koska se on auki.
+{0}% lost	{0} % kadonnut
+{0}, in use	{0}, käytössä
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s suoritinaikaa ja {2} levyn käyttöä viime kirjautumisella
+{0}. It goes to Home, next to the ready ones.	{0}. Se menee Alku-sivulle valmiiden viereen.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Avaa tiedosto uuden Windows-asennuksen jälkeen tai toisella tietokoneella. Näet kaiken sen sisällön ennen käyttöönottoa.
+{0}. Windows has no measurement for it.	{0}. Windowsilla ei ole siitä mittausta.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows näyttää tämän vain järjestelmänvalvojille, paina Lue käynnistysvaikutus.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: ei voitu varmuuskopioida, jätettiin rauhaan. {1}
+{0}: done	{0}: valmis
+725 apps to install, up from 209, with tabs for design and system tools	725 asennettavaa sovellusta 209:n sijaan, omat välilehdet suunnittelulle ja järjestelmätyökaluille
+32 languages, and the setup asks which one you want	32 kieltä, ja asennus kysyy, minkä haluat
+A drive that stops answering no longer keeps the window from opening	Asema, joka lakkaa vastaamasta, ei enää estä ikkunan avautumista

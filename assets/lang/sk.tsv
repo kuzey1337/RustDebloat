@@ -1,0 +1,2775 @@
+(Default)	(Predvolené)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay a časti, ktoré vyžadujú staré programy
+1 to 10 minutes	1 až 10 minút
+10 to 40 minutes	10 až 40 minút
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Technické kreslenie v 2D
+30 seconds after you confirm. Save your work first.	30 sekúnd po potvrdení. Najprv si uložte prácu.
+3D Viewer	3D prehliadač
+3D design for parts and machines	3D návrh dielov a strojov
+3D modelling and animation	3D modelovanie a animácia
+3D models for buildings	3D modely budov
+3D models written as code	3D modely opísané kódom
+3D printing	3D tlač
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip v ponuke pravého tlačidla Windows 11
+8x	8x
+@accent-taskbar.desc	Prevezmú farbu, ktorú ste vybrali vo Windows. Funguje s tmavým panelom úloh.
+@accent-taskbar.name	Farba motívu v Štarte a na paneli úloh
+@accent-titles.desc	Hneď vidno, ktoré okno je vpredu.
+@accent-titles.name	Farba motívu v záhlaví okien
+@accent-wallpaper.desc	Windows vyberie novú, keď sa zmení obrázok.
+@accent-wallpaper.name	Prevziať farbu motívu z tapety
+@account-reminders.desc	Oznámenia o účte Microsoft v Štarte a Nastaveniach zmiznú.
+@account-reminders.name	Vypnúť pripomienky účtu
+@activity-history.desc	Otvorené súbory a weby sa neposielajú do vášho účtu.
+@activity-history.name	Vypnúť históriu aktivít
+@advertising-id.desc	Aplikácie nevidia spoločné číslo, podľa ktorého vás reklamy spoznajú.
+@advertising-id.name	Vypnúť reklamné ID
+@ai-service.desc	WSAIFabricSvc beží len v prípade potreby, nie od spustenia.
+@ai-service.name	Nespúšťať službu AI samočinne
+@ai-service.use	Služba súčastí AI sedí v pamäti od spustenia. Keď sa spúšťa len na žiadosť programu, táto RAM zostane voľná.
+@ai-settings-page.desc	Stránka súčastí AI sa nezobrazuje.
+@ai-settings-page.name	Skryť stránku AI v Nastaveniach
+@alt-tab-old.desc	Malé ikony bez náhľadov ako vo Windows XP. Otvorí sa okamžite.
+@alt-tab-old.name	Použiť starý zoznam Alt+Tab
+@alt-tab-tabs.desc	V zozname sú len okná.
+@alt-tab-tabs.name	Nezobrazovať karty v Alt+Tab
+@amd-aniso-16.desc	Najostrejšie, na moderných kartách nestojí takmer nič.
+@amd-aniso-16.name	Anizotropné filtrovanie 16x
+@amd-aniso-8.desc	Vzdialené podlahy a steny zostávajú ostré.
+@amd-aniso-8.name	Anizotropné filtrovanie 8x
+@amd-aniso-game.desc	Každá hra používa vlastné nastavenie.
+@amd-aniso-game.name	Anizotropné filtrovanie nechať na hre
+@amd-chill-off.desc	Hry kreslia toľko snímok, koľko zvládnu.
+@amd-chill-off.name	Radeon Chill vypnuté
+@amd-chill-on.breaks	Nemôže byť zapnuté zároveň s Radeon Anti-Lag a strieľačky pôsobia pomalšie.
+@amd-chill-on.desc	Keď sa nehýbete, snímok ubudne.
+@amd-chill-on.name	Zapnúť Radeon Chill
+@amd-chill-on.use	Karta je v pomalších hrách chladnejšia a tichšia.
+@amd-lag-off.desc	Hra sama rozhodne, koľko snímok pripraví vopred.
+@amd-lag-off.name	Radeon Anti-Lag vypnuté
+@amd-lag-on.breaks	Nemôže byť zapnuté zároveň s Radeon Chill.
+@amd-lag-on.desc	Procesor nepripravuje snímky vopred.
+@amd-lag-on.name	Zapnúť Radeon Anti-Lag
+@amd-lag-on.use	Menšie oneskorenie medzi myšou a obrazovkou, keď je najpomalšia grafická karta.
+@amd-sync-off.desc	O trhaní obrazu rozhoduje len VSync.
+@amd-sync-off.name	Enhanced Sync vypnuté
+@amd-sync-on.breaks	Pri nižšej snímkovej frekvencii môže pohyb pôsobiť nerovnomerne.
+@amd-sync-on.desc	Bez trhania a s malým oneskorením, keď je snímok oveľa viac, než obrazovka ukáže.
+@amd-sync-on.name	Zapnúť Enhanced Sync
+@amd-tess-8.breaks	Zaoblené hrany vyzerajú trochu hrubšie.
+@amd-tess-8.desc	Zakrivené povrchy dostanú menej trojuholníkov.
+@amd-tess-8.name	Obmedziť teseláciu na 8x
+@amd-tess-8.use	Pomáha v niekoľkých starších hrách, ktoré ju používajú priveľa. V ostatných takmer bez rozdielu.
+@amd-tess-auto.desc	Ovládač má hodnotu pre každú hru.
+@amd-tess-auto.name	Teseláciu nechať na AMD
+@amd-tess-game.desc	Každá hra používa vlastné nastavenie.
+@amd-tess-game.name	Teseláciu nechať na hre
+@amd-vsync-game.desc	Každá hra používa vlastné nastavenie.
+@amd-vsync-game.name	VSync nechať na hre
+@amd-vsync-off.breaks	V rýchlych scénach sa obraz môže trhať.
+@amd-vsync-off.desc	Snímky idú na obrazovku bez čakania.
+@amd-vsync-off.name	Vypnúť VSync
+@amd-vsync-off.use	Najmenšie oneskorenie vstupu, zvyčajná voľba pre strieľačky.
+@amd-vsync-on.breaks	Pohyb myši pôsobí oneskorene, ak s tým nepoužijete FreeSync a obmedzenie snímok.
+@amd-vsync-on.desc	Žiadne trhanie obrazu v žiadnej hre.
+@amd-vsync-on.name	Zapnúť VSync
+@animations.desc	Okná sa otvárajú okamžite, systém pôsobí sviežejšie.
+@animations.name	Vypnúť animácie
+@animations.use	Nečakáte na prechody, keď sa okná otvárajú a zatvárajú. Počítač nezrýchli, ale malé čakanie pri každom kliknutí zmizne.
+@app-archiving.desc	Aplikácie zo Store, ktoré otvárate zriedka, sa neskrátia na odkaz na stiahnutie.
+@app-archiving.name	Nearchivovať nepoužívané aplikácie
+@app-camera-mic.breaks	Vo WhatsAppe, Kamere a Teams zo Store prestane fungovať zvuk aj video.
+@app-camera-mic.desc	Nastavuje to politika, jednu aplikáciu povoliť nejde.
+@app-camera-mic.name	Bez kamery a mikrofónu pre aplikácie zo Store
+@app-diagnostics.desc	Aplikácie zo Store nevidia, čo ďalšie beží.
+@app-diagnostics.name	Skryť diagnostické údaje pred aplikáciami
+@app-launch-tracking.breaks	Zoznam najpoužívanejších v Štarte zostane prázdny.
+@app-launch-tracking.desc	Windows nezaznamenáva, ktoré aplikácie otvárate a ako často.
+@app-launch-tracking.name	Vypnúť sledovanie aplikácií
+@app-personal-data.breaks	Kalendár a Prepojenie s telefónom nemôžu tieto údaje zobraziť.
+@app-personal-data.desc	Aplikácie zo Store nemôžu čítať kontakty, kalendár, poštu ani históriu hovorov.
+@app-personal-data.name	Blokovať prístup ku kontaktom, kalendáru a správam
+@auto-encryption.breaks	Ak notebook niekto ukradne, môže prečítať jeho disk.
+@auto-encryption.desc	Nedešifruje to, čo už je zašifrované, len bráni automatickému zapnutiu.
+@auto-encryption.name	Blokovať automatické šifrovanie
+@auto-restart.desc	Windows vašu reláciu kvôli aktualizácii nezavrie.
+@auto-restart.name	Nereštartovať, keď ste prihlásení
+@autoplay.desc	Po vložení USB kľúča sa samo nič neotvorí.
+@autoplay.name	Vypnúť automatické prehrávanie
+@background-apps.breaks	Aplikácie zo Store ako WhatsApp vás po zatvorení neupozornia.
+@background-apps.desc	Zatvorené aplikácie nespotrebúvajú RAM ani batériu.
+@background-apps.name	Nespúšťať aplikácie zo Store na pozadí
+@background-apps.use	Aplikácie zo Store sa budia kvôli oznámeniam a synchronizácii aj zatvorené. Zákaz šetrí RAM, batériu a dáta. Bežných programov sa to netýka.
+@battery-percent.desc	Na notebookoch vidno percento vedľa ikony batérie.
+@battery-percent.name	Zobraziť percentá batérie
+@bell-hidden.desc	Oznámenia naďalej chodia, otvorí ich Win+N.
+@bell-hidden.name	Skryť zvonček oznámení
+@bing-search.desc	Hľadanie v Štarte ukazuje len to, čo je v počítači, a beží rýchlejšie.
+@bing-search.name	Odstrániť Bing z hľadania
+@bing-search.use	Každé písmeno v Štarte ide na internet a výsledky čakajú na odpoveď. Bez toho príde zoznam len z počítača. Na pomalom internete je rozdiel badateľný.
+@bluetooth-ads.desc	Počítač sa neohlasuje okolitým zariadeniam kvôli reklame.
+@bluetooth-ads.name	Vypnúť reklamu cez Bluetooth
+@brave-extras.breaks	Ak používate peňaženku Brave, stratíte k nej prístup. Nastavenia ukazujú 'spravuje vaša organizácia'.
+@brave-extras.desc	Odmeny, peňaženka, VPN, správy, Talk, Leo a štatistiky sa vypnú.
+@brave-extras.name	Vypnúť doplnky Brave
+@bsod-details.desc	Chybový kód a parametre namiesto smutnej tváre.
+@bsod-details.name	Zobraziť podrobnosti na modrej obrazovke
+@caret-wide.desc	Blikajúcu čiarku v texte ľahšie nájdete.
+@caret-wide.name	Hrubší textový kurzor
+@chat-button.desc	Odkaz na Teams zmizne z panela úloh.
+@chat-button.name	Skryť tlačidlo Chat
+@chrome-ai.breaks	Nastavenia Chrome ukazujú 'spravuje vaša organizácia'.
+@chrome-ai.desc	Nestiahne sa ani miestny model, čo ušetrí niekoľko GB.
+@chrome-ai.name	Vypnúť AI v Chrome
+@chrome-ai.use	Chrome bez pýtania sťahuje model AI s niekoľkými GB. Keď to politika zakáže, model sa zmaže a nevráti.
+@chrome-background.desc	Po zatvorení nezostane v oblasti oznámení.
+@chrome-background.name	Nespúšťať Chrome na pozadí
+@chrome-background.use	Aj zatvorený Chrome môže kvôli rozšíreniam zostať v pamäti. Bez toho sa zavrie naozaj a uvoľní RAM.
+@classic-context-menu.desc	Celá ponuka sa otvorí hneď, bez kroku 'Zobraziť ďalšie možnosti'.
+@classic-context-menu.name	Použiť ponuku pravého tlačidla z Windows 10
+@click-to-do.desc	Ponuka AI pod Win+kliknutie nefunguje.
+@click-to-do.name	Vypnúť Click to Do
+@clipboard-history.desc	Win+V ukáže posledné skopírované veci. Všetko zostane v tomto počítači.
+@clipboard-history.name	Zapnúť históriu schránky
+@clock-big.desc	Uvidíte ho po kliknutí na dátum, aj so sekundami.
+@clock-big.name	Zobraziť nad kalendárom veľké hodiny
+@clock-hidden.desc	Čas a dátum zmiznú z panela úloh.
+@clock-hidden.name	Skryť hodiny
+@clock-seconds.desc	Hodiny na paneli úloh ukazujú sekundy.
+@clock-seconds.name	Zobraziť na hodinách sekundy
+@cloud-clipboard.desc	Skopírované veci sa nesynchronizujú do iných zariadení. Win+V naďalej funguje.
+@cloud-clipboard.name	Neposielať schránku do cloudu
+@cloud-search.desc	Hľadanie sa nepozerá do OneDrive a Outlooku.
+@cloud-search.name	Vypnúť hľadanie v cloude
+@compact-view.desc	Menej miesta medzi riadkami ako vo Windows 10.
+@compact-view.name	Kompaktný zoznam súborov
+@copilot.desc	Tlačidlo na paneli úloh, položka pravého tlačidla aj reklamy zmiznú.
+@copilot.name	Vypnúť Copilota
+@cortana.desc	Starý hlasový asistent je vypnutý politikou.
+@cortana.name	Vypnúť Cortanu
+@cpu-parking.breaks	O niečo viac tepla a spotreby.
+@cpu-parking.desc	Windows neparkuje nečinné jadrá.
+@cpu-parking.name	Nechať všetky jadrá CPU hore
+@cpu-parking.use	Zaparkované jadro potrebuje chvíľku, kým sa prebudí, v hrách to môže byť krátke zaseknutie.
+@dark-bar-light-apps.desc	Štart a panel úloh stmavnú, okná zostanú biele.
+@dark-bar-light-apps.name	Tmavý panel úloh, svetlé aplikácie
+@dark-theme.desc	Windows a aplikácie stmavnú.
+@dark-theme.name	Prepnúť na tmavý motív
+@desktop-control-panel.desc	Klasické nastavenia sú na jedno dvojité kliknutie.
+@desktop-control-panel.name	Zobraziť na ploche Ovládací panel
+@desktop-icons-hidden.desc	Súbory zostanú v priečinku Pracovná plocha, vidíte len tapetu.
+@desktop-icons-hidden.name	Skryť všetky ikony na ploche
+@desktop-recycle-bin.desc	Odstránené súbory tam naďalej chodia, skrytá je len ikona.
+@desktop-recycle-bin.name	Skryť Kôš
+@desktop-spotlight.desc	Pozadie sa nemení každý deň na obrázok od Microsoftu.
+@desktop-spotlight.name	Vypnúť Spotlight na ploche
+@desktop-this-pc.desc	Ikona, ktorú mali staršie verzie Windows.
+@desktop-this-pc.name	Zobraziť na ploche Tento počítač
+@desktop-user-files.desc	Priečinok s vašimi dokumentmi, obrázkami a stiahnutými súbormi.
+@desktop-user-files.name	Zobraziť na ploche váš používateľský priečinok
+@desktop-version.desc	Edícia a číslo zostavy vpravo dole.
+@desktop-version.name	Vypísať na ploche verziu Windows
+@developer-mode.breaks	Dajú sa nainštalovať aj balíky aplikácií bez dôveryhodného podpisu.
+@developer-mode.desc	Umožní inštalovať vlastné nepodpísané aplikácie a vytvárať symbolické odkazy.
+@developer-mode.name	Zapnúť režim pre vývojárov
+@developer-telemetry.desc	Nástroje príkazového riadka nehlásia, ako ich používate.
+@developer-telemetry.name	Vypnúť telemetriu PowerShellu a .NET
+@device-apps.desc	Po pripojení myši alebo tlačiarne sa program výrobcu nestiahne.
+@device-apps.name	Nesťahovať aplikácie po pripojení zariadenia
+@device-resume.desc	Nič neponúka pokračovať v počítači s tým, čo je otvorené v telefóne.
+@device-resume.name	Vypnúť pokračovanie z telefónu
+@diagnostic-logs.desc	Výpisy pamäte a podrobné záznamy sa neposielajú.
+@diagnostic-logs.name	Obmedziť diagnostické denníky
+@disk-sleep.desc	Pevné disky sa točia, aj keď sa nič nečíta.
+@disk-sleep.name	Nevypínať disk
+@disk-sleep.use	Priečinok na druhom pevnom disku sa otvorí bez niekoľkosekundového čakania. Na SSD bez rozdielu.
+@dns-adguard.breaks	Niekoľko webov závislých od reklamných serverov sa nemusí otvoriť správne.
+@dns-adguard.desc	94.140.14.14, blokuje väčšinu reklám a sledovania vo všetkých programoch.
+@dns-adguard.name	Použiť DNS AdGuard
+@dns-adguard.use	Menej reklám bez rozšírenia. Reklamy na YouTube zostávajú.
+@dns-cloudflare.breaks	Zariadenia s menom vo firemnej sieti sa nemusia nájsť.
+@dns-cloudflare.desc	1.1.1.1, zvyčajne najrýchlejší a neukladá záznamy s vašou adresou.
+@dns-cloudflare.name	Použiť DNS Cloudflare
+@dns-cloudflare.use	Weby sa nájdu rýchlejšie než cez DNS pomalého poskytovateľa. Rýchlosť sťahovania a ping v hrách sa nemenia.
+@dns-google.breaks	Google vidí, ktoré weby vyhľadávate.
+@dns-google.desc	8.8.8.8, funguje takmer všade.
+@dns-google.name	Použiť DNS Google
+@dns-google.use	Spoľahlivá voľba, keď DNS poskytovateľa často vypadáva.
+@dns-quad9.breaks	Zariadenia s menom vo firemnej sieti sa nemusia nájsť.
+@dns-quad9.desc	9.9.9.9, neotvorí známe škodlivé weby.
+@dns-quad9.name	Použiť DNS Quad9
+@dns-quad9.use	Skôr pre bezpečnosť než pre rýchlosť. Prevádzkuje ho švajčiarska nezisková organizácia.
+@drive-letter-first.desc	'(C:) Lokálny disk' namiesto 'Lokálny disk (C:)'.
+@drive-letter-first.name	Zobraziť najprv písmeno jednotky
+@driver-coinstallers.breaks	Niektorým zariadeniam musíte doplnkové funkcie nainštalovať ručne.
+@driver-coinstallers.desc	Inštalátory ako Razer Synapse sa po pripojení myši neotvoria.
+@driver-coinstallers.name	Blokovať vyskakovacie okná inštalátorov ovládačov
+@driver-updates.breaks	Ovládače nového hardvéru inštalujete sami.
+@driver-updates.desc	Staršia verzia nenahradí váš grafický ovládač.
+@driver-updates.name	Vynechať ovládače z aktualizácií
+@early-features.desc	Opravy zabezpečenia chodia rovnako rýchlo.
+@early-features.name	Nedostávať nové funkcie vopred
+@edge-ads.breaks	Nastavenia Edge ukazujú 'spravuje vaša organizácia'.
+@edge-ads.desc	Kanál správ, nakupovanie, odmeny a okná predplatného zmiznú.
+@edge-ads.name	Vypnúť reklamy v Edge
+@edge-ai.desc	Bočný panel, čítanie stránok a pomoc s písaním sa vypnú.
+@edge-ai.name	Vypnúť AI v Edge
+@edge-background.desc	Naozaj sa zavrie a nenačítava sa vopred pri spustení.
+@edge-background.name	Nespúšťať Edge na pozadí
+@edge-background.use	Edge sa načítava s Windows, aby sa otvoril rýchlo, a po zatvorení zostáva. Vypnutie uvoľní RAM, prvé otvorenie Edge trvá o chvíľku dlhšie.
+@edge-shortcut.desc	Odkaz, ktorý sa objavuje po aktualizáciách, nepríde.
+@edge-shortcut.name	Zabrániť Edge pridávať odkaz na plochu
+@edge-telemetry.desc	Údaje o prehliadaní sa neposielajú na reklamu a diagnostiku.
+@edge-telemetry.name	Vypnúť telemetriu Edge
+@error-reporting.desc	Hlásenia o pádoch programov nejdú do Microsoftu.
+@error-reporting.name	Vypnúť hlásenia chýb
+@explorer-ads.desc	Reklamy na OneDrive a Microsoft 365 sa v Prieskumníkovi nezobrazujú.
+@explorer-ads.name	Vypnúť reklamy v Prieskumníkovi
+@explorer-colour-files.desc	Ich názvy zmodrejú alebo zozelenejú.
+@explorer-colour-files.name	Farebne odlíšiť komprimované a šifrované súbory
+@explorer-copy-details.desc	Okno kopírovania sa otvorí s grafom namiesto jednoduchého pruhu.
+@explorer-copy-details.name	Zobraziť pri kopírovaní rýchlosť a podrobnosti
+@explorer-delete-ask.desc	Stará otázka sa vráti, náhodné stlačenie nepošle súbory do Koša.
+@explorer-delete-ask.name	Opýtať sa pred odstránením súboru
+@explorer-downloads.desc	Ako prvý sa otvorí priečinok Stiahnuté súbory.
+@explorer-downloads.name	Otvárať Prieskumníka v Stiahnutých súboroch
+@explorer-empty-drives.desc	Čítačky kariet a mechaniky vidno aj bez média.
+@explorer-empty-drives.name	Zobraziť prázdne jednotky
+@explorer-gallery.desc	Priečinok Obrázky zostane na svojom mieste.
+@explorer-gallery.name	Odstrániť Galériu z ponuky
+@explorer-home.desc	Stránka posledných súborov sa v ľavom paneli nezobrazuje.
+@explorer-home.name	Odstrániť Domov z ponuky
+@explorer-icons-only.desc	Priečinky s množstvom fotiek a videí sa otvoria rýchlejšie, najmä na pevnom disku.
+@explorer-icons-only.name	Zobraziť ikony namiesto ukážok
+@explorer-merge.desc	Keď už priečinok s týmto názvom existuje.
+@explorer-merge.name	Upozorniť pred zlúčením priečinkov
+@explorer-network.desc	Zdieľané priečinky sa naďalej otvárajú podľa adresy.
+@explorer-network.name	Odstrániť Sieť z ľavej tably
+@explorer-number-sort.desc	10 je pred 2 ako v starých programoch a Linuxe.
+@explorer-number-sort.name	Radiť čísla ako text
+@explorer-onedrive.desc	Skryje len odkaz, súborov a synchronizácie sa to netýka.
+@explorer-onedrive.name	Odstrániť OneDrive z ponuky
+@explorer-online-files.desc	Súbory z účtu Microsoft a Office tam už nevidno.
+@explorer-online-files.name	Skryť online súbory na domovskej stránke Prieskumníka
+@explorer-own-process.desc	Keď sa okno priečinka zasekne, panel úloh a pracovná plocha bežia ďalej. Spotrebuje o trochu viac RAM.
+@explorer-own-process.name	Otvárať priečinky vo vlastnom procese
+@explorer-pane-all.desc	V strome sa objaví Ovládací panel, Kôš a váš priečinok.
+@explorer-pane-all.name	Zobraziť v ľavej table všetky priečinky
+@explorer-pane-follow.desc	Strom sa rozbalí až k priečinku, v ktorom ste.
+@explorer-pane-follow.name	Ľavá tabla sleduje otvorený priečinok
+@explorer-preload.breaks	Prvé okno sa otvorí o niečo neskôr.
+@explorer-preload.desc	Uvoľní RAM Prieskumníka čakajúceho na pozadí.
+@explorer-preload.name	Vypnúť prednačítanie Prieskumníka
+@explorer-preload.use	Windows 11 drží skryté okno Prieskumníka, aby sa prvé otvorilo rýchlo. S 8 GB RAM alebo menej sa oplatí pamäť získať späť, inak to netreba.
+@explorer-reopen.desc	Otvorené priečinky sa vrátia po prihlásení.
+@explorer-reopen.name	Po prihlásení znova otvoriť priečinky
+@explorer-status-bar.desc	Zmestí sa o riadok súborov viac. Počet položiek zmizne.
+@explorer-status-bar.name	Skryť spodnú lištu
+@explorer-this-pc.desc	Namiesto stránky Domov vidno disky.
+@explorer-this-pc.name	Otvárať Prieskumníka v Tento počítač
+@explorer-tips.desc	Žiadna bublina s veľkosťou a dátumom, keď myš stojí na súbore.
+@explorer-tips.name	Vypnúť bublinové popisy súborov
+@explorer-typing.desc	Písmená idú do vyhľadávacieho poľa, namiesto toho, aby skočili na súbor.
+@explorer-typing.name	Písanie spustí hľadanie
+@fast-startup.breaks	Na SSD trvá spustenie o niekoľko sekúnd dlhšie.
+@fast-startup.desc	Vypnutie počítač naozaj vypne, problémov s ovládačmi je menej.
+@fast-startup.name	Vypnúť Rýchle spustenie
+@fast-startup.use	Pri vypnutí Windows uloží jadro na disk a potom od neho pokračuje. Preto vypnutie a zapnutie neodstráni chyby ovládačov. Ide o stabilitu, nie o rýchlosť.
+@feedback-requests.desc	Windows sa už nepýta na váš názor.
+@feedback-requests.name	Vypnúť žiadosti o pripomienky
+@file-extensions.desc	Všimnete si pasce ako invoice.pdf.exe.
+@file-extensions.name	Zobraziť prípony súborov
+@find-my-device.breaks	Ak notebook niekto ukradne, nenájdete ho na mape.
+@find-my-device.desc	Poloha počítača sa pravidelne neposiela do Microsoftu.
+@find-my-device.name	Vypnúť Nájsť moje zariadenie
+@firefox-telemetry.desc	Údaje o používaní a experimenty sa vypnú.
+@firefox-telemetry.name	Vypnúť telemetriu Firefoxu
+@folder-type-discovery.desc	Veľké priečinky sa otvoria bez prezerania obsahu, Stiahnuté súbory sú rýchlejšie.
+@folder-type-discovery.name	Vypnúť odhadovanie typu priečinka
+@folder-type-discovery.use	Pri otvorení priečinka Prieskumník zisťuje, či sú v ňom obrázky alebo hudba. Odtiaľ čakanie pri priečinkoch s tisíckami súborov. Pri malých bez rozdielu.
+@full-path-title.desc	Vidno, ktorému priečinku patrí okno alebo karta.
+@full-path-title.name	Zobraziť v záhlaví úplnú cestu
+@fullscreen-optimisations.breaks	Prepnutie z hry cez Alt+Tab sa spomalí.
+@fullscreen-optimisations.desc	Staršie hry znova dostanú skutočnú celú obrazovku.
+@fullscreen-optimisations.name	Vypnúť optimalizácie celej obrazovky
+@fullscreen-optimisations.use	Skúste, keď sa stará hra v DirectX 9 alebo 11 seká. Nových hier sa to netýka.
+@game-bar.breaks	Win+G prestane fungovať.
+@game-bar.desc	Tlačidlo ovládača ho neotvorí, zmizne aj upozornenie po odstránení Game Baru.
+@game-bar.name	Neotvárať Game Bar samočinne
+@game-bar.use	Prostredné tlačidlo ovládača otvorí nad hrou Game Bar. Ak ovládač spravuje Steam, otvoria sa oba, a tomu to zabráni.
+@game-dvr.breaks	Klipy nemôžete nahrávať cez Xbox Game Bar.
+@game-dvr.desc	Zastaví Game DVR, ktorý pri hraní nahráva obrazovku.
+@game-dvr.name	Vypnúť nahrávanie hier na pozadí
+@game-dvr.use	Pri nahrávaní na pozadí grafická karta popri hre stále komprimuje video a vypnutie túto záťaž zloží. Ak už bolo nahrávanie vypnuté, počet snímok sa nezmení.
+@game-mode.desc	Aktualizácie a práca na pozadí počkajú, kým hráte.
+@game-mode.name	Zapnúť Herný režim
+@game-mode.use	Kým je hra vpredu, aktualizácie a ovládače čakajú a procesor obsluhuje najprv hru. Na silnom počítači je prínos malý, na slabom procesore väčší.
+@game-priority.desc	Menej času procesora ide na prácu na pozadí.
+@game-priority.name	Dať hrám vyššiu prioritu CPU
+@game-priority.use	Získajú len hry, ktoré sa hlásia u plánovača multimédií Windows, a prínos je malý.
+@gpu-scheduling.breaks	So starými grafickými ovládačmi môže spôsobiť zasekávanie.
+@gpu-scheduling.desc	Generovanie snímok (DLSS 3 a novšie) to potrebuje.
+@gpu-scheduling.name	Zapnúť plánovanie GPU
+@gpu-scheduling.use	Grafická karta riadi front sama namiesto procesora. Vo väčšine hier ide o pár percent, hlavný dôvod je, že bez toho nefunguje generovanie snímok.
+@hibernation.breaks	Na notebooku prídete o rozrobenú prácu, keď sa vybije batéria.
+@hibernation.desc	Uvoľní miesto na disku zodpovedajúce asi 40 percentám RAM.
+@hibernation.name	Vypnúť hibernáciu
+@hibernation.use	Zmaže súbor hiberfil.sys, kam počítač ukladá RAM. To je asi 6 GB pri 16 GB RAM. Zároveň sa vypne rýchle spustenie.
+@hidden-files.desc	Priečinky ako AppData sa zobrazujú bledou farbou.
+@hidden-files.name	Zobraziť skryté súbory
+@icon-spacing.desc	Na obrazovku sa zmestí viac ikon.
+@icon-spacing.name	Umiestniť ikony na ploche bližšie k sebe
+@in-aniso-16.desc	Najostrejšie, na moderných kartách nestojí takmer nič.
+@in-aniso-16.name	Anizotropné filtrovanie 16x
+@in-aniso-8.desc	Vzdialené podlahy a steny zostávajú ostré.
+@in-aniso-8.name	Anizotropné filtrovanie 8x
+@in-aniso-game.desc	Každá hra používa vlastné nastavenie.
+@in-aniso-game.name	Anizotropné filtrovanie nechať na hre
+@in-latency-boost.breaks	Karta sa viac zahrieva a berie viac energie.
+@in-latency-boost.desc	Karta tiež drží vysoký takt.
+@in-latency-boost.name	Režim nízkej latencie s boostom
+@in-latency-boost.use	V ľahkých hrách o niečo plynulejšie než bežný režim nízkej latencie.
+@in-latency-off.desc	Hra sama rozhodne, koľko snímok pripraví vopred.
+@in-latency-off.name	Režim nízkej latencie vypnutý
+@in-latency-on.desc	Procesor nepripravuje snímky vopred.
+@in-latency-on.name	Zapnúť režim nízkej latencie
+@in-latency-on.use	Menšie oneskorenie medzi myšou a obrazovkou, keď je najpomalšia grafická karta.
+@in-texture-fast.breaks	Vzdialená zem a steny vyzerajú o niečo horšie.
+@in-texture-fast.desc	Kvalita filtrovania textúr sa prepne na Výkon.
+@in-texture-fast.name	Filtrovať textúry na rýchlosť
+@in-texture-fast.use	Pár percent na starších kartách, na nových takmer nič.
+@in-texture-normal.desc	To, čo Intel volí pre každú kartu.
+@in-texture-normal.name	Normálne filtrovanie textúr
+@in-texture-sharp.breaks	Na starších kartách stojí niekoľko percent snímkovej frekvencie.
+@in-texture-sharp.desc	Najčistejšie textúry.
+@in-texture-sharp.name	Filtrovať textúry na kvalitu
+@in-vsync-game.desc	Každá hra používa vlastné nastavenie.
+@in-vsync-game.name	VSync nechať na hre
+@in-vsync-off.breaks	V rýchlych scénach sa obraz môže trhať.
+@in-vsync-off.desc	Snímky idú na obrazovku bez čakania.
+@in-vsync-off.name	Vypnúť VSync
+@in-vsync-off.use	Najmenšie oneskorenie vstupu, zvyčajná voľba pre strieľačky.
+@in-vsync-on.breaks	Pohyb myši pôsobí oneskorene.
+@in-vsync-on.desc	Žiadne trhanie obrazu v žiadnej hre.
+@in-vsync-on.name	Zapnúť VSync
+@in-vsync-smooth.desc	Hrana trhania sa zjemní, bez ďalšieho oneskorenia.
+@in-vsync-smooth.name	Použiť Smooth Sync
+@ipv6-off.breaks	Pri niektorých poskytovateľoch pripojenie úplne vypadne.
+@ipv6-off.desc	Microsoft to neodporúča, len na vyriešenie konkrétneho problému.
+@ipv6-off.name	Úplne vypnúť IPv6
+@item-checkboxes.desc	Pri súbore pod ukazovateľom sa neobjaví začiarkavacie políčko.
+@item-checkboxes.name	Skryť začiarkavacie políčka súborov
+@language-list.desc	Podľa tohto zoznamu sa dá spoznať váš prehliadač.
+@language-list.name	Skryť pred webmi zoznam jazykov
+@last-access.desc	Otvorenie súboru už nespôsobí malý zápis na disk.
+@last-access.name	Nezaznamenávať posledné čítanie súborov
+@last-access.use	Trochu uľahčí pevným diskom s množstvom malých súborov.
+@last-active-click.desc	Keď má viac okien, otvorí sa posledné, nie náhľady.
+@last-active-click.name	Kliknutie otvorí posledné okno
+@licence-telemetry.desc	Stav aktivácie sa neposiela ako údaje navyše. Licencie sa to netýka.
+@licence-telemetry.name	Vypnúť telemetriu licencií
+@location.breaks	Počasie, mapy a automatické časové pásmo nenájdu vašu polohu.
+@location.desc	Žiadna aplikácia nevidí, kde ste.
+@location.name	Vypnúť polohu
+@lock-screen-camera.desc	Kameru sa nedá použiť pred prihlásením.
+@lock-screen-camera.name	Vypnúť kameru na uzamknutej obrazovke
+@lock-screen-tips.desc	Zaujímavosti a reklamy sa na uzamknutej obrazovke nezobrazujú.
+@lock-screen-tips.name	Vypnúť reklamy na uzamknutej obrazovke
+@lock-screen.desc	Obrazovka s heslom sa ukáže hneď, heslo zostáva.
+@lock-screen.name	Preskočiť uzamknutú obrazovku
+@long-paths.desc	Zruší limit 260 znakov, koniec problémov s node_modules.
+@long-paths.name	Povoliť dlhé cesty k súborom
+@m365-ad.desc	Karta predplatného na hlavnej stránke Nastavení zmizne.
+@m365-ad.name	Vypnúť reklamu na Microsoft 365
+@memory-integrity.breaks	Škodlivý ovládač sa do Windows dostane ľahšie a niektoré anticheaty túto ochranu vyžadujú.
+@memory-integrity.desc	Windows prestane kontrolovať ovládače v chránenej oblasti.
+@memory-integrity.name	Vypnúť Integritu pamäte
+@memory-integrity.use	Kontrola stojí v hrách pár percent, viac na procesoroch starších než Ryzen 3000 a Intel 7. generácie.
+@menu-cast.desc	Prenos naďalej funguje zo samotného prehrávača.
+@menu-cast.name	Odstrániť Prenášať do zariadenia z pravého tlačidla
+@menu-command.desc	Pravé tlačidlo v priečinku tam otvorí príkazové okno. V klasickej ponuke.
+@menu-command.name	Pridať k priečinkom Príkazový riadok
+@menu-compatibility.desc	Karta Kompatibilita zostane vo Vlastnostiach.
+@menu-compatibility.name	Odstrániť Riešiť problémy s kompatibilitou z pravého tlačidla
+@menu-control-panel.desc	Otvorí sa pravým tlačidlom na pracovnej ploche. V klasickej ponuke.
+@menu-control-panel.name	Pridať do ponuky plochy Ovládací panel
+@menu-copy-move.desc	Dve položky v klasickej ponuke, ktoré sa pýtajú, kam má súbor ísť.
+@menu-copy-move.name	Pridať Kopírovať do priečinka a Presunúť do priečinka
+@menu-delay.desc	Podponuky sa otvoria za 100 milisekúnd namiesto 400.
+@menu-delay.name	Skrátiť oneskorenie ponúk
+@menu-delay.use	Windows čaká 0,4 sekundy, kým otvorí podponuku, po zmene 0,1. Najviac to cítiť v klasickej ponuke pravého tlačidla.
+@menu-give-access.desc	Zdieľanie v sieti naďalej funguje z vlastností priečinka.
+@menu-give-access.name	Odstrániť Udeliť prístup k z pravého tlačidla
+@menu-library.desc	Kratšia ponuka, ak nepoužívate knižnice.
+@menu-library.name	Odstrániť Zahrnúť do knižnice z pravého tlačidla
+@menu-notepad.desc	Poznámkový blok zostane v Otvoriť v programe.
+@menu-notepad.name	Odstrániť Upraviť v Poznámkovom bloku z pravého tlačidla
+@menu-paint.desc	Skicár zostane v Otvoriť v programe.
+@menu-paint.name	Odstrániť Upraviť v Skicári z pravého tlačidla
+@menu-photos.desc	Fotografie zostanú v Otvoriť v programe.
+@menu-photos.name	Odstrániť Upraviť vo Fotografiách z pravého tlačidla
+@menu-scan.desc	Ochrana zostane zapnutá, zmizne len položka ponuky.
+@menu-scan.name	Odstrániť Skenovať cez Microsoft Defender z pravého tlačidla
+@menu-share.desc	Položka Zdieľať v klasickej ponuke zmizne.
+@menu-share.name	Odstrániť Zdieľať z pravého tlačidla
+@menu-store.desc	Položka, ktorá hľadá aplikáciu v Microsoft Store, zmizne.
+@menu-store.name	Nenavrhovať Store v Otvoriť v programe
+@menu-task-manager.desc	Otvorí sa pravým tlačidlom na pracovnej ploche. V klasickej ponuke.
+@menu-task-manager.name	Pridať do ponuky plochy Správcu úloh
+@menu-terminal.desc	Terminál zostane v ponuke Win+X.
+@menu-terminal.name	Odstrániť Otvoriť v Termináli z pravého tlačidla
+@menu-versions.desc	Zmizne aj karta Predchádzajúce verzie vo Vlastnostiach.
+@menu-versions.name	Odstrániť Obnoviť predchádzajúce verzie z pravého tlačidla
+@mobile-suggestions.breaks	Ak už máte telefón prepojený, prístup k mobilnému zariadeniu sa vypne.
+@mobile-suggestions.desc	Návrhy na pripojenie telefónu prestanú.
+@mobile-suggestions.name	Vypnúť návrhy mobilných zariadení
+@mouse-acceleration.breaks	Myš bude prvý deň na ploche pôsobiť čudne.
+@mouse-acceleration.desc	Ukazovateľ presne sleduje ruku, mierenie je rovnomerné.
+@mouse-acceleration.name	Vypnúť zrýchlenie myši
+@mouse-acceleration.use	Pri rýchlom pohybe Windows ukazovateľ posunie ďalej. Bez toho rovnaký pohyb ruky prejde vždy rovnakú vzdialenosť a zvyknete si. Na počet snímok vplyv nemá.
+@mpo.breaks	Ak nemáte problém, nemeňte to, hrám v okne to môže pridať odozvu.
+@mpo.desc	Skúste, ak obrazovka s viacerými monitormi bliká alebo sčernie.
+@mpo.name	Vypnúť MPO
+@mpo.use	Windows odovzdáva niektoré okná grafickej karte ako samostatné vrstvy a na časti ovládačov to bliká. Je to oprava, nie zrýchlenie.
+@network-throttling.desc	Windows nebrzdí sieťovú prevádzku, keď hrá zvuk alebo video.
+@network-throttling.name	Vypnúť obmedzovanie siete pri prehrávaní médií
+@network-throttling.use	Môže hrať rolu pri gigabitovom sťahovaní s hudbou. Na bežnom pripojení to nespoznáte.
+@notepad-ai.desc	Tlačidlo Copilot a prepisovanie zmiznú.
+@notepad-ai.name	Vypnúť AI v Poznámkovom bloku
+@notification-center.breaks	Zmizne aj panel kalendára.
+@notification-center.desc	Kliknutie na hodiny nič neotvorí.
+@notification-center.name	Odstrániť centrum oznámení a kalendár
+@notifications-off.breaks	Prídete o upozornenia na správy a kalendár.
+@notifications-off.desc	Oznámenia nevyskakujú na obrazovke.
+@notifications-off.name	Vypnúť všetky oznámenia
+@numlock.desc	Číselná klávesnica je pripravená, keď zadávate PIN.
+@numlock.name	Spúšťať so zapnutým NumLockom
+@nv-aniso-16.desc	Najostrejšie, na moderných kartách nestojí takmer nič.
+@nv-aniso-16.name	Anizotropné filtrovanie 16x
+@nv-aniso-8.desc	Vzdialené podlahy a steny zostávajú ostré.
+@nv-aniso-8.name	Anizotropné filtrovanie 8x
+@nv-aniso-game.desc	Každá hra používa vlastné nastavenie.
+@nv-aniso-game.name	Anizotropné filtrovanie nechať na hre
+@nv-cache-100.desc	Miesto pre desiatky hier, ale s limitom.
+@nv-cache-100.name	Vyrovnávacia pamäť shaderov 100 GB
+@nv-cache-normal.desc	Ovládač obmedzuje vyrovnávaciu pamäť sám.
+@nv-cache-normal.name	Normálna veľkosť pamäte shaderov
+@nv-cap-120.desc	Pre obrazovky so 120 Hz a viac.
+@nv-cap-120.name	Obmedziť snímky na 120
+@nv-cap-60.desc	Karta je chladnejšia a tichšia, pomalším hrám to stačí.
+@nv-cap-60.name	Obmedziť snímky na 60
+@nv-cap-off.desc	Hry kreslia toľko snímok, koľko zvládnu.
+@nv-cap-off.name	Bez obmedzenia snímok
+@nv-frame-cap.breaks	Snímková frekvencia neprekročí obnovovaciu frekvenciu obrazovky.
+@nv-frame-cap.desc	Limit vypočítaný podľa vašej hlavnej obrazovky.
+@nv-frame-cap.name	Obmedziť snímky tesne pod obnovovaciu frekvenciu
+@nv-frame-cap.use	Udrží G-SYNC zapnutý, skráti front snímok a kartu stíši.
+@nv-latency-off.desc	Hra sama rozhodne, koľko snímok pripraví vopred.
+@nv-latency-off.name	Režim nízkej latencie vypnutý
+@nv-performance.breaks	Karta sa viac zahrieva a berie viac energie.
+@nv-performance.desc	Grafická karta pri hraní neznižuje takt.
+@nv-performance.name	Uprednostniť maximálny výkon
+@nv-performance.use	Najviac pomáha v ľahkých hrách, kde si karta myslí, že je práce málo, a spomalí.
+@nv-power-normal.desc	Karta spomalí, keď je práce málo.
+@nv-power-normal.name	Režim napájania späť na normálny
+@nv-prerendered.breaks	Na pomalom CPU môže snímková frekvencia klesnúť.
+@nv-prerendered.desc	Procesor nepripravuje snímky vopred.
+@nv-prerendered.name	Držať vo fronte jednu snímku
+@nv-prerendered.use	Menšie oneskorenie medzi myšou a obrazovkou, keď je najpomalšia grafická karta. V hrách v DirectX 12 a Vulkane nemá účinok.
+@nv-refresh-game.desc	Každá hra používa vlastné nastavenie.
+@nv-refresh-game.name	Obnovovaciu frekvenciu nechať na hre
+@nv-refresh.desc	Hry na celú obrazovku nespadnú na 60 Hz.
+@nv-refresh.name	Vždy použiť najvyššiu obnovovaciu frekvenciu
+@nv-refresh.use	Hodí sa pre staršie hry, kde sa nedá vybrať obnovovacia frekvencia.
+@nv-shader-cache.breaks	Na jednotke s Windows môže narásť na desiatky GB.
+@nv-shader-cache.desc	Hotové shadery sa nezahodia, keď sa vyrovnávacia pamäť naplní.
+@nv-shader-cache.name	Neobmedzená vyrovnávacia pamäť shaderov
+@nv-shader-cache.use	Menej zasekávania v hrách, ku ktorým sa vraciate, lebo shadery sa nemusia skladať znova.
+@nv-telemetry.desc	Ovládač neposiela údaje o používaní spoločnosti NVIDIA.
+@nv-telemetry.name	Vypnúť telemetriu NVIDIA
+@nv-texture-normal.desc	To, čo NVIDIA volí pre každú kartu.
+@nv-texture-normal.name	Normálne filtrovanie textúr
+@nv-texture-sharp.breaks	Na starších kartách stojí niekoľko percent snímkovej frekvencie.
+@nv-texture-sharp.desc	Najčistejšie textúry.
+@nv-texture-sharp.name	Filtrovať textúry na kvalitu
+@nv-texture.breaks	Vzdialená zem a steny vyzerajú o niečo horšie.
+@nv-texture.desc	Kvalita filtrovania textúr sa prepne na Vysoký výkon.
+@nv-texture.name	Filtrovať textúry na rýchlosť
+@nv-texture.use	Pár percent na starších kartách, na nových takmer nič.
+@nv-threaded.desc	Ovládač rozdelí prácu na viac jadier.
+@nv-threaded.name	Vynútiť vláknovú optimalizáciu v OpenGL
+@nv-threaded.use	Má význam len v hrách v OpenGL ako Minecraft Java a v starších emulátoroch.
+@nv-threads-auto.desc	Ovládač rozhoduje pri každej hre.
+@nv-threads-auto.name	Automatické vlákna OpenGL
+@nv-threads-off.desc	Oplatí sa skúsiť, keď sa hra v OpenGL seká alebo padá.
+@nv-threads-off.name	Vypnúť vláknovú optimalizáciu
+@nv-vsync-fast.breaks	Pri nižšej snímkovej frekvencii môže pohyb pôsobiť nerovnomerne.
+@nv-vsync-fast.desc	Bez trhania a s malým oneskorením, keď je snímok oveľa viac, než obrazovka ukáže.
+@nv-vsync-fast.name	Použiť Fast Sync
+@nv-vsync-game.desc	Každá hra používa vlastné nastavenie.
+@nv-vsync-game.name	VSync nechať na hre
+@nv-vsync-off.breaks	V rýchlych scénach sa obraz môže trhať.
+@nv-vsync-off.desc	Snímky idú na obrazovku bez čakania.
+@nv-vsync-off.name	Vypnúť VSync
+@nv-vsync-off.use	Najmenšie oneskorenie vstupu, zvyčajná voľba pre strieľačky.
+@nv-vsync-on.breaks	Pohyb myši pôsobí oneskorene, ak s tým nepoužijete G-SYNC a obmedzenie snímok.
+@nv-vsync-on.desc	Žiadne trhanie obrazu v žiadnej hre.
+@nv-vsync-on.name	Zapnúť VSync
+@office-copilot.desc	Tlačidlá vo Worde, Exceli, PowerPointe a OneNote zmiznú.
+@office-copilot.name	Vypnúť Copilota v Office
+@office-telemetry.desc	Word, Excel a ostatné neposielajú údaje o používaní.
+@office-telemetry.name	Vypnúť telemetriu Office
+@online-speech.breaks	Prestane fungovať hlasové písanie cez Win+H.
+@online-speech.desc	Váš hlas nejde na servery Microsoftu.
+@online-speech.name	Prestať posielať hlas do cloudu
+@paint-ai.breaks	Zmizne aj tlačidlo na odstránenie pozadia.
+@paint-ai.desc	Cocreator, generatívna výplň a mazanie zmiznú.
+@paint-ai.name	Vypnúť AI v Skicári
+@password-reveal.desc	Ikona oka zmizne z polí na heslo vo Windows.
+@password-reveal.name	Skryť tlačidlo na zobrazenie hesla
+@pcie-link.desc	Spojenie s grafickou kartou a SSD zostáva na plnej rýchlosti.
+@pcie-link.name	Vypnúť úsporu energie PCI Express
+@pcie-link.use	Odstráni krátke oneskorenie pri prebúdzaní spojenia. Na niektorých doskách vyrieši aj náhodné zamrznutia.
+@photo-viewer.desc	Ľahký prehliadač z Windows 7 sa objaví v Otvoriť v programe.
+@photo-viewer.name	Vrátiť Zobrazovač fotografií systému Windows
+@plan-balanced.desc	Štandard Windows, spomalí procesor, keď je práce málo.
+@plan-balanced.name	Vrátiť sa k plánu Vyvážený
+@plan-balanced.use	Najtichšia a najchladnejšia voľba na každý deň.
+@plan-high.breaks	Spotrebuje viac energie, batéria notebooku sa vybije skôr.
+@plan-high.desc	Procesor drží vysoký takt a medzi úlohami nespomaľuje.
+@plan-high.name	Použiť plán Vysoký výkon
+@plan-high.use	Vyvážená schéma takt znižuje a podľa potreby zvyšuje. Toto krátke čakanie zmizne. Na novom počítači je prínos malý, na starších väčší.
+@plan-ultimate.breaks	Berie viac energie a hreje aj v nečinnosti.
+@plan-ultimate.desc	Skrytá schéma pre pracovné stanice, súčasti nikdy nespia.
+@plan-ultimate.name	Použiť plán Najvyšší výkon
+@plan-ultimate.use	O stupeň vyššie než vysoký výkon. Rozdiel medzi nimi býva príliš malý na to, aby sa dal v hrách zmerať.
+@pointer-black.desc	Na bielych stránkach ho lepšie vidno. Dodáva sa s Windows.
+@pointer-black.name	Čierny ukazovateľ myši
+@pointer-inverted.desc	Čierny na bielej, biely na čiernej.
+@pointer-inverted.name	Ukazovateľ myši, ktorý prevracia farbu
+@power-throttling.breaks	Kratšia výdrž batérie pri notebookoch.
+@power-throttling.desc	Aj programy na pozadí bežia plnou rýchlosťou.
+@power-throttling.name	Vypnúť obmedzovanie výkonu
+@power-throttling.use	Windows spomaľuje okná, ktoré nepoužívate, aby šetril energiu. Hodí sa, keď na pozadí beží render, server alebo správca sťahovania.
+@prefer-ipv4.desc	IPv6 zostane zapnutý, ale najprv sa skúsi IPv4.
+@prefer-ipv4.name	Uprednostniť IPv4
+@prefer-ipv4.use	U niektorých poskytovateľov funguje IPv6 zle a weby sa otvárajú neskoro. Keď sa najprv skúsi IPv4, čakanie zmizne. Bez tohto problému je to bez rozdielu.
+@previous-start.breaks	Experimentálne. Prestane fungovať, keď Microsoft staré rozloženie odstráni.
+@previous-start.desc	Starý vzhľad nahradí nový jednostránkový Štart.
+@previous-start.name	Vrátiť predchádzajúce rozloženie Štartu
+@print-screen.desc	Kláves neotvorí Nástroj Výstrižky. Win+Shift+S áno.
+@print-screen.name	Print Screen kopíruje celú obrazovku
+@program-inventory.desc	Zoznam nainštalovaných programov nejde do Microsoftu, záznam krokov je vypnutý.
+@program-inventory.name	Vypnúť inventár programov
+@recall.desc	Vaša obrazovka sa nesníma ani neukladá.
+@recall.name	Vypnúť Recall
+@recent-files.desc	Otvorené súbory a priečinky nevidno na stránke Domov.
+@recent-files.name	Nevypisovať v Prieskumníkovi posledné súbory
+@remote-assistance.desc	Nemusí byť otvorená, ak ju nepoužívate. Vzdialenej pracovnej plochy sa to netýka.
+@remote-assistance.name	Vypnúť Vzdialenú pomoc
+@remote-desktop.breaks	Ak sa k tomuto počítaču pripájate odinakiaľ Vzdialenou pracovnou plochou, prestane to ísť.
+@remote-desktop.desc	Nikto sa k tomuto počítaču nepripojí cez Vzdialenú pracovnú plochu.
+@remote-desktop.name	Nechať Vzdialenú pracovnú plochu vypnutú
+@reserved-storage.breaks	Pri plnom disku sa aktualizácia Windows nemusí nainštalovať.
+@reserved-storage.desc	Uvoľní na disku asi 7 GB.
+@reserved-storage.name	Uvoľniť rezervované úložisko
+@reserved-storage.use	Windows si odkladá miesto na aktualizácie a vyzerá ako obsadené. Uvoľnenie vám ho vráti. Hodí sa na malých diskoch ako 128 GB.
+@rgb-lights.desc	Riadi to naďalej vlastný program klávesnice alebo myši.
+@rgb-lights.name	Nenechať Windows ovládať RGB svetlá
+@s3-sleep.breaks	Ak váš BIOS nepodporuje S3, počítač sa zo spánku nezobudí.
+@s3-sleep.desc	Namiesto Modern Standby sa použije bežný spánok.
+@s3-sleep.name	Vynútiť starý spánok S3
+@scroll-bars.desc	Nezmenšujú sa a nemiznú.
+@scroll-bars.name	Vždy zobraziť posúvače
+@search-box-hidden.desc	Hľadanie naďalej funguje, keď stlačíte Win a píšete.
+@search-box-hidden.name	Skryť vyhľadávacie pole
+@search-box-icon.desc	Veľké pole nahradí malá lupa.
+@search-box-icon.name	Zobraziť hľadanie len ako ikonu
+@search-highlights.desc	Denné obrázky a trendy vo vyhľadávacom poli zmiznú.
+@search-highlights.name	Vypnúť zaujímavosti v hľadaní
+@search-webview.breaks	Experimentálne. Ďalšia aktualizácia Windows to môže vrátiť alebo pokaziť hľadanie.
+@search-webview.desc	Skrytý prepínač funkcií Microsoftu, bez dokumentácie.
+@search-webview.name	Vypnúť WebView2 v hľadaní
+@settings-home.desc	Nastavenia sa otvoria rovno na stránke Systém.
+@settings-home.name	Skryť domovskú stránku Nastavení
+@settings-suggestions.desc	Aplikácia Nastavenia neukazuje reklamy.
+@settings-suggestions.name	Vypnúť návrhy v Nastaveniach
+@settings-sync.breaks	Vaše nastavenia sa neprenesú do nového počítača.
+@settings-sync.desc	Motív, jazyk a heslá sa neposielajú do vášho účtu.
+@settings-sync.name	Vypnúť synchronizáciu nastavení
+@share-suggestions.desc	Nenainštalované aplikácie nevidno v zozname Zdieľať.
+@share-suggestions.name	Vypnúť návrhy v Zdieľať
+@shortcut-arrow.desc	Odkazy vyzerajú ako ikona samotného programu.
+@shortcut-arrow.name	Odstrániť šípku z odkazov
+@shortcut-suffix.desc	Nové odkazy dostanú len názov programu.
+@shortcut-suffix.name	Nepridávať k názvom slovo odkaz
+@sign-in-blur.desc	Pozadie na obrazovke s heslom je ostré.
+@sign-in-blur.name	Zaostriť prihlasovaciu obrazovku
+@sign-in-picture.desc	Obrázok zmizne, obrazovku vyplní vaša farba motívu.
+@sign-in-picture.name	Jednoliata farba na prihlasovacej obrazovke
+@silent-app-installs.desc	Reklamné aplikácie ako Candy Crush sa samy neobjavia.
+@silent-app-installs.name	Blokovať tiché inštalácie aplikácií
+@sleep-network.breaks	Počas spánku sa zastaví sťahovanie aj oznámenia.
+@sleep-network.desc	Menej tepla v taške a menšia spotreba batérie v Modern Standby.
+@sleep-network.name	Počas spánku odpojiť sieť
+@sleep-network.use	V Modern Standby spí počítač so zapnutou sieťou a občas sa prebudí. Bez siete je menej tepla v taške a menšia spotreba batérie cez noc.
+@sleep-never.breaks	Počítač zostane zapnutý, kým ho nevypnete.
+@sleep-never.desc	Dlhé sťahovania a rendery sa neprerušia. Obrazovka naďalej zhasne.
+@sleep-never.name	Nikdy samočinne nezaspať
+@snap-layouts.desc	Schémy rozloženia sa pod ukazovateľom neobjavujú.
+@snap-layouts.name	Vypnúť rozloženia pri tlačidle maximalizácie
+@snap-suggestions.desc	Pri prichytení okna sa nepýta na ostatné.
+@snap-suggestions.name	Vypnúť návrhy pri prichytávaní
+@spotlight-icon.desc	Ikona 'Ďalšie informácie o tomto obrázku' zmizne.
+@spotlight-icon.name	Skryť ikonu Spotlight na ploche
+@start-all-grid.desc	Aplikácie sú v mriežke podľa abecedy.
+@start-all-grid.name	Zobraziť Všetky aplikácie ako mriežku
+@start-all-hidden.breaks	Nepripnuté aplikácie otvoríte len cez hľadanie.
+@start-all-hidden.desc	V Štarte je len to, čo ste pripli.
+@start-all-hidden.name	Skryť sekciu Všetky aplikácie
+@start-all-list.desc	Aplikácie sú v klasickom zozname.
+@start-all-list.name	Zobraziť Všetky aplikácie ako zoznam
+@start-all-pins.desc	Štart sa otvorí so všetkými pripnutými aplikáciami namiesto dvoch radov.
+@start-all-pins.name	Vždy zobraziť všetky pripnuté
+@start-folders.desc	Dve malé ikony dole v Štarte. Nahradia iné priečinky, ktoré ste tam vybrali.
+@start-folders.name	Nastavenia a Prieskumník vedľa tlačidla napájania
+@start-hibernate.desc	Uloží otvorenú prácu na disk a nespotrebuje energiu. Hibernácia musí byť zapnutá.
+@start-hibernate.name	Zobraziť v ponuke napájania Hibernovať
+@start-more-pins.desc	Pripnutá časť sa zväčší, odporúčaná zmenší.
+@start-more-pins.name	Zobraziť viac pripnutých aplikácií
+@start-most-used.desc	Štart už neukazuje, čo otvárate najčastejšie.
+@start-most-used.name	Skryť najpoužívanejšie aplikácie
+@start-phone-panel.desc	Časť Prepojenie s telefónom na boku sa nezobrazuje.
+@start-phone-panel.name	Vypnúť panel telefónu v Štarte
+@start-recently-added.desc	Nové inštalácie už nevidno hore.
+@start-recently-added.name	Skryť nedávno pridané aplikácie
+@start-recommended.breaks	Aby to fungovalo v Pro a Home, Windowsu sa povie, že ide o školský počítač.
+@start-recommended.desc	Viac miesta pre pripnuté aplikácie.
+@start-recommended.name	Skryť sekciu Odporúčané
+@start-site-suggestions.desc	Weby z histórie prehliadača sa nenavrhujú.
+@start-site-suggestions.name	Vypnúť návrhy webov v Štarte
+@start-suggestions.desc	Navrhované aplikácie a tipy sa neobjavujú.
+@start-suggestions.name	Vypnúť návrhy v Štarte
+@start-user-name.desc	Údaje o účte nevidno, keď ukazujete obrazovku.
+@start-user-name.name	Skryť v Štarte vaše meno
+@startup-delay.desc	Programy sa otvoria hneď po zobrazení pracovnej plochy.
+@startup-delay.name	Odstrániť oneskorenie spúšťania
+@startup-delay.use	Windows po zobrazení pracovnej plochy niekoľko sekúnd zdržiava programy po spustení. Toto čakanie zmizne. Na pevnom disku (HDD) môže byť plocha spočiatku pomalá.
+@startup-sound.desc	Windows sa spustí potichu.
+@startup-sound.name	Vypnúť zvuk pri spustení
+@sticky-keys.desc	Skratka funkcie Jedným prstom nepreruší hru.
+@sticky-keys.name	Vypnúť výzvu Jedným prstom
+@sticky-keys.use	Päť stlačení Shiftu vyvolá otázku, ktorá hru minimalizuje. Preto skončíte na ploche v hrách, kde je Shift beh.
+@storage-sense.desc	Windows dočasné súbory sám nemaže.
+@storage-sense.name	Vypnúť Senzor úložiska
+@storage-sense.use	Keď sa disk zaplní, Windows môže potichu vyprázdniť dočasné súbory a Kôš. Bez toho rozhodujete o mazaní sami. Rýchlosť to nepridá.
+@store-search.desc	Nenainštalované aplikácie nevidno vo výsledkoch.
+@store-search.name	Vypnúť návrhy Store v hľadaní
+@sudo.desc	Spustí jeden príkaz ako správca z bežného terminálu, v novom okne.
+@sudo.name	Zapnúť príkaz sudo
+@suggested-notifications.desc	'Zapnite zálohovanie' a podobné oznámenia nechodia.
+@suggested-notifications.name	Vypnúť navrhované oznámenia
+@svc-connection-sharing.breaks	Prestane fungovať mobilný hotspot, WSL a sieť Hyper-V.
+@svc-connection-sharing.desc	Služba SharedAccess nebeží.
+@svc-connection-sharing.name	Vypnúť zdieľanie pripojenia
+@svc-error-reporting.desc	WerSvc sa už nespustí.
+@svc-error-reporting.name	Vypnúť službu hlásenia chýb
+@svc-fax.desc	Nepotrebujete ju, ak neposielate faxy.
+@svc-fax.name	Vypnúť službu faxu
+@svc-insider.breaks	Žiadne nové zostavy z kanála Insider.
+@svc-insider.desc	Nepotrebujete ju, ak nedostávate skúšobné verzie.
+@svc-insider.name	Vypnúť službu Insider
+@svc-inventory.desc	InventorySvc sa nespúšťa s Windows.
+@svc-inventory.name	Pozastaviť inventár kompatibility
+@svc-inventory.use	Služba občas overuje, či sa vaše programy a ovládače hodia pre ďalšiu veľkú verziu. Pozastavená túto kontrolu pri spustení nerobí.
+@svc-maps.desc	MapsBroker sa nespúšťa s Windows.
+@svc-maps.name	Pozastaviť službu sťahovania máp
+@svc-maps.use	Ak ste nestiahli offline mapy, nemá táto služba čo robiť. O jednu službu menej pri spustení, badateľný rozdiel nečakajte.
+@svc-media-sharing.desc	Vaša hudba sa nezdieľa v sieti.
+@svc-media-sharing.name	Vypnúť sieťové zdieľanie Media Playera
+@svc-offline-files.desc	Používa sa len vo firemných sieťach.
+@svc-offline-files.name	Vypnúť súbory offline
+@svc-print.breaks	Tlač prestane fungovať, aj do PDF.
+@svc-print.desc	Pre počítače bez tlačiarne.
+@svc-print.name	Vypnúť tlačovú službu
+@svc-print.use	Uvoľní niekoľko MB a zavrie službu, v ktorej sa často našli diery.
+@svc-remote-registry.desc	K registru sa nedá pripojiť cez sieť.
+@svc-remote-registry.name	Vypnúť vzdialený register
+@svc-retail-demo.desc	RetailDemo je len pre výstavné počítače v obchodoch.
+@svc-retail-demo.name	Vypnúť službu predajných ukážok
+@svc-search.breaks	Hľadanie v Štarte a Prieskumníkovi sa citeľne spomalí.
+@svc-search.desc	Disk a procesor na pozadí neprechádzajú súbory.
+@svc-search.name	Vypnúť index hľadania
+@svc-search.use	Windows stále prechádza obsah súborov kvôli rýchlemu hľadaniu. Vypnutie uľaví pomalým diskom a starým procesorom, hľadanie sa však spomalí.
+@svc-sysmain.breaks	Na SSD bez rozdielu, programy sa môžu prvýkrát spúšťať pomalšie.
+@svc-sysmain.desc	Môže odstrániť stále 100-percentné vyťaženie pevného disku (HDD).
+@svc-sysmain.name	Vypnúť SysMain
+@svc-sysmain.use	SysMain vopred načítava do RAM programy, ktoré často používate. Na pevnom disku môže toto čítanie obsadiť celý disk. Na SSD vypnutie nič neprinesie.
+@svc-telemetry.desc	DiagTrack je služba, ktorá zbiera a posiela údaje.
+@svc-telemetry.name	Zastaviť službu telemetrie
+@svc-telemetry.use	Bez tejto služby skončí zber údajov, ktorý občas zaberie disk a internet. Rozdiel v rýchlosti je malý, skutočný prínos je súkromie.
+@svc-xbox.breaks	Game Pass, Minecraft a hry s prihlásením Xbox sa neotvoria.
+@svc-xbox.desc	Štyri služby naraz: prihlásenie, uložené hry, sieť, príslušenstvo.
+@svc-xbox.name	Vypnúť služby Xbox
+@svc-xbox.use	Tieto služby bežia zvyčajne len pri otvorenej hre pre Xbox. Na RAM to nespoznáte, je to pre tých, čo nechcú zbytočné služby.
+@svchost-grouping.breaks	Keď spadne jedna služba, spadnú aj ostatné v jej procese.
+@svchost-grouping.desc	Menej riadkov svchost v Správcovi úloh, uvoľní sa trochu RAM.
+@svchost-grouping.name	Zlúčiť služby do jedného procesu
+@svchost-grouping.use	Na počítačoch s viac než 3,5 GB RAM dáva Windows každej službe vlastný proces. Zoskupenie skráti zoznam a uvoľní najviac pár sto MB, rýchlosť sa nezmení.
+@tailored-experiences.desc	Microsoft nerobí z diagnostických údajov tipy a reklamy.
+@tailored-experiences.name	Vypnúť návrhy na mieru
+@task-ceip.desc	Naplánované úlohy, ktoré zbierajú údaje, sa zastavia.
+@task-ceip.name	Vypnúť úlohy skúseností zákazníkov
+@task-compatibility.desc	CompatTelRunner, ktorý občas vyťaží procesor, nebeží.
+@task-compatibility.name	Vypnúť kontrolu kompatibility
+@task-compatibility.use	Raz denne CompatTelRunner prechádza vaše programy a píše hlásenie a vyťaženie disku aj procesora vyskočí. Bez tejto úlohy náhle spomalenie nenastane.
+@task-disk-diagnostics.desc	Údaje o disku nejdú do Microsoftu. Vlastná kontrola disku beží ďalej.
+@task-disk-diagnostics.name	Prestať posielať diagnostiku disku
+@task-error-reports.desc	Čakajúce hlásenia sa neodošlú neskôr.
+@task-error-reports.name	Vypnúť hlásenia chýb vo fronte
+@task-feedback.desc	Úlohy DmClient nebežia.
+@task-feedback.name	Vypnúť úlohy pripomienok
+@task-maps.desc	Pripomienky offline máp nechodia.
+@task-maps.name	Vypnúť oznámenia máp
+@task-view.desc	Win+Tab naďalej funguje.
+@task-view.name	Skryť tlačidlo Zobrazenie úloh
+@taskbar-badges.desc	Počet neprečítaných už na paneli úloh nevidno.
+@taskbar-badges.name	Skryť číselné odznaky na ikonách
+@taskbar-combine-full.desc	Okná zostávajú oddelené, kým sa panel nezaplní.
+@taskbar-combine-full.name	Zlučovať okná, keď je panel úloh plný
+@taskbar-corner.desc	Pravý okraj panela úloh skryje všetky okná ako vo Windows 10.
+@taskbar-corner.name	Kliknutím do rohu zobraziť plochu
+@taskbar-end-task.desc	Zavrie zaseknutý program bez Správcu úloh.
+@taskbar-end-task.name	Pridať k pravému tlačidlu Ukončiť úlohu
+@taskbar-flashing.desc	Aplikácia, ktorá niečo chce, na paneli úloh nebliká.
+@taskbar-flashing.name	Neblikať ikonami na upozornenie
+@taskbar-left.desc	Tlačidlo Štart sa vráti na staré miesto.
+@taskbar-left.name	Zarovnať ikony vľavo
+@taskbar-never-combine.desc	Každé okno vidno zvlášť, s názvom.
+@taskbar-never-combine.name	Nezlučovať okná
+@taskbar-one-screen.desc	Na ostatných monitoroch nie je.
+@taskbar-one-screen.name	Zobraziť panel úloh len na hlavnej obrazovke
+@taskbar-other-combine.desc	Aj na ostatných monitoroch sú okná oddelené, s názvami.
+@taskbar-other-combine.name	Nezlučovať okná na ďalších obrazovkách
+@taskbar-own-screen.desc	S viacerými monitormi ukazuje každý panel svoje vlastné okná.
+@taskbar-own-screen.name	Ponechať ikony na obrazovke daného okna
+@taskbar-pen-keyboard.desc	Obe funkcie bežia ďalej, zmiznú len ikony.
+@taskbar-pen-keyboard.name	Skryť tlačidlá pera a dotykovej klávesnice
+@taskbar-share.desc	Tlačidlo zdieľania nad náhľadmi pri hovoroch zmizne.
+@taskbar-share.name	Nezdieľať okná z panela úloh
+@taskbar-small.desc	Zmestí sa viac ikon, výška panela sa nemení.
+@taskbar-small.name	Použiť menšie ikony na paneli úloh
+@taskbar-thin.desc	Malé tlačidlá, viac miesta pre okná.
+@taskbar-thin.name	Zúžiť panel úloh
+@telemetry.breaks	Ak ste v kanáli Insider, prestanú chodiť nové skúšobné zostavy.
+@telemetry.desc	Na Home a Pro sa to nedá vypnúť úplne, Windows posiela len povinné údaje.
+@telemetry.name	Obmedziť telemetriu na minimum
+@teredo-off.breaks	V starých hrách Xbox môže prestať fungovať skupinový čet.
+@teredo-off.desc	Vypne starý tunel IPv6.
+@teredo-off.name	Vypnúť Teredo
+@teredo-off.use	Teredo je starý most pre siete bez IPv6. Vypnutie nezrýchli, zavrie však jednu cestu von.
+@transparency.desc	Pomáha na slabých grafických kartách.
+@transparency.name	Vypnúť priehľadnosť
+@transparency.use	Grafická karta stále počíta rozmazanie za panelom úloh a ponukami. Na integrovanej grafike budú okná o niečo plynulejšie, na samostatnej karte bez rozdielu.
+@tray-all.desc	Nič sa neskrýva za šípkou.
+@tray-all.name	Vždy zobraziť všetky ikony pri hodinách
+@typing-data.desc	Písaný text sa nezbiera ani neposiela pre osobný slovník.
+@typing-data.name	Prestať zhromažďovať, čo píšete
+@update-deferral.breaks	Nové funkcie Windows prídu neskoro.
+@update-deferral.desc	Chybná aktualizácia sa opraví skôr, než k vám príde.
+@update-deferral.name	Odložiť veľké vydania o 1 rok, opravy o 4 dni
+@update-notify.breaks	Čakajú aj bezpečnostné opravy, kým ich nepovolíte.
+@update-notify.desc	Windows vám povie o aktualizácii a počká na vás.
+@update-notify.name	Opýtať sa pred stiahnutím aktualizácií
+@update-off.breaks	Žiadne bezpečnostné opravy, takže počítač je každý mesiac menej bezpečný. Aplikácie zo Store a funkcie Windows sa nemusia nainštalovať. Windows to môže znova zapnúť, nechajte zapnuté Stráženie aktualizácií.
+@update-off.desc	Aktualizácie sa nesťahujú ani neinštalujú, kým to nevrátite.
+@update-off.name	Vypnúť Windows Update
+@update-sharing.desc	Vaše pripojenie nerozosiela aktualizácie Windows ostatným.
+@update-sharing.name	Vypnúť zdieľanie aktualizácií
+@update-sharing.use	Váš počítač posiela časti stiahnutých aktualizácií iným. Bez toho vám rýchlosť odosielania zostane a náhlych lagov v hrách môže ubudnúť.
+@usb-suspend.desc	Windows neodpája napájanie portov USB, ktoré vyzerajú nečinne.
+@usb-suspend.name	Nenechať zariadenia USB zaspať
+@usb-suspend.use	Pomáha, keď myš, klávesnica alebo slúchadlá na sekundu vypadnú.
+@utc-clock.breaks	Bez duálneho spúšťania to nemeňte, hodiny by išli zle.
+@utc-clock.desc	Koniec posunutých hodín pri dvojitom spúšťaní s Linuxom.
+@utc-clock.name	Brať hardvérové hodiny ako UTC
+@verbose-startup.desc	Ukazuje aktuálny krok namiesto 'Čakajte, prosím'.
+@verbose-startup.name	Zobraziť, čo sa deje pri spúšťaní
+@visual-studio-telemetry.desc	Opustíte program zlepšovania.
+@visual-studio-telemetry.name	Vypnúť telemetriu Visual Studia
+@voice-activation.desc	Aplikácie na pozadí nepočúvajú kľúčové slovo.
+@voice-activation.name	Vypnúť hlasovú aktiváciu
+@volume-ducking.desc	Hlasitosť hry a hudby sa nemení, keď hovoríte na Discorde.
+@volume-ducking.name	Nestlmovať ostatné zvuky počas hovorov
+@wallpaper-quality.desc	Windows nekomprimuje tapety JPEG. Potom obrázok vyberte znova.
+@wallpaper-quality.name	Zachovať tapetu v plnej kvalite
+@welcome-screen.desc	Obrazovka 'Dokončite nastavenie zariadenia' sa nevracia.
+@welcome-screen.name	Vypnúť uvítaciu obrazovku po aktualizáciách
+@widgets.desc	Panel správ a počasia zmizne, jeho procesy WebView2 sa zavrú.
+@widgets.name	Vypnúť widgety
+@widgets.use	Aj so zatvoreným panelom za ním zostáva niekoľko procesov WebView2. Vypnutie ich zavrie a uvoľní až niekoľko sto MB RAM.
+@wifi-auto-connect.desc	Nepripája sa samo k navrhovaným verejným sieťam.
+@wifi-auto-connect.name	Nepripájať sa samočinne k otvorenej Wi-Fi
+@wifi-power.desc	Vypne úsporu energie bezdrôtového adaptéra.
+@wifi-power.name	Prevádzkovať Wi-Fi na plný výkon
+@wifi-power.use	Vyrovnanejší ping na bezdrôtovej sieti. Na kábli nič neprinesie.
+@window-shake.desc	Chyťte záhlavie okna a zatraste. Vo Windows 11 to bolo vypnuté.
+@window-shake.name	Zatrasením okna skryť ostatné
+@window-snapping.breaks	Prestanú fungovať aj klávesy Win+šípky.
+@window-snapping.desc	Potiahnutie k okraju nezmení veľkosť okna.
+@window-snapping.name	Úplne vypnúť prichytávanie okien
+@windows-tips.desc	Oznámenia s tipmi pri práci prestanú.
+@windows-tips.name	Vypnúť tipy Windows
+@wpbt.breaks	Prestane fungovať softvér na sledovanie notebooku.
+@wpbt.desc	Programy výrobcu sa po čistej inštalácii nevrátia.
+@wpbt.name	Blokovať inštalácie softvéru z BIOSu
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Čistý Windows v okne na skúšanie podozrivých súborov. Po zatvorení sa všetko vymaže.
+A few seconds	Niekoľko sekúnd
+A larger one means fewer stutters	Čím väčšia, tým menej zasekávania
+A newer version was already installed.	Novšia verzia už bola nainštalovaná.
+A pending update will download again.	Čakajúca aktualizácia sa stiahne znova.
+A rule on this PC blocks it.	Blokuje to pravidlo v tomto počítači.
+A site or an address	Web alebo adresa
+A small directory server for testing programs.	Malý adresárový server na testovanie programov.
+A wrong clock breaks sign-ins and secure sites.	Zlý čas pokazí prihlasovanie aj zabezpečené weby.
+AI	AI
+AI assistant from OpenAI	Asistent AI od OpenAI
+AI that codes in the terminal	AI, ktorá píše kód v termináli
+AMD	AMD
+AMD and Intel graphics settings	Nastavenia grafiky AMD a Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Zdieľanie obrazovky ASUS
+ASUS second screen	Druhá obrazovka ASUS
+About a minute	Asi minúta
+About this app	O tejto aplikácii
+Account name	Názov účtu
+Accounts, groups and automatic sign-in	Účty, skupiny a automatické prihlásenie
+Acer registration form	Registračný formulár Acer
+Acer support tool	Nástroj podpory Acer
+Active plan	Aktívny plán
+Adapters, IP addresses and bridges	Adaptéry, IP adresy a mosty
+Add	Pridať
+Add a folder	Pridať priečinok
+Add a game	Pridať hru
+Add a program	Pridať program
+Add to the right-click menu	Pridať do ponuky pravého tlačidla
+Added	Pridané
+Added by you	Pridané vami
+Adds web results to Start search	Pridáva do hľadania v Štarte výsledky z webu
+Adds your own programs to the menu of files, folders and the desktop	Pridá vaše programy do ponuky súborov, priečinkov a pracovnej plochy
+Administrator permission wasn't given.	Oprávnenie správcu nebolo udelené.
+Ads and suggestions	Reklamy a návrhy
+Advanced startup	Rozšírené spustenie
+After Explorer restarts	Po reštarte Prieskumníka
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Po preinštalovaní otvorte zoznam a vráťte si programy naraz. Ukladá názvy a verzie, nie súbory ani nastavenia.
+After a restart	Po reštarte
+After signing out and in	Po odhlásení a prihlásení
+Alarms, timer and focus	Budíky, časovač a sústredenie
+All	Všetko
+All accounts, new ones too.	Všetky účty, aj nové.
+All of Microsoft's expert tools	Všetky nástroje Microsoftu pre odborníkov
+Allowed programs and rules	Povolené programy a pravidlá
+Always	Vždy
+Amazon cloud from the terminal	Cloud Amazonu z terminálu
+Android app development	Vývoj aplikácií pre Android
+Animations	Animácie
+Anisotropic filtering	Anizotropné filtrovanie
+Another DNS address	Iná adresa DNS
+Another install is running. Wait for it to finish.	Práve beží iná inštalácia. Počkajte, kým skončí.
+Another system inside Windows	Ďalší systém vnútri Windows
+Anthropic's AI assistant	Asistent AI od Anthropicu
+Anti-cheat. Games that need it won't start without it.	Anticheat. Hry, ktoré ho potrebujú, sa bez neho nespustia.
+Antivirus	Antivírus
+App	Aplikácia
+App Installer {0}	Inštalátor aplikácií {0}
+App caches	Vyrovnávacie pamäte aplikácií
+App path	Cesta k aplikácii
+Appearance	Vzhľad
+Applied	Použité
+Applied settings	Použité nastavenia
+Apply	Použiť
+Apply recommended	Použiť odporúčané
+Apply what suits that PC	Použiť, čo sa k tomu počítaču hodí
+Apply what this PC has now	Použiť, čo má teraz tento počítač
+Apply {0} change|Apply {0} changes	Použiť {0} zmenu|Použiť {0} zmeny|Použiť {0} zmien
+Apply {0} setting|Apply {0} settings	Použiť {0} nastavenie|Použiť {0} nastavenia|Použiť {0} nastavení
+Applying	Používa sa
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Aplikácie sa inštalujú cez WinGet, súčasť Windows, ktorá tu chýba. RustDebloat ju môže získať od Microsoftu. Váš výber zostane.
+Apps to install	Aplikácie na inštaláciu
+Apps to remove	Aplikácie na odstránenie
+Apps to update	Aplikácie na aktualizáciu
+Archive	Archív
+Arranging windows	Usporiadanie okien
+Ask every time	Vždy sa opýtať
+Asking GitHub	Dopyt na GitHub
+Asking Windows which features are on	Zisťuje sa, ktoré funkcie Windows sú zapnuté
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Pri každom spustení zistí, či majú RustDebloat (GitHub) alebo vaše aplikácie (WinGet) novšiu verziu. Nič sa nestiahne, kým to nepovolíte.
+At the first sign-in	Pri prvom prihlásení
+Audio	Zvuk
+Auto	Auto
+Automatic	Automaticky
+Automatic registry backup	Automatická záloha registra
+BIOS	BIOS
+BIOS version	Verzia BIOSu
+Background part of Vantage	Časť Vantage na pozadí
+Background services and scheduled tasks	Služby na pozadí a naplánované úlohy
+Backs up the whole PC	Zálohuje celý počítač
+Balanced	Vyvážená
+Balanced, adjusted to this PC and to what you use on it.	Vyvážená, prispôsobená tomuto počítaču a tomu, čo na ňom používate.
+Battery	Batéria
+Before and after	Pred a po
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Pred a po ukazuje čas spustenia a voľné miesto. RAM je preč, riadila sa len otvorenými aplikáciami
+Best picture	Najlepší obraz
+Better editing in Command Prompt	Lepšie písanie v príkazovom riadku
+Better looking folder listing	Krajšie výpisy priečinkov
+Bing Search	Hľadanie Bing
+Bing Translator	Prekladač Bing
+Black	Čierna
+Blocked, {0}	Blokované, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Zablokuje web v celom počítači bez rozšírenia, alebo dá zariadeniu doma meno.
+Blocks ads and trackers by itself	Sám blokuje reklamy a sledovanie
+Blocks ads for the whole network	Blokuje reklamy v celej sieti
+Blocks ads in every app	Blokuje reklamy vo všetkých aplikáciách
+Blocks sites or sends a name to an address, in every browser and app	Blokuje weby alebo priradí menu adresu, vo všetkých prehliadačoch a aplikáciách
+Boost	Boost
+Boot mode	Režim spúšťania
+Brightness for every monitor	Jas každého monitora
+Brings back the old taskbar and Start	Vráti starý panel úloh a Štart
+Browser caches	Vyrovnávacie pamäte prehliadačov
+Browser driven by the keyboard	Prehliadač ovládaný klávesnicou
+Browser made in Vietnam	Prehliadač z Vietnamu
+Browser registration	Registrácia prehliadača
+Browser with a side panel	Prehliadač s bočným panelom
+Browser with an AI assistant	Prehliadač s asistentom AI
+Browser with built-in notes	Prehliadač so vstavanými poznámkami
+Browsers	Prehliadače
+Browses folders in the terminal	Prechádzanie priečinkov v termináli
+Build	Zostava
+Building the ISO	Vytvára sa ISO
+Builds .NET programs	Zostavuje aplikácie .NET
+Builds C and C++ projects	Zostavuje projekty v C a C++
+Builds an install ISO with your account, choices and settings in it	Vytvorí inštalačné ISO s vaším účtom, voľbami a nastaveniami
+Builds and runs Java programs	Zostavuje a spúšťa programy v Jave
+Builds websites from text	Zostavuje weby z textu
+Burns disc images	Napaľuje obrazy diskov
+Business reports	Firemné prehľady
+C and C++ editor	Editor pre C a C++
+C# and game code editor	Editor pre C# a kód hier
+CPU	CPU
+Calculator	Kalkulačka
+Calendar	Kalendár
+Calendar linked to Notion	Kalendár prepojený s Notionom
+Calendars and tasks in one place	Kalendáre a úlohy na jednom mieste
+Camera	Kamera
+Camera effects	Efekty kamery
+Can be installed	Dá sa nainštalovať
+Can be restored from the Recycle Bin.	Dá sa obnoviť z Koša.
+Can block key combinations such as Ctrl+Alt+Del.	Vie blokovať klávesové skratky ako Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Vie obmedziť vlastný procesor, RAM a sieť
+Can throw away every change on the disk at each restart.	Vie pri každom reštarte zahodiť všetky zmeny na disku.
+Can't be measured without administrator rights	Bez práv správcu sa nedá zmerať
+Can't be removed	Nedá sa odstrániť
+Cancel	Zrušiť
+Cancel the restart	Zrušiť reštart
+Cancelled	Zrušené
+Cancelling	Ruší sa
+Card games with ads	Kartové hry s reklamami
+Catppuccin	Catppuccin
+Caution	Opatrne
+Changing them	Ako ich zmeniť
+Channels for work teams	Kanály pre pracovné tímy
+Charts and reports from data	Grafy a zostavy z údajov
+Chat	Chat
+Chat and calls	Čet a hovory
+Chat on the open Matrix network	Čet v otvorenej sieti Matrix
+Chat that runs over e-mail	Čet, ktorý beží cez e-mail
+Chat without any user ID	Čet úplne bez identifikátora
+Check RustDebloat now	Skontrolovať RustDebloat teraz
+Check for updates	Skontrolovať aktualizácie
+Check the Windows drive	Skontrolovať jednotku s Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Začiarknuté položky sa odstránia. Priečinky idú do Koša a položky registra sa predtým zálohujú.
+Checking	Kontroluje sa
+Checking system files	Kontrolujú sa systémové súbory
+Checking the Windows image	Kontroluje sa obraz Windows
+Checking {0}	Kontroluje sa {0}
+Checks and formats Python code	Kontroluje a formátuje kód v Pythone
+Checks and formats web code	Kontroluje a formátuje webový kód
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Skontroluje obraz Windows cez DISM, poškodený opraví zo služby Windows Update a potom každý systémový súbor overí cez SFC. Vašich súborov a programov sa nedotkne.
+Checks your English writing	Kontroluje váš anglický text
+Choose	Vybrať
+Choose your language	Vyberte jazyk
+Chromium compiled for speed	Chromium zostavené pre rýchlosť
+Chromium with an ad blocker	Chromium s blokovaním reklám
+Chromium with more tab options	Chromium s ďalším nastavením kariet
+Chromium without Google services	Chromium bez služieb Googlu
+Chromium-based, with a built-in translator	Na základe Chromia, so vstavaným prekladačom
+Clang and other compiler tools	Clang a ďalšie nástroje kompilátora
+Classic Start menu	Klasická ponuka Štart
+Classic Windows tools	Klasické nástroje Windows
+Classic browser for older PCs	Klasický prehliadač pre staršie počítače
+Cleaning: {0}	Čistí sa: {0}
+Cleans the disk	Čistí disk
+Cleanup	Čistenie
+Cleanup finished	Čistenie dokončené
+Clear	Vymazať
+Clear history	Vymazať históriu
+Clear selection	Zrušiť výber
+Clear the DNS cache	Vymazať vyrovnávaciu pamäť DNS
+Clear the print queue	Vymazať tlačový front
+Clears standby memory	Čistí pamäť v pohotovosti
+Click a group to see what's inside and pick items one by one.	Kliknutím na skupinu uvidíte, čo je vnútri, a môžete vyberať po jednom.
+Client for Apple Music	Klient pre Apple Music
+Client for Facebook Messenger	Klient pre Facebook Messenger
+Client for Soulseek	Klient pre Soulseek
+Clipboard history with tabs	História schránky s kartami
+Clock	Hodiny
+Clocks, meters and skins on the desktop	Hodiny, merače a vzhľady na ploche
+Close	Zavrieť
+Close RustDebloat and try again.	Zavrite RustDebloat a skúste to znova.
+Close the apps first. Windows may ask for permission for each one.	Najprv aplikácie zavrite. Windows môže pri každej žiadať o povolenie.
+Cloud folder	Cloudový priečinok
+Cloud folder on your own server	Cloudový priečinok na vlastnom serveri
+Cloud storage	Cloudové úložisko
+Cloudflare's free tunnel, 1.1.1.1	Tunel Cloudflare zadarmo, 1.1.1.1
+Code editor with AI	Editor kódu s AI
+Code editor with add-ons	Editor kódu s rozšíreniami
+Codecs and the media base that many programs and games use.	Kodeky a multimediálny základ, ktorý používa veľa programov a hier.
+Collects and sorts design files	Zbiera a triedi grafické súbory
+Collects sources for papers	Zbiera zdroje pre články
+Colour theme	Farebný motív
+Coloured prompt for every shell	Farebná výzva pre každý shell
+Colours, animations and visual effects	Farby, animácie a vizuálne efekty
+Command	Príkaz
+Command line	Príkazový riadok
+Command line with tabs	Príkazový riadok s kartami
+Compares files and folders	Porovnáva súbory a priečinky
+Compilers without the editor	Kompilátory bez editora
+Computer Management	Správa počítača
+Connected adapters	Pripojené adaptéry
+Connects to cloud PCs	Pripája sa k cloudovým počítačom
+Connects to printers by web address. Some network printers use it.	Pripája tlačiarne cez webovú adresu. Niektoré sieťové tlačiarne to používajú.
+Connects with .ovpn files	Pripája sa pomocou súborov .ovpn
+Contact, calendar and file shortcuts	Odkazy na kontakty, kalendár a súbory
+Containers	Kontajnery
+Containers and Kubernetes on your PC	Kontajnery a Kubernetes vo vašom počítači
+Containers without Docker	Kontajnery bez Dockera
+Containers, needs WSL or Hyper-V	Kontajnery, potrebuje WSL alebo Hyper-V
+Continue in background	Pokračovať na pozadí
+Control Panel	Ovládací panel
+Control another PC from afar	Ovládanie iného počítača na diaľku
+Controls Kubernetes clusters	Ovláda klastre Kubernetes
+Controls lights of many brands	Ovláda svetlá mnohých značiek
+Controls processor core parking	Ovláda parkovanie jadier procesora
+Converts and shrinks videos	Prevádza a zmenšuje videá
+Converts between document formats	Prevádza formáty dokumentov
+Converts many images at once	Prevádza veľa obrázkov naraz
+Converts sound and video by command	Prevádza zvuk a video príkazmi
+Converts sound files and rips CDs	Prevádza zvuk a kopíruje CD
+Converts video, sound and pictures	Prevádza video, zvuk a obrázky
+Copies audio CDs without errors	Kopíruje zvukové CD bez chýb
+Copies files between clouds	Kopíruje súbory medzi cloudmi
+Copies files faster and checks them	Kopíruje súbory rýchlejšie a kontroluje ich
+Copies text out of pictures	Kopíruje text z obrázkov
+Copilot+ promo app	Propagačná aplikácia Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall a tlačidlá AI pridané do aplikácií
+Couldn't add the game	Hru sa nepodarilo pridať
+Couldn't build the ISO	ISO sa nepodarilo vytvoriť
+Couldn't delete	Nepodarilo sa odstrániť
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Nepodarilo sa odstrániť: {0}. Možno sa používa, reštartujte a hľadajte znova z Histórie.
+Couldn't look for leftovers	Zvyšky sa nepodarilo vyhľadať
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Bod obnovenia sa nepodarilo vytvoriť, nič sa nezmenilo. Windows hlási: {0}
+Couldn't open the Store	Store sa nepodarilo otvoriť
+Couldn't open the folder	Priečinok sa nepodarilo otvoriť
+Couldn't open the installer	Inštalátor sa nepodarilo otvoriť
+Couldn't open the page	Stránku sa nepodarilo otvoriť
+Couldn't open the window	Okno sa nepodarilo otvoriť
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Priečinok {0} sa nepodarilo pripraviť. Ak ho nevytvoril správca, pozrite sa dovnútra a odstráňte ho.
+Couldn't read a value in the undo record: {0}	Nepodarilo sa prečítať hodnotu v zázname na vrátenie: {0}
+Couldn't read the file	Súbor sa nepodarilo prečítať
+Couldn't read the undo record: {0}	Nepodarilo sa prečítať záznam na vrátenie: {0}
+Couldn't save	Nepodarilo sa uložiť
+Couldn't start the game	Hru sa nepodarilo spustiť
+Couldn't write the undo record: {0}	Nepodarilo sa zapísať záznam na vrátenie: {0}
+Crash dump	Výpis pamäte po páde
+Crash dumps	Výpisy pamäte po páde
+Creates and edits fonts	Vytvára a upravuje písma
+Creates and fixes subtitles	Vytvára a opravuje titulky
+Cross Device Experience	Prostredie medzi zariadeniami
+Customize	Prispôsobenie
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Stránka Prispôsobenie so 65 novými nastaveniami: ponuka pravého tlačidla, panel úloh, Štart, Prieskumník a pracovná plocha
+Customizes the right-click menu	Prispôsobí ponuku pravého tlačidla
+Cuts videos without quality loss	Strihá video bez straty kvality
+DJ mixing	Mixovanie pre DJ-ov
+DNS servers	Servery DNS
+DNS speed	Rýchlosť DNS
+DNS that blocks ads and trackers	DNS, ktoré blokuje reklamy a sledovanie
+Data Center Bridging	Data Center Bridging
+Database client	Databázový klient
+Database server	Databázový server
+Date and time	Dátum a čas
+Date, number and currency formats	Formáty dátumu, čísel a meny
+Dead entry left in the uninstall list: {0}	Mŕtva položka v zozname odinštalovania: {0}
+Debugger for Windows programs	Ladiaci program pre Windows
+Default image viewer	Predvolený prehliadač obrázkov
+Defender's tray icon. Protection stays on but you won't see its warnings.	Ikona Defendera na paneli úloh. Ochrana zostane zapnutá, ale neuvidíte jej upozornenia.
+Delete	Odstrániť
+Delete selected	Odstrániť vybrané
+Delete {0}	Odstrániť {0}
+Delete {0}?	Odstrániť {0}?
+Deletes files beyond recovery	Zmaže súbory tak, že sa nedajú obnoviť
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Odstráni uložené ikony a miniatúry. Windows ich pri otváraní priečinkov nakreslí znova.
+Deleting	Odstraňuje sa
+Deleting leftovers	Odstraňujú sa zvyšky
+Deleting {0} leftovers	Odstraňujú sa zvyšky po {0}
+Delivery Optimization cache	Vyrovnávacia pamäť Optimalizácie doručenia
+Dell drivers and support	Ovládače a podpora Dell
+Dell software delivery	Doručovanie softvéru Dell
+Design	Dizajn
+Designs circuit boards	Navrhuje dosky plošných spojov
+Designs from ready templates	Grafika z hotových šablón
+Desktop	Pracovná plocha
+Desktop shortcut	Odkaz na pracovnej ploche
+Detailed task manager	Podrobný správca úloh
+Developer	Vývoj
+Develops raw photos	Vyvoláva fotky RAW
+Device Manager	Správca zariadení
+Devices and Printers	Zariadenia a tlačiarne
+Different DNS servers for apps	Rôzne servery DNS pre aplikácie
+Digital painting	Digitálne maľovanie
+DirectPlay	DirectPlay
+Discontinued chat app	Ukončená četovacia aplikácia
+Disk	Disk
+Disk Management	Správa diskov
+Disk cleanup can't be undone.	Čistenie disku sa nedá vrátiť.
+Disk image	Obraz disku
+Disk space	Miesto na disku
+Disk use as coloured blocks	Obsadené miesto ako farebné bloky
+Disks, users, events and tasks in one window	Disky, používatelia, udalosti a úlohy v jednom okne
+Document	Dokument
+Documents	Dokumenty
+Documents from text, simpler than LaTeX	Dokumenty z textu, ľahšie než LaTeX
+Documents, tables and slides	Dokumenty, tabuľky a prezentácie
+Don't have one?	Nemáte žiadne?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Stiahne sa od vydavateľa, overí a nainštaluje cez starú verziu. Najprv aplikáciu zavrite.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Stiahne sa od vydavateľa, overí a nainštaluje bez otázok. Windows môže žiadať o povolenie.
+Downloaded update files	Stiahnuté súbory aktualizácií
+Downloading {0}	Sťahuje sa {0}
+Downloads	Stiahnuté súbory
+Downloads and chats with local AI models	Sťahuje miestne modely AI a rozpráva sa s nimi
+Downloads many files from hosting sites	Sťahuje veľa súborov z úložísk
+Downloads videos from the command line	Sťahuje videá z príkazového riadka
+Dracula	Dracula
+Drawing and simple editing	Kreslenie a jednoduché úpravy
+Drawing without distractions	Kreslenie bez rozptyľovania
+Draws diagrams offline	Kreslí diagramy bez internetu
+Draws graphs from text	Kreslí grafy z textu
+Drive health and temperature	Stav a teplota diskov
+Driver default	Predvolené
+Driver for Wacom tablets	Ovládač tabletov Wacom
+Driver for many drawing tablets	Ovládač pre mnohé grafické tablety
+Driver settings for all games, the same ones as in AMD Software	Nastavenia ovládača pre všetky hry, rovnaké ako v AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Nastavenia ovládača pre všetky hry, rovnaké ako v Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Nastavenia ovládača pre všetky hry, rovnaké ako v Ovládacom paneli NVIDIA
+Driver. If you remove it, its hardware may not work properly.	Ovládač. Ak ho odstránite, jeho hardvér nemusí fungovať správne.
+Drivers and hardware	Ovládače a hardvér
+Drivers and runtimes	Ovládače a behové prostredia
+During setup	Počas inštalácie
+E-book library and converter	Knižnica a prevodník e-kníh
+E-mail for several accounts	Pošta pre viac účtov
+E-mail, calendar and contacts	Pošta, kalendár a kontakty
+Each one says what it does and asks before it starts	Každý hovorí, čo robí, a pred spustením sa opýta
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Skorá verzia bez podpisu, Windows môže varovať. Zaberá miesto panela úloh, kým ju neukončíte.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Skorá verzia bez podpisu. Vypne Windows Search, skryje panel úloh a môže nahradiť Prieskumníka. Najprv vytvorte bod obnovenia.
+Easier control of the Windows firewall	Ľahšie ovládanie brány Windows Firewall
+Echo, daytime and similar test services.	Echo, daytime a podobné testovacie služby.
+Edge isn't installed	Edge nie je nainštalovaný
+Edit	Upraviť
+Editor for R	Editor pre R
+Editor for the terminal	Editor pre terminál
+Edits and converts PDFs	Upravuje a prevádza PDF
+Edits images from the command line	Upravuje obrázky z príkazového riadka
+Edits the tags of music files	Upravuje značky hudobných súborov
+Empty command	Prázdny príkaz
+Encrypted backups to the cloud	Šifrované zálohy do cloudu
+Encrypted chat and calls	Šifrovaný čet a hovory
+Encrypted cloud storage	Šifrované cloudové úložisko
+Encrypted e-mail	Šifrovaný e-mail
+Encrypted mail app	Aplikácia pre šifrovaný e-mail
+Encrypted notes	Šifrované poznámky
+Encrypted passwords and mail aliases	Šifrované heslá a e-mailové aliasy
+Encrypts cloud folders	Šifruje cloudové priečinky
+Encrypts drives and folders	Šifruje disky a priečinky
+Encrypts files and e-mail	Šifruje súbory a e-mail
+Encrypts single files	Šifruje jednotlivé súbory
+End-to-end encrypted messages and calls	Správy a hovory šifrované od konca po koniec
+Engine for 2D games	Engine pre 2D hry
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Zväčšuje obrázky pomocou AI
+Environments for any language	Prostredia pre každý jazyk
+Error and warning records of Windows	Záznamy Windows o chybách a upozorneniach
+Errors on {0} were found and fixed	Chyby na {0} sa našli a opravili
+Event Viewer	Zobrazovač udalostí
+Every background service and how it starts	Všetky služby na pozadí a spôsob ich spustenia
+Every program in the list is already on this PC.	Všetky programy zo zoznamu už v tomto počítači sú.
+Every sensor in the PC	Každý senzor v počítači
+Everyone	Všetci
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Všetko z Ľahkej, navyše zmizne Copilot, widgety a predinštalované aplikácie.
+Everything in it is already applied or doesn't exist on this PC.	Všetko v nej je už použité alebo v tomto počítači neexistuje.
+Everything in this selection is already applied.	Všetko v tomto výbere je už použité.
+Everything that starts with Windows	Všetko, čo sa spúšťa s Windows
+Everything waiting to be printed is deleted.	Všetko, čo čaká na tlač, sa odstráni.
+Experimental browser engine written in Rust	Experimentálne jadro prehliadača v Ruste
+Explorer must restart for the taskbar changes, open folders will close.	Pre zmeny panela úloh sa musí reštartovať Prieskumník, otvorené priečinky sa zavrú.
+Explorer restarts and open folders close.	Prieskumník sa reštartuje a otvorené priečinky sa zavrú.
+Explorer's image previews. Rebuilt when needed.	Ukážky obrázkov Prieskumníka. Podľa potreby sa vytvoria znova.
+Export	Exportovať
+Family	Rodina
+Fast	Rýchle
+Fast JavaScript runtime	Rýchle prostredie pre JavaScript
+Fast VPN tunnel to your own server	Rýchly tunel VPN na vlastný server
+Fast code editor written in Rust	Rýchly editor kódu v Ruste
+Fast remote desktop for games	Rýchla vzdialená plocha pre hry
+Faster downloads	Rýchlejšie sťahovanie
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Rýchlejšie zdieľanie súborov so serverovými kartami RDMA. V domácom počítači nič nerobí.
+Features and repair	Funkcie a opravy
+Feedback Hub	Centrum pripomienok
+Fewer frames while nothing moves	Menej snímok, keď sa nič nehýbe
+File	Súbor
+File Explorer	Prieskumník súborov
+File list, left pane and what opens first	Zoznam súborov, ľavá tabla a čo sa otvorí ako prvé
+File manager in the terminal	Správca súborov v termináli
+File manager with columns	Správca súborov so stĺpcami
+File manager with four panels	Správca súborov so štyrmi panelmi
+File manager with tabs	Správca súborov s kartami
+File manager with tabs and panes	Správca súborov s kartami a panelmi
+File manager with two panels	Správca súborov s dvoma panelmi
+File or link type	Typ súboru alebo odkazu
+Files	Súbory
+Files games compile for your graphics card.	Súbory, ktoré hry kompilujú pre vašu grafickú kartu.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Súbory v tomto priečinku sa nedajú zmeniť: {0} Presuňte RustDebloat.exe do iného priečinka a skúste to znova.
+Files on a server over SFTP	Súbory na serveri cez SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Súbory nahromadené Discordom, Steamom a podobnými aplikáciami. Zostanete prihlásení.
+Files you deleted that still take up space.	Súbory, ktoré ste odstránili, ale stále zaberajú miesto.
+Files you downloaded. None are selected for you, you tick them one by one.	Súbory, ktoré ste stiahli. Žiadny nie je vopred vybraný, začiarkujete ich po jednom.
+Films and series gathered in one place	Filmy a seriály na jednom mieste
+Find leftovers	Nájsť zvyšky
+Finds Intel driver updates	Nájde aktualizácie ovládačov Intel
+Finds and changes code by structure	Nájde a zmení kód podľa štruktúry
+Finds and fixes music tags by itself	Sám nájde a opraví značky hudby
+Finds anything in the terminal	Nájde čokoľvek v termináli
+Finds damaged system files and puts healthy copies back.	Nájde poškodené systémové súbory a vráti na ich miesto zdravé kópie.
+Finds duplicate files	Nájde duplicitné súbory
+Finds files as you type	Nájde súbory už pri písaní
+Finds files with a short command	Nájde súbory krátkym príkazom
+Finds missing drivers	Nájde chýbajúce ovládače
+Finds what makes sound crackle	Nájde príčinu praskania zvuku
+Finds where a connection slows down	Nájde, kde sa pripojenie spomaľuje
+Firefox for older Windows versions	Firefox pre staršie verzie Windows
+Firefox with extra tools for web developers	Firefox s nástrojmi pre webových vývojárov
+Firefox with slower, long-term updates	Firefox so vzácnymi, dlhodobými aktualizáciami
+Firefox with telemetry removed	Firefox bez telemetrie
+Firefox-based, blocks trackers	Na základe Firefoxu, blokuje sledovanie
+Firefox-based, keeps older add-ons working	Na základe Firefoxu, podporuje staré rozšírenia
+Firefox-based, with side panels and workspaces	Na základe Firefoxu, s bočnými panelmi a priestormi
+Firefox-based, with vertical tabs	Na základe Firefoxu, so zvislými kartami
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Pevné IP adresy sa vymažú a programy VPN možno bude treba preinštalovať.
+Flash cards for memorising	Kartičky na učenie
+Folder	Priečinok
+Folders	Priečinky
+Food	Jedlo
+For Minecraft Java and old emulators	Pre Minecraft Java a staré emulátory
+For Start or Explorer search that misses files.	Keď hľadanie v Štarte alebo v Prieskumníkovi nenachádza súbory.
+For Terraria-era games	Pre hry z čias Terrarie
+For a document that is stuck and blocks the printer.	Keď zaseknutý dokument blokuje tlačiareň.
+For a site that moved but still opens the old address.	Keď sa web presťahoval, ale stále sa otvára stará adresa.
+For fullscreen games that can't choose it	Pre hry na celú obrazovku, ktoré si ho nevedia zvoliť samy
+For internet that is connected but doesn't work.	Keď je internet pripojený, ale nefunguje.
+For modems and switches, or to test whether a port is open.	Pre modemy a prepínače alebo na skúšku, či je port otvorený.
+For old web applications that run in IIS.	Pre staré webové aplikácie, ktoré bežia v IIS.
+For older programs, no longer updated	Pre staršie aplikácie, už sa neaktualizuje
+For printers that sit behind a Unix print server.	Pre tlačiarne za unixovým tlačovým serverom.
+For programs that can't connect because of an old rule.	Pre programy, ktoré sa pre staré pravidlo nevedia pripojiť.
+For programs written with .NET 10	Pre aplikácie na .NET 10
+For programs written with .NET 8	Pre aplikácie na .NET 8
+For the startup time, restart the PC and press Measure again.	Čas spustenia zistíte tak, že reštartujete počítač a stlačíte Zmerať znova.
+For this game only	Len pre túto hru
+For updates that are stuck or keep failing.	Pre aktualizácie, ktoré uviazli alebo stále zlyhávajú.
+For wrong, blank or old icons.	Pre zlé, prázdne alebo staré ikony.
+Found on this PC, not in the list	Nájdené v tomto počítači, nie je v zozname
+Frame rate cap	Obmedzenie snímok
+Free Word, Excel and PowerPoint alternative	Náhrada Wordu, Excelu a PowerPointu zadarmo
+Free disk space	Voľné miesto na disku
+Free music studio	Hudobné štúdio zadarmo
+Free video editor	Editor videa zadarmo
+Full environment for C#, C++ and games	Plné prostredie pre C#, C++ a hry
+Full hardware and driver list	Úplný zoznam hardvéru a ovládačov
+Fully gone after a restart.	Úplne zmizne po reštarte.
+Gain	Prínos
+Game	Hra
+Game Pass and Xbox library	Knižnica Game Pass a Xbox
+Games	Hry
+Games and other programs rely on this, some may stop opening if you remove it.	Spoliehajú sa na to hry aj iné programy, po odstránení sa niektoré nemusia otvoriť.
+Games may stutter on first launch, then it settles.	Hry sa môžu pri prvom spustení zasekávať, potom sa to ustáli.
+Gaming	Hranie
+Get Help	Získať pomoc
+Gets new Discord features early	Dostáva novinky Discordu skoro
+Gets new Discord features first, may be unstable	Dostáva novinky Discordu prvý, môže byť nestabilný
+Gets new VS Code features first	Dostáva novinky VS Code prvý
+Getting it back	Ako to získať späť
+Getting ready to restart	Pripravuje sa reštart
+Git in the right-click menu	Git v ponuke pravého tlačidla
+Git in the terminal	Git v termináli
+Git with windows and buttons	Git s oknami a tlačidlami
+GitHub from the command line	GitHub z príkazového riadka
+GitHub's request limit is reached. Try again at {0}.	Limit požiadaviek GitHubu je vyčerpaný. Skúste to znova o {0}.
+Globe with satellite pictures	Glóbus so satelitnými snímkami
+Go editor	Editor pre Go
+Go language	Jazyk Go
+Goes from Downloads to the Recycle Bin	Zo Stiahnutých súborov ide do Koša
+Google cloud from the terminal	Cloud Googlu z terminálu
+Google's cloud storage as a drive	Úložisko Google ako disk
+Graphics card clock, fan and in-game overlay	Takt a ventilátor grafickej karty, údaje nad hrou
+Graphics card details	Podrobnosti o grafickej karte
+Graphics driver	Grafický ovládač
+Graphite	Grafitová
+Groups desktop icons	Zoskupuje ikony na ploche
+Gruvbox	Gruvbox
+HOSTS file	Súbor HOSTS
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Pripomienka prestávok HP
+HP data permissions	Oprávnenia k údajom HP
+HP device settings	Nastavenia zariadení HP
+HP drivers and support	Ovládače a podpora HP
+HP fan and light control	Ovládanie ventilátorov a svetiel HP
+HP file transfer	Prenos súborov HP
+HP hardware test	Test hardvéru HP
+HP promotion	Propagácia HP
+HP registration form	Registračný formulár HP
+HP security tool	Bezpečnostný nástroj HP
+Hand-drawn 2D animation	Ručne kreslená 2D animácia
+Handwriting and sketches	Rukopis a náčrty
+Handwriting on PDFs	Ručné poznámky v PDF
+Health	Zdravie
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Pomáha niektorým starším hrám, ktoré sa na celej obrazovke zasekávajú. Ak vaše bežia dobre, nechajte vypnuté.
+Hex editor	Hexadecimálny editor
+Hex editor for experts	Hexadecimálny editor pre znalcov
+Hidden driver settings for each game	Skryté nastavenia ovládača pre každú hru
+Hides controllers from games	Skryje herné ovládače pred hrami
+Hides who you are and where you connect from	Skryje, kto ste a odkiaľ sa pripájate
+High	Vysoké
+High CPU priority	Vysoká priorita CPU
+High impact	Veľký vplyv
+High performance power plan	Plán vysokého výkonu
+Highest	Najvyššie
+History	História
+Home	Domov
+How fine curved surfaces are in older games	Aké jemné sú zakrivené plochy v starších hrách
+How it installs	Ako sa inštaluje
+How it updates	Ako sa aktualizuje
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Ako dlho každému serveru trvá odpoveď tomuto počítaču, menej je lepšie. Mení to, ako rýchlo sa weby začnú otvárať, nie rýchlosť sťahovania.
+How long frames wait before they are drawn	Ako dlho snímky čakajú na vykreslenie
+How sharp distant floors and walls are	Aké ostré sú vzdialené podlahy a steny
+How the internet connection is made	Ako sa vytvára pripojenie na internet
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Potrebujú to Hyper-V, WSL a Izolovaný priestor Windows (SVM pri AMD, VT-x pri Inteli).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Izolovaný priestor, SSH a serverové časti
+ID	ID
+IRC chat client	Klient četu IRC
+ISO file	Súbor ISO
+Icons, shortcuts and wallpaper	Ikony, odkazy a tapeta
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Ak sa moduly predávajú ako rýchlejšie, zapnite v BIOSe pamäťový profil (XMP, EXPO alebo DOCP).
+If you're investigating a crash, the evidence goes.	Ak vyšetrujete pád, dôkazy zmiznú.
+Image	Obrázok
+Image viewer with quick edits	Prehliadač obrázkov s rýchlou úpravou
+Image viewer without buttons	Prehliadač obrázkov bez tlačidiel
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Obrázky a skripty uložené webmi. História, heslá a otvorené prihlásenia zostanú.
+In the Recycle Bin	V Koši
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Obsahuje aj 2.0 a 3.0. Veľa programov spred roku 2012 sa bez neho nespustí.
+Independent browser with its own engine	Nezávislý prehliadač s vlastným jadrom
+Indexing takes much more CPU time.	Indexovanie zaberie oveľa viac času CPU.
+Informative prompt for any shell	Informatívna výzva pre každý shell
+Install	Inštalovať
+Install RustDebloat	Nainštalovať RustDebloat
+Install WinGet	Nainštalovať WinGet
+Install and update	Inštalovať a aktualizovať
+Install apps needs WinGet. Use this if it's missing or gives errors.	Inštalácia aplikácií potrebuje WinGet. Použite, keď chýba alebo hlási chyby.
+Install folder	Priečinok inštalácie
+Install on PCs Windows 11 doesn't support	Inštalovať na počítače, ktoré Windows 11 nepodporuje
+Install {0}	Nainštalovať {0}
+Install {0} app|Install {0} apps	Nainštalovať {0} aplikáciu|Nainštalovať {0} aplikácie|Nainštalovať {0} aplikácií
+Installed	Nainštalované
+Installed on	Nainštalované dňa
+Installed on this PC	Nainštalované v tomto počítači
+Installing apps	Inštalujú sa aplikácie
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Inštaláciou prijímate licenčné podmienky každej aplikácie. Windows môže pri každej žiadať o povolenie.
+Installing means you accept its licence terms.	Inštaláciou prijímate jej licenčné podmienky.
+Installing {0}	Inštaluje sa {0}
+Installs IntelliJ, PyCharm, Rider and others	Inštaluje IntelliJ, PyCharm, Rider a ďalšie
+Installs NVIDIA drivers without extras	Inštaluje ovládače NVIDIA bez prídavkov
+Installs Rust and keeps it current	Inštaluje Rust a udržiava ho aktuálny
+Installs apps on Kubernetes	Inštaluje aplikácie do Kubernetes
+Intel	Intel
+Interface design that works offline	Návrh rozhraní bez internetu
+Interface design with others	Návrh rozhraní s ostatnými
+Internet	Internet
+Internet phone calls	Telefónne hovory cez internet
+Internet printing	Tlač cez internet
+Invalid package name	Neplatný názov balíka
+It can't be installed as administrator.	Nedá sa nainštalovať ako správca.
+It goes back to how it was before RustDebloat.	Vráti sa do stavu pred RustDebloatom.
+It goes back to the value Windows comes with.	Vráti sa na hodnotu, s ktorou Windows prichádza.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Uloží sa do vášho používateľského priečinka a do ponuky Štart. Oprávnenie správcu netreba.
+It had no uninstaller, leftovers were searched.	Nemalo odinštalátor, vyhľadali sa zvyšky.
+It has no uninstaller, so only leftovers are searched.	Nemá odinštalátor, preto sa hľadajú len zvyšky.
+It has to be installed as administrator.	Musí sa inštalovať ako správca.
+It is removed for every account on this PC, and their folders can't be checked from here.	Odstráni sa pre všetky účty v tomto počítači a ich priečinky sa odtiaľto nedajú skontrolovať.
+It needs {0} of free space there.	Potrebuje tam {0} voľného miesta.
+It was already installed.	Už bolo nainštalované.
+It was already up to date.	Už bolo aktuálne.
+It's no longer in the WinGet catalogue.	V katalógu WinGet už nie je.
+It's on your protection list, so nothing selects, removes or changes it.	Je na vašom zozname ochrany, takže ho nič nevyberie, neodstráni ani nezmení.
+It's open, close it first.	Je otvorené, najprv ho zavrite.
+Items deleted here can't be recovered.	Položky odstránené tu sa nedajú obnoviť.
+Its entry in the uninstall list	Jeho položka v zozname odinštalovania
+Its file is gone, entry does nothing	Jeho súbor je preč, položka nič nerobí
+Its installer gave an error. Try the installer from its own site.	Jeho inštalátor ohlásil chybu. Skúste inštalátor z jeho vlastného webu.
+Its installer is open, continue there.	Jeho inštalátor je otvorený, pokračujte tam.
+Its installer is running	Jeho inštalátor beží
+Its installer stopped with error {0}.	Jeho inštalátor skončil s chybou {0}.
+Its own uninstaller runs without asking anything.	Jeho vlastný odinštalátor prebehne bez otázok.
+Its own uninstaller window opens and you confirm there.	Otvorí sa okno jeho vlastného odinštalátora a potvrdíte to tam.
+Its project page has no file that can be checked, nothing was downloaded.	Na stránke projektu nie je súbor, ktorý by sa dal overiť, nič sa nestiahlo.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Jeho odinštalátor je preč. Nájdu sa súbory, ktoré zostali, a program sa vás na ne opýta.
+Its updates are no longer offered	Jeho aktualizácie sa už neponúkajú
+Java and Kotlin editor	Editor pre Javu a Kotlin
+Java and PHP editor	Editor pre Javu a PHP
+Java for programs and Minecraft servers	Java pre programy a servery Minecraftu
+JavaScript editor	Editor pre JavaScript
+JavaScript outside the browser, long support	JavaScript mimo prehliadača, dlhá podpora
+JavaScript package manager	Správca balíkov JavaScriptu
+Joins and splits MKV files	Spája a delí súbory MKV
+Joins your devices in one network	Spojí vaše zariadenia do jednej siete
+Joins, splits and shrinks PDFs	Spája, delí a zmenšuje PDF
+Jumps to folders you use often	Skočí do priečinkov, ktoré často používate
+Keep in mind	Majte na pamäti
+Keeps accounts	Vedie účtovníctvo
+Keeps passwords in a local file	Uchováva heslá v miestnom súbore
+Key at power-on	Kláves pri zapnutí
+Keyboard Filter	Filter klávesnice
+Keyboard lock	Uzamknutie klávesnice
+Keyboard-driven text editor	Textový editor ovládaný klávesnicou
+Kiosk and shared PCs	Kiosky a zdieľané počítače
+LG monitor installer	Inštalátor monitorov LG
+LPD print server	Tlačový server LPD
+LPR printer port	Port tlačiarne LPR
+LaTeX editor	Editor LaTeXu
+LaTeX for Windows	LaTeX pre Windows
+LaTeX without writing code	LaTeX bez písania kódu
+Language	Jazyk
+Language for science and numbers	Jazyk pre vedu a výpočty
+Language for statistics	Jazyk pre štatistiku
+Language learning	Učenie jazykov
+Laptop: battery settings are in, the ones that drain it are out	Notebook: nastavenia pre batériu sú zahrnuté, tie, ktoré ju vybíjajú, nie
+Large	Veľké
+Largest	Najväčšie
+Last one: {0}	Naposledy: {0}
+Last: {0}, {1}	Naposledy: {0}, {1}
+Later	Neskôr
+Launches apps and finds files	Spúšťa aplikácie a hľadá súbory
+Learning games for children	Výukové hry pre deti
+Leave Windows as it is	Nechať Windows, ako je
+Leave them	Nechať ich
+Leftovers deleted	Zvyšky odstránené
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Zvyšky po programoch. Súborov zmenených za posledných 24 hodín sa nedotkne.
+Legacy components	Staršie súčasti
+Lenovo Vantage service	Služba Lenovo Vantage
+Lenovo drivers and battery settings	Ovládače a nastavenia batérie Lenovo
+Less tearing without the delay of VSync	Menej trhania obrazu bez oneskorenia VSyncu
+Lets Moonlight connect to this PC	Umožní Moonlightu pripojiť sa k tomuto počítaču
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Umožní beh VirtualBoxu, VMwaru a QEMU so zapnutým Hyper-V.
+Lets any player open almost every video	Umožní každému prehrávaču otvoriť takmer každé video
+Lets only the programs you pick go online	Pustí na sieť len vybrané programy
+Lets programs act as a controller	Umožní programom správať sa ako herný ovládač
+Lets programs add their own drives	Umožní programom pridať vlastné disky
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Umožní vrátiť celý Windows do dnešného stavu a vytvorí sa asi za minútu. Aj bez neho sa dajú nastavenia vracať po jednom v Histórii.
+Licence	Licencia
+Light	Ľahká
+Light Chromium with an ad blocker inside	Ľahké Chromium so vstavaným blokovaním
+Light but complete recording studio	Ľahké, ale úplné nahrávacie štúdio
+Light code editor	Ľahký editor kódu
+Light image viewer	Ľahký prehliadač obrázkov
+Light music player	Ľahký hudobný prehrávač
+Light music player for your own files	Ľahký prehrávač vlastnej hudby
+Light screenshot tool	Ľahké snímky obrazovky
+Light theme	Svetlý motív
+Light torrent client	Ľahký torrentový klient
+Lighter Discord client	Ľahší klient Discordu
+Lighter Discord client with add-ons	Ľahší klient Discordu s doplnkami
+Lightweight directory (AD LDS)	Odľahčený adresár (AD LDS)
+Linked notes kept as plain files	Prepojené poznámky v bežných súboroch
+Links your phone and PC	Prepojí telefón s počítačom
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) sa v tomto počítači používa a potrebuje to.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) sa používa: časti pre virtuálne počítače zostanú
+Linux commands for Windows	Linuxové príkazy pre Windows
+Linux tools and compilers for Windows	Linuxové nástroje a kompilátory pre Windows
+Linux tools for Windows	Linuxové nástroje pre Windows
+Listed as	V zozname ako
+Lists files with colours and icons	Vypisuje súbory s farbami a ikonami
+Lists the devices on your network	Ukáže zariadenia vo vašej sieti
+Lists the parts of your PC	Ukáže súčasti počítača
+Live streaming with ready layouts	Živé vysielanie s hotovými rozloženiami
+Local web server with PHP	Miestny webový server s PHP
+Location	Umiestnenie
+Lock screen, sign-in picture, sound and messages	Uzamknutá obrazovka, prihlasovací obrázok, zvuk a správy
+Locks for PCs in shops, schools and internet cafes	Zámky pre počítače v obchodoch, školách a internetových kaviarňach
+Looking for leftovers	Hľadajú sa zvyšky
+Looking for your games	Hľadajú sa vaše hry
+Looking for {0} leftovers	Hľadajú sa zvyšky po {0}
+Looks for file system errors while Windows keeps running.	Hľadá chyby systému súborov, kým Windows beží ďalej.
+Low	Nízke
+Low latency mode	Režim nízkej latencie
+Low-poly 3D models	Low poly 3D modely
+MSI business tools	Firemné nástroje MSI
+MSI fan and light control	Ovládanie ventilátorov a svetiel MSI
+MSN finance news	Finančné správy MSN
+MSN health	MSN Zdravie
+MSN news	Správy MSN
+MSN recipes	Recepty MSN
+MSN sports	MSN Šport
+MSN travel	MSN Cestovanie
+MSN weather	MSN Počasie
+Mail and Calendar	Pošta a Kalendár
+Mail and calendar in one place	Pošta a kalendár na jednom mieste
+Make a restore point first?	Vytvoriť najprv bod obnovenia?
+Makes a Windows installation USB stick	Vytvorí inštalačný USB kľúč Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Vytvorí upravenú kópiu, vaše ISO zostane, ako je. Zadajte meno a získate lokálny účet bez hesla, alebo pole nechajte prázdne a Windows sa opýta ako zvyčajne.
+Makes books from Markdown	Robí knihy z Markdownu
+Makes games without code	Robí hry bez kódu
+Makes the taskbar transparent	Spriehľadní panel úloh
+Making a restore point	Vytvára sa bod obnovenia
+Manages SQL Server	Spravuje SQL Server
+Manages iPhone and iPad	Spravuje iPhony a iPady
+Manages sources for papers	Spravuje zdroje pre články
+Manufacturer software	Softvér výrobcu
+Manufacturer tool, warranty and drivers	Nástroj výrobcu, záruka a ovládače
+Manufacturer wallpaper	Tapeta výrobcu
+Many AI models in one window	Veľa modelov AI v jednom okne
+Many ISO files on one USB stick	Veľa súborov ISO na jednom USB kľúči
+Many chat networks in one program	Veľa četovacích sietí v jednom programe
+Many chat services in one window	Veľa četovacích služieb v jednom okne
+Many remote connections in tabs	Veľa vzdialených pripojení v kartách
+Map editor for 2D games	Editor máp pre 2D hry
+Maps	Mapy
+Maps and geographic data	Mapy a geografické údaje
+Markdown editor	Editor Markdownu
+Maths and geometry	Matematika a geometria
+Matrix chat client	Klient četu Matrix
+Maximum	Maximum
+May contain your personal data: {0}	Môže obsahovať vaše osobné údaje: {0}
+Measure	Zmerať
+Measure again	Zmerať znova
+Measured	Zmerané
+Measures DNS servers from this PC and switches to the one you pick	Zmeria servery DNS z tohto počítača a prepne na ten, ktorý vyberiete
+Measures drive speed	Meria rýchlosť diskov
+Measures internet speed	Meria rýchlosť internetu
+Measures processor and graphics speed	Meria rýchlosť procesora a grafiky
+Measures processor speed	Meria rýchlosť procesora
+Measures the speed of the whole PC	Meria rýchlosť celého počítača
+Measuring	Meria sa
+Measuring leftover files	Merajú sa zvyšné súbory
+Media	Multimédiá
+Media and printing	Multimédiá a tlač
+Media centre for the TV	Mediálne centrum pre televízor
+Media features	Multimediálne funkcie
+Medium	Stredné
+Meetings and chat for work and school	Schôdze a čet pre prácu a školu
+Memory	Pamäť
+Memory dumps and error reports from crashed programs.	Výpisy pamäte a hlásenia chýb spadnutých programov.
+Message queue (MSMQ)	Front správ (MSMQ)
+Messages and calls with your phone number	Správy a hovory cez vaše telefónne číslo
+Messages synced across devices	Správy na všetkých zariadeniach
+Messaging	Správy
+Messenger that asks for no phone number	Komunikátor, ktorý nepotrebuje telefónne číslo
+Microsoft 365 companions	Doplnky Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Cloud Microsoftu z terminálu
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft to mimo Európy nepodporuje. Odkazy v hľadaní Windows a vo widgetoch sa neotvoria a aktualizácia môže Edge vrátiť. Najprv zavrite okná Edge.
+Microsoft offers it for free on its own site.	Microsoft ho ponúka zadarmo na svojom webe.
+Microsoft's AI chat	AI čet od Microsoftu
+Microsoft's cleanup tool	Čistiaci nástroj od Microsoftu
+Microsoft's old rival to PDF. Hardly anyone needs it.	Starý konkurent PDF od Microsoftu. Takmer nikto ho nepotrebuje.
+Microsoft's own virtual machines, with the manager window.	Virtuálne počítače od Microsoftu vrátane okna na správu.
+Mind maps	Myšlienkové mapy
+Mixed Reality Portal	Portál zmiešanej reality
+Mixes microphone, game and music sound	Mieša zvuk mikrofónu, hry a hudby
+Mixes sound for streams	Mieša zvuk pre vysielanie
+Mixes the sound of apps and microphones	Mieša zvuk aplikácií a mikrofónov
+Mobile Plans	Mobilné plány
+Modern terminal	Moderný terminál
+Modern, light image viewer	Moderný, ľahký prehliadač obrázkov
+Modified	Zmenené
+Money	Peniaze
+Monitor brightness from the taskbar	Jas monitora z panela úloh
+More options for the taskbar	Ďalšie nastavenia panela úloh
+Most Windows programs run on it. Leave it on.	Beží na ňom väčšina programov pre Windows. Nechajte zapnuté.
+Most programs and games need it	Väčšina aplikácií a hier to potrebuje
+Motherboard	Základná doska
+Mouse and keyboard	Myš a klávesnica
+Moves files to servers and clouds	Prenáša súbory na servery a do cloudov
+Moves windows with the Alt key	Posúva okná klávesom Alt
+Movies & TV	Filmy a TV
+Moving wallpapers	Pohyblivé tapety
+Music	Hudba
+Music and backups for iPhone	Hudba a zálohy pre iPhone
+Music player for large collections	Prehrávač pre veľké zbierky hudby
+Music player with an equaliser	Prehrávač s ekvalizérom
+Music streaming	Hudba z internetu
+MySQL and MariaDB manager	Správa MySQL a MariaDB
+NFS client	Klient NFS
+NFS file access	Prístup k súborom NFS
+NFS management tools	Nástroje na správu NFS
+NFS, old file sharing, Telnet and TFTP	NFS, staré zdieľanie súborov, Telnet a TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Karta NVIDIA: jej nastavenia výkonu sú zahrnuté
+NVIDIA driver	Ovládač NVIDIA
+Name	Názov
+Name in the menu	Názov v ponuke
+Nearly everything. A feature you use may go too.	Takmer všetko. Môže zmiznúť aj funkcia, ktorú používate.
+Needed by apps made with .NET 7	Potrebujú ho aplikácie na .NET 7
+Needed by apps made with .NET 9	Potrebujú ho aplikácie na .NET 9
+Needed by apps made with .NET Core 3.1	Potrebujú ho aplikácie na .NET Core 3.1
+Needed by newer Windows apps	Potrebujú ho novšie aplikácie Windows
+Needed by older programs and games	Potrebujú ho staršie aplikácie a hry
+Needed by some games and emulators	Potrebujú ho niektoré hry a emulátory
+Needed by some web servers	Potrebujú ho niektoré webové servery
+Needed for Windows containers in Docker.	Potrebné pre kontajnery Windows v Dockeri.
+Needs administrator rights	Vyžaduje práva správcu
+Network	Sieť
+Network Speed Test	Test rýchlosti siete
+Network adapters	Sieťové adaptéry
+Network backup	Záloha siete
+Network connections	Sieťové pripojenia
+Network features	Sieťové funkcie
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Hranie po sieti v hrách z čias Windows 98 a XP. Vyžadujú to Age of Empires II a GTA San Andreas.
+Never	Nikdy
+Never selected, removed or changed	Nikdy sa nevyberie, neodstráni ani nezmení
+Never update	Nikdy neaktualizovať
+Never updated from here	Odtiaľto sa nikdy neaktualizuje
+New Outlook	Nový Outlook
+New desktop with a dock and tiling	Nová plocha s dokom a skladaním okien
+New or another PC	Nový alebo iný počítač
+New version	Nová verzia
+Newer PowerShell beside the built-in one	Novší PowerShell vedľa vstavaného
+News	Správy
+News feed in the widget panel	Správy v paneli widgetov
+News reader	Čítačka správ
+Next	Ďalej
+No	Nie
+No errors on {0}	Na {0} nie sú chyby
+No games found. Add one with its .exe file.	Nenašli sa žiadne hry. Pridajte hru jej súborom .exe.
+No leftovers to delete	Žiadne zvyšky na odstránenie
+No other browser is installed. Install one first or you won't be able to go online.	Nie je nainštalovaný žiadny iný prehliadač. Najprv nejaký nainštalujte, inak sa nedostanete na internet.
+No permission needed	Oprávnenie netreba
+No publisher given	Vydavateľ neuvedený
+No recent changes.	Žiadne nedávne zmeny.
+No such address	Taká adresa neexistuje
+No undo record for this	K tomuto nie je záznam na vrátenie
+None, deleted files can't be recovered.	Žiadne, odstránené súbory sa nedajú obnoviť.
+Nord	Nord
+Normal	Normálne
+Not applied	Nepoužité
+Not chosen yet	Zatiaľ nevybrané
+Not from here. It's either how Windows comes or its old value isn't known.	Odtiaľto nie. Buď je to predvolený stav Windows, alebo stará hodnota nie je známa.
+Not in WinGet, get these from their own site	Nie je vo WinGete, stiahnite z vlastného webu
+Not installed	Nenainštalované
+Not recognised, you may have installed it.	Nerozpoznané, možno ste to nainštalovali vy.
+Notepad	Poznámkový blok
+Notes and databases on your PC	Poznámky a databázy vo vašom počítači
+Notes in a tree	Poznámky v strome
+Notes in plain text files	Poznámky v bežných textových súboroch
+Notes linked to each other	Poznámky, ktoré na seba odkazujú
+Notes not saved to your account are deleted	Poznámky neuložené vo vašom účte sa odstránia
+Notes on all your devices	Poznámky na všetkých zariadeniach
+Notes with a pen	Poznámky perom
+Notes, tables and plans online	Poznámky, tabuľky a plány online
+Nothing here. What you change shows up on this page.	Nič tu nie je. Čo zmeníte, sa zobrazí na tejto stránke.
+Nothing is added yet.	Zatiaľ nie je nič pridané.
+Nothing is missing	Nič nechýba
+Nothing like that on this PC.	Nič také v tomto počítači nie je.
+Nothing matches this filter.	Tomuto filtru nič nezodpovedá.
+Nothing special found, so it follows Balanced	Nenašlo sa nič zvláštne, takže sa riadi Vyváženou
+Nothing to do	Nie je čo robiť
+Nothing to save	Nie je čo uložiť
+Nothing was changed	Nič sa nezmenilo
+Off	Vypnuté
+Offered again at the next version	Znova sa ponúkne pri ďalšej verzii
+Office	Kancelária
+Office files with a familiar layout	Súbory Office v známom vzhľade
+Office promo shortcut, not Office itself	Propagačný odkaz Office, nie samotný Office
+Old 3D modelling	Staré 3D modelovanie
+Old DirectX 9 to 11 files for older games	Staré súbory DirectX 9 až 11 pre staršie hry
+Old F8 recovery menu	Stará ponuka obnovenia F8
+Old OneNote version	Stará verzia OneNotu
+Old SMS app	Stará aplikácia SMS
+Old Windows components	Staré súčasti Windows
+Old Xbox app	Stará aplikácia Xbox
+Old chat app	Stará četovacia aplikácia
+Old file sharing (SMB 1.0)	Staré zdieľanie súborov (SMB 1.0)
+Old files in C:\Windows\Temp.	Staré súbory v C:\Windows\Temp.
+Old media player, PDF and network printers	Starý prehrávač médií, PDF a sieťové tlačiarne
+Old part of Game Bar	Stará časť Game Baru
+Old programs and games	Staré programy a hry
+Old rules: {0}	Staré pravidlá: {0}
+Old scripts and some installers still call it.	Staré skripty a niektoré inštalátory ho stále volajú.
+Old settings: {0}	Staré nastavenia: {0}
+Old speed test	Starý test rýchlosti
+Old video player	Starý prehrávač videa
+Old windows that Settings no longer shows	Staré okná, ktoré už Nastavenia neukazujú
+On	Zapnuté
+On files	Pri súboroch
+On folders	Pri priečinkoch
+On the desktop	Na pracovnej ploche
+On this PC	V tomto počítači
+On your protection list	Na vašom zozname ochrany
+One button brings back the Windows 10 look, right-click menu included	Jedno tlačidlo vráti vzhľad Windows 10 vrátane ponuky pravého tlačidla
+One mouse and keyboard for several PCs	Jedna myš a klávesnica pre viac počítačov
+One of its files is in use. Close the program or restart the PC.	Jeden z jeho súborov sa používa. Zavrite program alebo reštartujte počítač.
+OneDrive isn't installed	OneDrive nie je nainštalovaný
+Only for very old NAS devices, printers and Windows XP.	Len pre veľmi staré zariadenia NAS, tlačiarne a Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Len pre vás, alebo pre všetky účty aj nové. Vyberiete pred spustením.
+Only me	Len ja
+Only the list forgets it.	Zabudne ho len zoznam.
+Only the preset goes. What it changed on this PC stays.	Zmizne len predvoľba. Čo v tomto počítači zmenila, zostane.
+Only this file goes to the Recycle Bin: {0}	Do Koša ide len tento súbor: {0}
+Only when you change something	Len keď niečo zmeníte
+Open	Otvoriť
+Open a backup	Otvoriť zálohu
+Open a file	Otvoriť súbor
+Open a list	Otvoriť zoznam
+Open folder	Otvoriť priečinok
+Open history folder	Otvoriť priečinok histórie
+Open in Store	Otvoriť v Store
+Open it from Network backup when you want these settings back.	Keď budete chcieť tieto nastavenia späť, otvorte ju v Zálohe siete.
+Open it from Program list after a format to install what is missing.	Po preinštalovaní ho otvorte v Zozname programov a nainštalujte, čo chýba.
+Open page	Otvoriť stránku
+Open project page	Otvoriť stránku projektu
+Open source game engine	Herný engine s otvoreným kódom
+Open source notes with sync	Poznámky s otvoreným kódom a synchronizáciou
+Open source video editor	Editor videa s otvoreným kódom
+Open source virus scanner	Antivírusový skener s otvoreným kódom
+Open source voice chat for games	Hlasový čet pre hry s otvoreným kódom
+OpenGL threads	Vlákna OpenGL
+Opens 3D models	Otvára 3D modely
+Opens a door from the network. Use a strong password.	Otvára dvere zo siete. Používajte silné heslo.
+Opens a file or folder in the program you want with two clicks.	Otvorí súbor alebo priečinok vo zvolenom programe dvoma kliknutiami.
+Opens a local site to the internet	Sprístupní miestny web na internete
+Opens a single program in place of the desktop.	Namiesto pracovnej plochy otvorí jediný program.
+Opens and creates archives	Otvára a vytvára archívy
+Opens and edits SQLite files	Otvára a upravuje súbory SQLite
+Opens and packs every archive type	Otvára a balí archívy každého druhu
+Opens old test ports to the network.	Otvára do siete staré testovacie porty.
+Opens programs and files from a search box	Otvára programy a súbory z vyhľadávacieho poľa
+Opens shared folders on Linux servers and NAS devices.	Otvára zdieľané priečinky na linuxových serveroch a zariadeniach NAS.
+Options	Možnosti
+Other accounts keep them.	Ostatným účtom zostanú.
+Other settings	Ďalšie nastavenia
+Others can open a terminal on this PC with your account.	Ostatní môžu v tomto počítači otvoriť terminál s vaším účtom.
+PC Manager (old)	PC Manager (starý)
+PC name, performance options and environment variables	Názov počítača, možnosti výkonu a premenné prostredia
+PDF reader with comments	Čítačka PDF s poznámkami
+PHP editor	Editor pre PHP
+PHP language	Jazyk PHP
+Package	Balík
+Page layout for print	Sadzba strán na tlač
+Pages, groups and buttons move softly. Off means everything appears at once.	Stránky, skupiny a tlačidlá sa pohybujú plynulo. Pri vypnutí sa všetko zobrazí hneď.
+Paid VPN	Platená VPN
+Paid archiver	Platený archivátor
+Paid password manager for families and teams	Platený správca hesiel pre rodiny a tímy
+Parental controls	Rodičovská kontrola
+Partial	Čiastočne
+Partitions and drive letters	Oddiely a písmená jednotiek
+Password manager	Správca hesiel
+Passwords in a file on this PC	Heslá v súbore v tomto počítači
+Passwords on all your devices	Heslá na všetkých zariadeniach
+Pause these apps while you play	Pozastaviť tieto aplikácie pri hraní
+People	Ľudia
+Performance	Výkon
+Perl language with build tools	Jazyk Perl s nástrojmi na zostavenie
+Permission	Oprávnenie
+Phone Link	Prepojenie s telefónom
+Phone as camera and file sharing	Telefón ako kamera a zdieľanie súborov
+Photo editor, free Photoshop alternative	Editor fotiek, náhrada Photoshopu zadarmo
+Photo, vector and page design	Návrh fotiek, vektorov a strán
+Photos	Fotografie
+Pick a program, a name and a place for it.	Vyberte program, jeho názov a miesto.
+Pick an area, draw on it, share it	Vyberte oblasť, nakreslite, zdieľajte
+Pick one and it fills in the rows below.	Vyberte jednu a vyplní riadky nižšie.
+Pick one by one	Vybrať po jednom
+Pick the .exe file that starts the game.	Vyberte súbor .exe, ktorý spúšťa hru.
+Pictures	Obrázky
+Ping and packet loss	Ping a strata paketov
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping je čas odpovede a jitter ukazuje, ako veľmi kolíše. Stratené pakety spoznáte ako sekanie v hrách a hovoroch.
+Pins screenshots on the screen	Pripne snímky na obrazovku
+Pixel art editor	Editor pixelovej grafiky
+Plans projects	Plánuje projekty
+Plans, buttons and Fast Startup	Plány, tlačidlá a Rýchle spustenie
+Play	Hrať
+Playback and recording devices, sample rate, levels	Zariadenia na prehrávanie a nahrávanie, vzorkovacia frekvencia, hlasitosť
+Plays from your Jellyfin server	Prehráva z vášho servera Jellyfin
+Plays nearly every video and audio file	Prehrá takmer každé video a zvuk
+Pointer, text cursor, NumLock and clipboard	Ukazovateľ, textový kurzor, NumLock a schránka
+Portable	Prenosný
+Portable programs	Prenosné programy
+Portable programs are found and can be removed	Prenosné programy sa nájdu a dajú sa odstrániť
+Power	Napájanie
+Power mode	Režim napájania
+Power options	Možnosti napájania
+Power plan	Plán napájania
+Power plan, sleep and power saving of the parts	Plán napájania, spánok a úspora energie súčastí
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell skončil predčasne ({0}): {1}
+Preinstalled PDF tool	Predinštalovaný nástroj PDF
+Preinstalled drawing app	Predinštalovaná kresliaca aplikácia
+Preinstalled gambling game	Predinštalovaná hazardná hra
+Preinstalled game	Predinštalovaná hra
+Preinstalled player	Predinštalovaný prehrávač
+Preinstalled promo	Predinštalovaná propagácia
+Prepares models for 3D printing	Pripravuje modely na 3D tlač
+Preparing {0}	Pripravuje sa {0}
+Presentation tool	Nástroj na prezentácie
+Preset	Predvoľba
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Stlačenie F8 pri štarte počítača znova otvorí núdzový režim ako vo Windows 7.
+Prints files in colour	Ukazuje súbory v termináli farebne
+Privacy	Súkromie
+Processor and memory details	Podrobnosti o procesore a pamäti
+Program	Program
+Program data	Údaje programu
+Program list	Zoznam programov
+Program or installer	Program alebo inštalátor
+Program settings	Nastavenia programu
+Programming and virtual machines	Programovanie a virtuálne počítače
+Programs	Programy
+Programs Arduino boards	Programuje dosky Arduino
+Programs and Features	Programy a súčasti
+Programs go with their own uninstaller, then you're asked about what's left behind.	Programy odídu s vlastným odinštalátorom a potom sa vás RustDebloat opýta na to, čo zostalo.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Propagácia v Štarte, na uzamknutej obrazovke, v Nastaveniach a Prieskumníkovi
+Protect	Chrániť
+Protected	Chránené
+Protection list	Zoznam ochrany
+Proxy client	Klient proxy
+Publisher	Vydavateľ
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Vráti pravidlá brány firewall do stavu pri inštalácii Windows. Súčasné pravidlá sa najprv uložia do súboru.
+Puzzle	Logická hra
+Python editor	Editor pre Python
+Python environments, small install	Prostredia Pythonu, malá inštalácia
+Python language	Jazyk Python
+Python with science packages	Python s vedeckými balíkmi
+Quality or speed of surfaces	Kvalita alebo rýchlosť povrchov
+Quick Assist	Rýchla pomoc
+Quick setup	Rýchle nastavenie
+Quick video cutting and converting	Rýchly strih a prevod videa
+Quick video editor with ready effects	Rýchly editor videa s hotovými efektmi
+RAM	RAM
+RAR and ZIP archives, trial version	Archívy RAR a ZIP, skúšobná verzia
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Rádio
+Read startup impact	Prečítať vplyv na spustenie
+Reading how long Windows takes to start	Zisťuje sa, ako dlho sa Windows spúšťa
+Reading startup impact	Číta sa vplyv na spustenie
+Reading the installed programs, it takes a few seconds.	Čítajú sa nainštalované programy, trvá to niekoľko sekúnd.
+Reading the settings of this game.	Čítajú sa nastavenia tejto hry.
+Reading this PC	Číta sa tento počítač
+Reads JSON in the terminal	Číta JSON v termináli
+Reads PDFs and many other formats	Číta PDF a veľa ďalších formátov
+Reads books from Kobo	Číta knihy z Kobo
+Reads e-books	Číta e-knihy
+Reads the code of .NET programs	Číta kód programov .NET
+Reads, fills and signs PDFs	Číta, vypĺňa a podpisuje PDF
+Reassigns keys in layers	Premapuje klávesy vo vrstvách
+Rebuild the icon cache	Znova vytvoriť vyrovnávaciu pamäť ikon
+Rebuild the search index	Znova vytvoriť index hľadania
+Recommended	Odporúčané
+Records and reads network traffic	Zaznamená a číta sieťovú prevádzku
+Records and shares screen videos	Nahráva videá z obrazovky a zdieľa ich
+Records the screen and games	Nahráva obrazovku a hry
+Records the screen as a GIF	Nahráva obrazovku do GIFu
+Recovers deleted files	Obnoví zmazané súbory
+Recovers lost partitions and files	Obnoví stratené oddiely a súbory
+Recovery and BIOS	Obnovenie a BIOS
+Recycle Bin	Kôš
+Refresh rate	Obnovovacia frekvencia
+Region	Oblasť
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Zaregistruje kópiu, ktorá už v počítači je. Ak tu žiadna nie je, stiahne Inštalátor aplikácií od Microsoftu, overí podpis a nainštaluje ho.
+Registry	Register
+Registry backup: {0}	Záloha registra: {0}
+Registry entry	Položka registra
+Reinstall	Preinštalovať
+Reinstall WinGet	Preinštalovať WinGet
+Reinstall from the Store.	Znova nainštalujte zo Store.
+Reinstall with Microsoft's installer.	Znova nainštalujte inštalátorom od Microsoftu.
+Remembers everything you copied	Pamätá si všetko, čo skopírujete
+Remote Desktop (Store)	Vzdialená pracovná plocha (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Vzdialená plocha
+Remote help, free for personal use	Vzdialená pomoc, na súkromné použitie zadarmo
+Remote support, also used by scammers	Vzdialená podpora, zneužívajú ju aj podvodníci
+Remove	Odstrániť
+Remove the apps for	Odstrániť aplikácie pre
+Removed	Odstránené
+Removed from startup	Odstránené zo spúšťania
+Removes graphics drivers completely	Úplne odstráni grafické ovládače
+Removes many programs at once	Odstráni veľa aplikácií naraz
+Removes programs and what they leave	Odstráni programy aj to, čo po nich zostane
+Removing {0}	Odstraňuje sa {0}
+Removing {0}. If its own window opens, continue there.	Odstraňuje sa {0}. Ak sa otvorí jeho okno, pokračujte tam.
+Renames many files at once	Premenuje veľa súborov naraz
+Repairing the Windows image	Opravuje sa obraz Windows
+Repairs	Opravy
+Repairs 3D meshes	Opravuje 3D siete
+Replace	Nahradiť
+Replace {0}?	Nahradiť {0}?
+Replaces	Nahrádza
+Replaces the Start menu	Nahradí ponuku Štart
+Reports bugs to Microsoft	Hlási chyby Microsoftu
+Reset Windows Update	Resetovať Windows Update
+Reset the firewall rules	Resetovať pravidlá brány firewall
+Reset the network	Resetovať sieť
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Resetuje Winsock a TCP/IP, odstráni systémový proxy server a vymaže vyrovnávaciu pamäť DNS. Staré nastavenia siete sa najprv uložia do súboru.
+Resizes and moves partitions	Mení veľkosť oddielov a presúva ich
+Resource Monitor	Sledovanie prostriedkov
+Responsiveness	Odozva
+Restart	Reštartovať
+Restart Explorer	Reštartovať Prieskumníka
+Restart into advanced startup?	Reštartovať do rozšíreného spustenia?
+Restart into the BIOS?	Reštartovať do BIOSu?
+Restart the PC for some of these.	Niektoré z nich vyžadujú reštart počítača.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Reštartuje do modrej ponuky s núdzovým režimom, opravou spúšťania a štartom z USB
+Restore	Obnoviť
+Restore point	Bod obnovenia
+Restore the network	Obnoviť sieť
+Restore {0} setting?|Restore {0} settings?	Obnoviť {0} nastavenie?|Obnoviť {0} nastavenia?|Obnoviť {0} nastavení?
+Retired 3D drawing app	Vyradená aplikácia na 3D kreslenie
+Retired VR platform	Vyradená platforma VR
+Retired contact list	Vyradený zoznam kontaktov
+Retired developer dashboard	Vyradený vývojársky panel
+Retired mail app	Vyradená poštová aplikácia
+Retired maps app	Vyradené mapy
+Retired phone link	Vyradené prepojenie s telefónom
+Retired voice assistant	Vyradený hlasový asistent
+Right away	Okamžite
+Right now	Práve teraz
+Right-click menu	Ponuka pravého tlačidla
+Right-click menu or open command	Ponuka pravého tlačidla alebo príkaz na otvorenie
+Risk	Riziko
+Risky	Rizikové
+Ruby language with build tools	Jazyk Ruby s nástrojmi na zostavenie
+Rules you or your programs added are removed, programs may ask for permission again.	Pravidlá pridané vami alebo programami sa odstránia, programy sa môžu znova pýtať na povolenie.
+Runs AI models on this PC	Spúšťa modely AI na tomto počítači
+Runs AI models on your PC	Spúšťa modely AI na vašom počítači
+Runs Android apps	Spúšťa aplikácie pre Android
+Runs Java programs	Spúšťa programy v Jave
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Spúšťa linuxové nástroje vnútri Windows. WSL 2 potrebuje aj Virtual Machine Platform.
+Runs a command when files change	Spustí príkaz, keď sa súbory zmenia
+Runs a program shut off from the rest	Spustí program oddelene od zvyšku
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Spustí online kontrolu chkdsk na jednotke s Windows. Ak sa dá niečo opraviť len offline, dozviete sa to a nič sa nevynucuje.
+Runs older Java programs	Spúšťa staršie programy v Jave
+Runs saved project commands	Spúšťa uložené príkazy projektu
+Runs without being installed	Beží bez inštalácie
+Runtime for widgets	Behové prostredie pre widgety
+Runtimes	Behové prostredia
+RustDebloat file	Súbor RustDebloat
+RustDebloat hit an unexpected error	RustDebloat narazil na neočakávanú chybu
+RustDebloat is installed	RustDebloat je nainštalovaný
+RustDebloat is uninstalled	RustDebloat je odinštalovaný
+RustDebloat {0} is out, you have {1}.	Vyšiel RustDebloat {0}, máte {1}.
+SMB Direct	SMB Direct
+SSH client	Klient SSH
+SSH connection	Pripojenie SSH
+SSH on all your devices	SSH na všetkých zariadeniach
+SSH server	Server SSH
+SSH, files and remote windows	SSH, súbory a vzdialené okná
+Safer JavaScript runtime	Bezpečnejšie prostredie pre JavaScript
+Same package for 32-bit programs	Rovnaký balík pre 32-bitové programy
+Samsung assistant	Asistent Samsung
+Samsung drawing community	Kresliaca komunita Samsung
+Samsung file transfer	Prenos súborov Samsung
+Samsung notes app	Poznámky Samsung
+Samsung photos	Fotografie Samsung
+Samsung promotion	Propagácia Samsung
+Samsung smart home	Inteligentná domácnosť Samsung
+Save	Uložiť
+Save as preset	Uložiť ako predvoľbu
+Save it under another name, the original stays as it is.	Uložte to pod iným názvom, pôvodné zostane, ako je.
+Save to a file	Uložiť do súboru
+Saved	Uložené
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Uložené {0}. Adresy, DNS, proxy a súbor HOSTS sa vrátia do tohto stavu. Môžete to vrátiť v Histórii.
+Saves anything you can print as a PDF.	Uloží ako PDF všetko, čo sa dá vytlačiť.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Uloží nastavenia tohto počítača, odstránené aplikácie a aplikácie zo zoznamu, ktoré má. Po čistej inštalácii Windows alebo v inom počítači súbor otvorte, prezrite a použite.
+Saves videos from the web	Ukladá videá z webu
+Saves what is installed, and installs what is missing from a saved list	Uloží, čo je nainštalované, a nainštaluje, čo podľa uloženého zoznamu chýba
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Uloží vaše adresy, DNS, proxy a súbor HOSTS a vráti ich späť
+Scan Windows for corruption	Skontrolovať poškodenie Windows
+Scan failed	Kontrola zlyhala
+Scanning this PC	Prehľadáva sa tento počítač
+Scans networks and ports	Prehľadáva siete a porty
+Scheduled task	Naplánovaná úloha
+Screen recording and live streaming	Nahrávanie obrazovky a živé vysielanie
+Screenshots and screen recording	Snímky a nahrávanie obrazovky
+Screenshots with arrows and notes	Snímky obrazovky so šípkami a poznámkami
+Screenshots, recording and quick sharing	Snímky, nahrávanie a rýchle odoslanie
+Screenshots, ruler and colour picker	Snímky obrazovky, pravítko a kvapkadlo
+Search	Hľadať
+Search finds less until the index is ready, which can take hours.	Hľadanie nájde menej, kým nebude index hotový, čo môže trvať hodiny.
+Search inside TIFF scans	Hľadať vnútri skenov TIFF
+Searchable command history	Prehľadávateľná história príkazov
+Searches inside files	Hľadá vnútri súborov
+Searches inside files very fast	Veľmi rýchlo hľadá vnútri súborov
+Secure Boot	Zabezpečené spustenie
+Security	Zabezpečenie
+Select all	Vybrať všetko
+Select leftovers	Vybrať zvyšky
+Select or apply a few things first.	Najprv niečo vyberte alebo použite.
+Select recommended	Vybrať odporúčané
+Selected	Vybrané
+Sells mobile data plans	Predáva mobilné dátové paušály
+Sends and tests web requests	Posiela a skúša webové požiadavky
+Sends files to your phone over Wi-Fi	Posiela súbory do telefónu cez Wi-Fi
+Sends only the changed parts of files to some servers.	Niektorým serverom posiela len zmenené časti súborov.
+Series and films	Seriály a filmy
+Serves websites from this PC.	Prevádzkuje weby z tohto počítača.
+Service	Služba
+Services	Služby
+Services and tasks	Služby a úlohy
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Nastavíte raz. Hrať spustí hru, pozastaví vybrané aplikácie a po zatvorení hry všetko vráti späť.
+Set up	Nastaviť
+Sets fan speeds by temperature	Nastaví ventilátory podľa teploty
+Sets processor rules for apps	Nastaví aplikáciám pravidlá procesora
+Sets up Audient sound cards	Nastaví zvukové karty Audient
+Sets up Corsair devices	Nastaví zariadenia Corsair
+Sets up Elgato button panels	Nastaví panely tlačidiel Elgato
+Sets up Elgato cameras	Nastaví kamery Elgato
+Sets up Focusrite sound cards	Nastaví zvukové karty Focusrite
+Sets up Logitech mice and keyboards	Nastaví myši a klávesnice Logitech
+Sets up NZXT devices	Nastaví zariadenia NZXT
+Sets up YubiKeys	Nastaví kľúče YubiKey
+Sets up mechanical keyboards	Nastaví mechanické klávesnice
+Sets up servers from files	Nastavuje servery zo súborov
+Settings	Nastavenia
+Settings for Logitech G devices	Nastavenia zariadení Logitech G
+Settings for Razer devices	Nastavenia zariadení Razer
+Settings for SteelSeries devices	Nastavenia zariadení SteelSeries
+Settings for each game, and background apps pause while you play	Nastavenia pre každú hru a aplikácie na pozadí sa pri hraní pozastavia
+Settings, removed apps and apps from the catalogue	Nastavenia, odstránené aplikácie a aplikácie z katalógu
+Setup packages of updates already installed.	Inštalačné balíky už nainštalovaných aktualizácií.
+Shader cache	Vyrovnávacia pamäť shaderov
+Shared whiteboard	Zdieľaná tabuľa
+Shares a folder as a web page	Zobrazí priečinok ako webovú stránku
+Sharp	Ostré
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell, ktorý pracuje s tabuľkami
+Short examples for commands	Krátke príklady príkazov
+Shortcuts	Odkazy
+Show in folder	Zobraziť v priečinku
+Shows Linux windows on Windows	Ukáže linuxové okná vo Windows
+Shows a summary of a Git project	Ukáže súhrn projektu Git
+Shows and blocks each program's connections	Ukáže a zablokuje pripojenia každého programu
+Shows and controls an Android phone	Ukáže a ovláda telefón s Androidom
+Shows phone notifications	Zobrazuje oznámenia z telefónu
+Shows the codes of a YubiKey	Ukáže kódy z YubiKey
+Shows the details of media files	Ukáže podrobnosti mediálnych súborov
+Shows the difference between two files	Ukáže rozdiel medzi dvoma súbormi
+Shows the night sky	Ukáže nočnú oblohu
+Shows the web traffic of apps	Ukáže webovú prevádzku aplikácií
+Shows web pages inside programs	Ukáže webové stránky vnútri aplikácií
+Shows what caused a blue screen	Ukáže príčinu modrej obrazovky
+Shows what fills the disk	Ukáže, čo zapĺňa disk
+Shows what fills the disk in seconds	Ukáže za pár sekúnd, čo zapĺňa disk
+Shows what keeps a file locked	Ukáže, čo drží súbor obsadený
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Ukáže, odkiaľ pochádza pomalé alebo sekajúce pripojenie. Ak stráca pakety už váš router, problém je doma, nie u poskytovateľa.
+Shows which app uses the network	Ukáže, ktorá aplikácia používa sieť
+Shows which folder is big	Ukáže, ktorý priečinok je veľký
+Shrinks PNG images	Zmenšuje obrázky PNG
+Shrinks image files	Zmenšuje súbory obrázkov
+Side effect	Vedľajší účinok
+Side panel and built-in ad blocker	Bočný panel a vstavané blokovanie reklám
+Sign out and back in for some of these.	Niektoré z nich vyžadujú odhlásenie a nové prihlásenie.
+Sign-in part for old company programs.	Prihlasovacia časť pre staré firemné programy.
+Simple TCP/IP services	Jednoduché služby TCP/IP
+Simple audio recording	Jednoduché nahrávanie zvuku
+Simple browser that blocks trackers	Jednoduchý prehliadač, ktorý blokuje sledovanie
+Simple image editor with layers	Jednoduchý editor obrázkov s vrstvami
+Simple notes on all your devices	Jednoduché poznámky na všetkých zariadeniach
+Simple sound editor	Jednoduchý editor zvuku
+Simple video editor	Jednoduchý editor videa
+Sites load a little slower the first time.	Weby sa prvýkrát načítajú o niečo pomalšie.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	So serverom, ktorý rýchlo odpovedá, sa weby začnú otvárať skôr. Sťahovanie a ping v hrách sa nezmenia.
+Size	Veľkosť
+Skip the privacy questions	Preskočiť otázky o súkromí
+Skip this version	Preskočiť túto verziu
+Skipped	Preskočené
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Preskočí kontrolu TPM, zabezpečeného spustenia a pamäte. Microsoft takým počítačom aktualizácie nesľubuje.
+Small Kubernetes on your PC	Malý Kubernetes vo vašom počítači
+Small and simple browser	Malý a jednoduchý prehliadač
+Small helpers for developers	Malí pomocníci pre vývojárov
+Small mods for Windows itself	Drobné úpravy samotného Windows
+Small, plain video player	Malý, jednoduchý videoprehrávač
+Smooth	Plynulé
+Snapping, shaking and Alt+Tab	Prichytávanie, zatrasenie a Alt+Tab
+Snipping Tool	Nástroj Výstrižky
+Some features need a restart, you're told if so.	Niektoré funkcie vyžadujú reštart, v takom prípade sa to dozviete.
+Some games with anti-cheat want it on.	Niektoré hry s anticheatom to chcú zapnuté.
+Some old company programs need it.	Potrebujú to niektoré staré firemné programy.
+Something it depends on couldn't be installed.	Nepodarilo sa nainštalovať niečo, od čoho závisí.
+Something went wrong	Niečo sa pokazilo
+Sorts and previews fonts	Triedi a ukazuje písma
+Sorts large photo collections	Triedi veľké zbierky fotiek
+Sound	Zvuk
+Sound Recorder	Záznam zvuku
+Sound enhancer with an equaliser	Vylepší zvuk, s ekvalizérom
+Sound library some games ask for	Zvuková knižnica, ktorú chcú niektoré hry
+Sound recording and editing	Nahrávanie a úprava zvuku
+Source	Zdroj
+Space bar previews a file	Medzerník ukáže náhľad súboru
+Speeds up	Zrýchľuje
+Splits and joins PDFs	Delí a spája PDF
+Splits the terminal into panes	Rozdelí terminál na panely
+Sports	Šport
+Standard and scientific calculator	Bežná a vedecká kalkulačka
+Start	Štart
+Start and search	Štart a hľadanie
+Start menu layout and where search looks	Rozloženie ponuky Štart a kde sa hľadá
+Start menu shortcut	Odkaz v ponuke Štart
+Start over	Začať znova
+Start over?	Začať znova?
+Starting	Spúšťa sa
+Starting {0} {1}	Spúšťa sa {0} {1}
+Starts a service that listens on port 80.	Spustí službu, ktorá počúva na porte 80.
+Starts the Windows time service and gets the time from its server right away.	Spustí službu času Windows a hneď si vyžiada čas zo servera.
+Starts the game the same way, without opening RustDebloat.	Spustí hru rovnako, bez otvorenia RustDebloatu.
+Starts with Windows	Spúšťa sa s Windows
+Startup	Spúšťanie
+Startup and sign-in	Spúšťanie a prihlásenie
+Startup entry	Položka spúšťania
+Startup folder	Priečinok Pri spustení
+Startup impact	Vplyv na spustenie
+Startup impact is up to date	Vplyv na spustenie je aktuálny
+Startup time	Čas spustenia
+Startup, services and permissions	Spúšťanie, služby a oprávnenia
+Startup, sleep, disk and remote access	Spúšťanie, spánok, disk a vzdialený prístup
+Status	Stav
+Steadies video with gyro data	Stabilizuje video podľa údajov gyroskopu
+Steam game	Hra zo Steamu
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Odinštalátor Steamu odstráni aj {0} nainštalovanú hru. Zmiznú s ňou aj uložené pozície, ktoré nie sú v cloude.|Odinštalátor Steamu odstráni aj {0} nainštalované hry. Zmiznú s nimi aj uložené pozície, ktoré nie sú v cloude.|Odinštalátor Steamu odstráni aj {0} nainštalovaných hier. Zmiznú s nimi aj uložené pozície, ktoré nie sú v cloude.
+Sticky Notes	Rýchle poznámky
+Stop after this one	Zastaviť po tomto
+Stop protecting	Prestať chrániť
+Stop waiting	Prestať čakať
+Stopping after this one	Zastaví sa po tomto
+Stops the print service, deletes the waiting documents and starts it again.	Zastaví tlačovú službu, odstráni čakajúce dokumenty a znova ju spustí.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Zastaví služby aktualizácií, odloží priečinok sťahovania a priečinok podpisov a služby znova spustí. Windows oba priečinky vytvorí nanovo.
+Store	Store
+Store app	Aplikácia zo Store
+Store apps	Aplikácie zo Store
+Streams games from another PC	Prenáša hry z iného počítača
+Streams music	Hudba online
+Streams music from free sources	Hudba z bezplatných zdrojov
+Streams music in high quality	Hudba online vo vysokej kvalite
+Streams your own films at home	Vaše filmy na každej obrazovke doma
+Strong	Silné
+Studio tool for 2D animation	Štúdiový nástroj na 2D animáciu
+Subversion in the right-click menu	Subversion v ponuke pravého tlačidla
+Suggested for removal	Navrhnuté na odstránenie
+Suggested for this PC	Návrhy pre tento počítač
+Suggestions for this PC, picked from its hardware and what you use	Návrhy pre tento počítač, vybrané podľa hardvéru a toho, čo používate
+Surface device settings	Nastavenia zariadení Surface
+Switches between Node.js versions	Prepína verzie Node.js
+Switches between tool versions	Prepína verzie nástrojov
+Switches light and dark by the hour	Prepína svetlý a tmavý motív podľa času
+Switches speakers with a shortcut	Prepína reproduktory klávesovou skratkou
+Synchronise the clock	Synchronizovať hodiny
+Syncs files with a company server. No use at home.	Synchronizuje súbory s firemným serverom. Doma nanič.
+Syncs folders between devices without a cloud	Synchronizuje priečinky medzi zariadeniami bez cloudu
+Syncs with your own server	Synchronizuje s vaším serverom
+Sysmon	Sysmon
+System	Systém
+System Information	Systémové informácie
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Systémové súbory, ktoré boli nahradené. Používa DISM, trvá 5 až 20 minút.
+System monitor in the terminal	Monitor systému v termináli
+System properties	Vlastnosti systému
+System registry	Register systému
+System registry, 32-bit	Register systému, 32-bitový
+TFTP client	Klient TFTP
+Tabs live in a side bar with spaces	Karty na boku, s priestormi
+Tabs, panels and shortcuts are all adjustable	Karty, panely a skratky plne nastaviteľné
+Takes	Trvá
+Takes about a minute. Last one: {0}	Trvá asi minútu. Naposledy: {0}
+Takes about a minute. Settings can be undone without it.	Trvá asi minútu. Nastavenia sa dajú vrátiť aj bez neho.
+Takes effect	Prejaví sa
+Task Manager with far more detail	Správca úloh s oveľa viac podrobnosťami
+Task automation	Automatizácia úloh
+Taskbar	Panel úloh
+Taskbar buttons, windows and notifications	Tlačidlá panela úloh, okná a oznámenia
+Taskbar shortcut	Odkaz na paneli úloh
+Taskbar, Start and window switcher in Rust	Panel úloh, Štart a prepínač okien v Ruste
+Taskbars and wallpapers for several monitors	Panely úloh a tapety pre viac monitorov
+Tasks for teams	Úlohy pre tímy
+Teaches programming to children	Učí deti programovať
+Team chat sorted by topic	Tímový čet podľa tém
+Team chat you can host yourself	Tímový čet na vlastnom serveri
+Teams (personal)	Teams (osobné)
+Technical details	Technické podrobnosti
+Telegram client with extra options	Klient Telegramu s ďalším nastavením
+Tells you if a Windows update turns something back on.	Upozorní vás, keď aktualizácia Windows niečo znova zapne.
+Telnet client	Klient Telnet
+Temperatures, fans and voltages	Teploty, ventilátory a napätia
+Temperatures, voltages and fans	Teploty, napätia a ventilátory
+Temporary files	Dočasné súbory
+Terminal and files over SSH	Terminál a súbory cez SSH
+Terminal drawn by the graphics card	Terminál, ktorý kreslí grafická karta
+Terminal editor that works without setup	Editor v termináli, funguje bez nastavovania
+Terminal with AI and blocks	Terminál s AI a blokmi
+Terminal with add-ons	Terminál s rozšíreniami
+Terminal with tabs	Terminál s kartami
+Terminal with tabs and SSH	Terminál s kartami a SSH
+Terminal with tabs and splits	Terminál s kartami a panelmi
+Tessellation	Teselácia
+Test	Test
+Test again	Testovať znova
+Tests stability under full load	Skúša stabilitu pri plnej záťaži
+Tests the graphics card under full load	Skúša grafickú kartu pri plnej záťaži
+Tests web APIs	Skúša webové API
+Tests web APIs, works offline	Skúša webové API, funguje bez internetu
+Tests your router, the internet and any address you type	Otestuje váš router, internet a ľubovoľnú zadanú adresu
+Text and interface size	Veľkosť textu a rozhrania
+Text editor	Textový editor
+Text editor with tabs	Textový editor s kartami
+Text editor you can reprogram	Textový editor, ktorý môžete preprogramovať
+Texture filtering	Filtrovanie textúr
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS tohto počítača sa nedá otvoriť z Windows. Použite kláves, ktorý sa ukáže pri štarte.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Odinštalátor Edge skončil s kódom {0}, Edge tu stále je.
+The ISO is ready	ISO je hotové
+The NVIDIA driver refused the change (code {0}).	Ovládač NVIDIA zmenu odmietol (kód {0}).
+The NVIDIA driver wants administrator rights for this.	Ovládač NVIDIA na to vyžaduje práva správcu.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Odinštalátor OneDrivu vrátil kód {0}, ale OneDrive je stále nainštalovaný.
+The PC has to restart before this can be installed.	Skôr než sa to dá nainštalovať, počítač sa musí reštartovať.
+The PC restarts 30 seconds after you confirm. Save your work first.	Počítač sa reštartuje 30 sekúnd po potvrdení. Najprv si uložte prácu.
+The PC restarts in 30 seconds	Počítač sa reštartuje o 30 sekúnd
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	Katalóg WinGet nie je dostupný. Ak sa to opakuje, použite Preinštalovať WinGet vo Funkciách a opravách.
+The Windows 10 menu, your own programs and lines you don't need	Ponuka z Windows 10, vaše programy a riadky, ktoré nepotrebujete
+The Windows image is healthy.	Obraz Windows je v poriadku.
+The Windows image was repaired.	Obraz Windows bol opravený.
+The administrator part stopped early (code {0}).	Časť s právami správcu skončila predčasne (kód {0}).
+The app loads a little slower the first time.	Aplikácia sa prvýkrát načíta o niečo pomalšie.
+The base for WSL 2 and Android emulators.	Základ pre WSL 2 a emulátory Androidu.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Zmizne samotný prehliadač. WebView2 zostane, záložky a heslá zostanú na disku.
+The browser that comes with Windows	Prehliadač dodávaný s Windows
+The built-in Remote Desktop stays	Vstavaná Vzdialená pracovná plocha zostane
+The classic music player	Klasický hudobný prehrávač
+The commands mount, showmount and nfsadmin.	Príkazy mount, showmount a nfsadmin.
+The disk is full.	Disk je plný.
+The download address answered with error {0}.	Adresa na stiahnutie odpovedala chybou {0}.
+The download broke off, error {0}. Check the internet connection.	Sťahovanie sa prerušilo, chyba {0}. Skontrolujte pripojenie na internet.
+The download broke off. Check the internet connection.	Sťahovanie sa prerušilo. Skontrolujte pripojenie na internet.
+The downloaded archive couldn't be opened.	Stiahnutý archív sa nepodarilo otvoriť.
+The downloaded file didn't pass the security check, so it wasn't opened.	Stiahnutý súbor neprešiel bezpečnostnou kontrolou, preto sa neotvoril.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Stiahnutý súbor nie je ten, ktorý sa overoval, preto sa neotvoril. Vydavateľ ho možno práve aktualizoval, skúste to neskôr.
+The driver goes back to how it was before RustDebloat.	Ovládač sa vráti do stavu pred RustDebloatom.
+The driver is set up for speed.	Ovládač je nastavený na rýchlosť.
+The driver is set up for the best picture.	Ovládač je nastavený na najlepší obraz.
+The driver uses its own values.	Ovládač používa vlastné hodnoty.
+The extras in Edge, Chrome, Brave and Firefox	Doplnky v Edge, Chrome, Brave a Firefoxe
+The first measurement, from {0}, is replaced by how the PC is now.	Prvé meranie z {0} sa nahradí súčasným stavom počítača.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Prvá časť funguje vždy. Zvyšok funguje, keď hru spustíte tlačidlom Hrať alebo odkazom, a skončí sa jej zatvorením.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Priečinok {0} nevytvoril správca. Pozrite sa dovnútra a odstráňte ho.
+The game goes first when background apps want the processor too.	Hra má prednosť, keď procesor chcú aj aplikácie na pozadí.
+The graphics driver didn't answer.	Grafický ovládač neodpovedal.
+The graphics driver refused the change (code {0}).	Grafický ovládač zmenu odmietol (kód {0}).
+The group that DirectPlay belongs to.	Skupina, do ktorej patrí DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	História sa zachová, takže po novej inštalácii môžete nastavenia stále vrátiť.
+The leftover record is damaged	Záznam o zvyškoch je poškodený
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Zoznam sa vyprázdni. Nastavenia zostanú, ako sú, a stále ich môžete vrátiť na ich stránkach.
+The list opens by itself in a few seconds.	Zoznam sa o niekoľko sekúnd otvorí sám.
+The most customizable file manager	Správca súborov s najviac možnosťami nastavenia
+The most frames a game may draw per second	Najviac snímok, ktoré smie hra vykresliť za sekundu
+The most widely used browser	Najpoužívanejší prehliadač
+The new ISO file isn't complete.	Nový súbor ISO nie je úplný.
+The newest Node.js	Najnovší Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Najnovšie vydanie sa stiahne zo stránky projektu, porovná s tamojším kontrolným súčtom a spustí.
+The newest versions are installed. Installing means you accept each app's licence terms.	Nainštalujú sa najnovšie verzie. Inštaláciou prijímate licenčné podmienky každej aplikácie.
+The old F8 menu, registry backup, restart into the BIOS	Stará ponuka F8, záloha registra, reštart do BIOSu
+The old page for printers and connected devices	Stará stránka tlačiarní a pripojených zariadení
+The old player from Windows 7. Some games open their videos with it.	Starý prehrávač z Windows 7. Niektoré hry v ňom otvárajú svoje videá.
+The old script editor. No longer developed.	Starý editor skriptov. Už sa nevyvíja.
+The old settings window with every classic page	Staré okno nastavení so všetkými klasickými stránkami
+The old uninstall list	Starý zoznam odinštalovania
+The open source base of Chrome	Otvorený základ Chromu
+The part of the NFS client that connects drives.	Časť klienta NFS, ktorá pripája jednotky.
+The plan file changed after permission was given, stopped for safety.	Súbor plánu sa po udelení povolenia zmenil, z bezpečnostných dôvodov zastavené.
+The program is open. Close it and try again.	Program je otvorený. Zavrite ho a skúste to znova.
+The program is open. Close it before removing.	Program je otvorený. Pred odstránením ho zavrite.
+The program is open. It is skipped unless you close it.	Program je otvorený. Ak ho nezavriete, preskočí sa.
+The program no longer appears to be installed.	Program už podľa všetkého nie je nainštalovaný.
+The program stays, it just won't start with Windows.	Program zostane, len sa nebude spúšťať s Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Vydavateľ túto verziu stiahol a WinGet ešte novú nepozná. Skúste to o pár dní.
+The same as Suggested for this PC on Home	To isté ako Návrhy pre tento počítač na stránke Domov
+The settings you applied stay as they are. To turn them back, undo them in History first.	Použité nastavenia zostanú, ako sú. Ak ich chcete vrátiť, urobte to najprv v Histórii.
+The ssh and scp commands for connecting to servers.	Príkazy ssh a scp na pripojenie k serverom.
+The sync app goes. Your OneDrive folder and its files stay.	Zmizne synchronizačná aplikácia. Priečinok OneDrive a jeho súbory zostanú.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Odinštalátor skončil s kódom {0}, ale program je stále nainštalovaný. Ak ste ho nezrušili, zavrite program a skúste to znova.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Odinštalátor neskončil do 10 minút, možno ešte beží.
+The uninstaller said it was done but Edge is still there.	Odinštalátor ohlásil dokončenie, ale Edge tu stále je.
+The update history list in Settings starts empty. Installed updates stay.	História aktualizácií v Nastaveniach začne prázdna. Nainštalované aktualizácie zostanú.
+The whole folder goes to the Recycle Bin: {0}	Do Koša ide celý priečinok: {0}
+Then you pick which of its leftovers to delete.	Potom vyberiete, ktoré zvyšky odstrániť.
+There is no NVIDIA driver on this PC.	V tomto počítači nie je ovládač NVIDIA.
+There is no internet connection.	Nie je pripojenie na internet.
+There is no version of it for this PC.	Pre tento počítač nie je žiadna verzia.
+There isn't enough memory.	Nie je dosť pamäte.
+They are answered with no.	Odpovie sa na ne nie.
+Things that interrupt games or affect frame rate	Veci, ktoré prerušujú hry alebo ovplyvňujú snímkovú frekvenciu
+This PC	Tento počítač
+This doesn't bring back removed apps.	Odstránené aplikácie to nevráti.
+This isn't a RustDebloat file.	Toto nie je súbor RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	Toto nie je inštalačné ISO Windows 10 alebo 11.
+This isn't a network backup of RustDebloat.	Toto nie je záloha siete z RustDebloatu.
+This isn't a program list of RustDebloat.	Toto nie je zoznam programov z RustDebloatu.
+This name is already in the list.	Tento názov už v zozname je.
+This program can't be added.	Tento program sa nedá pridať.
+This wasn't set with RustDebloat, so it stays.	Toto nenastavil RustDebloat, takže to zostane.
+Thumbnail cache	Vyrovnávacia pamäť miniatúr
+Thunderbird with extra fixes	Thunderbird s ďalšími opravami
+Tiles windows by itself	Sám skladá okná vedľa seba
+Tiling window manager by shortcut	Skladá okná klávesovými skratkami
+Time zone and internet time	Časové pásmo a internetový čas
+Timed out	Čas vypršal
+Tiny and quick PDF reader	Maličká a rýchla čítačka PDF
+Tips	Tipy
+To be deleted from disk	Na odstránenie z disku
+To-do list	Zoznam úloh
+To-do list on all your devices	Zoznam úloh na všetkých zariadeniach
+To-do list with time tracking	Zoznam úloh s meraním času
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Zajtrajší Chrome, môže byť nestabilný
+Tools	Nástroje
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Nástroje: rýchlosť DNS, ping, súbor HOSTS, záloha siete, zoznam programov a ISO Windows
+Tor Browser's protection without the Tor network	Ochrana Tor Browsera bez siete Tor
+Torrent client with add-ons	Torrentový klient s rozšíreniami
+Torrent client without ads	Torrentový klient bez reklám
+Traffic priorities for server network cards.	Priority prevádzky pre serverové sieťové karty.
+Translates selected text and screenshots	Prekladá vybraný text a snímky obrazovky
+Translates text	Prekladá text
+Translator	Prekladač
+Travel	Cestovanie
+Try again	Skúsiť znova
+Tunes laptop processors	Ladí procesory notebookov
+Turn off	Vypnúť
+Turn off again	Znova vypnúť
+Turn off full screen optimisations	Vypnúť optimalizácie celej obrazovky
+Turn off {0}	Vypnúť {0}
+Turn off {0} feature|Turn off {0} features	Vypnúť {0} funkciu|Vypnúť {0} funkcie|Vypnúť {0} funkcií
+Turn off {0} program|Turn off {0} programs	Vypnúť {0} program|Vypnúť {0} programy|Vypnúť {0} programov
+Turn on	Zapnúť
+Turn on {0}	Zapnúť {0}
+Turn on {0} feature|Turn on {0} features	Zapnúť {0} funkciu|Zapnúť {0} funkcie|Zapnúť {0} funkcií
+Turn on {0} program|Turn on {0} programs	Zapnúť {0} program|Zapnúť {0} programy|Zapnúť {0} programov
+Turned back on: {0}	Znova zapnuté: {0}
+Turning off	Vypína sa
+Turning on	Zapína sa
+Turning the watch off	Vypína sa stráženie
+Turning the watch on	Zapína sa stráženie
+Turns in-game chat into text	Prevádza herný čet na text
+Turns off ads and telemetry, nothing you use daily goes missing.	Vypne reklamy a telemetriu, nezmizne nič, čo denne používate.
+Turns off interruptions, recording and background work during games.	Pri hraní vypne vyrušovanie, nahrávanie a prácu na pozadí.
+Turns speech into text on your PC	Prevádza reč na text vo vašom počítači
+Twitch chat client	Klient četu Twitch
+Two-step codes with a backup	Kódy pre dvojfázové prihlásenie so zálohou
+Type	Typ
+Type a site name, or an address and a name.	Zadajte názov webu, alebo adresu a meno.
+Type the address in numbers, for example 9.9.9.9.	Zadajte adresu v číslach, napríklad 9.9.9.9.
+Types long text from a short word	Napíše dlhý text podľa krátkeho slova
+Types saved texts for you	Napíše za vás uložené texty
+Types what you say	Píše, čo hovoríte
+Undo	Vrátiť
+Undo all	Vrátiť všetko
+Undo {0} setting|Undo {0} settings	Vrátiť {0} nastavenie|Vrátiť {0} nastavenia|Vrátiť {0} nastavení
+Undo: {0}	Vrátiť: {0}
+Undoing	Vracia sa
+Undone	Vrátené
+Unexpected location	Neočakávané umiestnenie
+Unexpected location, left alone: {0}	Neočakávané umiestnenie, ponechané: {0}
+Unexpected uninstall command: {0}	Neočakávaný príkaz na odinštalovanie: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Odinštalovať
+Uninstall RustDebloat	Odinštalovať RustDebloat
+Uninstall apps	Odinštalovať aplikácie
+Uninstall {0}	Odinštalovať {0}
+Uninstall {0} app|Uninstall {0} apps	Odinštalovať {0} aplikáciu|Odinštalovať {0} aplikácie|Odinštalovať {0} aplikácií
+Uninstaller	Odinštalátor
+Uninstaller is outside Program Files: {0}	Odinštalátor je mimo Program Files: {0}
+Uninstaller isn't where expected: {0}	Odinštalátor nie je tam, kde má byť: {0}
+Uninstalling	Odinštalúva sa
+Unity game engine versions	Verzie herného enginu Unity
+Unix and Linux computers print through this PC.	Unixové a linuxové počítače tlačia cez tento počítač.
+Unknown	Neznáme
+Unknown cleanup	Neznáme čistenie
+Unknown program: {0}	Neznámy program: {0}
+Unlimited	Bez obmedzenia
+Unselect all	Zrušiť celý výber
+Unselect leftovers	Zrušiť výber zvyškov
+Update	Aktualizovať
+Update RustDebloat to {0}	Aktualizovať RustDebloat na {0}
+Update available	Je dostupná aktualizácia
+Update to {0}	Aktualizovať na {0}
+Update watch	Stráženie aktualizácií
+Update {0}	Aktualizovať {0}
+Update {0} app|Update {0} apps	Aktualizovať {0} aplikáciu|Aktualizovať {0} aplikácie|Aktualizovať {0} aplikácií
+Updates	Aktualizácie
+Updates drivers on Dell PCs	Aktualizuje ovládače počítačov Dell
+Updates drivers on Lenovo PCs	Aktualizuje ovládače počítačov Lenovo
+Updates kept to send to other PCs.	Aktualizácie uložené na odoslanie iným počítačom.
+Updating RustDebloat	Aktualizuje sa RustDebloat
+Updating apps	Aktualizujú sa aplikácie
+Updating {0}	Aktualizuje sa {0}
+Use the fast graphics card	Použiť rýchlu grafickú kartu
+Use the same switch, or Undo in History.	Použite rovnaký prepínač alebo Vrátiť v Histórii.
+Use this DNS	Použiť tento DNS
+Used by Git for very large repositories.	Používa ho Git pri veľmi veľkých repozitároch.
+Used to load firmware onto routers.	Slúži na nahrávanie firmvéru do routerov.
+User accounts	Používateľské účty
+User registry	Register používateľa
+VPN	VPN
+VPN client of AirVPN	Klient VPN pre AirVPN
+VPN on your own server	VPN na vlastnom serveri
+VPN with a free plan	VPN s tarifou zadarmo
+VPN without an account	VPN bez účtu
+VPN without an e-mail address	VPN bez e-mailovej adresy
+VS Code without Microsoft telemetry	VS Code bez telemetrie Microsoftu
+VS Code-based editor with AI	Editor s AI na základe VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Anticheat hry Valorant. Ak je vypnutý, hra sa nemusí spustiť.
+Values it changes	Hodnoty, ktoré mení
+Values restored by undo	Hodnoty obnovené vrátením
+Values that will change	Hodnoty, ktoré sa zmenia
+Vector animation	Vektorová animácia
+Vector drawing	Vektorové kreslenie
+Version	Verzia
+Version control	Správa verzií
+Version control that works with Git	Správa verzií, ktorá funguje s Gitom
+Version {0}	Verzia {0}
+Version {0}, you have {1}	Verzia {0}, máte {1}
+Very fast Python package manager	Veľmi rýchly správca balíkov Pythonu
+Very fast image viewer	Veľmi rýchly prehliadač obrázkov
+Very fast text editor	Veľmi rýchly textový editor
+Very large	Veľmi veľké
+Video	Video
+Video editor	Editor videa
+Video meetings	Videoschôdze
+Video meetings without an account	Videoschôdze bez účtu
+Video player	Videoprehrávač
+Video player driven by the keyboard	Videoprehrávač ovládaný klávesnicou
+Video player that remembers every setting	Videoprehrávač, ktorý si pamätá každé nastavenie
+Video player with many settings	Videoprehrávač s mnohými možnosťami nastavenia
+Videos	Videá
+Views and edits databases	Prezeranie a úprava databáz
+Views and sorts almost every image format	Prezerá a triedi takmer každý obrázok
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuálne počítače zo súborov
+Virtual machines from the command line	Virtuálne počítače z príkazového riadka
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox a VMware sa spomalia a niektoré anticheaty sa sťažujú.
+VirtualBox and VMware get slower while it's on.	VirtualBox a VMware sú so zapnutou funkciou pomalšie.
+Virtualization	Virtualizácia
+Voice servers with low delay	Hlasové servery s malým oneskorením
+Voice, text and screen sharing with friends	Hlas, text a zdieľanie obrazovky s priateľmi
+Voicemeeter with the most channels	Voicemeeter s najviac kanálmi
+Volume for each program from the tray	Hlasitosť každého programu z oblasti oznámení
+WMIC command	Príkaz WMIC
+Waiting	Čaká sa
+Waiting for the Windows permission prompt	Čaká sa na povolenie vo Windows
+WannaCry spread through this. Turn it off again once you're done.	Šíril sa tadiaľto WannaCry. Keď skončíte, znova to vypnite.
+Warmer screen colours at night	Teplejšie farby obrazovky v noci
+Watch films in sync with friends	Filmy s priateľmi v rovnakej chvíli
+Watch is off	Stráženie je vypnuté
+Watch is on	Stráženie je zapnuté
+Watches the health of drives	Stráži zdravie diskov
+Weather	Počasie
+Web server (IIS)	Webový server (IIS)
+Web-based mail with ads	Webová pošta s reklamami
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Zdá sa, že chýba aj WebView2. Ak sa niektoré aplikácie neotvoria, preinštalujte ho z microsoft.com.
+Webcam app	Aplikácia webkamery
+What Windows and Microsoft apps collect about you	Čo o vás zhromažďujú Windows a aplikácie Microsoftu
+What it does	Čo robí
+What it's for	Na čo slúži
+What this PC's BIOS is set to, and a restart straight into it	Ako je nastavený BIOS tohto počítača a reštart priamo doň
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Čo vyberiete, ide do Koša, miesto sa uvoľní po jeho vysypaní.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Čo je tu, sa nikdy nevyberie, neodstráni ani nezmení a čistenie sa týchto priečinkov nedotkne. Pridáte to zapnutím Chrániť v podrobnostiach aplikácie alebo nastavenia. Vlastný odinštalátor programu tento zoznam nepozná.
+What's new	Čo je nové
+When GitHub is busy, you see when to try again and new versions are still found	Keď je GitHub vyťažený, uvidíte, kedy to skúsiť znova, a nové verzie sa aj tak nájdu
+When and how updates arrive	Kedy a ako prichádzajú aktualizácie
+When removed	Po odstránení
+When turned off	Po vypnutí
+When turned on	Po zapnutí
+Whether frames wait for the screen	Či snímky čakajú na obrazovku
+Whether the card may slow down during a game	Či smie karta počas hry spomaliť
+Which program uses the CPU, disk and network	Ktorý program používa CPU, disk a sieť
+While you play	Keď hráte
+Whiteboard for teaching	Tabuľa na vyučovanie
+Whole Windows shell in Rust: taskbar, files, search	Celý shell Windows v Ruste: panel úloh, súbory, hľadanie
+Widget content	Obsah widgetov
+Widget panel	Panel widgetov
+Widget platform	Platforma widgetov
+Widgets	Widgety
+Wikipedia without internet	Wikipédia bez internetu
+Will be applied	Použije sa
+Will be cleaned	Vyčistí sa
+Will be installed	Nainštaluje sa
+Will be removed	Odstráni sa
+Will be removed from startup	Odstráni sa zo spúšťania
+Will be turned off	Vypne sa
+Will be turned on	Zapne sa
+Will be undone	Vráti sa
+Will be updated	Aktualizuje sa
+Win+G panel and clip recording	Panel Win+G a nahrávanie klipov
+Win+Shift+S relies on it	Závisí od toho Win+Shift+S
+WinGet isn't on this PC	WinGet v tomto počítači nie je
+WinGet isn't on this PC.	WinGet v tomto počítači nie je.
+WinGet stopped with error {0}.	WinGet skončil s chybou {0}.
+WinGet, Microsoft's app catalogue	WinGet, katalóg aplikácií Microsoftu
+Window for Git	Okno pre Git
+Window for Kubernetes	Okno pre Kubernetes
+Window for MongoDB	Okno pre MongoDB
+Window for MySQL	Okno pre MySQL
+Window for Neovim with smooth scrolling	Okno pre Neovim s plynulým posunom
+Window for PostgreSQL	Okno pre PostgreSQL
+Window for Syncthing	Okno pre Syncthing
+Window for WinGet and other package managers	Okno pre WinGet a ďalších správcov balíkov
+Window for yt-dlp	Okno pre yt-dlp
+Window layouts, colour picker, key remapping	Rozloženia okien, kvapkadlo, premapovanie klávesov
+Windows 10 look	Vzhľad Windows 10
+Windows 10 or 11 ISO	ISO Windows 10 alebo 11
+Windows Firewall	Brána Windows Firewall
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	ISO Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player (starší)
+Windows Sandbox	Izolovaný priestor Windows
+Windows Subsystem for Linux (WSL)	Subsystém Windows pre Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows nemohol stiahnuť potrebné súbory. Skontrolujte pripojenie na internet a či nie je vypnutá služba Windows Update.
+Windows couldn't open this ISO file.	Windows nemohol tento súbor ISO otvoriť.
+Windows default: {0}	Predvolené vo Windows: {0}
+Windows didn't accept the change	Windows zmenu neprijal
+Windows didn't list its features.	Windows nevypísal svoje funkcie.
+Windows didn't remove it	Windows ho neodstránil
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows neoznámil, kde sú vaše osobné priečinky, preto sa nič neodstránilo.
+Windows doesn't allow this account name.	Windows tento názov účtu nepovoľuje.
+Windows doesn't start the game on the power saving one.	Windows hru nespustí na tej úspornej.
+Windows feature	Funkcia Windows
+Windows forgets the site addresses it remembered and asks for them again.	Windows zabudne uložené adresy webov a vyžiada si ich znova.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows ešte nezmeral žiadne prihlásenie. Reštartujte počítač a skúste to znova.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows sa nainštaluje s menej otázkami a pri prvom prihlásení je už nastavený.
+Windows introduction	Úvod do Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows znova uchováva kópiu registra v System32\config\RegBack. Od roku 2018 je to predvolene vypnuté.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows sa sem pozerá skôr, než sa opýta DNS. Zadajte web, ktorý chcete zablokovať, alebo adresu a meno.
+Windows may ask for permission again for some of them.	Windows môže pri niektorých z nich znova žiadať o povolenie.
+Windows may download the files it needs from Windows Update.	Windows môže potrebné súbory stiahnuť zo služby Windows Update.
+Windows music and video player	Prehrávač hudby a videa vo Windows
+Windows search reads the text in scanned fax and TIFF files.	Hľadanie Windows číta text v naskenovaných faxoch a súboroch TIFF.
+Windows settings	Nastavenia Windows
+Windows startup	Spúšťanie Windows
+Windows temp folder	Dočasný priečinok Windows
+Windows throws the index away and builds it again in the background.	Windows zahodí index a na pozadí ho vytvorí znova.
+Windows troubleshooters use it	Používajú ho riešitelia problémov Windows
+Windows turned these back on: {0}.	Windows znova zapol tieto nastavenia: {0}.
+Windows will ask for permission once.	Windows raz požiada o povolenie.
+With side effects	S vedľajšími účinkami
+Without it Minecraft and Game Pass games won't open	Bez toho sa neotvoria Minecraft a hry z Game Passu
+Without it games with Xbox sign-in can't open invites	Bez toho hry s prihlásením Xbox neotvoria pozvánky
+Won't work without it: {0}.	Bez toho nebude fungovať: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, vyžaduje licenciu
+Work Folders	Pracovné priečinky
+Work and personal meetings	Pracovné aj osobné stretnutia
+Works on several Git branches at once	Pracuje na viacerých vetvách Gitu naraz
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Oplatí sa pred preinštalovaním alebo pred skúšaním sieťových nastavení, aby ste ich nemuseli zadávať znova.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Zapíšte ho na USB disk a spustite z neho počítač. Inštalácia vymaže len disk, ktorý tam vyberiete.
+Writes change lists from Git	Píše zoznamy zmien z Gitu
+Writes every program start and connection to the event log.	Zapisuje každé spustenie programu a pripojenie do denníka udalostí.
+Writes images to USB and SD cards	Zapisuje obrazy na USB kľúče a karty SD
+Writes sheet music	Píše noty
+Writes systems for Raspberry Pi	Zapisuje systémy pre Raspberry Pi
+Writing for studies and research	Písanie do školy a pre výskum
+Written in Rust	Napísané v Ruste
+XMPP chat client	Klient četu XMPP
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Sú nainštalované hry Xbox: aplikácie a služby Xbox zostanú
+Xbox in-game overlay	Prekrytie Xbox v hrách
+Xbox in-game windows	Okná Xbox v hrách
+Xbox sign-in	Prihlásenie Xbox
+Xbox speech to text	Prevod reči na text Xbox
+Yes	Áno
+You added this game	Túto hru ste pridali vy
+You already have a preset with this name.	Predvoľbu s týmto názvom už máte.
+You can change it later in Options.	Neskôr to môžete zmeniť v Možnostiach.
+You can find it in the Start menu. It tells you when a new version is out.	Nájdete ho v ponuke Štart. Upozorní vás, keď vyjde nová verzia.
+You cancelled it, or permission wasn't given.	Zrušili ste to alebo nebolo udelené povolenie.
+You cancelled, the program is still installed.	Zrušili ste to, program je stále nainštalovaný.
+You have Xbox games installed, they need this.	Máte nainštalované hry Xbox, tie to potrebujú.
+You have a printer set up, it would stop printing.	Máte nastavenú tlačiareň, prestala by tlačiť.
+You have the newest version.	Máte najnovšiu verziu.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Máte {0}. Nová sa stiahne z GitHubu, porovná s tamojším kontrolným súčtom a otvorí namiesto tejto.
+You play games: the gaming settings are in	Hráte hry: herné nastavenia sú zahrnuté
+You stopped it. The rest wasn't installed.	Zastavili ste to. Zvyšok sa nenainštaloval.
+You stopped waiting, the uninstaller may still be running.	Prestali ste čakať, odinštalátor možno ešte beží.
+YouTube Music in its own window	YouTube Music vo vlastnom okne
+YouTube without ads or an account	YouTube bez reklám a účtu
+Your DNS	Vaše DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Váš súbor HOSTS je veľmi dlhý zoznam. Upravte ho radšej v Poznámkovom bloku.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Adresy, DNS, proxy a súbor HOSTS sa uložia do jedného súboru. Keď ich budete chcieť späť, otvorte ho tu.
+Your devices in one private network	Vaše zariadenia v jednej súkromnej sieti
+Your files are no longer backed up to the cloud.	Vaše súbory sa už nezálohujú do cloudu.
+Your files are still there: {0}	Vaše súbory sú stále tu: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Výrobca neuvádza žiadny spôsob, ako to urobiť z Windows. Vynútenie môže počítač znefunkčniť, preto RustDebloat len číta.
+Your own	Vaše
+Your own film library on every device	Vaše filmy na každom zariadení
+Your own plan comes back when the game closes.	Po zatvorení hry sa vráti váš vlastný plán.
+Your own programs in the menu	Vaše programy v ponuke
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Vaše programy v ponuke pravého tlačidla. Vo Windows 11 sú pod Zobraziť ďalšie možnosti, ak nepoužívate klasickú ponuku.
+Your own shortcuts and small scripts	Vlastné klávesové skratky a malé skripty
+Your preset, {0}	Vaša predvoľba, {0}
+Your router	Váš router
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Priečinok {0} je vnútri OneDrivu. Najprv v nastaveniach OneDrivu zastavte zálohovanie, aby sa súbory vrátili na svoje miesto.
+Zig language	Jazyk Zig
+Zooms and draws during presentations	Približuje a kreslí pri prezentáciách
+adb and fastboot for Android	adb a fastboot pre Android
+already {0}	už {0}
+and {0} more	a {0} ďalších
+automatic	automaticky
+checking	kontroluje sa
+delayed	odložene
+disk cleanup	čistenie disku
+driver default	predvolené podľa ovládača
+empty	prázdne
+example.com, or 192.168.1.5 nas	example.com alebo 192.168.1.5 nas
+high	vysoká
+jitter {0}	jitter {0}
+low	nízka
+manual	ručne
+measuring	meria sa
+medium	stredná
+no answer	bez odpovede
+none	žiadny
+not noticeable	nebadateľné
+not on this PC	nie je v tomto počítači
+not open	nie je otvorené
+not with this tool	týmto nástrojom nie
+off	vypnuté
+on	zapnuté
+pauses {0} app|pauses {0} apps	pozastaví {0} aplikáciu|pozastaví {0} aplikácie|pozastaví {0} aplikácií
+since {0}	od {0}
+system	systém
+the name doesn't match the program, look inside first	názov nezodpovedá programu, najprv sa pozrite dovnútra
+this may be the only copy of your data	môže to byť jediná kópia vašich údajov
+unreadable	nečitateľné
+was {0}	bolo {0}
+your game saves may be here	môžu tu byť vaše uložené hry
+{0} (file missing)	{0} (súbor chýba)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} modul na {2} MT/s|{0} GB, {1} moduly na {2} MT/s|{0} GB, {1} modulov na {2} MT/s
+{0} Windows feature|{0} Windows features	{0} funkcia Windows|{0} funkcie Windows|{0} funkcií Windows
+{0} and {1} more	{0} a {1} ďalších
+{0} app installed|{0} apps installed	{0} aplikácia nainštalovaná|{0} aplikácie nainštalované|{0} aplikácií nainštalovaných
+{0} app to install|{0} apps to install	{0} aplikácia na inštaláciu|{0} aplikácie na inštaláciu|{0} aplikácií na inštaláciu
+{0} app to remove|{0} apps to remove	{0} aplikácia na odstránenie|{0} aplikácie na odstránenie|{0} aplikácií na odstránenie
+{0} app to update|{0} apps to update	{0} aplikácia na aktualizáciu|{0} aplikácie na aktualizáciu|{0} aplikácií na aktualizáciu
+{0} app uninstalled|{0} apps uninstalled	{0} aplikácia odinštalovaná|{0} aplikácie odinštalované|{0} aplikácií odinštalovaných
+{0} app updated|{0} apps updated	{0} aplikácia aktualizovaná|{0} aplikácie aktualizované|{0} aplikácií aktualizovaných
+{0} applied	Použité: {0}
+{0} apps, {1} on this PC	Aplikácií: {0}, v tomto počítači: {1}
+{0} app|{0} apps	{0} aplikácia|{0} aplikácie|{0} aplikácií
+{0} can be freed: {1}	Dá sa uvoľniť {0}: {1}
+{0} can't be removed right now	{0} sa teraz nedá odstrániť
+{0} change made|{0} changes made	Vykonaná {0} zmena|Vykonané {0} zmeny|Vykonaných {0} zmien
+{0} change|{0} changes	{0} zmena|{0} zmeny|{0} zmien
+{0} cleanup	Čistenie: {0}
+{0} document deleted|{0} documents deleted	{0} dokument odstránený|{0} dokumenty odstránené|{0} dokumentov odstránených
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} uvádza, ako ich zmeniť vo firemných počítačoch, ale líši sa to podľa modelu, preto RustDebloat len číta.
+{0} done, the rest stopped	Hotovo: {0}, zvyšok sa zastavil
+{0} done, {1} failed	Hotovo: {0}, zlyhalo: {1}
+{0} entry|{0} entries	{0} položka|{0} položky|{0} položiek
+{0} features on	Zapnutých funkcií: {0}
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} súbor sa nepodarilo odstrániť, možno ho používa iný program.|{0} súbory sa nepodarilo odstrániť, možno ich používa iný program.|{0} súborov sa nepodarilo odstrániť, možno ich používa iný program.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} súbor je len v cloude a v tomto počítači sa neotvorí. Najprv kliknite na priečinok pravým tlačidlom a zvoľte 'Vždy ponechať v tomto zariadení', alebo ho stiahnite z onedrive.com.|{0} súbory sú len v cloude a v tomto počítači sa neotvoria. Najprv kliknite na priečinok pravým tlačidlom a zvoľte 'Vždy ponechať v tomto zariadení', alebo ich stiahnite z onedrive.com.|{0} súborov je len v cloude a v tomto počítači sa neotvorí. Najprv kliknite na priečinok pravým tlačidlom a zvoľte 'Vždy ponechať v tomto zariadení', alebo ich stiahnite z onedrive.com.
+{0} file type entry|{0} file type entries	{0} položka typu súboru|{0} položky typov súborov|{0} položiek typov súborov
+{0} file|{0} files	{0} súbor|{0} súbory|{0} súborov
+{0} firewall rule|{0} firewall rules	{0} pravidlo firewallu|{0} pravidlá firewallu|{0} pravidiel firewallu
+{0} free	Voľné: {0}
+{0} free of {1}	Voľné: {0} z {1}
+{0} freed	Uvoľnené: {0}
+{0} freed, {1} files in use were left	Uvoľnené: {0}, ponechané používané súbory: {1}
+{0} game|{0} games	{0} hra|{0} hry|{0} hier
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	Na {0} sú chyby, ktorých oprava vyžaduje reštart. Spustite chkdsk {0} /spotfix ako správca.
+{0} installed	Nainštalované: {0}
+{0} is a link, not safe.	{0} je odkaz, nie je to bezpečné.
+{0} is on your protection list, left alone	{0} je na vašom zozname ochrany, ponechané
+{0} is protected	{0} je chránené
+{0} is set up: printing stays on	Je nastavená {0}: tlač zostane zapnutá
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} položka odstránená, {1} je v Koši.|{0} položky odstránené, {1} je v Koši.|{0} položiek odstránených, {1} je v Koši.
+{0} item deleted.|{0} items deleted.	{0} položka odstránená.|{0} položky odstránené.|{0} položiek odstránených.
+{0} item selected, {1}|{0} items selected, {1}	Vybraná {0} položka, {1}|Vybrané {0} položky, {1}|Vybraných {0} položiek, {1}
+{0} item selected|{0} items selected	Vybraná {0} položka|Vybrané {0} položky|Vybraných {0} položiek
+{0} item under 1 MB|{0} items under 1 MB	{0} položka pod 1 MB|{0} položky pod 1 MB|{0} položiek pod 1 MB
+{0} item|{0} items	{0} položka|{0} položky|{0} položiek
+{0} left	Zostáva {0}
+{0} left nothing behind	{0} po sebe nič nenechal
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} zvyšok po odstránených programoch|{0} zvyšky po odstránených programoch|{0} zvyškov po odstránených programoch
+{0} leftovers	Zvyšky po {0}
+{0} leftovers: {1}	Zvyšky po {0}: {1}
+{0} line|{0} lines	{0} riadok|{0} riadky|{0} riadkov
+{0} may use it too	Môže ho používať aj {0}
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} presunuté do Koša
+{0} ms	{0} ms
+{0} of {1}	{0} z {1}
+{0} of {1} changed	Zmenené {0} z {1}
+{0} older lines aren't shown, they stay in the file.	Staršie riadky ({0}) sa nezobrazujú, zostávajú v súbore.
+{0} on	Zapnuté: {0}
+{0} on, {1} off	Zapnuté: {0}, vypnuté: {1}
+{0} paused	Pozastavené: {0}
+{0} program is missing|{0} programs are missing	Chýba {0} program|Chýbajú {0} programy|Chýba {0} programov
+{0} program turned off|{0} programs turned off	{0} program vypnutý|{0} programy vypnuté|{0} programov vypnutých
+{0} program turned on|{0} programs turned on	{0} program zapnutý|{0} programy zapnuté|{0} programov zapnutých
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Nainštalovaných programov: {0}, z toho ich WinGet vie vrátiť {1}. Uložte zoznam a po preinštalovaní ho otvorte, nainštaluje, čo chýba.
+{0} programs, was {1}	Programov: {0}, predtým {1}
+{0} program|{0} programs	{0} program|{0} programy|{0} programov
+{0} removed	Odstránené: {0}
+{0} result|{0} results	{0} výsledok|{0} výsledky|{0} výsledkov
+{0} s	{0} s
+{0} selected	Vybrané: {0}
+{0} setting applied|{0} settings applied	Použité {0} nastavenie|Použité {0} nastavenia|Použitých {0} nastavení
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} nastavenie sa dá zamerať na rýchlosť|{0} nastavenia sa dajú zamerať na rýchlosť|{0} nastavení sa dá zamerať na rýchlosť
+{0} setting on|{0} settings on	{0} nastavenie zapnuté|{0} nastavenia zapnuté|{0} nastavení zapnutých
+{0} setting undone|{0} settings undone	{0} nastavenie vrátené|{0} nastavenia vrátené|{0} nastavení vrátených
+{0} settings, {1} applied	Nastavení: {0}, použité: {1}
+{0} setting|{0} settings	{0} nastavenie|{0} nastavenia|{0} nastavení
+{0} startup program|{0} startup programs	{0} program pri spustení|{0} programy pri spustení|{0} programov pri spustení
+{0} value changed|{0} values changed	{0} hodnota zmenená|{0} hodnoty zmenené|{0} hodnôt zmenených
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} hodnota vybraná, zatiaľ nepoužitá|{0} hodnoty vybrané, zatiaľ nepoužité|{0} hodnôt vybraných, zatiaľ nepoužitých
+{0} was skipped because it is open.	{0} sa preskočil, lebo je otvorený.
+{0}% lost	Stratené {0} %
+{0}, in use	{0}, používa sa
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s času CPU a {2} práce s diskom pri poslednom prihlásení
+{0}. It goes to Home, next to the ready ones.	{0}. Zobrazí sa na stránke Domov vedľa hotových.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Súbor otvorte po čistej inštalácii Windows alebo v inom počítači. Skôr než sa použije, uvidíte všetko, čo obsahuje.
+{0}. Windows has no measurement for it.	{0}. Windows preto nemá meranie.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows to ukazuje len správcom, stlačte Prečítať vplyv na spustenie.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: nepodarilo sa zálohovať, ponechané. {1}
+{0}: done	{0}: hotovo
+725 apps to install, up from 209, with tabs for design and system tools	725 aplikácií na inštaláciu namiesto 209, s kartami pre dizajn a systémové nástroje
+32 languages, and the setup asks which one you want	32 jazykov a inštalácia sa opýta, ktorý chceš
+A drive that stops answering no longer keeps the window from opening	Disk, ktorý prestal odpovedať, už nebráni otvoreniu okna

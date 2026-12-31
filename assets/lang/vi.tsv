@@ -1,0 +1,2775 @@
+(Default)	(Mặc định)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay và các phần mà phần mềm cũ cần
+1 to 10 minutes	1 đến 10 phút
+10 to 40 minutes	10 đến 40 phút
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Vẽ kỹ thuật 2D
+30 seconds after you confirm. Save your work first.	30 giây sau khi bạn xác nhận. Hãy lưu công việc trước.
+3D Viewer	Trình xem 3D
+3D design for parts and machines	Thiết kế 3D chi tiết và máy móc
+3D modelling and animation	Dựng hình và hoạt hình 3D
+3D models for buildings	Mô hình 3D tòa nhà
+3D models written as code	Mô hình 3D viết bằng mã
+3D printing	In 3D
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip trong menu chuột phải của Windows 11
+8x	8x
+@accent-taskbar.desc	Chúng lấy màu bạn đã chọn trong Windows. Hoạt động với thanh tác vụ tối.
+@accent-taskbar.name	Màu nhấn trên Start và thanh tác vụ
+@accent-titles.desc	Bạn thấy ngay cửa sổ nào đang ở phía trước.
+@accent-titles.name	Màu nhấn trên thanh tiêu đề
+@accent-wallpaper.desc	Windows chọn màu mới khi hình thay đổi.
+@accent-wallpaper.name	Lấy màu nhấn từ hình nền
+@account-reminders.desc	Thông báo tài khoản Microsoft trong Start và Cài đặt biến mất.
+@account-reminders.name	Tắt nhắc nhở về tài khoản
+@activity-history.desc	Tệp và trang web bạn mở không được gửi tới tài khoản của bạn.
+@activity-history.name	Tắt lịch sử hoạt động
+@advertising-id.desc	Ứng dụng không thấy số chung mà quảng cáo dùng để nhận ra bạn.
+@advertising-id.name	Tắt ID quảng cáo
+@ai-service.desc	WSAIFabricSvc chỉ chạy khi cần, không chạy từ lúc khởi động.
+@ai-service.name	Không tự khởi động dịch vụ AI
+@ai-service.use	Dịch vụ thành phần AI nằm trong bộ nhớ từ lúc khởi động. Khi nó chỉ chạy lúc có chương trình yêu cầu, phần RAM đó được để trống.
+@ai-settings-page.desc	Trang thành phần AI không hiện ra.
+@ai-settings-page.name	Ẩn trang AI trong Cài đặt
+@alt-tab-old.desc	Biểu tượng nhỏ không có ảnh xem trước, như trong Windows XP. Mở ngay lập tức.
+@alt-tab-old.name	Dùng danh sách Alt+Tab cũ
+@alt-tab-tabs.desc	Danh sách chỉ có cửa sổ.
+@alt-tab-tabs.name	Không hiện thẻ trong Alt+Tab
+@amd-aniso-16.desc	Nét nhất, trên card hiện đại gần như không tốn gì.
+@amd-aniso-16.name	Lọc dị hướng 16x
+@amd-aniso-8.desc	Sàn và tường ở xa vẫn sắc nét.
+@amd-aniso-8.name	Lọc dị hướng 8x
+@amd-aniso-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@amd-aniso-game.name	Để trò chơi quyết định lọc dị hướng
+@amd-chill-off.desc	Trò chơi vẽ được bao nhiêu khung hình thì vẽ bấy nhiêu.
+@amd-chill-off.name	Tắt Radeon Chill
+@amd-chill-on.breaks	Không thể bật cùng Radeon Anti-Lag, và game bắn súng có cảm giác chậm hơn.
+@amd-chill-on.desc	Số khung hình giảm khi bạn không di chuyển.
+@amd-chill-on.name	Bật Radeon Chill
+@amd-chill-on.use	Card mát và êm hơn trong trò chơi chậm.
+@amd-lag-off.desc	Trò chơi tự quyết định chuẩn bị trước bao nhiêu khung hình.
+@amd-lag-off.name	Tắt Radeon Anti-Lag
+@amd-lag-on.breaks	Không thể bật cùng Radeon Chill.
+@amd-lag-on.desc	Bộ xử lý không chuẩn bị trước khung hình.
+@amd-lag-on.name	Bật Radeon Anti-Lag
+@amd-lag-on.use	Độ trễ từ chuột tới màn hình nhỏ hơn khi card đồ họa là phần chậm nhất.
+@amd-sync-off.desc	Việc xé hình chỉ do VSync quyết định.
+@amd-sync-off.name	Tắt Enhanced Sync
+@amd-sync-on.breaks	Chuyển động có thể không đều khi khung hình thấp.
+@amd-sync-on.desc	Không xé hình và độ trễ nhỏ khi số khung hình nhiều hơn hẳn mức màn hình hiện được.
+@amd-sync-on.name	Bật Enhanced Sync
+@amd-tess-8.breaks	Cạnh bo tròn trông thô hơn một chút.
+@amd-tess-8.desc	Bề mặt cong nhận ít tam giác hơn.
+@amd-tess-8.name	Giới hạn tessellation ở 8x
+@amd-tess-8.use	Có ích trong vài trò chơi cũ dùng nó quá mức. Ở trò khác gần như không khác biệt.
+@amd-tess-auto.desc	Driver có giá trị riêng cho từng trò chơi.
+@amd-tess-auto.name	Để AMD quyết định tessellation
+@amd-tess-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@amd-tess-game.name	Để trò chơi quyết định tessellation
+@amd-vsync-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@amd-vsync-game.name	Để trò chơi quyết định VSync
+@amd-vsync-off.breaks	Hình có thể bị xé trong cảnh nhanh.
+@amd-vsync-off.desc	Khung hình lên màn hình không phải chờ.
+@amd-vsync-off.name	Tắt VSync
+@amd-vsync-off.use	Độ trễ đầu vào nhỏ nhất, lựa chọn quen thuộc cho game bắn súng.
+@amd-vsync-on.breaks	Chuột có cảm giác trễ hơn, trừ khi dùng cùng FreeSync và giới hạn khung hình.
+@amd-vsync-on.desc	Không xé hình trong bất kỳ trò chơi nào.
+@amd-vsync-on.name	Bật VSync
+@animations.desc	Cửa sổ mở ngay lập tức, hệ thống có cảm giác nhanh hơn.
+@animations.name	Tắt hiệu ứng động
+@animations.use	Bạn không phải chờ hiệu ứng khi cửa sổ mở và đóng. Máy không nhanh hơn, nhưng khoảng chờ nhỏ ở mỗi cú nhấp biến mất.
+@app-archiving.desc	Ứng dụng Store ít mở không bị thu lại thành một liên kết tải về.
+@app-archiving.name	Không lưu trữ ứng dụng ít dùng
+@app-camera-mic.breaks	Âm thanh và video ngừng trong WhatsApp, Camera và Teams cài từ Store.
+@app-camera-mic.desc	Đặt bằng chính sách, không thể cho phép riêng một ứng dụng.
+@app-camera-mic.name	Không camera hay micrô cho ứng dụng Store
+@app-diagnostics.desc	Ứng dụng Store không thấy còn gì đang chạy.
+@app-diagnostics.name	Ẩn thông tin chẩn đoán với ứng dụng
+@app-launch-tracking.breaks	Danh sách dùng nhiều nhất trong Start sẽ trống.
+@app-launch-tracking.desc	Windows không ghi lại bạn mở ứng dụng nào và thường xuyên ra sao.
+@app-launch-tracking.name	Tắt theo dõi ứng dụng
+@app-personal-data.breaks	Lịch và Liên kết điện thoại không hiển thị được dữ liệu này.
+@app-personal-data.desc	Ứng dụng Store không đọc được danh bạ, lịch, thư và lịch sử cuộc gọi.
+@app-personal-data.name	Chặn truy cập danh bạ, lịch và tin nhắn
+@auto-encryption.breaks	Nếu laptop bị mất cắp, ổ đĩa của nó có thể bị đọc.
+@auto-encryption.desc	Không giải mã những gì đã mã hóa, chỉ ngăn việc mã hóa tự bật.
+@auto-encryption.name	Chặn mã hóa tự động
+@auto-restart.desc	Windows sẽ không đóng phiên của bạn vì một bản cập nhật.
+@auto-restart.name	Không khởi động lại khi bạn đang đăng nhập
+@autoplay.desc	Không có gì tự mở khi bạn cắm USB.
+@autoplay.name	Tắt tự động phát
+@background-apps.breaks	Ứng dụng Store như WhatsApp không báo cho bạn khi đã đóng.
+@background-apps.desc	Ứng dụng đã đóng không tốn RAM và pin.
+@background-apps.name	Không chạy ứng dụng Store trong nền
+@background-apps.use	Ứng dụng Store thức dậy để nhận thông báo và đồng bộ cả khi đã đóng. Chặn chúng tiết kiệm RAM, pin và dữ liệu. Chương trình thường không bị ảnh hưởng.
+@battery-percent.desc	Trên laptop, phần trăm hiện cạnh biểu tượng pin.
+@battery-percent.name	Hiện phần trăm pin
+@bell-hidden.desc	Thông báo vẫn đến, Win+N mở chúng.
+@bell-hidden.name	Ẩn chuông thông báo
+@bing-search.desc	Tìm kiếm trong Start chỉ hiện những gì có trên máy và chạy nhanh hơn.
+@bing-search.name	Bỏ Bing khỏi tìm kiếm
+@bing-search.use	Mỗi chữ gõ trong Start được gửi lên internet và kết quả phải chờ trả lời. Không có nó, danh sách chỉ lấy từ máy. Mạng chậm sẽ thấy rõ khác biệt.
+@bluetooth-ads.desc	Máy không tự giới thiệu với thiết bị gần đó để phục vụ quảng cáo.
+@bluetooth-ads.name	Tắt quảng cáo qua Bluetooth
+@brave-extras.breaks	Nếu bạn dùng ví của Brave, bạn sẽ mất quyền truy cập vào nó. Cài đặt hiện “do tổ chức của bạn quản lý”.
+@brave-extras.desc	Phần thưởng, ví, VPN, tin tức, Talk, Leo và thống kê được tắt.
+@brave-extras.name	Tắt phần thêm của Brave
+@bsod-details.desc	Mã lỗi và tham số thay cho khuôn mặt buồn.
+@bsod-details.name	Hiện chi tiết trên màn hình xanh
+@caret-wide.desc	Vạch nhấp nháy trong văn bản dễ tìm hơn.
+@caret-wide.name	Con trỏ văn bản dày hơn
+@chat-button.desc	Lối tắt Teams biến mất khỏi thanh tác vụ.
+@chat-button.name	Ẩn nút Trò chuyện
+@chrome-ai.breaks	Cài đặt Chrome hiện “do tổ chức của bạn quản lý”.
+@chrome-ai.desc	Mô hình trên máy cũng không được tải, tiết kiệm vài GB.
+@chrome-ai.name	Tắt AI trong Chrome
+@chrome-ai.use	Chrome tải một mô hình AI vài GB mà không hỏi. Khi chính sách cấm, mô hình bị xóa và không quay lại.
+@chrome-background.desc	Sau khi đóng, nó không nằm lại cạnh đồng hồ.
+@chrome-background.name	Không chạy Chrome trong nền
+@chrome-background.use	Dù đã đóng, Chrome có thể nằm lại trong bộ nhớ vì tiện ích mở rộng. Không có việc đó, nó đóng thật và giải phóng RAM.
+@classic-context-menu.desc	Toàn bộ menu mở ngay, không qua bước “Hiện thêm tùy chọn”.
+@classic-context-menu.name	Dùng menu chuột phải của Windows 10
+@click-to-do.desc	Menu AI khi Win+nhấp không hoạt động.
+@click-to-do.name	Tắt Click to Do
+@clipboard-history.desc	Win+V hiện những thứ vừa sao chép. Tất cả ở lại trên máy này.
+@clipboard-history.name	Bật lịch sử bảng tạm
+@clock-big.desc	Nhấp vào ngày để xem, có cả giây.
+@clock-big.name	Hiện đồng hồ lớn phía trên lịch
+@clock-hidden.desc	Giờ và ngày biến mất khỏi thanh tác vụ.
+@clock-hidden.name	Ẩn đồng hồ
+@clock-seconds.desc	Đồng hồ trên thanh tác vụ hiện giây.
+@clock-seconds.name	Hiện giây trên đồng hồ
+@cloud-clipboard.desc	Những gì bạn sao chép không đồng bộ sang thiết bị khác. Win+V vẫn hoạt động.
+@cloud-clipboard.name	Không đưa bảng tạm lên đám mây
+@cloud-search.desc	Tìm kiếm không nhìn vào OneDrive và Outlook.
+@cloud-search.name	Tắt tìm kiếm trên đám mây
+@compact-view.desc	Khoảng cách giữa các dòng hẹp hơn, như trong Windows 10.
+@compact-view.name	Danh sách tệp gọn
+@copilot.desc	Nút trên thanh tác vụ, mục chuột phải và quảng cáo của nó biến mất.
+@copilot.name	Tắt Copilot
+@cortana.desc	Trợ lý giọng nói cũ bị tắt bằng chính sách.
+@cortana.name	Tắt Cortana
+@cpu-parking.breaks	Nóng hơn và tốn điện hơn một chút.
+@cpu-parking.desc	Windows không cho các nhân rảnh nghỉ.
+@cpu-parking.name	Giữ mọi nhân CPU luôn thức
+@cpu-parking.use	Nhân đang nghỉ cần một khoảnh khắc để thức dậy, trong trò chơi có thể thấy như một cú khựng ngắn.
+@dark-bar-light-apps.desc	Start và thanh tác vụ tối đi, cửa sổ vẫn trắng.
+@dark-bar-light-apps.name	Thanh tác vụ tối, ứng dụng sáng
+@dark-theme.desc	Windows và ứng dụng chuyển sang màu tối.
+@dark-theme.name	Chuyển sang chủ đề tối
+@desktop-control-panel.desc	Cài đặt cổ điển chỉ cách một cú nhấp đúp.
+@desktop-control-panel.name	Hiện Control Panel trên màn hình nền
+@desktop-icons-hidden.desc	Tệp vẫn nằm trong thư mục Màn hình nền, bạn chỉ thấy hình nền.
+@desktop-icons-hidden.name	Ẩn mọi biểu tượng trên màn hình nền
+@desktop-recycle-bin.desc	Tệp đã xóa vẫn vào đó, chỉ biểu tượng bị ẩn.
+@desktop-recycle-bin.name	Ẩn Thùng rác
+@desktop-spotlight.desc	Nền không đổi mỗi ngày thành hình của Microsoft.
+@desktop-spotlight.name	Tắt Spotlight trên màn hình nền
+@desktop-this-pc.desc	Biểu tượng mà các bản Windows cũ từng có.
+@desktop-this-pc.name	Hiện PC này trên màn hình nền
+@desktop-user-files.desc	Thư mục chứa tài liệu, hình ảnh và tệp tải xuống của bạn.
+@desktop-user-files.name	Hiện thư mục người dùng trên màn hình nền
+@desktop-version.desc	Phiên bản và số bản dựng ở góc dưới bên phải.
+@desktop-version.name	Ghi phiên bản Windows trên màn hình nền
+@developer-mode.breaks	Gói ứng dụng không có chữ ký tin cậy cũng cài được.
+@developer-mode.desc	Cho phép bạn cài ứng dụng tự làm chưa ký và tạo liên kết tượng trưng.
+@developer-mode.name	Bật chế độ nhà phát triển
+@developer-telemetry.desc	Công cụ dòng lệnh không báo cáo cách bạn dùng chúng.
+@developer-telemetry.name	Tắt đo từ xa của PowerShell và .NET
+@device-apps.desc	Khi bạn cắm chuột hay máy in, chương trình của hãng không được tải.
+@device-apps.name	Không tải ứng dụng khi cắm thiết bị
+@device-resume.desc	Không còn lời mời tiếp tục trên máy những gì đang mở trên điện thoại.
+@device-resume.name	Tắt Tiếp tục từ điện thoại
+@diagnostic-logs.desc	Tệp kết xuất bộ nhớ và nhật ký chi tiết không được gửi đi.
+@diagnostic-logs.name	Giới hạn nhật ký chẩn đoán
+@disk-sleep.desc	Ổ cứng vẫn quay cả khi không đọc gì.
+@disk-sleep.name	Không tắt ổ đĩa
+@disk-sleep.use	Thư mục trên ổ cứng thứ hai mở mà không phải chờ vài giây. Trên SSD không khác biệt.
+@dns-adguard.breaks	Vài trang phụ thuộc máy chủ quảng cáo có thể không mở đúng.
+@dns-adguard.desc	94.140.14.14, chặn phần lớn quảng cáo và trình theo dõi trong mọi chương trình.
+@dns-adguard.name	Dùng DNS của AdGuard
+@dns-adguard.use	Ít quảng cáo hơn mà không cần tiện ích mở rộng. Quảng cáo YouTube vẫn còn.
+@dns-cloudflare.breaks	Thiết bị có tên trong mạng công ty có thể không tìm thấy.
+@dns-cloudflare.desc	1.1.1.1, thường nhanh nhất và không giữ nhật ký có địa chỉ của bạn.
+@dns-cloudflare.name	Dùng DNS của Cloudflare
+@dns-cloudflare.use	Tìm thấy trang web nhanh hơn so với DNS của nhà mạng chậm. Tốc độ tải và ping trong trò chơi không đổi.
+@dns-google.breaks	Google thấy bạn tra cứu trang nào.
+@dns-google.desc	8.8.8.8, hoạt động gần như ở mọi nơi.
+@dns-google.name	Dùng DNS của Google
+@dns-google.use	Lựa chọn đáng tin nếu DNS của nhà mạng hay trục trặc.
+@dns-quad9.breaks	Thiết bị có tên trong mạng công ty có thể không tìm thấy.
+@dns-quad9.desc	9.9.9.9, không mở các trang độc hại đã biết.
+@dns-quad9.name	Dùng DNS của Quad9
+@dns-quad9.use	Thiên về an toàn hơn là tốc độ. Do một tổ chức phi lợi nhuận Thụy Sĩ vận hành.
+@drive-letter-first.desc	“(C:) Đĩa cục bộ” thay cho “Đĩa cục bộ (C:)”.
+@drive-letter-first.name	Hiện ký tự ổ đĩa trước
+@driver-coinstallers.breaks	Một số thiết bị cần cài tay các tính năng thêm.
+@driver-coinstallers.desc	Trình cài đặt như Razer Synapse không tự mở khi bạn cắm chuột.
+@driver-coinstallers.name	Chặn cửa sổ cài driver bật lên
+@driver-updates.breaks	Bạn tự cài driver cho phần cứng mới.
+@driver-updates.desc	Bản cũ hơn không thay thế driver đồ họa của bạn.
+@driver-updates.name	Không đưa driver vào bản cập nhật
+@early-features.desc	Bản vá bảo mật vẫn đến nhanh như cũ.
+@early-features.name	Không nhận tính năng mới sớm
+@edge-ads.breaks	Cài đặt Edge hiện “do tổ chức của bạn quản lý”.
+@edge-ads.desc	Bảng tin, mua sắm, phần thưởng và cửa sổ mời đăng ký biến mất.
+@edge-ads.name	Tắt quảng cáo của Edge
+@edge-ai.desc	Thanh bên, đọc trang và trợ giúp viết được tắt.
+@edge-ai.name	Tắt AI trong Edge
+@edge-background.desc	Nó đóng hẳn và không tải trước khi khởi động.
+@edge-background.name	Không chạy Edge trong nền
+@edge-background.use	Edge tải cùng Windows để mở nhanh và nằm lại sau khi đóng. Tắt đi sẽ giải phóng RAM, lần mở Edge đầu tiên lâu hơn một chút.
+@edge-shortcut.desc	Lối tắt hay xuất hiện sau cập nhật không đến nữa.
+@edge-shortcut.name	Không cho Edge thêm lối tắt màn hình nền
+@edge-telemetry.desc	Dữ liệu duyệt web không được gửi cho quảng cáo và chẩn đoán.
+@edge-telemetry.name	Tắt đo từ xa của Edge
+@error-reporting.desc	Báo cáo về chương trình bị lỗi không gửi tới Microsoft.
+@error-reporting.name	Tắt báo cáo lỗi
+@explorer-ads.desc	Quảng cáo OneDrive và Microsoft 365 không hiện trong Explorer.
+@explorer-ads.name	Tắt quảng cáo trong Explorer
+@explorer-colour-files.desc	Tên của chúng chuyển sang xanh dương hoặc xanh lá.
+@explorer-colour-files.name	Tô màu tệp nén và tệp mã hóa
+@explorer-copy-details.desc	Cửa sổ sao chép mở kèm biểu đồ thay vì một thanh đơn giản.
+@explorer-copy-details.name	Hiện tốc độ và chi tiết khi sao chép
+@explorer-delete-ask.desc	Câu hỏi cũ quay lại, bấm nhầm phím không đưa tệp vào Thùng rác.
+@explorer-delete-ask.name	Hỏi trước khi xóa tệp
+@explorer-downloads.desc	Thư mục Tải xuống mở ra trước tiên.
+@explorer-downloads.name	Mở Explorer vào Tải xuống
+@explorer-empty-drives.desc	Đầu đọc thẻ và ổ đĩa vẫn hiện dù không có đĩa.
+@explorer-empty-drives.name	Hiện ổ đĩa trống
+@explorer-gallery.desc	Thư mục Ảnh vẫn ở nguyên chỗ.
+@explorer-gallery.name	Bỏ Bộ sưu tập khỏi menu
+@explorer-home.desc	Trang tệp gần đây không hiện ở khung bên trái.
+@explorer-home.name	Bỏ Trang chủ khỏi menu
+@explorer-icons-only.desc	Thư mục nhiều ảnh và video mở nhanh hơn, nhất là trên ổ cứng.
+@explorer-icons-only.name	Hiện biểu tượng thay cho ảnh xem trước
+@explorer-merge.desc	Khi đã có thư mục trùng tên.
+@explorer-merge.name	Cảnh báo trước khi gộp thư mục
+@explorer-network.desc	Thư mục dùng chung vẫn mở được bằng địa chỉ.
+@explorer-network.name	Bỏ Mạng khỏi ngăn bên trái
+@explorer-number-sort.desc	10 đứng trước 2, như trong chương trình cũ và Linux.
+@explorer-number-sort.name	Sắp xếp số như chữ
+@explorer-onedrive.desc	Chỉ ẩn liên kết, tệp và đồng bộ không bị động tới.
+@explorer-onedrive.name	Bỏ OneDrive khỏi menu
+@explorer-online-files.desc	Tệp từ tài khoản Microsoft và Office không còn hiện ở đó.
+@explorer-online-files.name	Ẩn tệp trực tuyến ở trang chủ Explorer
+@explorer-own-process.desc	Nếu một cửa sổ thư mục bị treo, thanh tác vụ và màn hình nền vẫn chạy. Dùng thêm một chút RAM.
+@explorer-own-process.name	Mở thư mục trong tiến trình riêng
+@explorer-pane-all.desc	Bảng điều khiển, Thùng rác và thư mục của bạn hiện trong cây thư mục.
+@explorer-pane-all.name	Hiện mọi thư mục ở ngăn bên trái
+@explorer-pane-follow.desc	Cây thư mục mở tới thư mục bạn đang ở.
+@explorer-pane-follow.name	Ngăn bên trái đi theo thư mục đang mở
+@explorer-preload.breaks	Cửa sổ đầu tiên mở muộn hơn một chút.
+@explorer-preload.desc	Giải phóng RAM của Explorer đang chờ trong nền.
+@explorer-preload.name	Tắt tải trước Explorer
+@explorer-preload.use	Windows 11 giữ sẵn một cửa sổ Explorer ẩn để cửa sổ đầu tiên mở nhanh. Với RAM 8 GB trở xuống thì nên lấy lại phần bộ nhớ đó, còn không thì không cần.
+@explorer-reopen.desc	Các thư mục đang mở quay lại sau khi đăng nhập.
+@explorer-reopen.name	Mở lại thư mục sau khi đăng nhập
+@explorer-status-bar.desc	Chứa thêm được một hàng tệp. Số lượng mục biến mất.
+@explorer-status-bar.name	Ẩn thanh ở dưới cùng
+@explorer-this-pc.desc	Hiện các ổ đĩa thay cho trang Trang chủ.
+@explorer-this-pc.name	Mở Explorer vào PC này
+@explorer-tips.desc	Không còn bong bóng ghi kích thước và ngày khi chuột dừng trên tệp.
+@explorer-tips.name	Tắt mẹo bật lên của tệp
+@explorer-typing.desc	Chữ gõ vào ô tìm kiếm thay vì nhảy tới một tệp.
+@explorer-typing.name	Gõ phím là bắt đầu tìm
+@fast-startup.breaks	Khởi động lâu hơn vài giây trên SSD.
+@fast-startup.desc	Tắt máy là tắt thật, ít lỗi driver hơn.
+@fast-startup.name	Tắt Khởi động nhanh
+@fast-startup.use	Khi tắt máy, Windows lưu nhân hệ thống vào đĩa rồi tiếp tục từ đó. Vì vậy tắt rồi bật lại không xóa được lỗi driver. Đây là chuyện ổn định, không phải tốc độ.
+@feedback-requests.desc	Windows không hỏi ý kiến bạn nữa.
+@feedback-requests.name	Tắt yêu cầu phản hồi
+@file-extensions.desc	Bạn sẽ nhận ra bẫy như invoice.pdf.exe.
+@file-extensions.name	Hiện phần mở rộng của tệp
+@find-my-device.breaks	Nếu laptop bị mất cắp, bạn không tìm được nó trên bản đồ.
+@find-my-device.desc	Vị trí của máy không được gửi định kỳ tới Microsoft.
+@find-my-device.name	Tắt Tìm thiết bị của tôi
+@firefox-telemetry.desc	Dữ liệu sử dụng và thử nghiệm được tắt.
+@firefox-telemetry.name	Tắt đo từ xa của Firefox
+@folder-type-discovery.desc	Thư mục lớn mở mà không xem xét nội dung, Tải xuống nhanh hơn.
+@folder-type-discovery.name	Tắt đoán loại thư mục
+@folder-type-discovery.use	Khi bạn mở thư mục, Explorer xem bên trong có ảnh hay nhạc không. Khoảng chờ ở thư mục hàng nghìn tệp là từ đó. Thư mục nhỏ không khác biệt.
+@full-path-title.desc	Bạn thấy cửa sổ hoặc thẻ thuộc thư mục nào.
+@full-path-title.name	Hiện đường dẫn đầy đủ trên tiêu đề
+@fullscreen-optimisations.breaks	Alt+Tab ra khỏi trò chơi chậm hơn.
+@fullscreen-optimisations.desc	Trò chơi cũ lại có toàn màn hình thật sự.
+@fullscreen-optimisations.name	Tắt tối ưu hóa toàn màn hình
+@fullscreen-optimisations.use	Hãy thử nếu một trò chơi DirectX 9 hoặc 11 cũ bị giật. Trò chơi mới không bị ảnh hưởng.
+@game-bar.breaks	Win+G ngừng hoạt động.
+@game-bar.desc	Nút trên tay cầm không mở nó, cảnh báo sau khi gỡ Game Bar cũng biến mất.
+@game-bar.name	Không tự mở Game Bar
+@game-bar.use	Nút giữa của tay cầm mở Game Bar đè lên trò chơi. Nếu Steam quản lý tay cầm, cả hai cùng mở, và cái này ngăn điều đó.
+@game-dvr.breaks	Bạn không ghi được clip bằng Xbox Game Bar.
+@game-dvr.desc	Dừng Game DVR, thứ ghi màn hình khi bạn chơi.
+@game-dvr.name	Tắt ghi trò chơi trong nền
+@game-dvr.use	Khi ghi nền, card đồ họa liên tục nén video song song với trò chơi, tắt đi sẽ bỏ gánh nặng đó. Nếu việc ghi vốn đã tắt thì số khung hình không đổi.
+@game-mode.desc	Cập nhật và việc chạy nền chờ khi bạn đang chơi.
+@game-mode.name	Bật Chế độ chơi
+@game-mode.use	Khi trò chơi ở phía trước, cập nhật và driver phải chờ, bộ xử lý phục vụ trò chơi trước. Máy mạnh thì lợi ích nhỏ, bộ xử lý yếu thì lớn hơn.
+@game-priority.desc	Việc chạy nền tốn ít thời gian bộ xử lý hơn.
+@game-priority.name	Cho trò chơi ưu tiên CPU hơn
+@game-priority.use	Chỉ trò chơi có đăng ký với bộ lập lịch đa phương tiện của Windows mới được lợi, và lợi ích nhỏ.
+@gpu-scheduling.breaks	Có thể gây giật với driver đồ họa cũ.
+@gpu-scheduling.desc	Tạo khung hình (DLSS 3 trở lên) cần cái này.
+@gpu-scheduling.name	Bật lập lịch GPU
+@gpu-scheduling.use	Card đồ họa tự quản lý hàng đợi thay cho bộ xử lý. Trong đa số trò chơi chỉ vài phần trăm, lý do chính là thiếu nó thì tạo khung hình không chạy.
+@hibernation.breaks	Trên laptop, công việc đang mở sẽ mất khi hết pin.
+@hibernation.desc	Giải phóng dung lượng đĩa bằng khoảng 40 phần trăm RAM.
+@hibernation.name	Tắt ngủ đông
+@hibernation.use	Xóa tệp hiberfil.sys mà máy ghi RAM vào. Khoảng 6 GB với RAM 16 GB. Khởi động nhanh cũng tắt theo.
+@hidden-files.desc	Thư mục như AppData hiện màu nhạt.
+@hidden-files.name	Hiện tệp ẩn
+@icon-spacing.desc	Màn hình chứa được nhiều biểu tượng hơn.
+@icon-spacing.name	Xếp biểu tượng màn hình nền gần nhau hơn
+@in-aniso-16.desc	Nét nhất, trên card hiện đại gần như không tốn gì.
+@in-aniso-16.name	Lọc dị hướng 16x
+@in-aniso-8.desc	Sàn và tường ở xa vẫn sắc nét.
+@in-aniso-8.name	Lọc dị hướng 8x
+@in-aniso-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@in-aniso-game.name	Để trò chơi quyết định lọc dị hướng
+@in-latency-boost.breaks	Card nóng hơn và tốn điện hơn.
+@in-latency-boost.desc	Card cũng giữ xung nhịp cao.
+@in-latency-boost.name	Chế độ độ trễ thấp kèm boost
+@in-latency-boost.use	Mượt hơn một chút so với chế độ độ trễ thấp thường trong trò chơi nhẹ.
+@in-latency-off.desc	Trò chơi tự quyết định chuẩn bị trước bao nhiêu khung hình.
+@in-latency-off.name	Tắt chế độ độ trễ thấp
+@in-latency-on.desc	Bộ xử lý không chuẩn bị trước khung hình.
+@in-latency-on.name	Bật chế độ độ trễ thấp
+@in-latency-on.use	Độ trễ từ chuột tới màn hình nhỏ hơn khi card đồ họa là phần chậm nhất.
+@in-texture-fast.breaks	Mặt đất và tường ở xa trông kém hơn một chút.
+@in-texture-fast.desc	Chất lượng lọc kết cấu chuyển sang Hiệu năng.
+@in-texture-fast.name	Lọc kết cấu cho tốc độ
+@in-texture-fast.use	Vài phần trăm trên card cũ, gần như không gì trên card mới.
+@in-texture-normal.desc	Mức Intel chọn cho từng card.
+@in-texture-normal.name	Lọc kết cấu bình thường
+@in-texture-sharp.breaks	Tốn vài phần trăm khung hình trên card cũ.
+@in-texture-sharp.desc	Kết cấu sạch nhất.
+@in-texture-sharp.name	Lọc kết cấu cho chất lượng
+@in-vsync-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@in-vsync-game.name	Để trò chơi quyết định VSync
+@in-vsync-off.breaks	Hình có thể bị xé trong cảnh nhanh.
+@in-vsync-off.desc	Khung hình lên màn hình không phải chờ.
+@in-vsync-off.name	Tắt VSync
+@in-vsync-off.use	Độ trễ đầu vào nhỏ nhất, lựa chọn quen thuộc cho game bắn súng.
+@in-vsync-on.breaks	Chuột có cảm giác trễ hơn.
+@in-vsync-on.desc	Không xé hình trong bất kỳ trò chơi nào.
+@in-vsync-on.name	Bật VSync
+@in-vsync-smooth.desc	Mép xé hình được làm mờ, không thêm độ trễ.
+@in-vsync-smooth.name	Dùng Smooth Sync
+@ipv6-off.breaks	Với một số nhà mạng, kết nối mất hẳn.
+@ipv6-off.desc	Microsoft không khuyến nghị, chỉ dùng để xử lý một lỗi cụ thể.
+@ipv6-off.name	Tắt hẳn IPv6
+@item-checkboxes.desc	Không có ô đánh dấu cạnh tệp dưới con trỏ.
+@item-checkboxes.name	Ẩn ô đánh dấu của tệp
+@language-list.desc	Danh sách này được dùng để nhận ra trình duyệt của bạn.
+@language-list.name	Ẩn danh sách ngôn ngữ của bạn với trang web
+@last-access.desc	Mở tệp không còn gây ghi nhỏ lên đĩa.
+@last-access.name	Không ghi lần đọc tệp cuối
+@last-access.use	Giúp ổ cứng có nhiều tệp nhỏ nhẹ việc hơn một chút.
+@last-active-click.desc	Khi có nhiều cửa sổ, cửa sổ cuối cùng mở ra thay vì ảnh thu nhỏ.
+@last-active-click.name	Bấm là mở cửa sổ gần nhất
+@licence-telemetry.desc	Trạng thái kích hoạt không được gửi như dữ liệu bổ sung. Giấy phép của bạn không bị ảnh hưởng.
+@licence-telemetry.name	Tắt đo từ xa về giấy phép
+@location.breaks	Thời tiết, bản đồ và múi giờ tự động không tìm được vị trí của bạn.
+@location.desc	Không ứng dụng nào thấy bạn đang ở đâu.
+@location.name	Tắt vị trí
+@lock-screen-camera.desc	Không dùng được camera trước khi đăng nhập.
+@lock-screen-camera.name	Tắt camera trên màn hình khóa
+@lock-screen-tips.desc	Mẩu tin vui và quảng cáo không hiện trên màn hình khóa.
+@lock-screen-tips.name	Tắt quảng cáo màn hình khóa
+@lock-screen.desc	Màn hình mật khẩu hiện ngay, mật khẩu vẫn còn.
+@lock-screen.name	Bỏ qua màn hình khóa
+@long-paths.desc	Bỏ giới hạn 260 ký tự, hết rắc rối với node_modules.
+@long-paths.name	Cho phép đường dẫn tệp dài
+@m365-ad.desc	Thẻ đăng ký trên trang chủ Cài đặt biến mất.
+@m365-ad.name	Tắt quảng cáo Microsoft 365
+@memory-integrity.breaks	Driver độc hại dễ vào Windows hơn, và một số trình chống gian lận yêu cầu lớp bảo vệ này.
+@memory-integrity.desc	Windows ngừng kiểm tra driver trong vùng được bảo vệ.
+@memory-integrity.name	Tắt Tính toàn vẹn bộ nhớ
+@memory-integrity.use	Việc kiểm tra tốn vài phần trăm trong trò chơi, nhiều hơn trên bộ xử lý cũ hơn Ryzen 3000 và Intel thế hệ 7.
+@menu-cast.desc	Truyền lên thiết bị vẫn dùng được từ chính trình phát.
+@menu-cast.name	Bỏ Truyền tới thiết bị khỏi chuột phải
+@menu-command.desc	Chuột phải trong thư mục mở cửa sổ lệnh tại đó. Trong menu cổ điển.
+@menu-command.name	Thêm Command Prompt vào thư mục
+@menu-compatibility.desc	Thẻ Tương thích vẫn còn trong Thuộc tính.
+@menu-compatibility.name	Bỏ Khắc phục tương thích khỏi chuột phải
+@menu-control-panel.desc	Mở bằng chuột phải trên màn hình nền. Trong menu cổ điển.
+@menu-control-panel.name	Thêm Control Panel vào menu màn hình nền
+@menu-copy-move.desc	Hai mục trong menu cổ điển hỏi tệp sẽ đi đâu.
+@menu-copy-move.name	Thêm Sao chép vào thư mục và Chuyển vào thư mục
+@menu-delay.desc	Menu con mở sau 100 mili giây thay vì 400.
+@menu-delay.name	Rút ngắn độ trễ menu
+@menu-delay.use	Windows chờ 0,4 giây trước khi mở menu con, sau khi đổi còn 0,1. Rõ nhất ở menu chuột phải cổ điển.
+@menu-give-access.desc	Chia sẻ qua mạng vẫn dùng được từ thuộc tính thư mục.
+@menu-give-access.name	Bỏ Cấp quyền truy cập khỏi chuột phải
+@menu-library.desc	Menu ngắn hơn nếu bạn không dùng thư viện.
+@menu-library.name	Bỏ Thêm vào thư viện khỏi chuột phải
+@menu-notepad.desc	Notepad vẫn còn trong Mở bằng.
+@menu-notepad.name	Bỏ Sửa trong Notepad khỏi chuột phải
+@menu-paint.desc	Paint vẫn còn trong Mở bằng.
+@menu-paint.name	Bỏ Sửa bằng Paint khỏi chuột phải
+@menu-photos.desc	Ảnh vẫn còn trong Mở bằng.
+@menu-photos.name	Bỏ Sửa bằng Ảnh khỏi chuột phải
+@menu-scan.desc	Bảo vệ vẫn bật, chỉ mục menu biến mất.
+@menu-scan.name	Bỏ Quét bằng Microsoft Defender khỏi chuột phải
+@menu-share.desc	Mục Chia sẻ trong menu cổ điển biến mất.
+@menu-share.name	Bỏ Chia sẻ khỏi chuột phải
+@menu-store.desc	Mục tìm ứng dụng trong Microsoft Store biến mất.
+@menu-store.name	Không gợi ý Store trong Mở bằng
+@menu-task-manager.desc	Mở bằng chuột phải trên màn hình nền. Trong menu cổ điển.
+@menu-task-manager.name	Thêm Trình quản lý tác vụ vào menu màn hình nền
+@menu-terminal.desc	Terminal vẫn còn trong menu Win+X.
+@menu-terminal.name	Bỏ Mở trong Terminal khỏi chuột phải
+@menu-versions.desc	Thẻ Phiên bản trước trong Thuộc tính cũng biến mất.
+@menu-versions.name	Bỏ Khôi phục phiên bản trước khỏi chuột phải
+@mobile-suggestions.breaks	Nếu điện thoại đã liên kết, quyền truy cập thiết bị di động sẽ tắt.
+@mobile-suggestions.desc	Gợi ý kết nối điện thoại dừng lại.
+@mobile-suggestions.name	Tắt gợi ý về thiết bị di động
+@mouse-acceleration.breaks	Chuột có cảm giác lạ trên màn hình nền trong ngày đầu.
+@mouse-acceleration.desc	Con trỏ đi đúng theo tay bạn, ngắm bắn đều hơn.
+@mouse-acceleration.name	Tắt gia tốc chuột
+@mouse-acceleration.use	Khi di nhanh, Windows đẩy con trỏ đi xa hơn. Không có việc đó, cùng một động tác tay luôn đi cùng một quãng và bạn quen dần. Không ảnh hưởng tới số khung hình.
+@mpo.breaks	Đừng đụng vào nếu không gặp vấn đề, nó có thể thêm độ trễ cho trò chơi chạy trong cửa sổ.
+@mpo.desc	Hãy thử nếu màn hình nhấp nháy hoặc tối đen khi dùng nhiều màn hình.
+@mpo.name	Tắt MPO
+@mpo.use	Windows giao một số cửa sổ cho card đồ họa dưới dạng lớp riêng và với vài driver điều đó gây nhấp nháy. Đây là sửa lỗi, không phải tăng tốc.
+@network-throttling.desc	Windows không kìm lưu lượng mạng khi phát âm thanh hoặc video.
+@network-throttling.name	Tắt giới hạn mạng khi phát media
+@network-throttling.use	Có thể đáng kể khi tải tốc độ gigabit lúc nghe nhạc. Trên đường truyền thường bạn sẽ không nhận ra.
+@notepad-ai.desc	Nút Copilot và viết lại biến mất.
+@notepad-ai.name	Tắt AI trong Notepad
+@notification-center.breaks	Khung lịch cũng mất.
+@notification-center.desc	Nhấp vào đồng hồ không mở gì cả.
+@notification-center.name	Bỏ trung tâm thông báo và lịch
+@notifications-off.breaks	Bạn bỏ lỡ thông báo tin nhắn và lịch.
+@notifications-off.desc	Thông báo không bật lên màn hình.
+@notifications-off.name	Tắt mọi thông báo
+@numlock.desc	Phím số sẵn sàng khi bạn gõ mã PIN.
+@numlock.name	Bật sẵn NumLock khi khởi động
+@nv-aniso-16.desc	Nét nhất, trên card hiện đại gần như không tốn gì.
+@nv-aniso-16.name	Lọc dị hướng 16x
+@nv-aniso-8.desc	Sàn và tường ở xa vẫn sắc nét.
+@nv-aniso-8.name	Lọc dị hướng 8x
+@nv-aniso-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@nv-aniso-game.name	Để trò chơi quyết định lọc dị hướng
+@nv-cache-100.desc	Đủ chỗ cho hàng chục trò chơi, nhưng có giới hạn.
+@nv-cache-100.name	Bộ nhớ đệm shader 100 GB
+@nv-cache-normal.desc	Driver tự giới hạn bộ nhớ đệm.
+@nv-cache-normal.name	Bộ nhớ đệm shader bình thường
+@nv-cap-120.desc	Cho màn hình từ 120 Hz trở lên.
+@nv-cap-120.name	Giới hạn 120 khung hình
+@nv-cap-60.desc	Card mát và êm hơn, đủ cho trò chơi chậm.
+@nv-cap-60.name	Giới hạn 60 khung hình
+@nv-cap-off.desc	Trò chơi vẽ được bao nhiêu khung hình thì vẽ bấy nhiêu.
+@nv-cap-off.name	Không giới hạn khung hình
+@nv-frame-cap.breaks	Khung hình không vượt quá tần số quét của màn hình.
+@nv-frame-cap.desc	Giới hạn được tính theo màn hình chính của bạn.
+@nv-frame-cap.name	Giới hạn ngay dưới tần số quét
+@nv-frame-cap.use	Giữ G-SYNC hoạt động, rút ngắn hàng đợi khung hình và làm card êm hơn.
+@nv-latency-off.desc	Trò chơi tự quyết định chuẩn bị trước bao nhiêu khung hình.
+@nv-latency-off.name	Tắt chế độ độ trễ thấp
+@nv-performance.breaks	Card nóng hơn và tốn điện hơn.
+@nv-performance.desc	Card đồ họa không hạ xung nhịp giữa trò chơi.
+@nv-performance.name	Ưu tiên hiệu năng tối đa
+@nv-performance.use	Có ích nhất trong trò chơi nhẹ, khi card tưởng có ít việc và chạy chậm lại.
+@nv-power-normal.desc	Card chạy chậm lại khi có ít việc.
+@nv-power-normal.name	Chế độ nguồn về bình thường
+@nv-prerendered.breaks	Khung hình có thể giảm trên CPU chậm.
+@nv-prerendered.desc	Bộ xử lý không chuẩn bị trước khung hình.
+@nv-prerendered.name	Giữ một khung hình trong hàng đợi
+@nv-prerendered.use	Độ trễ từ chuột tới màn hình nhỏ hơn khi card đồ họa là phần chậm nhất. Trong trò chơi DirectX 12 và Vulkan không có tác dụng.
+@nv-refresh-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@nv-refresh-game.name	Để trò chơi chọn tần số quét
+@nv-refresh.desc	Trò chơi toàn màn hình không tụt xuống 60 Hz.
+@nv-refresh.name	Luôn dùng tần số quét cao nhất
+@nv-refresh.use	Hữu ích cho trò chơi cũ không cho chọn tần số quét.
+@nv-shader-cache.breaks	Có thể lên tới hàng chục GB trên ổ đĩa Windows.
+@nv-shader-cache.desc	Shader làm sẵn không bị bỏ khi bộ nhớ đệm đầy.
+@nv-shader-cache.name	Bộ nhớ đệm shader không giới hạn
+@nv-shader-cache.use	Ít giật hơn trong trò chơi bạn quay lại, vì shader không phải dựng lại.
+@nv-telemetry.desc	Driver không gửi dữ liệu sử dụng tới NVIDIA.
+@nv-telemetry.name	Tắt đo từ xa của NVIDIA
+@nv-texture-normal.desc	Mức NVIDIA chọn cho từng card.
+@nv-texture-normal.name	Lọc kết cấu bình thường
+@nv-texture-sharp.breaks	Tốn vài phần trăm khung hình trên card cũ.
+@nv-texture-sharp.desc	Kết cấu sạch nhất.
+@nv-texture-sharp.name	Lọc kết cấu cho chất lượng
+@nv-texture.breaks	Mặt đất và tường ở xa trông kém hơn một chút.
+@nv-texture.desc	Chất lượng lọc kết cấu chuyển sang Hiệu năng cao.
+@nv-texture.name	Lọc kết cấu cho tốc độ
+@nv-texture.use	Vài phần trăm trên card cũ, gần như không gì trên card mới.
+@nv-threaded.desc	Driver chia việc cho nhiều nhân.
+@nv-threaded.name	Buộc tối ưu đa luồng trong OpenGL
+@nv-threaded.use	Chỉ đáng kể trong trò chơi OpenGL như Minecraft Java và trình giả lập cũ.
+@nv-threads-auto.desc	Driver quyết định theo từng trò chơi.
+@nv-threads-auto.name	Luồng OpenGL tự động
+@nv-threads-off.desc	Đáng thử nếu một trò chơi OpenGL bị giật hoặc văng.
+@nv-threads-off.name	Tắt tối ưu đa luồng
+@nv-vsync-fast.breaks	Chuyển động có thể không đều khi khung hình thấp.
+@nv-vsync-fast.desc	Không xé hình và độ trễ nhỏ khi số khung hình nhiều hơn hẳn mức màn hình hiện được.
+@nv-vsync-fast.name	Dùng Fast Sync
+@nv-vsync-game.desc	Mỗi trò chơi dùng cài đặt riêng của nó.
+@nv-vsync-game.name	Để trò chơi quyết định VSync
+@nv-vsync-off.breaks	Hình có thể bị xé trong cảnh nhanh.
+@nv-vsync-off.desc	Khung hình lên màn hình không phải chờ.
+@nv-vsync-off.name	Tắt VSync
+@nv-vsync-off.use	Độ trễ đầu vào nhỏ nhất, lựa chọn quen thuộc cho game bắn súng.
+@nv-vsync-on.breaks	Chuột có cảm giác trễ hơn, trừ khi dùng cùng G-SYNC và giới hạn khung hình.
+@nv-vsync-on.desc	Không xé hình trong bất kỳ trò chơi nào.
+@nv-vsync-on.name	Bật VSync
+@office-copilot.desc	Các nút trong Word, Excel, PowerPoint và OneNote biến mất.
+@office-copilot.name	Tắt Copilot trong Office
+@office-telemetry.desc	Word, Excel và các ứng dụng khác không gửi dữ liệu sử dụng.
+@office-telemetry.name	Tắt đo từ xa của Office
+@online-speech.breaks	Gõ bằng giọng nói với Win+H ngừng hoạt động.
+@online-speech.desc	Giọng nói của bạn không gửi tới máy chủ Microsoft.
+@online-speech.name	Ngừng gửi giọng nói lên đám mây
+@paint-ai.breaks	Nút xóa nền cũng mất.
+@paint-ai.desc	Cocreator, tô tạo sinh và xóa vật thể biến mất.
+@paint-ai.name	Tắt AI trong Paint
+@password-reveal.desc	Biểu tượng con mắt biến mất khỏi ô mật khẩu của Windows.
+@password-reveal.name	Ẩn nút hiện mật khẩu
+@pcie-link.desc	Kết nối tới card đồ họa và SSD luôn ở tốc độ tối đa.
+@pcie-link.name	Tắt tiết kiệm điện PCI Express
+@pcie-link.use	Bỏ độ trễ ngắn khi kết nối thức dậy. Trên vài bo mạch chủ còn chữa được treo ngẫu nhiên.
+@photo-viewer.desc	Trình xem nhẹ của Windows 7 xuất hiện trong Mở bằng.
+@photo-viewer.name	Mang lại Windows Photo Viewer
+@plan-balanced.desc	Mặc định của Windows, làm chậm bộ xử lý khi có ít việc.
+@plan-balanced.name	Trở về gói Cân bằng
+@plan-balanced.use	Lựa chọn êm và mát nhất cho hằng ngày.
+@plan-high.breaks	Tốn điện hơn, laptop hết pin sớm hơn.
+@plan-high.desc	Bộ xử lý giữ xung nhịp cao và không chậm lại giữa các việc.
+@plan-high.name	Dùng gói Hiệu năng cao
+@plan-high.use	Gói cân bằng hạ xung nhịp rồi nâng lên khi cần. Khoảng chờ ngắn đó biến mất. Máy mới thì lợi ích nhỏ, máy cũ thì lớn hơn.
+@plan-ultimate.breaks	Tốn điện hơn và nóng lên cả khi không làm gì.
+@plan-ultimate.desc	Gói ẩn dành cho máy trạm, linh kiện không bao giờ ngủ.
+@plan-ultimate.name	Dùng gói Hiệu năng tối đa
+@plan-ultimate.use	Cao hơn hiệu năng cao một bậc. Khác biệt giữa hai mức thường quá nhỏ để đo được trong trò chơi.
+@pointer-black.desc	Dễ thấy hơn trên trang trắng. Có sẵn trong Windows.
+@pointer-black.name	Con trỏ chuột màu đen
+@pointer-inverted.desc	Đen trên nền trắng, trắng trên nền đen.
+@pointer-inverted.name	Con trỏ chuột đảo màu
+@power-throttling.breaks	Pin laptop dùng được ít hơn.
+@power-throttling.desc	Chương trình chạy nền cũng làm việc hết tốc độ.
+@power-throttling.name	Tắt giới hạn công suất
+@power-throttling.use	Windows làm chậm cửa sổ bạn không dùng để tiết kiệm. Hữu ích nếu trong nền có kết xuất, máy chủ hoặc trình tải xuống.
+@prefer-ipv4.desc	IPv6 vẫn bật, nhưng IPv4 được thử trước.
+@prefer-ipv4.name	Ưu tiên IPv4
+@prefer-ipv4.use	Ở một số nhà mạng IPv6 chạy kém và trang web mở chậm. Khi IPv4 được thử trước, khoảng chờ đó biến mất. Không gặp lỗi này thì không khác biệt.
+@previous-start.breaks	Thử nghiệm. Ngừng hoạt động khi Microsoft bỏ bố cục cũ.
+@previous-start.desc	Giao diện cũ thay cho Start mới một trang.
+@previous-start.name	Trở về bố cục Start trước đây
+@print-screen.desc	Phím này không mở Công cụ cắt ảnh. Win+Shift+S vẫn mở.
+@print-screen.name	Print Screen sao chép cả màn hình
+@program-inventory.desc	Danh sách chương trình đã cài không gửi tới Microsoft, trình ghi bước đã tắt.
+@program-inventory.name	Tắt kiểm kê chương trình
+@recall.desc	Màn hình của bạn không bị chụp và lưu lại.
+@recall.name	Tắt Recall
+@recent-files.desc	Tệp và thư mục bạn mở không hiện ở Trang chủ.
+@recent-files.name	Không liệt kê tệp gần đây trong Explorer
+@remote-assistance.desc	Không cần mở nếu bạn không dùng. Máy tính từ xa không bị ảnh hưởng.
+@remote-assistance.name	Tắt Hỗ trợ từ xa
+@remote-desktop.breaks	Nếu bạn kết nối tới máy này từ nơi khác bằng Máy tính từ xa, việc đó sẽ dừng.
+@remote-desktop.desc	Không ai kết nối được vào máy này bằng Máy tính từ xa.
+@remote-desktop.name	Giữ Máy tính từ xa ở trạng thái tắt
+@reserved-storage.breaks	Bản cập nhật Windows có thể cài thất bại khi ổ đĩa đầy.
+@reserved-storage.desc	Giải phóng khoảng 7 GB trên đĩa.
+@reserved-storage.name	Giải phóng dung lượng dành riêng
+@reserved-storage.use	Windows giữ chỗ cho bản cập nhật và phần đó trông như đã dùng. Giải phóng sẽ trả lại cho bạn. Hữu ích trên ổ nhỏ như 128 GB.
+@rgb-lights.desc	Chương trình riêng của bàn phím hoặc chuột vẫn điều khiển.
+@rgb-lights.name	Không cho Windows điều khiển đèn RGB
+@s3-sleep.breaks	Nếu BIOS không hỗ trợ S3, máy sẽ không thức dậy sau khi ngủ.
+@s3-sleep.desc	Dùng chế độ ngủ thường thay cho Modern Standby.
+@s3-sleep.name	Buộc dùng chế độ ngủ S3 cũ
+@scroll-bars.desc	Chúng không thu nhỏ và biến mất.
+@scroll-bars.name	Luôn hiện thanh cuộn
+@search-box-hidden.desc	Tìm kiếm vẫn hoạt động khi bạn bấm Win và gõ.
+@search-box-hidden.name	Ẩn ô tìm kiếm
+@search-box-icon.desc	Một kính lúp nhỏ thay cho ô lớn.
+@search-box-icon.name	Chỉ hiện tìm kiếm dạng biểu tượng
+@search-highlights.desc	Hình hằng ngày và xu hướng trong ô tìm kiếm biến mất.
+@search-highlights.name	Tắt điểm nổi bật trong tìm kiếm
+@search-webview.breaks	Thử nghiệm. Bản cập nhật Windows tiếp theo có thể hoàn tác nó hoặc làm hỏng tìm kiếm.
+@search-webview.desc	Công tắc tính năng ẩn của Microsoft, không có tài liệu.
+@search-webview.name	Tắt WebView2 trong tìm kiếm
+@settings-home.desc	Cài đặt mở thẳng vào trang Hệ thống.
+@settings-home.name	Ẩn trang chủ của Cài đặt
+@settings-suggestions.desc	Ứng dụng Cài đặt không hiện quảng cáo.
+@settings-suggestions.name	Tắt gợi ý trong Cài đặt
+@settings-sync.breaks	Cài đặt của bạn không theo sang máy mới.
+@settings-sync.desc	Chủ đề, ngôn ngữ và mật khẩu không gửi tới tài khoản của bạn.
+@settings-sync.name	Tắt đồng bộ cài đặt
+@share-suggestions.desc	Ứng dụng chưa cài không hiện trong danh sách Chia sẻ.
+@share-suggestions.name	Tắt gợi ý chia sẻ
+@shortcut-arrow.desc	Lối tắt trông như biểu tượng của chính chương trình.
+@shortcut-arrow.name	Bỏ mũi tên trên lối tắt
+@shortcut-suffix.desc	Lối tắt mới chỉ mang tên chương trình.
+@shortcut-suffix.name	Không thêm chữ Lối tắt vào tên
+@sign-in-blur.desc	Nền ở màn hình mật khẩu hiện rõ nét.
+@sign-in-blur.name	Làm nét màn hình đăng nhập
+@sign-in-picture.desc	Hình biến mất, màu nhấn của bạn phủ kín màn hình.
+@sign-in-picture.name	Màn hình đăng nhập một màu
+@silent-app-installs.desc	Ứng dụng quảng cáo như Candy Crush không tự xuất hiện.
+@silent-app-installs.name	Chặn cài ứng dụng ngầm
+@sleep-network.breaks	Tải xuống và thông báo dừng khi máy ngủ.
+@sleep-network.desc	Ít nóng trong túi và ít tốn pin hơn khi ở Modern Standby.
+@sleep-network.name	Ngắt mạng khi ngủ
+@sleep-network.use	Trong Modern Standby máy ngủ mà vẫn bật mạng và thỉnh thoảng thức dậy. Không có mạng thì túi bớt nóng và qua đêm ít hao pin hơn.
+@sleep-never.breaks	Máy bật cho đến khi bạn tắt.
+@sleep-never.desc	Tải xuống và kết xuất lâu không bị ngắt. Màn hình vẫn tắt.
+@sleep-never.name	Không bao giờ tự ngủ
+@snap-layouts.desc	Sơ đồ bố cục không hiện dưới con trỏ.
+@snap-layouts.name	Tắt bố cục ở nút phóng to
+@snap-suggestions.desc	Khi ghim một cửa sổ vào cạnh, không hỏi về các cửa sổ khác.
+@snap-suggestions.name	Tắt gợi ý ghép cạnh
+@spotlight-icon.desc	Biểu tượng “Tìm hiểu thêm về ảnh này” biến mất.
+@spotlight-icon.name	Ẩn biểu tượng Spotlight trên màn hình nền
+@start-all-grid.desc	Ứng dụng xếp thành lưới theo bảng chữ cái.
+@start-all-grid.name	Hiện Tất cả ứng dụng dạng lưới
+@start-all-hidden.breaks	Bạn phải tìm kiếm để mở ứng dụng chưa ghim.
+@start-all-hidden.desc	Start chỉ có những gì bạn đã ghim.
+@start-all-hidden.name	Ẩn phần Tất cả ứng dụng
+@start-all-list.desc	Ứng dụng nằm trong danh sách cổ điển.
+@start-all-list.name	Hiện Tất cả ứng dụng dạng danh sách
+@start-all-pins.desc	Start mở với mọi ứng dụng đã ghim thay vì hai hàng.
+@start-all-pins.name	Luôn hiện mọi mục đã ghim
+@start-folders.desc	Hai biểu tượng nhỏ ở cuối Start. Chúng thay cho các thư mục khác bạn đã chọn ở đó.
+@start-folders.name	Cài đặt và Explorer cạnh nút nguồn
+@start-hibernate.desc	Lưu việc đang mở vào đĩa và không tốn điện. Cần bật chế độ ngủ đông.
+@start-hibernate.name	Hiện Ngủ đông trong menu nguồn
+@start-more-pins.desc	Phần đã ghim lớn ra, phần đề xuất nhỏ lại.
+@start-more-pins.name	Hiện nhiều ứng dụng ghim hơn
+@start-most-used.desc	Start không còn hiện thứ bạn mở nhiều nhất.
+@start-most-used.name	Ẩn ứng dụng dùng nhiều nhất
+@start-phone-panel.desc	Phần Liên kết Điện thoại ở bên cạnh không hiện ra.
+@start-phone-panel.name	Tắt khung điện thoại trong Start
+@start-recently-added.desc	Ứng dụng mới cài không còn hiện ở trên cùng.
+@start-recently-added.name	Ẩn ứng dụng mới thêm
+@start-recommended.breaks	Để chạy được trên Pro và Home, Windows được báo rằng đây là máy của trường học.
+@start-recommended.desc	Nhiều chỗ hơn cho ứng dụng đã ghim.
+@start-recommended.name	Ẩn phần Đề xuất
+@start-site-suggestions.desc	Trang web từ lịch sử duyệt không được gợi ý.
+@start-site-suggestions.name	Tắt gợi ý trang web trong Start
+@start-suggestions.desc	Ứng dụng đề xuất và mẹo không xuất hiện.
+@start-suggestions.name	Tắt gợi ý của Start
+@start-user-name.desc	Thông tin tài khoản không lộ ra khi bạn cho xem màn hình.
+@start-user-name.name	Ẩn tên của bạn trong Start
+@startup-delay.desc	Chương trình mở ngay khi màn hình nền hiện ra.
+@startup-delay.name	Bỏ độ trễ khởi động
+@startup-delay.use	Windows giữ các chương trình khởi động lại vài giây sau khi màn hình nền hiện ra. Khoảng chờ đó biến mất. Trên ổ cứng (HDD), màn hình nền lúc đầu có thể ì ạch.
+@startup-sound.desc	Windows khởi động không phát âm thanh.
+@startup-sound.name	Tắt âm thanh khởi động
+@sticky-keys.desc	Phím tắt của phím dính không làm gián đoạn trò chơi.
+@sticky-keys.name	Tắt câu hỏi Phím dính
+@sticky-keys.use	Bấm Shift năm lần sẽ hiện câu hỏi làm thu nhỏ trò chơi. Vì vậy bạn bị văng ra màn hình nền trong trò chơi dùng Shift để chạy.
+@storage-sense.desc	Windows không tự xóa tệp tạm.
+@storage-sense.name	Tắt Cảm nhận bộ nhớ
+@storage-sense.use	Khi đĩa đầy, Windows có thể lặng lẽ dọn tệp tạm và Thùng rác. Không có việc đó, bạn tự quyết định xóa gì. Không làm máy nhanh hơn.
+@store-search.desc	Ứng dụng chưa cài không hiện trong kết quả.
+@store-search.name	Tắt gợi ý từ Store trong tìm kiếm
+@sudo.desc	Chạy một lệnh với quyền quản trị từ terminal thường, trong cửa sổ mới.
+@sudo.name	Bật lệnh sudo
+@suggested-notifications.desc	Thông báo kiểu “Bật sao lưu” không đến nữa.
+@suggested-notifications.name	Tắt thông báo gợi ý
+@svc-connection-sharing.breaks	Điểm phát sóng di động, WSL và mạng Hyper-V sẽ hỏng.
+@svc-connection-sharing.desc	Dịch vụ SharedAccess không chạy.
+@svc-connection-sharing.name	Tắt chia sẻ kết nối
+@svc-error-reporting.desc	WerSvc sẽ không khởi động nữa.
+@svc-error-reporting.name	Tắt dịch vụ báo cáo lỗi
+@svc-fax.desc	Không cần nếu bạn không gửi fax.
+@svc-fax.name	Tắt dịch vụ fax
+@svc-insider.breaks	Không có bản dựng mới từ kênh Insider.
+@svc-insider.desc	Không cần nếu bạn không nhận bản xem trước.
+@svc-insider.name	Tắt dịch vụ Insider
+@svc-inventory.desc	InventorySvc không khởi động cùng Windows.
+@svc-inventory.name	Giữ lại kiểm kê tương thích
+@svc-inventory.use	Dịch vụ này thỉnh thoảng kiểm tra xem chương trình và driver của bạn có hợp với phiên bản lớn tiếp theo không. Khi tạm dừng, nó không kiểm tra lúc khởi động.
+@svc-maps.desc	MapsBroker không khởi động cùng Windows.
+@svc-maps.name	Giữ lại dịch vụ tải bản đồ
+@svc-maps.use	Nếu bạn không tải bản đồ ngoại tuyến, dịch vụ này không có việc gì. Bớt một dịch vụ khi khởi động, đừng mong thấy khác biệt.
+@svc-media-sharing.desc	Nhạc của bạn không được chia sẻ trên mạng.
+@svc-media-sharing.name	Tắt chia sẻ mạng của Media Player
+@svc-offline-files.desc	Chỉ dùng trong mạng công ty.
+@svc-offline-files.name	Tắt tệp ngoại tuyến
+@svc-print.breaks	Ngừng in, kể cả in ra PDF.
+@svc-print.desc	Cho máy không có máy in.
+@svc-print.name	Tắt dịch vụ in
+@svc-print.use	Giải phóng vài MB và đóng một dịch vụ hay bị phát hiện lỗ hổng.
+@svc-remote-registry.desc	Không thể truy cập sổ đăng ký qua mạng.
+@svc-remote-registry.name	Tắt registry từ xa
+@svc-retail-demo.desc	RetailDemo chỉ dành cho máy trưng bày ở cửa hàng.
+@svc-retail-demo.name	Tắt dịch vụ trình diễn cửa hàng
+@svc-search.breaks	Tìm kiếm trong Start và Explorer chậm hơn rõ rệt.
+@svc-search.desc	Đĩa và bộ xử lý không quét tệp trong nền.
+@svc-search.name	Tắt chỉ mục tìm kiếm
+@svc-search.use	Windows liên tục quét nội dung tệp để tìm kiếm nhanh. Tắt đi giúp đĩa chậm và bộ xử lý cũ nhẹ việc, nhưng tìm kiếm sẽ chậm hơn.
+@svc-sysmain.breaks	Không khác biệt trên SSD, chương trình có thể mở chậm hơn ở lần đầu.
+@svc-sysmain.desc	Có thể chấm dứt tình trạng ổ cứng (HDD) luôn ở mức 100 phần trăm.
+@svc-sysmain.name	Tắt SysMain
+@svc-sysmain.use	SysMain tải trước vào RAM những chương trình bạn hay dùng. Trên ổ cứng, việc đọc này có thể chiếm cả đĩa. Trên SSD, tắt đi không được gì.
+@svc-telemetry.desc	DiagTrack là dịch vụ thu thập và gửi dữ liệu.
+@svc-telemetry.name	Dừng dịch vụ đo từ xa
+@svc-telemetry.use	Không có dịch vụ này, việc thu thập đôi khi chiếm đĩa và mạng sẽ chấm dứt. Khác biệt tốc độ nhỏ, lợi ích thật là quyền riêng tư.
+@svc-xbox.breaks	Game Pass, Minecraft và trò chơi đăng nhập Xbox không mở được.
+@svc-xbox.desc	Bốn dịch vụ cùng lúc: đăng nhập, bản lưu, mạng, phụ kiện.
+@svc-xbox.name	Tắt dịch vụ Xbox
+@svc-xbox.use	Các dịch vụ này thường chỉ chạy khi mở trò chơi Xbox. Bạn sẽ không cảm thấy ở RAM, dành cho người không muốn dịch vụ thừa.
+@svchost-grouping.breaks	Nếu một dịch vụ sập, các dịch vụ khác trong tiến trình của nó cũng sập.
+@svchost-grouping.desc	Ít dòng svchost hơn trong Trình quản lý tác vụ, giải phóng một chút RAM.
+@svchost-grouping.name	Gom dịch vụ vào một tiến trình
+@svchost-grouping.use	Trên máy có hơn 3,5 GB RAM, Windows cho mỗi dịch vụ một tiến trình riêng. Gộp nhóm làm danh sách ngắn lại và giải phóng nhiều nhất vài trăm MB, tốc độ không đổi.
+@tailored-experiences.desc	Microsoft không tạo mẹo và quảng cáo từ dữ liệu chẩn đoán.
+@tailored-experiences.name	Tắt gợi ý theo cá nhân
+@task-ceip.desc	Các tác vụ hẹn giờ thu thập dữ liệu dừng lại.
+@task-ceip.name	Tắt tác vụ trải nghiệm khách hàng
+@task-compatibility.desc	CompatTelRunner, thứ đôi khi làm nặng bộ xử lý, không chạy.
+@task-compatibility.name	Tắt quét tương thích
+@task-compatibility.use	Mỗi ngày một lần CompatTelRunner quét chương trình của bạn và viết báo cáo, mức dùng đĩa và bộ xử lý vọt lên. Không có tác vụ này thì không bị chậm đột ngột.
+@task-disk-diagnostics.desc	Dữ liệu đĩa không gửi tới Microsoft. Việc tự kiểm tra của đĩa vẫn tiếp tục.
+@task-disk-diagnostics.name	Ngừng gửi chẩn đoán ổ đĩa
+@task-error-reports.desc	Báo cáo đang chờ không được gửi về sau.
+@task-error-reports.name	Tắt báo cáo lỗi trong hàng đợi
+@task-feedback.desc	Các tác vụ DmClient không chạy.
+@task-feedback.name	Tắt tác vụ phản hồi
+@task-maps.desc	Lời nhắc bản đồ ngoại tuyến không đến nữa.
+@task-maps.name	Tắt thông báo bản đồ
+@task-view.desc	Win+Tab vẫn hoạt động.
+@task-view.name	Ẩn nút Chế độ xem tác vụ
+@taskbar-badges.desc	Số mục chưa đọc không còn hiện trên thanh tác vụ.
+@taskbar-badges.name	Ẩn số trên biểu tượng
+@taskbar-combine-full.desc	Các cửa sổ tách riêng cho tới khi thanh đầy.
+@taskbar-combine-full.name	Gộp cửa sổ khi thanh tác vụ đầy
+@taskbar-corner.desc	Góc phải ngoài cùng của thanh tác vụ ẩn mọi cửa sổ, như trong Windows 10.
+@taskbar-corner.name	Bấm góc để hiện màn hình nền
+@taskbar-end-task.desc	Đóng chương trình bị treo mà không cần Trình quản lý tác vụ.
+@taskbar-end-task.name	Thêm Kết thúc tác vụ vào chuột phải
+@taskbar-flashing.desc	Ứng dụng cần gì đó không nhấp nháy trên thanh tác vụ.
+@taskbar-flashing.name	Biểu tượng không nhấp nháy
+@taskbar-left.desc	Nút Start trở về chỗ cũ.
+@taskbar-left.name	Căn biểu tượng sang trái
+@taskbar-never-combine.desc	Mỗi cửa sổ hiện riêng, có tiêu đề.
+@taskbar-never-combine.name	Không gộp cửa sổ
+@taskbar-one-screen.desc	Trên các màn hình khác không có thanh này.
+@taskbar-one-screen.name	Chỉ hiện thanh tác vụ trên màn hình chính
+@taskbar-other-combine.desc	Trên các màn hình khác cửa sổ cũng tách riêng, có tiêu đề.
+@taskbar-other-combine.name	Không gộp cửa sổ trên màn hình khác
+@taskbar-own-screen.desc	Khi dùng nhiều màn hình, mỗi thanh hiện cửa sổ của riêng nó.
+@taskbar-own-screen.name	Giữ biểu tượng ở màn hình của cửa sổ
+@taskbar-pen-keyboard.desc	Cả hai tính năng vẫn hoạt động, chỉ biểu tượng biến mất.
+@taskbar-pen-keyboard.name	Ẩn nút bút và bàn phím cảm ứng
+@taskbar-share.desc	Nút chia sẻ phía trên ảnh thu nhỏ biến mất trong cuộc gọi.
+@taskbar-share.name	Không chia sẻ cửa sổ từ thanh tác vụ
+@taskbar-small.desc	Chứa được nhiều biểu tượng hơn, chiều cao thanh không đổi.
+@taskbar-small.name	Dùng biểu tượng thanh tác vụ nhỏ hơn
+@taskbar-thin.desc	Nút nhỏ, nhiều chỗ hơn cho cửa sổ.
+@taskbar-thin.name	Làm thanh tác vụ mỏng hơn
+@telemetry.breaks	Nếu bạn ở kênh Insider, bản dựng xem trước mới sẽ ngừng đến.
+@telemetry.desc	Trên bản Home và Pro không tắt hẳn được, Windows chỉ gửi dữ liệu bắt buộc.
+@telemetry.name	Giảm đo từ xa xuống tối thiểu
+@teredo-off.breaks	Trò chuyện nhóm có thể hỏng trong trò chơi Xbox cũ.
+@teredo-off.desc	Tắt đường hầm IPv6 cũ.
+@teredo-off.name	Tắt Teredo
+@teredo-off.use	Teredo là cây cầu cũ cho mạng không có IPv6. Tắt đi không nhanh hơn, nhưng đóng lại một lối ra ngoài.
+@transparency.desc	Có ích trên card đồ họa yếu.
+@transparency.name	Tắt độ trong suốt
+@transparency.use	Card đồ họa liên tục tính hiệu ứng mờ sau thanh tác vụ và menu. Với đồ họa tích hợp, cửa sổ mượt hơn một chút, với card rời thì không khác biệt.
+@tray-all.desc	Không gì bị giấu sau mũi tên.
+@tray-all.name	Luôn hiện mọi biểu tượng cạnh đồng hồ
+@typing-data.desc	Văn bản bạn gõ không bị thu thập và gửi đi cho từ điển cá nhân.
+@typing-data.name	Ngừng thu thập những gì bạn gõ
+@update-deferral.breaks	Tính năng mới của Windows đến muộn.
+@update-deferral.desc	Bản cập nhật lỗi được sửa trước khi tới bạn.
+@update-deferral.name	Hoãn bản lớn 1 năm, bản vá 4 ngày
+@update-notify.breaks	Bản vá bảo mật cũng chờ đến khi bạn cho phép.
+@update-notify.desc	Windows báo cho bạn về bản cập nhật và chờ bạn.
+@update-notify.name	Hỏi trước khi tải cập nhật
+@update-off.breaks	Không có bản vá bảo mật, nên máy kém an toàn hơn mỗi tháng. Ứng dụng Store và tính năng Windows có thể không cài được. Windows có thể bật lại nó, hãy để Theo dõi cập nhật bật.
+@update-off.desc	Bản cập nhật không được tải hay cài cho tới khi bạn hoàn tác.
+@update-off.name	Tắt Windows Update
+@update-sharing.desc	Đường truyền của bạn không chia bản cập nhật Windows cho người khác.
+@update-sharing.name	Tắt chia sẻ cập nhật
+@update-sharing.use	Máy của bạn gửi từng phần bản cập nhật đã tải cho máy khác. Không có việc đó, tốc độ tải lên là của bạn và lag đột ngột trong trò chơi có thể giảm.
+@usb-suspend.desc	Windows không ngắt điện cổng USB trông có vẻ rảnh.
+@usb-suspend.name	Không cho thiết bị USB ngủ
+@usb-suspend.use	Có ích khi chuột, bàn phím hoặc tai nghe biến mất trong một giây.
+@utc-clock.breaks	Đừng đụng vào nếu không dùng hai hệ điều hành, đồng hồ của bạn sẽ sai.
+@utc-clock.desc	Hết cảnh đồng hồ sai giờ khi khởi động kép với Linux.
+@utc-clock.name	Coi đồng hồ phần cứng là UTC
+@verbose-startup.desc	Hiện bước hiện tại thay cho “Vui lòng chờ”.
+@verbose-startup.name	Hiện những gì diễn ra khi khởi động
+@visual-studio-telemetry.desc	Bạn rời khỏi chương trình cải tiến.
+@visual-studio-telemetry.name	Tắt đo từ xa của Visual Studio
+@voice-activation.desc	Ứng dụng không nghe từ khóa trong nền.
+@voice-activation.name	Tắt kích hoạt bằng giọng nói
+@volume-ducking.desc	Âm lượng trò chơi và nhạc không đổi khi bạn nói chuyện trên Discord.
+@volume-ducking.name	Không giảm âm khác khi gọi
+@wallpaper-quality.desc	Windows không nén hình nền JPEG. Sau đó hãy chọn lại hình.
+@wallpaper-quality.name	Giữ hình nền ở chất lượng đầy đủ
+@welcome-screen.desc	Màn hình “Hãy hoàn tất thiết lập thiết bị” không quay lại.
+@welcome-screen.name	Tắt màn hình chào sau khi cập nhật
+@widgets.desc	Khung tin tức và thời tiết biến mất, các tiến trình WebView2 của nó đóng lại.
+@widgets.name	Tắt tiện ích
+@widgets.use	Dù khung đã đóng, phía sau vẫn còn vài tiến trình WebView2. Tắt đi sẽ đóng chúng và giải phóng tới vài trăm MB RAM.
+@wifi-auto-connect.desc	Không tự kết nối vào mạng công cộng được gợi ý.
+@wifi-auto-connect.name	Không tự vào Wi-Fi mở
+@wifi-power.desc	Tắt tiết kiệm điện của bộ điều hợp không dây.
+@wifi-power.name	Chạy Wi-Fi hết công suất
+@wifi-power.use	Ping ổn định hơn trên mạng không dây. Dùng dây thì không được gì.
+@window-shake.desc	Giữ tiêu đề một cửa sổ rồi lắc. Trong Windows 11 tính năng này bị tắt.
+@window-shake.name	Lắc một cửa sổ để ẩn các cửa sổ khác
+@window-snapping.breaks	Win+phím mũi tên cũng ngừng hoạt động.
+@window-snapping.desc	Kéo tới mép không đổi kích thước cửa sổ.
+@window-snapping.name	Tắt hẳn ghép cạnh cửa sổ
+@windows-tips.desc	Thông báo mẹo khi đang làm việc dừng lại.
+@windows-tips.name	Tắt mẹo của Windows
+@wpbt.breaks	Phần mềm theo dõi laptop ngừng hoạt động.
+@wpbt.desc	Chương trình của hãng không quay lại sau khi cài sạch.
+@wpbt.name	Chặn BIOS cài phần mềm
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Một Windows sạch trong cửa sổ để thử tệp đáng ngờ. Đóng lại là xóa sạch mọi thứ.
+A few seconds	Vài giây
+A larger one means fewer stutters	Càng lớn càng ít giật
+A newer version was already installed.	Phiên bản mới hơn đã được cài sẵn.
+A pending update will download again.	Bản cập nhật đang chờ sẽ tải lại.
+A rule on this PC blocks it.	Một quy tắc trên máy này đang chặn nó.
+A site or an address	Trang web hoặc địa chỉ
+A small directory server for testing programs.	Máy chủ thư mục nhỏ để thử chương trình.
+A wrong clock breaks sign-ins and secure sites.	Đồng hồ sai làm hỏng việc đăng nhập và các trang bảo mật.
+AI	AI
+AI assistant from OpenAI	Trợ lý AI của OpenAI
+AI that codes in the terminal	AI viết mã trong terminal
+AMD	AMD
+AMD and Intel graphics settings	Cài đặt đồ họa AMD và Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Chia sẻ màn hình của ASUS
+ASUS second screen	Màn hình phụ của ASUS
+About a minute	Khoảng một phút
+About this app	Giới thiệu ứng dụng
+Account name	Tên tài khoản
+Accounts, groups and automatic sign-in	Tài khoản, nhóm và đăng nhập tự động
+Acer registration form	Biểu mẫu đăng ký của Acer
+Acer support tool	Công cụ hỗ trợ của Acer
+Active plan	Gói nguồn đang dùng
+Adapters, IP addresses and bridges	Bộ điều hợp, địa chỉ IP và cầu nối
+Add	Thêm
+Add a folder	Thêm thư mục
+Add a game	Thêm trò chơi
+Add a program	Thêm chương trình
+Add to the right-click menu	Thêm vào menu chuột phải
+Added	Đã thêm
+Added by you	Do bạn thêm
+Adds web results to Start search	Thêm kết quả web vào tìm kiếm của Start
+Adds your own programs to the menu of files, folders and the desktop	Thêm chương trình của bạn vào menu của tệp, thư mục và màn hình nền
+Administrator permission wasn't given.	Không được cấp quyền quản trị viên.
+Ads and suggestions	Quảng cáo và gợi ý
+Advanced startup	Khởi động nâng cao
+After Explorer restarts	Sau khi Explorer khởi động lại
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Sau khi format, mở danh sách và lấy lại mọi chương trình trong một lần. Nó giữ tên và phiên bản, không giữ tệp hay cài đặt của bạn.
+After a restart	Sau khi khởi động lại
+After signing out and in	Sau khi đăng xuất rồi đăng nhập lại
+Alarms, timer and focus	Báo thức, hẹn giờ và tập trung
+All	Tất cả
+All accounts, new ones too.	Mọi tài khoản, kể cả tài khoản mới.
+All of Microsoft's expert tools	Toàn bộ công cụ Microsoft cho chuyên gia
+Allowed programs and rules	Chương trình và quy tắc được cho phép
+Always	Luôn luôn
+Amazon cloud from the terminal	Đám mây Amazon từ terminal
+Android app development	Phát triển ứng dụng Android
+Animations	Hiệu ứng động
+Anisotropic filtering	Lọc dị hướng
+Another DNS address	Địa chỉ DNS khác
+Another install is running. Wait for it to finish.	Một cài đặt khác đang chạy. Hãy chờ nó xong.
+Another system inside Windows	Một hệ thống khác bên trong Windows
+Anthropic's AI assistant	Trợ lý AI của Anthropic
+Anti-cheat. Games that need it won't start without it.	Chống gian lận. Trò chơi cần nó sẽ không khởi động nếu thiếu.
+Antivirus	Chống virus
+App	Ứng dụng
+App Installer {0}	Trình cài đặt ứng dụng {0}
+App caches	Bộ nhớ đệm ứng dụng
+App path	Đường dẫn ứng dụng
+Appearance	Giao diện
+Applied	Đã áp dụng
+Applied settings	Cài đặt đã áp dụng
+Apply	Áp dụng
+Apply recommended	Áp dụng các mục đề xuất
+Apply what suits that PC	Áp dụng những gì hợp với máy đó
+Apply what this PC has now	Áp dụng những gì máy này đang có
+Apply {0} change|Apply {0} changes	Áp dụng {0} thay đổi
+Apply {0} setting|Apply {0} settings	Áp dụng {0} cài đặt
+Applying	Đang áp dụng
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Ứng dụng được cài bằng WinGet, một phần của Windows đang thiếu ở đây. RustDebloat có thể lấy nó từ Microsoft. Lựa chọn của bạn vẫn giữ nguyên.
+Apps to install	Ứng dụng để cài
+Apps to remove	Ứng dụng để gỡ
+Apps to update	Ứng dụng để cập nhật
+Archive	Tệp nén
+Arranging windows	Sắp xếp cửa sổ
+Ask every time	Hỏi mỗi lần
+Asking GitHub	Đang hỏi GitHub
+Asking Windows which features are on	Đang hỏi Windows tính năng nào đang bật
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Mỗi lần mở sẽ hỏi xem RustDebloat (GitHub) hoặc ứng dụng của bạn (WinGet) có phiên bản mới hơn không. Không tải gì cho đến khi bạn đồng ý.
+At the first sign-in	Ở lần đăng nhập đầu tiên
+Audio	Âm thanh
+Auto	Tự động
+Automatic	Tự động
+Automatic registry backup	Tự động sao lưu registry
+BIOS	BIOS
+BIOS version	Phiên bản BIOS
+Background part of Vantage	Phần chạy nền của Vantage
+Background services and scheduled tasks	Dịch vụ nền và tác vụ theo lịch
+Backs up the whole PC	Sao lưu cả máy
+Balanced	Cân bằng
+Balanced, adjusted to this PC and to what you use on it.	Cân bằng, điều chỉnh theo máy này và những gì bạn dùng trên đó.
+Battery	Pin
+Before and after	Trước và sau
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Trước và sau hiển thị thời gian khởi động và dung lượng trống. RAM đã bỏ, nó chỉ thay đổi theo ứng dụng đang mở
+Best picture	Đẹp nhất
+Better editing in Command Prompt	Gõ dòng lệnh thuận tiện hơn
+Better looking folder listing	Danh sách thư mục đẹp hơn
+Bing Search	Tìm kiếm Bing
+Bing Translator	Trình dịch Bing
+Black	Đen
+Blocked, {0}	Đã chặn, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Chặn một trang cho cả máy mà không cần tiện ích, hoặc đặt tên cho một thiết bị trong nhà.
+Blocks ads and trackers by itself	Tự chặn quảng cáo và trình theo dõi
+Blocks ads for the whole network	Chặn quảng cáo trên toàn mạng
+Blocks ads in every app	Chặn quảng cáo trong mọi ứng dụng
+Blocks sites or sends a name to an address, in every browser and app	Chặn trang web hoặc trỏ một tên tới địa chỉ, trong mọi trình duyệt và ứng dụng
+Boost	Boost
+Boot mode	Chế độ khởi động
+Brightness for every monitor	Độ sáng từng màn hình
+Brings back the old taskbar and Start	Mang lại thanh tác vụ và Start cũ
+Browser caches	Bộ nhớ đệm trình duyệt
+Browser driven by the keyboard	Trình duyệt điều khiển bằng bàn phím
+Browser made in Vietnam	Trình duyệt từ Việt Nam
+Browser registration	Đăng ký của trình duyệt
+Browser with a side panel	Trình duyệt có thanh bên
+Browser with an AI assistant	Trình duyệt có trợ lý AI
+Browser with built-in notes	Trình duyệt có sẵn ghi chú
+Browsers	Trình duyệt
+Browses folders in the terminal	Duyệt thư mục trong terminal
+Build	Bản dựng
+Building the ISO	Đang tạo ISO
+Builds .NET programs	Dựng ứng dụng .NET
+Builds C and C++ projects	Dựng dự án C và C++
+Builds an install ISO with your account, choices and settings in it	Tạo ISO cài đặt có sẵn tài khoản, lựa chọn và cài đặt của bạn
+Builds and runs Java programs	Dựng và chạy chương trình Java
+Builds websites from text	Dựng trang web từ văn bản
+Burns disc images	Ghi ảnh đĩa
+Business reports	Báo cáo kinh doanh
+C and C++ editor	Trình soạn mã C và C++
+C# and game code editor	Trình soạn mã C# và mã trò chơi
+CPU	CPU
+Calculator	Máy tính
+Calendar	Lịch
+Calendar linked to Notion	Lịch kết nối với Notion
+Calendars and tasks in one place	Lịch và việc cần làm ở một nơi
+Camera	Camera
+Camera effects	Hiệu ứng camera
+Can be installed	Có thể cài
+Can be restored from the Recycle Bin.	Có thể khôi phục từ Thùng rác.
+Can block key combinations such as Ctrl+Alt+Del.	Có thể chặn tổ hợp phím như Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Có thể giới hạn bộ xử lý, RAM và mạng của chính nó
+Can throw away every change on the disk at each restart.	Có thể bỏ mọi thay đổi trên ổ đĩa mỗi lần khởi động lại.
+Can't be measured without administrator rights	Không đo được nếu thiếu quyền quản trị viên
+Can't be removed	Không gỡ được
+Cancel	Hủy
+Cancel the restart	Hủy khởi động lại
+Cancelled	Đã hủy
+Cancelling	Đang hủy
+Card games with ads	Trò chơi bài có quảng cáo
+Catppuccin	Catppuccin
+Caution	Thận trọng
+Changing them	Cách thay đổi
+Channels for work teams	Kênh cho nhóm làm việc
+Charts and reports from data	Biểu đồ và báo cáo từ dữ liệu
+Chat	Trò chuyện
+Chat and calls	Trò chuyện và gọi
+Chat on the open Matrix network	Trò chuyện trên mạng mở Matrix
+Chat that runs over e-mail	Trò chuyện chạy qua email
+Chat without any user ID	Trò chuyện không cần định danh nào
+Check RustDebloat now	Kiểm tra RustDebloat ngay
+Check for updates	Kiểm tra cập nhật
+Check the Windows drive	Kiểm tra ổ đĩa Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Các mục được đánh dấu sẽ bị xóa. Thư mục vào Thùng rác, còn mục registry được sao lưu trước.
+Checking	Đang kiểm tra
+Checking system files	Đang kiểm tra tệp hệ thống
+Checking the Windows image	Đang kiểm tra ảnh Windows
+Checking {0}	Đang kiểm tra {0}
+Checks and formats Python code	Kiểm tra và định dạng mã Python
+Checks and formats web code	Kiểm tra và định dạng mã web
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Kiểm tra ảnh Windows bằng DISM, sửa từ Windows Update nếu hỏng, rồi kiểm tra mọi tệp hệ thống bằng SFC. Tệp và chương trình của bạn không bị đụng tới.
+Checks your English writing	Kiểm tra bài viết tiếng Anh của bạn
+Choose	Chọn
+Choose your language	Chọn ngôn ngữ của bạn
+Chromium compiled for speed	Chromium dựng cho tốc độ
+Chromium with an ad blocker	Chromium có chặn quảng cáo
+Chromium with more tab options	Chromium có thêm cài đặt thẻ
+Chromium without Google services	Chromium không có dịch vụ Google
+Chromium-based, with a built-in translator	Dựa trên Chromium, có sẵn trình dịch
+Clang and other compiler tools	Clang và công cụ biên dịch khác
+Classic Start menu	Menu Start cổ điển
+Classic Windows tools	Công cụ Windows cổ điển
+Classic browser for older PCs	Trình duyệt cổ điển cho máy cũ
+Cleaning: {0}	Đang dọn: {0}
+Cleans the disk	Dọn đĩa
+Cleanup	Dọn dẹp
+Cleanup finished	Đã dọn dẹp xong
+Clear	Xóa
+Clear history	Xóa lịch sử
+Clear selection	Bỏ chọn
+Clear the DNS cache	Xóa bộ nhớ đệm DNS
+Clear the print queue	Xóa hàng đợi in
+Clears standby memory	Dọn bộ nhớ chờ
+Click a group to see what's inside and pick items one by one.	Bấm vào một nhóm để xem bên trong và chọn từng mục.
+Client for Apple Music	Ứng dụng cho Apple Music
+Client for Facebook Messenger	Ứng dụng cho Facebook Messenger
+Client for Soulseek	Ứng dụng cho Soulseek
+Clipboard history with tabs	Lịch sử bảng tạm có thẻ
+Clock	Đồng hồ
+Clocks, meters and skins on the desktop	Đồng hồ, thước đo và giao diện trên màn hình nền
+Close	Đóng
+Close RustDebloat and try again.	Đóng RustDebloat rồi thử lại.
+Close the apps first. Windows may ask for permission for each one.	Hãy đóng các ứng dụng trước. Windows có thể hỏi quyền cho từng ứng dụng.
+Cloud folder	Thư mục đám mây
+Cloud folder on your own server	Thư mục đám mây trên máy chủ của bạn
+Cloud storage	Lưu trữ đám mây
+Cloudflare's free tunnel, 1.1.1.1	Đường hầm miễn phí của Cloudflare, 1.1.1.1
+Code editor with AI	Trình soạn mã có AI
+Code editor with add-ons	Trình soạn mã có tiện ích mở rộng
+Codecs and the media base that many programs and games use.	Codec và nền tảng media mà nhiều chương trình và trò chơi dùng.
+Collects and sorts design files	Thu thập và sắp xếp tệp thiết kế
+Collects sources for papers	Thu thập nguồn cho bài viết
+Colour theme	Chủ đề màu
+Coloured prompt for every shell	Dấu nhắc nhiều màu cho mọi shell
+Colours, animations and visual effects	Màu sắc, hiệu ứng động và hiệu ứng hình ảnh
+Command	Lệnh
+Command line	Dòng lệnh
+Command line with tabs	Dòng lệnh có thẻ
+Compares files and folders	So sánh tệp và thư mục
+Compilers without the editor	Trình biên dịch không kèm trình soạn mã
+Computer Management	Quản lý máy tính
+Connected adapters	Bộ điều hợp đang kết nối
+Connects to cloud PCs	Kết nối tới máy tính trên đám mây
+Connects to printers by web address. Some network printers use it.	Kết nối máy in qua địa chỉ web. Một số máy in mạng dùng cách này.
+Connects with .ovpn files	Kết nối bằng tệp .ovpn
+Contact, calendar and file shortcuts	Lối tắt tới danh bạ, lịch và tệp
+Containers	Container
+Containers and Kubernetes on your PC	Container và Kubernetes trên máy của bạn
+Containers without Docker	Container không cần Docker
+Containers, needs WSL or Hyper-V	Container, cần WSL hoặc Hyper-V
+Continue in background	Tiếp tục chạy nền
+Control Panel	Control Panel
+Control another PC from afar	Điều khiển máy khác từ xa
+Controls Kubernetes clusters	Điều khiển cụm Kubernetes
+Controls lights of many brands	Điều khiển đèn của nhiều hãng
+Controls processor core parking	Điều khiển việc cho nhân bộ xử lý nghỉ
+Converts and shrinks videos	Chuyển đổi và thu nhỏ video
+Converts between document formats	Chuyển đổi định dạng tài liệu
+Converts many images at once	Chuyển đổi nhiều ảnh cùng lúc
+Converts sound and video by command	Chuyển đổi âm thanh và video bằng lệnh
+Converts sound files and rips CDs	Chuyển đổi âm thanh và chép CD
+Converts video, sound and pictures	Chuyển đổi video, âm thanh và ảnh
+Copies audio CDs without errors	Chép CD nhạc không lỗi
+Copies files between clouds	Sao chép tệp giữa các đám mây
+Copies files faster and checks them	Sao chép tệp nhanh hơn và kiểm tra lại
+Copies text out of pictures	Sao chép chữ từ ảnh
+Copilot+ promo app	Ứng dụng quảng bá Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall và các nút AI được thêm vào ứng dụng
+Couldn't add the game	Không thêm được trò chơi
+Couldn't build the ISO	Không tạo được ISO
+Couldn't delete	Không xóa được
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Không xóa được: {0}. Có thể nó đang được dùng, hãy khởi động lại rồi tìm lại từ Lịch sử.
+Couldn't look for leftovers	Không tìm được tệp còn sót
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Không tạo được điểm khôi phục, chưa có gì thay đổi. Windows báo: {0}
+Couldn't open the Store	Không mở được Store
+Couldn't open the folder	Không mở được thư mục
+Couldn't open the installer	Không mở được trình cài đặt
+Couldn't open the page	Không mở được trang
+Couldn't open the window	Không mở được cửa sổ
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Không chuẩn bị được thư mục {0}. Nếu không phải quản trị viên tạo ra nó, hãy xem bên trong rồi xóa.
+Couldn't read a value in the undo record: {0}	Không đọc được một giá trị trong bản ghi hoàn tác: {0}
+Couldn't read the file	Không đọc được tệp
+Couldn't read the undo record: {0}	Không đọc được bản ghi hoàn tác: {0}
+Couldn't save	Không lưu được
+Couldn't start the game	Không khởi động được trò chơi
+Couldn't write the undo record: {0}	Không ghi được bản ghi hoàn tác: {0}
+Crash dump	Tệp kết xuất sự cố
+Crash dumps	Tệp kết xuất sự cố
+Creates and edits fonts	Tạo và sửa phông chữ
+Creates and fixes subtitles	Tạo và sửa phụ đề
+Cross Device Experience	Trải nghiệm trên nhiều thiết bị
+Customize	Tùy chỉnh
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Trang Tùy chỉnh với 65 cài đặt mới: menu chuột phải, thanh tác vụ, Start, Explorer và màn hình nền
+Customizes the right-click menu	Tùy chỉnh menu chuột phải
+Cuts videos without quality loss	Cắt video không giảm chất lượng
+DJ mixing	Phối nhạc DJ
+DNS servers	Máy chủ DNS
+DNS speed	Tốc độ DNS
+DNS that blocks ads and trackers	DNS chặn quảng cáo và trình theo dõi
+Data Center Bridging	Data Center Bridging
+Database client	Ứng dụng cơ sở dữ liệu
+Database server	Máy chủ cơ sở dữ liệu
+Date and time	Ngày và giờ
+Date, number and currency formats	Định dạng ngày, số và tiền tệ
+Dead entry left in the uninstall list: {0}	Mục chết còn lại trong danh sách gỡ cài đặt: {0}
+Debugger for Windows programs	Trình gỡ lỗi cho chương trình Windows
+Default image viewer	Trình xem ảnh mặc định
+Defender's tray icon. Protection stays on but you won't see its warnings.	Biểu tượng Defender cạnh đồng hồ. Bảo vệ vẫn bật nhưng bạn sẽ không thấy cảnh báo của nó.
+Delete	Xóa
+Delete selected	Xóa mục đã chọn
+Delete {0}	Xóa {0}
+Delete {0}?	Xóa {0}?
+Deletes files beyond recovery	Xóa tệp không thể khôi phục
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Xóa biểu tượng và hình thu nhỏ đã lưu. Windows vẽ lại khi bạn mở thư mục.
+Deleting	Đang xóa
+Deleting leftovers	Đang xóa tệp còn sót
+Deleting {0} leftovers	Đang xóa phần còn sót của {0}
+Delivery Optimization cache	Bộ nhớ đệm Tối ưu hóa phân phối
+Dell drivers and support	Driver và hỗ trợ của Dell
+Dell software delivery	Phân phối phần mềm của Dell
+Design	Thiết kế
+Designs circuit boards	Thiết kế bảng mạch
+Designs from ready templates	Thiết kế từ mẫu có sẵn
+Desktop	Màn hình nền
+Desktop shortcut	Lối tắt trên màn hình nền
+Detailed task manager	Trình quản lý tác vụ chi tiết
+Developer	Lập trình
+Develops raw photos	Xử lý ảnh RAW
+Device Manager	Trình quản lý thiết bị
+Devices and Printers	Thiết bị và máy in
+Different DNS servers for apps	Máy chủ DNS riêng cho từng ứng dụng
+Digital painting	Vẽ tranh kỹ thuật số
+DirectPlay	DirectPlay
+Discontinued chat app	Ứng dụng trò chuyện đã ngừng
+Disk	Ổ đĩa
+Disk Management	Quản lý ổ đĩa
+Disk cleanup can't be undone.	Không thể hoàn tác việc dọn ổ đĩa.
+Disk image	Ảnh đĩa
+Disk space	Dung lượng ổ đĩa
+Disk use as coloured blocks	Dung lượng đĩa dưới dạng khối màu
+Disks, users, events and tasks in one window	Ổ đĩa, người dùng, sự kiện và tác vụ trong một cửa sổ
+Document	Tài liệu
+Documents	Tài liệu
+Documents from text, simpler than LaTeX	Tài liệu từ văn bản, dễ hơn LaTeX
+Documents, tables and slides	Tài liệu, bảng tính và bản trình chiếu
+Don't have one?	Bạn chưa có?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Tải từ nhà phát hành, kiểm tra rồi cài đè lên bản cũ. Hãy đóng ứng dụng trước.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Tải từ nhà phát hành, kiểm tra rồi cài mà không hỏi gì. Windows có thể hỏi quyền.
+Downloaded update files	Tệp cập nhật đã tải
+Downloading {0}	Đang tải {0}
+Downloads	Tải xuống
+Downloads and chats with local AI models	Tải mô hình AI về máy và trò chuyện với chúng
+Downloads many files from hosting sites	Tải nhiều tệp từ các trang chia sẻ
+Downloads videos from the command line	Tải video từ dòng lệnh
+Dracula	Dracula
+Drawing and simple editing	Vẽ và chỉnh sửa đơn giản
+Drawing without distractions	Vẽ không bị phân tâm
+Draws diagrams offline	Vẽ sơ đồ không cần internet
+Draws graphs from text	Vẽ đồ thị từ văn bản
+Drive health and temperature	Tình trạng và nhiệt độ ổ đĩa
+Driver default	Mặc định
+Driver for Wacom tablets	Driver cho bảng vẽ Wacom
+Driver for many drawing tablets	Driver cho nhiều bảng vẽ
+Driver settings for all games, the same ones as in AMD Software	Cài đặt driver cho mọi trò chơi, giống trong AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Cài đặt driver cho mọi trò chơi, giống trong Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Cài đặt driver cho mọi trò chơi, giống trong NVIDIA Control Panel
+Driver. If you remove it, its hardware may not work properly.	Driver. Nếu gỡ, phần cứng của nó có thể không hoạt động đúng.
+Drivers and hardware	Driver và phần cứng
+Drivers and runtimes	Driver và runtime
+During setup	Trong khi cài đặt
+E-book library and converter	Thư viện và trình chuyển đổi sách điện tử
+E-mail for several accounts	Email cho nhiều tài khoản
+E-mail, calendar and contacts	Email, lịch và danh bạ
+Each one says what it does and asks before it starts	Mỗi mục nói rõ nó làm gì và hỏi trước khi bắt đầu
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Bản sớm chưa ký, Windows có thể cảnh báo. Chiếm chỗ của thanh tác vụ cho tới khi bạn thoát.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Bản sớm chưa ký. Tắt Windows Search, ẩn thanh tác vụ và có thể thay Explorer. Hãy tạo điểm khôi phục trước.
+Easier control of the Windows firewall	Quản lý tường lửa Windows dễ hơn
+Echo, daytime and similar test services.	Echo, daytime và các dịch vụ thử nghiệm tương tự.
+Edge isn't installed	Edge chưa được cài
+Edit	Sửa
+Editor for R	Trình soạn mã R
+Editor for the terminal	Trình soạn thảo cho terminal
+Edits and converts PDFs	Sửa và chuyển đổi PDF
+Edits images from the command line	Sửa ảnh từ dòng lệnh
+Edits the tags of music files	Sửa thẻ của tệp nhạc
+Empty command	Lệnh trống
+Encrypted backups to the cloud	Bản sao lưu mã hóa trên đám mây
+Encrypted chat and calls	Trò chuyện và gọi mã hóa
+Encrypted cloud storage	Lưu trữ đám mây mã hóa
+Encrypted e-mail	Email mã hóa
+Encrypted mail app	Ứng dụng email mã hóa
+Encrypted notes	Ghi chú mã hóa
+Encrypted passwords and mail aliases	Mật khẩu và bí danh email mã hóa
+Encrypts cloud folders	Mã hóa thư mục đám mây
+Encrypts drives and folders	Mã hóa đĩa và thư mục
+Encrypts files and e-mail	Mã hóa tệp và email
+Encrypts single files	Mã hóa từng tệp
+End-to-end encrypted messages and calls	Tin nhắn và cuộc gọi mã hóa đầu cuối
+Engine for 2D games	Công cụ làm game 2D
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Phóng to ảnh bằng AI
+Environments for any language	Môi trường cho mọi ngôn ngữ
+Error and warning records of Windows	Bản ghi lỗi và cảnh báo của Windows
+Errors on {0} were found and fixed	Đã tìm thấy và sửa lỗi trên {0}
+Event Viewer	Trình xem sự kiện
+Every background service and how it starts	Mọi dịch vụ nền và cách chúng khởi động
+Every program in the list is already on this PC.	Mọi chương trình trong danh sách đã có trên máy này.
+Every sensor in the PC	Mọi cảm biến trong máy
+Everyone	Mọi người
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Mọi thứ trong Nhẹ, thêm Copilot, tiện ích và ứng dụng cài sẵn cũng bị gỡ.
+Everything in it is already applied or doesn't exist on this PC.	Mọi thứ trong đó đã được áp dụng hoặc không có trên máy này.
+Everything in this selection is already applied.	Mọi thứ trong lựa chọn này đã được áp dụng.
+Everything that starts with Windows	Mọi thứ khởi động cùng Windows
+Everything waiting to be printed is deleted.	Mọi thứ đang chờ in sẽ bị xóa.
+Experimental browser engine written in Rust	Nhân trình duyệt thử nghiệm bằng Rust
+Explorer must restart for the taskbar changes, open folders will close.	Explorer phải khởi động lại để thay đổi thanh tác vụ, các thư mục đang mở sẽ đóng.
+Explorer restarts and open folders close.	Explorer khởi động lại và các thư mục đang mở sẽ đóng.
+Explorer's image previews. Rebuilt when needed.	Ảnh xem trước của Explorer. Sẽ được tạo lại khi cần.
+Export	Xuất
+Family	Gia đình
+Fast	Nhanh
+Fast JavaScript runtime	Môi trường JavaScript nhanh
+Fast VPN tunnel to your own server	Đường hầm VPN nhanh tới máy chủ của bạn
+Fast code editor written in Rust	Trình soạn mã nhanh bằng Rust
+Fast remote desktop for games	Máy tính từ xa nhanh để chơi game
+Faster downloads	Tải xuống nhanh hơn
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Chia sẻ tệp nhanh hơn với card máy chủ RDMA. Không có tác dụng trên máy ở nhà.
+Features and repair	Tính năng và sửa chữa
+Feedback Hub	Trung tâm phản hồi
+Fewer frames while nothing moves	Ít khung hình hơn khi không có gì chuyển động
+File	Tệp
+File Explorer	File Explorer
+File list, left pane and what opens first	Danh sách tệp, ngăn bên trái và thứ mở đầu tiên
+File manager in the terminal	Trình quản lý tệp trong terminal
+File manager with columns	Trình quản lý tệp có cột
+File manager with four panels	Trình quản lý tệp bốn khung
+File manager with tabs	Trình quản lý tệp có thẻ
+File manager with tabs and panes	Trình quản lý tệp có thẻ và khung
+File manager with two panels	Trình quản lý tệp hai khung
+File or link type	Loại tệp hoặc liên kết
+Files	Tệp
+Files games compile for your graphics card.	Tệp mà trò chơi biên dịch cho card đồ họa của bạn.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Không thể thay đổi tệp trong thư mục này: {0} Hãy chuyển RustDebloat.exe sang thư mục khác rồi thử lại.
+Files on a server over SFTP	Tệp trên máy chủ qua SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Tệp do Discord, Steam và các ứng dụng tương tự tích lại. Bạn vẫn đăng nhập.
+Files you deleted that still take up space.	Tệp bạn đã xóa nhưng vẫn chiếm chỗ.
+Files you downloaded. None are selected for you, you tick them one by one.	Tệp bạn đã tải xuống. Không có mục nào được chọn sẵn, bạn tự đánh dấu từng cái.
+Films and series gathered in one place	Phim và chương trình ở một nơi
+Find leftovers	Tìm phần còn sót
+Finds Intel driver updates	Tìm bản cập nhật driver Intel
+Finds and changes code by structure	Tìm và sửa mã theo cấu trúc
+Finds and fixes music tags by itself	Tự tìm và sửa thẻ nhạc
+Finds anything in the terminal	Tìm mọi thứ trong terminal
+Finds damaged system files and puts healthy copies back.	Tìm tệp hệ thống hỏng và trả lại bản lành.
+Finds duplicate files	Tìm tệp trùng lặp
+Finds files as you type	Tìm tệp ngay khi bạn gõ
+Finds files with a short command	Tìm tệp bằng một lệnh ngắn
+Finds missing drivers	Tìm driver còn thiếu
+Finds what makes sound crackle	Tìm nguyên nhân tiếng lách tách
+Finds where a connection slows down	Tìm chỗ kết nối bị chậm
+Firefox for older Windows versions	Firefox cho các bản Windows cũ
+Firefox with extra tools for web developers	Firefox có công cụ cho lập trình viên web
+Firefox with slower, long-term updates	Firefox cập nhật thưa, hỗ trợ dài hạn
+Firefox with telemetry removed	Firefox không có đo từ xa
+Firefox-based, blocks trackers	Dựa trên Firefox, chặn trình theo dõi
+Firefox-based, keeps older add-ons working	Dựa trên Firefox, chạy được tiện ích cũ
+Firefox-based, with side panels and workspaces	Dựa trên Firefox, có khung bên và không gian
+Firefox-based, with vertical tabs	Dựa trên Firefox, có thẻ dọc
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Địa chỉ IP cố định bị xóa và có thể phải cài lại chương trình VPN.
+Flash cards for memorising	Thẻ ghi nhớ
+Folder	Thư mục
+Folders	Thư mục
+Food	Ẩm thực
+For Minecraft Java and old emulators	Cho Minecraft Java và trình giả lập cũ
+For Start or Explorer search that misses files.	Khi tìm kiếm của Start hoặc Explorer bỏ sót tệp.
+For Terraria-era games	Cho trò chơi thời Terraria
+For a document that is stuck and blocks the printer.	Khi một tài liệu bị kẹt làm nghẽn máy in.
+For a site that moved but still opens the old address.	Khi một trang đã chuyển nhưng vẫn mở địa chỉ cũ.
+For fullscreen games that can't choose it	Cho trò chơi toàn màn hình không tự chọn được
+For internet that is connected but doesn't work.	Khi mạng đã kết nối nhưng không vào được.
+For modems and switches, or to test whether a port is open.	Cho modem và switch, hoặc để thử xem một cổng có mở không.
+For old web applications that run in IIS.	Cho ứng dụng web cũ chạy trong IIS.
+For older programs, no longer updated	Cho ứng dụng cũ, không còn cập nhật
+For printers that sit behind a Unix print server.	Cho máy in nằm sau máy chủ in Unix.
+For programs that can't connect because of an old rule.	Cho chương trình không kết nối được vì một quy tắc cũ.
+For programs written with .NET 10	Cho ứng dụng .NET 10
+For programs written with .NET 8	Cho ứng dụng .NET 8
+For the startup time, restart the PC and press Measure again.	Để có thời gian khởi động, hãy khởi động lại máy rồi bấm Đo lại.
+For this game only	Chỉ cho trò chơi này
+For updates that are stuck or keep failing.	Khi bản cập nhật bị kẹt hoặc cứ thất bại.
+For wrong, blank or old icons.	Khi biểu tượng sai, trống hoặc cũ.
+Found on this PC, not in the list	Tìm thấy trên máy này, không có trong danh sách
+Frame rate cap	Giới hạn khung hình
+Free Word, Excel and PowerPoint alternative	Thay thế miễn phí cho Word, Excel và PowerPoint
+Free disk space	Dung lượng trống
+Free music studio	Phòng thu nhạc miễn phí
+Free video editor	Trình dựng video miễn phí
+Full environment for C#, C++ and games	Môi trường đầy đủ cho C#, C++ và trò chơi
+Full hardware and driver list	Danh sách đầy đủ phần cứng và driver
+Fully gone after a restart.	Biến mất hẳn sau khi khởi động lại.
+Gain	Lợi ích
+Game	Trò chơi
+Game Pass and Xbox library	Thư viện Game Pass và Xbox
+Games	Trò chơi
+Games and other programs rely on this, some may stop opening if you remove it.	Trò chơi và chương trình khác cần nó, một số có thể không mở được nếu bạn gỡ.
+Games may stutter on first launch, then it settles.	Trò chơi có thể giật ở lần mở đầu tiên, sau đó sẽ ổn.
+Gaming	Chơi game
+Get Help	Nhận trợ giúp
+Gets new Discord features early	Nhận sớm điểm mới của Discord
+Gets new Discord features first, may be unstable	Nhận đầu tiên điểm mới của Discord, có thể không ổn định
+Gets new VS Code features first	Nhận đầu tiên điểm mới của VS Code
+Getting it back	Cách lấy lại
+Getting ready to restart	Đang chuẩn bị khởi động lại
+Git in the right-click menu	Git trong menu chuột phải
+Git in the terminal	Git trong terminal
+Git with windows and buttons	Git có cửa sổ và nút
+GitHub from the command line	GitHub từ dòng lệnh
+GitHub's request limit is reached. Try again at {0}.	Đã chạm giới hạn yêu cầu của GitHub. Hãy thử lại lúc {0}.
+Globe with satellite pictures	Quả địa cầu với ảnh vệ tinh
+Go editor	Trình soạn mã Go
+Go language	Ngôn ngữ Go
+Goes from Downloads to the Recycle Bin	Chuyển từ Tải xuống vào Thùng rác
+Google cloud from the terminal	Đám mây Google từ terminal
+Google's cloud storage as a drive	Lưu trữ Google như một ổ đĩa
+Graphics card clock, fan and in-game overlay	Xung nhịp và quạt card đồ họa, số liệu trên trò chơi
+Graphics card details	Chi tiết card đồ họa
+Graphics driver	Driver đồ họa
+Graphite	Than chì
+Groups desktop icons	Nhóm biểu tượng trên màn hình nền
+Gruvbox	Gruvbox
+HOSTS file	Tệp HOSTS
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Nhắc nghỉ giải lao của HP
+HP data permissions	Quyền dữ liệu của HP
+HP device settings	Cài đặt thiết bị của HP
+HP drivers and support	Driver và hỗ trợ của HP
+HP fan and light control	Điều khiển quạt và đèn của HP
+HP file transfer	Truyền tệp của HP
+HP hardware test	Kiểm tra phần cứng của HP
+HP promotion	Quảng cáo của HP
+HP registration form	Biểu mẫu đăng ký của HP
+HP security tool	Công cụ bảo mật của HP
+Hand-drawn 2D animation	Hoạt hình 2D vẽ tay
+Handwriting and sketches	Viết tay và phác thảo
+Handwriting on PDFs	Ghi chú viết tay trên PDF
+Health	Sức khỏe
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Giúp một số trò chơi cũ bị giật ở chế độ toàn màn hình. Cứ để tắt nếu trò chơi của bạn chạy tốt.
+Hex editor	Trình sửa hệ thập lục phân
+Hex editor for experts	Trình sửa hệ thập lục phân cho chuyên gia
+Hidden driver settings for each game	Cài đặt driver ẩn theo từng trò chơi
+Hides controllers from games	Ẩn tay cầm khỏi trò chơi
+Hides who you are and where you connect from	Ẩn bạn là ai và kết nối từ đâu
+High	Cao
+High CPU priority	Ưu tiên CPU cao
+High impact	Ảnh hưởng lớn
+High performance power plan	Gói nguồn hiệu năng cao
+Highest	Cao nhất
+History	Lịch sử
+Home	Trang chính
+How fine curved surfaces are in older games	Độ mịn của bề mặt cong trong trò chơi cũ
+How it installs	Cách cài đặt
+How it updates	Cách cập nhật
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Mỗi máy chủ mất bao lâu để trả lời máy này, càng ít càng tốt. Nó thay đổi việc trang web bắt đầu mở nhanh hay chậm, không phải tốc độ tải.
+How long frames wait before they are drawn	Khung hình chờ bao lâu trước khi được vẽ
+How sharp distant floors and walls are	Độ nét của sàn và tường ở xa
+How the internet connection is made	Cách tạo kết nối internet
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL và Windows Sandbox cần nó (SVM trên AMD, VT-x trên Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH và các phần máy chủ
+ID	ID
+IRC chat client	Ứng dụng trò chuyện IRC
+ISO file	Tệp ISO
+Icons, shortcuts and wallpaper	Biểu tượng, lối tắt và hình nền
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Nếu thanh RAM được bán với tốc độ cao hơn, hãy bật cấu hình bộ nhớ (XMP, EXPO hoặc DOCP) trong BIOS.
+If you're investigating a crash, the evidence goes.	Nếu bạn đang tìm nguyên nhân sự cố, bằng chứng sẽ mất.
+Image	Hình ảnh
+Image viewer with quick edits	Trình xem ảnh có chỉnh sửa nhanh
+Image viewer without buttons	Trình xem ảnh không có nút
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Hình ảnh và tập lệnh do trang web lưu. Lịch sử, mật khẩu và phiên đang mở vẫn còn.
+In the Recycle Bin	Trong Thùng rác
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Gồm cả 2.0 và 3.0. Nhiều chương trình trước năm 2012 không khởi động nếu thiếu.
+Independent browser with its own engine	Trình duyệt độc lập với nhân riêng
+Indexing takes much more CPU time.	Việc lập chỉ mục tốn nhiều thời gian CPU hơn hẳn.
+Informative prompt for any shell	Dấu nhắc nhiều thông tin cho mọi shell
+Install	Cài đặt
+Install RustDebloat	Cài RustDebloat
+Install WinGet	Cài WinGet
+Install and update	Cài và cập nhật
+Install apps needs WinGet. Use this if it's missing or gives errors.	Cài ứng dụng cần có WinGet. Hãy dùng mục này nếu nó thiếu hoặc báo lỗi.
+Install folder	Thư mục cài đặt
+Install on PCs Windows 11 doesn't support	Cài trên máy mà Windows 11 không hỗ trợ
+Install {0}	Cài {0}
+Install {0} app|Install {0} apps	Cài {0} ứng dụng
+Installed	Đã cài
+Installed on	Ngày cài
+Installed on this PC	Đã cài trên máy này
+Installing apps	Đang cài ứng dụng
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Cài đặt nghĩa là bạn chấp nhận điều khoản giấy phép của từng ứng dụng. Windows có thể hỏi quyền cho từng ứng dụng.
+Installing means you accept its licence terms.	Cài đặt nghĩa là bạn chấp nhận điều khoản giấy phép của nó.
+Installing {0}	Đang cài {0}
+Installs IntelliJ, PyCharm, Rider and others	Cài IntelliJ, PyCharm, Rider và các bộ khác
+Installs NVIDIA drivers without extras	Cài driver NVIDIA không kèm phần thừa
+Installs Rust and keeps it current	Cài Rust và giữ nó luôn mới
+Installs apps on Kubernetes	Cài ứng dụng trong Kubernetes
+Intel	Intel
+Interface design that works offline	Thiết kế giao diện không cần internet
+Interface design with others	Thiết kế giao diện cùng người khác
+Internet	Internet
+Internet phone calls	Gọi điện qua internet
+Internet printing	In qua internet
+Invalid package name	Tên gói không hợp lệ
+It can't be installed as administrator.	Không thể cài với quyền quản trị viên.
+It goes back to how it was before RustDebloat.	Trở về như trước khi dùng RustDebloat.
+It goes back to the value Windows comes with.	Trở về giá trị có sẵn của Windows.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Nó nằm trong thư mục người dùng của bạn và menu Start. Không cần quyền quản trị viên.
+It had no uninstaller, leftovers were searched.	Nó không có trình gỡ, phần còn sót đã được tìm.
+It has no uninstaller, so only leftovers are searched.	Nó không có trình gỡ, nên chỉ tìm phần còn sót.
+It has to be installed as administrator.	Phải cài với quyền quản trị viên.
+It is removed for every account on this PC, and their folders can't be checked from here.	Nó bị gỡ khỏi mọi tài khoản trên máy này, và không thể kiểm tra thư mục của họ từ đây.
+It needs {0} of free space there.	Cần {0} dung lượng trống ở đó.
+It was already installed.	Nó đã được cài sẵn.
+It was already up to date.	Nó đã là bản mới nhất.
+It's no longer in the WinGet catalogue.	Nó không còn trong danh mục WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	Nó nằm trong danh sách bảo vệ, nên không gì chọn, gỡ hay thay đổi nó.
+It's open, close it first.	Nó đang mở, hãy đóng trước.
+Items deleted here can't be recovered.	Các mục bị xóa ở đây không thể khôi phục.
+Its entry in the uninstall list	Mục của nó trong danh sách gỡ cài đặt
+Its file is gone, entry does nothing	Tệp của nó đã mất, mục này không làm gì cả
+Its installer gave an error. Try the installer from its own site.	Trình cài đặt của nó báo lỗi. Hãy thử trình cài đặt từ trang của nó.
+Its installer is open, continue there.	Trình cài đặt của nó đang mở, hãy tiếp tục ở đó.
+Its installer is running	Trình cài đặt của nó đang chạy
+Its installer stopped with error {0}.	Trình cài đặt của nó dừng với lỗi {0}.
+Its own uninstaller runs without asking anything.	Trình gỡ của chính nó chạy mà không hỏi gì.
+Its own uninstaller window opens and you confirm there.	Cửa sổ gỡ của chính nó mở ra và bạn xác nhận ở đó.
+Its project page has no file that can be checked, nothing was downloaded.	Trang dự án không có tệp nào kiểm tra được, chưa tải gì cả.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Trình gỡ của nó đã mất. Các tệp còn lại được tìm và bạn sẽ được hỏi về chúng.
+Its updates are no longer offered	Bản cập nhật của nó không được đề nghị nữa
+Java and Kotlin editor	Trình soạn mã Java và Kotlin
+Java and PHP editor	Trình soạn mã Java và PHP
+Java for programs and Minecraft servers	Java cho chương trình và máy chủ Minecraft
+JavaScript editor	Trình soạn mã JavaScript
+JavaScript outside the browser, long support	JavaScript ngoài trình duyệt, hỗ trợ dài hạn
+JavaScript package manager	Trình quản lý gói JavaScript
+Joins and splits MKV files	Ghép và tách tệp MKV
+Joins your devices in one network	Nối các thiết bị của bạn thành một mạng
+Joins, splits and shrinks PDFs	Ghép, tách và thu nhỏ PDF
+Jumps to folders you use often	Nhảy tới thư mục bạn hay dùng
+Keep in mind	Cần nhớ
+Keeps accounts	Ghi sổ kế toán
+Keeps passwords in a local file	Giữ mật khẩu trong tệp trên máy
+Key at power-on	Phím khi bật máy
+Keyboard Filter	Bộ lọc bàn phím
+Keyboard lock	Khóa bàn phím
+Keyboard-driven text editor	Trình soạn văn bản điều khiển bằng bàn phím
+Kiosk and shared PCs	Kiosk và máy dùng chung
+LG monitor installer	Trình cài màn hình LG
+LPD print server	Máy chủ in LPD
+LPR printer port	Cổng máy in LPR
+LaTeX editor	Trình soạn LaTeX
+LaTeX for Windows	LaTeX cho Windows
+LaTeX without writing code	LaTeX không cần viết mã
+Language	Ngôn ngữ
+Language for science and numbers	Ngôn ngữ cho khoa học và tính toán
+Language for statistics	Ngôn ngữ cho thống kê
+Language learning	Học ngoại ngữ
+Laptop: battery settings are in, the ones that drain it are out	Laptop: có cài đặt về pin, không có những mục làm hao pin
+Large	Lớn
+Largest	Lớn nhất
+Last one: {0}	Lần gần nhất: {0}
+Last: {0}, {1}	Gần nhất: {0}, {1}
+Later	Để sau
+Launches apps and finds files	Mở ứng dụng và tìm tệp
+Learning games for children	Trò chơi học tập cho trẻ em
+Leave Windows as it is	Giữ nguyên Windows
+Leave them	Để nguyên
+Leftovers deleted	Đã xóa phần còn sót
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Phần còn sót của chương trình. Tệp thay đổi trong 24 giờ qua được giữ nguyên.
+Legacy components	Thành phần cũ
+Lenovo Vantage service	Dịch vụ Lenovo Vantage
+Lenovo drivers and battery settings	Driver và cài đặt pin của Lenovo
+Less tearing without the delay of VSync	Ít xé hình hơn mà không có độ trễ của VSync
+Lets Moonlight connect to this PC	Cho phép Moonlight kết nối vào máy này
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Cho phép VirtualBox, VMware và QEMU chạy khi Hyper-V đang bật.
+Lets any player open almost every video	Cho phép mọi trình phát mở gần như mọi video
+Lets only the programs you pick go online	Chỉ cho chương trình đã chọn ra mạng
+Lets programs act as a controller	Cho phép chương trình đóng vai tay cầm
+Lets programs add their own drives	Cho phép chương trình thêm ổ đĩa riêng
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Cho phép đưa toàn bộ Windows về ngày hôm nay, mất khoảng một phút để tạo. Dù không có, vẫn có thể hoàn tác từng cài đặt trong Lịch sử.
+Licence	Giấy phép
+Light	Nhẹ
+Light Chromium with an ad blocker inside	Chromium nhẹ có sẵn trình chặn
+Light but complete recording studio	Phòng thu nhẹ nhưng đầy đủ
+Light code editor	Trình soạn mã nhẹ
+Light image viewer	Trình xem ảnh nhẹ
+Light music player	Trình phát nhạc nhẹ
+Light music player for your own files	Trình phát nhẹ cho nhạc của bạn
+Light screenshot tool	Chụp màn hình nhẹ
+Light theme	Chủ đề sáng
+Light torrent client	Ứng dụng torrent nhẹ
+Lighter Discord client	Ứng dụng Discord nhẹ hơn
+Lighter Discord client with add-ons	Ứng dụng Discord nhẹ hơn có tiện ích
+Lightweight directory (AD LDS)	Thư mục rút gọn (AD LDS)
+Linked notes kept as plain files	Ghi chú liên kết trong tệp thường
+Links your phone and PC	Liên kết điện thoại và máy tính
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) đang được dùng trên máy này và cần mục này.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) đang được dùng: các phần máy ảo được giữ lại
+Linux commands for Windows	Lệnh Linux cho Windows
+Linux tools and compilers for Windows	Công cụ và trình biên dịch Linux cho Windows
+Linux tools for Windows	Công cụ Linux cho Windows
+Listed as	Hiển thị là
+Lists files with colours and icons	Liệt kê tệp có màu và biểu tượng
+Lists the devices on your network	Liệt kê thiết bị trong mạng của bạn
+Lists the parts of your PC	Liệt kê linh kiện của máy
+Live streaming with ready layouts	Phát trực tiếp với bố cục có sẵn
+Local web server with PHP	Máy chủ web trên máy có PHP
+Location	Vị trí
+Lock screen, sign-in picture, sound and messages	Màn hình khóa, ảnh đăng nhập, âm thanh và tin nhắn
+Locks for PCs in shops, schools and internet cafes	Khóa cho máy ở cửa hàng, trường học và quán net
+Looking for leftovers	Đang tìm phần còn sót
+Looking for your games	Đang tìm trò chơi của bạn
+Looking for {0} leftovers	Đang tìm phần còn sót của {0}
+Looks for file system errors while Windows keeps running.	Tìm lỗi hệ thống tệp trong khi Windows vẫn chạy.
+Low	Thấp
+Low latency mode	Chế độ độ trễ thấp
+Low-poly 3D models	Mô hình 3D low poly
+MSI business tools	Công cụ doanh nghiệp của MSI
+MSI fan and light control	Điều khiển quạt và đèn của MSI
+MSN finance news	MSN Tài chính
+MSN health	MSN Sức khỏe
+MSN news	MSN Tin tức
+MSN recipes	MSN Công thức nấu ăn
+MSN sports	MSN Thể thao
+MSN travel	MSN Du lịch
+MSN weather	MSN Thời tiết
+Mail and Calendar	Thư và Lịch
+Mail and calendar in one place	Email và lịch ở một nơi
+Make a restore point first?	Tạo điểm khôi phục trước chứ?
+Makes a Windows installation USB stick	Tạo USB cài Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Tạo một bản sao đã sửa, ISO của bạn giữ nguyên. Nhập tên để có tài khoản cục bộ không mật khẩu, hoặc để trống và Windows sẽ hỏi như thường.
+Makes books from Markdown	Tạo sách từ Markdown
+Makes games without code	Làm game không cần viết mã
+Makes the taskbar transparent	Làm thanh tác vụ trong suốt
+Making a restore point	Đang tạo điểm khôi phục
+Manages SQL Server	Quản lý SQL Server
+Manages iPhone and iPad	Quản lý iPhone và iPad
+Manages sources for papers	Quản lý nguồn cho bài viết
+Manufacturer software	Phần mềm của nhà sản xuất
+Manufacturer tool, warranty and drivers	Công cụ của nhà sản xuất, bảo hành và driver
+Manufacturer wallpaper	Hình nền của nhà sản xuất
+Many AI models in one window	Nhiều mô hình AI trong một cửa sổ
+Many ISO files on one USB stick	Nhiều tệp ISO trên một USB
+Many chat networks in one program	Nhiều mạng trò chuyện trong một chương trình
+Many chat services in one window	Nhiều dịch vụ trò chuyện trong một cửa sổ
+Many remote connections in tabs	Nhiều kết nối từ xa trong các thẻ
+Map editor for 2D games	Trình sửa bản đồ cho game 2D
+Maps	Bản đồ
+Maps and geographic data	Bản đồ và dữ liệu địa lý
+Markdown editor	Trình soạn Markdown
+Maths and geometry	Toán và hình học
+Matrix chat client	Ứng dụng trò chuyện Matrix
+Maximum	Tối đa
+May contain your personal data: {0}	Có thể chứa dữ liệu cá nhân của bạn: {0}
+Measure	Đo
+Measure again	Đo lại
+Measured	Đã đo
+Measures DNS servers from this PC and switches to the one you pick	Đo các máy chủ DNS từ máy này và chuyển sang máy chủ bạn chọn
+Measures drive speed	Đo tốc độ ổ đĩa
+Measures internet speed	Đo tốc độ internet
+Measures processor and graphics speed	Đo tốc độ bộ xử lý và đồ họa
+Measures processor speed	Đo tốc độ bộ xử lý
+Measures the speed of the whole PC	Đo tốc độ cả máy
+Measuring	Đang đo
+Measuring leftover files	Đang đo tệp còn sót
+Media	Media
+Media and printing	Media và in ấn
+Media centre for the TV	Trung tâm giải trí cho TV
+Media features	Tính năng media
+Medium	Trung bình
+Meetings and chat for work and school	Họp và trò chuyện cho công việc và trường học
+Memory	Bộ nhớ
+Memory dumps and error reports from crashed programs.	Kết xuất bộ nhớ và báo cáo lỗi từ chương trình bị sập.
+Message queue (MSMQ)	Hàng đợi tin nhắn (MSMQ)
+Messages and calls with your phone number	Tin nhắn và gọi bằng số điện thoại của bạn
+Messages synced across devices	Tin nhắn trên mọi thiết bị
+Messaging	Nhắn tin
+Messenger that asks for no phone number	Ứng dụng nhắn tin không cần số điện thoại
+Microsoft 365 companions	Ứng dụng đi kèm Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Đám mây Microsoft từ terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft không hỗ trợ việc này ngoài châu Âu. Liên kết trong tìm kiếm Windows và tiện ích sẽ không mở, và một bản cập nhật có thể đưa Edge trở lại. Hãy đóng cửa sổ Edge trước.
+Microsoft offers it for free on its own site.	Microsoft cung cấp miễn phí trên trang của họ.
+Microsoft's AI chat	Trò chuyện AI của Microsoft
+Microsoft's cleanup tool	Công cụ dọn dẹp của Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Đối thủ cũ của PDF từ Microsoft. Hầu như không ai cần.
+Microsoft's own virtual machines, with the manager window.	Máy ảo của chính Microsoft, có cửa sổ quản lý.
+Mind maps	Sơ đồ tư duy
+Mixed Reality Portal	Cổng thực tế hỗn hợp
+Mixes microphone, game and music sound	Trộn âm thanh micrô, trò chơi và nhạc
+Mixes sound for streams	Trộn âm thanh để phát trực tiếp
+Mixes the sound of apps and microphones	Trộn âm thanh ứng dụng và micrô
+Mobile Plans	Gói di động
+Modern terminal	Terminal hiện đại
+Modern, light image viewer	Trình xem ảnh hiện đại, nhẹ
+Modified	Đã sửa đổi
+Money	Tiền
+Monitor brightness from the taskbar	Độ sáng màn hình từ thanh tác vụ
+More options for the taskbar	Thêm cài đặt cho thanh tác vụ
+Most Windows programs run on it. Leave it on.	Hầu hết chương trình Windows chạy trên nó. Hãy để bật.
+Most programs and games need it	Phần lớn ứng dụng và trò chơi cần
+Motherboard	Bo mạch chủ
+Mouse and keyboard	Chuột và bàn phím
+Moves files to servers and clouds	Chuyển tệp lên máy chủ và đám mây
+Moves windows with the Alt key	Di chuyển cửa sổ bằng phím Alt
+Movies & TV	Phim & TV
+Moving wallpapers	Hình nền động
+Music	Nhạc
+Music and backups for iPhone	Nhạc và sao lưu cho iPhone
+Music player for large collections	Trình phát cho bộ sưu tập nhạc lớn
+Music player with an equaliser	Trình phát nhạc có bộ chỉnh âm
+Music streaming	Nhạc từ internet
+MySQL and MariaDB manager	Quản lý MySQL và MariaDB
+NFS client	Máy khách NFS
+NFS file access	Truy cập tệp NFS
+NFS management tools	Công cụ quản lý NFS
+NFS, old file sharing, Telnet and TFTP	NFS, chia sẻ tệp cũ, Telnet và TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Card NVIDIA: có kèm cài đặt hiệu năng của nó
+NVIDIA driver	Driver NVIDIA
+Name	Tên
+Name in the menu	Tên trong menu
+Nearly everything. A feature you use may go too.	Gần như mọi thứ. Tính năng bạn đang dùng cũng có thể mất.
+Needed by apps made with .NET 7	Ứng dụng .NET 7 cần
+Needed by apps made with .NET 9	Ứng dụng .NET 9 cần
+Needed by apps made with .NET Core 3.1	Ứng dụng .NET Core 3.1 cần
+Needed by newer Windows apps	Ứng dụng Windows mới hơn cần
+Needed by older programs and games	Ứng dụng và trò chơi cũ cần
+Needed by some games and emulators	Một số trò chơi và trình giả lập cần
+Needed by some web servers	Một số máy chủ web cần
+Needed for Windows containers in Docker.	Cần cho container Windows trong Docker.
+Needs administrator rights	Cần quyền quản trị viên
+Network	Mạng
+Network Speed Test	Kiểm tra tốc độ mạng
+Network adapters	Bộ điều hợp mạng
+Network backup	Sao lưu mạng
+Network connections	Kết nối mạng
+Network features	Tính năng mạng
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Chơi qua mạng trong trò chơi thời Windows 98 và XP. Age of Empires II và GTA San Andreas yêu cầu nó.
+Never	Không bao giờ
+Never selected, removed or changed	Không bao giờ bị chọn, gỡ hay thay đổi
+Never update	Không bao giờ cập nhật
+Never updated from here	Không bao giờ cập nhật từ đây
+New Outlook	Outlook mới
+New desktop with a dock and tiling	Màn hình nền mới có dock và xếp cửa sổ
+New or another PC	Máy mới hoặc máy khác
+New version	Phiên bản mới
+Newer PowerShell beside the built-in one	PowerShell mới hơn bên cạnh bản có sẵn
+News	Tin tức
+News feed in the widget panel	Bảng tin trong khung tiện ích
+News reader	Trình đọc tin
+Next	Tiếp
+No	Không
+No errors on {0}	Không có lỗi trên {0}
+No games found. Add one with its .exe file.	Không tìm thấy trò chơi. Hãy thêm bằng tệp .exe của nó.
+No leftovers to delete	Không có phần còn sót để xóa
+No other browser is installed. Install one first or you won't be able to go online.	Chưa cài trình duyệt nào khác. Hãy cài một cái trước, nếu không bạn sẽ không lên mạng được.
+No permission needed	Không cần quyền
+No publisher given	Không ghi nhà phát hành
+No recent changes.	Không có thay đổi gần đây.
+No such address	Không có địa chỉ này
+No undo record for this	Không có bản ghi hoàn tác cho mục này
+None, deleted files can't be recovered.	Không có, tệp đã xóa không thể khôi phục.
+Nord	Nord
+Normal	Bình thường
+Not applied	Chưa áp dụng
+Not chosen yet	Chưa chọn
+Not from here. It's either how Windows comes or its old value isn't known.	Không thể từ đây. Hoặc Windows vốn như vậy, hoặc không biết giá trị cũ.
+Not in WinGet, get these from their own site	Không có trong WinGet, hãy lấy từ trang của chúng
+Not installed	Chưa cài
+Not recognised, you may have installed it.	Không nhận ra, có thể bạn đã cài nó.
+Notepad	Notepad
+Notes and databases on your PC	Ghi chú và cơ sở dữ liệu trên máy của bạn
+Notes in a tree	Ghi chú dạng cây
+Notes in plain text files	Ghi chú trong tệp văn bản thường
+Notes linked to each other	Ghi chú liên kết với nhau
+Notes not saved to your account are deleted	Ghi chú chưa lưu vào tài khoản sẽ bị xóa
+Notes on all your devices	Ghi chú trên mọi thiết bị
+Notes with a pen	Ghi chú bằng bút
+Notes, tables and plans online	Ghi chú, bảng và kế hoạch trực tuyến
+Nothing here. What you change shows up on this page.	Chưa có gì ở đây. Những gì bạn thay đổi sẽ hiện trên trang này.
+Nothing is added yet.	Chưa thêm gì.
+Nothing is missing	Không thiếu gì
+Nothing like that on this PC.	Máy này không có thứ nào như vậy.
+Nothing matches this filter.	Không có gì khớp với bộ lọc này.
+Nothing special found, so it follows Balanced	Không thấy gì đặc biệt, nên theo mức Cân bằng
+Nothing to do	Không có gì để làm
+Nothing to save	Không có gì để lưu
+Nothing was changed	Không có gì thay đổi
+Off	Tắt
+Offered again at the next version	Sẽ đề nghị lại ở phiên bản sau
+Office	Văn phòng
+Office files with a familiar layout	Tệp Office với giao diện quen thuộc
+Office promo shortcut, not Office itself	Lối tắt quảng cáo Office, không phải bản thân Office
+Old 3D modelling	Dựng hình 3D cũ
+Old DirectX 9 to 11 files for older games	Tệp DirectX cũ từ 9 đến 11 cho trò chơi cũ
+Old F8 recovery menu	Menu khôi phục F8 cũ
+Old OneNote version	Phiên bản OneNote cũ
+Old SMS app	Ứng dụng SMS cũ
+Old Windows components	Thành phần Windows cũ
+Old Xbox app	Ứng dụng Xbox cũ
+Old chat app	Ứng dụng trò chuyện cũ
+Old file sharing (SMB 1.0)	Chia sẻ tệp cũ (SMB 1.0)
+Old files in C:\Windows\Temp.	Tệp cũ trong C:\Windows\Temp.
+Old media player, PDF and network printers	Trình phát media cũ, PDF và máy in mạng
+Old part of Game Bar	Phần cũ của Game Bar
+Old programs and games	Chương trình và trò chơi cũ
+Old rules: {0}	Quy tắc cũ: {0}
+Old scripts and some installers still call it.	Tập lệnh cũ và một số trình cài đặt vẫn gọi nó.
+Old settings: {0}	Cài đặt cũ: {0}
+Old speed test	Công cụ đo tốc độ cũ
+Old video player	Trình phát video cũ
+Old windows that Settings no longer shows	Các cửa sổ cũ mà Cài đặt không còn hiển thị
+On	Bật
+On files	Trên tệp
+On folders	Trên thư mục
+On the desktop	Trên màn hình nền
+On this PC	Trên máy này
+On your protection list	Trong danh sách bảo vệ của bạn
+One button brings back the Windows 10 look, right-click menu included	Một nút mang lại giao diện Windows 10, gồm cả menu chuột phải
+One mouse and keyboard for several PCs	Một chuột và bàn phím cho nhiều máy
+One of its files is in use. Close the program or restart the PC.	Một tệp của nó đang được dùng. Hãy đóng chương trình hoặc khởi động lại máy.
+OneDrive isn't installed	OneDrive chưa được cài
+Only for very old NAS devices, printers and Windows XP.	Chỉ cho thiết bị NAS, máy in rất cũ và Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Chỉ cho bạn, hoặc cho mọi tài khoản kể cả tài khoản mới. Bạn chọn trước khi bắt đầu.
+Only me	Chỉ mình tôi
+Only the list forgets it.	Chỉ danh sách quên nó.
+Only the preset goes. What it changed on this PC stays.	Chỉ mất cấu hình mẫu. Những gì nó đã thay đổi trên máy này vẫn còn.
+Only this file goes to the Recycle Bin: {0}	Chỉ tệp này vào Thùng rác: {0}
+Only when you change something	Chỉ khi bạn thay đổi gì đó
+Open	Mở
+Open a backup	Mở bản sao lưu
+Open a file	Mở tệp
+Open a list	Mở danh sách
+Open folder	Mở thư mục
+Open history folder	Mở thư mục lịch sử
+Open in Store	Mở trong Store
+Open it from Network backup when you want these settings back.	Mở nó từ Sao lưu mạng khi bạn muốn lấy lại các cài đặt này.
+Open it from Program list after a format to install what is missing.	Mở nó từ Danh sách chương trình sau khi format để cài những gì còn thiếu.
+Open page	Mở trang
+Open project page	Mở trang dự án
+Open source game engine	Công cụ làm game mã nguồn mở
+Open source notes with sync	Ghi chú mã nguồn mở có đồng bộ
+Open source video editor	Trình dựng video mã nguồn mở
+Open source virus scanner	Trình quét virus mã nguồn mở
+Open source voice chat for games	Trò chuyện thoại mã nguồn mở cho game
+OpenGL threads	Luồng OpenGL
+Opens 3D models	Mở mô hình 3D
+Opens a door from the network. Use a strong password.	Mở một cánh cửa từ mạng. Hãy dùng mật khẩu mạnh.
+Opens a file or folder in the program you want with two clicks.	Mở tệp hoặc thư mục bằng chương trình bạn muốn chỉ với hai lần bấm.
+Opens a local site to the internet	Mở trang web trên máy ra internet
+Opens a single program in place of the desktop.	Mở một chương trình duy nhất thay cho màn hình nền.
+Opens and creates archives	Mở và tạo tệp nén
+Opens and edits SQLite files	Mở và sửa tệp SQLite
+Opens and packs every archive type	Mở và nén mọi loại tệp nén
+Opens old test ports to the network.	Mở các cổng thử nghiệm cũ ra mạng.
+Opens programs and files from a search box	Mở chương trình và tệp từ ô tìm kiếm
+Opens shared folders on Linux servers and NAS devices.	Mở thư mục dùng chung trên máy chủ Linux và thiết bị NAS.
+Options	Tùy chọn
+Other accounts keep them.	Các tài khoản khác vẫn giữ chúng.
+Other settings	Cài đặt khác
+Others can open a terminal on this PC with your account.	Người khác có thể mở terminal trên máy này bằng tài khoản của bạn.
+PC Manager (old)	PC Manager (cũ)
+PC name, performance options and environment variables	Tên máy, tùy chọn hiệu năng và biến môi trường
+PDF reader with comments	Trình đọc PDF có chú thích
+PHP editor	Trình soạn mã PHP
+PHP language	Ngôn ngữ PHP
+Package	Gói
+Page layout for print	Dàn trang để in
+Pages, groups and buttons move softly. Off means everything appears at once.	Trang, nhóm và nút di chuyển mượt. Tắt thì mọi thứ hiện ra ngay.
+Paid VPN	VPN trả phí
+Paid archiver	Phần mềm nén trả phí
+Paid password manager for families and teams	Trình quản lý mật khẩu trả phí cho gia đình và nhóm
+Parental controls	Kiểm soát của phụ huynh
+Partial	Một phần
+Partitions and drive letters	Phân vùng và ký tự ổ đĩa
+Password manager	Trình quản lý mật khẩu
+Passwords in a file on this PC	Mật khẩu trong một tệp trên máy này
+Passwords on all your devices	Mật khẩu trên mọi thiết bị
+Pause these apps while you play	Tạm dừng các ứng dụng này khi bạn chơi
+People	Mọi người
+Performance	Hiệu năng
+Perl language with build tools	Ngôn ngữ Perl kèm công cụ dựng
+Permission	Quyền
+Phone Link	Liên kết điện thoại
+Phone as camera and file sharing	Điện thoại làm camera và chia sẻ tệp
+Photo editor, free Photoshop alternative	Trình sửa ảnh, thay thế miễn phí cho Photoshop
+Photo, vector and page design	Thiết kế ảnh, vector và trang in
+Photos	Ảnh
+Pick a program, a name and a place for it.	Chọn chương trình, đặt tên và chỗ cho nó.
+Pick an area, draw on it, share it	Chọn vùng, vẽ lên, chia sẻ
+Pick one and it fills in the rows below.	Chọn một mục và nó điền các dòng bên dưới.
+Pick one by one	Chọn từng mục
+Pick the .exe file that starts the game.	Chọn tệp .exe khởi động trò chơi.
+Pictures	Ảnh
+Ping and packet loss	Ping và mất gói tin
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping là thời gian chờ câu trả lời, jitter là mức thay đổi của nó. Gói tin bị mất chính là cảm giác giật trong trò chơi và cuộc gọi.
+Pins screenshots on the screen	Ghim ảnh chụp lên màn hình
+Pixel art editor	Trình vẽ pixel art
+Plans projects	Lên kế hoạch dự án
+Plans, buttons and Fast Startup	Gói nguồn, nút và Khởi động nhanh
+Play	Chơi
+Playback and recording devices, sample rate, levels	Thiết bị phát và ghi, tần số lấy mẫu, mức âm
+Plays from your Jellyfin server	Phát từ máy chủ Jellyfin của bạn
+Plays nearly every video and audio file	Phát gần như mọi video và âm thanh
+Pointer, text cursor, NumLock and clipboard	Con trỏ, con trỏ văn bản, NumLock và bảng tạm
+Portable	Di động
+Portable programs	Chương trình portable
+Portable programs are found and can be removed	Tìm ra chương trình portable và có thể gỡ chúng
+Power	Nguồn điện
+Power mode	Chế độ nguồn
+Power options	Tùy chọn nguồn điện
+Power plan	Gói nguồn điện
+Power plan, sleep and power saving of the parts	Gói nguồn điện, ngủ và tiết kiệm điện của linh kiện
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell dừng sớm ({0}): {1}
+Preinstalled PDF tool	Công cụ PDF cài sẵn
+Preinstalled drawing app	Ứng dụng vẽ cài sẵn
+Preinstalled gambling game	Trò cờ bạc cài sẵn
+Preinstalled game	Trò chơi cài sẵn
+Preinstalled player	Trình phát cài sẵn
+Preinstalled promo	Quảng cáo cài sẵn
+Prepares models for 3D printing	Chuẩn bị mô hình để in 3D
+Preparing {0}	Đang chuẩn bị {0}
+Presentation tool	Công cụ trình chiếu
+Preset	Cấu hình mẫu
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Bấm F8 khi máy khởi động sẽ mở lại chế độ an toàn, như trong Windows 7.
+Prints files in colour	Hiện tệp trong terminal có màu
+Privacy	Quyền riêng tư
+Processor and memory details	Chi tiết bộ xử lý và bộ nhớ
+Program	Chương trình
+Program data	Dữ liệu chương trình
+Program list	Danh sách chương trình
+Program or installer	Chương trình hoặc trình cài đặt
+Program settings	Cài đặt của chương trình
+Programming and virtual machines	Lập trình và máy ảo
+Programs	Chương trình
+Programs Arduino boards	Lập trình bo mạch Arduino
+Programs and Features	Chương trình và Tính năng
+Programs go with their own uninstaller, then you're asked about what's left behind.	Chương trình được gỡ bằng trình gỡ của chính nó, rồi bạn được hỏi về phần còn sót.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Quảng cáo trong Start, màn hình khóa, Cài đặt và Explorer
+Protect	Bảo vệ
+Protected	Được bảo vệ
+Protection list	Danh sách bảo vệ
+Proxy client	Ứng dụng proxy
+Publisher	Nhà phát hành
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Đưa quy tắc tường lửa Windows về như lúc mới cài Windows. Quy tắc hiện tại được lưu vào tệp trước.
+Puzzle	Giải đố
+Python editor	Trình soạn mã Python
+Python environments, small install	Môi trường Python, bản cài nhỏ
+Python language	Ngôn ngữ Python
+Python with science packages	Python kèm gói khoa học
+Quality or speed of surfaces	Chất lượng hoặc tốc độ của bề mặt
+Quick Assist	Hỗ trợ nhanh
+Quick setup	Thiết lập nhanh
+Quick video cutting and converting	Cắt và chuyển đổi video nhanh
+Quick video editor with ready effects	Trình dựng video nhanh có hiệu ứng sẵn
+RAM	RAM
+RAR and ZIP archives, trial version	Tệp nén RAR và ZIP, bản dùng thử
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Đọc ảnh hưởng khởi động
+Reading how long Windows takes to start	Đang đọc thời gian Windows khởi động
+Reading startup impact	Đang đọc ảnh hưởng khởi động
+Reading the installed programs, it takes a few seconds.	Đang đọc các chương trình đã cài, mất vài giây.
+Reading the settings of this game.	Đang đọc cài đặt của trò chơi này.
+Reading this PC	Đang đọc máy này
+Reads JSON in the terminal	Đọc JSON trong terminal
+Reads PDFs and many other formats	Đọc PDF và nhiều định dạng khác
+Reads books from Kobo	Đọc sách Kobo
+Reads e-books	Đọc sách điện tử
+Reads the code of .NET programs	Đọc mã của chương trình .NET
+Reads, fills and signs PDFs	Đọc, điền và ký PDF
+Reassigns keys in layers	Gán lại phím theo lớp
+Rebuild the icon cache	Dựng lại bộ nhớ đệm biểu tượng
+Rebuild the search index	Dựng lại chỉ mục tìm kiếm
+Recommended	Đề xuất
+Records and reads network traffic	Ghi và đọc lưu lượng mạng
+Records and shares screen videos	Ghi video màn hình và chia sẻ
+Records the screen and games	Ghi màn hình và trò chơi
+Records the screen as a GIF	Ghi màn hình thành GIF
+Recovers deleted files	Khôi phục tệp đã xóa
+Recovers lost partitions and files	Khôi phục phân vùng và tệp bị mất
+Recovery and BIOS	Khôi phục và BIOS
+Recycle Bin	Thùng rác
+Refresh rate	Tần số quét
+Region	Khu vực
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Đăng ký bản đã có sẵn trên máy này. Nếu không có, tải Trình cài đặt ứng dụng từ Microsoft, kiểm tra chữ ký rồi cài.
+Registry	Registry
+Registry backup: {0}	Bản sao lưu registry: {0}
+Registry entry	Mục registry
+Reinstall	Cài lại
+Reinstall WinGet	Cài lại WinGet
+Reinstall from the Store.	Cài lại từ Store.
+Reinstall with Microsoft's installer.	Cài lại bằng trình cài đặt của Microsoft.
+Remembers everything you copied	Nhớ mọi thứ bạn sao chép
+Remote Desktop (Store)	Máy tính từ xa (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Máy tính từ xa
+Remote help, free for personal use	Hỗ trợ từ xa, miễn phí cho cá nhân
+Remote support, also used by scammers	Hỗ trợ từ xa, kẻ lừa đảo cũng dùng
+Remove	Gỡ
+Remove the apps for	Gỡ ứng dụng cho
+Removed	Đã gỡ
+Removed from startup	Đã gỡ khỏi khởi động
+Removes graphics drivers completely	Gỡ sạch driver đồ họa
+Removes many programs at once	Gỡ nhiều ứng dụng cùng lúc
+Removes programs and what they leave	Gỡ chương trình và những gì còn sót lại
+Removing {0}	Đang gỡ {0}
+Removing {0}. If its own window opens, continue there.	Đang gỡ {0}. Nếu cửa sổ của nó mở ra, hãy tiếp tục ở đó.
+Renames many files at once	Đổi tên nhiều tệp cùng lúc
+Repairing the Windows image	Đang sửa ảnh Windows
+Repairs	Sửa chữa
+Repairs 3D meshes	Sửa lưới 3D
+Replace	Thay thế
+Replace {0}?	Thay thế {0}?
+Replaces	Thay thế cho
+Replaces the Start menu	Thay menu Start
+Reports bugs to Microsoft	Báo lỗi cho Microsoft
+Reset Windows Update	Đặt lại Windows Update
+Reset the firewall rules	Đặt lại quy tắc tường lửa
+Reset the network	Đặt lại mạng
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Đặt lại Winsock và TCP/IP, gỡ proxy hệ thống và xóa bộ nhớ đệm DNS. Cài đặt mạng cũ được lưu vào tệp trước.
+Resizes and moves partitions	Đổi kích thước và di chuyển phân vùng
+Resource Monitor	Giám sát tài nguyên
+Responsiveness	Độ phản hồi
+Restart	Khởi động lại
+Restart Explorer	Khởi động lại Explorer
+Restart into advanced startup?	Khởi động lại vào khởi động nâng cao?
+Restart into the BIOS?	Khởi động lại vào BIOS?
+Restart the PC for some of these.	Hãy khởi động lại máy cho một số mục này.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Khởi động lại vào menu xanh có chế độ an toàn, sửa khởi động và khởi động từ USB
+Restore	Khôi phục
+Restore point	Điểm khôi phục
+Restore the network	Khôi phục mạng
+Restore {0} setting?|Restore {0} settings?	Khôi phục {0} cài đặt?
+Retired 3D drawing app	Ứng dụng vẽ 3D đã ngừng
+Retired VR platform	Nền tảng VR đã ngừng
+Retired contact list	Danh bạ đã ngừng
+Retired developer dashboard	Bảng điều khiển nhà phát triển đã ngừng
+Retired mail app	Ứng dụng thư đã ngừng
+Retired maps app	Ứng dụng bản đồ đã ngừng
+Retired phone link	Liên kết điện thoại đã ngừng
+Retired voice assistant	Trợ lý giọng nói đã ngừng
+Right away	Ngay lập tức
+Right now	Ngay lúc này
+Right-click menu	Menu chuột phải
+Right-click menu or open command	Menu chuột phải hoặc lệnh mở
+Risk	Rủi ro
+Risky	Rủi ro cao
+Ruby language with build tools	Ngôn ngữ Ruby kèm công cụ dựng
+Rules you or your programs added are removed, programs may ask for permission again.	Quy tắc do bạn hoặc chương trình thêm sẽ bị xóa, chương trình có thể hỏi quyền lại.
+Runs AI models on this PC	Chạy mô hình AI trên máy này
+Runs AI models on your PC	Chạy mô hình AI trên máy của bạn
+Runs Android apps	Chạy ứng dụng Android
+Runs Java programs	Chạy chương trình Java
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Chạy công cụ Linux trong Windows. WSL 2 còn cần Virtual Machine Platform.
+Runs a command when files change	Chạy một lệnh khi tệp thay đổi
+Runs a program shut off from the rest	Chạy một chương trình tách biệt với phần còn lại
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Chạy quét chkdsk trên ổ đĩa Windows trong khi ổ vẫn đang dùng. Nếu có gì chỉ sửa được ngoài Windows, bạn sẽ được báo và không có gì bị ép buộc.
+Runs older Java programs	Chạy chương trình Java cũ
+Runs saved project commands	Chạy các lệnh đã lưu của dự án
+Runs without being installed	Chạy mà không cần cài
+Runtime for widgets	Runtime cho tiện ích
+Runtimes	Runtime
+RustDebloat file	Tệp RustDebloat
+RustDebloat hit an unexpected error	RustDebloat gặp lỗi không mong đợi
+RustDebloat is installed	Đã cài RustDebloat
+RustDebloat is uninstalled	Đã gỡ RustDebloat
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} đã ra mắt, bạn đang có {1}.
+SMB Direct	SMB Direct
+SSH client	Máy khách SSH
+SSH connection	Kết nối SSH
+SSH on all your devices	SSH trên mọi thiết bị
+SSH server	Máy chủ SSH
+SSH, files and remote windows	SSH, tệp và cửa sổ từ xa
+Safer JavaScript runtime	Môi trường JavaScript an toàn hơn
+Same package for 32-bit programs	Cùng gói này cho chương trình 32 bit
+Samsung assistant	Trợ lý của Samsung
+Samsung drawing community	Cộng đồng vẽ của Samsung
+Samsung file transfer	Truyền tệp của Samsung
+Samsung notes app	Ứng dụng ghi chú của Samsung
+Samsung photos	Ảnh của Samsung
+Samsung promotion	Quảng cáo của Samsung
+Samsung smart home	Nhà thông minh của Samsung
+Save	Lưu
+Save as preset	Lưu thành cấu hình mẫu
+Save it under another name, the original stays as it is.	Lưu dưới tên khác, bản gốc giữ nguyên.
+Save to a file	Lưu vào tệp
+Saved	Đã lưu
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Đã lưu ngày {0}. Địa chỉ, DNS, proxy và tệp HOSTS sẽ trở về như vậy. Bạn có thể hoàn tác từ Lịch sử.
+Saves anything you can print as a PDF.	Lưu mọi thứ in được thành PDF.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Lưu cài đặt của máy này, ứng dụng bạn đã gỡ và ứng dụng nó có từ danh sách. Mở tệp sau khi cài Windows mới hoặc trên máy khác, xem qua rồi áp dụng.
+Saves videos from the web	Lưu video từ web
+Saves what is installed, and installs what is missing from a saved list	Lưu những gì đã cài, và cài những gì còn thiếu từ danh sách đã lưu
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Lưu địa chỉ, DNS, proxy và tệp HOSTS, rồi mang chúng trở lại
+Scan Windows for corruption	Quét lỗi hỏng của Windows
+Scan failed	Quét thất bại
+Scanning this PC	Đang quét máy này
+Scans networks and ports	Quét mạng và cổng
+Scheduled task	Tác vụ theo lịch
+Screen recording and live streaming	Ghi màn hình và phát trực tiếp
+Screenshots and screen recording	Chụp và ghi màn hình
+Screenshots with arrows and notes	Chụp màn hình có mũi tên và ghi chú
+Screenshots, recording and quick sharing	Chụp màn hình, ghi và tải lên nhanh
+Screenshots, ruler and colour picker	Chụp màn hình, thước đo và chọn màu
+Search	Tìm kiếm
+Search finds less until the index is ready, which can take hours.	Tìm kiếm thấy ít hơn cho đến khi chỉ mục sẵn sàng, có thể mất hàng giờ.
+Search inside TIFF scans	Tìm trong bản quét TIFF
+Searchable command history	Lịch sử lệnh có tìm kiếm
+Searches inside files	Tìm bên trong tệp
+Searches inside files very fast	Tìm bên trong tệp rất nhanh
+Secure Boot	Khởi động an toàn
+Security	Bảo mật
+Select all	Chọn tất cả
+Select leftovers	Chọn phần còn sót
+Select or apply a few things first.	Hãy chọn hoặc áp dụng vài mục trước.
+Select recommended	Chọn mục đề xuất
+Selected	Đã chọn
+Sells mobile data plans	Bán gói dữ liệu di động
+Sends and tests web requests	Gửi và thử yêu cầu web
+Sends files to your phone over Wi-Fi	Gửi tệp tới điện thoại qua Wi-Fi
+Sends only the changed parts of files to some servers.	Chỉ gửi phần thay đổi của tệp tới một số máy chủ.
+Series and films	Phim bộ và phim lẻ
+Serves websites from this PC.	Phục vụ trang web từ máy này.
+Service	Dịch vụ
+Services	Dịch vụ
+Services and tasks	Dịch vụ và tác vụ
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Chỉ cần thiết lập một lần. Chơi sẽ mở trò chơi, tạm dừng các ứng dụng bạn chọn và trả lại mọi thứ khi trò chơi đóng.
+Set up	Thiết lập
+Sets fan speeds by temperature	Chỉnh quạt theo nhiệt độ
+Sets processor rules for apps	Đặt quy tắc bộ xử lý cho ứng dụng
+Sets up Audient sound cards	Cài đặt card âm thanh Audient
+Sets up Corsair devices	Cài đặt thiết bị Corsair
+Sets up Elgato button panels	Cài đặt bảng nút Elgato
+Sets up Elgato cameras	Cài đặt camera Elgato
+Sets up Focusrite sound cards	Cài đặt card âm thanh Focusrite
+Sets up Logitech mice and keyboards	Cài đặt chuột và bàn phím Logitech
+Sets up NZXT devices	Cài đặt thiết bị NZXT
+Sets up YubiKeys	Cài đặt khóa YubiKey
+Sets up mechanical keyboards	Cài đặt bàn phím cơ
+Sets up servers from files	Thiết lập máy chủ từ tệp
+Settings	Cài đặt
+Settings for Logitech G devices	Cài đặt cho thiết bị Logitech G
+Settings for Razer devices	Cài đặt cho thiết bị Razer
+Settings for SteelSeries devices	Cài đặt cho thiết bị SteelSeries
+Settings for each game, and background apps pause while you play	Cài đặt riêng cho từng trò chơi, và ứng dụng nền tạm dừng khi bạn chơi
+Settings, removed apps and apps from the catalogue	Cài đặt, ứng dụng đã gỡ và ứng dụng từ danh mục
+Setup packages of updates already installed.	Gói cài đặt của các bản cập nhật đã cài.
+Shader cache	Bộ nhớ đệm shader
+Shared whiteboard	Bảng trắng dùng chung
+Shares a folder as a web page	Hiện một thư mục như trang web
+Sharp	Sắc nét
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell làm việc với bảng
+Short examples for commands	Ví dụ lệnh ngắn
+Shortcuts	Lối tắt
+Show in folder	Hiện trong thư mục
+Shows Linux windows on Windows	Hiện cửa sổ Linux trong Windows
+Shows a summary of a Git project	Hiện tóm tắt của dự án Git
+Shows and blocks each program's connections	Hiện và chặn kết nối của từng chương trình
+Shows and controls an Android phone	Hiện và điều khiển điện thoại Android
+Shows phone notifications	Hiển thị thông báo của điện thoại
+Shows the codes of a YubiKey	Hiện mã từ YubiKey
+Shows the details of media files	Hiện chi tiết tệp đa phương tiện
+Shows the difference between two files	Hiện khác biệt giữa hai tệp
+Shows the night sky	Hiện bầu trời đêm
+Shows the web traffic of apps	Hiện lưu lượng web của ứng dụng
+Shows web pages inside programs	Hiện trang web bên trong ứng dụng
+Shows what caused a blue screen	Hiện nguyên nhân màn hình xanh
+Shows what fills the disk	Hiện thứ gì đang chiếm đĩa
+Shows what fills the disk in seconds	Hiện thứ gì đang chiếm đĩa trong vài giây
+Shows what keeps a file locked	Hiện thứ gì đang giữ một tệp
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Cho thấy kết nối chậm hay giật đến từ đâu. Nếu router của bạn đã mất gói tin, vấn đề nằm ở nhà chứ không phải ở nhà mạng.
+Shows which app uses the network	Hiện ứng dụng nào đang dùng mạng
+Shows which folder is big	Hiện thư mục nào lớn
+Shrinks PNG images	Thu nhỏ ảnh PNG
+Shrinks image files	Thu nhỏ tệp ảnh
+Side effect	Tác dụng phụ
+Side panel and built-in ad blocker	Thanh bên và chặn quảng cáo có sẵn
+Sign out and back in for some of these.	Hãy đăng xuất rồi đăng nhập lại cho một số mục này.
+Sign-in part for old company programs.	Phần đăng nhập cho chương trình công ty cũ.
+Simple TCP/IP services	Dịch vụ TCP/IP đơn giản
+Simple audio recording	Ghi âm đơn giản
+Simple browser that blocks trackers	Trình duyệt đơn giản chặn trình theo dõi
+Simple image editor with layers	Trình sửa ảnh đơn giản có lớp
+Simple notes on all your devices	Ghi chú đơn giản trên mọi thiết bị
+Simple sound editor	Trình sửa âm thanh đơn giản
+Simple video editor	Trình dựng video đơn giản
+Sites load a little slower the first time.	Trang web tải chậm hơn một chút ở lần đầu.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Trang web bắt đầu mở sớm hơn với máy chủ trả lời nhanh. Tốc độ tải và ping trong trò chơi vẫn vậy.
+Size	Kích thước
+Skip the privacy questions	Bỏ qua câu hỏi về quyền riêng tư
+Skip this version	Bỏ qua phiên bản này
+Skipped	Đã bỏ qua
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Bỏ qua kiểm tra TPM, khởi động an toàn và bộ nhớ. Microsoft không hứa cập nhật cho những máy như vậy.
+Small Kubernetes on your PC	Kubernetes nhỏ trên máy của bạn
+Small and simple browser	Trình duyệt nhỏ và đơn giản
+Small helpers for developers	Trợ thủ nhỏ cho lập trình viên
+Small mods for Windows itself	Tinh chỉnh nhỏ cho chính Windows
+Small, plain video player	Trình phát video nhỏ, đơn giản
+Smooth	Mượt
+Snapping, shaking and Alt+Tab	Ghép cạnh, lắc và Alt+Tab
+Snipping Tool	Công cụ cắt ảnh
+Some features need a restart, you're told if so.	Một số tính năng cần khởi động lại, bạn sẽ được báo nếu cần.
+Some games with anti-cheat want it on.	Một số trò chơi có chống gian lận muốn bật nó.
+Some old company programs need it.	Một số chương trình công ty cũ cần nó.
+Something it depends on couldn't be installed.	Không cài được thứ mà nó phụ thuộc.
+Something went wrong	Đã xảy ra lỗi
+Sorts and previews fonts	Sắp xếp và hiện phông chữ
+Sorts large photo collections	Sắp xếp bộ sưu tập ảnh lớn
+Sound	Âm thanh
+Sound Recorder	Trình ghi âm
+Sound enhancer with an equaliser	Làm âm thanh hay hơn, có bộ chỉnh âm
+Sound library some games ask for	Thư viện âm thanh mà một số trò chơi cần
+Sound recording and editing	Ghi và chỉnh sửa âm thanh
+Source	Nguồn
+Space bar previews a file	Phím cách hiện nhanh nội dung tệp
+Speeds up	Tăng tốc
+Splits and joins PDFs	Tách và ghép PDF
+Splits the terminal into panes	Chia terminal thành các khung
+Sports	Thể thao
+Standard and scientific calculator	Máy tính thường và máy tính khoa học
+Start	Start
+Start and search	Start và tìm kiếm
+Start menu layout and where search looks	Bố cục menu Start và nơi tìm kiếm
+Start menu shortcut	Lối tắt trong menu Start
+Start over	Làm lại từ đầu
+Start over?	Làm lại từ đầu?
+Starting	Đang bắt đầu
+Starting {0} {1}	Đang khởi động {0} {1}
+Starts a service that listens on port 80.	Khởi động một dịch vụ lắng nghe ở cổng 80.
+Starts the Windows time service and gets the time from its server right away.	Khởi động dịch vụ thời gian của Windows và lấy giờ từ máy chủ của nó ngay.
+Starts the game the same way, without opening RustDebloat.	Mở trò chơi theo cách tương tự, không cần mở RustDebloat.
+Starts with Windows	Khởi động cùng Windows
+Startup	Khởi động
+Startup and sign-in	Khởi động và đăng nhập
+Startup entry	Mục khởi động
+Startup folder	Thư mục khởi động
+Startup impact	Ảnh hưởng khởi động
+Startup impact is up to date	Ảnh hưởng khởi động đã được cập nhật
+Startup time	Thời gian khởi động
+Startup, services and permissions	Khởi động, dịch vụ và quyền
+Startup, sleep, disk and remote access	Khởi động, ngủ, ổ đĩa và truy cập từ xa
+Status	Trạng thái
+Steadies video with gyro data	Chống rung video bằng dữ liệu con quay
+Steam game	Trò chơi Steam
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Trình gỡ của Steam cũng xóa {0} trò chơi đã cài. Tệp lưu không có trên đám mây sẽ mất theo.
+Sticky Notes	Ghi chú dán
+Stop after this one	Dừng sau mục này
+Stop protecting	Ngừng bảo vệ
+Stop waiting	Ngừng chờ
+Stopping after this one	Sẽ dừng sau mục này
+Stops the print service, deletes the waiting documents and starts it again.	Dừng dịch vụ in, xóa tài liệu đang chờ rồi khởi động lại.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Dừng các dịch vụ cập nhật, để riêng thư mục tải và thư mục chữ ký, rồi khởi động lại dịch vụ. Windows tạo mới cả hai thư mục.
+Store	Store
+Store app	Ứng dụng Store
+Store apps	Ứng dụng Store
+Streams games from another PC	Truyền trò chơi từ máy khác
+Streams music	Nhạc trực tuyến
+Streams music from free sources	Nhạc từ nguồn miễn phí
+Streams music in high quality	Nhạc trực tuyến chất lượng cao
+Streams your own films at home	Phim của bạn trên mọi màn hình trong nhà
+Strong	Mạnh
+Studio tool for 2D animation	Công cụ studio cho hoạt hình 2D
+Subversion in the right-click menu	Subversion trong menu chuột phải
+Suggested for removal	Đề xuất gỡ
+Suggested for this PC	Đề xuất cho máy này
+Suggestions for this PC, picked from its hardware and what you use	Đề xuất cho máy này, chọn theo phần cứng và những gì bạn dùng
+Surface device settings	Cài đặt thiết bị Surface
+Switches between Node.js versions	Chuyển phiên bản Node.js
+Switches between tool versions	Chuyển phiên bản công cụ
+Switches light and dark by the hour	Chuyển chủ đề sáng và tối theo giờ
+Switches speakers with a shortcut	Chuyển loa bằng phím tắt
+Synchronise the clock	Đồng bộ đồng hồ
+Syncs files with a company server. No use at home.	Đồng bộ tệp với máy chủ công ty. Không có ích ở nhà.
+Syncs folders between devices without a cloud	Đồng bộ thư mục giữa các thiết bị không cần đám mây
+Syncs with your own server	Đồng bộ với máy chủ của bạn
+Sysmon	Sysmon
+System	Hệ thống
+System Information	Thông tin hệ thống
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Tệp hệ thống đã bị thay thế. Dùng DISM, mất 5 đến 20 phút.
+System monitor in the terminal	Theo dõi hệ thống trong terminal
+System properties	Thuộc tính hệ thống
+System registry	Registry hệ thống
+System registry, 32-bit	Registry hệ thống, 32-bit
+TFTP client	Máy khách TFTP
+Tabs live in a side bar with spaces	Thẻ ở bên cạnh, có không gian
+Tabs, panels and shortcuts are all adjustable	Thẻ, khung và phím theo ý bạn
+Takes	Thời gian
+Takes about a minute. Last one: {0}	Mất khoảng một phút. Lần gần nhất: {0}
+Takes about a minute. Settings can be undone without it.	Mất khoảng một phút. Vẫn có thể hoàn tác cài đặt mà không cần nó.
+Takes effect	Có hiệu lực
+Task Manager with far more detail	Trình quản lý tác vụ chi tiết hơn nhiều
+Task automation	Tự động hóa tác vụ
+Taskbar	Thanh tác vụ
+Taskbar buttons, windows and notifications	Nút trên thanh tác vụ, cửa sổ và thông báo
+Taskbar shortcut	Lối tắt trên thanh tác vụ
+Taskbar, Start and window switcher in Rust	Thanh tác vụ, Start và chuyển cửa sổ bằng Rust
+Taskbars and wallpapers for several monitors	Thanh tác vụ và hình nền cho nhiều màn hình
+Tasks for teams	Việc cần làm cho nhóm
+Teaches programming to children	Dạy trẻ em lập trình
+Team chat sorted by topic	Trò chuyện nhóm theo chủ đề
+Team chat you can host yourself	Trò chuyện nhóm trên máy chủ của bạn
+Teams (personal)	Teams (cá nhân)
+Technical details	Chi tiết kỹ thuật
+Telegram client with extra options	Ứng dụng Telegram có thêm cài đặt
+Tells you if a Windows update turns something back on.	Báo cho bạn nếu một bản cập nhật Windows bật lại thứ gì đó.
+Telnet client	Máy khách Telnet
+Temperatures, fans and voltages	Nhiệt độ, quạt và điện áp
+Temperatures, voltages and fans	Nhiệt độ, điện áp và quạt
+Temporary files	Tệp tạm
+Terminal and files over SSH	Terminal và tệp qua SSH
+Terminal drawn by the graphics card	Terminal do card đồ họa vẽ
+Terminal editor that works without setup	Trình soạn trong terminal, chạy ngay không cần cài đặt
+Terminal with AI and blocks	Terminal có AI và khối
+Terminal with add-ons	Terminal có tiện ích mở rộng
+Terminal with tabs	Terminal có thẻ
+Terminal with tabs and SSH	Terminal có thẻ và SSH
+Terminal with tabs and splits	Terminal có thẻ và khung
+Tessellation	Tessellation
+Test	Thử
+Test again	Thử lại lần nữa
+Tests stability under full load	Thử độ ổn định ở mức tải tối đa
+Tests the graphics card under full load	Thử card đồ họa ở mức tải tối đa
+Tests web APIs	Thử API web
+Tests web APIs, works offline	Thử API web, chạy không cần internet
+Tests your router, the internet and any address you type	Kiểm tra router, internet và bất kỳ địa chỉ nào bạn nhập
+Text and interface size	Kích thước chữ và giao diện
+Text editor	Trình soạn thảo văn bản
+Text editor with tabs	Trình soạn văn bản có thẻ
+Text editor you can reprogram	Trình soạn văn bản bạn có thể lập trình lại
+Texture filtering	Lọc kết cấu
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	Không thể mở BIOS của máy này từ Windows. Hãy dùng phím hiện ra khi máy khởi động.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Trình gỡ của Edge dừng với mã {0}, Edge vẫn còn đó.
+The ISO is ready	ISO đã sẵn sàng
+The NVIDIA driver refused the change (code {0}).	Driver NVIDIA từ chối thay đổi (mã {0}).
+The NVIDIA driver wants administrator rights for this.	Driver NVIDIA cần quyền quản trị viên cho việc này.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Trình gỡ của OneDrive trả về mã {0} nhưng OneDrive vẫn còn được cài.
+The PC has to restart before this can be installed.	Máy phải khởi động lại trước khi cài được mục này.
+The PC restarts 30 seconds after you confirm. Save your work first.	Máy khởi động lại 30 giây sau khi bạn xác nhận. Hãy lưu công việc trước.
+The PC restarts in 30 seconds	Máy khởi động lại sau 30 giây
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	Không kết nối được danh mục WinGet. Nếu vẫn tiếp diễn, hãy dùng Cài lại WinGet trong Tính năng và sửa chữa.
+The Windows 10 menu, your own programs and lines you don't need	Menu của Windows 10, chương trình của bạn và các dòng bạn không cần
+The Windows image is healthy.	Ảnh Windows vẫn lành.
+The Windows image was repaired.	Đã sửa ảnh Windows.
+The administrator part stopped early (code {0}).	Phần quản trị viên dừng sớm (mã {0}).
+The app loads a little slower the first time.	Ứng dụng tải chậm hơn một chút ở lần đầu.
+The base for WSL 2 and Android emulators.	Nền tảng cho WSL 2 và trình giả lập Android.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Chính trình duyệt bị gỡ. WebView2 vẫn còn, dấu trang và mật khẩu của bạn vẫn trên ổ đĩa.
+The browser that comes with Windows	Trình duyệt có sẵn trong Windows
+The built-in Remote Desktop stays	Máy tính từ xa có sẵn trong Windows vẫn còn
+The classic music player	Trình phát nhạc kinh điển
+The commands mount, showmount and nfsadmin.	Các lệnh mount, showmount và nfsadmin.
+The disk is full.	Ổ đĩa đã đầy.
+The download address answered with error {0}.	Địa chỉ tải trả lời bằng lỗi {0}.
+The download broke off, error {0}. Check the internet connection.	Tải bị ngắt, lỗi {0}. Hãy kiểm tra kết nối internet.
+The download broke off. Check the internet connection.	Tải bị ngắt. Hãy kiểm tra kết nối internet.
+The downloaded archive couldn't be opened.	Không mở được tệp nén đã tải.
+The downloaded file didn't pass the security check, so it wasn't opened.	Tệp đã tải không qua được kiểm tra bảo mật nên không được mở.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Tệp đã tải không phải tệp đã được kiểm tra nên không được mở. Có thể nhà phát hành vừa cập nhật, hãy thử lại sau.
+The driver goes back to how it was before RustDebloat.	Driver trở về như trước khi dùng RustDebloat.
+The driver is set up for speed.	Driver được chỉnh cho tốc độ.
+The driver is set up for the best picture.	Driver được chỉnh cho hình ảnh đẹp nhất.
+The driver uses its own values.	Driver dùng giá trị của chính nó.
+The extras in Edge, Chrome, Brave and Firefox	Các phần thêm trong Edge, Chrome, Brave và Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Lần đo đầu tiên, từ {0}, được thay bằng tình trạng hiện tại của máy.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Phần đầu luôn hoạt động. Phần còn lại hoạt động khi bạn mở trò chơi bằng Chơi hoặc lối tắt, và kết thúc khi trò chơi đóng.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Thư mục {0} không phải do quản trị viên tạo. Hãy xem bên trong rồi xóa.
+The game goes first when background apps want the processor too.	Trò chơi được ưu tiên khi ứng dụng nền cũng cần bộ xử lý.
+The graphics driver didn't answer.	Driver đồ họa không trả lời.
+The graphics driver refused the change (code {0}).	Driver đồ họa từ chối thay đổi (mã {0}).
+The group that DirectPlay belongs to.	Nhóm chứa DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	Lịch sử được giữ lại, nên bạn vẫn hoàn tác được cài đặt nếu cài lại.
+The leftover record is damaged	Bản ghi phần còn sót bị hỏng
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Danh sách được làm trống. Cài đặt của bạn giữ nguyên, và vẫn hoàn tác được ở trang của chúng.
+The list opens by itself in a few seconds.	Danh sách tự mở sau vài giây.
+The most customizable file manager	Trình quản lý tệp nhiều cài đặt nhất
+The most frames a game may draw per second	Số khung hình tối đa trò chơi được vẽ mỗi giây
+The most widely used browser	Trình duyệt được dùng nhiều nhất
+The new ISO file isn't complete.	Tệp ISO mới chưa hoàn chỉnh.
+The newest Node.js	Node.js mới nhất
+The newest release is downloaded from its project page, compared with the checksum there and started.	Bản phát hành mới nhất được tải từ trang dự án, so với mã kiểm tra ở đó rồi khởi động.
+The newest versions are installed. Installing means you accept each app's licence terms.	Các phiên bản mới nhất sẽ được cài. Cài đặt nghĩa là bạn chấp nhận điều khoản giấy phép của từng ứng dụng.
+The old F8 menu, registry backup, restart into the BIOS	Menu F8 cũ, sao lưu registry, khởi động lại vào BIOS
+The old page for printers and connected devices	Trang cũ cho máy in và thiết bị kết nối
+The old player from Windows 7. Some games open their videos with it.	Trình phát cũ từ Windows 7. Một số trò chơi mở video bằng nó.
+The old script editor. No longer developed.	Trình soạn tập lệnh cũ. Không còn được phát triển.
+The old settings window with every classic page	Cửa sổ cài đặt cũ với mọi trang cổ điển
+The old uninstall list	Danh sách gỡ cài đặt cũ
+The open source base of Chrome	Nền tảng mở của Chrome
+The part of the NFS client that connects drives.	Phần của máy khách NFS dùng để kết nối ổ đĩa.
+The plan file changed after permission was given, stopped for safety.	Tệp kế hoạch thay đổi sau khi cấp quyền, đã dừng để an toàn.
+The program is open. Close it and try again.	Chương trình đang mở. Hãy đóng rồi thử lại.
+The program is open. Close it before removing.	Chương trình đang mở. Hãy đóng trước khi gỡ.
+The program is open. It is skipped unless you close it.	Chương trình đang mở. Nó sẽ bị bỏ qua trừ khi bạn đóng.
+The program no longer appears to be installed.	Chương trình có vẻ không còn được cài.
+The program stays, it just won't start with Windows.	Chương trình vẫn còn, chỉ là không khởi động cùng Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Nhà phát hành đã gỡ phiên bản này và WinGet chưa biết bản mới. Hãy thử lại sau vài ngày.
+The same as Suggested for this PC on Home	Giống mục Đề xuất cho máy này ở Trang chính
+The settings you applied stay as they are. To turn them back, undo them in History first.	Cài đặt bạn đã áp dụng giữ nguyên. Muốn trả lại, hãy hoàn tác trong Lịch sử trước.
+The ssh and scp commands for connecting to servers.	Lệnh ssh và scp để kết nối tới máy chủ.
+The sync app goes. Your OneDrive folder and its files stay.	Ứng dụng đồng bộ bị gỡ. Thư mục OneDrive và các tệp trong đó vẫn còn.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Trình gỡ đóng với mã {0} nhưng chương trình vẫn còn được cài. Nếu bạn không hủy, hãy đóng chương trình rồi thử lại.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Trình gỡ chưa xong sau 10 phút, có thể nó vẫn đang chạy.
+The uninstaller said it was done but Edge is still there.	Trình gỡ báo đã xong nhưng Edge vẫn còn đó.
+The update history list in Settings starts empty. Installed updates stay.	Lịch sử cập nhật trong Cài đặt bắt đầu lại từ trống. Các bản cập nhật đã cài vẫn còn.
+The whole folder goes to the Recycle Bin: {0}	Cả thư mục vào Thùng rác: {0}
+Then you pick which of its leftovers to delete.	Sau đó bạn chọn phần còn sót nào của nó cần xóa.
+There is no NVIDIA driver on this PC.	Không có driver NVIDIA trên máy này.
+There is no internet connection.	Không có kết nối internet.
+There is no version of it for this PC.	Không có phiên bản của nó cho máy này.
+There isn't enough memory.	Không đủ bộ nhớ.
+They are answered with no.	Chúng được trả lời là không.
+Things that interrupt games or affect frame rate	Những thứ làm gián đoạn trò chơi hoặc ảnh hưởng khung hình
+This PC	PC này
+This doesn't bring back removed apps.	Việc này không mang lại ứng dụng đã gỡ.
+This isn't a RustDebloat file.	Đây không phải tệp RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	Đây không phải ISO cài đặt Windows 10 hoặc 11.
+This isn't a network backup of RustDebloat.	Đây không phải bản sao lưu mạng của RustDebloat.
+This isn't a program list of RustDebloat.	Đây không phải danh sách chương trình của RustDebloat.
+This name is already in the list.	Tên này đã có trong danh sách.
+This program can't be added.	Không thể thêm chương trình này.
+This wasn't set with RustDebloat, so it stays.	Mục này không do RustDebloat đặt nên được giữ lại.
+Thumbnail cache	Bộ nhớ đệm hình thu nhỏ
+Thunderbird with extra fixes	Thunderbird có thêm bản sửa
+Tiles windows by itself	Tự xếp cửa sổ cạnh nhau
+Tiling window manager by shortcut	Xếp cửa sổ bằng phím tắt
+Time zone and internet time	Múi giờ và giờ internet
+Timed out	Hết thời gian chờ
+Tiny and quick PDF reader	Trình đọc PDF tí hon và nhanh
+Tips	Mẹo
+To be deleted from disk	Sẽ xóa khỏi ổ đĩa
+To-do list	Danh sách việc cần làm
+To-do list on all your devices	Danh sách việc cần làm trên mọi thiết bị
+To-do list with time tracking	Danh sách việc cần làm có tính giờ
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Chrome của ngày mai, có thể không ổn định
+Tools	Công cụ
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Công cụ: tốc độ DNS, ping, tệp HOSTS, sao lưu mạng, danh sách chương trình và ISO Windows
+Tor Browser's protection without the Tor network	Lớp bảo vệ của Tor Browser, không qua mạng Tor
+Torrent client with add-ons	Ứng dụng torrent có tiện ích mở rộng
+Torrent client without ads	Ứng dụng torrent không quảng cáo
+Traffic priorities for server network cards.	Ưu tiên lưu lượng cho card mạng máy chủ.
+Translates selected text and screenshots	Dịch văn bản được chọn và ảnh chụp màn hình
+Translates text	Dịch văn bản
+Translator	Trình dịch
+Travel	Du lịch
+Try again	Thử lại
+Tunes laptop processors	Tinh chỉnh bộ xử lý laptop
+Turn off	Tắt
+Turn off again	Tắt lại
+Turn off full screen optimisations	Tắt tối ưu hóa toàn màn hình
+Turn off {0}	Tắt {0}
+Turn off {0} feature|Turn off {0} features	Tắt {0} tính năng
+Turn off {0} program|Turn off {0} programs	Tắt {0} chương trình
+Turn on	Bật
+Turn on {0}	Bật {0}
+Turn on {0} feature|Turn on {0} features	Bật {0} tính năng
+Turn on {0} program|Turn on {0} programs	Bật {0} chương trình
+Turned back on: {0}	Đã bật lại: {0}
+Turning off	Đang tắt
+Turning on	Đang bật
+Turning the watch off	Đang tắt theo dõi
+Turning the watch on	Đang bật theo dõi
+Turns in-game chat into text	Chuyển trò chuyện trong trò chơi thành chữ
+Turns off ads and telemetry, nothing you use daily goes missing.	Tắt quảng cáo và đo từ xa, không mất gì bạn dùng hằng ngày.
+Turns off interruptions, recording and background work during games.	Tắt gián đoạn, ghi hình và việc chạy nền trong khi chơi.
+Turns speech into text on your PC	Chuyển giọng nói thành văn bản trên máy của bạn
+Twitch chat client	Ứng dụng trò chuyện Twitch
+Two-step codes with a backup	Mã đăng nhập hai bước có sao lưu
+Type	Loại
+Type a site name, or an address and a name.	Nhập tên trang web, hoặc địa chỉ và tên.
+Type the address in numbers, for example 9.9.9.9.	Nhập địa chỉ bằng số, ví dụ 9.9.9.9.
+Types long text from a short word	Gõ văn bản dài từ một từ ngắn
+Types saved texts for you	Gõ văn bản đã lưu thay bạn
+Types what you say	Gõ những gì bạn nói
+Undo	Hoàn tác
+Undo all	Hoàn tác tất cả
+Undo {0} setting|Undo {0} settings	Hoàn tác {0} cài đặt
+Undo: {0}	Hoàn tác: {0}
+Undoing	Đang hoàn tác
+Undone	Đã hoàn tác
+Unexpected location	Vị trí không mong đợi
+Unexpected location, left alone: {0}	Vị trí không mong đợi, để nguyên: {0}
+Unexpected uninstall command: {0}	Lệnh gỡ không mong đợi: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Gỡ cài đặt
+Uninstall RustDebloat	Gỡ cài đặt RustDebloat
+Uninstall apps	Gỡ ứng dụng
+Uninstall {0}	Gỡ cài đặt {0}
+Uninstall {0} app|Uninstall {0} apps	Gỡ {0} ứng dụng
+Uninstaller	Trình gỡ
+Uninstaller is outside Program Files: {0}	Trình gỡ nằm ngoài Program Files: {0}
+Uninstaller isn't where expected: {0}	Trình gỡ không nằm ở nơi mong đợi: {0}
+Uninstalling	Đang gỡ cài đặt
+Unity game engine versions	Các phiên bản công cụ làm game Unity
+Unix and Linux computers print through this PC.	Máy tính Unix và Linux in qua máy này.
+Unknown	Không rõ
+Unknown cleanup	Mục dọn dẹp không rõ
+Unknown program: {0}	Chương trình không rõ: {0}
+Unlimited	Không giới hạn
+Unselect all	Bỏ chọn tất cả
+Unselect leftovers	Bỏ chọn phần còn sót
+Update	Cập nhật
+Update RustDebloat to {0}	Cập nhật RustDebloat lên {0}
+Update available	Có bản cập nhật
+Update to {0}	Cập nhật lên {0}
+Update watch	Theo dõi cập nhật
+Update {0}	Cập nhật {0}
+Update {0} app|Update {0} apps	Cập nhật {0} ứng dụng
+Updates	Cập nhật
+Updates drivers on Dell PCs	Cập nhật driver trên máy Dell
+Updates drivers on Lenovo PCs	Cập nhật driver trên máy Lenovo
+Updates kept to send to other PCs.	Bản cập nhật được giữ để gửi cho máy khác.
+Updating RustDebloat	Đang cập nhật RustDebloat
+Updating apps	Đang cập nhật ứng dụng
+Updating {0}	Đang cập nhật {0}
+Use the fast graphics card	Dùng card đồ họa nhanh
+Use the same switch, or Undo in History.	Dùng cùng công tắc đó, hoặc Hoàn tác trong Lịch sử.
+Use this DNS	Dùng DNS này
+Used by Git for very large repositories.	Git dùng cho kho mã rất lớn.
+Used to load firmware onto routers.	Dùng để nạp firmware vào router.
+User accounts	Tài khoản người dùng
+User registry	Registry người dùng
+VPN	VPN
+VPN client of AirVPN	Ứng dụng VPN cho AirVPN
+VPN on your own server	VPN trên máy chủ của bạn
+VPN with a free plan	VPN có gói miễn phí
+VPN without an account	VPN không cần tài khoản
+VPN without an e-mail address	VPN không cần địa chỉ email
+VS Code without Microsoft telemetry	VS Code không có đo từ xa của Microsoft
+VS Code-based editor with AI	Trình soạn mã có AI dựa trên VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Chống gian lận của Valorant. Trò chơi có thể không chịu khởi động nếu tắt mục này.
+Values it changes	Giá trị nó thay đổi
+Values restored by undo	Giá trị được hoàn tác trả lại
+Values that will change	Giá trị sẽ thay đổi
+Vector animation	Hoạt hình vector
+Vector drawing	Vẽ vector
+Version	Phiên bản
+Version control	Quản lý phiên bản
+Version control that works with Git	Quản lý phiên bản hoạt động với Git
+Version {0}	Phiên bản {0}
+Version {0}, you have {1}	Phiên bản {0}, bạn đang có {1}
+Very fast Python package manager	Trình quản lý gói Python rất nhanh
+Very fast image viewer	Trình xem ảnh rất nhanh
+Very fast text editor	Trình soạn văn bản rất nhanh
+Very large	Rất lớn
+Video	Video
+Video editor	Trình chỉnh sửa video
+Video meetings	Họp video
+Video meetings without an account	Họp video không cần tài khoản
+Video player	Trình phát video
+Video player driven by the keyboard	Trình phát video điều khiển bằng bàn phím
+Video player that remembers every setting	Trình phát video nhớ mọi cài đặt
+Video player with many settings	Trình phát video nhiều cài đặt
+Videos	Video
+Views and edits databases	Xem và sửa cơ sở dữ liệu
+Views and sorts almost every image format	Xem và sắp xếp gần như mọi ảnh
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Máy ảo từ tệp
+Virtual machines from the command line	Máy ảo từ dòng lệnh
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox và VMware chậm hơn và một số trình chống gian lận phàn nàn.
+VirtualBox and VMware get slower while it's on.	VirtualBox và VMware chậm hơn khi nó bật.
+Virtualization	Ảo hóa
+Voice servers with low delay	Máy chủ thoại độ trễ thấp
+Voice, text and screen sharing with friends	Thoại, nhắn tin và chia sẻ màn hình với bạn bè
+Voicemeeter with the most channels	Voicemeeter nhiều kênh nhất
+Volume for each program from the tray	Âm lượng từng chương trình cạnh đồng hồ
+WMIC command	Lệnh WMIC
+Waiting	Đang chờ
+Waiting for the Windows permission prompt	Đang chờ hộp hỏi quyền của Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry đã lây qua đường này. Hãy tắt lại khi dùng xong.
+Warmer screen colours at night	Màu màn hình ấm hơn vào ban đêm
+Watch films in sync with friends	Xem phim cùng bạn bè đúng một lúc
+Watch is off	Theo dõi đang tắt
+Watch is on	Theo dõi đang bật
+Watches the health of drives	Theo dõi sức khỏe ổ đĩa
+Weather	Thời tiết
+Web server (IIS)	Máy chủ web (IIS)
+Web-based mail with ads	Thư trên web có quảng cáo
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 có vẻ cũng đã mất. Nếu một số ứng dụng không mở, hãy cài lại từ microsoft.com.
+Webcam app	Ứng dụng webcam
+What Windows and Microsoft apps collect about you	Những gì Windows và ứng dụng Microsoft thu thập về bạn
+What it does	Nó làm gì
+What it's for	Dùng để làm gì
+What this PC's BIOS is set to, and a restart straight into it	BIOS của máy này đang đặt ra sao, và khởi động lại thẳng vào đó
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Những gì bạn chọn vào Thùng rác, dung lượng được giải phóng khi bạn dọn sạch thùng.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Những gì ở đây không bao giờ bị chọn, gỡ hay thay đổi, và việc dọn dẹp không đụng tới các thư mục này. Bật Bảo vệ trong chi tiết của ứng dụng hoặc cài đặt để thêm. Trình gỡ của riêng một chương trình không biết danh sách này.
+What's new	Có gì mới
+When GitHub is busy, you see when to try again and new versions are still found	Khi GitHub bận, bạn thấy lúc nào nên thử lại và vẫn tìm được phiên bản mới
+When and how updates arrive	Khi nào và cách bản cập nhật đến
+When removed	Khi gỡ
+When turned off	Khi tắt
+When turned on	Khi bật
+Whether frames wait for the screen	Khung hình có chờ màn hình hay không
+Whether the card may slow down during a game	Card có được chậm lại trong khi chơi hay không
+Which program uses the CPU, disk and network	Chương trình nào dùng CPU, ổ đĩa và mạng
+While you play	Khi bạn chơi
+Whiteboard for teaching	Bảng trắng cho bài giảng
+Whole Windows shell in Rust: taskbar, files, search	Cả bộ giao diện Windows bằng Rust: thanh tác vụ, tệp, tìm kiếm
+Widget content	Nội dung tiện ích
+Widget panel	Khung tiện ích
+Widget platform	Nền tảng tiện ích
+Widgets	Tiện ích
+Wikipedia without internet	Wikipedia không cần internet
+Will be applied	Sẽ được áp dụng
+Will be cleaned	Sẽ được dọn
+Will be installed	Sẽ được cài
+Will be removed	Sẽ bị gỡ
+Will be removed from startup	Sẽ bị gỡ khỏi khởi động
+Will be turned off	Sẽ bị tắt
+Will be turned on	Sẽ được bật
+Will be undone	Sẽ được hoàn tác
+Will be updated	Sẽ được cập nhật
+Win+G panel and clip recording	Khung Win+G và ghi clip
+Win+Shift+S relies on it	Win+Shift+S cần nó
+WinGet isn't on this PC	WinGet không có trên máy này
+WinGet isn't on this PC.	WinGet không có trên máy này.
+WinGet stopped with error {0}.	WinGet dừng với lỗi {0}.
+WinGet, Microsoft's app catalogue	WinGet, danh mục ứng dụng của Microsoft
+Window for Git	Cửa sổ cho Git
+Window for Kubernetes	Cửa sổ cho Kubernetes
+Window for MongoDB	Cửa sổ cho MongoDB
+Window for MySQL	Cửa sổ cho MySQL
+Window for Neovim with smooth scrolling	Cửa sổ cho Neovim, cuộn mượt
+Window for PostgreSQL	Cửa sổ cho PostgreSQL
+Window for Syncthing	Cửa sổ cho Syncthing
+Window for WinGet and other package managers	Cửa sổ cho WinGet và trình quản lý gói khác
+Window for yt-dlp	Cửa sổ cho yt-dlp
+Window layouts, colour picker, key remapping	Bố cục cửa sổ, chọn màu, gán lại phím
+Windows 10 look	Giao diện Windows 10
+Windows 10 or 11 ISO	ISO Windows 10 hoặc 11
+Windows Firewall	Tường lửa Windows
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	ISO Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player cũ
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows Subsystem for Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows không tải được tệp cần thiết. Hãy kiểm tra kết nối internet và chắc rằng Windows Update không bị tắt.
+Windows couldn't open this ISO file.	Windows không mở được tệp ISO này.
+Windows default: {0}	Mặc định của Windows: {0}
+Windows didn't accept the change	Windows không chấp nhận thay đổi
+Windows didn't list its features.	Windows không liệt kê các tính năng của nó.
+Windows didn't remove it	Windows không gỡ nó
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows không cho biết thư mục cá nhân của bạn ở đâu nên không xóa gì.
+Windows doesn't allow this account name.	Windows không cho phép tên tài khoản này.
+Windows doesn't start the game on the power saving one.	Windows không chạy trò chơi trên card tiết kiệm điện.
+Windows feature	Tính năng Windows
+Windows forgets the site addresses it remembered and asks for them again.	Windows quên các địa chỉ trang đã nhớ và hỏi lại.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows chưa đo lần đăng nhập nào. Hãy khởi động lại máy rồi thử lại.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows cài với ít câu hỏi hơn và đã được thiết lập ngay ở lần đăng nhập đầu tiên.
+Windows introduction	Giới thiệu Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows lại giữ một bản sao registry trong System32\config\RegBack. Mặc định tắt từ năm 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows xem ở đây trước khi hỏi DNS. Nhập một trang để chặn, hoặc địa chỉ và tên.
+Windows may ask for permission again for some of them.	Windows có thể hỏi quyền lại cho một số mục.
+Windows may download the files it needs from Windows Update.	Windows có thể tải tệp cần thiết từ Windows Update.
+Windows music and video player	Trình phát nhạc và video của Windows
+Windows search reads the text in scanned fax and TIFF files.	Tìm kiếm Windows đọc chữ trong bản fax quét và tệp TIFF.
+Windows settings	Cài đặt Windows
+Windows startup	Khởi động Windows
+Windows temp folder	Thư mục tạm của Windows
+Windows throws the index away and builds it again in the background.	Windows bỏ chỉ mục và dựng lại trong nền.
+Windows troubleshooters use it	Trình khắc phục sự cố của Windows dùng nó
+Windows turned these back on: {0}.	Windows đã bật lại: {0}.
+Windows will ask for permission once.	Windows sẽ hỏi quyền một lần.
+With side effects	Có tác dụng phụ
+Without it Minecraft and Game Pass games won't open	Thiếu nó, Minecraft và trò chơi Game Pass không mở được
+Without it games with Xbox sign-in can't open invites	Thiếu nó, trò chơi đăng nhập Xbox không mở được lời mời
+Won't work without it: {0}.	Sẽ không hoạt động nếu thiếu: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, cần giấy phép
+Work Folders	Thư mục công việc
+Work and personal meetings	Cuộc họp công việc và cá nhân
+Works on several Git branches at once	Làm việc trên nhiều nhánh Git cùng lúc
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Nên làm trước khi format hoặc trước khi thử cài đặt mạng, để khỏi phải nhập lại.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Ghi nó vào USB và khởi động máy từ đó. Trình cài đặt chỉ xóa ổ đĩa bạn chọn ở đó.
+Writes change lists from Git	Viết danh sách thay đổi từ Git
+Writes every program start and connection to the event log.	Ghi mọi lần mở chương trình và kết nối vào nhật ký sự kiện.
+Writes images to USB and SD cards	Ghi ảnh đĩa lên USB và thẻ SD
+Writes sheet music	Viết bản nhạc
+Writes systems for Raspberry Pi	Ghi hệ thống cho Raspberry Pi
+Writing for studies and research	Viết bài cho trường học và nghiên cứu
+Written in Rust	Viết bằng Rust
+XMPP chat client	Ứng dụng trò chuyện XMPP
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Có trò chơi Xbox: ứng dụng và dịch vụ Xbox được giữ lại
+Xbox in-game overlay	Lớp phủ Xbox trong trò chơi
+Xbox in-game windows	Cửa sổ Xbox trong trò chơi
+Xbox sign-in	Đăng nhập Xbox
+Xbox speech to text	Chuyển giọng nói thành chữ của Xbox
+Yes	Có
+You added this game	Bạn đã thêm trò chơi này
+You already have a preset with this name.	Bạn đã có một cấu hình mẫu với tên này.
+You can change it later in Options.	Bạn có thể đổi sau trong Tùy chọn.
+You can find it in the Start menu. It tells you when a new version is out.	Bạn sẽ thấy nó trong menu Start. Nó báo khi có phiên bản mới.
+You cancelled it, or permission wasn't given.	Bạn đã hủy, hoặc không được cấp quyền.
+You cancelled, the program is still installed.	Bạn đã hủy, chương trình vẫn còn được cài.
+You have Xbox games installed, they need this.	Bạn có cài trò chơi Xbox, chúng cần mục này.
+You have a printer set up, it would stop printing.	Bạn có máy in đã thiết lập, nó sẽ ngừng in.
+You have the newest version.	Bạn đang có phiên bản mới nhất.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Bạn đang có {0}. Bản mới được tải từ GitHub, so với mã kiểm tra ở đó và mở thay cho bản này.
+You play games: the gaming settings are in	Bạn có chơi game: có kèm cài đặt chơi game
+You stopped it. The rest wasn't installed.	Bạn đã dừng. Phần còn lại chưa được cài.
+You stopped waiting, the uninstaller may still be running.	Bạn đã ngừng chờ, trình gỡ có thể vẫn đang chạy.
+YouTube Music in its own window	YouTube Music trong cửa sổ riêng
+YouTube without ads or an account	YouTube không quảng cáo và tài khoản
+Your DNS	DNS của bạn
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Tệp HOSTS của bạn là một danh sách rất dài. Hãy sửa nó trong Notepad.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Địa chỉ, DNS, proxy và tệp HOSTS của bạn vào chung một tệp. Mở tệp ở đây sau này để mang chúng trở lại.
+Your devices in one private network	Các thiết bị của bạn trong một mạng riêng
+Your files are no longer backed up to the cloud.	Tệp của bạn không còn được sao lưu lên đám mây.
+Your files are still there: {0}	Tệp của bạn vẫn còn đó: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Nhà sản xuất máy của bạn không có tài liệu về cách làm việc này từ Windows. Ép buộc có thể khiến máy không khởi động, nên RustDebloat chỉ đọc.
+Your own	Của bạn
+Your own film library on every device	Phim của bạn trên mọi thiết bị
+Your own plan comes back when the game closes.	Gói nguồn của bạn trở lại khi trò chơi đóng.
+Your own programs in the menu	Chương trình của bạn trong menu
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Chương trình của bạn trong menu chuột phải. Ở Windows 11 chúng nằm trong Hiện thêm tùy chọn, trừ khi bạn dùng menu cổ điển.
+Your own shortcuts and small scripts	Phím tắt tự đặt và tập lệnh nhỏ
+Your preset, {0}	Cấu hình mẫu của bạn, {0}
+Your router	Router của bạn
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Thư mục {0} của bạn nằm trong OneDrive. Hãy dừng sao lưu trong cài đặt OneDrive trước để tệp trở về chỗ cũ.
+Zig language	Ngôn ngữ Zig
+Zooms and draws during presentations	Phóng to và vẽ khi thuyết trình
+adb and fastboot for Android	adb và fastboot cho Android
+already {0}	đã {0}
+and {0} more	và {0} mục nữa
+automatic	tự động
+checking	đang kiểm tra
+delayed	trì hoãn
+disk cleanup	dọn ổ đĩa
+driver default	mặc định của driver
+empty	trống
+example.com, or 192.168.1.5 nas	example.com, hoặc 192.168.1.5 nas
+high	cao
+jitter {0}	jitter {0}
+low	thấp
+manual	thủ công
+measuring	đang đo
+medium	trung bình
+no answer	không trả lời
+none	không có
+not noticeable	không nhận thấy
+not on this PC	không có trên máy này
+not open	không mở
+not with this tool	không bằng công cụ này
+off	tắt
+on	bật
+pauses {0} app|pauses {0} apps	tạm dừng {0} ứng dụng
+since {0}	từ {0}
+system	hệ thống
+the name doesn't match the program, look inside first	tên không khớp với chương trình, hãy xem bên trong trước
+this may be the only copy of your data	đây có thể là bản sao duy nhất của dữ liệu bạn có
+unreadable	không đọc được
+was {0}	trước là {0}
+your game saves may be here	tệp lưu trò chơi của bạn có thể ở đây
+{0} (file missing)	{0} (thiếu tệp)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} thanh ở {2} MT/s
+{0} Windows feature|{0} Windows features	{0} tính năng Windows
+{0} and {1} more	{0} và {1} mục nữa
+{0} app installed|{0} apps installed	đã cài {0} ứng dụng
+{0} app to install|{0} apps to install	{0} ứng dụng để cài
+{0} app to remove|{0} apps to remove	{0} ứng dụng để gỡ
+{0} app to update|{0} apps to update	{0} ứng dụng để cập nhật
+{0} app uninstalled|{0} apps uninstalled	đã gỡ {0} ứng dụng
+{0} app updated|{0} apps updated	đã cập nhật {0} ứng dụng
+{0} applied	đã áp dụng {0}
+{0} apps, {1} on this PC	{0} ứng dụng, {1} trên máy này
+{0} app|{0} apps	{0} ứng dụng
+{0} can be freed: {1}	có thể giải phóng {0}: {1}
+{0} can't be removed right now	Hiện không gỡ được {0}
+{0} change made|{0} changes made	đã thực hiện {0} thay đổi
+{0} change|{0} changes	{0} thay đổi
+{0} cleanup	Dọn dẹp {0}
+{0} document deleted|{0} documents deleted	đã xóa {0} tài liệu
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} có tài liệu về cách thay đổi chúng trên máy doanh nghiệp, nhưng khác nhau theo từng mẫu, nên RustDebloat chỉ đọc.
+{0} done, the rest stopped	xong {0}, phần còn lại đã dừng
+{0} done, {1} failed	xong {0}, {1} thất bại
+{0} entry|{0} entries	{0} mục
+{0} features on	{0} tính năng đang bật
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	Không xóa được {0} tệp, có thể chương trình khác đang dùng.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} tệp chỉ có trên đám mây và không mở được trên máy này. Trước tiên hãy bấm chuột phải vào thư mục và chọn “Luôn giữ trên thiết bị này”, hoặc tải từ onedrive.com.
+{0} file type entry|{0} file type entries	{0} mục loại tệp
+{0} file|{0} files	{0} tệp
+{0} firewall rule|{0} firewall rules	{0} quy tắc tường lửa
+{0} free	trống {0}
+{0} free of {1}	trống {0} trên {1}
+{0} freed	đã giải phóng {0}
+{0} freed, {1} files in use were left	đã giải phóng {0}, để lại {1} tệp đang dùng
+{0} game|{0} games	{0} trò chơi
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} có lỗi cần khởi động lại để sửa. Hãy chạy chkdsk {0} /spotfix với quyền quản trị viên.
+{0} installed	đã cài {0}
+{0} is a link, not safe.	{0} là liên kết, không an toàn.
+{0} is on your protection list, left alone	{0} nằm trong danh sách bảo vệ, để nguyên
+{0} is protected	{0} được bảo vệ
+{0} is set up: printing stays on	{0} đã được thiết lập: việc in vẫn bật
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	đã xóa {0} mục, {1} nằm trong Thùng rác.
+{0} item deleted.|{0} items deleted.	đã xóa {0} mục.
+{0} item selected, {1}|{0} items selected, {1}	đã chọn {0} mục, {1}
+{0} item selected|{0} items selected	đã chọn {0} mục
+{0} item under 1 MB|{0} items under 1 MB	{0} mục dưới 1 MB
+{0} item|{0} items	{0} mục
+{0} left	còn {0}
+{0} left nothing behind	{0} không để lại gì
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} phần còn sót từ các chương trình đã gỡ
+{0} leftovers	Phần còn sót của {0}
+{0} leftovers: {1}	Phần còn sót của {0}: {1}
+{0} line|{0} lines	{0} dòng
+{0} may use it too	{0} có thể cũng dùng nó
+{0} min {1} s	{0} phút {1} giây
+{0} moved to the Recycle Bin	đã chuyển {0} vào Thùng rác
+{0} ms	{0} ms
+{0} of {1}	{0} trên {1}
+{0} of {1} changed	đã thay đổi {0} trên {1}
+{0} older lines aren't shown, they stay in the file.	{0} dòng cũ hơn không được hiển thị, chúng vẫn còn trong tệp.
+{0} on	{0} đang bật
+{0} on, {1} off	{0} bật, {1} tắt
+{0} paused	{0} đang tạm dừng
+{0} program is missing|{0} programs are missing	thiếu {0} chương trình
+{0} program turned off|{0} programs turned off	đã tắt {0} chương trình
+{0} program turned on|{0} programs turned on	đã bật {0} chương trình
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Đã cài {0} chương trình, WinGet có thể mang lại {1} trong số đó. Hãy lưu danh sách, rồi mở sau khi format để cài những gì còn thiếu.
+{0} programs, was {1}	{0} chương trình, trước là {1}
+{0} program|{0} programs	{0} chương trình
+{0} removed	đã gỡ {0}
+{0} result|{0} results	{0} kết quả
+{0} s	{0} giây
+{0} selected	đã chọn {0}
+{0} setting applied|{0} settings applied	đã áp dụng {0} cài đặt
+{0} setting can be set up for speed|{0} settings can be set up for speed	có thể chỉnh {0} cài đặt cho tốc độ
+{0} setting on|{0} settings on	{0} cài đặt đang bật
+{0} setting undone|{0} settings undone	đã hoàn tác {0} cài đặt
+{0} settings, {1} applied	{0} cài đặt, đã áp dụng {1}
+{0} setting|{0} settings	{0} cài đặt
+{0} startup program|{0} startup programs	{0} chương trình khởi động
+{0} value changed|{0} values changed	đã thay đổi {0} giá trị
+{0} value picked, not applied yet|{0} values picked, not applied yet	đã chọn {0} giá trị, chưa áp dụng
+{0} was skipped because it is open.	Đã bỏ qua {0} vì nó đang mở.
+{0}% lost	mất {0}%
+{0}, in use	{0}, đang dùng
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} giây CPU và {2} dùng ổ đĩa ở lần đăng nhập gần nhất
+{0}. It goes to Home, next to the ready ones.	{0}. Nó vào Trang chính, cạnh các mục có sẵn.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Mở tệp sau khi cài Windows mới hoặc trên máy khác. Bạn thấy mọi thứ bên trong trước khi áp dụng.
+{0}. Windows has no measurement for it.	{0}. Windows không có số đo cho mục này.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows chỉ cho quản trị viên xem, hãy bấm Đọc ảnh hưởng khởi động.
+{0}/s	{0}/giây
+{0}: couldn't be backed up, left alone. {1}	{0}: không sao lưu được, để nguyên. {1}
+{0}: done	{0}: xong
+725 apps to install, up from 209, with tabs for design and system tools	725 ứng dụng để cài thay vì 209, có thẻ riêng cho thiết kế và công cụ hệ thống
+32 languages, and the setup asks which one you want	32 ngôn ngữ, và trình cài đặt hỏi bạn muốn dùng ngôn ngữ nào
+A drive that stops answering no longer keeps the window from opening	Ổ đĩa ngừng phản hồi không còn khiến cửa sổ không mở được

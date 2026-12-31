@@ -1,0 +1,2775 @@
+(Default)	(Подразумевано)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay и делови које траже стари програми
+1 to 10 minutes	1 до 10 минута
+10 to 40 minutes	10 до 40 минута
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Техничко цртање у 2D
+30 seconds after you confirm. Save your work first.	30 секунди након потврде. Прво сачувај свој рад.
+3D Viewer	3D приказивач
+3D design for parts and machines	3D пројектовање делова и машина
+3D modelling and animation	3D моделирање и анимација
+3D models for buildings	3D модели зграда
+3D models written as code	3D модели описани кодом
+3D printing	3D штампа
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip у менију десног клика Windows-а 11
+8x	8x
+@accent-taskbar.desc	Преузимају боју коју си изабрао у Windows-у. Ради са тамном траком задатака.
+@accent-taskbar.name	Боја истицања на Start менију и траци задатака
+@accent-titles.desc	Одмах се види који је прозор напред.
+@accent-titles.name	Боја истицања на насловним тракама
+@accent-wallpaper.desc	Windows бира нову кад се слика промени.
+@accent-wallpaper.name	Узми боју истицања из позадине
+@account-reminders.desc	Обавештења о Microsoft налогу у Start менију и Подешавањима нестају.
+@account-reminders.name	Искључи подсетнике за налог
+@activity-history.desc	Отворене датотеке и сајтови се не шаљу на твој налог.
+@activity-history.name	Искључи историју активности
+@advertising-id.desc	Апликације не виде заједнички број по коме те огласи препознају.
+@advertising-id.name	Искључи ID за оглашавање
+@ai-service.desc	WSAIFabricSvc ради само кад затреба, а не од покретања.
+@ai-service.name	Не покрећи AI услугу саму од себе
+@ai-service.use	Услуга AI компоненти седи у меморији од покретања. Кад се покреће само на захтев програма, тај RAM остаје слободан.
+@ai-settings-page.desc	Страница AI компоненти се не приказује.
+@ai-settings-page.name	Сакриј AI страницу у Подешавањима
+@alt-tab-old.desc	Мале иконе без сличица, као у Windows-у XP. Отвара се одмах.
+@alt-tab-old.name	Користи стару листу Alt+Tab
+@alt-tab-tabs.desc	На списку су само прозори.
+@alt-tab-tabs.name	Не приказуј картице у Alt+Tab
+@amd-aniso-16.desc	Најоштрије, на модерним картицама не кошта готово ништа.
+@amd-aniso-16.name	Анизотропно филтрирање 16x
+@amd-aniso-8.desc	Удаљени подови и зидови остају оштри.
+@amd-aniso-8.name	Анизотропно филтрирање 8x
+@amd-aniso-game.desc	Свака игра користи своје подешавање.
+@amd-aniso-game.name	Нека игра одлучује о анизотропном филтрирању
+@amd-chill-off.desc	Игре цртају онолико кадрова колико могу.
+@amd-chill-off.name	Radeon Chill искључен
+@amd-chill-on.breaks	Не може да буде укључен заједно са Radeon Anti-Lag-ом, а пуцачине делују спорије.
+@amd-chill-on.desc	Број кадрова опада док се не мичеш.
+@amd-chill-on.name	Укључи Radeon Chill
+@amd-chill-on.use	Картица је хладнија и тиша у споријим играма.
+@amd-lag-off.desc	Игра сама одлучује колико кадрова припрема унапред.
+@amd-lag-off.name	Radeon Anti-Lag искључен
+@amd-lag-on.breaks	Не може да буде укључен заједно са Radeon Chill-ом.
+@amd-lag-on.desc	Процесор не припрема кадрове унапред.
+@amd-lag-on.name	Укључи Radeon Anti-Lag
+@amd-lag-on.use	Мање кашњење између миша и екрана кад је најспорија графичка картица.
+@amd-sync-off.desc	О цепању слике одлучује само VSync.
+@amd-sync-off.name	Enhanced Sync искључен
+@amd-sync-on.breaks	Покрет може да изгледа неравномерно при мање кадрова.
+@amd-sync-on.desc	Без цепања и са малим кашњењем кад је кадрова много више него што екран приказује.
+@amd-sync-on.name	Укључи Enhanced Sync
+@amd-tess-8.breaks	Заобљене ивице изгледају мало грубље.
+@amd-tess-8.desc	Закривљене површине добијају мање троуглова.
+@amd-tess-8.name	Ограничи теселацију на 8x
+@amd-tess-8.use	Помаже у неколико старијих игара које је користе превише. У осталима готово нема разлике.
+@amd-tess-auto.desc	Управљачки програм има вредност за сваку игру.
+@amd-tess-auto.name	Нека AMD одлучује о теселацији
+@amd-tess-game.desc	Свака игра користи своје подешавање.
+@amd-tess-game.name	Нека игра одлучује о теселацији
+@amd-vsync-game.desc	Свака игра користи своје подешавање.
+@amd-vsync-game.name	Нека игра одлучује о VSync-у
+@amd-vsync-off.breaks	Слика може да се цепа у брзим сценама.
+@amd-vsync-off.desc	Кадрови иду на екран без чекања.
+@amd-vsync-off.name	Искључи VSync
+@amd-vsync-off.use	Најмање кашњење уноса, уобичајен избор за пуцачине.
+@amd-vsync-on.breaks	Покрет миша се осећа касније, осим ако се уз то користе FreeSync и ограничење кадрова.
+@amd-vsync-on.desc	Без цепања слике у свакој игри.
+@amd-vsync-on.name	Укључи VSync
+@animations.desc	Прозори се отварају одмах, систем делује брже.
+@animations.name	Искључи анимације
+@animations.use	Не чекаш прелазе док се прозори отварају и затварају. Рачунар не убрзава, али ситно чекање при сваком клику нестаје.
+@app-archiving.desc	Ретко отваране апликације из Store-а не скраћују се на везу за преузимање.
+@app-archiving.name	Не архивирај некоришћене апликације
+@app-camera-mic.breaks	Звук и видео престају да раде у WhatsApp-у, Камери и Teams-у из Store-а.
+@app-camera-mic.desc	Постављено смерницом, поједина апликација не може да се дозволи.
+@app-camera-mic.name	Без камере и микрофона за апликације из Store-а
+@app-diagnostics.desc	Апликације из Store-а не виде шта још ради.
+@app-diagnostics.name	Сакриј дијагностичке податке од апликација
+@app-launch-tracking.breaks	Листа најчешће коришћених у Start менију остаје празна.
+@app-launch-tracking.desc	Windows не бележи које апликације отвараш ни колико често.
+@app-launch-tracking.name	Искључи праћење апликација
+@app-personal-data.breaks	Календар и Веза са телефоном не могу да прикажу те податке.
+@app-personal-data.desc	Апликације из Store-а не могу да читају контакте, календар, пошту ни историју позива.
+@app-personal-data.name	Блокирај приступ контактима, календару и порукама
+@auto-encryption.breaks	Ако украду лаптоп, његов диск може да се прочита.
+@auto-encryption.desc	Не дешифрује оно што је већ шифровано, само спречава да се шифровање само укључи.
+@auto-encryption.name	Блокирај аутоматско шифровање
+@auto-restart.desc	Windows неће затворити твоју сесију због исправке.
+@auto-restart.name	Не покрећи поново док је пријава активна
+@autoplay.desc	Ништа се не отвара само кад убациш USB стик.
+@autoplay.name	Искључи аутоматску репродукцију
+@background-apps.breaks	Апликације из Store-а као што је WhatsApp не обавештавају те док су затворене.
+@background-apps.desc	Затворене апликације не троше RAM ни батерију.
+@background-apps.name	Не покрећи апликације из Store-а у позадини
+@background-apps.use	Апликације из Store-а се буде за обавештења и синхронизацију и кад су затворене. Забрана штеди RAM, батерију и саобраћај. Обични програми раде као и пре.
+@battery-percent.desc	На лаптоповима се проценат види поред иконе батерије.
+@battery-percent.name	Прикажи проценат батерије
+@bell-hidden.desc	Обавештења и даље стижу, отвара их Win+N.
+@bell-hidden.name	Сакриј звоно обавештења
+@bing-search.desc	Претрага у Start менију приказује само оно што је на рачунару и ради брже.
+@bing-search.name	Уклони Bing из претраге
+@bing-search.use	Свако слово у Start менију иде на интернет и резултати чекају одговор. Без тога списак долази само са рачунара. На спором интернету разлика се осети.
+@bluetooth-ads.desc	Рачунар се не јавља уређајима у близини ради огласа.
+@bluetooth-ads.name	Искључи оглашавање преко Bluetooth-а
+@brave-extras.breaks	Ако користиш новчаник Brave-а, губиш приступ њему. Подешавања приказују 'управља ваша организација'.
+@brave-extras.desc	Награде, новчаник, VPN, вести, Talk, Leo и статистика се искључују.
+@brave-extras.name	Искључи додатке у Brave-у
+@bsod-details.desc	Шифра грешке и параметри уместо тужног лица.
+@bsod-details.name	Прикажи детаље на плавом екрану
+@caret-wide.desc	Трепћућу цртицу у тексту лакше је наћи.
+@caret-wide.name	Дебљи курсор текста
+@chat-button.desc	Пречица за Teams нестаје са траке задатака.
+@chat-button.name	Сакриј дугме Ћаскање
+@chrome-ai.breaks	Подешавања Chrome-а приказују 'управља ваша организација'.
+@chrome-ai.desc	Не преузима се ни локални модел, што штеди неколико GB.
+@chrome-ai.name	Искључи AI у Chrome-у
+@chrome-ai.use	Chrome без питања преузима AI модел од неколико GB. Кад то смерница забрани, модел се брише и не враћа.
+@chrome-background.desc	После затварања не остаје у области обавештења.
+@chrome-background.name	Не покрећи Chrome у позадини
+@chrome-background.use	И затворен Chrome може да остане у меморији због додатака. Без тога се стварно затвара и ослобађа RAM.
+@classic-context-menu.desc	Цео мени се отвара одмах, без корака 'Прикажи још опција'.
+@classic-context-menu.name	Користи мени десног клика из система Windows 10
+@click-to-do.desc	AI мени на Win+клик не ради.
+@click-to-do.name	Искључи Click to Do
+@clipboard-history.desc	Win+V приказује последње копиране ствари. Све остаје на овом рачунару.
+@clipboard-history.name	Укључи историју клипборда
+@clock-big.desc	Кликни на датум да га видиш, са секундама.
+@clock-big.name	Прикажи велики сат изнад календара
+@clock-hidden.desc	Време и датум нестају са траке задатака.
+@clock-hidden.name	Сакриј сат
+@clock-seconds.desc	Сат на траци задатака приказује секунде.
+@clock-seconds.name	Прикажи секунде на сату
+@cloud-clipboard.desc	Копиране ствари се не синхронизују са другим уређајима. Win+V и даље ради.
+@cloud-clipboard.name	Држи клипборд ван облака
+@cloud-search.desc	Претрага не гледа у OneDrive и Outlook.
+@cloud-search.name	Искључи претрагу облака
+@compact-view.desc	Мање места између редова, као у Windows-у 10.
+@compact-view.name	Збијена листа датотека
+@copilot.desc	Дугме на траци задатака, ставка десног клика и огласи нестају.
+@copilot.name	Искључи Copilot
+@cortana.desc	Стари гласовни помоћник је искључен смерницом.
+@cortana.name	Искључи Cortana-у
+@cpu-parking.breaks	Мало више топлоте и потрошње.
+@cpu-parking.desc	Windows не паркира неактивна језгра.
+@cpu-parking.name	Држи сва језгра CPU-а будним
+@cpu-parking.use	Паркираном језгру треба тренутак да се пробуди, што у играма може да изгледа као кратак застој.
+@dark-bar-light-apps.desc	Start и трака задатака потамне, прозори остају бели.
+@dark-bar-light-apps.name	Тамна трака задатака, светле апликације
+@dark-theme.desc	Windows и апликације потамне.
+@dark-theme.name	Пређи на тамну тему
+@desktop-control-panel.desc	До класичних подешавања дели те један двоклик.
+@desktop-control-panel.name	Прикажи Контролну таблу на радној површини
+@desktop-icons-hidden.desc	Датотеке остају у фасцикли Радна површина, видиш само позадину.
+@desktop-icons-hidden.name	Сакриј све иконе радне површине
+@desktop-recycle-bin.desc	Избрисане датотеке и даље иду тамо, сакривена је само икона.
+@desktop-recycle-bin.name	Сакриј Корпу за отпатке
+@desktop-spotlight.desc	Позадина се не мења сваки дан у Microsoft-ову слику.
+@desktop-spotlight.name	Искључи Spotlight на радној површини
+@desktop-this-pc.desc	Икона коју су имале старије верзије Windows-а.
+@desktop-this-pc.name	Прикажи Овај рачунар на радној површини
+@desktop-user-files.desc	Фасцикла са твојим документима, сликама и преузимањима.
+@desktop-user-files.name	Прикажи своју корисничку фасциклу на радној површини
+@desktop-version.desc	Издање и број верзије доле десно.
+@desktop-version.name	Испиши верзију система Windows на радној површини
+@developer-mode.breaks	Могу да се инсталирају и пакети апликација без поузданог потписа.
+@developer-mode.desc	Омогућава инсталирање сопствених непотписаних апликација и прављење симболичких веза.
+@developer-mode.name	Укључи режим за програмере
+@developer-telemetry.desc	Алати командне линије не јављају како их користиш.
+@developer-telemetry.name	Искључи телеметрију PowerShell-а и .NET-а
+@device-apps.desc	Кад прикључиш миш или штампач, програм произвођача се не преузима.
+@device-apps.name	Не преузимај апликације кад се прикључи уређај
+@device-resume.desc	Нема понуде да на рачунару наставиш оно што је отворено на телефону.
+@device-resume.name	Искључи Настави са телефона
+@diagnostic-logs.desc	Исписи меморије и детаљни дневници се не шаљу.
+@diagnostic-logs.name	Ограничи дијагностичке евиденције
+@disk-sleep.desc	Хард дискови се врте и кад се ништа не чита.
+@disk-sleep.name	Не искључуј диск
+@disk-sleep.use	Фасцикла на другом хард диску отвара се без чекања од неколико секунди. На SSD-у нема разлике.
+@dns-adguard.breaks	Неколико сајтова који зависе од огласних сервера можда се неће исправно отворити.
+@dns-adguard.desc	94.140.14.14, блокира већину огласа и праћења у свим програмима.
+@dns-adguard.name	Користи AdGuard DNS
+@dns-adguard.use	Мање огласа без додатка. Огласи на YouTube-у остају.
+@dns-cloudflare.breaks	Уређаји са именом на мрежи фирме можда неће бити пронађени.
+@dns-cloudflare.desc	1.1.1.1, обично најбржи и не води дневнике са твојом адресом.
+@dns-cloudflare.name	Користи Cloudflare DNS
+@dns-cloudflare.use	Сајтови се налазе брже него преко DNS-а спорог провајдера. Брзина преузимања и пинг у играма се не мењају.
+@dns-google.breaks	Google види које сајтове тражиш.
+@dns-google.desc	8.8.8.8, ради готово свуда.
+@dns-google.name	Користи Google DNS
+@dns-google.use	Поуздан избор ако DNS провајдера често закаже.
+@dns-quad9.breaks	Уређаји са именом на мрежи фирме можда неће бити пронађени.
+@dns-quad9.desc	9.9.9.9, не отвара познате штетне сајтове.
+@dns-quad9.name	Користи Quad9 DNS
+@dns-quad9.use	Више због безбедности него због брзине. Води га швајцарска непрофитна организација.
+@drive-letter-first.desc	'(C:) Локални диск' уместо 'Локални диск (C:)'.
+@drive-letter-first.name	Прво прикажи слово диска
+@driver-coinstallers.breaks	Неким уређајима додатне функције мораш да инсталираш ручно.
+@driver-coinstallers.desc	Инсталациони програми као Razer Synapse не отварају се кад прикључиш миш.
+@driver-coinstallers.name	Блокирај искачуће прозоре инсталације управљачких програма
+@driver-updates.breaks	Управљачке програме за нови хардвер инсталираш ручно.
+@driver-updates.desc	Старија верзија не замењује твој управљачки програм графике.
+@driver-updates.name	Држи управљачке програме ван исправки
+@early-features.desc	Безбедносне исправке стижу једнако брзо.
+@early-features.name	Не примај нове функције раније
+@edge-ads.breaks	Подешавања Edge-а приказују 'управља ваша организација'.
+@edge-ads.desc	Вести, куповина, награде и прозори за претплату нестају.
+@edge-ads.name	Искључи огласе у Edge-у
+@edge-ai.desc	Бочна трака, читање страница и помоћ при писању се искључују.
+@edge-ai.name	Искључи AI у Edge-у
+@edge-background.desc	Стварно се затвара и не учитава се унапред при покретању.
+@edge-background.name	Не покрећи Edge у позадини
+@edge-background.use	Edge се учитава са Windows-ом да би се брзо отворио и остаје после затварања. Искључивање ослобађа RAM, а прво отварање Edge-а траје мало дуже.
+@edge-shortcut.desc	Пречица која се појави после исправки не долази.
+@edge-shortcut.name	Спречи Edge да додаје пречицу на радну површину
+@edge-telemetry.desc	Подаци о прегледању се не шаљу за огласе и дијагностику.
+@edge-telemetry.name	Искључи телеметрију Edge-а
+@error-reporting.desc	Извештаји о рушењу програма не иду Microsoft-у.
+@error-reporting.name	Искључи извештаје о грешкама
+@explorer-ads.desc	Огласи за OneDrive и Microsoft 365 се не приказују у Explorer-у.
+@explorer-ads.name	Искључи огласе у Explorer-у
+@explorer-colour-files.desc	Њихова имена постају плава или зелена.
+@explorer-colour-files.name	Обој компримоване и шифроване датотеке
+@explorer-copy-details.desc	Прозор копирања се отвара са графиконом уместо обичне траке.
+@explorer-copy-details.name	Прикажи брзину и детаље при копирању
+@explorer-delete-ask.desc	Враћа се старо питање, случајан притисак не шаље датотеке у Корпу.
+@explorer-delete-ask.name	Питај пре брисања датотеке
+@explorer-downloads.desc	Прва се отвара фасцикла Преузимања.
+@explorer-downloads.name	Отвори Explorer у Преузимањима
+@explorer-empty-drives.desc	Читачи картица и оптички уређаји виде се и без медија.
+@explorer-empty-drives.name	Прикажи празне дискове
+@explorer-gallery.desc	Фасцикла Слике остаје на свом месту.
+@explorer-gallery.name	Уклони Галерију из менија
+@explorer-home.desc	Страница скорашњих датотека се не приказује у левом окну.
+@explorer-home.name	Уклони Почетну из менија
+@explorer-icons-only.desc	Фасцикле са пуно фотографија и видеа отварају се брже, нарочито на хард диску.
+@explorer-icons-only.name	Прикажи иконе уместо прегледа
+@explorer-merge.desc	Кад фасцикла са тим именом већ постоји.
+@explorer-merge.name	Упозори пре обједињавања фасцикли
+@explorer-network.desc	Дељене фасцикле се и даље отварају по адреси.
+@explorer-network.name	Уклони Мрежу из левог окна
+@explorer-number-sort.desc	10 је испред 2, као у старим програмима и Linux-у.
+@explorer-number-sort.name	Сортирај бројеве као текст
+@explorer-onedrive.desc	Сакрива само пречицу, датотеке и синхронизација остају какве јесу.
+@explorer-onedrive.name	Уклони OneDrive из менија
+@explorer-online-files.desc	Датотеке са Microsoft налога и из Office-а се више не виде тамо.
+@explorer-online-files.name	Сакриј датотеке са мреже на почетној страници Explorer-а
+@explorer-own-process.desc	Ако се прозор фасцикле замрзне, трака задатака и радна површина раде даље. Троши мало више RAM-а.
+@explorer-own-process.name	Отварај фасцикле у сопственом процесу
+@explorer-pane-all.desc	Контролна табла, Корпа за отпатке и твоја фасцикла појављују се у стаблу.
+@explorer-pane-all.name	Прикажи све фасцикле у левом окну
+@explorer-pane-follow.desc	Стабло се отвара до фасцикле у којој јеси.
+@explorer-pane-follow.name	Лево окно прати отворену фасциклу
+@explorer-preload.breaks	Први прозор се отвара мало касније.
+@explorer-preload.desc	Ослобађа RAM Explorer-а који чека у позадини.
+@explorer-preload.name	Искључи учитавање Explorer-а унапред
+@explorer-preload.use	Windows 11 држи скривени прозор Explorer-а да би се први брзо отворио. Са 8 GB RAM-а или мање вреди вратити ту меморију, иначе не треба.
+@explorer-reopen.desc	Отворене фасцикле се враћају после пријаве.
+@explorer-reopen.name	Поново отвори фасцикле након пријаве
+@explorer-status-bar.desc	Стане један ред датотека више. Број ставки нестаје.
+@explorer-status-bar.name	Сакриј траку на дну
+@explorer-this-pc.desc	Уместо странице Почетна виде се дискови.
+@explorer-this-pc.name	Отвори Explorer у Овај рачунар
+@explorer-tips.desc	Нема облачића са величином и датумом кад миш стоји на датотеци.
+@explorer-tips.name	Искључи искачуће савете за датотеке
+@explorer-typing.desc	Слова иду у поље за претрагу уместо да скачу на датотеку.
+@explorer-typing.name	Куцање покреће претрагу
+@fast-startup.breaks	Покретање на SSD-у траје неколико секунди дуже.
+@fast-startup.desc	Искључивање стварно гаси рачунар, мање је проблема са управљачким програмима.
+@fast-startup.name	Искључи Брзо покретање
+@fast-startup.use	При искључивању Windows чува језгро на диску и после наставља од њега. Зато гашење и паљење не уклања грешке управљачких програма. Реч је о стабилности, не о брзини.
+@feedback-requests.desc	Windows те више не пита за мишљење.
+@feedback-requests.name	Искључи захтеве за повратне информације
+@file-extensions.desc	Приметићеш замке као invoice.pdf.exe.
+@file-extensions.name	Прикажи екстензије датотека
+@find-my-device.breaks	Ако украду лаптоп, не можеш да га пронађеш на мапи.
+@find-my-device.desc	Локација рачунара се не шаље редовно Microsoft-у.
+@find-my-device.name	Искључи Пронађи мој уређај
+@firefox-telemetry.desc	Подаци о коришћењу и експерименти се искључују.
+@firefox-telemetry.name	Искључи телеметрију Firefox-а
+@folder-type-discovery.desc	Велике фасцикле се отварају без прегледа садржаја, Преузимања су бржа.
+@folder-type-discovery.name	Искључи погађање типа фасцикле
+@folder-type-discovery.use	Кад отвараш фасциклу, Explorer проверава има ли у њој слика или музике. Отуд чекање у фасциклама са хиљадама датотека. У малима нема разлике.
+@full-path-title.desc	Видиш којој фасцикли припада прозор или картица.
+@full-path-title.name	Прикажи пуну путању у наслову
+@fullscreen-optimisations.breaks	Излазак из игре помоћу Alt+Tab постаје спорији.
+@fullscreen-optimisations.desc	Старије игре опет добијају прави цео екран.
+@fullscreen-optimisations.name	Искључи оптимизације целог екрана
+@fullscreen-optimisations.use	Пробај ако стара игра на DirectX-у 9 или 11 застајкује. Нове игре раде као и пре.
+@game-bar.breaks	Win+G престаје да ради.
+@game-bar.desc	Дугме контролера га не отвара, нестаје и упозорење после уклањања Game Bar-а.
+@game-bar.name	Не отварај Game Bar сам од себе
+@game-bar.use	Средње дугме контролера отвара Game Bar преко игре. Ако контролером управља Steam, отварају се оба, а ово то спречава.
+@game-dvr.breaks	Не можеш да снимаш исечке помоћу Xbox Game Bar-а.
+@game-dvr.desc	Зауставља Game DVR, који снима екран док играш.
+@game-dvr.name	Искључи снимање игара у позадини
+@game-dvr.use	При снимању у позадини графичка картица уз игру стално сажима видео, а искључивање скида тај терет. Ако је снимање већ било искључено, број кадрова се не мења.
+@game-mode.desc	Исправке и посао у позадини чекају док играш.
+@game-mode.name	Укључи Режим игре
+@game-mode.use	Док је игра напред, исправке и управљачки програми чекају, а процесор прво опслужује игру. На јаком рачунару корист је мала, на слабом процесору већа.
+@game-priority.desc	Мање процесорског времена иде на посао у позадини.
+@game-priority.name	Дај играма већи приоритет CPU-а
+@game-priority.use	Добијају само игре које се пријаве Windows-овом распоређивачу мултимедије, а корист је мала.
+@gpu-scheduling.breaks	Може да изазове трзање са старим управљачким програмима графике.
+@gpu-scheduling.desc	Генерисање кадрова (DLSS 3 и новији) то захтева.
+@gpu-scheduling.name	Укључи GPU распоређивање
+@gpu-scheduling.use	Графичка картица сама води свој ред уместо процесора. У већини игара то је неколико одсто, а главни разлог је што без тога не ради генерисање кадрова.
+@hibernation.breaks	На лаптопу се отворени рад губи кад се батерија испразни.
+@hibernation.desc	Ослобађа простор на диску једнак отприлике 40 одсто RAM-а.
+@hibernation.name	Искључи хибернацију
+@hibernation.use	Брише датотеку hiberfil.sys у коју рачунар уписује RAM. То је око 6 GB уз 16 GB RAM-а. Са њом се искључује и брзо покретање.
+@hidden-files.desc	Фасцикле као AppData приказују се бледо.
+@hidden-files.name	Прикажи скривене датотеке
+@icon-spacing.desc	На екран стане више икона.
+@icon-spacing.name	Приближи иконе на радној површини
+@in-aniso-16.desc	Најоштрије, на модерним картицама не кошта готово ништа.
+@in-aniso-16.name	Анизотропно филтрирање 16x
+@in-aniso-8.desc	Удаљени подови и зидови остају оштри.
+@in-aniso-8.name	Анизотропно филтрирање 8x
+@in-aniso-game.desc	Свака игра користи своје подешавање.
+@in-aniso-game.name	Нека игра одлучује о анизотропном филтрирању
+@in-latency-boost.breaks	Картица се више греје и више троши.
+@in-latency-boost.desc	Картица такође држи висок такт.
+@in-latency-boost.name	Режим мале латенције са boost-ом
+@in-latency-boost.use	Мало глаткије од обичног режима мале латенције у лаганим играма.
+@in-latency-off.desc	Игра сама одлучује колико кадрова припрема унапред.
+@in-latency-off.name	Режим мале латенције искључен
+@in-latency-on.desc	Процесор не припрема кадрове унапред.
+@in-latency-on.name	Укључи режим мале латенције
+@in-latency-on.use	Мање кашњење између миша и екрана кад је најспорија графичка картица.
+@in-texture-fast.breaks	Удаљено тло и зидови изгледају мало лошије.
+@in-texture-fast.desc	Квалитет филтрирања текстура прелази на Перформансе.
+@in-texture-fast.name	Филтрирај текстуре ради брзине
+@in-texture-fast.use	Неколико одсто на старијим картицама, готово ништа на новима.
+@in-texture-normal.desc	Оно што Intel бира за сваку картицу.
+@in-texture-normal.name	Уобичајено филтрирање текстура
+@in-texture-sharp.breaks	На старијим картицама односи неколико процената кадрова.
+@in-texture-sharp.desc	Најчистије текстуре.
+@in-texture-sharp.name	Филтрирај текстуре ради квалитета
+@in-vsync-game.desc	Свака игра користи своје подешавање.
+@in-vsync-game.name	Нека игра одлучује о VSync-у
+@in-vsync-off.breaks	Слика може да се цепа у брзим сценама.
+@in-vsync-off.desc	Кадрови иду на екран без чекања.
+@in-vsync-off.name	Искључи VSync
+@in-vsync-off.use	Најмање кашњење уноса, уобичајен избор за пуцачине.
+@in-vsync-on.breaks	Покрет миша се осећа касније.
+@in-vsync-on.desc	Без цепања слике у свакој игри.
+@in-vsync-on.name	Укључи VSync
+@in-vsync-smooth.desc	Ивица цепања се ублажава, без додатног кашњења.
+@in-vsync-smooth.name	Користи Smooth Sync
+@ipv6-off.breaks	Код неких добављача веза потпуно пада.
+@ipv6-off.desc	Microsoft то не препоручује, само за решавање одређеног проблема.
+@ipv6-off.name	Потпуно искључи IPv6
+@item-checkboxes.desc	Поред датотеке испод показивача не појављује се поље за потврду.
+@item-checkboxes.name	Сакриј поља за потврду датотека
+@language-list.desc	По овом списку може да се препозна твој прегледач.
+@language-list.name	Сакриј своју листу језика од сајтова
+@last-access.desc	Отварање датотеке више не изазива мали упис на диск.
+@last-access.name	Не бележи кад су датотеке последњи пут читане
+@last-access.use	Мало олакшава посао хард дисковима са пуно малих датотека.
+@last-active-click.desc	Кад има више прозора, отвара се последњи, а не сличице.
+@last-active-click.name	Клик отвара последњи прозор
+@licence-telemetry.desc	Стање активације се не шаље као додатни податак. Лиценца остаје иста.
+@licence-telemetry.name	Искључи телеметрију лиценце
+@location.breaks	Време, мапе и аутоматска временска зона не могу да пронађу твоју локацију.
+@location.desc	Ниједна апликација не види где си.
+@location.name	Искључи локацију
+@lock-screen-camera.desc	Камера не може да се користи пре пријаве.
+@lock-screen-camera.name	Искључи камеру на закључаном екрану
+@lock-screen-tips.desc	Занимљивости и огласи се не приказују на закључаном екрану.
+@lock-screen-tips.name	Искључи огласе на закључаном екрану
+@lock-screen.desc	Екран за лозинку се појављује одмах, лозинка остаје.
+@lock-screen.name	Прескочи закључани екран
+@long-paths.desc	Укида ограничење од 260 знакова, нема више проблема са node_modules.
+@long-paths.name	Дозволи дугачке путање датотека
+@m365-ad.desc	Картица претплате на почетној страници Подешавања нестаје.
+@m365-ad.name	Искључи оглас за Microsoft 365
+@memory-integrity.breaks	Штетан управљачки програм лакше улази у Windows, а неке заштите од варања траже ову заштиту.
+@memory-integrity.desc	Windows престаје да проверава управљачке програме у заштићеној области.
+@memory-integrity.name	Искључи Интегритет меморије
+@memory-integrity.use	Провера у играма кошта неколико одсто, више на процесорима старијим од Ryzen-а 3000 и Intel-а 7. генерације.
+@menu-cast.desc	Пребацивање и даље ради из самог плејера.
+@menu-cast.name	Уклони Емитуј на уређај из десног клика
+@menu-command.desc	Десни клик у фасцикли отвара тамо командни прозор. У класичном менију.
+@menu-command.name	Додај Командну линију фасциклама
+@menu-compatibility.desc	Картица Компатибилност остаје у Својствима.
+@menu-compatibility.name	Уклони Решавање проблема са компатибилношћу из десног клика
+@menu-control-panel.desc	Отвара се десним кликом на радну површину. У класичном менију.
+@menu-control-panel.name	Додај Контролну таблу у мени радне површине
+@menu-copy-move.desc	Две ставке у класичном менију које питају куда датотека иде.
+@menu-copy-move.name	Додај Копирај у фасциклу и Премести у фасциклу
+@menu-delay.desc	Подменији се отварају за 100 милисекунди уместо 400.
+@menu-delay.name	Скрати кашњење менија
+@menu-delay.use	Windows чека 0,4 секунде пре него што отвори подмени, после промене 0,1. Највише се осети у класичном менију десног клика.
+@menu-give-access.desc	Дељење на мрежи и даље ради из својстава фасцикле.
+@menu-give-access.name	Уклони Дај приступ из десног клика
+@menu-library.desc	Краћи мени ако не користиш библиотеке.
+@menu-library.name	Уклони Уврсти у библиотеку из десног клика
+@menu-notepad.desc	Notepad остаје у Отвори помоћу.
+@menu-notepad.name	Уклони Уреди у Notepad-у из десног клика
+@menu-paint.desc	Paint остаје у Отвори помоћу.
+@menu-paint.name	Уклони Уреди у Paint-у из десног клика
+@menu-photos.desc	Фотографије остају у Отвори помоћу.
+@menu-photos.name	Уклони Уреди у Фотографијама из десног клика
+@menu-scan.desc	Заштита остаје укључена, нестаје само ставка менија.
+@menu-scan.name	Уклони Скенирај помоћу Microsoft Defender-а из десног клика
+@menu-share.desc	Ставка Дели у класичном менију нестаје.
+@menu-share.name	Уклони Дели из десног клика
+@menu-store.desc	Ставка која тражи апликацију у Microsoft Store-у нестаје.
+@menu-store.name	Не предлажи Store у Отвори помоћу
+@menu-task-manager.desc	Отвара се десним кликом на радну површину. У класичном менију.
+@menu-task-manager.name	Додај Менаџер задатака у мени радне површине
+@menu-terminal.desc	Терминал остаје у менију Win+X.
+@menu-terminal.name	Уклони Отвори у Терминалу из десног клика
+@menu-versions.desc	Нестаје и картица Претходне верзије у Својствима.
+@menu-versions.name	Уклони Врати претходне верзије из десног клика
+@mobile-suggestions.breaks	Ако је телефон већ повезан, приступ мобилних уређаја се искључује.
+@mobile-suggestions.desc	Предлози за повезивање телефона престају.
+@mobile-suggestions.name	Искључи предлоге за мобилне уређаје
+@mouse-acceleration.breaks	Првог дана миш је чудан на радној површини.
+@mouse-acceleration.desc	Показивач тачно прати руку, нишањење постаје уједначено.
+@mouse-acceleration.name	Искључи убрзање миша
+@mouse-acceleration.use	При брзом покрету Windows гура показивач даље. Без тога исти покрет руке увек прелази исто растојање и навикнеш се. На број кадрова не утиче.
+@mpo.breaks	Не дирај ако немаш проблема, може да дода кашњење у играма у прозору.
+@mpo.desc	Пробај ако екран са више монитора трепери или поцрни.
+@mpo.name	Искључи MPO
+@mpo.use	Windows неке прозоре предаје графичкој картици као засебне слојеве и на делу управљачких програма то трепери. То је исправка, а не убрзање.
+@network-throttling.desc	Windows не кочи мрежни саобраћај док свира звук или видео.
+@network-throttling.name	Искључи ограничавање мреже током репродукције
+@network-throttling.use	Може да буде важно при гигабитном преузимању уз музику. На обичној вези нећеш приметити.
+@notepad-ai.desc	Дугме Copilot и преправљање текста нестају.
+@notepad-ai.name	Искључи AI у Notepad-у
+@notification-center.breaks	Нестаје и табла календара.
+@notification-center.desc	Клик на сат не отвара ништа.
+@notification-center.name	Уклони центар за обавештења и календар
+@notifications-off.breaks	Пропушташ обавештења о порукама и из календара.
+@notifications-off.desc	Обавештења не искачу на екрану.
+@notifications-off.name	Искључи сва обавештења
+@numlock.desc	Нумеричка тастатура је спремна кад уносиш PIN.
+@numlock.name	Покрени са укљученим NumLock-ом
+@nv-aniso-16.desc	Најоштрије, на модерним картицама не кошта готово ништа.
+@nv-aniso-16.name	Анизотропно филтрирање 16x
+@nv-aniso-8.desc	Удаљени подови и зидови остају оштри.
+@nv-aniso-8.name	Анизотропно филтрирање 8x
+@nv-aniso-game.desc	Свака игра користи своје подешавање.
+@nv-aniso-game.name	Нека игра одлучује о анизотропном филтрирању
+@nv-cache-100.desc	Места за десетине игара, али са ограничењем.
+@nv-cache-100.name	Кеш шејдера од 100 GB
+@nv-cache-normal.desc	Управљачки програм сам ограничава кеш.
+@nv-cache-normal.name	Уобичајена величина кеша шејдера
+@nv-cap-120.desc	За екране од 120 Hz и више.
+@nv-cap-120.name	Ограничи кадрове на 120
+@nv-cap-60.desc	Картица је хладнија и тиша, споријим играма то је довољно.
+@nv-cap-60.name	Ограничи кадрове на 60
+@nv-cap-off.desc	Игре цртају онолико кадрова колико могу.
+@nv-cap-off.name	Без ограничења кадрова
+@nv-frame-cap.breaks	Број кадрова не прелази брзину освежавања екрана.
+@nv-frame-cap.desc	Ограничење израчунато према твом главном екрану.
+@nv-frame-cap.name	Ограничи кадрове мало испод брзине освежавања
+@nv-frame-cap.use	Држи G-SYNC укљученим, скраћује ред кадрова и утишава картицу.
+@nv-latency-off.desc	Игра сама одлучује колико кадрова припрема унапред.
+@nv-latency-off.name	Режим мале латенције искључен
+@nv-performance.breaks	Картица се више греје и више троши.
+@nv-performance.desc	Графичка картица не снижава такт током игре.
+@nv-performance.name	Дај предност највећим перформансама
+@nv-performance.use	Највише помаже у лаганим играма, где картица мисли да има мало посла па успори.
+@nv-power-normal.desc	Картица успорава кад има мало посла.
+@nv-power-normal.name	Врати режим напајања на уобичајени
+@nv-prerendered.breaks	Број кадрова може да падне на спором CPU-у.
+@nv-prerendered.desc	Процесор не припрема кадрове унапред.
+@nv-prerendered.name	Држи један кадар у реду
+@nv-prerendered.use	Мање кашњење између миша и екрана кад је најспорија графичка картица. У играма на DirectX-у 12 и Vulkan-у не делује.
+@nv-refresh-game.desc	Свака игра користи своје подешавање.
+@nv-refresh-game.name	Нека игра бира брзину освежавања
+@nv-refresh.desc	Игре преко целог екрана не падају на 60 Hz.
+@nv-refresh.name	Увек користи највећу брзину освежавања
+@nv-refresh.use	Корисно за старије игре у којима не може да се бира учесталост освежавања.
+@nv-shader-cache.breaks	Може да нарасте на десетине GB на диску са системом Windows.
+@nv-shader-cache.desc	Готови шејдери се не бацају кад се кеш напуни.
+@nv-shader-cache.name	Неограничен кеш шејдера
+@nv-shader-cache.use	Мање застајкивања у играма којима се враћаш јер шејдери не морају поново да се граде.
+@nv-telemetry.desc	Управљачки програм не шаље податке о коришћењу NVIDIA-и.
+@nv-telemetry.name	Искључи NVIDIA телеметрију
+@nv-texture-normal.desc	Оно што NVIDIA бира за сваку картицу.
+@nv-texture-normal.name	Уобичајено филтрирање текстура
+@nv-texture-sharp.breaks	На старијим картицама односи неколико процената кадрова.
+@nv-texture-sharp.desc	Најчистије текстуре.
+@nv-texture-sharp.name	Филтрирај текстуре ради квалитета
+@nv-texture.breaks	Удаљено тло и зидови изгледају мало лошије.
+@nv-texture.desc	Квалитет филтрирања текстура прелази на Високе перформансе.
+@nv-texture.name	Филтрирај текстуре ради брзине
+@nv-texture.use	Неколико одсто на старијим картицама, готово ништа на новима.
+@nv-threaded.desc	Управљачки програм дели посао на више језгара.
+@nv-threaded.name	Форсирај нитну оптимизацију у OpenGL-у
+@nv-threaded.use	Важно је само у OpenGL играма као што је Minecraft Java и у старијим емулаторима.
+@nv-threads-auto.desc	Управљачки програм одлучује за сваку игру.
+@nv-threads-auto.name	Аутоматске OpenGL нити
+@nv-threads-off.desc	Вреди пробати ако игра у OpenGL-у застајкује или се руши.
+@nv-threads-off.name	Искључи нитну оптимизацију
+@nv-vsync-fast.breaks	Покрет може да изгледа неравномерно при мање кадрова.
+@nv-vsync-fast.desc	Без цепања и са малим кашњењем кад је кадрова много више него што екран приказује.
+@nv-vsync-fast.name	Користи Fast Sync
+@nv-vsync-game.desc	Свака игра користи своје подешавање.
+@nv-vsync-game.name	Нека игра одлучује о VSync-у
+@nv-vsync-off.breaks	Слика може да се цепа у брзим сценама.
+@nv-vsync-off.desc	Кадрови иду на екран без чекања.
+@nv-vsync-off.name	Искључи VSync
+@nv-vsync-off.use	Најмање кашњење уноса, уобичајен избор за пуцачине.
+@nv-vsync-on.breaks	Покрет миша се осећа касније, осим ако се уз то користе G-SYNC и ограничење кадрова.
+@nv-vsync-on.desc	Без цепања слике у свакој игри.
+@nv-vsync-on.name	Укључи VSync
+@office-copilot.desc	Дугмад у Word-у, Excel-у, PowerPoint-у и OneNote-у нестају.
+@office-copilot.name	Искључи Copilot у Office-у
+@office-telemetry.desc	Word, Excel и остали не шаљу податке о коришћењу.
+@office-telemetry.name	Искључи телеметрију Office-а
+@online-speech.breaks	Диктирање помоћу Win+H престаје да ради.
+@online-speech.desc	Твој глас не иде на Microsoft-ове сервере.
+@online-speech.name	Престани да шаљеш глас у облак
+@paint-ai.breaks	Нестаје и дугме за уклањање позадине.
+@paint-ai.desc	Cocreator, генеративно попуњавање и брисање нестају.
+@paint-ai.name	Искључи AI у Paint-у
+@password-reveal.desc	Икона ока нестаје из поља за лозинку у Windows-у.
+@password-reveal.name	Сакриј дугме за приказ лозинке
+@pcie-link.desc	Веза са графичком картицом и SSD-ом остаје на пуној брзини.
+@pcie-link.name	Искључи уштеду енергије PCI Express-а
+@pcie-link.use	Уклања кратко кашњење кад се веза буди. На неким плочама решава и насумична замрзавања.
+@photo-viewer.desc	Лагани приказивач из Windows-а 7 појављује се у Отвори помоћу.
+@photo-viewer.name	Врати Windows приказивач фотографија
+@plan-balanced.desc	Windows-ов стандард, успорава процесор кад има мало посла.
+@plan-balanced.name	Врати се на план Уравнотежено
+@plan-balanced.use	Најтиши и најхладнији избор за сваки дан.
+@plan-high.breaks	Троши више енергије, батерија лаптопа се раније празни.
+@plan-high.desc	Процесор држи висок такт и не успорава између задатака.
+@plan-high.name	Користи план Високе перформансе
+@plan-high.use	Уравнотежени план снижава такт и по потреби га диже. То кратко чекање нестаје. На новом рачунару корист је мала, на старијима већа.
+@plan-ultimate.breaks	Троши више и греје се чак и у мировању.
+@plan-ultimate.desc	Скривени план за радне станице, делови никад не спавају.
+@plan-ultimate.name	Користи план Врхунске перформансе
+@plan-ultimate.use	Степен више од високих перформанси. Разлика међу њима је обично премала да би се измерила у играма.
+@pointer-black.desc	Лакше се види на белим страницама. Стиже уз Windows.
+@pointer-black.name	Црни показивач миша
+@pointer-inverted.desc	Црн на белом, бео на црном.
+@pointer-inverted.name	Показивач миша који обрће боју
+@power-throttling.breaks	Краће трајање батерије на лаптоповима.
+@power-throttling.desc	И програми у позадини раде пуном брзином.
+@power-throttling.name	Искључи ограничавање напајања
+@power-throttling.use	Windows успорава прозоре које не користиш ради уштеде. Корисно ако у позадини ради рендеровање, сервер или менаџер преузимања.
+@prefer-ipv4.desc	IPv6 остаје укључен, али се прво проба IPv4.
+@prefer-ipv4.name	Дај предност IPv4
+@prefer-ipv4.use	Код неких провајдера IPv6 ради лоше и сајтови се касно отварају. Кад се прво проба IPv4, чекање нестаје. Без тог проблема нема разлике.
+@previous-start.breaks	Експериментално. Престаје да ради кад Microsoft уклони стари распоред.
+@previous-start.desc	Стари изглед замењује нови Start на једној страници.
+@previous-start.name	Врати претходни распоред Start менија
+@print-screen.desc	Тастер не отвара алат за исецање. Win+Shift+S отвара.
+@print-screen.name	Print Screen копира цео екран
+@program-inventory.desc	Списак инсталираних програма не иде Microsoft-у, снимање корака је искључено.
+@program-inventory.name	Искључи попис програма
+@recall.desc	Твој екран се не слика и не чува.
+@recall.name	Искључи Recall
+@recent-files.desc	Отворене датотеке и фасцикле не виде се на страници Почетна.
+@recent-files.name	Не приказуј недавне датотеке у Explorer-у
+@remote-assistance.desc	Не мора да буде отворена ако је не користиш. Удаљена радна површина остаје каква јесте.
+@remote-assistance.name	Искључи Удаљену помоћ
+@remote-desktop.breaks	Ако се на овај рачунар повезујеш споља Удаљеном радном површином, то престаје.
+@remote-desktop.desc	Нико не може да се повеже на овај рачунар преко Удаљене радне површине.
+@remote-desktop.name	Држи Удаљену радну површину искљученом
+@reserved-storage.breaks	Windows исправка можда неће успети кад је диск пун.
+@reserved-storage.desc	Ослобађа око 7 GB на диску.
+@reserved-storage.name	Ослободи резервисано складиште
+@reserved-storage.use	Windows одваја простор за исправке и изгледа заузето. Ослобађање га враћа теби. Корисно на малим дисковима као 128 GB.
+@rgb-lights.desc	И даље управља сопствени програм тастатуре или миша.
+@rgb-lights.name	Не дозволи систему Windows да управља RGB светлима
+@s3-sleep.breaks	Ако BIOS не подржава S3, рачунар се неће пробудити из спавања.
+@s3-sleep.desc	Уместо Modern Standby-а користи се обично спавање.
+@s3-sleep.name	Форсирај старо S3 спавање
+@scroll-bars.desc	Не смањују се и не нестају.
+@scroll-bars.name	Увек прикажи траке за померање
+@search-box-hidden.desc	Претрага и даље ради кад притиснеш Win и куцаш.
+@search-box-hidden.name	Сакриј поље за претрагу
+@search-box-icon.desc	Мала лупа замењује велико поље.
+@search-box-icon.name	Прикажи претрагу само као икону
+@search-highlights.desc	Дневне слике и трендови у пољу за претрагу нестају.
+@search-highlights.name	Искључи истакнуто у претрази
+@search-webview.breaks	Експериментално. Следећа Windows исправка може то да опозове или поквари претрагу.
+@search-webview.desc	Скривени Microsoft-ов прекидач за функције, без документације.
+@search-webview.name	Искључи WebView2 у претрази
+@settings-home.desc	Подешавања се отварају одмах на страници Систем.
+@settings-home.name	Сакриј почетну страницу Подешавања
+@settings-suggestions.desc	Апликација Подешавања не приказује огласе.
+@settings-suggestions.name	Искључи предлоге у Подешавањима
+@settings-sync.breaks	Подешавања те неће пратити на нови рачунар.
+@settings-sync.desc	Тема, језик и лозинке се не шаљу на твој налог.
+@settings-sync.name	Искључи синхронизацију подешавања
+@share-suggestions.desc	Апликације које нису инсталиране не виде се на списку Дели.
+@share-suggestions.name	Искључи предлоге за дељење
+@shortcut-arrow.desc	Пречице изгледају као икона самог програма.
+@shortcut-arrow.name	Уклони стрелицу са пречица
+@shortcut-suffix.desc	Нове пречице добијају само име програма.
+@shortcut-suffix.name	Не додаји Пречица у називе
+@sign-in-blur.desc	Позадина на екрану за лозинку је оштра.
+@sign-in-blur.name	Изоштри екран за пријаву
+@sign-in-picture.desc	Слика нестаје, екран испуњава твоја боја истицања.
+@sign-in-picture.name	Једнобојан екран за пријаву
+@silent-app-installs.desc	Рекламне апликације као Candy Crush не појављују се саме.
+@silent-app-installs.name	Блокирај тихе инсталације апликација
+@sleep-network.breaks	Преузимања и обавештења се заустављају током спавања.
+@sleep-network.desc	Мање топлоте у торби и потрошње батерије у Modern Standby-у.
+@sleep-network.name	Прекини мрежу током спавања
+@sleep-network.use	У Modern Standby-у рачунар спава са укљученом мрежом и понекад се буди. Без мреже је мање топлоте у торби и потрошње батерије преко ноћи.
+@sleep-never.breaks	Рачунар остаје укључен док га не искључиш.
+@sleep-never.desc	Дуга преузимања и рендеровања се не прекидају. Екран се и даље гаси.
+@sleep-never.name	Никад не иди сам на спавање
+@snap-layouts.desc	Шеме распореда не појављују се испод показивача.
+@snap-layouts.name	Искључи распореде на дугмету за увећање
+@snap-suggestions.desc	Кад прилепиш прозор, не пита за остале.
+@snap-suggestions.name	Искључи предлоге при качењу прозора
+@spotlight-icon.desc	Икона 'Сазнајте више о овој слици' нестаје.
+@spotlight-icon.name	Сакриј икону Spotlight-а на радној површини
+@start-all-grid.desc	Апликације су у мрежи по азбуци.
+@start-all-grid.name	Прикажи Све апликације као мрежу
+@start-all-hidden.breaks	Апликације које нису закачене мораш да тражиш да их отвориш.
+@start-all-hidden.desc	У Start менију је само оно што си закачио.
+@start-all-hidden.name	Сакриј одељак Све апликације
+@start-all-list.desc	Апликације су на класичном списку.
+@start-all-list.name	Прикажи Све апликације као листу
+@start-all-pins.desc	Start се отвара са свим закаченим апликацијама уместо два реда.
+@start-all-pins.name	Увек прикажи све закачено
+@start-folders.desc	Две мале иконе на дну Start менија. Замењују друге фасцикле које си тамо изабрао.
+@start-folders.name	Подешавања и Explorer поред дугмета за напајање
+@start-hibernate.desc	Чува отворени посао на диску и не троши струју. Хибернација мора да буде укључена.
+@start-hibernate.name	Прикажи Хибернацију у менију напајања
+@start-more-pins.desc	Закачени део расте, препоручени се смањује.
+@start-more-pins.name	Прикажи више закачених апликација
+@start-most-used.desc	Start више не приказује оно што најчешће отвараш.
+@start-most-used.name	Сакриј најчешће коришћене апликације
+@start-phone-panel.desc	Део Веза са телефоном са стране се не приказује.
+@start-phone-panel.name	Искључи таблу телефона у Start менију
+@start-recently-added.desc	Нове инсталације се више не виде на врху.
+@start-recently-added.name	Сакриј недавно додате апликације
+@start-recommended.breaks	Да би радило на издањима Pro и Home, систему Windows се каже да је ово школски рачунар.
+@start-recommended.desc	Више места за закачене апликације.
+@start-recommended.name	Сакриј одељак Препоручено
+@start-site-suggestions.desc	Сајтови из историје прегледача се не предлажу.
+@start-site-suggestions.name	Искључи предлоге сајтова у Start менију
+@start-suggestions.desc	Предложене апликације и савети се не појављују.
+@start-suggestions.name	Искључи предлоге у Start менију
+@start-user-name.desc	Подаци о налогу се не виде кад показујеш екран.
+@start-user-name.name	Сакриј своје име у Start менију
+@startup-delay.desc	Програми се отварају чим се појави радна површина.
+@startup-delay.name	Уклони кашњење покретања
+@startup-delay.use	Windows после појаве радне површине неколико секунди задржава програме при покретању. То чекање нестаје. На хард диску (HDD) радна површина у почетку може да буде трома.
+@startup-sound.desc	Windows се покреће без звука.
+@startup-sound.name	Искључи звук покретања
+@sticky-keys.desc	Пречица за лепљиве тастере не прекида игру.
+@sticky-keys.name	Искључи упит за Лепљиве тастере
+@sticky-keys.use	Пет притисака на Shift отвара питање које умањује игру. Зато завршиш на радној површини у играма где је Shift трчање.
+@storage-sense.desc	Windows не брише привремене датотеке сам.
+@storage-sense.name	Искључи Сензор складишта
+@storage-sense.use	Кад се диск пуни, Windows може тихо да испразни привремене датотеке и Корпу за отпатке. Без тога сам одлучујеш шта се брише. Не додаје брзину.
+@store-search.desc	Апликације које нису инсталиране не виде се у резултатима.
+@store-search.name	Искључи предлоге Store-а у претрази
+@sudo.desc	Покреће једну команду као администратор из обичног терминала, у новом прозору.
+@sudo.name	Укључи команду sudo
+@suggested-notifications.desc	'Укључите резервну копију' и слична обавештења не долазе.
+@suggested-notifications.name	Искључи предложена обавештења
+@svc-connection-sharing.breaks	Престају да раде мобилна приступна тачка, WSL и Hyper-V мрежа.
+@svc-connection-sharing.desc	Услуга SharedAccess не ради.
+@svc-connection-sharing.name	Искључи дељење везе
+@svc-error-reporting.desc	WerSvc се више неће покренути.
+@svc-error-reporting.name	Искључи услугу извештавања о грешкама
+@svc-fax.desc	Не треба ако не шаљеш факсове.
+@svc-fax.name	Искључи услугу факса
+@svc-insider.breaks	Нема нових издања из канала Insider.
+@svc-insider.desc	Не треба ако не добијаш пробне верзије.
+@svc-insider.name	Искључи услугу Insider
+@svc-inventory.desc	InventorySvc се не покреће са Windows-ом.
+@svc-inventory.name	Задржи попис компатибилности
+@svc-inventory.use	Услуга повремено проверава да ли твоји програми и управљачки програми одговарају следећој великој верзији. Паузирана не ради ту проверу при покретању.
+@svc-maps.desc	MapsBroker се не покреће са Windows-ом.
+@svc-maps.name	Задржи услугу преузимања мапа
+@svc-maps.use	Ако ниси преузео мапе ван мреже, ова услуга нема шта да ради. Једна услуга мање при покретању, не очекуј видљиву разлику.
+@svc-media-sharing.desc	Твоја музика се не дели на мрежи.
+@svc-media-sharing.name	Искључи мрежно дељење Media Player-а
+@svc-offline-files.desc	Користи се само у мрежама фирми.
+@svc-offline-files.name	Искључи датотеке ван мреже
+@svc-print.breaks	Штампање престаје, и у PDF.
+@svc-print.desc	За рачунаре без штампача.
+@svc-print.name	Искључи услугу штампања
+@svc-print.use	Ослобађа неколико MB и затвара услугу у којој су често налазили рупе.
+@svc-remote-registry.desc	На регистар не може да се повеже преко мреже.
+@svc-remote-registry.name	Искључи удаљени регистратор
+@svc-retail-demo.desc	RetailDemo је само за изложбене рачунаре у продавницама.
+@svc-retail-demo.name	Искључи услугу демонстрације у продавници
+@svc-search.breaks	Претрага у Start менију и Explorer-у постаје осетно спорија.
+@svc-search.desc	Диск и процесор не прегледају датотеке у позадини.
+@svc-search.name	Искључи индекс претраге
+@svc-search.use	Windows стално прегледа садржај датотека ради брзе претраге. Искључивање растерећује споре дискове и старе процесоре, али претрага постаје спорија.
+@svc-sysmain.breaks	На SSD-у нема разлике, програми први пут могу спорије да се покрећу.
+@svc-sysmain.desc	Може да уклони сталних 100 одсто оптерећења хард диска (HDD).
+@svc-sysmain.name	Искључи SysMain
+@svc-sysmain.use	SysMain унапред учитава у RAM програме које често користиш. На хард диску то читање може да заузме цео диск. На SSD-у искључивање не доноси ништа.
+@svc-telemetry.desc	DiagTrack је услуга која скупља и шаље податке.
+@svc-telemetry.name	Заустави услугу телеметрије
+@svc-telemetry.use	Без ове услуге престаје скупљање које понекад заузме диск и интернет. Разлика у брзини је мала, права корист је приватност.
+@svc-xbox.breaks	Game Pass, Minecraft и игре са Xbox пријавом се не отварају.
+@svc-xbox.desc	Четири услуге одједном: пријава, сачуване игре, мрежа, додаци.
+@svc-xbox.name	Искључи Xbox услуге
+@svc-xbox.use	Ове услуге обично раде само док је отворена Xbox игра. На RAM-у се не осети, то је за оне који не желе сувишне услуге.
+@svchost-grouping.breaks	Ако једна услуга падне, падају и остале у њеном процесу.
+@svchost-grouping.desc	Мање svchost редова у Управљачу задатака, ослобађа се мало RAM-а.
+@svchost-grouping.name	Групиши услуге у један процес
+@svchost-grouping.use	На рачунарима са више од 3,5 GB RAM-а Windows свакој услузи даје сопствени процес. Груписање скраћује списак и ослобађа највише неколико стотина MB, брзина се не мења.
+@tailored-experiences.desc	Microsoft не прави савете и огласе од дијагностичких података.
+@tailored-experiences.name	Искључи прилагођене предлоге
+@task-ceip.desc	Заказани задаци који скупљају податке стају.
+@task-ceip.name	Искључи задатке за корисничко искуство
+@task-compatibility.desc	CompatTelRunner, који понекад оптерети процесор, не ради.
+@task-compatibility.name	Искључи проверу компатибилности
+@task-compatibility.use	Једном дневно CompatTelRunner прегледа твоје програме и пише извештај, а оптерећење диска и процесора скочи. Без тог задатка нема наглог успоравања.
+@task-disk-diagnostics.desc	Подаци о диску не иду Microsoft-у. Сопствена провера диска ради даље.
+@task-disk-diagnostics.name	Престани да шаљеш дијагностику диска
+@task-error-reports.desc	Извештаји на чекању се не шаљу касније.
+@task-error-reports.name	Искључи извештаје о грешкама на чекању
+@task-feedback.desc	Задаци DmClient не раде.
+@task-feedback.name	Искључи задатке за повратне информације
+@task-maps.desc	Подсетници за мапе ван мреже не долазе.
+@task-maps.name	Искључи обавештења мапа
+@task-view.desc	Win+Tab и даље ради.
+@task-view.name	Сакриј дугме Приказ задатака
+@taskbar-badges.desc	Број непрочитаних се више не види на траци задатака.
+@taskbar-badges.name	Сакриј бројеве на иконама
+@taskbar-combine-full.desc	Прозори остају одвојени док се трака не напуни.
+@taskbar-combine-full.name	Споји прозоре кад је трака задатака пуна
+@taskbar-corner.desc	Крајња десна ивица траке задатака сакрива све прозоре, као у Windows-у 10.
+@taskbar-corner.name	Кликни на угао за приказ радне површине
+@taskbar-end-task.desc	Затвара замрзнут програм без Управљача задатака.
+@taskbar-end-task.name	Додај Заврши задатак у десни клик
+@taskbar-flashing.desc	Апликација која нешто тражи не трепери на траци задатака.
+@taskbar-flashing.name	Не трепћи иконама
+@taskbar-left.desc	Дугме Start се враћа на старо место.
+@taskbar-left.name	Поравнај иконе лево
+@taskbar-never-combine.desc	Сваки прозор се види засебно, са насловом.
+@taskbar-never-combine.name	Не спајај прозоре
+@taskbar-one-screen.desc	На другим мониторима је нема.
+@taskbar-one-screen.name	Прикажи траку задатака само на главном екрану
+@taskbar-other-combine.desc	И на другим мониторима прозори су одвојени, са насловима.
+@taskbar-other-combine.name	Не спајај прозоре на другим екранима
+@taskbar-own-screen.desc	Са више монитора свака трака приказује своје прозоре.
+@taskbar-own-screen.name	Држи иконе на екрану њиховог прозора
+@taskbar-pen-keyboard.desc	Обе функције раде даље, нестају само иконе.
+@taskbar-pen-keyboard.name	Сакриј дугмад за оловку и додирну тастатуру
+@taskbar-share.desc	Дугме за дељење изнад сличица нестаје током позива.
+@taskbar-share.name	Не дели прозоре са траке задатака
+@taskbar-small.desc	Стане више икона, висина траке се не мења.
+@taskbar-small.name	Користи мање иконе на траци задатака
+@taskbar-thin.desc	Мала дугмад, више места за прозоре.
+@taskbar-thin.name	Стањи траку задатака
+@telemetry.breaks	Ако користиш канал Insider, нова пробна издања престају да стижу.
+@telemetry.desc	На Home и Pro не може потпуно да се искључи, Windows шаље само обавезне податке.
+@telemetry.name	Сведи телеметрију на најмању меру
+@teredo-off.breaks	Групно ћаскање може да се поквари у старим Xbox играма.
+@teredo-off.desc	Искључује стари IPv6 тунел.
+@teredo-off.name	Искључи Teredo
+@teredo-off.use	Teredo је стари мост за мреже без IPv6. Искључивање не убрзава, али затвара један пут ка споља.
+@transparency.desc	Помаже на слабим графичким картицама.
+@transparency.name	Искључи провидност
+@transparency.use	Графичка картица стално рачуна замућење иза траке задатака и менија. На интегрисаној графици прозори постају мало глаткији, на засебној картици нема разлике.
+@tray-all.desc	Ништа се не сакрива иза стрелице.
+@tray-all.name	Увек прикажи све иконе поред сата
+@typing-data.desc	Откуцани текст се не скупља и не шаље за лични речник.
+@typing-data.name	Престани да прикупљаш оно што куцам
+@update-deferral.breaks	Нове Windows функције стижу касно.
+@update-deferral.desc	Неисправна исправка се поправи пре него што стигне до тебе.
+@update-deferral.name	Одложи велика издања 1 годину, закрпе 4 дана
+@update-notify.breaks	И безбедносне закрпе чекају док их не дозволиш.
+@update-notify.desc	Windows ти јавља за исправку и чека те.
+@update-notify.name	Питај пре преузимања исправки
+@update-off.breaks	Нема безбедносних закрпа, па је рачунар сваког месеца мање безбедан. Апликације из Store-а и Windows функције можда се неће инсталирати. Windows може поново да га укључи, остави Надзор исправки укључен.
+@update-off.desc	Исправке се не преузимају и не инсталирају док то не опозовеш.
+@update-off.name	Искључи Windows Update
+@update-sharing.desc	Твоја веза не шаље Windows исправке другима.
+@update-sharing.name	Искључи дељење исправки
+@update-sharing.use	Твој рачунар шаље делове преузетих исправки другима. Без тога брзина слања остаје теби, а наглих лагова у играма може да буде мање.
+@usb-suspend.desc	Windows не гаси напајање USB портова који изгледају неактивно.
+@usb-suspend.name	Не дај USB уређајима да спавају
+@usb-suspend.use	Помаже кад миш, тастатура или слушалице нестану на секунду.
+@utc-clock.breaks	Не дирај без двоструког покретања, сат ће ти бити погрешан.
+@utc-clock.desc	Крај помереног сата при двоструком покретању са Linux-ом.
+@utc-clock.name	Третирај хардверски сат као UTC
+@verbose-startup.desc	Приказује тренутни корак уместо 'Сачекајте'.
+@verbose-startup.name	Прикажи шта се дешава током покретања
+@visual-studio-telemetry.desc	Излазиш из програма побољшања.
+@visual-studio-telemetry.name	Искључи телеметрију Visual Studio-а
+@voice-activation.desc	Апликације не слушају кључну реч у позадини.
+@voice-activation.name	Искључи гласовну активацију
+@volume-ducking.desc	Јачина игре и музике се не мења док причаш на Discord-у.
+@volume-ducking.name	Не стишавај друге звукове током позива
+@wallpaper-quality.desc	Windows не сажима JPEG позадине. После тога поново изабери слику.
+@wallpaper-quality.name	Задржи позадину у пуном квалитету
+@welcome-screen.desc	Екран 'Завршимо подешавање уређаја' се не враћа.
+@welcome-screen.name	Искључи екран добродошлице након исправки
+@widgets.desc	Окно вести и времена нестаје, његови WebView2 процеси се затварају.
+@widgets.name	Искључи виџете
+@widgets.use	И кад је окно затворено, иза њега остаје неколико WebView2 процеса. Искључивање их затвара и ослобађа до неколико стотина MB RAM-а.
+@wifi-auto-connect.desc	Не повезује се само на предложене јавне мреже.
+@wifi-auto-connect.name	Не повезуј се сам на отворени Wi-Fi
+@wifi-power.desc	Искључује уштеду енергије бежичног адаптера.
+@wifi-power.name	Покрени Wi-Fi пуном снагом
+@wifi-power.use	Уједначенији пинг на бежичној мрежи. На каблу не доноси ништа.
+@window-shake.desc	Ухвати наслов прозора и протреси. У Windows-у 11 то је било искључено.
+@window-shake.name	Протреси прозор да сакријеш остале
+@window-snapping.breaks	Престају да раде и Win+стрелице.
+@window-snapping.desc	Превлачење до ивице не мења величину прозора.
+@window-snapping.name	Потпуно искључи качење прозора
+@windows-tips.desc	Обавештења са саветима током рада престају.
+@windows-tips.name	Искључи Windows савете
+@wpbt.breaks	Престаје да ради софтвер за праћење лаптопа.
+@wpbt.desc	Програми произвођача се не враћају после чисте инсталације.
+@wpbt.name	Блокирај инсталације софтвера из BIOS-а
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Чист Windows у прозору за испробавање сумњивих датотека. Затварањем се све брише.
+A few seconds	Неколико секунди
+A larger one means fewer stutters	Што је већа, мање је трзања
+A newer version was already installed.	Већ је била инсталирана новија верзија.
+A pending update will download again.	Исправка на чекању поново ће се преузети.
+A rule on this PC blocks it.	Правило на овом рачунару то блокира.
+A site or an address	Сајт или адреса
+A small directory server for testing programs.	Мали сервер директоријума за тестирање програма.
+A wrong clock breaks sign-ins and secure sites.	Погрешан сат квари пријаве и безбедне сајтове.
+AI	AI
+AI assistant from OpenAI	AI помоћник компаније OpenAI
+AI that codes in the terminal	AI који пише код у терминалу
+AMD	AMD
+AMD and Intel graphics settings	Подешавања графике за AMD и Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS дељење екрана
+ASUS second screen	ASUS други екран
+About a minute	Око један минут
+About this app	О овој апликацији
+Account name	Име налога
+Accounts, groups and automatic sign-in	Налози, групе и аутоматско пријављивање
+Acer registration form	Acer образац за регистрацију
+Acer support tool	Acer алатка за подршку
+Active plan	Активан план
+Adapters, IP addresses and bridges	Адаптери, IP адресе и мостови
+Add	Додај
+Add a folder	Додај фасциклу
+Add a game	Додај игру
+Add a program	Додај програм
+Add to the right-click menu	Додај у мени десног клика
+Added	Додато
+Added by you	Твој додатак
+Adds web results to Start search	Додаје резултате са веба у претрагу у Start менију
+Adds your own programs to the menu of files, folders and the desktop	Додаје твоје програме у мени датотека, фасцикли и радне површине
+Administrator permission wasn't given.	Администраторска дозвола није дата.
+Ads and suggestions	Огласи и предлози
+Advanced startup	Напредно покретање
+After Explorer restarts	Након поновног покретања Explorer-а
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Након форматирања отвори листу и врати програме одједном. Чува називе и верзије, а не датотеке или подешавања.
+After a restart	Након поновног покретања
+After signing out and in	Након одјаве и пријаве
+Alarms, timer and focus	Аларми, тајмер и фокус
+All	Све
+All accounts, new ones too.	Сви налози, и нови.
+All of Microsoft's expert tools	Сви Microsoft-ови алати за стручњаке
+Allowed programs and rules	Дозвољени програми и правила
+Always	Увек
+Amazon cloud from the terminal	Amazon-ов облак из терминала
+Android app development	Прављење апликација за Android
+Animations	Анимације
+Anisotropic filtering	Анизотропно филтрирање
+Another DNS address	Друга DNS адреса
+Another install is running. Wait for it to finish.	Друга инсталација је у току. Сачекај да се заврши.
+Another system inside Windows	Други систем унутар Windows-а
+Anthropic's AI assistant	AI помоћник компаније Anthropic
+Anti-cheat. Games that need it won't start without it.	Заштита од варања. Игре којима је потребна не покрећу се без ње.
+Antivirus	Антивирус
+App	Апликација
+App Installer {0}	Инсталациони програм апликација {0}
+App caches	Кеш апликација
+App path	Путања апликације
+Appearance	Изглед
+Applied	Примењено
+Applied settings	Примењена подешавања
+Apply	Примени
+Apply recommended	Примени препоручено
+Apply what suits that PC	Примени оно што одговара том рачунару
+Apply what this PC has now	Примени оно што овај рачунар сада има
+Apply {0} change|Apply {0} changes	Примени {0} измену|Примени {0} измене|Примени {0} измена
+Apply {0} setting|Apply {0} settings	Примени {0} подешавање|Примени {0} подешавања|Примени {0} подешавања
+Applying	Примењује се
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Апликације се инсталирају преко WinGet-а, дела система Windows који овде недостаје. RustDebloat га може преузети од Microsoft-а. Твој избор остаје.
+Apps to install	Апликације за инсталирање
+Apps to remove	Апликације за уклањање
+Apps to update	Апликације за ажурирање
+Archive	Архива
+Arranging windows	Распоређивање прозора
+Ask every time	Питај сваки пут
+Asking GitHub	Пита се GitHub
+Asking Windows which features are on	Пита се Windows које су функције укључене
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	При сваком покретању пита да ли RustDebloat (GitHub) или твоје апликације (WinGet) имају новију верзију. Ништа се не преузима док ти не кажеш.
+At the first sign-in	При првој пријави
+Audio	Звук
+Auto	Аутоматски
+Automatic	Аутоматски
+Automatic registry backup	Аутоматска копија регистратора
+BIOS	BIOS
+BIOS version	Верзија BIOS-а
+Background part of Vantage	Позадински део Vantage-а
+Background services and scheduled tasks	Услуге у позадини и заказани задаци
+Backs up the whole PC	Резервна копија целог рачунара
+Balanced	Уравнотежено
+Balanced, adjusted to this PC and to what you use on it.	Уравнотежено, прилагођено овом рачунару и ономе што на њему користиш.
+Battery	Батерија
+Before and after	Пре и после
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Пре и после приказује време покретања и слободан простор. RAM-а више нема, пратио је само апликације које су ти отворене
+Best picture	Најбоља слика
+Better editing in Command Prompt	Боље куцање у командној линији
+Better looking folder listing	Лепши спискови фасцикли
+Bing Search	Bing претрага
+Bing Translator	Bing преводилац
+Black	Црна
+Blocked, {0}	Блокирано, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Блокира сајт за цео рачунар без додатка или даје име уређају код куће.
+Blocks ads and trackers by itself	Сам блокира огласе и праћење
+Blocks ads for the whole network	Блокира огласе у целој мрежи
+Blocks ads in every app	Блокира огласе у свим апликацијама
+Blocks sites or sends a name to an address, in every browser and app	Блокира сајтове или шаље име на адресу, у сваком прегледачу и апликацији
+Boost	Boost
+Boot mode	Режим покретања
+Brightness for every monitor	Осветљење сваког монитора
+Brings back the old taskbar and Start	Враћа стару траку задатака и Start
+Browser caches	Кеш прегледача
+Browser driven by the keyboard	Прегледач којим се управља тастатуром
+Browser made in Vietnam	Прегледач из Вијетнама
+Browser registration	Регистрација прегледача
+Browser with a side panel	Прегледач са бочном траком
+Browser with an AI assistant	Прегледач са AI помоћником
+Browser with built-in notes	Прегледач са уграђеним белешкама
+Browsers	Прегледачи
+Browses folders in the terminal	Прегледање фасцикли у терминалу
+Build	Издање
+Building the ISO	Прави се ISO
+Builds .NET programs	Прави .NET апликације
+Builds C and C++ projects	Прави C и C++ пројекте
+Builds an install ISO with your account, choices and settings in it	Прави инсталациони ISO са твојим налогом, изборима и подешавањима у њему
+Builds and runs Java programs	Прави и покреће Java програме
+Builds websites from text	Прави сајтове из текста
+Burns disc images	Нарезује слике дискова
+Business reports	Пословни извештаји
+C and C++ editor	Уређивач за C и C++
+C# and game code editor	Уређивач за C# и код игара
+CPU	CPU
+Calculator	Калкулатор
+Calendar	Календар
+Calendar linked to Notion	Календар повезан са Notion-ом
+Calendars and tasks in one place	Календари и задаци на једном месту
+Camera	Камера
+Camera effects	Ефекти камере
+Can be installed	Може да се инсталира
+Can be restored from the Recycle Bin.	Може да се врати из Корпе за отпатке.
+Can block key combinations such as Ctrl+Alt+Del.	Може да блокира комбинације тастера као што је Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Може да ограничи сопствени процесор, RAM и мрежу
+Can throw away every change on the disk at each restart.	Може да одбаци сваку измену на диску при сваком поновном покретању.
+Can't be measured without administrator rights	Не може да се измери без администраторских права
+Can't be removed	Не може да се уклони
+Cancel	Откажи
+Cancel the restart	Откажи поновно покретање
+Cancelled	Отказано
+Cancelling	Отказује се
+Card games with ads	Игре картама са огласима
+Catppuccin	Catppuccin
+Caution	Опрез
+Changing them	Како се мењају
+Channels for work teams	Канали за тимове на послу
+Charts and reports from data	Графикони и извештаји из података
+Chat	Ћаскање
+Chat and calls	Ћаскање и позиви
+Chat on the open Matrix network	Ћаскање у отвореној мрежи Matrix
+Chat that runs over e-mail	Ћаскање које ради преко е-поште
+Chat without any user ID	Ћаскање без икаквог идентификатора
+Check RustDebloat now	Провери RustDebloat сада
+Check for updates	Потражи исправке
+Check the Windows drive	Провери диск са системом Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Означене ставке се бришу. Фасцикле иду у Корпу за отпатке, а ставке регистратора се прво чувају као копија.
+Checking	Проверава се
+Checking system files	Проверавају се системске датотеке
+Checking the Windows image	Проверава се слика система Windows
+Checking {0}	Проверава се {0}
+Checks and formats Python code	Проверава и обликује Python код
+Checks and formats web code	Проверава и обликује веб-код
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Проверава слику система Windows помоћу DISM-а, поправља је преко Windows Update-а ако је оштећена, а затим помоћу SFC-а проверава сваку системску датотеку. Твоје датотеке и програми се не дирају.
+Checks your English writing	Проверава твој енглески текст
+Choose	Изабери
+Choose your language	Изабери језик
+Chromium compiled for speed	Chromium направљен за брзину
+Chromium with an ad blocker	Chromium са блокирањем огласа
+Chromium with more tab options	Chromium са додатним подешавањима картица
+Chromium without Google services	Chromium без Google услуга
+Chromium-based, with a built-in translator	На основи Chromium-а, са уграђеним преводиоцем
+Clang and other compiler tools	Clang и други алати компајлера
+Classic Start menu	Класични мени Start
+Classic Windows tools	Класичне Windows алатке
+Classic browser for older PCs	Класични прегледач за старије рачунаре
+Cleaning: {0}	Чисти се: {0}
+Cleans the disk	Чисти диск
+Cleanup	Чишћење
+Cleanup finished	Чишћење је завршено
+Clear	Обриши
+Clear history	Обриши историју
+Clear selection	Поништи избор
+Clear the DNS cache	Обриши DNS кеш
+Clear the print queue	Обриши ред за штампање
+Clears standby memory	Чисти меморију у приправности
+Click a group to see what's inside and pick items one by one.	Кликни на групу да видиш шта је унутра и бираш ставке једну по једну.
+Client for Apple Music	Клијент за Apple Music
+Client for Facebook Messenger	Клијент за Facebook Messenger
+Client for Soulseek	Клијент за Soulseek
+Clipboard history with tabs	Историја клипборда са картицама
+Clock	Сат
+Clocks, meters and skins on the desktop	Сатови, мерачи и изгледи на радној површини
+Close	Затвори
+Close RustDebloat and try again.	Затвори RustDebloat и покушај поново.
+Close the apps first. Windows may ask for permission for each one.	Прво затвори апликације. Windows може да тражи дозволу за сваку.
+Cloud folder	Фасцикла у облаку
+Cloud folder on your own server	Фасцикла у облаку на сопственом серверу
+Cloud storage	Складиште у облаку
+Cloudflare's free tunnel, 1.1.1.1	Бесплатан Cloudflare тунел, 1.1.1.1
+Code editor with AI	Уређивач кода са AI-јем
+Code editor with add-ons	Уређивач кода са додацима
+Codecs and the media base that many programs and games use.	Кодеци и медијска основа коју користе многи програми и игре.
+Collects and sorts design files	Скупља и разврстава дизајнерске датотеке
+Collects sources for papers	Скупља изворе за чланке
+Colour theme	Тема боја
+Coloured prompt for every shell	Шарени ред за сваку љуску
+Colours, animations and visual effects	Боје, анимације и визуелни ефекти
+Command	Команда
+Command line	Командна линија
+Command line with tabs	Командна линија са картицама
+Compares files and folders	Упоређује датотеке и фасцикле
+Compilers without the editor	Компајлери без уређивача
+Computer Management	Управљање рачунаром
+Connected adapters	Повезани адаптери
+Connects to cloud PCs	Повезује се са рачунарима у облаку
+Connects to printers by web address. Some network printers use it.	Повезује се са штампачима преко веб-адресе. Неки мрежни штампачи то користе.
+Connects with .ovpn files	Повезује се помоћу датотека .ovpn
+Contact, calendar and file shortcuts	Пречице за контакте, календар и датотеке
+Containers	Контејнери
+Containers and Kubernetes on your PC	Контејнери и Kubernetes на твом рачунару
+Containers without Docker	Контејнери без Docker-а
+Containers, needs WSL or Hyper-V	Контејнери, треба WSL или Hyper-V
+Continue in background	Настави у позадини
+Control Panel	Контролна табла
+Control another PC from afar	Управљање другим рачунаром на даљину
+Controls Kubernetes clusters	Управља Kubernetes кластерима
+Controls lights of many brands	Управља светлима многих марки
+Controls processor core parking	Управља паркирањем језгара процесора
+Converts and shrinks videos	Конвертује и смањује видео-снимке
+Converts between document formats	Конвертује формате докумената
+Converts many images at once	Конвертује пуно слика одједном
+Converts sound and video by command	Конвертује звук и видео командама
+Converts sound files and rips CDs	Конвертује звук и копира CD-ове
+Converts video, sound and pictures	Конвертује видео, звук и слике
+Copies audio CDs without errors	Копира музичке CD-ове без грешака
+Copies files between clouds	Копира датотеке између облака
+Copies files faster and checks them	Копира датотеке брже и проверава их
+Copies text out of pictures	Копира текст са слика
+Copilot+ promo app	Промотивна апликација Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall и AI дугмад додата у апликације
+Couldn't add the game	Додавање игре није успело
+Couldn't build the ISO	Прављење ISO датотеке није успело
+Couldn't delete	Брисање није успело
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Брисање није успело: {0}. Можда се користи, поново покрени рачунар и потражи опет из Историје.
+Couldn't look for leftovers	Тражење остатака није успело
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Прављење тачке враћања није успело, ништа није промењено. Windows каже: {0}
+Couldn't open the Store	Отварање Store-а није успело
+Couldn't open the folder	Отварање фасцикле није успело
+Couldn't open the installer	Отварање инсталационог програма није успело
+Couldn't open the page	Отварање странице није успело
+Couldn't open the window	Отварање прозора није успело
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Припрема фасцикле {0} није успела. Ако је није направио администратор, погледај шта је унутра и избриши је.
+Couldn't read a value in the undo record: {0}	Читање вредности у запису за опозив није успело: {0}
+Couldn't read the file	Читање датотеке није успело
+Couldn't read the undo record: {0}	Читање записа за опозив није успело: {0}
+Couldn't save	Чување није успело
+Couldn't start the game	Покретање игре није успело
+Couldn't write the undo record: {0}	Писање записа за опозив није успело: {0}
+Crash dump	Слика пада система
+Crash dumps	Слике пада система
+Creates and edits fonts	Прави и уређује фонтове
+Creates and fixes subtitles	Прави и поправља титлове
+Cross Device Experience	Искуство на више уређаја
+Customize	Прилагођавање
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Страница Прилагођавање са 65 нових подешавања: мени десног клика, трака задатака, Start, Explorer и радна површина
+Customizes the right-click menu	Прилагођава мени десног клика
+Cuts videos without quality loss	Сече видео без губитка квалитета
+DJ mixing	Миксовање за диџејеве
+DNS servers	DNS сервери
+DNS speed	Брзина DNS-а
+DNS that blocks ads and trackers	DNS који блокира огласе и праћење
+Data Center Bridging	Data Center Bridging
+Database client	Клијент за базе података
+Database server	Сервер база података
+Date and time	Датум и време
+Date, number and currency formats	Облици датума, бројева и валуте
+Dead entry left in the uninstall list: {0}	Мртва ставка остала на листи за деинсталирање: {0}
+Debugger for Windows programs	Алат за отклањање грешака у Windows програмима
+Default image viewer	Подразумевани приказивач слика
+Defender's tray icon. Protection stays on but you won't see its warnings.	Икона Defender-а поред сата. Заштита остаје укључена, али нећеш видети њена упозорења.
+Delete	Избриши
+Delete selected	Избриши изабрано
+Delete {0}	Избриши {0}
+Delete {0}?	Избрисати {0}?
+Deletes files beyond recovery	Брише датотеке тако да не могу да се врате
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Брише сачуване иконе и сличице. Windows их поново црта док отвараш фасцикле.
+Deleting	Брише се
+Deleting leftovers	Бришу се остаци
+Deleting {0} leftovers	Бришу се остаци: {0}
+Delivery Optimization cache	Кеш оптимизације испоруке
+Dell drivers and support	Dell управљачки програми и подршка
+Dell software delivery	Dell испорука софтвера
+Design	Дизајн
+Designs circuit boards	Пројектује штампане плоче
+Designs from ready templates	Дизајн из готових шаблона
+Desktop	Радна површина
+Desktop shortcut	Пречица на радној површини
+Detailed task manager	Детаљан управљач задатака
+Developer	Програмирање
+Develops raw photos	Развија RAW фотографије
+Device Manager	Менаџер уређаја
+Devices and Printers	Уређаји и штампачи
+Different DNS servers for apps	Различити DNS сервери за апликације
+Digital painting	Дигитално сликање
+DirectPlay	DirectPlay
+Discontinued chat app	Укинута апликација за ћаскање
+Disk	Диск
+Disk Management	Управљање дисковима
+Disk cleanup can't be undone.	Чишћење диска не може да се опозове.
+Disk image	Слика диска
+Disk space	Простор на диску
+Disk use as coloured blocks	Заузет простор као блокови у боји
+Disks, users, events and tasks in one window	Дискови, корисници, догађаји и задаци у једном прозору
+Document	Документ
+Documents	Документи
+Documents from text, simpler than LaTeX	Документи из текста, лакше од LaTeX-а
+Documents, tables and slides	Документи, табеле и презентације
+Don't have one?	Немаш га?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Преузима се од издавача, проверава и инсталира преко старе. Прво затвори апликацију.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Преузима се од издавача, проверава и инсталира без питања. Windows може да тражи дозволу.
+Downloaded update files	Преузете датотеке исправки
+Downloading {0}	Преузима се {0}
+Downloads	Преузимања
+Downloads and chats with local AI models	Преузима локалне AI моделе и разговара са њима
+Downloads many files from hosting sites	Преузима пуно датотека са сервиса за дељење
+Downloads videos from the command line	Преузима видео-снимке из командне линије
+Dracula	Dracula
+Drawing and simple editing	Цртање и једноставно уређивање
+Drawing without distractions	Цртање без ометања
+Draws diagrams offline	Црта дијаграме без интернета
+Draws graphs from text	Црта графове из текста
+Drive health and temperature	Стање и температура дискова
+Driver default	Подразумевано
+Driver for Wacom tablets	Управљачки програм за Wacom таблете
+Driver for many drawing tablets	Управљачки програм за многе графичке таблете
+Driver settings for all games, the same ones as in AMD Software	Подешавања управљачког програма за све игре, иста као у AMD Software-у
+Driver settings for all games, the same ones as in Intel Graphics Software	Подешавања управљачког програма за све игре, иста као у Intel Graphics Software-у
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Подешавања управљачког програма за све игре, иста као у NVIDIA контролној табли
+Driver. If you remove it, its hardware may not work properly.	Управљачки програм. Ако га уклониш, његов хардвер можда неће радити исправно.
+Drivers and hardware	Управљачки програми и хардвер
+Drivers and runtimes	Управљачки програми и извршна окружења
+During setup	Током инсталације
+E-book library and converter	Библиотека и конвертор е-књига
+E-mail for several accounts	Е-пошта за више налога
+E-mail, calendar and contacts	Е-пошта, календар и контакти
+Each one says what it does and asks before it starts	Свака каже шта ради и пита пре почетка
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Рана верзија без потписа, Windows може да упозори. Заузима место траке задатака док не изађеш.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Рана верзија без потписа. Искључује Windows Search, сакрива траку задатака и може да замени Explorer. Прво направи тачку враћања.
+Easier control of the Windows firewall	Лакше управљање Windows заштитним зидом
+Echo, daytime and similar test services.	Echo, daytime и сличне пробне услуге.
+Edge isn't installed	Edge није инсталиран
+Edit	Уреди
+Editor for R	Уређивач за R
+Editor for the terminal	Уређивач за терминал
+Edits and converts PDFs	Уређује и конвертује PDF-ове
+Edits images from the command line	Уређује слике из командне линије
+Edits the tags of music files	Уређује ознаке музичких датотека
+Empty command	Празна команда
+Encrypted backups to the cloud	Шифроване копије у облаку
+Encrypted chat and calls	Шифровано ћаскање и позиви
+Encrypted cloud storage	Шифровано складиште у облаку
+Encrypted e-mail	Шифрована е-пошта
+Encrypted mail app	Апликација за шифровану е-пошту
+Encrypted notes	Шифроване белешке
+Encrypted passwords and mail aliases	Шифроване лозинке и псеудоними е-поште
+Encrypts cloud folders	Шифрује фасцикле у облаку
+Encrypts drives and folders	Шифрује дискове и фасцикле
+Encrypts files and e-mail	Шифрује датотеке и е-пошту
+Encrypts single files	Шифрује поједине датотеке
+End-to-end encrypted messages and calls	Поруке и позиви шифровани с краја на крај
+Engine for 2D games	Мотор за 2D игре
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Повећава слике помоћу AI-ја
+Environments for any language	Окружења за сваки језик
+Error and warning records of Windows	Записи грешака и упозорења система Windows
+Errors on {0} were found and fixed	Грешке на {0} су пронађене и исправљене
+Event Viewer	Приказивач догађаја
+Every background service and how it starts	Све услуге у позадини и како се покрећу
+Every program in the list is already on this PC.	Сви програми са листе су већ на овом рачунару.
+Every sensor in the PC	Сваки сензор у рачунару
+Everyone	Сви
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Све из Лаганог, а уз то одлазе и Copilot, виџети и фабрички инсталиране апликације.
+Everything in it is already applied or doesn't exist on this PC.	Све у њој је већ примењено или не постоји на овом рачунару.
+Everything in this selection is already applied.	Све у овом избору је већ примењено.
+Everything that starts with Windows	Све што се покреће са Windows-ом
+Everything waiting to be printed is deleted.	Брише се све што чека на штампање.
+Experimental browser engine written in Rust	Експериментални мотор прегледача у Rust-у
+Explorer must restart for the taskbar changes, open folders will close.	Explorer мора поново да се покрене због измена траке задатака, отворене фасцикле ће се затворити.
+Explorer restarts and open folders close.	Explorer се поново покреће и отворене фасцикле се затварају.
+Explorer's image previews. Rebuilt when needed.	Прегледи слика у Explorer-у. Праве се поново по потреби.
+Export	Извези
+Family	Породица
+Fast	Брзо
+Fast JavaScript runtime	Брзо окружење за JavaScript
+Fast VPN tunnel to your own server	Брзи VPN тунел до сопственог сервера
+Fast code editor written in Rust	Брзи уређивач кода у Rust-у
+Fast remote desktop for games	Брза удаљена радна површина за игре
+Faster downloads	Бржа преузимања
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Брже дељење датотека са RDMA серверским картицама. На кућном рачунару не ради ништа.
+Features and repair	Функције и поправка
+Feedback Hub	Центар за повратне информације
+Fewer frames while nothing moves	Мање кадрова док се ништа не помера
+File	Датотека
+File Explorer	Истраживач датотека
+File list, left pane and what opens first	Листа датотека, лево окно и шта се прво отвара
+File manager in the terminal	Менаџер датотека у терминалу
+File manager with columns	Менаџер датотека са колонама
+File manager with four panels	Менаџер датотека са четири окна
+File manager with tabs	Менаџер датотека са картицама
+File manager with tabs and panes	Менаџер датотека са картицама и окнима
+File manager with two panels	Менаџер датотека са два окна
+File or link type	Тип датотеке или везе
+Files	Датотеке
+Files games compile for your graphics card.	Датотеке које игре преводе за твоју графичку картицу.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Датотеке у овој фасцикли не могу да се мењају: {0} Премести RustDebloat.exe у другу фасциклу и покушај поново.
+Files on a server over SFTP	Датотеке на серверу преко SFTP-а
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Датотеке које су нагомилали Discord, Steam и сличне апликације. Пријава остаје активна.
+Files you deleted that still take up space.	Избрисане датотеке које још заузимају простор.
+Files you downloaded. None are selected for you, you tick them one by one.	Преузете датотеке. Ниједна није унапред изабрана, означаваш их једну по једну.
+Films and series gathered in one place	Филмови и серије на једном месту
+Find leftovers	Пронађи остатке
+Finds Intel driver updates	Налази исправке за Intel управљачке програме
+Finds and changes code by structure	Налази и мења код по структури
+Finds and fixes music tags by itself	Сам налази и поправља музичке ознаке
+Finds anything in the terminal	Налази било шта у терминалу
+Finds damaged system files and puts healthy copies back.	Проналази оштећене системске датотеке и враћа исправне копије.
+Finds duplicate files	Налази дупликате датотека
+Finds files as you type	Налази датотеке док куцаш
+Finds files with a short command	Налази датотеке кратком командом
+Finds missing drivers	Налази управљачке програме који недостају
+Finds what makes sound crackle	Налази узрок пуцкетања звука
+Finds where a connection slows down	Налази где се веза успорава
+Firefox for older Windows versions	Firefox за старије верзије Windows-а
+Firefox with extra tools for web developers	Firefox са алатима за веб-програмере
+Firefox with slower, long-term updates	Firefox са ретким, дугорочним исправкама
+Firefox with telemetry removed	Firefox без телеметрије
+Firefox-based, blocks trackers	На основи Firefox-а, блокира праћење
+Firefox-based, keeps older add-ons working	На основи Firefox-а, подржава старе додатке
+Firefox-based, with side panels and workspaces	На основи Firefox-а, са бочним окнима и просторима
+Firefox-based, with vertical tabs	На основи Firefox-а, са усправним картицама
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Фиксне IP адресе се бришу, а VPN програми ће можда морати поново да се инсталирају.
+Flash cards for memorising	Картице за учење
+Folder	Фасцикла
+Folders	Фасцикле
+Food	Храна
+For Minecraft Java and old emulators	За Minecraft Java и старе емулаторе
+For Start or Explorer search that misses files.	За претрагу у Start менију или Explorer-у која не налази датотеке.
+For Terraria-era games	За игре из доба Terraria-е
+For a document that is stuck and blocks the printer.	За заглављен документ који блокира штампач.
+For a site that moved but still opens the old address.	За сајт који се преселио, а још се отвара стара адреса.
+For fullscreen games that can't choose it	За игре преко целог екрана које то не могу да бирају
+For internet that is connected but doesn't work.	За интернет који је повезан, али не ради.
+For modems and switches, or to test whether a port is open.	За модеме и свичеве или за проверу да ли је порт отворен.
+For old web applications that run in IIS.	За старе веб-апликације које раде у IIS-у.
+For older programs, no longer updated	За старије апликације, више се не ажурира
+For printers that sit behind a Unix print server.	За штампаче иза Unix сервера за штампање.
+For programs that can't connect because of an old rule.	За програме који не могу да се повежу због старог правила.
+For programs written with .NET 10	За апликације на .NET-у 10
+For programs written with .NET 8	За апликације на .NET-у 8
+For the startup time, restart the PC and press Measure again.	За време покретања поново покрени рачунар и притисни Измери поново.
+For this game only	Само за ову игру
+For updates that are stuck or keep failing.	За исправке које су заглављене или стално не успевају.
+For wrong, blank or old icons.	За погрешне, празне или старе иконе.
+Found on this PC, not in the list	Пронађено на овом рачунару, није на листи
+Frame rate cap	Ограничење броја кадрова
+Free Word, Excel and PowerPoint alternative	Бесплатна замена за Word, Excel и PowerPoint
+Free disk space	Слободан простор на диску
+Free music studio	Бесплатан музички студио
+Free video editor	Бесплатан уређивач видеа
+Full environment for C#, C++ and games	Потпуно окружење за C#, C++ и игре
+Full hardware and driver list	Потпуна листа хардвера и управљачких програма
+Fully gone after a restart.	Потпуно нестаје након поновног покретања.
+Gain	Добитак
+Game	Игра
+Game Pass and Xbox library	Библиотека за Game Pass и Xbox
+Games	Игре
+Games and other programs rely on this, some may stop opening if you remove it.	Игре и други програми зависе од овога, неки ће можда престати да се отварају ако га уклониш.
+Games may stutter on first launch, then it settles.	Игре могу да трзају при првом покретању, затим се смири.
+Gaming	Играње
+Get Help	Потражи помоћ
+Gets new Discord features early	Рано добија новости Discord-а
+Gets new Discord features first, may be unstable	Први добија новости Discord-а, може да буде нестабилан
+Gets new VS Code features first	Први добија новости VS Code-а
+Getting it back	Како га вратити
+Getting ready to restart	Припрема се поновно покретање
+Git in the right-click menu	Git у менију десног клика
+Git in the terminal	Git у терминалу
+Git with windows and buttons	Git са прозорима и дугмадима
+GitHub from the command line	GitHub из командне линије
+GitHub's request limit is reached. Try again at {0}.	Достигнуто је GitHub ограничење захтева. Покушај поново у {0}.
+Globe with satellite pictures	Глобус са сателитским снимцима
+Go editor	Уређивач за Go
+Go language	Језик Go
+Goes from Downloads to the Recycle Bin	Иде из Преузимања у Корпу за отпатке
+Google cloud from the terminal	Google-ов облак из терминала
+Google's cloud storage as a drive	Google складиште као диск
+Graphics card clock, fan and in-game overlay	Такт и вентилатор графичке картице, подаци преко игре
+Graphics card details	Детаљи о графичкој картици
+Graphics driver	Управљачки програм графике
+Graphite	Графит
+Groups desktop icons	Групише иконе на радној површини
+Gruvbox	Gruvbox
+HOSTS file	HOSTS датотека
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP подсетник за паузу
+HP data permissions	HP дозволе за податке
+HP device settings	HP подешавања уређаја
+HP drivers and support	HP управљачки програми и подршка
+HP fan and light control	HP управљање вентилаторима и светлима
+HP file transfer	HP пренос датотека
+HP hardware test	HP тест хардвера
+HP promotion	HP промоција
+HP registration form	HP образац за регистрацију
+HP security tool	HP безбедносна алатка
+Hand-drawn 2D animation	Ручно цртана 2D анимација
+Handwriting and sketches	Рукопис и скице
+Handwriting on PDFs	Руком писане белешке на PDF-овима
+Health	Здравље
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Помаже неким старијим играма које трзају преко целог екрана. Остави искључено ако твоја добро ради.
+Hex editor	Хексадецимални уређивач
+Hex editor for experts	Хексадецимални уређивач за зналце
+Hidden driver settings for each game	Скривена подешавања управљачког програма по игри
+Hides controllers from games	Сакрива контролере од игара
+Hides who you are and where you connect from	Сакрива ко си и одакле се повезујеш
+High	Високо
+High CPU priority	Висок приоритет CPU-а
+High impact	Велики утицај
+High performance power plan	План напајања високих перформанси
+Highest	Највише
+History	Историја
+Home	Почетна
+How fine curved surfaces are in older games	Колико су фине закривљене површине у старијим играма
+How it installs	Како се инсталира
+How it updates	Како се ажурира
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Колико сваком серверу треба да одговори са овог рачунара, мање је боље. Мења колико брзо сајтови почињу да се отварају, а не брзину преузимања.
+How long frames wait before they are drawn	Колико кадрови чекају пре цртања
+How sharp distant floors and walls are	Колико су оштри удаљени подови и зидови
+How the internet connection is made	Како се успоставља интернет веза
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Потребна је за Hyper-V, WSL и Windows Sandbox (SVM на AMD-у, VT-x на Intel-у).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH и делови сервера
+ID	ID
+IRC chat client	Клијент за IRC ћаскање
+ISO file	ISO датотека
+Icons, shortcuts and wallpaper	Иконе, пречице и позадина
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Ако се модули продају као бржи, укључи меморијски профил (XMP, EXPO или DOCP) у BIOS-у.
+If you're investigating a crash, the evidence goes.	Ако истражујеш пад система, докази нестају.
+Image	Слика
+Image viewer with quick edits	Приказивач слика са брзим уређивањем
+Image viewer without buttons	Приказивач слика без дугмади
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Слике и скрипте које су сачували сајтови. Историја, лозинке и отворене сесије остају.
+In the Recycle Bin	У Корпи за отпатке
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Садржи 2.0 и 3.0. Многи програми старији од 2012. не покрећу се без њега.
+Independent browser with its own engine	Независан прегледач са сопственим мотором
+Indexing takes much more CPU time.	Индексирање троши много више времена CPU-а.
+Informative prompt for any shell	Информативан ред за сваку љуску
+Install	Инсталирај
+Install RustDebloat	Инсталирај RustDebloat
+Install WinGet	Инсталирај WinGet
+Install and update	Инсталација и ажурирање
+Install apps needs WinGet. Use this if it's missing or gives errors.	За инсталирање апликација је потребан WinGet. Користи ово ако недостаје или јавља грешке.
+Install folder	Фасцикла инсталације
+Install on PCs Windows 11 doesn't support	Инсталирај на рачунаре које Windows 11 не подржава
+Install {0}	Инсталирај {0}
+Install {0} app|Install {0} apps	Инсталирај {0} апликацију|Инсталирај {0} апликације|Инсталирај {0} апликација
+Installed	Инсталирано
+Installed on	Датум инсталације
+Installed on this PC	Инсталирано на овом рачунару
+Installing apps	Инсталирају се апликације
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Инсталирањем прихваташ услове лиценце сваке апликације. Windows може да тражи дозволу за сваку.
+Installing means you accept its licence terms.	Инсталирањем прихваташ услове лиценце.
+Installing {0}	Инсталира се {0}
+Installs IntelliJ, PyCharm, Rider and others	Инсталира IntelliJ, PyCharm, Rider и друге
+Installs NVIDIA drivers without extras	Инсталира NVIDIA управљачке програме без додатака
+Installs Rust and keeps it current	Инсталира Rust и одржава га ажурним
+Installs apps on Kubernetes	Инсталира апликације у Kubernetes
+Intel	Intel
+Interface design that works offline	Дизајн интерфејса без интернета
+Interface design with others	Дизајн интерфејса са другима
+Internet	Интернет
+Internet phone calls	Телефонски позиви преко интернета
+Internet printing	Штампање преко интернета
+Invalid package name	Неважећи назив пакета
+It can't be installed as administrator.	Не може да се инсталира као администратор.
+It goes back to how it was before RustDebloat.	Враћа се на стање пре RustDebloat-а.
+It goes back to the value Windows comes with.	Враћа се на вредност са којом Windows долази.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Иде у твоју корисничку фасциклу и у Start мени. Администраторска дозвола није потребна.
+It had no uninstaller, leftovers were searched.	Није имао програм за деинсталирање, потражени су остаци.
+It has no uninstaller, so only leftovers are searched.	Нема програм за деинсталирање, па се траже само остаци.
+It has to be installed as administrator.	Мора да се инсталира као администратор.
+It is removed for every account on this PC, and their folders can't be checked from here.	Уклања се за све налоге на овом рачунару, а њихове фасцикле не могу да се провере одавде.
+It needs {0} of free space there.	Тамо је потребно {0} слободног простора.
+It was already installed.	Већ је било инсталирано.
+It was already up to date.	Већ је било ажурно.
+It's no longer in the WinGet catalogue.	Више није у WinGet каталогу.
+It's on your protection list, so nothing selects, removes or changes it.	На твојој је листи заштите, па га ништа не бира, не уклања и не мења.
+It's open, close it first.	Отворено је, прво затвори.
+Items deleted here can't be recovered.	Овде избрисане ставке не могу да се врате.
+Its entry in the uninstall list	Његова ставка на листи за деинсталирање
+Its file is gone, entry does nothing	Датотеке више нема, ставка не ради ништа
+Its installer gave an error. Try the installer from its own site.	Његов инсталациони програм је јавио грешку. Пробај онај са његовог сајта.
+Its installer is open, continue there.	Његов инсталациони програм је отворен, настави тамо.
+Its installer is running	Његов инсталациони програм ради
+Its installer stopped with error {0}.	Његов инсталациони програм се зауставио са грешком {0}.
+Its own uninstaller runs without asking anything.	Сопствени програм за деинсталирање ради без икаквих питања.
+Its own uninstaller window opens and you confirm there.	Отвара се прозор сопственог програма за деинсталирање и тамо потврђујеш.
+Its project page has no file that can be checked, nothing was downloaded.	На страници пројекта нема датотеке која може да се провери, ништа није преузето.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Програма за деинсталирање више нема. Преостале датотеке се проналазе и добијаш питање о њима.
+Its updates are no longer offered	Његове исправке се више не нуде
+Java and Kotlin editor	Уређивач за Java-у и Kotlin
+Java and PHP editor	Уређивач за Java-у и PHP
+Java for programs and Minecraft servers	Java за програме и Minecraft сервере
+JavaScript editor	Уређивач за JavaScript
+JavaScript outside the browser, long support	JavaScript ван прегледача, дуга подршка
+JavaScript package manager	Менаџер JavaScript пакета
+Joins and splits MKV files	Спаја и дели MKV датотеке
+Joins your devices in one network	Спаја твоје уређаје у једну мрежу
+Joins, splits and shrinks PDFs	Спаја, дели и смањује PDF-ове
+Jumps to folders you use often	Скаче у фасцикле које често користиш
+Keep in mind	Имај на уму
+Keeps accounts	Води рачуне
+Keeps passwords in a local file	Чува лозинке у локалној датотеци
+Key at power-on	Тастер при укључивању
+Keyboard Filter	Филтер тастатуре
+Keyboard lock	Закључавање тастатуре
+Keyboard-driven text editor	Уређивач текста којим се управља тастатуром
+Kiosk and shared PCs	Киосци и дељени рачунари
+LG monitor installer	LG инсталација монитора
+LPD print server	LPD сервер за штампање
+LPR printer port	LPR порт штампача
+LaTeX editor	LaTeX уређивач
+LaTeX for Windows	LaTeX за Windows
+LaTeX without writing code	LaTeX без писања кода
+Language	Језик
+Language for science and numbers	Језик за науку и прорачуне
+Language for statistics	Језик за статистику
+Language learning	Учење језика
+Laptop: battery settings are in, the ones that drain it are out	Лаптоп: подешавања батерије су укључена, она која је троше нису
+Large	Велико
+Largest	Највеће
+Last one: {0}	Последње: {0}
+Last: {0}, {1}	Последње: {0}, {1}
+Later	Касније
+Launches apps and finds files	Покреће апликације и налази датотеке
+Learning games for children	Образовне игре за децу
+Leave Windows as it is	Остави Windows какав јесте
+Leave them	Остави их
+Leftovers deleted	Остаци су избрисани
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Остаци програма. Датотеке промењене у последња 24 сата се не дирају.
+Legacy components	Застареле компоненте
+Lenovo Vantage service	Услуга Lenovo Vantage
+Lenovo drivers and battery settings	Lenovo управљачки програми и подешавања батерије
+Less tearing without the delay of VSync	Мање цепања слике без кашњења VSync-а
+Lets Moonlight connect to this PC	Омогућава Moonlight-у да се повеже на овај рачунар
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Омогућава рад VirtualBox-а, VMware-а и QEMU-а док је Hyper-V укључен.
+Lets any player open almost every video	Омогућава сваком плејеру да отвори готово сваки видео
+Lets only the programs you pick go online	Пушта на мрежу само изабране програме
+Lets programs act as a controller	Омогућава програмима да глуме контролер
+Lets programs add their own drives	Омогућава програмима да додају своје дискове
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Омогућава да цео Windows вратиш на данашње стање, а прављење траје око минут. И без ње подешавања могу да се опозову једно по једно у Историји.
+Licence	Лиценца
+Light	Лагано
+Light Chromium with an ad blocker inside	Лагани Chromium са уграђеним блокирањем
+Light but complete recording studio	Лаган, али потпун студио за снимање
+Light code editor	Лагани уређивач кода
+Light image viewer	Лагани приказивач слика
+Light music player	Лагани музички плејер
+Light music player for your own files	Лагани плејер за сопствену музику
+Light screenshot tool	Лагани снимци екрана
+Light theme	Светла тема
+Light torrent client	Лагани торент клијент
+Lighter Discord client	Лакши Discord клијент
+Lighter Discord client with add-ons	Лакши Discord клијент са додацима
+Lightweight directory (AD LDS)	Лагани директоријум (AD LDS)
+Linked notes kept as plain files	Повезане белешке у обичним датотекама
+Links your phone and PC	Повезује телефон и рачунар
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) се користи на овом рачунару и потребно му је ово.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) се користи: делови за виртуелне машине остају
+Linux commands for Windows	Linux команде за Windows
+Linux tools and compilers for Windows	Linux алати и компајлери за Windows
+Linux tools for Windows	Linux алати за Windows
+Listed as	Наведено као
+Lists files with colours and icons	Исписује датотеке са бојама и иконама
+Lists the devices on your network	Приказује уређаје у твојој мрежи
+Lists the parts of your PC	Приказује делове рачунара
+Live streaming with ready layouts	Преноси уживо са готовим распоредима
+Local web server with PHP	Локални веб-сервер са PHP-ом
+Location	Локација
+Lock screen, sign-in picture, sound and messages	Закључани екран, слика пријаве, звук и поруке
+Locks for PCs in shops, schools and internet cafes	Закључавање за рачунаре у продавницама, школама и интернет кафеима
+Looking for leftovers	Траже се остаци
+Looking for your games	Траже се твоје игре
+Looking for {0} leftovers	Траже се остаци: {0}
+Looks for file system errors while Windows keeps running.	Тражи грешке система датотека док Windows и даље ради.
+Low	Ниско
+Low latency mode	Режим мале латенције
+Low-poly 3D models	Low poly 3D модели
+MSI business tools	MSI пословне алатке
+MSI fan and light control	MSI управљање вентилаторима и светлима
+MSN finance news	MSN финансије
+MSN health	MSN здравље
+MSN news	MSN вести
+MSN recipes	MSN рецепти
+MSN sports	MSN спорт
+MSN travel	MSN путовања
+MSN weather	MSN време
+Mail and Calendar	Пошта и Календар
+Mail and calendar in one place	Е-пошта и календар на једном месту
+Make a restore point first?	Прво направити тачку враћања?
+Makes a Windows installation USB stick	Прави инсталациони USB за Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Прави измењену копију, твој ISO остаје какав јесте. Унеси име за локални налог без лозинке или остави празно, па Windows пита као и обично.
+Makes books from Markdown	Прави књиге из Markdown-а
+Makes games without code	Прави игре без кода
+Makes the taskbar transparent	Чини траку задатака провидном
+Making a restore point	Прави се тачка враћања
+Manages SQL Server	Управља SQL Server-ом
+Manages iPhone and iPad	Управља iPhone и iPad уређајима
+Manages sources for papers	Управља изворима за чланке
+Manufacturer software	Софтвер произвођача
+Manufacturer tool, warranty and drivers	Алатка произвођача, гаранција и управљачки програми
+Manufacturer wallpaper	Позадина произвођача
+Many AI models in one window	Пуно AI модела у једном прозору
+Many ISO files on one USB stick	Пуно ISO датотека на једном USB стику
+Many chat networks in one program	Пуно мрежа за ћаскање у једном програму
+Many chat services in one window	Пуно сервиса за ћаскање у једном прозору
+Many remote connections in tabs	Пуно удаљених веза у картицама
+Map editor for 2D games	Уређивач мапа за 2D игре
+Maps	Мапе
+Maps and geographic data	Карте и географски подаци
+Markdown editor	Markdown уређивач
+Maths and geometry	Математика и геометрија
+Matrix chat client	Клијент за Matrix ћаскање
+Maximum	Максимум
+May contain your personal data: {0}	Може да садржи твоје личне податке: {0}
+Measure	Измери
+Measure again	Измери поново
+Measured	Измерено
+Measures DNS servers from this PC and switches to the one you pick	Мери DNS сервере са овог рачунара и прелази на онај који изабереш
+Measures drive speed	Мери брзину дискова
+Measures internet speed	Мери брзину интернета
+Measures processor and graphics speed	Мери брзину процесора и графике
+Measures processor speed	Мери брзину процесора
+Measures the speed of the whole PC	Мери брзину целог рачунара
+Measuring	Мери се
+Measuring leftover files	Мере се преостале датотеке
+Media	Медији
+Media and printing	Медији и штампање
+Media centre for the TV	Медијски центар за телевизор
+Media features	Медијске функције
+Medium	Средње
+Meetings and chat for work and school	Састанци и ћаскање за посао и школу
+Memory	Меморија
+Memory dumps and error reports from crashed programs.	Слике меморије и извештаји о грешкама програма који су пали.
+Message queue (MSMQ)	Ред порука (MSMQ)
+Messages and calls with your phone number	Поруке и позиви са твојим бројем телефона
+Messages synced across devices	Поруке на свим уређајима
+Messaging	Поруке
+Messenger that asks for no phone number	Апликација за поруке без броја телефона
+Microsoft 365 companions	Пратиоци за Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Microsoft-ов облак из терминала
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft ово не подржава ван Европе. Везе у претрази система Windows и виџетима неће се отварати, а исправка може да врати Edge. Прво затвори отворене прозоре Edge-а.
+Microsoft offers it for free on its own site.	Microsoft га бесплатно нуди на свом сајту.
+Microsoft's AI chat	Microsoft-ов AI за ћаскање
+Microsoft's cleanup tool	Microsoft-ова алатка за чишћење
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsoft-ов стари супарник PDF-а. Скоро никоме не треба.
+Microsoft's own virtual machines, with the manager window.	Microsoft-ове виртуелне машине, са прозором за управљање.
+Mind maps	Мапе ума
+Mixed Reality Portal	Портал за мешовиту реалност
+Mixes microphone, game and music sound	Миксује звук микрофона, игре и музике
+Mixes sound for streams	Миксује звук за преносе
+Mixes the sound of apps and microphones	Миксује звук апликација и микрофона
+Mobile Plans	Мобилни планови
+Modern terminal	Модеран терминал
+Modern, light image viewer	Модеран, лаган приказивач слика
+Modified	Измењено
+Money	Новац
+Monitor brightness from the taskbar	Осветљење монитора са траке задатака
+More options for the taskbar	Још подешавања траке задатака
+Most Windows programs run on it. Leave it on.	На њему ради већина Windows програма. Остави га укљученим.
+Most programs and games need it	Већини апликација и игара то треба
+Motherboard	Матична плоча
+Mouse and keyboard	Миш и тастатура
+Moves files to servers and clouds	Преноси датотеке на сервере и у облаке
+Moves windows with the Alt key	Помера прозоре тастером Alt
+Movies & TV	Филмови и ТВ
+Moving wallpapers	Покретне позадине
+Music	Музика
+Music and backups for iPhone	Музика и резервне копије за iPhone
+Music player for large collections	Плејер за велике музичке збирке
+Music player with an equaliser	Плејер са еквилајзером
+Music streaming	Музика са интернета
+MySQL and MariaDB manager	Управљање MySQL-ом и MariaDB-ом
+NFS client	NFS клијент
+NFS file access	NFS приступ датотекама
+NFS management tools	NFS алатке за управљање
+NFS, old file sharing, Telnet and TFTP	NFS, старо дељење датотека, Telnet и TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA картица: њена подешавања перформанси су укључена
+NVIDIA driver	NVIDIA управљачки програм
+Name	Назив
+Name in the menu	Назив у менију
+Nearly everything. A feature you use may go too.	Скоро све. Може да нестане и функција коју користиш.
+Needed by apps made with .NET 7	Треба апликацијама на .NET-у 7
+Needed by apps made with .NET 9	Треба апликацијама на .NET-у 9
+Needed by apps made with .NET Core 3.1	Треба апликацијама на .NET Core-у 3.1
+Needed by newer Windows apps	Треба новијим Windows апликацијама
+Needed by older programs and games	Треба старијим апликацијама и играма
+Needed by some games and emulators	Треба неким играма и емулаторима
+Needed by some web servers	Треба неким веб-серверима
+Needed for Windows containers in Docker.	Потребно за Windows контејнере у Docker-у.
+Needs administrator rights	Потребна су администраторска права
+Network	Мрежа
+Network Speed Test	Тест брзине мреже
+Network adapters	Мрежни адаптери
+Network backup	Копија мреже
+Network connections	Мрежне везе
+Network features	Мрежне функције
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Мрежна игра у играма из доба система Windows 98 и XP. Траже је Age of Empires II и GTA San Andreas.
+Never	Никад
+Never selected, removed or changed	Никад се не бира, не уклања и не мења
+Never update	Никад не ажурирај
+Never updated from here	Одавде се никад не ажурира
+New Outlook	Нови Outlook
+New desktop with a dock and tiling	Нова радна површина са доком и слагањем прозора
+New or another PC	Нови или други рачунар
+New version	Нова верзија
+Newer PowerShell beside the built-in one	Новији PowerShell уз уграђени
+News	Вести
+News feed in the widget panel	Вести на табли виџета
+News reader	Читач вести
+Next	Даље
+No	Не
+No errors on {0}	Нема грешака на {0}
+No games found. Add one with its .exe file.	Нема пронађених игара. Додај игру помоћу њене .exe датотеке.
+No leftovers to delete	Нема остатака за брисање
+No other browser is installed. Install one first or you won't be able to go online.	Није инсталиран ниједан други прегледач. Прво инсталирај неки или нећеш моћи на интернет.
+No permission needed	Дозвола није потребна
+No publisher given	Издавач није наведен
+No recent changes.	Нема недавних измена.
+No such address	Таква адреса не постоји
+No undo record for this	За ово нема записа за опозив
+None, deleted files can't be recovered.	Ниједна, избрисане датотеке не могу да се врате.
+Nord	Nord
+Normal	Нормално
+Not applied	Није примењено
+Not chosen yet	Још није изабрано
+Not from here. It's either how Windows comes or its old value isn't known.	Не одавде. Или Windows такав долази или стара вредност није позната.
+Not in WinGet, get these from their own site	Нису у WinGet-у, преузми их са њиховог сајта
+Not installed	Није инсталирано
+Not recognised, you may have installed it.	Није препознато, можда је твоја инсталација.
+Notepad	Notepad
+Notes and databases on your PC	Белешке и базе података на твом рачунару
+Notes in a tree	Белешке у облику стабла
+Notes in plain text files	Белешке у обичним текстуалним датотекама
+Notes linked to each other	Белешке које су међусобно повезане
+Notes not saved to your account are deleted	Белешке које нису сачуване на твом налогу се бришу
+Notes on all your devices	Белешке на свим уређајима
+Notes with a pen	Белешке оловком
+Notes, tables and plans online	Белешке, табеле и планови на мрежи
+Nothing here. What you change shows up on this page.	Овде нема ничега. Оно што промениш појављује се на овој страници.
+Nothing is added yet.	Још ништа није додато.
+Nothing is missing	Ништа не недостаје
+Nothing like that on this PC.	На овом рачунару нема ничег таквог.
+Nothing matches this filter.	Ништа не одговара овом филтеру.
+Nothing special found, so it follows Balanced	Није пронађено ништа посебно, па прати Уравнотежено
+Nothing to do	Нема шта да се ради
+Nothing to save	Нема шта да се сачува
+Nothing was changed	Ништа није промењено
+Off	Искључено
+Offered again at the next version	Поново се нуди код следеће верзије
+Office	Канцеларија
+Office files with a familiar layout	Office датотеке у познатом изгледу
+Office promo shortcut, not Office itself	Промотивна пречица за Office, а не сам Office
+Old 3D modelling	Старо 3D моделирање
+Old DirectX 9 to 11 files for older games	Старе DirectX датотеке од 9 до 11 за старије игре
+Old F8 recovery menu	Стари F8 мени за опоравак
+Old OneNote version	Стара верзија OneNote-а
+Old SMS app	Стара апликација за SMS
+Old Windows components	Старе Windows компоненте
+Old Xbox app	Стара апликација Xbox
+Old chat app	Стара апликација за ћаскање
+Old file sharing (SMB 1.0)	Старо дељење датотека (SMB 1.0)
+Old files in C:\Windows\Temp.	Старе датотеке у C:\Windows\Temp.
+Old media player, PDF and network printers	Стари плејер, PDF и мрежни штампачи
+Old part of Game Bar	Стари део Game Bar-а
+Old programs and games	Стари програми и игре
+Old rules: {0}	Стара правила: {0}
+Old scripts and some installers still call it.	Старе скрипте и неки инсталациони програми га још позивају.
+Old settings: {0}	Стара подешавања: {0}
+Old speed test	Стари тест брзине
+Old video player	Стари видео-плејер
+Old windows that Settings no longer shows	Стари прозори које Подешавања више не приказују
+On	Укључено
+On files	На датотекама
+On folders	На фасциклама
+On the desktop	На радној површини
+On this PC	На овом рачунару
+On your protection list	На твојој листи заштите
+One button brings back the Windows 10 look, right-click menu included	Једно дугме враћа изглед система Windows 10, заједно са менијем десног клика
+One mouse and keyboard for several PCs	Један миш и тастатура за више рачунара
+One of its files is in use. Close the program or restart the PC.	Једна од његових датотека је у употреби. Затвори програм или поново покрени рачунар.
+OneDrive isn't installed	OneDrive није инсталиран
+Only for very old NAS devices, printers and Windows XP.	Само за веома старе NAS уређаје, штампаче и Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Само за тебе или за све налоге, и нове. Бираш пре почетка.
+Only me	Само ја
+Only the list forgets it.	Заборавља га само листа.
+Only the preset goes. What it changed on this PC stays.	Нестаје само скуп подешавања. Оно што је променио на овом рачунару остаје.
+Only this file goes to the Recycle Bin: {0}	У Корпу за отпатке иде само ова датотека: {0}
+Only when you change something	Само кад нешто промениш
+Open	Отвори
+Open a backup	Отвори копију
+Open a file	Отвори датотеку
+Open a list	Отвори листу
+Open folder	Отвори фасциклу
+Open history folder	Отвори фасциклу историје
+Open in Store	Отвори у Store-у
+Open it from Network backup when you want these settings back.	Отвори је из Копије мреже кад пожелиш да вратиш ова подешавања.
+Open it from Program list after a format to install what is missing.	Отвори је из Листе програма након форматирања да инсталираш оно што недостаје.
+Open page	Отвори страницу
+Open project page	Отвори страницу пројекта
+Open source game engine	Мотор за игре отвореног кода
+Open source notes with sync	Белешке отвореног кода са синхронизацијом
+Open source video editor	Уређивач видеа отвореног кода
+Open source virus scanner	Скенер вируса отвореног кода
+Open source voice chat for games	Гласовни разговор за игре, отвореног кода
+OpenGL threads	OpenGL нити
+Opens 3D models	Отвара 3D моделе
+Opens a door from the network. Use a strong password.	Отвара врата са мреже. Користи јаку лозинку.
+Opens a file or folder in the program you want with two clicks.	Отвара датотеку или фасциклу у жељеном програму у два клика.
+Opens a local site to the internet	Отвара локални сајт интернету
+Opens a single program in place of the desktop.	Отвара само један програм уместо радне површине.
+Opens and creates archives	Отвара и прави архиве
+Opens and edits SQLite files	Отвара и уређује SQLite датотеке
+Opens and packs every archive type	Отвара и пакује архиве свих врста
+Opens old test ports to the network.	Отвара старе пробне портове ка мрежи.
+Opens programs and files from a search box	Отвара програме и датотеке из поља за претрагу
+Opens shared folders on Linux servers and NAS devices.	Отвара дељене фасцикле на Linux серверима и NAS уређајима.
+Options	Опције
+Other accounts keep them.	Остали налози их задржавају.
+Other settings	Остала подешавања
+Others can open a terminal on this PC with your account.	Други могу да отворе терминал на овом рачунару са твојим налогом.
+PC Manager (old)	PC Manager (стари)
+PC name, performance options and environment variables	Име рачунара, опције перформанси и променљиве окружења
+PDF reader with comments	PDF читач са коментарима
+PHP editor	Уређивач за PHP
+PHP language	Језик PHP
+Package	Пакет
+Page layout for print	Прелом страница за штампу
+Pages, groups and buttons move softly. Off means everything appears at once.	Странице, групе и дугмад се крећу глатко. Искључено значи да се све појави одједном.
+Paid VPN	Плаћени VPN
+Paid archiver	Програм за архивирање који се плаћа
+Paid password manager for families and teams	Плаћени менаџер лозинки за породице и тимове
+Parental controls	Родитељски надзор
+Partial	Делимично
+Partitions and drive letters	Партиције и слова дискова
+Password manager	Менаџер лозинки
+Passwords in a file on this PC	Лозинке у датотеци на овом рачунару
+Passwords on all your devices	Лозинке на свим уређајима
+Pause these apps while you play	Паузирај ове апликације док играш
+People	Особе
+Performance	Перформансе
+Perl language with build tools	Језик Perl са алатима за изградњу
+Permission	Дозвола
+Phone Link	Веза са телефоном
+Phone as camera and file sharing	Телефон као камера и дељење датотека
+Photo editor, free Photoshop alternative	Уређивач фотографија, бесплатна замена за Photoshop
+Photo, vector and page design	Дизајн фотографија, вектора и страница
+Photos	Фотографије
+Pick a program, a name and a place for it.	Изабери програм, назив и место за њега.
+Pick an area, draw on it, share it	Изабери област, цртај, подели
+Pick one and it fills in the rows below.	Изабери један, па се попуњавају редови испод.
+Pick one by one	Бирај једно по једно
+Pick the .exe file that starts the game.	Изабери .exe датотеку која покреће игру.
+Pictures	Слике
+Ping and packet loss	Ping и губитак пакета
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping је време до одговора, а jitter колико се оно мења. Изгубљене пакете примећујеш као трзање у играма и позивима.
+Pins screenshots on the screen	Качи снимке на екран
+Pixel art editor	Уређивач пиксел-графике
+Plans projects	Планира пројекте
+Plans, buttons and Fast Startup	Планови, дугмад и Брзо покретање
+Play	Играј
+Playback and recording devices, sample rate, levels	Уређаји за репродукцију и снимање, брзина узорковања, нивои
+Plays from your Jellyfin server	Пушта са твог Jellyfin сервера
+Plays nearly every video and audio file	Пушта готово сваки видео и звук
+Pointer, text cursor, NumLock and clipboard	Показивач, курсор текста, NumLock и клипборд
+Portable	Преносиво
+Portable programs	Преносиви програми
+Portable programs are found and can be removed	Преносиви програми се проналазе и могу да се уклоне
+Power	Напајање
+Power mode	Режим напајања
+Power options	Опције напајања
+Power plan	План напајања
+Power plan, sleep and power saving of the parts	План напајања, спавање и уштеда енергије делова
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell се прерано зауставио ({0}): {1}
+Preinstalled PDF tool	Фабрички инсталирана PDF алатка
+Preinstalled drawing app	Фабрички инсталирана апликација за цртање
+Preinstalled gambling game	Фабрички инсталирана игра на срећу
+Preinstalled game	Фабрички инсталирана игра
+Preinstalled player	Фабрички инсталиран плејер
+Preinstalled promo	Фабрички инсталирана промоција
+Prepares models for 3D printing	Припрема моделе за 3D штампу
+Preparing {0}	Припрема се {0}
+Presentation tool	Алатка за презентације
+Preset	Скуп подешавања
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Притисак на F8 док се рачунар покреће поново отвара безбедни режим, као у систему Windows 7.
+Prints files in colour	Приказује датотеке у терминалу у боји
+Privacy	Приватност
+Processor and memory details	Детаљи о процесору и меморији
+Program	Програм
+Program data	Подаци програма
+Program list	Листа програма
+Program or installer	Програм или инсталација
+Program settings	Подешавања програма
+Programming and virtual machines	Програмирање и виртуелне машине
+Programs	Програми
+Programs Arduino boards	Програмира Arduino плоче
+Programs and Features	Програми и функције
+Programs go with their own uninstaller, then you're asked about what's left behind.	Програми одлазе сопственим програмом за деинсталирање, а затим добијаш питање о ономе што је остало.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Промоције у Start менију, на закључаном екрану, у Подешавањима и Explorer-у
+Protect	Заштити
+Protected	Заштићено
+Protection list	Листа заштите
+Proxy client	Прокси клијент
+Publisher	Издавач
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Враћа правила Windows заштитног зида на стање при инсталацији система Windows. Тренутна правила се прво чувају у датотеци.
+Puzzle	Слагалица
+Python editor	Уређивач за Python
+Python environments, small install	Python окружења, мала инсталација
+Python language	Језик Python
+Python with science packages	Python са научним пакетима
+Quality or speed of surfaces	Квалитет или брзина површина
+Quick Assist	Брза помоћ
+Quick setup	Брзо подешавање
+Quick video cutting and converting	Брзо сечење и конвертовање видеа
+Quick video editor with ready effects	Брзи уређивач видеа са готовим ефектима
+RAM	RAM
+RAR and ZIP archives, trial version	RAR и ZIP архиве, пробна верзија
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Радио
+Read startup impact	Прочитај утицај на покретање
+Reading how long Windows takes to start	Чита се колико се Windows покреће
+Reading startup impact	Чита се утицај на покретање
+Reading the installed programs, it takes a few seconds.	Читају се инсталирани програми, траје неколико секунди.
+Reading the settings of this game.	Читају се подешавања ове игре.
+Reading this PC	Чита се овај рачунар
+Reads JSON in the terminal	Чита JSON у терминалу
+Reads PDFs and many other formats	Чита PDF и многе друге формате
+Reads books from Kobo	Чита књиге са Kobo-а
+Reads e-books	Чита е-књиге
+Reads the code of .NET programs	Чита код .NET програма
+Reads, fills and signs PDFs	Чита, попуњава и потписује PDF-ове
+Reassigns keys in layers	Пресликава тастере у слојевима
+Rebuild the icon cache	Поново направи кеш икона
+Rebuild the search index	Поново направи индекс претраге
+Recommended	Препоручено
+Records and reads network traffic	Снима и чита мрежни саобраћај
+Records and shares screen videos	Снима видео са екрана и дели га
+Records the screen and games	Снима екран и игре
+Records the screen as a GIF	Снима екран у GIF
+Recovers deleted files	Враћа избрисане датотеке
+Recovers lost partitions and files	Враћа изгубљене партиције и датотеке
+Recovery and BIOS	Опоравак и BIOS
+Recycle Bin	Корпа за отпатке
+Refresh rate	Брзина освежавања
+Region	Регион
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Региструје копију која је већ на овом рачунару. Ако је нема, преузима Инсталациони програм апликација од Microsoft-а, проверава потпис и инсталира га.
+Registry	Регистратор
+Registry backup: {0}	Копија регистратора: {0}
+Registry entry	Ставка регистратора
+Reinstall	Поново инсталирај
+Reinstall WinGet	Поново инсталирај WinGet
+Reinstall from the Store.	Поново инсталирај из Store-а.
+Reinstall with Microsoft's installer.	Поново инсталирај Microsoft-овим инсталационим програмом.
+Remembers everything you copied	Памти све што копираш
+Remote Desktop (Store)	Удаљена радна површина (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Удаљена радна површина
+Remote help, free for personal use	Удаљена помоћ, бесплатно за личну употребу
+Remote support, also used by scammers	Удаљена подршка, користе је и преваранти
+Remove	Уклони
+Remove the apps for	Уклони апликације за
+Removed	Уклоњено
+Removed from startup	Уклоњено из покретања
+Removes graphics drivers completely	Потпуно уклања управљачке програме графике
+Removes many programs at once	Уклања пуно апликација одједном
+Removes programs and what they leave	Уклања програме и оно што за њима остане
+Removing {0}	Уклања се {0}
+Removing {0}. If its own window opens, continue there.	Уклања се {0}. Ако се отвори његов прозор, настави тамо.
+Renames many files at once	Преименује пуно датотека одједном
+Repairing the Windows image	Поправља се слика система Windows
+Repairs	Поправке
+Repairs 3D meshes	Поправља 3D мреже
+Replace	Замени
+Replace {0}?	Заменити {0}?
+Replaces	Замењује
+Replaces the Start menu	Замењује мени Start
+Reports bugs to Microsoft	Пријављује грешке Microsoft-у
+Reset Windows Update	Ресетуј Windows Update
+Reset the firewall rules	Ресетуј правила заштитног зида
+Reset the network	Ресетуј мрежу
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Ресетује Winsock и TCP/IP, уклања системски прокси и брише DNS кеш. Стара мрежна подешавања се прво чувају у датотеци.
+Resizes and moves partitions	Мења величину партиција и помера их
+Resource Monitor	Надгледање ресурса
+Responsiveness	Одзив
+Restart	Поново покрени
+Restart Explorer	Поново покрени Explorer
+Restart into advanced startup?	Поново покренути у напредно покретање?
+Restart into the BIOS?	Поново покренути у BIOS?
+Restart the PC for some of these.	За неке од ових поново покрени рачунар.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Поново покреће у плави мени са безбедним режимом, поправком покретања и покретањем са USB-а
+Restore	Врати
+Restore point	Тачка враћања
+Restore the network	Врати мрежу
+Restore {0} setting?|Restore {0} settings?	Вратити {0} подешавање?|Вратити {0} подешавања?|Вратити {0} подешавања?
+Retired 3D drawing app	Повучена апликација за 3D цртање
+Retired VR platform	Повучена VR платформа
+Retired contact list	Повучена листа контаката
+Retired developer dashboard	Повучена контролна табла за програмере
+Retired mail app	Повучена апликација за пошту
+Retired maps app	Повучена апликација за мапе
+Retired phone link	Повучена веза са телефоном
+Retired voice assistant	Повучен гласовни помоћник
+Right away	Одмах
+Right now	Управо сада
+Right-click menu	Мени десног клика
+Right-click menu or open command	Мени десног клика или команда за отварање
+Risk	Ризик
+Risky	Ризично
+Ruby language with build tools	Језик Ruby са алатима за изградњу
+Rules you or your programs added are removed, programs may ask for permission again.	Уклањају се правила која су додата ручно или од стране програма, програми могу поново да траже дозволу.
+Runs AI models on this PC	Покреће AI моделе на овом рачунару
+Runs AI models on your PC	Покреће AI моделе на твом рачунару
+Runs Android apps	Покреће Android апликације
+Runs Java programs	Покреће Java програме
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Покреће Linux алатке унутар система Windows. За WSL 2 је потребан и Virtual Machine Platform.
+Runs a command when files change	Покреће команду кад се датотеке промене
+Runs a program shut off from the rest	Покреће програм одвојено од остатка
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Покреће chkdsk проверу диска са системом Windows док се он користи. Ако нешто може да се поправи само ван система Windows, то ти се каже и ништа се не ради на силу.
+Runs older Java programs	Покреће старије Java програме
+Runs saved project commands	Покреће сачуване команде пројекта
+Runs without being installed	Ради без инсталације
+Runtime for widgets	Извршно окружење за виџете
+Runtimes	Извршна окружења
+RustDebloat file	RustDebloat датотека
+RustDebloat hit an unexpected error	RustDebloat је наишао на неочекивану грешку
+RustDebloat is installed	RustDebloat је инсталиран
+RustDebloat is uninstalled	RustDebloat је деинсталиран
+RustDebloat {0} is out, you have {1}.	Изашао је RustDebloat {0}, ти имаш {1}.
+SMB Direct	SMB Direct
+SSH client	SSH клијент
+SSH connection	SSH веза
+SSH on all your devices	SSH на свим уређајима
+SSH server	SSH сервер
+SSH, files and remote windows	SSH, датотеке и удаљени прозори
+Safer JavaScript runtime	Безбедније окружење за JavaScript
+Same package for 32-bit programs	Исти пакет за 32-битне програме
+Samsung assistant	Samsung помоћник
+Samsung drawing community	Samsung заједница за цртање
+Samsung file transfer	Samsung пренос датотека
+Samsung notes app	Samsung апликација за белешке
+Samsung photos	Samsung фотографије
+Samsung promotion	Samsung промоција
+Samsung smart home	Samsung паметна кућа
+Save	Сачувај
+Save as preset	Сачувај као скуп подешавања
+Save it under another name, the original stays as it is.	Сачувај је под другим називом, оригинал остаје какав јесте.
+Save to a file	Сачувај у датотеку
+Saved	Сачувано
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Сачувано {0}. Адресе, DNS, прокси и HOSTS датотека се враћају на ово. Можеш да опозовеш из Историје.
+Saves anything you can print as a PDF.	Чува као PDF све што можеш да одштампаш.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Чува подешавања овог рачунара, уклоњене апликације и оне са листе које има. Отвори датотеку након нове инсталације система Windows или на другом рачунару, прегледај је и примени.
+Saves videos from the web	Чува видео-снимке са веба
+Saves what is installed, and installs what is missing from a saved list	Чува оно што је инсталирано и инсталира оно што недостаје са сачуване листе
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Чува адресе, DNS, прокси и HOSTS датотеку и враћа их
+Scan Windows for corruption	Провери да ли је Windows оштећен
+Scan failed	Провера није успела
+Scanning this PC	Прегледа се овај рачунар
+Scans networks and ports	Скенира мреже и портове
+Scheduled task	Заказани задатак
+Screen recording and live streaming	Снимање екрана и пренос уживо
+Screenshots and screen recording	Снимци и снимање екрана
+Screenshots with arrows and notes	Снимци екрана са стрелицама и белешкама
+Screenshots, recording and quick sharing	Снимци, снимање и брзо слање
+Screenshots, ruler and colour picker	Снимци екрана, лењир и пипета за боје
+Search	Претражи
+Search finds less until the index is ready, which can take hours.	Претрага налази мање док индекс не буде спреман, што може да траје сатима.
+Search inside TIFF scans	Претражи унутар TIFF скенова
+Searchable command history	Претражива историја команди
+Searches inside files	Тражи унутар датотека
+Searches inside files very fast	Веома брзо тражи унутар датотека
+Secure Boot	Безбедно покретање
+Security	Безбедност
+Select all	Изабери све
+Select leftovers	Изабери остатке
+Select or apply a few things first.	Прво нешто изабери или примени.
+Select recommended	Изабери препоручено
+Selected	Изабрано
+Sells mobile data plans	Продаје мобилне планове за податке
+Sends and tests web requests	Шаље и испитује веб-захтеве
+Sends files to your phone over Wi-Fi	Шаље датотеке на телефон преко Wi-Fi-ја
+Sends only the changed parts of files to some servers.	Неким серверима шаље само измењене делове датотека.
+Series and films	Серије и филмови
+Serves websites from this PC.	Служи сајтове са овог рачунара.
+Service	Услуга
+Services	Услуге
+Services and tasks	Услуге и задаци
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Подеси једном. Играј покреће игру, паузира изабране апликације и све враћа кад се игра затвори.
+Set up	Подеси
+Sets fan speeds by temperature	Поставља вентилаторе према температури
+Sets processor rules for apps	Поставља процесорска правила за апликације
+Sets up Audient sound cards	Подешава Audient звучне картице
+Sets up Corsair devices	Подешава Corsair уређаје
+Sets up Elgato button panels	Подешава Elgato табле са тастерима
+Sets up Elgato cameras	Подешава Elgato камере
+Sets up Focusrite sound cards	Подешава Focusrite звучне картице
+Sets up Logitech mice and keyboards	Подешава Logitech мишеве и тастатуре
+Sets up NZXT devices	Подешава NZXT уређаје
+Sets up YubiKeys	Подешава YubiKey кључеве
+Sets up mechanical keyboards	Подешава механичке тастатуре
+Sets up servers from files	Подешава сервере из датотека
+Settings	Подешавања
+Settings for Logitech G devices	Подешавања Logitech G уређаја
+Settings for Razer devices	Подешавања Razer уређаја
+Settings for SteelSeries devices	Подешавања SteelSeries уређаја
+Settings for each game, and background apps pause while you play	Подешавања за сваку игру, а апликације у позадини мирују док играш
+Settings, removed apps and apps from the catalogue	Подешавања, уклоњене апликације и апликације из каталога
+Setup packages of updates already installed.	Инсталациони пакети већ инсталираних исправки.
+Shader cache	Кеш шејдера
+Shared whiteboard	Дељена бела табла
+Shares a folder as a web page	Приказује фасциклу као веб-страницу
+Sharp	Оштро
+Shell Launcher	Shell Launcher
+Shell that works with tables	Љуска која ради са табелама
+Short examples for commands	Кратки примери команди
+Shortcuts	Пречице
+Show in folder	Прикажи у фасцикли
+Shows Linux windows on Windows	Приказује Linux прозоре у Windows-у
+Shows a summary of a Git project	Приказује сажетак Git пројекта
+Shows and blocks each program's connections	Приказује и блокира везе сваког програма
+Shows and controls an Android phone	Приказује Android телефон и управља њиме
+Shows phone notifications	Приказује обавештења са телефона
+Shows the codes of a YubiKey	Приказује кодове са YubiKey-а
+Shows the details of media files	Приказује детаље медијских датотека
+Shows the difference between two files	Приказује разлику између две датотеке
+Shows the night sky	Приказује ноћно небо
+Shows the web traffic of apps	Приказује веб-саобраћај апликација
+Shows web pages inside programs	Приказује веб-странице унутар апликација
+Shows what caused a blue screen	Приказује узрок плавог екрана
+Shows what fills the disk	Приказује шта пуни диск
+Shows what fills the disk in seconds	За неколико секунди приказује шта пуни диск
+Shows what keeps a file locked	Приказује шта држи датотеку заузетом
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Показује одакле долази спора или испрекидана веза. Ако већ твој рутер губи пакете, проблем је код куће, а не код добављача.
+Shows which app uses the network	Приказује која апликација користи мрежу
+Shows which folder is big	Приказује која је фасцикла велика
+Shrinks PNG images	Смањује PNG слике
+Shrinks image files	Смањује датотеке слика
+Side effect	Нежељени ефекат
+Side panel and built-in ad blocker	Бочна трака и уграђено блокирање огласа
+Sign out and back in for some of these.	За неке од ових се одјави и поново пријави.
+Sign-in part for old company programs.	Део пријаве за старе пословне програме.
+Simple TCP/IP services	Једноставне TCP/IP услуге
+Simple audio recording	Једноставно снимање звука
+Simple browser that blocks trackers	Једноставан прегледач који блокира праћење
+Simple image editor with layers	Једноставан уређивач слика са слојевима
+Simple notes on all your devices	Једноставне белешке на свим уређајима
+Simple sound editor	Једноставан уређивач звука
+Simple video editor	Једноставан уређивач видеа
+Sites load a little slower the first time.	Сајтови се први пут учитавају мало спорије.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Уз сервер који брзо одговара сајтови почињу да се отварају раније. Преузимања и ping у играма остају исти.
+Size	Величина
+Skip the privacy questions	Прескочи питања о приватности
+Skip this version	Прескочи ову верзију
+Skipped	Прескочено
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Прескаче провере TPM-а, безбедног покретања и меморије. Microsoft за такве рачунаре не гарантује исправке.
+Small Kubernetes on your PC	Мали Kubernetes на твом рачунару
+Small and simple browser	Мали и једноставан прегледач
+Small helpers for developers	Мали помоћници за програмере
+Small mods for Windows itself	Ситна прилагођавања самог Windows-а
+Small, plain video player	Мали, једноставан видео-плејер
+Smooth	Глатко
+Snapping, shaking and Alt+Tab	Качење, протресање и Alt+Tab
+Snipping Tool	Алатка за исецање
+Some features need a restart, you're told if so.	Неке функције захтевају поновно покретање, у том случају добијаш обавештење.
+Some games with anti-cheat want it on.	Неке игре са заштитом од варања желе да је укључено.
+Some old company programs need it.	Потребан је неким старим пословним програмима.
+Something it depends on couldn't be installed.	Нешто од чега зависи није могло да се инсталира.
+Something went wrong	Нешто је пошло наопако
+Sorts and previews fonts	Разврстава и приказује фонтове
+Sorts large photo collections	Разврстава велике збирке фотографија
+Sound	Звук
+Sound Recorder	Снимач звука
+Sound enhancer with an equaliser	Побољшава звук, са еквилајзером
+Sound library some games ask for	Звучна библиотека коју траже неке игре
+Sound recording and editing	Снимање и уређивање звука
+Source	Извор
+Space bar previews a file	Размакница приказује преглед датотеке
+Speeds up	Убрзава
+Splits and joins PDFs	Дели и спаја PDF-ове
+Splits the terminal into panes	Дели терминал на окна
+Sports	Спорт
+Standard and scientific calculator	Стандардни и научни калкулатор
+Start	Start
+Start and search	Start и претрага
+Start menu layout and where search looks	Распоред Start менија и где претрага тражи
+Start menu shortcut	Пречица у Start менију
+Start over	Почни из почетка
+Start over?	Почети из почетка?
+Starting	Покреће се
+Starting {0} {1}	Покреће се {0} {1}
+Starts a service that listens on port 80.	Покреће услугу која слуша на порту 80.
+Starts the Windows time service and gets the time from its server right away.	Покреће услугу времена система Windows и одмах узима време са сервера.
+Starts the game the same way, without opening RustDebloat.	Покреће игру на исти начин, без отварања RustDebloat-а.
+Starts with Windows	Покреће се са системом Windows
+Startup	Покретање
+Startup and sign-in	Покретање и пријава
+Startup entry	Ставка покретања
+Startup folder	Фасцикла покретања
+Startup impact	Утицај на покретање
+Startup impact is up to date	Утицај на покретање је ажуран
+Startup time	Време покретања
+Startup, services and permissions	Покретање, услуге и дозволе
+Startup, sleep, disk and remote access	Покретање, спавање, диск и удаљени приступ
+Status	Статус
+Steadies video with gyro data	Стабилизује видео помоћу података жироскопа
+Steam game	Steam игра
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam програм за деинсталирање брише и {0} инсталирану игру. Сачуване игре које нису у облаку одлазе са њом.|Steam програм за деинсталирање брише и {0} инсталиране игре. Сачуване игре које нису у облаку одлазе са њима.|Steam програм за деинсталирање брише и {0} инсталираних игара. Сачуване игре које нису у облаку одлазе са њима.
+Sticky Notes	Лепљиве белешке
+Stop after this one	Заустави после овога
+Stop protecting	Престани да штитиш
+Stop waiting	Престани да чекаш
+Stopping after this one	Зауставља се после овога
+Stops the print service, deletes the waiting documents and starts it again.	Зауставља услугу штампања, брише документе на чекању и поново је покреће.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Зауставља услуге ажурирања, склања фасциклу преузимања и фасциклу потписа, па поново покреће услуге. Windows изнова прави обе фасцикле.
+Store	Store
+Store app	Апликација из Store-а
+Store apps	Апликације из Store-а
+Streams games from another PC	Преноси игре са другог рачунара
+Streams music	Музика на мрежи
+Streams music from free sources	Музика из бесплатних извора
+Streams music in high quality	Музика на мрежи у високом квалитету
+Streams your own films at home	Твоји филмови на сваком екрану код куће
+Strong	Јако
+Studio tool for 2D animation	Студијски алат за 2D анимацију
+Subversion in the right-click menu	Subversion у менију десног клика
+Suggested for removal	Предложено за уклањање
+Suggested for this PC	Предлози за овај рачунар
+Suggestions for this PC, picked from its hardware and what you use	Предлози за овај рачунар, изабрани према хардверу и ономе што користиш
+Surface device settings	Подешавања Surface уређаја
+Switches between Node.js versions	Мења верзије Node.js-а
+Switches between tool versions	Мења верзије алата
+Switches light and dark by the hour	Мења светлу и тамну тему према времену
+Switches speakers with a shortcut	Мења звучнике пречицом на тастатури
+Synchronise the clock	Синхронизуј сат
+Syncs files with a company server. No use at home.	Синхронизује датотеке са сервером фирме. Код куће не служи ничему.
+Syncs folders between devices without a cloud	Синхронизује фасцикле између уређаја без облака
+Syncs with your own server	Синхронизује са твојим сервером
+Sysmon	Sysmon
+System	Систем
+System Information	Информације о систему
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Замењене системске датотеке. Користи DISM, траје 5 до 20 минута.
+System monitor in the terminal	Надзор система у терминалу
+System properties	Својства система
+System registry	Регистратор система
+System registry, 32-bit	Регистратор система, 32-битни
+TFTP client	TFTP клијент
+Tabs live in a side bar with spaces	Картице са стране, са просторима
+Tabs, panels and shortcuts are all adjustable	Картице, окна и пречице потпуно по твом
+Takes	Траје
+Takes about a minute. Last one: {0}	Траје око минут. Последње: {0}
+Takes about a minute. Settings can be undone without it.	Траје око минут. Подешавања могу да се опозову и без ње.
+Takes effect	Ступа на снагу
+Task Manager with far more detail	Управљач задатака са много више детаља
+Task automation	Аутоматизација задатака
+Taskbar	Трака задатака
+Taskbar buttons, windows and notifications	Дугмад траке задатака, прозори и обавештења
+Taskbar shortcut	Пречица на траци задатака
+Taskbar, Start and window switcher in Rust	Трака задатака, Start и измењивач прозора у Rust-у
+Taskbars and wallpapers for several monitors	Траке задатака и позадине за више монитора
+Tasks for teams	Задаци за тимове
+Teaches programming to children	Учи децу да програмирају
+Team chat sorted by topic	Тимско ћаскање по темама
+Team chat you can host yourself	Тимско ћаскање на сопственом серверу
+Teams (personal)	Teams (лични)
+Technical details	Технички детаљи
+Telegram client with extra options	Telegram клијент са додатним подешавањима
+Tells you if a Windows update turns something back on.	Јавља ако Windows исправка нешто поново укључи.
+Telnet client	Telnet клијент
+Temperatures, fans and voltages	Температуре, вентилатори и напони
+Temperatures, voltages and fans	Температуре, напони и вентилатори
+Temporary files	Привремене датотеке
+Terminal and files over SSH	Терминал и датотеке преко SSH-а
+Terminal drawn by the graphics card	Терминал који црта графичка картица
+Terminal editor that works without setup	Уређивач у терминалу, ради без подешавања
+Terminal with AI and blocks	Терминал са AI-јем и блоковима
+Terminal with add-ons	Терминал са додацима
+Terminal with tabs	Терминал са картицама
+Terminal with tabs and SSH	Терминал са картицама и SSH-ом
+Terminal with tabs and splits	Терминал са картицама и окнима
+Tessellation	Теселација
+Test	Тест
+Test again	Тестирај поново
+Tests stability under full load	Испитује стабилност под пуним оптерећењем
+Tests the graphics card under full load	Испитује графичку картицу под пуним оптерећењем
+Tests web APIs	Испитује веб API-је
+Tests web APIs, works offline	Испитује веб API-је, ради без интернета
+Tests your router, the internet and any address you type	Тестира твој рутер, интернет и било коју адресу коју унесеш
+Text and interface size	Величина текста и интерфејса
+Text editor	Уређивач текста
+Text editor with tabs	Уређивач текста са картицама
+Text editor you can reprogram	Уређивач текста који можеш да препрограмираш
+Texture filtering	Филтрирање текстура
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS овог рачунара не може да се отвори из система Windows. Користи тастер који се приказује при покретању.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Програм за деинсталирање Edge-а се зауставио са кодом {0}, Edge је још ту.
+The ISO is ready	ISO је спреман
+The NVIDIA driver refused the change (code {0}).	NVIDIA управљачки програм је одбио измену (код {0}).
+The NVIDIA driver wants administrator rights for this.	NVIDIA управљачки програм за ово тражи администраторска права.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Програм за деинсталирање OneDrive-а је вратио код {0}, али OneDrive је још инсталиран.
+The PC has to restart before this can be installed.	Рачунар мора поново да се покрене пре ове инсталације.
+The PC restarts 30 seconds after you confirm. Save your work first.	Рачунар се поново покреће 30 секунди након потврде. Прво сачувај свој рад.
+The PC restarts in 30 seconds	Рачунар се поново покреће за 30 секунди
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGet каталог није доступан. Ако се то понавља, користи Поново инсталирај WinGet у одељку Функције и поправка.
+The Windows 10 menu, your own programs and lines you don't need	Мени из система Windows 10, твоји програми и редови који ти не требају
+The Windows image is healthy.	Слика система Windows је исправна.
+The Windows image was repaired.	Слика система Windows је поправљена.
+The administrator part stopped early (code {0}).	Администраторски део се прерано зауставио (код {0}).
+The app loads a little slower the first time.	Апликација се први пут учитава мало спорије.
+The base for WSL 2 and Android emulators.	Основа за WSL 2 и Android емулаторе.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Одлази сам прегледач. WebView2 остаје, а обележивачи и лозинке остају на диску.
+The browser that comes with Windows	Прегледач који стиже уз Windows
+The built-in Remote Desktop stays	Уграђена Удаљена радна површина остаје
+The classic music player	Класични музички плејер
+The commands mount, showmount and nfsadmin.	Команде mount, showmount и nfsadmin.
+The disk is full.	Диск је пун.
+The download address answered with error {0}.	Адреса за преузимање је одговорила грешком {0}.
+The download broke off, error {0}. Check the internet connection.	Преузимање је прекинуто, грешка {0}. Провери интернет везу.
+The download broke off. Check the internet connection.	Преузимање је прекинуто. Провери интернет везу.
+The downloaded archive couldn't be opened.	Преузета архива није могла да се отвори.
+The downloaded file didn't pass the security check, so it wasn't opened.	Преузета датотека није прошла безбедносну проверу, па није отворена.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Преузета датотека није она која је проверена, па није отворена. Издавач ју је можда управо ажурирао, покушај касније.
+The driver goes back to how it was before RustDebloat.	Управљачки програм се враћа на стање пре RustDebloat-а.
+The driver is set up for speed.	Управљачки програм је подешен за брзину.
+The driver is set up for the best picture.	Управљачки програм је подешен за најбољу слику.
+The driver uses its own values.	Управљачки програм користи сопствене вредности.
+The extras in Edge, Chrome, Brave and Firefox	Додаци у прегледачима Edge, Chrome, Brave и Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Прво мерење, од {0}, замењује се садашњим стањем рачунара.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Први део увек ради. Остало ради кад игру покренеш помоћу Играј или пречице и престаје кад се затвори.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Фасциклу {0} није направио администратор. Погледај шта је унутра и избриши је.
+The game goes first when background apps want the processor too.	Игра има предност кад и апликације у позадини желе процесор.
+The graphics driver didn't answer.	Управљачки програм графике није одговорио.
+The graphics driver refused the change (code {0}).	Управљачки програм графике је одбио измену (код {0}).
+The group that DirectPlay belongs to.	Група којој припада DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	Историја се чува, па подешавања можеш да опозовеш и ако га поново инсталираш.
+The leftover record is damaged	Запис о остацима је оштећен
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Листа се празни. Подешавања остају каква јесу и још можеш да их опозовеш на њиховим страницама.
+The list opens by itself in a few seconds.	Листа се сама отвара за неколико секунди.
+The most customizable file manager	Менаџер датотека са највише подешавања
+The most frames a game may draw per second	Највише кадрова које игра сме да нацрта у секунди
+The most widely used browser	Најкоришћенији прегледач
+The new ISO file isn't complete.	Нова ISO датотека није потпуна.
+The newest Node.js	Најновији Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Најновије издање се преузима са странице пројекта, пореди са тамошњим контролним збиром и покреће.
+The newest versions are installed. Installing means you accept each app's licence terms.	Инсталирају се најновије верзије. Инсталирањем прихваташ услове лиценце сваке апликације.
+The old F8 menu, registry backup, restart into the BIOS	Стари F8 мени, копија регистратора, покретање у BIOS
+The old page for printers and connected devices	Стара страница за штампаче и повезане уређаје
+The old player from Windows 7. Some games open their videos with it.	Стари плејер из система Windows 7. Неке игре њиме отварају видео-снимке.
+The old script editor. No longer developed.	Стари уређивач скрипти. Више се не развија.
+The old settings window with every classic page	Стари прозор подешавања са свим класичним страницама
+The old uninstall list	Стара листа за деинсталирање
+The open source base of Chrome	Отворена основа Chrome-а
+The part of the NFS client that connects drives.	Део NFS клијента који повезује дискове.
+The plan file changed after permission was given, stopped for safety.	Датотека плана је промењена након давања дозволе, заустављено због безбедности.
+The program is open. Close it and try again.	Програм је отворен. Затвори га и покушај поново.
+The program is open. Close it before removing.	Програм је отворен. Затвори га пре уклањања.
+The program is open. It is skipped unless you close it.	Програм је отворен. Прескаче се ако га не затвориш.
+The program no longer appears to be installed.	Изгледа да програм више није инсталиран.
+The program stays, it just won't start with Windows.	Програм остаје, само се не покреће са системом Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Издавач је повукао ову верзију, а WinGet још не зна за нову. Покушај за неколико дана.
+The same as Suggested for this PC on Home	Исто као Предлози за овај рачунар на Почетној
+The settings you applied stay as they are. To turn them back, undo them in History first.	Примењена подешавања остају каква јесу. Ако желиш да их вратиш, прво их опозови у Историји.
+The ssh and scp commands for connecting to servers.	Команде ssh и scp за повезивање са серверима.
+The sync app goes. Your OneDrive folder and its files stay.	Одлази апликација за синхронизацију. Фасцикла OneDrive и њене датотеке остају.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Програм за деинсталирање се затворио са кодом {0}, али програм је још инсталиран. Ако није било отказивања, затвори програм и покушај поново.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Програм за деинсталирање није завршио за 10 минута, можда још ради.
+The uninstaller said it was done but Edge is still there.	Програм за деинсталирање је јавио да је готов, али Edge је још ту.
+The update history list in Settings starts empty. Installed updates stay.	Историја ажурирања у Подешавањима почиње празна. Инсталиране исправке остају.
+The whole folder goes to the Recycle Bin: {0}	Цела фасцикла иде у Корпу за отпатке: {0}
+Then you pick which of its leftovers to delete.	Затим бираш које остатке да избришеш.
+There is no NVIDIA driver on this PC.	На овом рачунару нема NVIDIA управљачког програма.
+There is no internet connection.	Нема интернет везе.
+There is no version of it for this PC.	За овај рачунар нема његове верзије.
+There isn't enough memory.	Нема довољно меморије.
+They are answered with no.	На њих се одговара са не.
+Things that interrupt games or affect frame rate	Ствари које прекидају игре или утичу на број кадрова
+This PC	Овај рачунар
+This doesn't bring back removed apps.	Ово не враћа уклоњене апликације.
+This isn't a RustDebloat file.	Ово није RustDebloat датотека.
+This isn't a Windows 10 or 11 install ISO.	Ово није инсталациони ISO за Windows 10 или 11.
+This isn't a network backup of RustDebloat.	Ово није RustDebloat копија мреже.
+This isn't a program list of RustDebloat.	Ово није RustDebloat листа програма.
+This name is already in the list.	Овај назив је већ на листи.
+This program can't be added.	Овај програм не може да се дода.
+This wasn't set with RustDebloat, so it stays.	Ово није подешено помоћу RustDebloat-а, па остаје.
+Thumbnail cache	Кеш сличица
+Thunderbird with extra fixes	Thunderbird са додатним поправкама
+Tiles windows by itself	Сам слаже прозоре један до другог
+Tiling window manager by shortcut	Слаже прозоре пречицама на тастатури
+Time zone and internet time	Временска зона и интернет време
+Timed out	Време је истекло
+Tiny and quick PDF reader	Сићушан и брз PDF читач
+Tips	Савети
+To be deleted from disk	Брише се са диска
+To-do list	Списак задатака
+To-do list on all your devices	Списак задатака на свим уређајима
+To-do list with time tracking	Списак задатака са мерењем времена
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Сутрашњи Chrome, може да буде нестабилан
+Tools	Алатке
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Алатке: брзина DNS-а, ping, HOSTS датотека, копија мреже, листа програма и Windows ISO
+Tor Browser's protection without the Tor network	Заштита Tor Browser-а без мреже Tor
+Torrent client with add-ons	Торент клијент са додацима
+Torrent client without ads	Торент клијент без огласа
+Traffic priorities for server network cards.	Приоритети саобраћаја за серверске мрежне картице.
+Translates selected text and screenshots	Преводи изабрани текст и снимке екрана
+Translates text	Преводи текст
+Translator	Преводилац
+Travel	Путовања
+Try again	Покушај поново
+Tunes laptop processors	Подешава процесоре лаптопова
+Turn off	Искључи
+Turn off again	Поново искључи
+Turn off full screen optimisations	Искључи оптимизације целог екрана
+Turn off {0}	Искључи {0}
+Turn off {0} feature|Turn off {0} features	Искључи {0} функцију|Искључи {0} функције|Искључи {0} функција
+Turn off {0} program|Turn off {0} programs	Искључи {0} програм|Искључи {0} програма|Искључи {0} програма
+Turn on	Укључи
+Turn on {0}	Укључи {0}
+Turn on {0} feature|Turn on {0} features	Укључи {0} функцију|Укључи {0} функције|Укључи {0} функција
+Turn on {0} program|Turn on {0} programs	Укључи {0} програм|Укључи {0} програма|Укључи {0} програма
+Turned back on: {0}	Поново укључено: {0}
+Turning off	Искључује се
+Turning on	Укључује се
+Turning the watch off	Искључује се надзор
+Turning the watch on	Укључује се надзор
+Turns in-game chat into text	Претвара ћаскање у игри у текст
+Turns off ads and telemetry, nothing you use daily goes missing.	Искључује огласе и телеметрију, ништа што свакодневно користиш не нестаје.
+Turns off interruptions, recording and background work during games.	Искључује прекиде, снимање и рад у позадини током игре.
+Turns speech into text on your PC	Претвара говор у текст на твом рачунару
+Twitch chat client	Клијент за Twitch ћаскање
+Two-step codes with a backup	Кодови за пријаву у два корака са резервном копијом
+Type	Тип
+Type a site name, or an address and a name.	Унеси назив сајта или адресу и име.
+Type the address in numbers, for example 9.9.9.9.	Унеси адресу бројевима, на пример 9.9.9.9.
+Types long text from a short word	Уписује дуги текст из кратке речи
+Types saved texts for you	Уписује сачуване текстове уместо тебе
+Types what you say	Уписује оно што кажеш
+Undo	Опозови
+Undo all	Опозови све
+Undo {0} setting|Undo {0} settings	Опозови {0} подешавање|Опозови {0} подешавања|Опозови {0} подешавања
+Undo: {0}	Опозови: {0}
+Undoing	Опозива се
+Undone	Опозвано
+Unexpected location	Неочекивана локација
+Unexpected location, left alone: {0}	Неочекивана локација, није дирано: {0}
+Unexpected uninstall command: {0}	Неочекивана команда за деинсталирање: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Деинсталирај
+Uninstall RustDebloat	Деинсталирај RustDebloat
+Uninstall apps	Деинсталирај апликације
+Uninstall {0}	Деинсталирај {0}
+Uninstall {0} app|Uninstall {0} apps	Деинсталирај {0} апликацију|Деинсталирај {0} апликације|Деинсталирај {0} апликација
+Uninstaller	Програм за деинсталирање
+Uninstaller is outside Program Files: {0}	Програм за деинсталирање је ван фасцикле Program Files: {0}
+Uninstaller isn't where expected: {0}	Програм за деинсталирање није на очекиваном месту: {0}
+Uninstalling	Деинсталира се
+Unity game engine versions	Верзије мотора за игре Unity
+Unix and Linux computers print through this PC.	Unix и Linux рачунари штампају преко овог рачунара.
+Unknown	Непознато
+Unknown cleanup	Непознато чишћење
+Unknown program: {0}	Непознат програм: {0}
+Unlimited	Неограничено
+Unselect all	Поништи избор свега
+Unselect leftovers	Поништи избор остатака
+Update	Ажурирај
+Update RustDebloat to {0}	Ажурирај RustDebloat на {0}
+Update available	Доступна је исправка
+Update to {0}	Ажурирај на {0}
+Update watch	Надзор исправки
+Update {0}	Ажурирај {0}
+Update {0} app|Update {0} apps	Ажурирај {0} апликацију|Ажурирај {0} апликације|Ажурирај {0} апликација
+Updates	Исправке
+Updates drivers on Dell PCs	Ажурира управљачке програме на Dell рачунарима
+Updates drivers on Lenovo PCs	Ажурира управљачке програме на Lenovo рачунарима
+Updates kept to send to other PCs.	Исправке које се чувају за слање другим рачунарима.
+Updating RustDebloat	Ажурира се RustDebloat
+Updating apps	Ажурирају се апликације
+Updating {0}	Ажурира се {0}
+Use the fast graphics card	Користи брзу графичку картицу
+Use the same switch, or Undo in History.	Користи исти прекидач или Опозови у Историји.
+Use this DNS	Користи овај DNS
+Used by Git for very large repositories.	Користи га Git за веома велика спремишта.
+Used to load firmware onto routers.	Служи за учитавање фирмвера на рутере.
+User accounts	Кориснички налози
+User registry	Регистратор корисника
+VPN	VPN
+VPN client of AirVPN	VPN клијент за AirVPN
+VPN on your own server	VPN на сопственом серверу
+VPN with a free plan	VPN са бесплатним планом
+VPN without an account	VPN без налога
+VPN without an e-mail address	VPN без адресе е-поште
+VS Code without Microsoft telemetry	VS Code без Microsoft телеметрије
+VS Code-based editor with AI	Уређивач са AI-јем на основи VS Code-а
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorant заштита од варања. Игра се можда неће покренути ако је ово искључено.
+Values it changes	Вредности које мења
+Values restored by undo	Вредности које враћа опозив
+Values that will change	Вредности које ће се променити
+Vector animation	Векторска анимација
+Vector drawing	Векторско цртање
+Version	Верзија
+Version control	Управљање верзијама
+Version control that works with Git	Управљање верзијама које ради са Git-ом
+Version {0}	Верзија {0}
+Version {0}, you have {1}	Верзија {0}, ти имаш {1}
+Very fast Python package manager	Веома брз менаџер Python пакета
+Very fast image viewer	Веома брз приказивач слика
+Very fast text editor	Веома брз уређивач текста
+Very large	Веома велико
+Video	Видео
+Video editor	Уређивач видеа
+Video meetings	Видео-састанци
+Video meetings without an account	Видео-састанци без налога
+Video player	Видео-плејер
+Video player driven by the keyboard	Видео-плејер којим се управља тастатуром
+Video player that remembers every setting	Видео-плејер који памти свако подешавање
+Video player with many settings	Видео-плејер са пуно подешавања
+Videos	Видео-снимци
+Views and edits databases	Преглед и уређивање база података
+Views and sorts almost every image format	Прегледа и разврстава готово сваку слику
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Виртуелни рачунари из датотека
+Virtual machines from the command line	Виртуелни рачунари из командне линије
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox и VMware постају спорији, а неке заштите од варања се буне.
+VirtualBox and VMware get slower while it's on.	VirtualBox и VMware су спорији док је укључено.
+Virtualization	Виртуелизација
+Voice servers with low delay	Гласовни сервери са малим кашњењем
+Voice, text and screen sharing with friends	Глас, текст и дељење екрана са пријатељима
+Voicemeeter with the most channels	Voicemeeter са највише канала
+Volume for each program from the tray	Јачина звука сваког програма из области обавештења
+WMIC command	Команда WMIC
+Waiting	Чекање
+Waiting for the Windows permission prompt	Чека се Windows упит за дозволу
+WannaCry spread through this. Turn it off again once you're done.	Овуда се ширио WannaCry. Искључи га кад завршиш.
+Warmer screen colours at night	Топлије боје екрана ноћу
+Watch films in sync with friends	Филмови са пријатељима у исто време
+Watch is off	Надзор је искључен
+Watch is on	Надзор је укључен
+Watches the health of drives	Пази на здравље дискова
+Weather	Време
+Web server (IIS)	Веб-сервер (IIS)
+Web-based mail with ads	Веб-пошта са огласима
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Изгледа да нема ни WebView2. Ако се неке апликације не отварају, поново га инсталирај са microsoft.com.
+Webcam app	Апликација за веб-камеру
+What Windows and Microsoft apps collect about you	Шта Windows и Microsoft апликације прикупљају о теби
+What it does	Шта ради
+What it's for	Чему служи
+What this PC's BIOS is set to, and a restart straight into it	Како је подешен BIOS овог рачунара и поновно покретање право у њега
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Оно што изабереш иде у Корпу за отпатке, простор се ослобађа кад је испразниш.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Оно што је овде никад се не бира, не уклања и не мења, а чишћење не дира ове фасцикле. За додавање укључи Заштити у детаљима апликације или подешавања. Сопствени програм за деинсталирање неког програма не зна за ову листу.
+What's new	Шта је ново
+When GitHub is busy, you see when to try again and new versions are still found	Кад је GitHub заузет, видиш када да покушаш поново, а нове верзије се ипак проналазе
+When and how updates arrive	Када и како стижу исправке
+When removed	Кад се уклони
+When turned off	Кад се искључи
+When turned on	Кад се укључи
+Whether frames wait for the screen	Да ли кадрови чекају екран
+Whether the card may slow down during a game	Да ли картица сме да успори током игре
+Which program uses the CPU, disk and network	Који програм користи CPU, диск и мрежу
+While you play	Док играш
+Whiteboard for teaching	Табла за наставу
+Whole Windows shell in Rust: taskbar, files, search	Цела Windows љуска у Rust-у: трака задатака, датотеке, претрага
+Widget content	Садржај виџета
+Widget panel	Табла виџета
+Widget platform	Платформа виџета
+Widgets	Виџети
+Wikipedia without internet	Википедија без интернета
+Will be applied	Примениће се
+Will be cleaned	Очистиће се
+Will be installed	Инсталираће се
+Will be removed	Уклониће се
+Will be removed from startup	Уклониће се из покретања
+Will be turned off	Искључиће се
+Will be turned on	Укључиће се
+Will be undone	Опозваће се
+Will be updated	Ажурираће се
+Win+G panel and clip recording	Табла Win+G и снимање исечака
+Win+Shift+S relies on it	Win+Shift+S зависи од њега
+WinGet isn't on this PC	WinGet није на овом рачунару
+WinGet isn't on this PC.	WinGet није на овом рачунару.
+WinGet stopped with error {0}.	WinGet се зауставио са грешком {0}.
+WinGet, Microsoft's app catalogue	WinGet, Microsoft-ов каталог апликација
+Window for Git	Прозор за Git
+Window for Kubernetes	Прозор за Kubernetes
+Window for MongoDB	Прозор за MongoDB
+Window for MySQL	Прозор за MySQL
+Window for Neovim with smooth scrolling	Прозор за Neovim са глатким померањем
+Window for PostgreSQL	Прозор за PostgreSQL
+Window for Syncthing	Прозор за Syncthing
+Window for WinGet and other package managers	Прозор за WinGet и друге менаџере пакета
+Window for yt-dlp	Прозор за yt-dlp
+Window layouts, colour picker, key remapping	Распореди прозора, пипета за боје, пресликавање тастера
+Windows 10 look	Изглед система Windows 10
+Windows 10 or 11 ISO	ISO за Windows 10 или 11
+Windows Firewall	Windows заштитни зид
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Стари Windows Media Player
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows подсистем за Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows није могао да преузме потребне датотеке. Провери интернет везу и да Windows Update није искључен.
+Windows couldn't open this ISO file.	Windows није могао да отвори ову ISO датотеку.
+Windows default: {0}	Подразумевано у систему Windows: {0}
+Windows didn't accept the change	Windows није прихватио измену
+Windows didn't list its features.	Windows није навео своје функције.
+Windows didn't remove it	Windows га није уклонио
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows није рекао где су твоје личне фасцикле, па ништа није избрисано.
+Windows doesn't allow this account name.	Windows не дозвољава ово име налога.
+Windows doesn't start the game on the power saving one.	Windows не покреће игру на штедљивој картици.
+Windows feature	Windows функција
+Windows forgets the site addresses it remembered and asks for them again.	Windows заборавља запамћене адресе сајтова и поново их тражи.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows још није измерио ниједну пријаву. Поново покрени рачунар и покушај опет.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows се инсталира са мање питања и већ је подешен при првој пријави.
+Windows introduction	Увод у Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows опет чува копију регистратора у System32\config\RegBack. Подразумевано искључено од 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows гледа овде пре него што пита DNS. Унеси сајт да га блокираш или адресу и име.
+Windows may ask for permission again for some of them.	Windows за неке може поново да тражи дозволу.
+Windows may download the files it needs from Windows Update.	Windows може да преузме потребне датотеке преко Windows Update-а.
+Windows music and video player	Windows плејер музике и видеа
+Windows search reads the text in scanned fax and TIFF files.	Windows претрага чита текст у скенираним факсовима и TIFF датотекама.
+Windows settings	Подешавања система Windows
+Windows startup	Покретање система Windows
+Windows temp folder	Фасцикла temp система Windows
+Windows throws the index away and builds it again in the background.	Windows одбацује индекс и поново га прави у позадини.
+Windows troubleshooters use it	Користе га Windows алатке за решавање проблема
+Windows turned these back on: {0}.	Windows је поново укључио следеће: {0}.
+Windows will ask for permission once.	Windows ће једном тражити дозволу.
+With side effects	Са нежељеним ефектима
+Without it Minecraft and Game Pass games won't open	Без њега се не отварају Minecraft и игре из Game Pass-а
+Without it games with Xbox sign-in can't open invites	Без њега игре са Xbox пријавом не могу да отварају позивнице
+Won't work without it: {0}.	Без овога неће радити: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, треба лиценца
+Work Folders	Радне фасцикле
+Work and personal meetings	Пословни и лични састанци
+Works on several Git branches at once	Ради на више Git грана одједном
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Добро је урадити пре форматирања или испробавања мрежних подешавања, да их не уносиш поново.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Запиши га на USB диск и покрени рачунар са њега. Инсталација брише само диск који тамо изабереш.
+Writes change lists from Git	Пише спискове измена из Git-а
+Writes every program start and connection to the event log.	Записује свако покретање програма и сваку везу у евиденцију догађаја.
+Writes images to USB and SD cards	Уписује слике дискова на USB стикове и SD картице
+Writes sheet music	Пише ноте
+Writes systems for Raspberry Pi	Уписује системе за Raspberry Pi
+Writing for studies and research	Писање за школу и истраживање
+Written in Rust	Написано у Rust-у
+XMPP chat client	Клијент за XMPP ћаскање
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Инсталиране су Xbox игре: Xbox апликације и услуге остају
+Xbox in-game overlay	Xbox прозорче у игри
+Xbox in-game windows	Xbox прозори у игри
+Xbox sign-in	Xbox пријава
+Xbox speech to text	Xbox говор у текст
+Yes	Да
+You added this game	Ова игра је твој додатак
+You already have a preset with this name.	Већ имаш скуп подешавања са тим називом.
+You can change it later in Options.	Касније можеш да га промениш у Опцијама.
+You can find it in the Start menu. It tells you when a new version is out.	Наћи ћеш га у Start менију. Јавља кад изађе нова верзија.
+You cancelled it, or permission wasn't given.	Отказано је или дозвола није дата.
+You cancelled, the program is still installed.	Отказано је, програм је још инсталиран.
+You have Xbox games installed, they need this.	Имаш инсталиране Xbox игре, потребно им је ово.
+You have a printer set up, it would stop printing.	Имаш подешен штампач, престао би да штампа.
+You have the newest version.	Имаш најновију верзију.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Имаш {0}. Нова се преузима са GitHub-а, пореди са тамошњим контролним збиром и отвара уместо ове.
+You play games: the gaming settings are in	Играш игре: подешавања за играње су укључена
+You stopped it. The rest wasn't installed.	Заустављено је. Остало није инсталирано.
+You stopped waiting, the uninstaller may still be running.	Чекање је прекинуто, програм за деинсталирање можда још ради.
+YouTube Music in its own window	YouTube Music у сопственом прозору
+YouTube without ads or an account	YouTube без огласа и налога
+Your DNS	Твој DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Твоја HOSTS датотека је веома дугачка листа. Уреди је радије у Notepad-у.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Адресе, DNS, прокси и HOSTS датотека иду у једну датотеку. Касније је отвори овде да их вратиш.
+Your devices in one private network	Твоји уређаји у једној приватној мрежи
+Your files are no longer backed up to the cloud.	Твоје датотеке се више не копирају у облак.
+Your files are still there: {0}	Твоје датотеке су још ту: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Произвођач не описује ниједан начин да се то уради из система Windows. На силу може да остане рачунар који се не покреће, па RustDebloat само чита.
+Your own	Твоје
+Your own film library on every device	Твоји филмови на сваком уређају
+Your own plan comes back when the game closes.	Твој план се враћа кад се игра затвори.
+Your own programs in the menu	Твоји програми у менију
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Твоји програми у менију десног клика. У систему Windows 11 су под Прикажи још опција, осим ако користиш класични мени.
+Your own shortcuts and small scripts	Сопствене пречице на тастатури и мале скрипте
+Your preset, {0}	Твој скуп подешавања, {0}
+Your router	Твој рутер
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Фасцикла {0} је унутар OneDrive-а. Прво заустави прављење резервне копије у подешавањима OneDrive-а да се датотеке врате на своје место.
+Zig language	Језик Zig
+Zooms and draws during presentations	Увећава и црта током презентација
+adb and fastboot for Android	adb и fastboot за Android
+already {0}	већ {0}
+and {0} more	и још {0}
+automatic	аутоматски
+checking	проверава се
+delayed	одложено
+disk cleanup	чишћење диска
+driver default	подразумевано у управљачком програму
+empty	празно
+example.com, or 192.168.1.5 nas	example.com или 192.168.1.5 nas
+high	високо
+jitter {0}	jitter {0}
+low	ниско
+manual	ручно
+measuring	мери се
+medium	средње
+no answer	нема одговора
+none	ниједно
+not noticeable	не примећује се
+not on this PC	није на овом рачунару
+not open	није отворено
+not with this tool	не овом алатком
+off	искључено
+on	укључено
+pauses {0} app|pauses {0} apps	паузира {0} апликацију|паузира {0} апликације|паузира {0} апликација
+since {0}	од {0}
+system	систем
+the name doesn't match the program, look inside first	назив не одговара програму, прво погледај унутра
+this may be the only copy of your data	ово је можда једина копија твојих података
+unreadable	нечитљиво
+was {0}	било је {0}
+your game saves may be here	овде су можда твоје сачуване игре
+{0} (file missing)	{0} (датотека недостаје)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} модул на {2} MT/s|{0} GB, {1} модула на {2} MT/s|{0} GB, {1} модула на {2} MT/s
+{0} Windows feature|{0} Windows features	{0} Windows функција|{0} Windows функције|{0} Windows функција
+{0} and {1} more	{0} и још {1}
+{0} app installed|{0} apps installed	{0} апликација инсталирана|{0} апликације инсталиране|{0} апликација инсталирано
+{0} app to install|{0} apps to install	{0} апликација за инсталирање|{0} апликације за инсталирање|{0} апликација за инсталирање
+{0} app to remove|{0} apps to remove	{0} апликација за уклањање|{0} апликације за уклањање|{0} апликација за уклањање
+{0} app to update|{0} apps to update	{0} апликација за ажурирање|{0} апликације за ажурирање|{0} апликација за ажурирање
+{0} app uninstalled|{0} apps uninstalled	{0} апликација деинсталирана|{0} апликације деинсталиране|{0} апликација деинсталирано
+{0} app updated|{0} apps updated	{0} апликација ажурирана|{0} апликације ажуриране|{0} апликација ажурирано
+{0} applied	Примењено: {0}
+{0} apps, {1} on this PC	Апликације: {0}, на овом рачунару: {1}
+{0} app|{0} apps	{0} апликација|{0} апликације|{0} апликација
+{0} can be freed: {1}	Може да се ослободи {0}: {1}
+{0} can't be removed right now	{0} тренутно не може да се уклони
+{0} change made|{0} changes made	{0} измена направљена|{0} измене направљене|{0} измена направљено
+{0} change|{0} changes	{0} измена|{0} измене|{0} измена
+{0} cleanup	Чишћење: {0}
+{0} document deleted|{0} documents deleted	{0} документ избрисан|{0} документа избрисана|{0} докумената избрисано
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} описује како да се промене на пословним рачунарима, али се разликује по моделу, па RustDebloat само чита.
+{0} done, the rest stopped	Готово: {0}, остало је заустављено
+{0} done, {1} failed	Готово: {0}, неуспело: {1}
+{0} entry|{0} entries	{0} ставка|{0} ставке|{0} ставки
+{0} features on	Укључене функције: {0}
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} датотека није могла да се избрише, можда је користи други програм.|{0} датотеке нису могле да се избришу, можда их користи други програм.|{0} датотека није могло да се избрише, можда их користи други програм.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} датотека је само у облаку и неће се отворити на овом рачунару. Прво кликни десним тастером на фасциклу и изабери 'Увек задржи на овом уређају' или је преузми са onedrive.com.|{0} датотеке су само у облаку и неће се отворити на овом рачунару. Прво кликни десним тастером на фасциклу и изабери 'Увек задржи на овом уређају' или их преузми са onedrive.com.|{0} датотека је само у облаку и неће се отворити на овом рачунару. Прво кликни десним тастером на фасциклу и изабери 'Увек задржи на овом уређају' или их преузми са onedrive.com.
+{0} file type entry|{0} file type entries	{0} ставка типа датотеке|{0} ставке типа датотеке|{0} ставки типа датотеке
+{0} file|{0} files	{0} датотека|{0} датотеке|{0} датотека
+{0} firewall rule|{0} firewall rules	{0} правило заштитног зида|{0} правила заштитног зида|{0} правила заштитног зида
+{0} free	Слободно {0}
+{0} free of {1}	Слободно {0} од {1}
+{0} freed	Ослобођено {0}
+{0} freed, {1} files in use were left	Ослобођено {0}, остављене датотеке у употреби: {1}
+{0} game|{0} games	{0} игра|{0} игре|{0} игара
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	На {0} су грешке које захтевају поновно покретање. Покрени chkdsk {0} /spotfix као администратор.
+{0} installed	Инсталирано: {0}
+{0} is a link, not safe.	{0} је веза, није безбедно.
+{0} is on your protection list, left alone	{0} је на твојој листи заштите, није дирано
+{0} is protected	{0} је заштићено
+{0} is set up: printing stays on	Подешен је {0}: штампање остаје укључено
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} ставка избрисана, {1} је у Корпи за отпатке.|{0} ставке избрисане, {1} је у Корпи за отпатке.|{0} ставки избрисано, {1} је у Корпи за отпатке.
+{0} item deleted.|{0} items deleted.	{0} ставка избрисана.|{0} ставке избрисане.|{0} ставки избрисано.
+{0} item selected, {1}|{0} items selected, {1}	{0} ставка изабрана, {1}|{0} ставке изабране, {1}|{0} ставки изабрано, {1}
+{0} item selected|{0} items selected	{0} ставка изабрана|{0} ставке изабране|{0} ставки изабрано
+{0} item under 1 MB|{0} items under 1 MB	{0} ставка испод 1 MB|{0} ставке испод 1 MB|{0} ставки испод 1 MB
+{0} item|{0} items	{0} ставка|{0} ставке|{0} ставки
+{0} left	Преостало {0}
+{0} left nothing behind	{0} није оставио ништа
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} остатак уклоњених програма|{0} остатка уклоњених програма|{0} остатака уклоњених програма
+{0} leftovers	Остаци: {0}
+{0} leftovers: {1}	Остаци за {0}: {1}
+{0} line|{0} lines	{0} ред|{0} реда|{0} редова
+{0} may use it too	Можда га користи и {0}
+{0} min {1} s	{0} мин {1} с
+{0} moved to the Recycle Bin	{0} премештено у Корпу за отпатке
+{0} ms	{0} мс
+{0} of {1}	{0} од {1}
+{0} of {1} changed	Промењено {0} од {1}
+{0} older lines aren't shown, they stay in the file.	Старији редови који се не приказују: {0}, остају у датотеци.
+{0} on	Укључено: {0}
+{0} on, {1} off	Укључено: {0}, искључено: {1}
+{0} paused	Паузирано: {0}
+{0} program is missing|{0} programs are missing	Недостаје {0} програм|Недостају {0} програма|Недостаје {0} програма
+{0} program turned off|{0} programs turned off	{0} програм искључен|{0} програма искључена|{0} програма искључено
+{0} program turned on|{0} programs turned on	{0} програм укључен|{0} програма укључена|{0} програма укључено
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Инсталирани програми: {0}, WinGet може да их врати {1}. Сачувај листу, па је након форматирања отвори да инсталираш оно што недостаје.
+{0} programs, was {1}	Програми: {0}, раније {1}
+{0} program|{0} programs	{0} програм|{0} програма|{0} програма
+{0} removed	Уклоњено: {0}
+{0} result|{0} results	{0} резултат|{0} резултата|{0} резултата
+{0} s	{0} с
+{0} selected	Изабрано: {0}
+{0} setting applied|{0} settings applied	{0} подешавање примењено|{0} подешавања примењена|{0} подешавања примењено
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} подешавање може да се намести за брзину|{0} подешавања могу да се наместе за брзину|{0} подешавања може да се намести за брзину
+{0} setting on|{0} settings on	{0} подешавање укључено|{0} подешавања укључена|{0} подешавања укључено
+{0} setting undone|{0} settings undone	{0} подешавање опозвано|{0} подешавања опозвана|{0} подешавања опозвано
+{0} settings, {1} applied	Подешавања: {0}, примењено: {1}
+{0} setting|{0} settings	{0} подешавање|{0} подешавања|{0} подешавања
+{0} startup program|{0} startup programs	{0} програм при покретању|{0} програма при покретању|{0} програма при покретању
+{0} value changed|{0} values changed	{0} вредност промењена|{0} вредности промењене|{0} вредности промењено
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} вредност изабрана, још није примењена|{0} вредности изабране, још нису примењене|{0} вредности изабрано, још није примењено
+{0} was skipped because it is open.	{0} је прескочен јер је отворен.
+{0}% lost	Изгубљено {0}%
+{0}, in use	{0}, у употреби
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} с времена CPU-а и {2} употребе диска при последњој пријави
+{0}. It goes to Home, next to the ready ones.	{0}. Иде на Почетну, уз готове скупове.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Отвори датотеку након нове инсталације система Windows или на другом рачунару. Видиш све у њој пре примене.
+{0}. Windows has no measurement for it.	{0}. Windows за то нема мерење.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows ово приказује само администраторима, притисни Прочитај утицај на покретање.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: копија није могла да се сачува, није дирано. {1}
+{0}: done	{0}: готово
+725 apps to install, up from 209, with tabs for design and system tools	725 апликација за инсталирање уместо 209, са картицама за дизајн и системске алате
+32 languages, and the setup asks which one you want	32 језика, а инсталација пита који желиш
+A drive that stops answering no longer keeps the window from opening	Диск који престане да одговара више не спречава отварање прозора

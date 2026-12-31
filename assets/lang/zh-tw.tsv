@@ -1,0 +1,2775 @@
+(Default)	（預設）
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework、DirectPlay 以及舊軟體需要的元件
+1 to 10 minutes	1 到 10 分鐘
+10 to 40 minutes	10 到 40 分鐘
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	2D 製圖
+30 seconds after you confirm. Save your work first.	確認後 30 秒。請先儲存你的工作。
+3D Viewer	3D 檢視器
+3D design for parts and machines	零件和機械的 3D 設計
+3D modelling and animation	3D 建模和動畫
+3D models for buildings	建築 3D 模型
+3D models written as code	用程式碼描述的 3D 模型
+3D printing	3D 列印
+60	60
+7-Zip in the Windows 11 right-click menu	把 7-Zip 加入 Windows 11 右鍵功能表
+8x	8x
+@accent-taskbar.desc	使用你在 Windows 中選擇的顏色。需要搭配深色工作列。
+@accent-taskbar.name	在開始功能表和工作列使用輔色
+@accent-titles.desc	一眼就能看出哪個視窗在最前面。
+@accent-titles.name	在標題列使用輔色
+@accent-wallpaper.desc	圖片更換時，Windows 會重新選色。
+@accent-wallpaper.name	從桌布提取輔色
+@account-reminders.desc	開始功能表和設定中的 Microsoft 帳戶通知會消失。
+@account-reminders.name	關閉帳戶提醒
+@activity-history.desc	開啟過的檔案和網站不會傳送到你的帳戶。
+@activity-history.name	關閉活動歷史記錄
+@advertising-id.desc	應用程式看不到廣告用來識別你的共用編號。
+@advertising-id.name	關閉廣告 ID
+@ai-service.desc	WSAIFabricSvc 只在需要時執行，不會隨開機啟動。
+@ai-service.name	不讓 AI 服務自行啟動
+@ai-service.use	AI 元件服務從開機起就駐留記憶體。只在程式請求時啟動，這部分記憶體就能空出來。
+@ai-settings-page.desc	不顯示 AI 元件頁面。
+@ai-settings-page.name	隱藏設定中的 AI 頁面
+@alt-tab-old.desc	只有小圖示、沒有預覽，和 Windows XP 一樣。立即開啟。
+@alt-tab-old.name	使用舊的 Alt+Tab 清單
+@alt-tab-tabs.desc	清單中只有視窗。
+@alt-tab-tabs.name	Alt+Tab 中不顯示分頁
+@amd-aniso-16.desc	最清晰，在新顯示卡上幾乎沒有代價。
+@amd-aniso-16.name	各向異性過濾 16x
+@amd-aniso-8.desc	遠處的地面和牆面保持清晰。
+@amd-aniso-8.name	各向異性過濾 8x
+@amd-aniso-game.desc	每個遊戲使用自己的設定。
+@amd-aniso-game.name	由遊戲決定各向異性過濾
+@amd-chill-off.desc	遊戲能畫多少畫格就畫多少畫格。
+@amd-chill-off.name	Radeon Chill 關閉
+@amd-chill-on.breaks	不能與 Radeon Anti-Lag 同時開啟，射擊遊戲會感覺更慢。
+@amd-chill-on.desc	你不動的時候畫格數會降低。
+@amd-chill-on.name	開啟 Radeon Chill
+@amd-chill-on.use	節奏慢的遊戲中，顯示卡更涼更安靜。
+@amd-lag-off.desc	由遊戲自己決定預先準備多少畫格。
+@amd-lag-off.name	Radeon Anti-Lag 關閉
+@amd-lag-on.breaks	不能與 Radeon Chill 同時開啟。
+@amd-lag-on.desc	處理器不會預先準備畫格。
+@amd-lag-on.name	開啟 Radeon Anti-Lag
+@amd-lag-on.use	當顯示卡是最慢的一環時，從滑鼠到螢幕的延遲更低。
+@amd-sync-off.desc	畫面撕裂只由 VSync 決定。
+@amd-sync-off.name	Enhanced Sync 關閉
+@amd-sync-on.breaks	畫面更新率較低時動作可能看起來不均勻。
+@amd-sync-on.desc	畫格數遠高於螢幕更新率時，沒有撕裂，延遲也低。
+@amd-sync-on.name	開啟 Enhanced Sync
+@amd-tess-8.breaks	圓形邊緣看起來稍粗糙。
+@amd-tess-8.desc	曲面使用更少的三角形。
+@amd-tess-8.name	曲面細分限制為 8x
+@amd-tess-8.use	對少數過度使用它的舊遊戲有幫助。其他遊戲幾乎沒有差別。
+@amd-tess-auto.desc	驅動程式為每個遊戲都準備了數值。
+@amd-tess-auto.name	由 AMD 決定曲面細分
+@amd-tess-game.desc	每個遊戲使用自己的設定。
+@amd-tess-game.name	由遊戲決定曲面細分
+@amd-vsync-game.desc	每個遊戲使用自己的設定。
+@amd-vsync-game.name	由遊戲決定垂直同步
+@amd-vsync-off.breaks	快速場景中畫面可能撕裂。
+@amd-vsync-off.desc	畫格無需等待，直接送到螢幕。
+@amd-vsync-off.name	關閉垂直同步
+@amd-vsync-off.use	輸入延遲最低，射擊遊戲的常見選擇。
+@amd-vsync-on.breaks	滑鼠反應會變慢，除非配合 FreeSync 和畫面更新率上限使用。
+@amd-vsync-on.desc	任何遊戲都不會出現畫面撕裂。
+@amd-vsync-on.name	開啟垂直同步
+@animations.desc	視窗立即開啟，系統感覺更快。
+@animations.name	關閉動畫
+@animations.use	視窗開啟和關閉時不用等待過渡效果。電腦不會變快，但每次按一下的小等待會消失。
+@app-archiving.desc	很少開啟的 Microsoft Store 應用程式不會縮成一個下載連結。
+@app-archiving.name	不歸檔未使用的應用程式
+@app-camera-mic.breaks	從 Microsoft Store 安裝的 WhatsApp、相機和 Teams 中的音訊和影片會停止。
+@app-camera-mic.desc	透過原則設定，無法單獨允許某個應用程式。
+@app-camera-mic.name	不讓 Microsoft Store 應用程式使用相機和麥克風
+@app-diagnostics.desc	Microsoft Store 應用程式看不到還有什麼在執行。
+@app-diagnostics.name	對應用程式隱藏診斷資訊
+@app-launch-tracking.breaks	開始功能表的最常用清單會保持空白。
+@app-launch-tracking.desc	Windows 不記錄你開啟了哪些應用程式以及開啟的頻率。
+@app-launch-tracking.name	關閉應用程式追蹤
+@app-personal-data.breaks	行事曆和手機連線無法顯示這些資料。
+@app-personal-data.desc	Microsoft Store 應用程式無法讀取聯絡人、行事曆、郵件和通話記錄。
+@app-personal-data.name	封鎖存取聯絡人、行事曆和訊息
+@auto-encryption.breaks	如果筆電被盜，它的磁碟可以被讀取。
+@auto-encryption.desc	不會解密已加密的內容，只是封鎖加密自行開啟。
+@auto-encryption.name	封鎖自動加密
+@auto-restart.desc	Windows 不會為了更新而結束你的工作階段。
+@auto-restart.name	登入期間不重新啟動
+@autoplay.desc	插入 USB 隨身碟時不會自動開啟任何東西。
+@autoplay.name	關閉自動播放
+@background-apps.breaks	WhatsApp 等 Microsoft Store 應用程式關閉時不會通知你。
+@background-apps.desc	已關閉的應用程式不佔用記憶體和電池。
+@background-apps.name	不在背景執行 Microsoft Store 應用程式
+@background-apps.use	Microsoft Store 應用程式即使關閉，也會為通知和同步而喚醒。封鎖它們可以節省記憶體、電池和流量。普通程式不受影響。
+@battery-percent.desc	在筆電上，百分比顯示在電池圖示旁邊。
+@battery-percent.name	顯示電池百分比
+@bell-hidden.desc	通知仍會送達，按 Win+N 開啟。
+@bell-hidden.name	隱藏通知鈴鐺
+@bing-search.desc	開始功能表搜尋只顯示電腦裡的內容，速度更快。
+@bing-search.name	從搜尋中移除 Bing
+@bing-search.use	在開始功能表輸入的每個字母都會傳到網路上，結果要等待回應。關閉後，清單只來自電腦本身。網速慢時差別明顯。
+@bluetooth-ads.desc	電腦不會為了廣告向附近裝置廣播自己。
+@bluetooth-ads.name	關閉藍牙廣告
+@brave-extras.breaks	如果你使用 Brave 的錢包，將無法存取它。設定中會顯示「由你的組織管理」。
+@brave-extras.desc	關閉獎勵、錢包、VPN、新聞、Talk、Leo 和統計。
+@brave-extras.name	關閉 Brave 的附加內容
+@bsod-details.desc	顯示錯誤代碼和參數，而不是哭臉。
+@bsod-details.name	在藍色畫面上顯示詳細資訊
+@caret-wide.desc	文字中閃爍的直線更容易找到。
+@caret-wide.name	更粗的文字游標
+@chat-button.desc	Teams 捷徑從工作列消失。
+@chat-button.name	隱藏聊天按鈕
+@chrome-ai.breaks	Chrome 設定中會顯示「由你的組織管理」。
+@chrome-ai.desc	本機模型也不會下載，能省下好幾 GB。
+@chrome-ai.name	關閉 Chrome 中的 AI
+@chrome-ai.use	Chrome 會不經詢問下載一個幾 GB 的 AI 模型。用原則禁止後，模型會被刪除，也不會再回來。
+@chrome-background.desc	關閉後不會留在系統匣裡。
+@chrome-background.name	不在背景執行 Chrome
+@chrome-background.use	Chrome 即使關閉，也可能因為擴充功能而留在記憶體中。關閉此項後，它會真正退出並釋放記憶體。
+@classic-context-menu.desc	立即開啟完整功能表，不用再點「顯示更多選項」。
+@classic-context-menu.name	使用 Windows 10 右鍵功能表
+@click-to-do.desc	Win+按一下的 AI 功能表不再起作用。
+@click-to-do.name	關閉 Click to Do
+@clipboard-history.desc	按 Win+V 顯示最近複製的內容。全部留在這台電腦上。
+@clipboard-history.name	開啟剪貼簿歷史記錄
+@clock-big.desc	按一下日期即可看到，還帶秒數。
+@clock-big.name	在行事曆上方顯示大時鐘
+@clock-hidden.desc	時間和日期從工作列消失。
+@clock-hidden.name	隱藏時鐘
+@clock-seconds.desc	工作列時鐘顯示秒數。
+@clock-seconds.name	時鐘顯示秒
+@cloud-clipboard.desc	複製的內容不會同步到其他裝置。Win+V 照常可用。
+@cloud-clipboard.name	剪貼簿不上傳雲端
+@cloud-search.desc	搜尋不會檢視 OneDrive 和 Outlook。
+@cloud-search.name	關閉雲端搜尋
+@compact-view.desc	行距更小，和 Windows 10 一樣。
+@compact-view.name	緊湊的檔案清單
+@copilot.desc	工作列按鈕、右鍵功能表項和廣告都會消失。
+@copilot.name	關閉 Copilot
+@cortana.desc	透過原則關閉舊的語音助手。
+@cortana.name	關閉 Cortana
+@cpu-parking.breaks	發熱和耗電稍多。
+@cpu-parking.desc	Windows 不會讓閒置核心休眠。
+@cpu-parking.name	讓所有 CPU 核心保持喚醒
+@cpu-parking.use	休眠的核心需要片刻才能喚醒，在遊戲中可能表現為短暫卡頓。
+@dark-bar-light-apps.desc	開始功能表和工作列變深色，視窗保持白色。
+@dark-bar-light-apps.name	工作列深色，應用程式淺色
+@dark-theme.desc	Windows 和應用程式變為深色。
+@dark-theme.name	切換到深色佈景主題
+@desktop-control-panel.desc	雙擊一下就能開啟傳統設定。
+@desktop-control-panel.name	在桌面顯示控制台
+@desktop-icons-hidden.desc	檔案仍在桌面資料夾中，你只會看到桌布。
+@desktop-icons-hidden.name	隱藏所有桌面圖示
+@desktop-recycle-bin.desc	刪除的檔案仍會進入資源回收筒，只是隱藏了圖示。
+@desktop-recycle-bin.name	隱藏資源回收筒
+@desktop-spotlight.desc	背景不會每天換成微軟的圖片。
+@desktop-spotlight.name	關閉桌面焦點
+@desktop-this-pc.desc	舊版 Windows 中的那個圖示。
+@desktop-this-pc.name	在桌面顯示本機
+@desktop-user-files.desc	存放你的文件、圖片和下載內容的資料夾。
+@desktop-user-files.name	在桌面顯示你的使用者資料夾
+@desktop-version.desc	在右下角顯示版本和組建編號。
+@desktop-version.name	在桌面顯示 Windows 版本
+@developer-mode.breaks	沒有可信簽章的應用程式套件也可以安裝。
+@developer-mode.desc	可以安裝自己未簽章的應用程式，並建立符號連結。
+@developer-mode.name	開啟開發人員模式
+@developer-telemetry.desc	命令列工具不會回報你的使用方式。
+@developer-telemetry.name	關閉 PowerShell 和 .NET 遙測
+@device-apps.desc	插入滑鼠或印表機時，不會下載製造商的程式。
+@device-apps.name	插入裝置時不下載應用程式
+@device-resume.desc	不會提示你在電腦上繼續手機裡開啟的內容。
+@device-resume.name	關閉「從手機繼續」
+@diagnostic-logs.desc	不傳送記憶體傾印和詳細記錄檔。
+@diagnostic-logs.name	限制診斷記錄檔
+@disk-sleep.desc	即使沒有讀取，硬碟也保持轉動。
+@disk-sleep.name	不關閉硬碟
+@disk-sleep.use	開啟第二塊傳統硬碟上的資料夾時，不用再等幾秒。SSD 上沒有差別。
+@dns-adguard.breaks	少數依賴廣告伺服器的網站可能無法正常開啟。
+@dns-adguard.desc	94.140.14.14，在所有程式中封鎖大多數廣告和追蹤器。
+@dns-adguard.name	使用 AdGuard DNS
+@dns-adguard.use	無需擴充功能就能減少廣告。YouTube 廣告仍然存在。
+@dns-cloudflare.breaks	公司網路中有名稱的裝置可能找不到。
+@dns-cloudflare.desc	1.1.1.1，通常最快，也不保留帶有你位址的記錄檔。
+@dns-cloudflare.name	使用 Cloudflare DNS
+@dns-cloudflare.use	比起緩慢的網路業者 DNS，能更快找到網站。下載速度和遊戲延遲不變。
+@dns-google.breaks	Google 能看到你查詢了哪些網站。
+@dns-google.desc	8.8.8.8，幾乎在任何地方都能用。
+@dns-google.name	使用 Google DNS
+@dns-google.use	如果網路業者的 DNS 經常出故障，這是可靠的選擇。
+@dns-quad9.breaks	公司網路中有名稱的裝置可能找不到。
+@dns-quad9.desc	9.9.9.9，不會開啟已知的惡意網站。
+@dns-quad9.name	使用 Quad9 DNS
+@dns-quad9.use	主要是為了安全，而不是速度。由瑞士的一家非營利組織營運。
+@drive-letter-first.desc	顯示為「(C:) 本機磁碟」，而不是「本機磁碟 (C:)」。
+@drive-letter-first.name	先顯示磁碟機代號
+@driver-coinstallers.breaks	部分裝置的附加功能需要手動安裝。
+@driver-coinstallers.desc	插入滑鼠時，不會彈出 Razer Synapse 之類的安裝程式。
+@driver-coinstallers.name	封鎖驅動程式安裝彈出視窗
+@driver-updates.breaks	新硬體的驅動程式由你自己安裝。
+@driver-updates.desc	舊版本不會替換你的顯示卡驅動程式。
+@driver-updates.name	更新中不含驅動程式
+@early-features.desc	安全修復仍會同樣及時地送達。
+@early-features.name	不提前接收新功能
+@edge-ads.breaks	Edge 設定中會顯示「由你的組織管理」。
+@edge-ads.desc	新聞、購物、獎勵和訂閱視窗消失。
+@edge-ads.name	關閉 Edge 廣告
+@edge-ai.desc	關閉側邊欄、網頁閱讀和寫作輔助。
+@edge-ai.name	關閉 Edge 中的 AI
+@edge-background.desc	真正關閉，開機時也不會預先載入。
+@edge-background.name	不在背景執行 Edge
+@edge-background.use	Edge 會隨 Windows 載入以便快速開啟，關閉後也會駐留。關閉此項可釋放記憶體，但第一次開啟 Edge 會稍慢。
+@edge-shortcut.desc	更新後出現的那個捷徑不會再來。
+@edge-shortcut.name	不讓 Edge 新增桌面捷徑
+@edge-telemetry.desc	瀏覽資料不會用於廣告和診斷。
+@edge-telemetry.name	關閉 Edge 遙測
+@error-reporting.desc	程式當機報告不會傳給微軟。
+@error-reporting.name	關閉錯誤報告
+@explorer-ads.desc	檔案總管中不顯示 OneDrive 和 Microsoft 365 廣告。
+@explorer-ads.name	關閉檔案總管中的廣告
+@explorer-colour-files.desc	它們的名稱變為藍色或綠色。
+@explorer-colour-files.name	用顏色標出壓縮和加密的檔案
+@explorer-copy-details.desc	複製視窗開啟時顯示圖表，而不是一條進度列。
+@explorer-copy-details.name	複製時顯示速度和詳細資料
+@explorer-delete-ask.desc	還原原來的確認提示，誤按鍵不會把檔案送進資源回收筒。
+@explorer-delete-ask.name	刪除檔案前詢問
+@explorer-downloads.desc	首先開啟下載資料夾。
+@explorer-downloads.name	開啟檔案總管時進入下載
+@explorer-empty-drives.desc	讀卡機和光碟機即使是空的也會顯示。
+@explorer-empty-drives.name	顯示空磁碟機
+@explorer-gallery.desc	圖片資料夾保持原來的位置。
+@explorer-gallery.name	從功能表中移除圖庫
+@explorer-home.desc	左窗格不顯示最近檔案頁面。
+@explorer-home.name	從功能表中移除首頁
+@explorer-icons-only.desc	相片和影片多的資料夾開啟更快，在傳統硬碟上尤其明顯。
+@explorer-icons-only.name	顯示圖示而不是預覽
+@explorer-merge.desc	當已經有同名資料夾時。
+@explorer-merge.name	合併資料夾前提醒
+@explorer-network.desc	共用資料夾仍可透過位址開啟。
+@explorer-network.name	從左窗格移除網路
+@explorer-number-sort.desc	10 排在 2 前面，和舊程式以及 Linux 一樣。
+@explorer-number-sort.name	數字按文字排序
+@explorer-onedrive.desc	只隱藏連結，不影響檔案和同步。
+@explorer-onedrive.name	從功能表中移除 OneDrive
+@explorer-online-files.desc	來自 Microsoft 帳戶和 Office 的檔案不再顯示在那裡。
+@explorer-online-files.name	在檔案總管首頁隱藏線上檔案
+@explorer-own-process.desc	某個資料夾視窗沒有回應時，工作列和桌面照常執行。會多用一點記憶體。
+@explorer-own-process.name	在單獨處理程序中開啟資料夾
+@explorer-pane-all.desc	控制台、資源回收筒和你的個人資料夾會出現在樹狀目錄中。
+@explorer-pane-all.name	在左窗格顯示所有資料夾
+@explorer-pane-follow.desc	樹狀目錄會展開到你所在的資料夾。
+@explorer-pane-follow.name	左窗格跟隨開啟的資料夾
+@explorer-preload.breaks	第一個視窗開啟稍慢。
+@explorer-preload.desc	釋放在背景待命的檔案總管所佔的記憶體。
+@explorer-preload.name	關閉檔案總管預載入
+@explorer-preload.use	Windows 11 會隱藏一個檔案總管視窗，讓第一次開啟更快。記憶體為 8 GB 或更少時，值得收回這部分記憶體，否則沒有必要。
+@explorer-reopen.desc	登入後，之前開啟的資料夾會恢復。
+@explorer-reopen.name	登入後重新開啟資料夾
+@explorer-status-bar.desc	能多顯示一行檔案。項目數量不再顯示。
+@explorer-status-bar.name	隱藏底部狀態列
+@explorer-this-pc.desc	顯示磁碟機，而不是首頁。
+@explorer-this-pc.name	開啟檔案總管時進入本機
+@explorer-tips.desc	滑鼠停在檔案上時，不會彈出大小和日期提示。
+@explorer-tips.name	關閉檔案彈出提示
+@explorer-typing.desc	輸入的字母進入搜尋框，而不是跳到某個檔案。
+@explorer-typing.name	輸入即開始搜尋
+@fast-startup.breaks	在 SSD 上啟動會多花幾秒。
+@fast-startup.desc	關機會真正關閉電腦，驅動程式問題更少。
+@fast-startup.name	關閉快速啟動
+@fast-startup.use	關機時，Windows 會把核心儲存到磁碟，之後從那裡繼續。所以關機再開機並不能清除驅動程式錯誤。這關係到穩定性，而不是速度。
+@feedback-requests.desc	Windows 不再詢問你的意見。
+@feedback-requests.name	關閉意見反應請求
+@file-extensions.desc	能識破 invoice.pdf.exe 之類的陷阱。
+@file-extensions.name	顯示副檔名
+@find-my-device.breaks	如果筆電被盜，你無法在地圖上找到它。
+@find-my-device.desc	電腦的位置不會定期傳送給微軟。
+@find-my-device.name	關閉尋找我的裝置
+@firefox-telemetry.desc	關閉使用資料和實驗功能。
+@firefox-telemetry.name	關閉 Firefox 遙測
+@folder-type-discovery.desc	大資料夾開啟時不檢查內容，下載資料夾更快。
+@folder-type-discovery.name	關閉資料夾類型猜測
+@folder-type-discovery.use	開啟資料夾時，檔案總管會檢查裡面有沒有圖片或音樂。檔案上千的資料夾要等待就是這個原因。小資料夾沒有差別。
+@full-path-title.desc	能看出視窗或分頁屬於哪個資料夾。
+@full-path-title.name	在標題中顯示完整路徑
+@fullscreen-optimisations.breaks	從遊戲中 Alt+Tab 切出會變慢。
+@fullscreen-optimisations.desc	舊遊戲重新取得真正的全螢幕。
+@fullscreen-optimisations.name	關閉全螢幕最佳化
+@fullscreen-optimisations.use	如果某個 DirectX 9 或 11 的舊遊戲卡頓，可以試試。新遊戲不受影響。
+@game-bar.breaks	Win+G 不再起作用。
+@game-bar.desc	控制器按鍵不會開啟它，移除 Game Bar 後的警告也會消失。
+@game-bar.name	不讓 Game Bar 自行開啟
+@game-bar.use	控制器的中間按鍵會在遊戲上方開啟 Game Bar。如果由 Steam 管理控制器，兩者會同時開啟，此項可以避免。
+@game-dvr.breaks	無法用 Xbox Game Bar 錄製剪輯。
+@game-dvr.desc	停止在你玩遊戲時錄製螢幕的 Game DVR。
+@game-dvr.name	關閉背景遊戲錄製
+@game-dvr.use	開啟背景錄製時，顯示卡會在遊戲的同時不斷壓縮影片，關閉後就沒有這個負擔。如果錄製本來就是關閉的，畫格數不會變化。
+@game-mode.desc	玩遊戲時，更新和背景工作會等待。
+@game-mode.name	開啟遊戲模式
+@game-mode.use	遊戲在前景時，更新和驅動程式會等待，處理器優先處理遊戲。電腦效能強時收益不大，處理器較弱時更明顯。
+@game-priority.desc	背景工作佔用的處理器時間更少。
+@game-priority.name	給遊戲更高的 CPU 優先順序
+@game-priority.use	只有在 Windows 多媒體排程器中註冊的遊戲才會受益，而且收益很小。
+@gpu-scheduling.breaks	舊顯示卡驅動程式可能導致卡頓。
+@gpu-scheduling.desc	畫格產生（DLSS 3 及更新版本）需要此項。
+@gpu-scheduling.name	開啟 GPU 排程
+@gpu-scheduling.use	由顯示卡自己管理佇列，而不是處理器。多數遊戲中只有百分之幾的提升，主要原因是沒有它就無法使用畫格產生。
+@hibernation.breaks	在筆電上，電池耗盡時未儲存的工作會遺失。
+@hibernation.desc	釋放約為記憶體 40% 的磁碟空間。
+@hibernation.name	關閉休眠
+@hibernation.use	刪除電腦用來寫入記憶體內容的 hiberfil.sys 檔案。記憶體為 16 GB 時約為 6 GB。快速啟動也會一併關閉。
+@hidden-files.desc	AppData 之類的資料夾以淺色顯示。
+@hidden-files.name	顯示隱藏的檔案
+@icon-spacing.desc	螢幕上能放下更多圖示。
+@icon-spacing.name	讓桌面圖示靠得更近
+@in-aniso-16.desc	最清晰，在新顯示卡上幾乎沒有代價。
+@in-aniso-16.name	各向異性過濾 16x
+@in-aniso-8.desc	遠處的地面和牆面保持清晰。
+@in-aniso-8.name	各向異性過濾 8x
+@in-aniso-game.desc	每個遊戲使用自己的設定。
+@in-aniso-game.name	由遊戲決定各向異性過濾
+@in-latency-boost.breaks	顯示卡會更熱、更耗電。
+@in-latency-boost.desc	顯示卡也會保持高頻率。
+@in-latency-boost.name	低延遲模式加 boost
+@in-latency-boost.use	在負載輕的遊戲中，比普通低延遲模式更流暢一點。
+@in-latency-off.desc	由遊戲自己決定預先準備多少畫格。
+@in-latency-off.name	低延遲模式關閉
+@in-latency-on.desc	處理器不會預先準備畫格。
+@in-latency-on.name	開啟低延遲模式
+@in-latency-on.use	當顯示卡是最慢的一環時，從滑鼠到螢幕的延遲更低。
+@in-texture-fast.breaks	遠處的地面和牆壁看起來稍差。
+@in-texture-fast.desc	紋理過濾品質改為「效能」。
+@in-texture-fast.name	紋理過濾速度優先
+@in-texture-fast.use	舊顯示卡上有百分之幾的提升，新顯示卡上幾乎沒有。
+@in-texture-normal.desc	Intel 為每張顯示卡選擇的數值。
+@in-texture-normal.name	普通紋理過濾
+@in-texture-sharp.breaks	在舊顯示卡上畫面更新率會降低百分之幾。
+@in-texture-sharp.desc	最乾淨的紋理。
+@in-texture-sharp.name	紋理過濾品質優先
+@in-vsync-game.desc	每個遊戲使用自己的設定。
+@in-vsync-game.name	由遊戲決定垂直同步
+@in-vsync-off.breaks	快速場景中畫面可能撕裂。
+@in-vsync-off.desc	畫格無需等待，直接送到螢幕。
+@in-vsync-off.name	關閉垂直同步
+@in-vsync-off.use	輸入延遲最低，射擊遊戲的常見選擇。
+@in-vsync-on.breaks	滑鼠反應會變慢。
+@in-vsync-on.desc	任何遊戲都不會出現畫面撕裂。
+@in-vsync-on.name	開啟垂直同步
+@in-vsync-smooth.desc	撕裂邊緣變得模糊，不增加延遲。
+@in-vsync-smooth.name	使用 Smooth Sync
+@ipv6-off.breaks	在部分網路業者下連線會完全中斷。
+@ipv6-off.desc	微軟不建議此項，僅用於解決特定問題。
+@ipv6-off.name	完全關閉 IPv6
+@item-checkboxes.desc	指標所在的檔案旁不再出現核取方塊。
+@item-checkboxes.name	隱藏檔案核取方塊
+@language-list.desc	這個清單會被用來識別你的瀏覽器。
+@language-list.name	對網站隱藏你的語言清單
+@last-access.desc	開啟檔案時不再產生額外的小寫入。
+@last-access.name	不記錄檔案上次讀取時間
+@last-access.use	稍微減輕存有大量小檔案的傳統硬碟的負擔。
+@last-active-click.desc	有多個視窗時，開啟最近用過的那個，而不是縮圖。
+@last-active-click.name	按一下開啟上一個視窗
+@licence-telemetry.desc	啟用狀態不會作為額外資料傳送。你的授權不受影響。
+@licence-telemetry.name	關閉授權遙測
+@location.breaks	天氣、地圖和自動時區找不到你的位置。
+@location.desc	任何應用程式都看不到你在哪裡。
+@location.name	關閉定位
+@lock-screen-camera.desc	登入之前無法使用相機。
+@lock-screen-camera.name	關閉鎖定畫面上的相機
+@lock-screen-tips.desc	鎖定畫面上不顯示趣聞和廣告。
+@lock-screen-tips.name	關閉鎖定畫面廣告
+@lock-screen.desc	直接顯示密碼畫面，密碼仍然保留。
+@lock-screen.name	跳過鎖定畫面
+@long-paths.desc	取消 260 個字元的限制，不再為 node_modules 煩惱。
+@long-paths.name	允許長檔案路徑
+@m365-ad.desc	設定首頁上的訂閱卡片消失。
+@m365-ad.name	關閉 Microsoft 365 廣告
+@memory-integrity.breaks	有害驅動程式更容易進入 Windows，部分反作弊要求開啟此保護。
+@memory-integrity.desc	Windows 不再在受保護區域中檢查驅動程式。
+@memory-integrity.name	關閉記憶體完整性
+@memory-integrity.use	這項檢查會讓遊戲損失百分之幾的效能，在比 Ryzen 3000 和第 7 代 Intel 更舊的處理器上損失更多。
+@menu-cast.desc	仍可從播放器本身投放。
+@menu-cast.name	從右鍵移除「投放到裝置」
+@menu-command.desc	在資料夾中按右鍵即可在該處開啟命令視窗。位於傳統功能表。
+@menu-command.name	在資料夾中加入命令提示字元
+@menu-compatibility.desc	「相容性」索引標籤仍在「內容」中。
+@menu-compatibility.name	從右鍵移除「相容性疑難排解」
+@menu-control-panel.desc	在桌面按右鍵即可開啟。位於傳統功能表。
+@menu-control-panel.name	在桌面功能表中加入控制台
+@menu-copy-move.desc	傳統功能表中的兩個選項，會詢問檔案要放到哪裡。
+@menu-copy-move.name	加入「複製到資料夾」和「移動到資料夾」
+@menu-delay.desc	子功能表在 100 毫秒後開啟，而不是 400 毫秒。
+@menu-delay.name	縮短功能表延遲
+@menu-delay.use	Windows 開啟子功能表前會等待 0.4 秒，變更後為 0.1 秒。在傳統右鍵功能表中最明顯。
+@menu-give-access.desc	仍可在資料夾內容中設定網路共用。
+@menu-give-access.name	從右鍵移除「授予存取權限」
+@menu-library.desc	如果你不使用媒體櫃，功能表會更短。
+@menu-library.name	從右鍵移除「加入至媒體櫃」
+@menu-notepad.desc	記事本仍在「開啟檔案」中。
+@menu-notepad.name	從右鍵移除「在記事本中編輯」
+@menu-paint.desc	小畫家仍在「開啟檔案」中。
+@menu-paint.name	從右鍵移除「使用小畫家編輯」
+@menu-photos.desc	相片仍在「開啟檔案」中。
+@menu-photos.name	從右鍵移除「使用相片編輯」
+@menu-scan.desc	保護仍然開啟，只是功能表項消失。
+@menu-scan.name	從右鍵移除「使用 Microsoft Defender 掃描」
+@menu-share.desc	傳統功能表中的「共用」選項消失。
+@menu-share.name	從右鍵移除「共用」
+@menu-store.desc	在 Microsoft Store 中尋找應用程式的選項消失。
+@menu-store.name	「開啟檔案」中不建議 Microsoft Store
+@menu-task-manager.desc	在桌面按右鍵即可開啟。位於傳統功能表。
+@menu-task-manager.name	在桌面功能表中加入工作管理員
+@menu-terminal.desc	終端機仍在 Win+X 功能表中。
+@menu-terminal.name	從右鍵移除「在終端機中開啟」
+@menu-versions.desc	「內容」中的「以前的版本」索引標籤也會消失。
+@menu-versions.name	從右鍵移除「還原以前的版本」
+@mobile-suggestions.breaks	如果手機已經連線，行動裝置存取會關閉。
+@mobile-suggestions.desc	不再建議連線手機。
+@mobile-suggestions.name	關閉行動裝置建議
+@mouse-acceleration.breaks	第一天在桌面上使用滑鼠會不習慣。
+@mouse-acceleration.desc	指標準確跟隨你的手，瞄準更穩定。
+@mouse-acceleration.name	關閉滑鼠加速
+@mouse-acceleration.use	快速移動時，Windows 會把指標推得更遠。關閉後，同樣的手部動作總是移動同樣的距離，你會逐漸習慣。對畫格數沒有影響。
+@mpo.breaks	沒有問題就不要動，視窗化遊戲可能增加延遲。
+@mpo.desc	如果使用多個顯示器時螢幕閃爍或變黑，可以試試。
+@mpo.name	關閉 MPO
+@mpo.use	Windows 會把某些視窗作為獨立圖層交給顯示卡，在部分驅動程式上會閃爍。這是修復，不是加速。
+@network-throttling.desc	播放聲音或影片時，Windows 不會限制網路流量。
+@network-throttling.name	播放媒體時不限制網路
+@network-throttling.use	以 Gigabit 速度下載並同時聽音樂時可能有影響。普通網路下察覺不到。
+@notepad-ai.desc	Copilot 按鈕和改寫功能消失。
+@notepad-ai.name	關閉記事本中的 AI
+@notification-center.breaks	行事曆面板也會消失。
+@notification-center.desc	按一下時鐘不會開啟任何內容。
+@notification-center.name	移除通知中心和行事曆
+@notifications-off.breaks	你會錯過訊息和行事曆提醒。
+@notifications-off.desc	螢幕上不會彈出通知。
+@notifications-off.name	關閉所有通知
+@numlock.desc	輸入 PIN 時，數字鍵盤已經就緒。
+@numlock.name	啟動時開啟 NumLock
+@nv-aniso-16.desc	最清晰，在新顯示卡上幾乎沒有代價。
+@nv-aniso-16.name	各向異性過濾 16x
+@nv-aniso-8.desc	遠處的地面和牆面保持清晰。
+@nv-aniso-8.name	各向異性過濾 8x
+@nv-aniso-game.desc	每個遊戲使用自己的設定。
+@nv-aniso-game.name	由遊戲決定各向異性過濾
+@nv-cache-100.desc	能容納幾十個遊戲，但有上限。
+@nv-cache-100.name	100 GB 著色器快取
+@nv-cache-normal.desc	由驅動程式自己限制快取。
+@nv-cache-normal.name	普通著色器快取大小
+@nv-cap-120.desc	適用於 120 Hz 及以上的螢幕。
+@nv-cap-120.name	畫面更新率上限 120
+@nv-cap-60.desc	顯示卡更涼更安靜，對節奏慢的遊戲來說足夠了。
+@nv-cap-60.name	畫面更新率上限 60
+@nv-cap-off.desc	遊戲能畫多少畫格就畫多少畫格。
+@nv-cap-off.name	不限制畫面更新率
+@nv-frame-cap.breaks	畫面更新率不會超過螢幕更新率。
+@nv-frame-cap.desc	根據你的主顯示器計算出的上限。
+@nv-frame-cap.name	畫面更新率上限略低於更新率
+@nv-frame-cap.use	保持 G-SYNC 工作，縮短畫格佇列，並讓顯示卡更安靜。
+@nv-latency-off.desc	由遊戲自己決定預先準備多少畫格。
+@nv-latency-off.name	低延遲模式關閉
+@nv-performance.breaks	顯示卡會更熱、更耗電。
+@nv-performance.desc	顯示卡不會在遊戲中途降低頻率。
+@nv-performance.name	最高效能優先
+@nv-performance.use	在負載輕的遊戲中幫助最大，因為顯示卡會以為沒什麼工作而放慢。
+@nv-power-normal.desc	工作量少時顯示卡會放慢。
+@nv-power-normal.name	電源模式還原正常
+@nv-prerendered.breaks	在較慢的 CPU 上畫面更新率可能下降。
+@nv-prerendered.desc	處理器不會預先準備畫格。
+@nv-prerendered.name	佇列中只保留一個畫格
+@nv-prerendered.use	當顯示卡是最慢的一環時，從滑鼠到螢幕的延遲更低。對 DirectX 12 和 Vulkan 遊戲無效。
+@nv-refresh-game.desc	每個遊戲使用自己的設定。
+@nv-refresh-game.name	由遊戲選擇更新率
+@nv-refresh.desc	全螢幕遊戲不會掉到 60 Hz。
+@nv-refresh.name	一律使用最高更新率
+@nv-refresh.use	適合無法選擇更新率的舊遊戲。
+@nv-shader-cache.breaks	可能在 Windows 磁碟機上增長到幾十 GB。
+@nv-shader-cache.desc	快取滿了也不會丟棄已產生的著色器。
+@nv-shader-cache.name	著色器快取不限大小
+@nv-shader-cache.use	重新玩以前的遊戲時卡頓更少，因為著色器不用重新產生。
+@nv-telemetry.desc	驅動程式不會向 NVIDIA 傳送使用資料。
+@nv-telemetry.name	關閉 NVIDIA 遙測
+@nv-texture-normal.desc	NVIDIA 為每張顯示卡選擇的數值。
+@nv-texture-normal.name	普通紋理過濾
+@nv-texture-sharp.breaks	在舊顯示卡上畫面更新率會降低百分之幾。
+@nv-texture-sharp.desc	最乾淨的紋理。
+@nv-texture-sharp.name	紋理過濾品質優先
+@nv-texture.breaks	遠處的地面和牆壁看起來稍差。
+@nv-texture.desc	紋理過濾品質改為「高效能」。
+@nv-texture.name	紋理過濾速度優先
+@nv-texture.use	舊顯示卡上有百分之幾的提升，新顯示卡上幾乎沒有。
+@nv-threaded.desc	驅動程式把工作分配給多個核心。
+@nv-threaded.name	在 OpenGL 中強制執行緒最佳化
+@nv-threaded.use	只對 Minecraft Java 之類的 OpenGL 遊戲和舊模擬器有意義。
+@nv-threads-auto.desc	由驅動程式按遊戲決定。
+@nv-threads-auto.name	OpenGL 執行緒自動
+@nv-threads-off.desc	如果某個 OpenGL 遊戲卡頓或當機，值得一試。
+@nv-threads-off.name	關閉執行緒最佳化
+@nv-vsync-fast.breaks	畫面更新率較低時動作可能看起來不均勻。
+@nv-vsync-fast.desc	畫格數遠高於螢幕更新率時，沒有撕裂，延遲也低。
+@nv-vsync-fast.name	使用 Fast Sync
+@nv-vsync-game.desc	每個遊戲使用自己的設定。
+@nv-vsync-game.name	由遊戲決定垂直同步
+@nv-vsync-off.breaks	快速場景中畫面可能撕裂。
+@nv-vsync-off.desc	畫格無需等待，直接送到螢幕。
+@nv-vsync-off.name	關閉垂直同步
+@nv-vsync-off.use	輸入延遲最低，射擊遊戲的常見選擇。
+@nv-vsync-on.breaks	滑鼠反應會變慢，除非配合 G-SYNC 和畫面更新率上限使用。
+@nv-vsync-on.desc	任何遊戲都不會出現畫面撕裂。
+@nv-vsync-on.name	開啟垂直同步
+@office-copilot.desc	Word、Excel、PowerPoint 和 OneNote 中的按鈕消失。
+@office-copilot.name	關閉 Office 中的 Copilot
+@office-telemetry.desc	Word、Excel 等不會傳送使用資料。
+@office-telemetry.name	關閉 Office 遙測
+@online-speech.breaks	Win+H 語音輸入不再起作用。
+@online-speech.desc	你的聲音不會傳到微軟的伺服器。
+@online-speech.name	停止把語音傳送到雲端
+@paint-ai.breaks	移除背景按鈕也會消失。
+@paint-ai.desc	Cocreator、生成式填滿和清除消失。
+@paint-ai.name	關閉小畫家中的 AI
+@password-reveal.desc	Windows 密碼框中的眼睛圖示消失。
+@password-reveal.name	隱藏顯示密碼按鈕
+@pcie-link.desc	與顯示卡和 SSD 的連線一律保持全速。
+@pcie-link.name	關閉 PCI Express 省電功能
+@pcie-link.use	消除連線喚醒時的短暫延遲。在某些主機板上還能解決隨機當住。
+@photo-viewer.desc	Windows 7 的輕量看圖程式出現在「開啟檔案」中。
+@photo-viewer.name	找回 Windows 相片檢視器
+@plan-balanced.desc	Windows 的預設設定，工作量少時會降低處理器速度。
+@plan-balanced.name	還原到平衡計劃
+@plan-balanced.use	日常使用中最安靜、最涼爽的選擇。
+@plan-high.breaks	耗電更多，筆電電池會更快用完。
+@plan-high.desc	處理器保持高頻率，工作間隙也不降速。
+@plan-high.name	使用高效能計劃
+@plan-high.use	平衡計劃會降低頻率，需要時再提高。這段短暫的等待會消失。新電腦收益小，舊電腦收益更大。
+@plan-ultimate.breaks	即使閒置也更耗電、更熱。
+@plan-ultimate.desc	工作站專用的隱藏計劃，硬體從不休眠。
+@plan-ultimate.name	使用終極效能計劃
+@plan-ultimate.use	比高效能更高一級。兩者的差別通常小到在遊戲中測不出來。
+@pointer-black.desc	在白色頁面上更容易看清。Windows 內附。
+@pointer-black.name	黑色滑鼠指標
+@pointer-inverted.desc	白底上是黑色，黑底上是白色。
+@pointer-inverted.name	反色滑鼠指標
+@power-throttling.breaks	筆電續航縮短。
+@power-throttling.desc	背景程式也以全速執行。
+@power-throttling.name	關閉電源限制
+@power-throttling.use	Windows 會放慢你沒在使用的視窗以節省電力。如果背景有轉譯、伺服器或下載工具，此項很有用。
+@prefer-ipv4.desc	IPv6 仍然開啟，但會先嘗試 IPv4。
+@prefer-ipv4.name	優先使用 IPv4
+@prefer-ipv4.use	在某些網路業者那裡，IPv6 執行不佳，網站開啟緩慢。先嘗試 IPv4，等待就會消失。沒有這個問題就沒有差別。
+@previous-start.breaks	實驗性。微軟移除舊版面配置後將失效。
+@previous-start.desc	用舊外觀替換單頁式的新開始功能表。
+@previous-start.name	還原以前的開始功能表版面配置
+@print-screen.desc	該按鍵不會開啟剪取工具。Win+Shift+S 仍然可以。
+@print-screen.name	Print Screen 複製整個螢幕
+@program-inventory.desc	已安裝程式的清單不會傳給微軟，步驟記錄也已關閉。
+@program-inventory.name	關閉程式清單收集
+@recall.desc	不會對你的螢幕拍照，也不會儲存。
+@recall.name	關閉 Recall
+@recent-files.desc	開啟過的檔案和資料夾不會出現在首頁上。
+@recent-files.name	檔案總管中不列出最近檔案
+@remote-assistance.desc	如果你不用，就沒必要開著。不影響遠端桌面。
+@remote-assistance.name	關閉遠端協助
+@remote-desktop.breaks	如果你從別處用遠端桌面連線這台電腦，將無法再連線。
+@remote-desktop.desc	沒有人能透過遠端桌面連線到這台電腦。
+@remote-desktop.name	保持遠端桌面關閉
+@reserved-storage.breaks	磁碟已滿時 Windows 更新可能安裝失敗。
+@reserved-storage.desc	釋放約 7 GB 磁碟空間。
+@reserved-storage.name	釋放保留的儲存空間
+@reserved-storage.use	Windows 會為更新預留空間，看起來像是已被佔用。釋放後就歸你使用。適合 128 GB 之類的小硬碟。
+@rgb-lights.desc	仍由鍵盤或滑鼠自己的程式控制。
+@rgb-lights.name	不讓 Windows 控制 RGB 燈光
+@s3-sleep.breaks	如果你的 BIOS 不支援 S3，電腦將無法從睡眠中喚醒。
+@s3-sleep.desc	用普通睡眠代替 Modern Standby。
+@s3-sleep.name	強制使用舊的 S3 睡眠
+@scroll-bars.desc	它們不會縮小，也不會消失。
+@scroll-bars.name	一律顯示捲軸
+@search-box-hidden.desc	按 Win 鍵後輸入，仍可搜尋。
+@search-box-hidden.name	隱藏搜尋框
+@search-box-icon.desc	小放大鏡取代大搜尋框。
+@search-box-icon.name	搜尋只顯示圖示
+@search-highlights.desc	搜尋框中的每日圖片和熱門內容消失。
+@search-highlights.name	關閉搜尋要點
+@search-webview.breaks	實驗性。下次 Windows 更新可能會復原它或弄壞搜尋。
+@search-webview.desc	微軟隱藏的功能開關，沒有文件說明。
+@search-webview.name	關閉搜尋中的 WebView2
+@settings-home.desc	設定會直接開啟「系統」頁面。
+@settings-home.name	隱藏設定首頁
+@settings-suggestions.desc	設定應用程式不顯示廣告。
+@settings-suggestions.name	關閉設定中的建議
+@settings-sync.breaks	你的設定不會跟隨你到新電腦。
+@settings-sync.desc	佈景主題、語言和密碼不會傳送到你的帳戶。
+@settings-sync.name	關閉設定同步
+@share-suggestions.desc	未安裝的應用程式不會出現在「共用」清單中。
+@share-suggestions.name	關閉共用建議
+@shortcut-arrow.desc	捷徑看起來就像程式本身的圖示。
+@shortcut-arrow.name	移除捷徑上的箭頭
+@shortcut-suffix.desc	新捷徑只使用程式名稱。
+@shortcut-suffix.name	名稱中不加「捷徑」
+@sign-in-blur.desc	密碼畫面的背景清晰顯示。
+@sign-in-blur.name	讓登入畫面更清晰
+@sign-in-picture.desc	圖片消失，螢幕以你的輔色填滿。
+@sign-in-picture.name	登入畫面使用純色
+@silent-app-installs.desc	Candy Crush 之類的促銷應用程式不會自行出現。
+@silent-app-installs.name	封鎖靜默安裝應用程式
+@sleep-network.breaks	睡眠期間下載和通知會停止。
+@sleep-network.desc	Modern Standby 期間，包裡更涼，也更省電。
+@sleep-network.name	睡眠時斷開網路
+@sleep-network.use	在 Modern Standby 中，電腦睡眠時網路仍然開啟，偶爾還會喚醒。斷開網路後，包裡更涼，夜間也更省電。
+@sleep-never.breaks	電腦會一直開著，直到你關機。
+@sleep-never.desc	長時間的下載和轉譯不會中斷。螢幕仍會關閉。
+@sleep-never.name	絕不自行睡眠
+@snap-layouts.desc	指標下方不再出現版面配置示意圖。
+@snap-layouts.name	關閉最大化按鈕版面配置
+@snap-suggestions.desc	貼齊一個視窗後，不會再詢問其他視窗。
+@snap-suggestions.name	關閉貼齊建議
+@spotlight-icon.desc	「了解有關此圖片的更多資訊」圖示消失。
+@spotlight-icon.name	隱藏桌面焦點圖示
+@start-all-grid.desc	應用程式按字母順序排成網格。
+@start-all-grid.name	以網格顯示所有應用程式
+@start-all-hidden.breaks	沒有釘選的應用程式需要透過搜尋開啟。
+@start-all-hidden.desc	開始功能表中只有你釘選的內容。
+@start-all-hidden.name	隱藏「所有應用程式」部分
+@start-all-list.desc	應用程式以傳統清單顯示。
+@start-all-list.name	以清單顯示所有應用程式
+@start-all-pins.desc	開始功能表開啟時顯示全部釘選的應用程式，而不是兩行。
+@start-all-pins.name	一律顯示所有釘選項目
+@start-folders.desc	開始功能表底部的兩個小圖示。會替換你在那裡選擇的其他資料夾。
+@start-folders.name	電源按鈕旁顯示設定和檔案總管
+@start-hibernate.desc	把未完成的工作儲存到磁碟，不耗電。需要開啟休眠。
+@start-hibernate.name	在電源功能表中顯示休眠
+@start-more-pins.desc	已釘選部分變大，建議部分變小。
+@start-more-pins.name	顯示更多釘選的應用程式
+@start-most-used.desc	開始功能表不再顯示你最常開啟的內容。
+@start-most-used.name	隱藏最常用的應用程式
+@start-phone-panel.desc	不顯示側邊的「手機連結」部分。
+@start-phone-panel.name	關閉開始功能表中的手機面板
+@start-recently-added.desc	新安裝的應用程式不再顯示在頂端。
+@start-recently-added.name	隱藏最近新增的應用程式
+@start-recommended.breaks	為了在專業版和家用版上生效，會告訴 Windows 這是一台學校電腦。
+@start-recommended.desc	給釘選的應用程式留出更多空間。
+@start-recommended.name	隱藏「建議」部分
+@start-site-suggestions.desc	不會建議瀏覽記錄中的網站。
+@start-site-suggestions.name	關閉開始功能表中的網站建議
+@start-suggestions.desc	不會出現建議應用程式和提示。
+@start-suggestions.name	關閉開始功能表建議
+@start-user-name.desc	向別人展示螢幕時，看不到你的帳戶資訊。
+@start-user-name.name	在開始功能表隱藏你的名字
+@startup-delay.desc	桌面一出現，程式就會開啟。
+@startup-delay.name	去除啟動延遲
+@startup-delay.use	桌面出現後，Windows 會把啟動程式推遲幾秒。這段等待會消失。在傳統硬碟（HDD）上，桌面一開始可能會比較遲鈍。
+@startup-sound.desc	Windows 啟動時沒有聲音。
+@startup-sound.name	關閉啟動聲音
+@sticky-keys.desc	相黏鍵捷徑不會打斷遊戲。
+@sticky-keys.name	關閉相黏鍵提示
+@sticky-keys.use	連按五次 Shift 會彈出一個讓遊戲最小化的提示。所以在用 Shift 奔跑的遊戲中，你會突然回到桌面。
+@storage-sense.desc	Windows 不會自行刪除暫存檔案。
+@storage-sense.name	關閉儲存空間感知器
+@storage-sense.use	磁碟快滿時，Windows 可能悄悄清空暫存檔案和資源回收筒。關閉後，由你決定刪除什麼。不會提升速度。
+@store-search.desc	結果中不會出現未安裝的應用程式。
+@store-search.name	關閉搜尋中的 Microsoft Store 建議
+@sudo.desc	在普通終端機中以系統管理員身分執行單條命令，會在新視窗中開啟。
+@sudo.name	開啟 sudo 命令
+@suggested-notifications.desc	「開啟備份」之類的通知不會出現。
+@suggested-notifications.name	關閉建議的通知
+@svc-connection-sharing.breaks	行動熱點、WSL 和 Hyper-V 網路會失效。
+@svc-connection-sharing.desc	SharedAccess 服務不執行。
+@svc-connection-sharing.name	關閉連線共用
+@svc-error-reporting.desc	WerSvc 不會再啟動。
+@svc-error-reporting.name	關閉錯誤報告服務
+@svc-fax.desc	如果你不發傳真，就不需要。
+@svc-fax.name	關閉傳真服務
+@svc-insider.breaks	不再收到測試人員頻道的新版本。
+@svc-insider.desc	如果你不接收預覽版本，就不需要。
+@svc-insider.name	關閉測試人員服務
+@svc-inventory.desc	InventorySvc 不會隨 Windows 啟動。
+@svc-inventory.name	暫停相容性清單
+@svc-inventory.use	該服務偶爾會檢查你的程式和驅動程式是否適合下一個大版本。暫停後，開機時不再進行這項檢查。
+@svc-maps.desc	MapsBroker 不會隨 Windows 啟動。
+@svc-maps.name	暫停地圖下載服務
+@svc-maps.use	如果你沒有下載離線地圖，這項服務就無事可做。開機時少一個服務，不要期待明顯的差別。
+@svc-media-sharing.desc	你的音樂不會在網路上共用。
+@svc-media-sharing.name	關閉 Media Player 網路共用
+@svc-offline-files.desc	只在公司網路中使用。
+@svc-offline-files.name	關閉離線檔案
+@svc-print.breaks	列印停止，包括列印到 PDF。
+@svc-print.desc	適用於沒有印表機的電腦。
+@svc-print.name	關閉列印服務
+@svc-print.use	釋放幾 MB 記憶體，並關閉一個經常被發現漏洞的服務。
+@svc-remote-registry.desc	無法透過網路連線登錄檔。
+@svc-remote-registry.name	關閉遠端登錄檔
+@svc-retail-demo.desc	RetailDemo 僅用於商店裡的展示電腦。
+@svc-retail-demo.name	關閉門市展示服務
+@svc-search.breaks	開始功能表和檔案總管的搜尋會明顯變慢。
+@svc-search.desc	磁碟和處理器不會在背景掃描檔案。
+@svc-search.name	關閉搜尋索引
+@svc-search.use	Windows 會不斷掃描檔案內容，讓搜尋更快。關閉後能減輕慢速磁碟和舊處理器的負擔，但搜尋會變慢。
+@svc-sysmain.breaks	在 SSD 上沒有區別，程式第一次啟動可能更慢。
+@svc-sysmain.desc	可以解決傳統硬碟（HDD）使用率持續 100% 的問題。
+@svc-sysmain.name	關閉 SysMain
+@svc-sysmain.use	SysMain 會預先把你常用的程式載入到記憶體。在傳統硬碟上，這種讀取可能佔滿整個磁碟。在 SSD 上關閉它沒有任何好處。
+@svc-telemetry.desc	DiagTrack 是收集並傳送資料的服務。
+@svc-telemetry.name	停止遙測服務
+@svc-telemetry.use	沒有這項服務，偶爾佔用磁碟和網路的資料收集就會停止。速度差別很小，真正的收益是隱私權。
+@svc-xbox.breaks	Game Pass、Minecraft 和使用 Xbox 登入的遊戲無法開啟。
+@svc-xbox.desc	一次處理四個服務：登入、存檔、網路、配件。
+@svc-xbox.name	關閉 Xbox 服務
+@svc-xbox.use	這些服務通常只在開啟 Xbox 遊戲時執行。記憶體上感覺不到差別，適合不想要多餘服務的人。
+@svchost-grouping.breaks	如果一個服務當機，同一處理程序中的其他服務也會當機。
+@svchost-grouping.desc	工作管理員中的 svchost 行更少，還能釋放一點記憶體。
+@svchost-grouping.name	把服務合併到一個處理程序
+@svchost-grouping.use	記憶體超過 3.5 GB 的電腦上，Windows 會讓每個服務使用獨立處理程序。合併後清單更短，最多釋放幾百 MB，速度不變。
+@tailored-experiences.desc	微軟不會用診斷資料產生提示和廣告。
+@tailored-experiences.name	關閉量身打造的建議
+@task-ceip.desc	收集資料的排程工作會停止。
+@task-ceip.name	關閉客戶體驗工作
+@task-compatibility.desc	偶爾會讓處理器吃緊的 CompatTelRunner 不再執行。
+@task-compatibility.name	關閉相容性掃描
+@task-compatibility.use	CompatTelRunner 每天掃描一次你的程式並產生報告，磁碟和處理器佔用會突然升高。沒有這個工作，就不會突然變慢。
+@task-disk-diagnostics.desc	磁碟資料不會傳給微軟。磁碟自身的檢查照常進行。
+@task-disk-diagnostics.name	停止傳送磁碟診斷
+@task-error-reports.desc	等待中的報告以後也不會傳送。
+@task-error-reports.name	關閉排隊的錯誤報告
+@task-feedback.desc	DmClient 工作不執行。
+@task-feedback.name	關閉意見反應工作
+@task-maps.desc	不會出現離線地圖提醒。
+@task-maps.name	關閉地圖通知
+@task-view.desc	Win+Tab 照常可用。
+@task-view.name	隱藏工作檢視按鈕
+@taskbar-badges.desc	工作列上不再顯示未讀數量。
+@taskbar-badges.name	隱藏圖示上的數字徽章
+@taskbar-combine-full.desc	在工作列放滿之前，視窗保持分開。
+@taskbar-combine-full.name	工作列滿時合併視窗
+@taskbar-corner.desc	按一下工作列最右端可隱藏所有視窗，和 Windows 10 一樣。
+@taskbar-corner.name	按一下角落顯示桌面
+@taskbar-end-task.desc	無需工作管理員即可關閉沒有回應的程式。
+@taskbar-end-task.name	在右鍵加入「結束工作」
+@taskbar-flashing.desc	應用程式需要你處理時，不會在工作列上閃爍。
+@taskbar-flashing.name	圖示不閃爍提醒
+@taskbar-left.desc	開始按鈕回到原來的位置。
+@taskbar-left.name	圖示靠左對齊
+@taskbar-never-combine.desc	每個視窗單獨顯示，並帶有標題。
+@taskbar-never-combine.name	不合併視窗
+@taskbar-one-screen.desc	其他顯示器上沒有工作列。
+@taskbar-one-screen.name	只在主螢幕顯示工作列
+@taskbar-other-combine.desc	在其他顯示器上，視窗同樣分開顯示並帶標題。
+@taskbar-other-combine.name	其他螢幕上不合併視窗
+@taskbar-own-screen.desc	使用多個顯示器時，每條工作列顯示自己的視窗。
+@taskbar-own-screen.name	圖示留在視窗所在螢幕
+@taskbar-pen-keyboard.desc	兩項功能照常可用，只是圖示消失。
+@taskbar-pen-keyboard.name	隱藏筆和觸控鍵盤按鈕
+@taskbar-share.desc	通話期間，縮圖上方的共用按鈕消失。
+@taskbar-share.name	不從工作列共用視窗
+@taskbar-small.desc	能放下更多圖示，工作列高度不變。
+@taskbar-small.name	使用更小的工作列圖示
+@taskbar-thin.desc	按鈕更小，給視窗留出更多空間。
+@taskbar-thin.name	讓工作列更窄
+@telemetry.breaks	如果你在測試人員頻道，將不再收到新的預覽版本。
+@telemetry.desc	家用版和專業版無法完全關閉，Windows 只傳送必需的資料。
+@telemetry.name	把遙測減到最少
+@teredo-off.breaks	舊 Xbox 遊戲中的派對聊天可能失效。
+@teredo-off.desc	關閉舊的 IPv6 通道。
+@teredo-off.name	關閉 Teredo
+@teredo-off.use	Teredo 是給沒有 IPv6 的網路用的舊橋樑。關閉它不會提速，但會關上一條對外的通道。
+@transparency.desc	對效能較弱的顯示卡有幫助。
+@transparency.name	關閉透明效果
+@transparency.use	顯示卡會不斷計算工作列和功能表背後的模糊效果。使用內建顯示卡時視窗會流暢一點，獨立顯示卡沒有差別。
+@tray-all.desc	沒有東西藏在箭頭後面。
+@tray-all.name	一律顯示所有系統匣圖示
+@typing-data.desc	輸入的文字不會為個人詞典而被收集和傳送。
+@typing-data.name	停止收集你輸入的內容
+@update-deferral.breaks	Windows 新功能會晚到。
+@update-deferral.desc	有問題的更新在送到你這裡之前就會修好。
+@update-deferral.name	大版本延遲 1 年，修補程式延遲 4 天
+@update-notify.breaks	安全修補程式也要等你允許。
+@update-notify.desc	有更新時，Windows 會告訴你並等待你。
+@update-notify.name	下載更新前詢問
+@update-off.breaks	沒有安全修補程式，電腦會一個月比一個月不安全。Microsoft Store 應用程式和 Windows 功能可能無法安裝。Windows 可能會重新開啟它，請保持「更新監視」開啟。
+@update-off.desc	在你復原此項之前，更新不會下載或安裝。
+@update-off.name	關閉 Windows 更新
+@update-sharing.desc	你的網路不會把 Windows 更新分發給別人。
+@update-sharing.name	關閉更新共用
+@update-sharing.use	你的電腦會把已下載更新的一部分傳送給別人。關閉後，上傳頻寬歸你所有，遊戲中的突然卡頓可能會減少。
+@usb-suspend.desc	Windows 不會切斷看似閒置的 USB 連接埠的電源。
+@usb-suspend.name	不讓 USB 裝置休眠
+@usb-suspend.use	適合滑鼠、鍵盤或耳機會突然斷開一秒的情況。
+@utc-clock.breaks	沒有雙重開機就不要動，否則時鐘會不準。
+@utc-clock.desc	與 Linux 雙重開機時，時鐘不再錯亂。
+@utc-clock.name	把硬體時鐘視為 UTC
+@verbose-startup.desc	顯示目前步驟，而不是「請稍候」。
+@verbose-startup.name	顯示啟動過程
+@visual-studio-telemetry.desc	你將退出改善計劃。
+@visual-studio-telemetry.name	關閉 Visual Studio 遙測
+@voice-activation.desc	應用程式不會在背景聆聽喚醒詞。
+@voice-activation.name	關閉語音啟用
+@volume-ducking.desc	在 Discord 上說話時，遊戲和音樂的音量不變。
+@volume-ducking.name	通話時不降低其他聲音
+@wallpaper-quality.desc	Windows 不壓縮 JPEG 桌布。之後請重新選擇圖片。
+@wallpaper-quality.name	桌布保持完整畫質
+@welcome-screen.desc	「讓我們完成裝置設定」介面不會再出現。
+@welcome-screen.name	關閉更新後的歡迎畫面
+@widgets.desc	新聞和天氣面板消失，它的 WebView2 處理程序也會關閉。
+@widgets.name	關閉小工具
+@widgets.use	即使面板已關閉，背景仍會留下幾個 WebView2 處理程序。關閉此項會結束它們，最多可釋放幾百 MB 記憶體。
+@wifi-auto-connect.desc	不會自動連線建議的公共網路。
+@wifi-auto-connect.name	不自動加入開放的 Wi-Fi
+@wifi-power.desc	關閉無線網卡的節能功能。
+@wifi-power.name	Wi-Fi 全功率執行
+@wifi-power.use	在無線網路上延遲更穩定。使用網路線時沒有好處。
+@window-shake.desc	按住視窗標題列晃動。在 Windows 11 中此功能預設關閉。
+@window-shake.name	搖動視窗隱藏其他視窗
+@window-snapping.breaks	Win+方向鍵也會失效。
+@window-snapping.desc	拖到邊緣不會改變視窗大小。
+@window-snapping.name	完全關閉視窗貼齊
+@windows-tips.desc	工作時不再彈出提示通知。
+@windows-tips.name	關閉 Windows 提示
+@wpbt.breaks	筆電追蹤軟體不再起作用。
+@wpbt.desc	全新安裝後，製造商程式不會再回來。
+@wpbt.name	封鎖 BIOS 安裝軟體
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	在視窗中執行的乾淨 Windows，用來試可疑檔案。關閉後一切清空。
+A few seconds	幾秒鐘
+A larger one means fewer stutters	越大卡頓越少
+A newer version was already installed.	已經安裝了更新的版本。
+A pending update will download again.	待安裝的更新會重新下載。
+A rule on this PC blocks it.	這台電腦上的規則封鎖了它。
+A site or an address	網站或位址
+A small directory server for testing programs.	用於測試程式的小型目錄伺服器。
+A wrong clock breaks sign-ins and secure sites.	時鐘不準會導致登入和安全網站出錯。
+AI	AI
+AI assistant from OpenAI	OpenAI 的 AI 助手
+AI that codes in the terminal	在終端機裡寫程式碼的 AI
+AMD	AMD
+AMD and Intel graphics settings	AMD 和 Intel 顯示卡設定
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	華碩螢幕共用
+ASUS second screen	華碩第二螢幕
+About a minute	大約一分鐘
+About this app	關於此應用程式
+Account name	帳戶名稱
+Accounts, groups and automatic sign-in	帳戶、群組和自動登入
+Acer registration form	宏碁註冊表單
+Acer support tool	宏碁支援工具
+Active plan	目前計劃
+Adapters, IP addresses and bridges	介面卡、IP 位址和橋接器
+Add	新增
+Add a folder	新增資料夾
+Add a game	新增遊戲
+Add a program	新增程式
+Add to the right-click menu	新增到右鍵功能表
+Added	已新增
+Added by you	由你新增
+Adds web results to Start search	在開始功能表搜尋中加入網路結果
+Adds your own programs to the menu of files, folders and the desktop	把你自己的程式加到檔案、資料夾和桌面的功能表中
+Administrator permission wasn't given.	未取得系統管理員權限。
+Ads and suggestions	廣告和建議
+Advanced startup	進階啟動
+After Explorer restarts	檔案總管重新啟動後
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	重新安裝系統後開啟清單，一次找回所有程式。它儲存名稱和版本，不儲存你的檔案或設定。
+After a restart	重新啟動後
+After signing out and in	登出並重新登入後
+Alarms, timer and focus	鬧鐘、計時器和專注
+All	全部
+All accounts, new ones too.	所有帳戶，包括新帳戶。
+All of Microsoft's expert tools	微軟為進階使用者準備的全套工具
+Allowed programs and rules	允許的程式和規則
+Always	一律
+Amazon cloud from the terminal	在終端機中使用 Amazon 雲端
+Android app development	開發 Android 應用程式
+Animations	動畫
+Anisotropic filtering	各向異性過濾
+Another DNS address	其他 DNS 位址
+Another install is running. Wait for it to finish.	另一個安裝正在進行。請等它完成。
+Another system inside Windows	在 Windows 裡執行另一個系統
+Anthropic's AI assistant	Anthropic 的 AI 助手
+Anti-cheat. Games that need it won't start without it.	反作弊。需要它的遊戲沒有它就無法啟動。
+Antivirus	防毒軟體
+App	應用程式
+App Installer {0}	應用程式安裝程式 {0}
+App caches	應用程式快取
+App path	應用程式路徑
+Appearance	外觀
+Applied	已套用
+Applied settings	已套用的設定
+Apply	套用
+Apply recommended	套用建議項
+Apply what suits that PC	套用適合那台電腦的設定
+Apply what this PC has now	套用這台電腦現有的設定
+Apply {0} change|Apply {0} changes	套用 {0} 項變更
+Apply {0} setting|Apply {0} settings	套用 {0} 項設定
+Applying	正在套用
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	應用程式透過 WinGet 安裝，這是 Windows 的一部分，但這裡缺少它。RustDebloat 可以從微軟取得。你的選擇會保留。
+Apps to install	要安裝的應用程式
+Apps to remove	要移除的應用程式
+Apps to update	要更新的應用程式
+Archive	壓縮檔
+Arranging windows	視窗排列
+Ask every time	每次詢問
+Asking GitHub	正在詢問 GitHub
+Asking Windows which features are on	正在向 Windows 查詢哪些功能已開啟
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	每次啟動時詢問 RustDebloat（GitHub）或你的應用程式（WinGet）是否有新版本。沒有你的同意不會下載任何東西。
+At the first sign-in	第一次登入時
+Audio	音訊
+Auto	自動
+Automatic	自動
+Automatic registry backup	自動備份登錄檔
+BIOS	BIOS
+BIOS version	BIOS 版本
+Background part of Vantage	Vantage 的背景部分
+Background services and scheduled tasks	背景服務和排程工作
+Backs up the whole PC	備份整台電腦
+Balanced	平衡
+Balanced, adjusted to this PC and to what you use on it.	平衡，並根據這台電腦和你的使用情況調整。
+Battery	電池
+Before and after	前後對比
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	前後對比顯示啟動時間和可用空間。記憶體已去掉，它只反映你當時開啟的應用程式
+Best picture	最佳畫質
+Better editing in Command Prompt	讓命令列輸入更順手
+Better looking folder listing	更漂亮的資料夾清單
+Bing Search	Bing 搜尋
+Bing Translator	Bing 翻譯
+Black	黑色
+Blocked, {0}	已封鎖，{0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	無需擴充功能即可在整台電腦上封鎖網站，或給家裡的裝置起個名字。
+Blocks ads and trackers by itself	自動封鎖廣告和追蹤器
+Blocks ads for the whole network	在整個網路中封鎖廣告
+Blocks ads in every app	在所有應用程式中封鎖廣告
+Blocks sites or sends a name to an address, in every browser and app	在所有瀏覽器和應用程式中封鎖網站，或把名稱指向某個位址
+Boost	Boost
+Boot mode	開機模式
+Brightness for every monitor	調整每台顯示器的亮度
+Brings back the old taskbar and Start	還原舊的工作列和開始功能表
+Browser caches	瀏覽器快取
+Browser driven by the keyboard	用鍵盤操作的瀏覽器
+Browser made in Vietnam	來自越南的瀏覽器
+Browser registration	瀏覽器註冊
+Browser with a side panel	帶側邊欄的瀏覽器
+Browser with an AI assistant	帶 AI 助手的瀏覽器
+Browser with built-in notes	內建筆記的瀏覽器
+Browsers	瀏覽器
+Browses folders in the terminal	在終端機中瀏覽資料夾
+Build	組建
+Building the ISO	正在製作 ISO
+Builds .NET programs	建置 .NET 應用程式
+Builds C and C++ projects	建置 C 和 C++ 專案
+Builds an install ISO with your account, choices and settings in it	製作包含你的帳戶、選擇和設定的安裝 ISO
+Builds and runs Java programs	建置並執行 Java 程式
+Builds websites from text	用文字產生網站
+Burns disc images	燒錄光碟映像
+Business reports	商務報表
+C and C++ editor	C 和 C++ 編輯器
+C# and game code editor	C# 和遊戲程式碼編輯器
+CPU	CPU
+Calculator	計算機
+Calendar	行事曆
+Calendar linked to Notion	與 Notion 相連的行事曆
+Calendars and tasks in one place	行事曆和工作集中在一處
+Camera	相機
+Camera effects	相機效果
+Can be installed	可以安裝
+Can be restored from the Recycle Bin.	可以從資源回收筒還原。
+Can block key combinations such as Ctrl+Alt+Del.	可以封鎖 Ctrl+Alt+Del 等組合鍵。
+Can limit its own CPU, RAM and network use	可以限制自身的處理器、記憶體和網路佔用
+Can throw away every change on the disk at each restart.	可以在每次重新啟動時丟棄磁碟上的所有變更。
+Can't be measured without administrator rights	沒有系統管理員權限無法測量
+Can't be removed	無法移除
+Cancel	取消
+Cancel the restart	取消重新啟動
+Cancelled	已取消
+Cancelling	正在取消
+Card games with ads	含廣告的紙牌遊戲
+Catppuccin	Catppuccin
+Caution	注意
+Changing them	如何變更
+Channels for work teams	適合工作團隊的頻道
+Charts and reports from data	用資料製作圖表和報告
+Chat	聊天
+Chat and calls	聊天和通話
+Chat on the open Matrix network	在開放的 Matrix 網路上聊天
+Chat that runs over e-mail	透過電子郵件執行的聊天
+Chat without any user ID	不需要任何身分標識的聊天
+Check RustDebloat now	立即檢查 RustDebloat
+Check for updates	檢查更新
+Check the Windows drive	檢查 Windows 磁碟機
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	勾選的項目會被刪除。資料夾進入資源回收筒，登錄檔項會先備份。
+Checking	正在檢查
+Checking system files	正在檢查系統檔案
+Checking the Windows image	正在檢查 Windows 映像
+Checking {0}	正在檢查 {0}
+Checks and formats Python code	檢查並整理 Python 程式碼
+Checks and formats web code	檢查並整理網頁程式碼
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	用 DISM 檢查 Windows 映像，如有損毀則從 Windows 更新修復，再用 SFC 檢查每個系統檔案。不會動你自己的檔案和程式。
+Checks your English writing	檢查你的英文寫作
+Choose	選擇
+Choose your language	選擇你的語言
+Chromium compiled for speed	為速度而建置的 Chromium
+Chromium with an ad blocker	含廣告封鎖的 Chromium
+Chromium with more tab options	帶更多分頁設定的 Chromium
+Chromium without Google services	不含 Google 服務的 Chromium
+Chromium-based, with a built-in translator	基於 Chromium，內建翻譯
+Clang and other compiler tools	Clang 和其他編譯工具
+Classic Start menu	傳統開始功能表
+Classic Windows tools	傳統 Windows 工具
+Classic browser for older PCs	適合舊電腦的傳統瀏覽器
+Cleaning: {0}	正在清理：{0}
+Cleans the disk	清理磁碟
+Cleanup	清理
+Cleanup finished	清理完成
+Clear	清除
+Clear history	清除歷史記錄
+Clear selection	清除選擇
+Clear the DNS cache	清除 DNS 快取
+Clear the print queue	清除列印佇列
+Clears standby memory	清理備用記憶體
+Click a group to see what's inside and pick items one by one.	按一下群組，檢視裡面的內容並逐項選擇。
+Client for Apple Music	Apple Music 用戶端
+Client for Facebook Messenger	Facebook Messenger 用戶端
+Client for Soulseek	Soulseek 用戶端
+Clipboard history with tabs	帶分頁的剪貼簿歷史
+Clock	時鐘
+Clocks, meters and skins on the desktop	桌面上的時鐘、儀表和面板
+Close	關閉
+Close RustDebloat and try again.	關閉 RustDebloat 後重試。
+Close the apps first. Windows may ask for permission for each one.	請先關閉這些應用程式。Windows 可能會逐個請求權限。
+Cloud folder	雲端資料夾
+Cloud folder on your own server	自己伺服器上的雲端資料夾
+Cloud storage	雲端儲存空間
+Cloudflare's free tunnel, 1.1.1.1	Cloudflare 的免費通道，1.1.1.1
+Code editor with AI	帶 AI 的程式碼編輯器
+Code editor with add-ons	可安裝擴充功能的程式碼編輯器
+Codecs and the media base that many programs and games use.	許多程式和遊戲使用的編解碼器和媒體基礎。
+Collects and sorts design files	收集並整理設計素材
+Collects sources for papers	收集論文資料
+Colour theme	顏色佈景主題
+Coloured prompt for every shell	適用於任何 shell 的彩色提示符
+Colours, animations and visual effects	顏色、動畫和視覺效果
+Command	命令
+Command line	命令列
+Command line with tabs	帶分頁的命令列
+Compares files and folders	比較檔案和資料夾
+Compilers without the editor	只有編譯器，不含編輯器
+Computer Management	電腦管理
+Connected adapters	已連線的介面卡
+Connects to cloud PCs	連線到雲端電腦
+Connects to printers by web address. Some network printers use it.	透過網址連線印表機。部分網路印表機會用到。
+Connects with .ovpn files	使用 .ovpn 檔案連線
+Contact, calendar and file shortcuts	聯絡人、行事曆和檔案捷徑
+Containers	容器
+Containers and Kubernetes on your PC	在你的電腦上執行容器和 Kubernetes
+Containers without Docker	不用 Docker 的容器
+Containers, needs WSL or Hyper-V	容器，需要 WSL 或 Hyper-V
+Continue in background	在背景繼續
+Control Panel	控制台
+Control another PC from afar	遠端控制另一台電腦
+Controls Kubernetes clusters	控制 Kubernetes 叢集
+Controls lights of many brands	控制多種品牌的燈光
+Controls processor core parking	控制處理器核心的休眠
+Converts and shrinks videos	轉換並壓縮影片
+Converts between document formats	轉換文件格式
+Converts many images at once	一次轉換多張圖片
+Converts sound and video by command	用命令轉換音訊和影片
+Converts sound files and rips CDs	轉換音訊並複製 CD
+Converts video, sound and pictures	轉換影片、音訊和圖片
+Copies audio CDs without errors	零錯誤複製音樂 CD
+Copies files between clouds	在不同雲端之間複製檔案
+Copies files faster and checks them	更快地複製檔案並驗證
+Copies text out of pictures	從圖片中複製文字
+Copilot+ promo app	Copilot+ 促銷應用程式
+Copilot, Recall and the AI buttons added to apps	Copilot、Recall 以及應用程式中新增的 AI 按鈕
+Couldn't add the game	無法新增遊戲
+Couldn't build the ISO	無法製作 ISO
+Couldn't delete	無法刪除
+Couldn't delete: {0}. It may be in use, restart and search again from History.	無法刪除：{0}。可能使用中，請重新啟動後從歷史記錄中再次搜尋。
+Couldn't look for leftovers	無法尋找殘留
+Couldn't make a restore point, nothing was changed. Windows says: {0}	無法建立還原點，沒有做任何變更。Windows 提示：{0}
+Couldn't open the Store	無法開啟 Microsoft Store
+Couldn't open the folder	無法開啟資料夾
+Couldn't open the installer	無法開啟安裝程式
+Couldn't open the page	無法開啟頁面
+Couldn't open the window	無法開啟視窗
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	無法準備資料夾 {0}。如果不是系統管理員建立的，請檢視內容後將其刪除。
+Couldn't read a value in the undo record: {0}	無法讀取復原記錄中的一個值：{0}
+Couldn't read the file	無法讀取檔案
+Couldn't read the undo record: {0}	無法讀取復原記錄：{0}
+Couldn't save	無法儲存
+Couldn't start the game	無法啟動遊戲
+Couldn't write the undo record: {0}	無法寫入復原記錄：{0}
+Crash dump	當機傾印
+Crash dumps	當機傾印
+Creates and edits fonts	製作和編輯字型
+Creates and fixes subtitles	製作和修正字幕
+Cross Device Experience	跨裝置體驗
+Customize	自訂
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	自訂頁面，65 項新設定：右鍵功能表、工作列、開始功能表、檔案總管和桌面
+Customizes the right-click menu	自訂右鍵功能表
+Cuts videos without quality loss	無損剪輯影片
+DJ mixing	DJ 混音
+DNS servers	DNS 伺服器
+DNS speed	DNS 速度
+DNS that blocks ads and trackers	封鎖廣告和追蹤器的 DNS
+Data Center Bridging	資料中心橋接
+Database client	資料庫用戶端
+Database server	資料庫伺服器
+Date and time	日期和時間
+Date, number and currency formats	日期、數字和貨幣格式
+Dead entry left in the uninstall list: {0}	解除安裝清單中殘留的無效項目：{0}
+Debugger for Windows programs	Windows 程式偵錯工具
+Default image viewer	預設圖片檢視器
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defender 的系統匣圖示。保護仍然開啟，但你看不到它的警告。
+Delete	刪除
+Delete selected	刪除所選
+Delete {0}	刪除 {0}
+Delete {0}?	刪除 {0}？
+Deletes files beyond recovery	徹底刪除檔案，無法還原
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	刪除已儲存的圖示和縮圖。你開啟資料夾時 Windows 會重新產生。
+Deleting	正在刪除
+Deleting leftovers	正在刪除殘留
+Deleting {0} leftovers	正在刪除 {0} 的殘留
+Delivery Optimization cache	傳遞最佳化快取
+Dell drivers and support	Dell 驅動程式和支援
+Dell software delivery	Dell 軟體分發
+Design	設計
+Designs circuit boards	設計電路板
+Designs from ready templates	用現成模板做設計
+Desktop	桌面
+Desktop shortcut	桌面捷徑
+Detailed task manager	詳細的工作管理員
+Developer	開發
+Develops raw photos	處理 RAW 相片
+Device Manager	裝置管理員
+Devices and Printers	裝置和印表機
+Different DNS servers for apps	為不同應用程式使用不同的 DNS 伺服器
+Digital painting	數位繪畫
+DirectPlay	DirectPlay
+Discontinued chat app	已停用的聊天應用程式
+Disk	磁碟
+Disk Management	磁碟管理
+Disk cleanup can't be undone.	磁碟清理無法復原。
+Disk image	光碟映像
+Disk space	磁碟空間
+Disk use as coloured blocks	用彩色方塊顯示磁碟佔用
+Disks, users, events and tasks in one window	磁碟、使用者、事件和工作集中在一個視窗
+Document	文件
+Documents	文件
+Documents from text, simpler than LaTeX	用文字製作文件，比 LaTeX 更簡單
+Documents, tables and slides	文件、表格和投影片
+Don't have one?	還沒有？
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	從發行者處下載、驗證，然後覆蓋安裝舊版本。請先關閉該應用程式。
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	從發行者處下載、驗證，然後靜默安裝。Windows 可能會請求權限。
+Downloaded update files	已下載的更新檔案
+Downloading {0}	正在下載 {0}
+Downloads	下載
+Downloads and chats with local AI models	下載本機 AI 模型並與其對話
+Downloads many files from hosting sites	從檔案託管網站批次下載
+Downloads videos from the command line	從命令列下載影片
+Dracula	Dracula
+Drawing and simple editing	繪圖和簡單編輯
+Drawing without distractions	不受干擾地繪畫
+Draws diagrams offline	離線繪製圖表
+Draws graphs from text	用文字繪製關係圖
+Drive health and temperature	硬碟健康和溫度
+Driver default	驅動程式預設
+Driver for Wacom tablets	Wacom 繪圖板驅動程式
+Driver for many drawing tablets	適用於多種繪圖板的驅動程式
+Driver settings for all games, the same ones as in AMD Software	適用於所有遊戲的驅動程式設定，與 AMD Software 中的相同
+Driver settings for all games, the same ones as in Intel Graphics Software	適用於所有遊戲的驅動程式設定，與 Intel Graphics Software 中的相同
+Driver settings for all games, the same ones as in NVIDIA Control Panel	適用於所有遊戲的驅動程式設定，與 NVIDIA 控制台中的相同
+Driver. If you remove it, its hardware may not work properly.	驅動程式。移除後對應硬體可能無法正常工作。
+Drivers and hardware	驅動程式和硬體
+Drivers and runtimes	驅動程式和執行階段
+During setup	安裝過程中
+E-book library and converter	電子書庫和轉換工具
+E-mail for several accounts	支援多個帳戶的郵件
+E-mail, calendar and contacts	郵件、行事曆和聯絡人
+Each one says what it does and asks before it starts	每個工具都會說明用途，並在開始前詢問
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	未簽章的早期版本，Windows 可能會警告。退出之前會取代工作列。
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	未簽章的早期版本。會關閉 Windows Search、隱藏工作列，還可以替換檔案總管。請先建立還原點。
+Easier control of the Windows firewall	更輕鬆地管理 Windows 防火牆
+Echo, daytime and similar test services.	Echo、daytime 等測試服務。
+Edge isn't installed	未安裝 Edge
+Edit	編輯
+Editor for R	R 語言編輯器
+Editor for the terminal	終端機編輯器
+Edits and converts PDFs	編輯和轉換 PDF
+Edits images from the command line	從命令列編輯圖片
+Edits the tags of music files	編輯音樂檔案的標籤
+Empty command	空命令
+Encrypted backups to the cloud	加密備份到雲端
+Encrypted chat and calls	加密的聊天和通話
+Encrypted cloud storage	加密的雲端儲存空間
+Encrypted e-mail	加密的電子郵件
+Encrypted mail app	加密郵件應用程式
+Encrypted notes	加密的筆記
+Encrypted passwords and mail aliases	加密的密碼和信箱別名
+Encrypts cloud folders	加密雲端資料夾
+Encrypts drives and folders	加密磁碟和資料夾
+Encrypts files and e-mail	加密檔案和郵件
+Encrypts single files	加密單個檔案
+End-to-end encrypted messages and calls	端對端加密的訊息和通話
+Engine for 2D games	2D 遊戲引擎
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	用 AI 放大圖片
+Environments for any language	適用於各種語言的開發環境
+Error and warning records of Windows	Windows 的錯誤和警告記錄
+Errors on {0} were found and fixed	已找到並修復 {0} 上的錯誤
+Event Viewer	事件檢視器
+Every background service and how it starts	所有背景服務及其啟動方式
+Every program in the list is already on this PC.	清單中的所有程式都已在這台電腦上。
+Every sensor in the PC	電腦裡的所有感應器
+Everyone	所有人
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	包含「輕度」的全部內容，並移除 Copilot、小工具和預先安裝的應用程式。
+Everything in it is already applied or doesn't exist on this PC.	其中的所有內容都已套用，或在這台電腦上不存在。
+Everything in this selection is already applied.	此選擇中的所有內容都已套用。
+Everything that starts with Windows	隨 Windows 啟動的所有內容
+Everything waiting to be printed is deleted.	所有等待列印的內容都會被刪除。
+Experimental browser engine written in Rust	用 Rust 編寫的實驗性瀏覽器引擎
+Explorer must restart for the taskbar changes, open folders will close.	工作列變更需要重新啟動檔案總管，開啟的資料夾會關閉。
+Explorer restarts and open folders close.	檔案總管會重新啟動，開啟的資料夾會關閉。
+Explorer's image previews. Rebuilt when needed.	檔案總管的圖片預覽。需要時會重新產生。
+Export	匯出
+Family	家庭
+Fast	快速
+Fast JavaScript runtime	快速的 JavaScript 環境
+Fast VPN tunnel to your own server	連線自己伺服器的快速 VPN 通道
+Fast code editor written in Rust	用 Rust 編寫的快速程式碼編輯器
+Fast remote desktop for games	適合遊戲的快速遠端桌面
+Faster downloads	下載更快
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	使用 RDMA 伺服器網卡加快檔案共用。對家用電腦沒有作用。
+Features and repair	功能和修復
+Feedback Hub	意見反應中心
+Fewer frames while nothing moves	畫面靜止時減少畫格數
+File	檔案
+File Explorer	檔案總管
+File list, left pane and what opens first	檔案清單、左窗格和首先開啟的位置
+File manager in the terminal	終端機裡的檔案管理員
+File manager with columns	多列式檔案管理員
+File manager with four panels	四窗格檔案管理員
+File manager with tabs	帶分頁的檔案管理員
+File manager with tabs and panes	帶分頁和窗格的檔案管理員
+File manager with two panels	雙窗格檔案管理員
+File or link type	檔案或連結類型
+Files	檔案
+Files games compile for your graphics card.	遊戲為你的顯示卡編譯的檔案。
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	此資料夾中的檔案無法變更：{0} 請把 RustDebloat.exe 移到其他資料夾後重試。
+Files on a server over SFTP	透過 SFTP 存取伺服器上的檔案
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Discord、Steam 等應用程式堆積的檔案。你仍保持登入。
+Files you deleted that still take up space.	你已刪除但仍佔用空間的檔案。
+Files you downloaded. None are selected for you, you tick them one by one.	你下載的檔案。預設不選取任何一個，由你逐個勾選。
+Films and series gathered in one place	電影和劇集集中在一處
+Find leftovers	尋找殘留
+Finds Intel driver updates	尋找 Intel 驅動程式更新
+Finds and changes code by structure	按結構尋找和修改程式碼
+Finds and fixes music tags by itself	自動尋找並修正音樂標籤
+Finds anything in the terminal	在終端機中尋找任何內容
+Finds damaged system files and puts healthy copies back.	找出損毀的系統檔案並換回完好的副本。
+Finds duplicate files	尋找重複檔案
+Finds files as you type	邊輸入邊尋找檔案
+Finds files with a short command	用簡短命令尋找檔案
+Finds missing drivers	尋找缺少的驅動程式
+Finds what makes sound crackle	尋找聲音爆音的原因
+Finds where a connection slows down	尋找連線在哪裡變慢
+Firefox for older Windows versions	適用於舊版 Windows 的 Firefox
+Firefox with extra tools for web developers	帶網頁開發工具的 Firefox
+Firefox with slower, long-term updates	更新少、支援期長的 Firefox
+Firefox with telemetry removed	不含遙測的 Firefox
+Firefox-based, blocks trackers	基於 Firefox，封鎖追蹤器
+Firefox-based, keeps older add-ons working	基於 Firefox，可繼續使用舊附加元件
+Firefox-based, with side panels and workspaces	基於 Firefox，帶側邊面板和工作區
+Firefox-based, with vertical tabs	基於 Firefox，帶垂直分頁
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	固定 IP 位址會被清除，VPN 程式可能需要重新安裝。
+Flash cards for memorising	記憶卡片
+Folder	資料夾
+Folders	資料夾
+Food	美食
+For Minecraft Java and old emulators	適用於 Minecraft Java 版和舊模擬器
+For Start or Explorer search that misses files.	適用於開始功能表或檔案總管搜尋找不到檔案的情況。
+For Terraria-era games	適用於 Terraria 那個時代的遊戲
+For a document that is stuck and blocks the printer.	適用於某個文件卡住並堵塞印表機的情況。
+For a site that moved but still opens the old address.	適用於網站已搬遷但仍開啟舊位址的情況。
+For fullscreen games that can't choose it	適用於無法自行選擇的全螢幕遊戲
+For internet that is connected but doesn't work.	適用於已連線但無法上網的情況。
+For modems and switches, or to test whether a port is open.	用於數據機和交換器，或測試連接埠是否開放。
+For old web applications that run in IIS.	用於在 IIS 中執行的舊網頁應用程式。
+For older programs, no longer updated	適用於舊應用程式，不再更新
+For printers that sit behind a Unix print server.	用於 Unix 列印伺服器後面的印表機。
+For programs that can't connect because of an old rule.	適用於因舊規則而無法連線的程式。
+For programs written with .NET 10	適用於 .NET 10 應用程式
+For programs written with .NET 8	適用於 .NET 8 應用程式
+For the startup time, restart the PC and press Measure again.	要取得啟動時間，請重新啟動電腦後按一下「重新測量」。
+For this game only	僅限此遊戲
+For updates that are stuck or keep failing.	適用於更新卡住或總是失敗的情況。
+For wrong, blank or old icons.	適用於圖示錯誤、空白或過舊的情況。
+Found on this PC, not in the list	在這台電腦上找到，不在清單中
+Frame rate cap	畫面更新率上限
+Free Word, Excel and PowerPoint alternative	免費替代 Word、Excel 和 PowerPoint
+Free disk space	可用磁碟空間
+Free music studio	免費音樂工作室
+Free video editor	免費影片編輯器
+Full environment for C#, C++ and games	適合 C#、C++ 和遊戲的完整環境
+Full hardware and driver list	完整的硬體和驅動程式清單
+Fully gone after a restart.	重新啟動後完全消失。
+Gain	收益
+Game	遊戲
+Game Pass and Xbox library	Game Pass 和 Xbox 遊戲庫
+Games	遊戲
+Games and other programs rely on this, some may stop opening if you remove it.	遊戲和其他程式依賴它，移除後有些可能無法開啟。
+Games may stutter on first launch, then it settles.	遊戲第一次啟動時可能卡頓，之後會恢復。
+Gaming	遊戲
+Get Help	取得幫助
+Gets new Discord features early	較早取得 Discord 新功能
+Gets new Discord features first, may be unstable	最先取得 Discord 新功能，可能不穩定
+Gets new VS Code features first	最先取得 VS Code 新功能
+Getting it back	如何還原
+Getting ready to restart	正在準備重新啟動
+Git in the right-click menu	右鍵功能表中的 Git
+Git in the terminal	終端機裡的 Git
+Git with windows and buttons	帶視窗和按鈕的 Git
+GitHub from the command line	從命令列使用 GitHub
+GitHub's request limit is reached. Try again at {0}.	已達到 GitHub 的請求上限。請在 {0} 重試。
+Globe with satellite pictures	帶衛星相片的地球儀
+Go editor	Go 編輯器
+Go language	Go 語言
+Goes from Downloads to the Recycle Bin	從下載資料夾移到資源回收筒
+Google cloud from the terminal	在終端機中使用 Google 雲端
+Google's cloud storage as a drive	把 Google 雲端硬碟當作磁碟
+Graphics card clock, fan and in-game overlay	顯示卡頻率和風扇，在遊戲上方顯示資料
+Graphics card details	顯示卡詳細資訊
+Graphics driver	顯示卡驅動程式
+Graphite	石墨色
+Groups desktop icons	把桌面圖示分組
+Gruvbox	Gruvbox
+HOSTS file	HOSTS 檔案
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	惠普休息提醒
+HP data permissions	惠普資料權限
+HP device settings	惠普裝置設定
+HP drivers and support	惠普驅動程式和支援
+HP fan and light control	惠普風扇和燈光控制
+HP file transfer	惠普檔案傳輸
+HP hardware test	惠普硬體測試
+HP promotion	惠普促銷
+HP registration form	惠普註冊表單
+HP security tool	惠普安全工具
+Hand-drawn 2D animation	手繪 2D 動畫
+Handwriting and sketches	手寫和草圖
+Handwriting on PDFs	在 PDF 上手寫筆記
+Health	健康
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	對部分全螢幕卡頓的老遊戲有幫助。如果你的遊戲執行正常就不要開啟。
+Hex editor	十六進位編輯器
+Hex editor for experts	給進階使用者的十六進位編輯器
+Hidden driver settings for each game	按遊戲設定驅動程式的隱藏選項
+Hides controllers from games	對遊戲隱藏控制器
+Hides who you are and where you connect from	隱藏你的身分和來源
+High	高
+High CPU priority	高 CPU 優先順序
+High impact	影響大
+High performance power plan	高效能電源計劃
+Highest	最高
+History	歷史記錄
+Home	首頁
+How fine curved surfaces are in older games	老遊戲中曲面的精細程度
+How it installs	安裝方式
+How it updates	更新方式
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	每個伺服器回應這台電腦所需的時間，越短越好。它影響網站開始開啟的快慢，不影響下載速度。
+How long frames wait before they are drawn	畫格在繪製前等待的時間
+How sharp distant floors and walls are	遠處地面和牆壁的清晰程度
+How the internet connection is made	網路連線的建立方式
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V、WSL 和 Windows 沙箱需要它（AMD 上為 SVM，Intel 上為 VT-x）。
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V、WSL、沙箱、SSH 和伺服器元件
+ID	ID
+IRC chat client	IRC 聊天用戶端
+ISO file	ISO 檔案
+Icons, shortcuts and wallpaper	圖示、捷徑和桌布
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	如果記憶體模組標稱速度更高，請在 BIOS 中開啟記憶體設定檔（XMP、EXPO 或 DOCP）。
+If you're investigating a crash, the evidence goes.	如果你正在調查當機，線索會消失。
+Image	圖片
+Image viewer with quick edits	可快速編輯的看圖程式
+Image viewer without buttons	沒有按鈕的看圖程式
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	網站儲存的圖片和指令碼。歷史記錄、密碼和登入狀態會保留。
+In the Recycle Bin	在資源回收筒中
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	包含 2.0 和 3.0。許多 2012 年以前的程式沒有它就無法啟動。
+Independent browser with its own engine	使用自有引擎的獨立瀏覽器
+Indexing takes much more CPU time.	建立索引會多佔用很多 CPU 時間。
+Informative prompt for any shell	適用於任何 shell 的資訊提示符
+Install	安裝
+Install RustDebloat	安裝 RustDebloat
+Install WinGet	安裝 WinGet
+Install and update	安裝和更新
+Install apps needs WinGet. Use this if it's missing or gives errors.	安裝應用程式需要 WinGet。如果缺少它或它報錯，請使用此項。
+Install folder	安裝資料夾
+Install on PCs Windows 11 doesn't support	在 Windows 11 不支援的電腦上安裝
+Install {0}	安裝 {0}
+Install {0} app|Install {0} apps	安裝 {0} 個應用程式
+Installed	已安裝
+Installed on	安裝日期
+Installed on this PC	已安裝在這台電腦上
+Installing apps	正在安裝應用程式
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	安裝即表示你接受每個應用程式的授權條款。Windows 可能會逐個請求權限。
+Installing means you accept its licence terms.	安裝即表示你接受它的授權條款。
+Installing {0}	正在安裝 {0}
+Installs IntelliJ, PyCharm, Rider and others	安裝 IntelliJ、PyCharm、Rider 等
+Installs NVIDIA drivers without extras	安裝 NVIDIA 驅動程式，不帶附加內容
+Installs Rust and keeps it current	安裝 Rust 並保持最新
+Installs apps on Kubernetes	在 Kubernetes 中安裝應用程式
+Intel	Intel
+Interface design that works offline	離線設計介面
+Interface design with others	與他人一起設計介面
+Internet	網路
+Internet phone calls	透過網路打電話
+Internet printing	網際網路列印
+Invalid package name	套件名稱無效
+It can't be installed as administrator.	不能以系統管理員身分安裝。
+It goes back to how it was before RustDebloat.	還原到使用 RustDebloat 之前的狀態。
+It goes back to the value Windows comes with.	還原到 Windows 內附的值。
+It goes into your own user folder and the Start menu. No administrator permission is needed.	安裝到你自己的使用者資料夾和開始功能表。不需要系統管理員權限。
+It had no uninstaller, leftovers were searched.	它沒有解除安裝程式，已搜尋殘留。
+It has no uninstaller, so only leftovers are searched.	它沒有解除安裝程式，因此只搜尋殘留。
+It has to be installed as administrator.	必須以系統管理員身分安裝。
+It is removed for every account on this PC, and their folders can't be checked from here.	會從這台電腦的所有帳戶中移除，而它們的資料夾無法從這裡檢查。
+It needs {0} of free space there.	那裡需要 {0} 可用空間。
+It was already installed.	已經安裝過了。
+It was already up to date.	已經是最新版本。
+It's no longer in the WinGet catalogue.	WinGet 目錄中已經沒有它了。
+It's on your protection list, so nothing selects, removes or changes it.	它在你的保護清單中，因此不會被選取、移除或變更。
+It's open, close it first.	它正在執行，請先關閉。
+Items deleted here can't be recovered.	在這裡刪除的項目無法還原。
+Its entry in the uninstall list	它在解除安裝清單中的項目
+Its file is gone, entry does nothing	檔案已不存在，該項目沒有作用
+Its installer gave an error. Try the installer from its own site.	它的安裝程式報錯。請試試官方網站的安裝程式。
+Its installer is open, continue there.	它的安裝程式已開啟，請在那裡繼續。
+Its installer is running	它的安裝程式正在執行
+Its installer stopped with error {0}.	它的安裝程式因錯誤 {0} 停止。
+Its own uninstaller runs without asking anything.	它內附的解除安裝程式會靜默執行。
+Its own uninstaller window opens and you confirm there.	它內附的解除安裝視窗會開啟，請在那裡確認。
+Its project page has no file that can be checked, nothing was downloaded.	它的專案頁面沒有可驗證的檔案，沒有下載任何東西。
+Its uninstaller is gone. The files left behind are found and you're asked about them.	它的解除安裝程式已不存在。會找出留下的檔案並詢問你如何處理。
+Its updates are no longer offered	不再提供它的更新
+Java and Kotlin editor	Java 和 Kotlin 編輯器
+Java and PHP editor	Java 和 PHP 編輯器
+Java for programs and Minecraft servers	用於程式和 Minecraft 伺服器的 Java
+JavaScript editor	JavaScript 編輯器
+JavaScript outside the browser, long support	瀏覽器之外的 JavaScript，長期支援
+JavaScript package manager	JavaScript 套件管理員
+Joins and splits MKV files	合併和分割 MKV 檔案
+Joins your devices in one network	把你的裝置連成一個網路
+Joins, splits and shrinks PDFs	合併、分割和壓縮 PDF
+Jumps to folders you use often	跳到常用資料夾
+Keep in mind	請注意
+Keeps accounts	記帳
+Keeps passwords in a local file	把密碼儲存在本機檔案中
+Key at power-on	開機按鍵
+Keyboard Filter	鍵盤篩選器
+Keyboard lock	鍵盤鎖定
+Keyboard-driven text editor	用鍵盤操作的文字編輯器
+Kiosk and shared PCs	Kiosk和共用電腦
+LG monitor installer	LG 顯示器安裝程式
+LPD print server	LPD 列印伺服器
+LPR printer port	LPR 印表機連接埠
+LaTeX editor	LaTeX 編輯器
+LaTeX for Windows	適用於 Windows 的 LaTeX
+LaTeX without writing code	不用寫程式碼的 LaTeX
+Language	語言
+Language for science and numbers	用於科學和計算的語言
+Language for statistics	用於統計的語言
+Language learning	語言學習
+Laptop: battery settings are in, the ones that drain it are out	筆電：包含省電設定，不含耗電設定
+Large	大
+Largest	最大
+Last one: {0}	上次：{0}
+Last: {0}, {1}	上次：{0}，{1}
+Later	以後
+Launches apps and finds files	啟動應用程式並尋找檔案
+Learning games for children	兒童學習遊戲
+Leave Windows as it is	保持 Windows 原樣
+Leave them	保留
+Leftovers deleted	殘留已刪除
+Leftovers from programs. Files changed in the last 24 hours are left alone.	程式的殘留。過去 24 小時內變更過的檔案不會動。
+Legacy components	舊版元件
+Lenovo Vantage service	Lenovo Vantage 服務
+Lenovo drivers and battery settings	聯想驅動程式和電池設定
+Less tearing without the delay of VSync	減少撕裂，又沒有垂直同步的延遲
+Lets Moonlight connect to this PC	讓 Moonlight 連線到這台電腦
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	讓 VirtualBox、VMware 和 QEMU 在 Hyper-V 開啟時也能執行。
+Lets any player open almost every video	讓任何播放器都能開啟幾乎所有影片
+Lets only the programs you pick go online	只允許選定的程式連上網路
+Lets programs act as a controller	讓程式模擬控制器
+Lets programs add their own drives	讓程式新增自己的磁碟機
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	可以把整個 Windows 還原到今天的狀態，建立大約需要一分鐘。即使沒有它，也可以在歷史記錄中逐項復原設定。
+Licence	授權
+Light	輕度
+Light Chromium with an ad blocker inside	內建封鎖功能的輕量 Chromium
+Light but complete recording studio	輕量但完整的錄音工作室
+Light code editor	輕量程式碼編輯器
+Light image viewer	輕量看圖程式
+Light music player	輕量音樂播放器
+Light music player for your own files	播放自己音樂的輕量播放器
+Light screenshot tool	輕量剪取工具
+Light theme	淺色佈景主題
+Light torrent client	輕量BT 用戶端
+Lighter Discord client	更輕量的 Discord 用戶端
+Lighter Discord client with add-ons	可裝外掛程式的更輕量 Discord 用戶端
+Lightweight directory (AD LDS)	輕型目錄（AD LDS）
+Linked notes kept as plain files	儲存在普通檔案中的互相連結的筆記
+Links your phone and PC	連線手機和電腦
+Linux (WSL) is in use on this PC and needs this.	這台電腦使用中 Linux（WSL），需要它。
+Linux (WSL) is in use: the virtual machine parts stay	使用中 Linux（WSL）：虛擬機器元件會保留
+Linux commands for Windows	適用於 Windows 的 Linux 命令
+Linux tools and compilers for Windows	適用於 Windows 的 Linux 工具和編譯器
+Linux tools for Windows	適用於 Windows 的 Linux 工具
+Listed as	顯示名稱
+Lists files with colours and icons	用顏色和圖示列出檔案
+Lists the devices on your network	列出網路中的裝置
+Lists the parts of your PC	列出電腦的硬體
+Live streaming with ready layouts	帶現成版面配置的直播工具
+Local web server with PHP	帶 PHP 的本機網頁伺服器
+Location	位置
+Lock screen, sign-in picture, sound and messages	鎖定畫面、登入圖片、聲音和訊息
+Locks for PCs in shops, schools and internet cafes	用於商店、學校和網咖電腦的鎖定
+Looking for leftovers	正在尋找殘留
+Looking for your games	正在尋找你的遊戲
+Looking for {0} leftovers	正在尋找 {0} 的殘留
+Looks for file system errors while Windows keeps running.	在 Windows 執行時尋找檔案系統錯誤。
+Low	低
+Low latency mode	低延遲模式
+Low-poly 3D models	低多邊形 3D 模型
+MSI business tools	微星商務工具
+MSI fan and light control	微星風扇和燈光控制
+MSN finance news	MSN 財經新聞
+MSN health	MSN 健康
+MSN news	MSN 新聞
+MSN recipes	MSN 食譜
+MSN sports	MSN 運動
+MSN travel	MSN 旅游
+MSN weather	MSN 天氣
+Mail and Calendar	郵件和行事曆
+Mail and calendar in one place	郵件和行事曆集中在一處
+Make a restore point first?	先建立還原點嗎？
+Makes a Windows installation USB stick	製作 Windows 安裝 USB 隨身碟
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	製作一個修改過的副本，你自己的 ISO 維持不變。輸入名稱可取得沒有密碼的本機帳戶，留空則 Windows 照常詢問。
+Makes books from Markdown	用 Markdown 製作書籍
+Makes games without code	不寫程式碼也能做遊戲
+Makes the taskbar transparent	讓工作列變透明
+Making a restore point	正在建立還原點
+Manages SQL Server	管理 SQL Server
+Manages iPhone and iPad	管理 iPhone 和 iPad
+Manages sources for papers	管理文章資料來源
+Manufacturer software	製造商軟體
+Manufacturer tool, warranty and drivers	製造商工具、保修和驅動程式
+Manufacturer wallpaper	製造商桌布
+Many AI models in one window	在一個視窗中使用多個 AI 模型
+Many ISO files on one USB stick	在一個 USB 隨身碟上放多個 ISO 檔案
+Many chat networks in one program	在一個程式中使用多個聊天網路
+Many chat services in one window	在一個視窗中使用多個聊天服務
+Many remote connections in tabs	用分頁管理多個遠端連線
+Map editor for 2D games	2D 遊戲地圖編輯器
+Maps	地圖
+Maps and geographic data	地圖和地理資料
+Markdown editor	Markdown 編輯器
+Maths and geometry	數學和幾何
+Matrix chat client	Matrix 聊天用戶端
+Maximum	最高
+May contain your personal data: {0}	可能包含你的個人資料：{0}
+Measure	測量
+Measure again	重新測量
+Measured	測量時間
+Measures DNS servers from this PC and switches to the one you pick	從這台電腦測量 DNS 伺服器，並切換到你選的那個
+Measures drive speed	測量硬碟速度
+Measures internet speed	測量網速
+Measures processor and graphics speed	測量處理器和顯示卡速度
+Measures processor speed	測量處理器速度
+Measures the speed of the whole PC	測量整台電腦的速度
+Measuring	正在測量
+Measuring leftover files	正在測量殘留檔案
+Media	媒體
+Media and printing	媒體和列印
+Media centre for the TV	電視用媒體中心
+Media features	媒體功能
+Medium	中
+Meetings and chat for work and school	用於工作和學校的會議與聊天
+Memory	記憶體
+Memory dumps and error reports from crashed programs.	當機程式的記憶體傾印和錯誤報告。
+Message queue (MSMQ)	訊息佇列（MSMQ）
+Messages and calls with your phone number	用你的手機號碼收發訊息和通話
+Messages synced across devices	在所有裝置上收發訊息
+Messaging	訊息
+Messenger that asks for no phone number	不需要手機號碼的訊息應用程式
+Microsoft 365 companions	Microsoft 365 助手
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	在終端機中使用微軟雲端
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	微軟不支援在歐洲以外這樣做。Windows 搜尋和小工具中的連結會無法開啟，更新也可能讓 Edge 回來。請先關閉開啟的 Edge 視窗。
+Microsoft offers it for free on its own site.	微軟在官方網站免費提供。
+Microsoft's AI chat	微軟的 AI 聊天
+Microsoft's cleanup tool	微軟的清理工具
+Microsoft's old rival to PDF. Hardly anyone needs it.	微軟早年推出的 PDF 競爭格式。幾乎沒人需要。
+Microsoft's own virtual machines, with the manager window.	微軟自家的虛擬機器，含管理視窗。
+Mind maps	心智圖
+Mixed Reality Portal	混合現實門戶
+Mixes microphone, game and music sound	混合麥克風、遊戲和音樂的聲音
+Mixes sound for streams	為直播混音
+Mixes the sound of apps and microphones	混合應用程式和麥克風的聲音
+Mobile Plans	移動套餐
+Modern terminal	現代終端機
+Modern, light image viewer	現代輕量看圖程式
+Modified	修改時間
+Money	財經
+Monitor brightness from the taskbar	從工作列調整顯示器亮度
+More options for the taskbar	更多工作列設定
+Most Windows programs run on it. Leave it on.	大多數 Windows 程式依賴它。請保持開啟。
+Most programs and games need it	大多數應用程式和遊戲都需要
+Motherboard	主機板
+Mouse and keyboard	滑鼠和鍵盤
+Moves files to servers and clouds	把檔案傳到伺服器和雲端
+Moves windows with the Alt key	按住 Alt 鍵移動視窗
+Movies & TV	電影和電視
+Moving wallpapers	動態桌布
+Music	音樂
+Music and backups for iPhone	iPhone 的音樂和備份
+Music player for large collections	適合大型音樂庫的播放器
+Music player with an equaliser	帶等化器的音樂播放器
+Music streaming	網路音樂
+MySQL and MariaDB manager	管理 MySQL 和 MariaDB
+NFS client	NFS 用戶端
+NFS file access	NFS 檔案存取
+NFS management tools	NFS 管理工具
+NFS, old file sharing, Telnet and TFTP	NFS、舊檔案共用、Telnet 和 TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA 顯示卡：已包含它的效能設定
+NVIDIA driver	NVIDIA 驅動程式
+Name	名稱
+Name in the menu	功能表中的名稱
+Nearly everything. A feature you use may go too.	幾乎全部。你在用的功能也可能被移除。
+Needed by apps made with .NET 7	.NET 7 應用程式需要
+Needed by apps made with .NET 9	.NET 9 應用程式需要
+Needed by apps made with .NET Core 3.1	.NET Core 3.1 應用程式需要
+Needed by newer Windows apps	較新的 Windows 應用程式需要
+Needed by older programs and games	舊應用程式和遊戲需要
+Needed by some games and emulators	部分遊戲和模擬器需要
+Needed by some web servers	部分網頁伺服器需要
+Needed for Windows containers in Docker.	Docker 中的 Windows 容器需要它。
+Needs administrator rights	需要系統管理員權限
+Network	網路
+Network Speed Test	網路速度測試
+Network adapters	網路介面卡
+Network backup	網路備份
+Network connections	網路連線
+Network features	網路功能
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Windows 98 和 XP 時代遊戲的連線功能。《帝國時代 II》和《GTA 圣安地列斯》會用到。
+Never	從不
+Never selected, removed or changed	絕不選取、移除或變更
+Never update	從不更新
+Never updated from here	不再從這裡更新
+New Outlook	新 Outlook
+New desktop with a dock and tiling	帶 Dock 和視窗並排的新桌面
+New or another PC	新電腦或其他電腦
+New version	新版本
+Newer PowerShell beside the built-in one	與內建版本並存的新版 PowerShell
+News	新聞
+News feed in the widget panel	小工具面板中的新聞
+News reader	新聞閱讀器
+Next	下一步
+No	否
+No errors on {0}	{0} 上沒有錯誤
+No games found. Add one with its .exe file.	沒有找到遊戲。請用它的 .exe 檔案新增。
+No leftovers to delete	沒有可刪除的殘留
+No other browser is installed. Install one first or you won't be able to go online.	沒有安裝其他瀏覽器。請先安裝一個，否則你將無法上網。
+No permission needed	不需要權限
+No publisher given	未提供發行者
+No recent changes.	最近沒有變更。
+No such address	沒有這個位址
+No undo record for this	沒有可復原的記錄
+None, deleted files can't be recovered.	沒有，刪除的檔案無法還原。
+Nord	Nord
+Normal	標準
+Not applied	未套用
+Not chosen yet	尚未選擇
+Not from here. It's either how Windows comes or its old value isn't known.	無法從這裡操作。這可能是 Windows 的預設狀態，或是舊值未知。
+Not in WinGet, get these from their own site	不在 WinGet 中，請到官方網站取得
+Not installed	未安裝
+Not recognised, you may have installed it.	無法識別，可能是你安裝的。
+Notepad	記事本
+Notes and databases on your PC	儲存在你電腦上的筆記和資料庫
+Notes in a tree	樹狀筆記
+Notes in plain text files	儲存在普通文字檔案中的筆記
+Notes linked to each other	可以互相連結的筆記
+Notes not saved to your account are deleted	未儲存到帳戶的自黏便箋會被刪除
+Notes on all your devices	在所有裝置上使用的筆記
+Notes with a pen	手寫筆記
+Notes, tables and plans online	線上筆記、表格和計劃
+Nothing here. What you change shows up on this page.	這裡是空的。你做的變更會顯示在此頁。
+Nothing is added yet.	還沒有新增任何內容。
+Nothing is missing	什麼都不缺
+Nothing like that on this PC.	這台電腦上沒有這樣的內容。
+Nothing matches this filter.	沒有符合此篩選條件的內容。
+Nothing special found, so it follows Balanced	沒有特別發現，因此按「平衡」處理
+Nothing to do	無事可做
+Nothing to save	沒有可儲存的內容
+Nothing was changed	沒有做任何變更
+Off	關
+Offered again at the next version	下個版本再提示
+Office	辦公
+Office files with a familiar layout	用熟悉的介面處理 Office 檔案
+Office promo shortcut, not Office itself	Office 促銷捷徑，並非 Office 本身
+Old 3D modelling	舊的 3D 建模
+Old DirectX 9 to 11 files for older games	舊遊戲所需的 DirectX 9 至 11 舊檔案
+Old F8 recovery menu	舊的 F8 還原功能表
+Old OneNote version	舊版 OneNote
+Old SMS app	舊簡訊應用程式
+Old Windows components	舊的 Windows 元件
+Old Xbox app	舊 Xbox 應用程式
+Old chat app	舊聊天應用程式
+Old file sharing (SMB 1.0)	舊檔案共用（SMB 1.0）
+Old files in C:\Windows\Temp.	C:\Windows\Temp 中的舊檔案。
+Old media player, PDF and network printers	舊媒體播放器、PDF 和網路印表機
+Old part of Game Bar	Game Bar 的舊部分
+Old programs and games	舊程式和舊遊戲
+Old rules: {0}	舊規則：{0}
+Old scripts and some installers still call it.	舊指令碼和部分安裝程式仍會調用它。
+Old settings: {0}	舊設定：{0}
+Old speed test	舊的速度測試
+Old video player	舊影片播放器
+Old windows that Settings no longer shows	「設定」中不再顯示的舊視窗
+On	開
+On files	在檔案上
+On folders	在資料夾上
+On the desktop	在桌面上
+On this PC	在這台電腦上
+On your protection list	在你的保護清單中
+One button brings back the Windows 10 look, right-click menu included	一個按鈕還原 Windows 10 外觀，包括右鍵功能表
+One mouse and keyboard for several PCs	一套滑鼠鍵盤控制多台電腦
+One of its files is in use. Close the program or restart the PC.	它的某個檔案使用中。請關閉程式或重新啟動電腦。
+OneDrive isn't installed	未安裝 OneDrive
+Only for very old NAS devices, printers and Windows XP.	僅用於非常舊的 NAS、印表機和 Windows XP。
+Only for you, or for all accounts and new ones too. You pick before it starts.	僅限你自己，或所有帳戶包括新帳戶。開始前由你選擇。
+Only me	僅限我
+Only the list forgets it.	只是從清單中去掉。
+Only the preset goes. What it changed on this PC stays.	只刪除預設組合。它在這台電腦上做的變更會保留。
+Only this file goes to the Recycle Bin: {0}	只有此檔案會進入資源回收筒：{0}
+Only when you change something	僅在你變更內容時
+Open	開啟
+Open a backup	開啟備份
+Open a file	開啟檔案
+Open a list	開啟清單
+Open folder	開啟資料夾
+Open history folder	開啟歷史記錄資料夾
+Open in Store	在 Microsoft Store 中開啟
+Open it from Network backup when you want these settings back.	想還原這些設定時，從「網路備份」中開啟它。
+Open it from Program list after a format to install what is missing.	重新安裝系統後從「程式清單」中開啟它，安裝缺少的程式。
+Open page	開啟頁面
+Open project page	開啟專案頁面
+Open source game engine	開源遊戲引擎
+Open source notes with sync	可同步的開源筆記
+Open source video editor	開源影片編輯器
+Open source virus scanner	開源病毒掃描程式
+Open source voice chat for games	適合遊戲的開源語音聊天
+OpenGL threads	OpenGL 執行緒
+Opens 3D models	開啟 3D 模型
+Opens a door from the network. Use a strong password.	會從網路開啟一扇門。請使用強密碼。
+Opens a file or folder in the program you want with two clicks.	按兩下即可用你想要的程式開啟檔案或資料夾。
+Opens a local site to the internet	把本機網站開放到網際網路
+Opens a single program in place of the desktop.	用單個程式代替桌面。
+Opens and creates archives	開啟和製作壓縮檔
+Opens and edits SQLite files	開啟和編輯 SQLite 檔案
+Opens and packs every archive type	開啟和打包各種壓縮檔
+Opens old test ports to the network.	向網路開放舊的測試連接埠。
+Opens programs and files from a search box	從搜尋框開啟程式和檔案
+Opens shared folders on Linux servers and NAS devices.	開啟 Linux 伺服器和 NAS 裝置上的共用資料夾。
+Options	選項
+Other accounts keep them.	其他帳戶會保留它們。
+Other settings	其他設定
+Others can open a terminal on this PC with your account.	他人可以用你的帳戶在這台電腦上開啟終端機。
+PC Manager (old)	PC Manager（舊版）
+PC name, performance options and environment variables	電腦名稱、效能選項和環境變量
+PDF reader with comments	可加註解的 PDF 閱讀器
+PHP editor	PHP 編輯器
+PHP language	PHP 語言
+Package	套件
+Page layout for print	印刷排版
+Pages, groups and buttons move softly. Off means everything appears at once.	頁面、分組和按鈕平滑移動。關閉後一切立即顯示。
+Paid VPN	付費 VPN
+Paid archiver	付費壓縮軟體
+Paid password manager for families and teams	適合家庭和團隊的付費密碼管理工具
+Parental controls	家長控制
+Partial	部分
+Partitions and drive letters	磁碟分割和磁碟機代號
+Password manager	密碼管理工具
+Passwords in a file on this PC	把密碼儲存在這台電腦的檔案中
+Passwords on all your devices	在所有裝置上使用的密碼
+Pause these apps while you play	玩遊戲時暫停這些應用程式
+People	人脈
+Performance	效能
+Perl language with build tools	Perl 語言和建置工具
+Permission	權限
+Phone Link	手機連線
+Phone as camera and file sharing	手機當相機和檔案共用
+Photo editor, free Photoshop alternative	相片編輯器，免費替代 Photoshop
+Photo, vector and page design	相片、向量和版面設計
+Photos	相片
+Pick a program, a name and a place for it.	選擇一個程式、名稱和位置。
+Pick an area, draw on it, share it	選取區域、標註、分享
+Pick one and it fills in the rows below.	選擇一項，下面的內容會自動填好。
+Pick one by one	逐個選擇
+Pick the .exe file that starts the game.	選擇啟動遊戲的 .exe 檔案。
+Pictures	圖片
+Ping and packet loss	延遲和封包遺失
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	延遲是得到回應所需的時間，抖動是它的變化幅度。遺失的封包就是你在遊戲和通話中感覺到的卡頓。
+Pins screenshots on the screen	把截圖釘在螢幕上
+Pixel art editor	像素畫編輯器
+Plans projects	規劃專案
+Plans, buttons and Fast Startup	計劃、按鈕和快速啟動
+Play	開始遊戲
+Playback and recording devices, sample rate, levels	播放和錄音裝置、取樣率、音量
+Plays from your Jellyfin server	播放你的 Jellyfin 伺服器內容
+Plays nearly every video and audio file	播放幾乎所有影片和音訊
+Pointer, text cursor, NumLock and clipboard	指標、文字游標、NumLock 和剪貼簿
+Portable	便攜版
+Portable programs	便攜程式
+Portable programs are found and can be removed	可以找到便攜程式並將其移除
+Power	電源
+Power mode	電源模式
+Power options	電源選項
+Power plan	電源計劃
+Power plan, sleep and power saving of the parts	電源計劃、睡眠和部件節能
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell 提前停止（{0}）：{1}
+Preinstalled PDF tool	預先安裝的 PDF 工具
+Preinstalled drawing app	預先安裝的繪圖應用程式
+Preinstalled gambling game	預先安裝的博弈遊戲
+Preinstalled game	預先安裝的遊戲
+Preinstalled player	預先安裝的播放器
+Preinstalled promo	預先安裝的促銷
+Prepares models for 3D printing	為 3D 列印準備模型
+Preparing {0}	正在準備 {0}
+Presentation tool	簡報工具
+Preset	預設組合
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	電腦啟動時按 F8 可再次進入安全模式，和 Windows 7 一樣。
+Prints files in colour	在終端機中以彩色顯示檔案
+Privacy	隱私權
+Processor and memory details	處理器和記憶體詳細資訊
+Program	程式
+Program data	程式資料
+Program list	程式清單
+Program or installer	程式或安裝程式
+Program settings	程式設定
+Programming and virtual machines	程式設計和虛擬機器
+Programs	程式
+Programs Arduino boards	為 Arduino 開發板寫程式
+Programs and Features	程式和功能
+Programs go with their own uninstaller, then you're asked about what's left behind.	程式用內附的解除安裝程式移除，然後詢問你如何處理殘留。
+Projected File System	投影檔案系統
+Promotions in Start, lock screen, Settings and Explorer	開始功能表、鎖定畫面、設定和檔案總管中的促銷
+Protect	保護
+Protected	受保護
+Protection list	保護清單
+Proxy client	Proxy 用戶端
+Publisher	發行者
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	把 Windows 防火牆規則還原到安裝時的狀態。目前規則會先儲存到檔案。
+Puzzle	益智
+Python editor	Python 編輯器
+Python environments, small install	Python 環境，安裝體積小
+Python language	Python 語言
+Python with science packages	帶科學計算套件的 Python
+Quality or speed of surfaces	表面的品質或速度
+Quick Assist	快速助手
+Quick setup	快速設定
+Quick video cutting and converting	快速剪輯和轉換影片
+Quick video editor with ready effects	帶現成特效的快速影片編輯器
+RAM	記憶體
+RAR and ZIP archives, trial version	RAR 和 ZIP 壓縮檔，試用版
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	收音機
+Read startup impact	讀取啟動影響
+Reading how long Windows takes to start	正在讀取 Windows 啟動所需時間
+Reading startup impact	正在讀取啟動影響
+Reading the installed programs, it takes a few seconds.	正在讀取已安裝的程式，需要幾秒鐘。
+Reading the settings of this game.	正在讀取此遊戲的設定。
+Reading this PC	正在讀取這台電腦
+Reads JSON in the terminal	在終端機中檢視 JSON
+Reads PDFs and many other formats	閱讀 PDF 和許多其他格式
+Reads books from Kobo	閱讀 Kobo 書籍
+Reads e-books	閱讀電子書
+Reads the code of .NET programs	檢視 .NET 程式的程式碼
+Reads, fills and signs PDFs	閱讀、填寫和簽署 PDF
+Reassigns keys in layers	分層重新對應按鍵
+Rebuild the icon cache	重建圖示快取
+Rebuild the search index	重建搜尋索引
+Recommended	建議
+Records and reads network traffic	記錄並檢視網路流量
+Records and shares screen videos	錄製螢幕影片並分享
+Records the screen and games	錄製螢幕和遊戲
+Records the screen as a GIF	把螢幕錄製為 GIF
+Recovers deleted files	還原已刪除的檔案
+Recovers lost partitions and files	還原遺失的磁碟分割和檔案
+Recovery and BIOS	還原和 BIOS
+Recycle Bin	資源回收筒
+Refresh rate	更新率
+Region	區域
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	註冊這台電腦上已有的副本。如果沒有，則從微軟下載應用程式安裝程式，檢查簽章後安裝。
+Registry	登錄檔
+Registry backup: {0}	登錄檔備份：{0}
+Registry entry	登錄檔項
+Reinstall	重新安裝
+Reinstall WinGet	重新安裝 WinGet
+Reinstall from the Store.	從 Microsoft Store 重新安裝。
+Reinstall with Microsoft's installer.	用微軟的安裝程式重新安裝。
+Remembers everything you copied	記住你複製的所有內容
+Remote Desktop (Store)	遠端桌面（Microsoft Store 版）
+Remote Differential Compression	遠端差分壓縮
+Remote desktop	遠端桌面
+Remote help, free for personal use	遠端協助，個人使用免費
+Remote support, also used by scammers	遠端支援，也常被騙子利用
+Remove	移除
+Remove the apps for	移除應用程式的範圍
+Removed	已移除
+Removed from startup	已從啟動項移除
+Removes graphics drivers completely	徹底移除顯示卡驅動程式
+Removes many programs at once	一次移除多個應用程式
+Removes programs and what they leave	移除程式及其殘留
+Removing {0}	正在移除 {0}
+Removing {0}. If its own window opens, continue there.	正在移除 {0}。如果它自己的視窗開啟，請在那裡繼續。
+Renames many files at once	一次重新命名多個檔案
+Repairing the Windows image	正在修復 Windows 映像
+Repairs	修復
+Repairs 3D meshes	修復 3D 網格
+Replace	替換
+Replace {0}?	替換 {0}？
+Replaces	替代
+Replaces the Start menu	替換開始功能表
+Reports bugs to Microsoft	向微軟報告錯誤
+Reset Windows Update	重設 Windows 更新
+Reset the firewall rules	重設防火牆規則
+Reset the network	重設網路
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	重設 Winsock 和 TCP/IP，移除系統 Proxy 並清除 DNS 快取。舊的網路設定會先儲存到檔案。
+Resizes and moves partitions	調整磁碟分割大小並移動
+Resource Monitor	資源監視器
+Responsiveness	回應速度
+Restart	重新啟動
+Restart Explorer	重新啟動檔案總管
+Restart into advanced startup?	重新啟動進入進階啟動？
+Restart into the BIOS?	重新啟動進入 BIOS？
+Restart the PC for some of these.	其中一些需要重新啟動電腦。
+Restarts into the blue menu with safe mode, startup repair and USB boot	重新啟動進入藍色功能表，可用安全模式、啟動修復和 USB 啟動
+Restore	還原
+Restore point	還原點
+Restore the network	還原網路
+Restore {0} setting?|Restore {0} settings?	還原 {0} 項設定？
+Retired 3D drawing app	已停用的 3D 繪圖應用程式
+Retired VR platform	已停用的 VR 平台
+Retired contact list	已停用的聯絡人清單
+Retired developer dashboard	已停用的開發人員面板
+Retired mail app	已停用的郵件應用程式
+Retired maps app	已停用的地圖應用程式
+Retired phone link	已停用的手機連線
+Retired voice assistant	已停用的語音助手
+Right away	立即
+Right now	就在現在
+Right-click menu	右鍵功能表
+Right-click menu or open command	右鍵功能表或開啟命令
+Risk	風險
+Risky	有風險
+Ruby language with build tools	Ruby 語言和建置工具
+Rules you or your programs added are removed, programs may ask for permission again.	你或程式新增的規則會被移除，程式可能會再次請求權限。
+Runs AI models on this PC	在這台電腦上執行 AI 模型
+Runs AI models on your PC	在你的電腦上執行 AI 模型
+Runs Android apps	執行 Android 應用程式
+Runs Java programs	執行 Java 程式
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	在 Windows 中執行 Linux 工具。WSL 2 還需要虛擬機器平台。
+Runs a command when files change	檔案變化時執行命令
+Runs a program shut off from the rest	把程式與其他部分隔離執行
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	對 Windows 所在磁碟機執行線上 chkdsk 掃描。如果只能離線修復，會告訴你，不會強制執行。
+Runs older Java programs	執行舊的 Java 程式
+Runs saved project commands	執行專案中儲存的命令
+Runs without being installed	無需安裝即可執行
+Runtime for widgets	小工具執行階段
+Runtimes	執行階段
+RustDebloat file	RustDebloat 檔案
+RustDebloat hit an unexpected error	RustDebloat 遇到意外錯誤
+RustDebloat is installed	RustDebloat 已安裝
+RustDebloat is uninstalled	RustDebloat 已解除安裝
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} 已發布，你的版本是 {1}。
+SMB Direct	SMB Direct
+SSH client	SSH 用戶端
+SSH connection	SSH 連線
+SSH on all your devices	在所有裝置上使用 SSH
+SSH server	SSH 伺服器
+SSH, files and remote windows	SSH、檔案和遠端視窗
+Safer JavaScript runtime	更安全的 JavaScript 環境
+Same package for 32-bit programs	適用於 32 位程式的同一元件
+Samsung assistant	三星助手
+Samsung drawing community	三星繪畫社區
+Samsung file transfer	三星檔案傳輸
+Samsung notes app	三星筆記應用程式
+Samsung photos	三星相片
+Samsung promotion	三星促銷
+Samsung smart home	三星智能家居
+Save	儲存
+Save as preset	儲存為預設組合
+Save it under another name, the original stays as it is.	請用其他名稱儲存，原檔案維持不變。
+Save to a file	儲存到檔案
+Saved	已儲存
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	儲存於 {0}。位址、DNS、Proxy 和 HOSTS 檔案會還原到該狀態。你可以在歷史記錄中復原。
+Saves anything you can print as a PDF.	把任何可列印的內容儲存為 PDF。
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	儲存這台電腦的設定、你移除的應用程式以及清單中已有的應用程式。在全新安裝 Windows 後或另一台電腦上開啟該檔案，看過後再套用。
+Saves videos from the web	儲存網頁上的影片
+Saves what is installed, and installs what is missing from a saved list	儲存已安裝的程式，並按儲存的清單安裝缺少的程式
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	儲存你的位址、DNS、Proxy 和 HOSTS 檔案，並可還原
+Scan Windows for corruption	掃描 Windows 是否損毀
+Scan failed	掃描失敗
+Scanning this PC	正在掃描這台電腦
+Scans networks and ports	掃描網路和連接埠
+Scheduled task	排程工作
+Screen recording and live streaming	錄屏和直播
+Screenshots and screen recording	截圖和錄屏
+Screenshots with arrows and notes	帶箭頭和註解的截圖
+Screenshots, recording and quick sharing	截圖、錄屏和快速上傳
+Screenshots, ruler and colour picker	截圖、尺規和色彩選擇器
+Search	搜尋
+Search finds less until the index is ready, which can take hours.	索引完成前搜尋結果會較少，可能需要幾小時。
+Search inside TIFF scans	搜尋 TIFF 掃描檔內容
+Searchable command history	可搜尋的命令歷史
+Searches inside files	在檔案內容中搜尋
+Searches inside files very fast	飛快地在檔案內容中搜尋
+Secure Boot	安全開機
+Security	安全
+Select all	全選
+Select leftovers	選擇殘留
+Select or apply a few things first.	請先選擇或套用一些內容。
+Select recommended	選擇建議項
+Selected	已選擇
+Sells mobile data plans	銷售移動資料套餐
+Sends and tests web requests	傳送和測試網路請求
+Sends files to your phone over Wi-Fi	透過 Wi-Fi 把檔案傳送到手機
+Sends only the changed parts of files to some servers.	只把檔案中變更的部分傳送到某些伺服器。
+Series and films	劇集和電影
+Serves websites from this PC.	從這台電腦提供網站服務。
+Service	服務
+Services	服務
+Services and tasks	服務和工作
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	只需設定一次。「開始遊戲」會啟動遊戲、暫停你選的應用程式，並在遊戲關閉後全部還原。
+Set up	設定
+Sets fan speeds by temperature	按溫度調整風扇
+Sets processor rules for apps	為應用程式設定處理器規則
+Sets up Audient sound cards	設定 Audient 音效卡
+Sets up Corsair devices	設定 Corsair 裝置
+Sets up Elgato button panels	設定 Elgato 按鍵面板
+Sets up Elgato cameras	設定 Elgato 網路攝影機
+Sets up Focusrite sound cards	設定 Focusrite 音效卡
+Sets up Logitech mice and keyboards	設定 Logitech 滑鼠和鍵盤
+Sets up NZXT devices	設定 NZXT 裝置
+Sets up YubiKeys	設定 YubiKey 金鑰
+Sets up mechanical keyboards	設定機械鍵盤
+Sets up servers from files	用檔案設定伺服器
+Settings	設定
+Settings for Logitech G devices	Logitech G 裝置的設定
+Settings for Razer devices	Razer 裝置的設定
+Settings for SteelSeries devices	SteelSeries 裝置的設定
+Settings for each game, and background apps pause while you play	每個遊戲單獨設定，玩遊戲時背景應用程式會暫停
+Settings, removed apps and apps from the catalogue	設定、已移除的應用程式和目錄中的應用程式
+Setup packages of updates already installed.	已安裝更新的安裝包。
+Shader cache	著色器快取
+Shared whiteboard	共用白板
+Shares a folder as a web page	把資料夾顯示為網頁
+Sharp	清晰
+Shell Launcher	Shell Launcher
+Shell that works with tables	以表格方式工作的 shell
+Short examples for commands	簡短的命令範例
+Shortcuts	捷徑
+Show in folder	在資料夾中顯示
+Shows Linux windows on Windows	在 Windows 中顯示 Linux 視窗
+Shows a summary of a Git project	顯示 Git 專案摘要
+Shows and blocks each program's connections	顯示並封鎖每個程式的連線
+Shows and controls an Android phone	顯示並控制 Android 手機
+Shows phone notifications	顯示手機通知
+Shows the codes of a YubiKey	顯示 YubiKey 中的驗證碼
+Shows the details of media files	顯示媒體檔案的詳細資訊
+Shows the difference between two files	顯示兩個檔案的差異
+Shows the night sky	顯示夜空
+Shows the web traffic of apps	顯示應用程式的網路流量
+Shows web pages inside programs	在應用程式中顯示網頁
+Shows what caused a blue screen	顯示藍色畫面的原因
+Shows what fills the disk	顯示是什麼佔滿了磁碟
+Shows what fills the disk in seconds	幾秒內顯示是什麼佔滿了磁碟
+Shows what keeps a file locked	顯示是什麼佔用了檔案
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	顯示緩慢或卡頓的連線問題出在哪裡。如果你的路由器已經遺失封包，問題就在家裡，而不在網路業者。
+Shows which app uses the network	顯示哪個應用程式在使用網路
+Shows which folder is big	顯示哪個資料夾很大
+Shrinks PNG images	壓縮 PNG 圖片
+Shrinks image files	壓縮圖片檔案
+Side effect	副作用
+Side panel and built-in ad blocker	側邊欄和內建廣告封鎖
+Sign out and back in for some of these.	其中一些需要登出後重新登入。
+Sign-in part for old company programs.	舊企業程式的登入元件。
+Simple TCP/IP services	簡單 TCP/IP 服務
+Simple audio recording	簡單錄音
+Simple browser that blocks trackers	封鎖追蹤器的簡潔瀏覽器
+Simple image editor with layers	帶圖層的簡單圖片編輯器
+Simple notes on all your devices	在所有裝置上使用的簡單筆記
+Simple sound editor	簡單的音訊編輯器
+Simple video editor	簡單的影片編輯器
+Sites load a little slower the first time.	網站第一次載入會稍慢一些。
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	使用回應快的伺服器，網站會更早開始開啟。下載速度和遊戲延遲不變。
+Size	大小
+Skip the privacy questions	跳過隱私權問題
+Skip this version	跳過此版本
+Skipped	已跳過
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	跳過 TPM、安全開機和記憶體檢查。微軟不保證為這類電腦提供更新。
+Small Kubernetes on your PC	在你的電腦上執行的小型 Kubernetes
+Small and simple browser	小巧簡潔的瀏覽器
+Small helpers for developers	給開發人員的小工具
+Small mods for Windows itself	對 Windows 本身的小調整
+Small, plain video player	小巧簡單的影片播放器
+Smooth	流暢
+Snapping, shaking and Alt+Tab	貼齊、搖動和 Alt+Tab
+Snipping Tool	剪取工具
+Some features need a restart, you're told if so.	部分功能需要重新啟動，屆時會告訴你。
+Some games with anti-cheat want it on.	部分帶反作弊的遊戲需要開啟它。
+Some old company programs need it.	部分舊企業程式需要它。
+Something it depends on couldn't be installed.	它依賴的某個元件無法安裝。
+Something went wrong	出了點問題
+Sorts and previews fonts	整理並顯示字型
+Sorts large photo collections	整理大型相片庫
+Sound	聲音
+Sound Recorder	錄音機
+Sound enhancer with an equaliser	改善音質，帶等化器
+Sound library some games ask for	部分遊戲需要的聲音庫
+Sound recording and editing	錄音和音訊編輯
+Source	來源
+Space bar previews a file	按空白鍵預覽檔案
+Speeds up	提速
+Splits and joins PDFs	分割和合併 PDF
+Splits the terminal into panes	把終端機分成多個窗格
+Sports	運動
+Standard and scientific calculator	標準和科學計算機
+Start	開始功能表
+Start and search	開始功能表和搜尋
+Start menu layout and where search looks	開始功能表版面配置和搜尋範圍
+Start menu shortcut	開始功能表捷徑
+Start over	重新開始
+Start over?	重新開始嗎？
+Starting	正在啟動
+Starting {0} {1}	正在啟動 {0} {1}
+Starts a service that listens on port 80.	啟動一個監聽 80 連接埠的服務。
+Starts the Windows time service and gets the time from its server right away.	啟動 Windows 時間服務，並立即從伺服器取得時間。
+Starts the game the same way, without opening RustDebloat.	以同樣方式啟動遊戲，無需開啟 RustDebloat。
+Starts with Windows	隨 Windows 啟動
+Startup	啟動
+Startup and sign-in	啟動和登入
+Startup entry	啟動項
+Startup folder	啟動資料夾
+Startup impact	啟動影響
+Startup impact is up to date	啟動影響已是最新
+Startup time	啟動時間
+Startup, services and permissions	啟動、服務和權限
+Startup, sleep, disk and remote access	啟動、睡眠、磁碟和遠端存取
+Status	狀態
+Steadies video with gyro data	用陀螺儀資料穩定影片
+Steam game	Steam 遊戲
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam 的解除安裝程式還會刪除 {0} 個已安裝的遊戲。不在雲端的存檔會一併遺失。
+Sticky Notes	自黏便箋
+Stop after this one	完成此項後停止
+Stop protecting	停止保護
+Stop waiting	停止等待
+Stopping after this one	完成此項後停止
+Stops the print service, deletes the waiting documents and starts it again.	停止列印服務，刪除等待的文件，然後重新啟動服務。
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	停止更新服務，把下載資料夾和簽章資料夾移到一邊，再重新啟動服務。Windows 會重新建立這兩個資料夾。
+Store	Store
+Store app	Microsoft Store 應用程式
+Store apps	Microsoft Store 應用程式
+Streams games from another PC	從另一台電腦串流遊戲
+Streams music	線上音樂
+Streams music from free sources	來自免費來源的音樂
+Streams music in high quality	高音質線上音樂
+Streams your own films at home	在家中每塊螢幕上看你的電影
+Strong	強力
+Studio tool for 2D animation	專業 2D 動畫工具
+Subversion in the right-click menu	右鍵功能表中的 Subversion
+Suggested for removal	建議移除
+Suggested for this PC	為這台電腦建議
+Suggestions for this PC, picked from its hardware and what you use	為這台電腦建議的項目，根據硬體和你的使用情況挑選
+Surface device settings	Surface 裝置設定
+Switches between Node.js versions	切換 Node.js 版本
+Switches between tool versions	切換工具版本
+Switches light and dark by the hour	按時間切換淺色和深色佈景主題
+Switches speakers with a shortcut	用快速鍵切換喇叭
+Synchronise the clock	同步時鐘
+Syncs files with a company server. No use at home.	與公司伺服器同步檔案。家用沒有用處。
+Syncs folders between devices without a cloud	不經雲端在裝置間同步資料夾
+Syncs with your own server	與你的伺服器同步
+Sysmon	Sysmon
+System	系統
+System Information	系統資訊
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	被替換的系統檔案。使用 DISM，需要 5 到 20 分鐘。
+System monitor in the terminal	終端機裡的系統監視器
+System properties	系統內容
+System registry	系統登錄檔
+System registry, 32-bit	系統登錄檔，32 位
+TFTP client	TFTP 用戶端
+Tabs live in a side bar with spaces	側邊分頁，帶工作區
+Tabs, panels and shortcuts are all adjustable	分頁、窗格和按鍵，完全按你的習慣
+Takes	所需時間
+Takes about a minute. Last one: {0}	大約需要一分鐘。上次：{0}
+Takes about a minute. Settings can be undone without it.	大約需要一分鐘。沒有它也可以復原設定。
+Takes effect	生效時間
+Task Manager with far more detail	資訊豐富得多的工作管理員
+Task automation	工作自動化
+Taskbar	工作列
+Taskbar buttons, windows and notifications	工作列按鈕、視窗和通知
+Taskbar shortcut	工作列捷徑
+Taskbar, Start and window switcher in Rust	用 Rust 編寫的工作列、開始功能表和視窗切換器
+Taskbars and wallpapers for several monitors	適合多顯示器的工作列和桌布
+Tasks for teams	團隊工作
+Teaches programming to children	教孩子寫程式
+Team chat sorted by topic	按話題進行團隊聊天
+Team chat you can host yourself	自己伺服器上的團隊聊天
+Teams (personal)	Teams（個人版）
+Technical details	技術細節
+Telegram client with extra options	帶更多設定的 Telegram 用戶端
+Tells you if a Windows update turns something back on.	如果 Windows 更新重新開啟了某些內容，會通知你。
+Telnet client	Telnet 用戶端
+Temperatures, fans and voltages	溫度、風扇和電壓
+Temperatures, voltages and fans	溫度、電壓和風扇
+Temporary files	暫存檔案
+Terminal and files over SSH	透過 SSH 使用終端機和檔案
+Terminal drawn by the graphics card	由顯示卡繪製的終端機
+Terminal editor that works without setup	開箱即用的終端機編輯器
+Terminal with AI and blocks	帶 AI 和分塊的終端機
+Terminal with add-ons	可安裝擴充功能的終端機
+Terminal with tabs	帶分頁的終端機
+Terminal with tabs and SSH	帶分頁和 SSH 的終端機
+Terminal with tabs and splits	帶分頁和窗格的終端機
+Tessellation	曲面細分
+Test	測試
+Test again	再次測試
+Tests stability under full load	在滿載下測試穩定性
+Tests the graphics card under full load	在滿載下測試顯示卡
+Tests web APIs	測試網路 API
+Tests web APIs, works offline	測試網路 API，可離線使用
+Tests your router, the internet and any address you type	測試你的路由器、網際網路和你輸入的任何位址
+Text and interface size	文字和介面大小
+Text editor	文字編輯器
+Text editor with tabs	帶分頁的文字編輯器
+Text editor you can reprogram	可以自己改寫的文字編輯器
+Texture filtering	紋理過濾
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	無法從 Windows 開啟這台電腦的 BIOS。請使用開機時顯示的按鍵。
+The Edge uninstaller stopped with code {0}, Edge is still there.	Edge 解除安裝程式以代碼 {0} 停止，Edge 仍然存在。
+The ISO is ready	ISO 已就緒
+The NVIDIA driver refused the change (code {0}).	NVIDIA 驅動程式拒絕了變更（代碼 {0}）。
+The NVIDIA driver wants administrator rights for this.	NVIDIA 驅動程式需要系統管理員權限才能這樣做。
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	OneDrive 解除安裝程式傳回代碼 {0}，但 OneDrive 仍已安裝。
+The PC has to restart before this can be installed.	安裝它之前需要重新啟動電腦。
+The PC restarts 30 seconds after you confirm. Save your work first.	確認後 30 秒電腦會重新啟動。請先儲存你的工作。
+The PC restarts in 30 seconds	電腦將在 30 秒後重新啟動
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	無法存取 WinGet 目錄。如果一直這樣，請使用「功能和修復」中的「重新安裝 WinGet」。
+The Windows 10 menu, your own programs and lines you don't need	Windows 10 功能表、你自己的程式和不需要的功能表項
+The Windows image is healthy.	Windows 映像狀態良好。
+The Windows image was repaired.	Windows 映像已修復。
+The administrator part stopped early (code {0}).	系統管理員部分提前停止（代碼 {0}）。
+The app loads a little slower the first time.	應用程式第一次載入會稍慢一些。
+The base for WSL 2 and Android emulators.	WSL 2 和 Android 模擬器的基礎。
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	移除瀏覽器本身。WebView2 會保留，你的書籤和密碼仍在磁碟上。
+The browser that comes with Windows	Windows 內附的瀏覽器
+The built-in Remote Desktop stays	內建的遠端桌面會保留
+The classic music player	經典音樂播放器
+The commands mount, showmount and nfsadmin.	mount、showmount 和 nfsadmin 命令。
+The disk is full.	磁碟已滿。
+The download address answered with error {0}.	下載位址傳回錯誤 {0}。
+The download broke off, error {0}. Check the internet connection.	下載中斷，錯誤 {0}。請檢查網路連線。
+The download broke off. Check the internet connection.	下載中斷。請檢查網路連線。
+The downloaded archive couldn't be opened.	無法開啟下載的壓縮檔。
+The downloaded file didn't pass the security check, so it wasn't opened.	下載的檔案未通過安全檢查，因此沒有開啟。
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	下載的檔案與驗證過的不一致，因此沒有開啟。發行者可能剛剛更新了它，請稍後再試。
+The driver goes back to how it was before RustDebloat.	驅動程式還原到使用 RustDebloat 之前的狀態。
+The driver is set up for speed.	驅動程式已設定為速度優先。
+The driver is set up for the best picture.	驅動程式已設定為最佳畫質。
+The driver uses its own values.	驅動程式使用自己的值。
+The extras in Edge, Chrome, Brave and Firefox	Edge、Chrome、Brave 和 Firefox 中的附加內容
+The first measurement, from {0}, is replaced by how the PC is now.	{0} 的第一次測量會被電腦目前狀態取代。
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	第一部分一律有效。其餘部分在你用「開始遊戲」或捷徑啟動時生效，遊戲關閉後結束。
+The folder {0} wasn't created by an administrator. Check inside and delete it.	資料夾 {0} 不是系統管理員建立的。請檢視內容後將其刪除。
+The game goes first when background apps want the processor too.	背景應用程式也需要處理器時，遊戲優先。
+The graphics driver didn't answer.	顯示卡驅動程式沒有回應。
+The graphics driver refused the change (code {0}).	顯示卡驅動程式拒絕了變更（代碼 {0}）。
+The group that DirectPlay belongs to.	DirectPlay 所屬的群組。
+The history is kept, so you can still undo your settings if you install it again.	歷史記錄會保留，重新安裝後仍可復原你的設定。
+The leftover record is damaged	殘留記錄已損毀
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	清單會被清空。你的設定維持不變，仍可在各自頁面復原。
+The list opens by itself in a few seconds.	清單幾秒後會自動開啟。
+The most customizable file manager	設定最多的檔案管理員
+The most frames a game may draw per second	遊戲每秒最多可繪製的畫格數
+The most widely used browser	使用最廣泛的瀏覽器
+The new ISO file isn't complete.	新的 ISO 檔案不完整。
+The newest Node.js	最新的 Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	從專案頁面下載最新版本，與那裡的總和檢查碼比對後啟動。
+The newest versions are installed. Installing means you accept each app's licence terms.	將安裝最新版本。安裝即表示你接受每個應用程式的授權條款。
+The old F8 menu, registry backup, restart into the BIOS	舊 F8 功能表、登錄檔備份、重新啟動進入 BIOS
+The old page for printers and connected devices	印表機和已連線裝置的舊頁面
+The old player from Windows 7. Some games open their videos with it.	Windows 7 的舊播放器。部分遊戲用它播放影片。
+The old script editor. No longer developed.	舊的指令碼編輯器。已停止開發。
+The old settings window with every classic page	包含所有傳統頁面的舊設定視窗
+The old uninstall list	舊的解除安裝清單
+The open source base of Chrome	Chrome 的開源基礎
+The part of the NFS client that connects drives.	NFS 用戶端中連線磁碟機的部分。
+The plan file changed after permission was given, stopped for safety.	授權後計劃檔案發生了變化，為安全起見已停止。
+The program is open. Close it and try again.	程式正在執行。請關閉後重試。
+The program is open. Close it before removing.	程式正在執行。請先關閉再移除。
+The program is open. It is skipped unless you close it.	程式正在執行。如果不關閉就會跳過它。
+The program no longer appears to be installed.	該程式似乎已不再安裝。
+The program stays, it just won't start with Windows.	程式會保留，只是不再隨 Windows 啟動。
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	發行者撤下了此版本，而 WinGet 還不知道新版本。請過幾天再試。
+The same as Suggested for this PC on Home	與首頁上的「為這台電腦建議」相同
+The settings you applied stay as they are. To turn them back, undo them in History first.	你套用的設定維持不變。要改回來，請先在歷史記錄中復原。
+The ssh and scp commands for connecting to servers.	用於連線伺服器的 ssh 和 scp 命令。
+The sync app goes. Your OneDrive folder and its files stay.	移除同步應用程式。你的 OneDrive 資料夾及其中的檔案會保留。
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	解除安裝程式以代碼 {0} 關閉，但程式仍已安裝。如果不是你取消的，請關閉程式後重試。
+The uninstaller didn't finish in 10 minutes, it may still be running.	解除安裝程式在 10 分鐘內沒有完成，可能仍在執行。
+The uninstaller said it was done but Edge is still there.	解除安裝程式表示已完成，但 Edge 仍然存在。
+The update history list in Settings starts empty. Installed updates stay.	「設定」中的更新歷史清單會清空。已安裝的更新會保留。
+The whole folder goes to the Recycle Bin: {0}	整個資料夾會進入資源回收筒：{0}
+Then you pick which of its leftovers to delete.	然後由你選擇要刪除哪些殘留。
+There is no NVIDIA driver on this PC.	這台電腦上沒有 NVIDIA 驅動程式。
+There is no internet connection.	沒有網路連線。
+There is no version of it for this PC.	沒有適合這台電腦的版本。
+There isn't enough memory.	記憶體不足。
+They are answered with no.	會自動回答「否」。
+Things that interrupt games or affect frame rate	打斷遊戲或影響畫面更新率的內容
+This PC	這台電腦
+This doesn't bring back removed apps.	這不會還原已移除的應用程式。
+This isn't a RustDebloat file.	這不是 RustDebloat 檔案。
+This isn't a Windows 10 or 11 install ISO.	這不是 Windows 10 或 11 的安裝 ISO。
+This isn't a network backup of RustDebloat.	這不是 RustDebloat 的網路備份。
+This isn't a program list of RustDebloat.	這不是 RustDebloat 的程式清單。
+This name is already in the list.	此名稱已在清單中。
+This program can't be added.	無法新增此程式。
+This wasn't set with RustDebloat, so it stays.	這不是用 RustDebloat 設定的，因此維持不變。
+Thumbnail cache	縮圖快取
+Thunderbird with extra fixes	帶額外修復的 Thunderbird
+Tiles windows by itself	自動把視窗並排擺放
+Tiling window manager by shortcut	用快速鍵排列視窗
+Time zone and internet time	時區和網路時間
+Timed out	已逾時
+Tiny and quick PDF reader	小巧快速的 PDF 閱讀器
+Tips	提示
+To be deleted from disk	將從磁碟刪除
+To-do list	待辦清單
+To-do list on all your devices	在所有裝置上使用的待辦清單
+To-do list with time tracking	帶計時的待辦清單
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	明天的 Chrome，可能不穩定
+Tools	工具
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	工具：DNS 速度、延遲、HOSTS 檔案、網路備份、程式清單和 Windows ISO
+Tor Browser's protection without the Tor network	Tor Browser 的保護，但不使用 Tor 網路
+Torrent client with add-ons	可安裝擴充功能的BT 用戶端
+Torrent client without ads	沒有廣告的BT 用戶端
+Traffic priorities for server network cards.	伺服器網卡的流量優先順序。
+Translates selected text and screenshots	翻譯選取的文字和截圖
+Translates text	翻譯文字
+Translator	翻譯
+Travel	旅遊
+Try again	重試
+Tunes laptop processors	調校筆電處理器
+Turn off	關閉
+Turn off again	再次關閉
+Turn off full screen optimisations	關閉全螢幕最佳化
+Turn off {0}	關閉 {0}
+Turn off {0} feature|Turn off {0} features	關閉 {0} 項功能
+Turn off {0} program|Turn off {0} programs	關閉 {0} 個程式
+Turn on	開啟
+Turn on {0}	開啟 {0}
+Turn on {0} feature|Turn on {0} features	開啟 {0} 項功能
+Turn on {0} program|Turn on {0} programs	開啟 {0} 個程式
+Turned back on: {0}	被重新開啟：{0}
+Turning off	正在關閉
+Turning on	正在開啟
+Turning the watch off	正在關閉監視
+Turning the watch on	正在開啟監視
+Turns in-game chat into text	把遊戲內聊天轉成文字
+Turns off ads and telemetry, nothing you use daily goes missing.	關閉廣告和遙測，不會少掉你日常用的東西。
+Turns off interruptions, recording and background work during games.	在遊戲時關閉打擾、錄製和背景工作。
+Turns speech into text on your PC	在你的電腦上把語音轉為文字
+Twitch chat client	Twitch 聊天用戶端
+Two-step codes with a backup	帶備份的兩步驟登入驗證碼
+Type	類型
+Type a site name, or an address and a name.	輸入網站名稱，或位址加名稱。
+Type the address in numbers, for example 9.9.9.9.	輸入數字位址，例如 9.9.9.9。
+Types long text from a short word	輸入短詞自動展開長文字
+Types saved texts for you	替你輸入儲存的文字
+Types what you say	把你說的話打出來
+Undo	復原
+Undo all	全部復原
+Undo {0} setting|Undo {0} settings	復原 {0} 項設定
+Undo: {0}	復原：{0}
+Undoing	正在復原
+Undone	已復原
+Unexpected location	意外的位置
+Unexpected location, left alone: {0}	意外的位置，未作處理：{0}
+Unexpected uninstall command: {0}	意外的解除安裝命令：{0}
+Unified Write Filter	統一寫入篩選器
+Uninstall	解除安裝
+Uninstall RustDebloat	解除安裝 RustDebloat
+Uninstall apps	解除安裝應用程式
+Uninstall {0}	解除安裝 {0}
+Uninstall {0} app|Uninstall {0} apps	解除安裝 {0} 個應用程式
+Uninstaller	解除安裝程式
+Uninstaller is outside Program Files: {0}	解除安裝程式不在 Program Files 中：{0}
+Uninstaller isn't where expected: {0}	解除安裝程式不在預期位置：{0}
+Uninstalling	正在解除安裝
+Unity game engine versions	Unity 遊戲引擎的各個版本
+Unix and Linux computers print through this PC.	Unix 和 Linux 電腦透過這台電腦列印。
+Unknown	未知
+Unknown cleanup	未知的清理項
+Unknown program: {0}	未知程式：{0}
+Unlimited	無限制
+Unselect all	全部取消選取
+Unselect leftovers	取消選取殘留
+Update	更新
+Update RustDebloat to {0}	把 RustDebloat 更新到 {0}
+Update available	有可用更新
+Update to {0}	更新到 {0}
+Update watch	更新監視
+Update {0}	更新 {0}
+Update {0} app|Update {0} apps	更新 {0} 個應用程式
+Updates	更新
+Updates drivers on Dell PCs	更新 Dell 電腦的驅動程式
+Updates drivers on Lenovo PCs	更新聯想電腦的驅動程式
+Updates kept to send to other PCs.	為傳送給其他電腦而保留的更新。
+Updating RustDebloat	正在更新 RustDebloat
+Updating apps	正在更新應用程式
+Updating {0}	正在更新 {0}
+Use the fast graphics card	使用高效能顯示卡
+Use the same switch, or Undo in History.	使用同一個開關，或在歷史記錄中復原。
+Use this DNS	使用此 DNS
+Used by Git for very large repositories.	Git 用於非常大的儲存庫。
+Used to load firmware onto routers.	用於給路由器刷入韌體。
+User accounts	使用者帳戶
+User registry	使用者登錄檔
+VPN	VPN
+VPN client of AirVPN	AirVPN 的 VPN 用戶端
+VPN on your own server	自己伺服器上的 VPN
+VPN with a free plan	帶免費套餐的 VPN
+VPN without an account	不需要帳戶的 VPN
+VPN without an e-mail address	不需要信箱位址的 VPN
+VS Code without Microsoft telemetry	不含微軟遙測的 VS Code
+VS Code-based editor with AI	基於 VS Code、帶 AI 的編輯器
+VSync	垂直同步
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorant 的反作弊。關閉後遊戲可能拒絕啟動。
+Values it changes	它變更的值
+Values restored by undo	復原後還原的值
+Values that will change	將要變更的值
+Vector animation	向量動畫
+Vector drawing	向量繪圖
+Version	版本
+Version control	版本控制
+Version control that works with Git	可與 Git 配合的版本控制
+Version {0}	版本 {0}
+Version {0}, you have {1}	版本 {0}，你的是 {1}
+Very fast Python package manager	飛快的 Python 套件管理員
+Very fast image viewer	飛快的看圖程式
+Very fast text editor	飛快的文字編輯器
+Very large	特大
+Video	影片
+Video editor	影片編輯器
+Video meetings	視訊會議
+Video meetings without an account	不需要帳戶的視訊會議
+Video player	影片播放器
+Video player driven by the keyboard	用鍵盤操作的影片播放器
+Video player that remembers every setting	會記住每項設定的影片播放器
+Video player with many settings	設定豐富的影片播放器
+Videos	影片
+Views and edits databases	檢視和編輯資料庫
+Views and sorts almost every image format	檢視和整理幾乎所有圖片
+Virtual Machine Platform	虛擬機器平台
+Virtual machines from files	用檔案定義的虛擬機器
+Virtual machines from the command line	從命令列使用虛擬機器
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox 和 VMware 會變慢，部分反作弊會報錯。
+VirtualBox and VMware get slower while it's on.	開啟時 VirtualBox 和 VMware 會變慢。
+Virtualization	虛擬化
+Voice servers with low delay	低延遲語音伺服器
+Voice, text and screen sharing with friends	與朋友語音、打字和共用螢幕
+Voicemeeter with the most channels	通道最多的 Voicemeeter
+Volume for each program from the tray	在系統匣中調整每個程式的音量
+WMIC command	WMIC 命令
+Waiting	正在等待
+Waiting for the Windows permission prompt	正在等待 Windows 權限提示
+WannaCry spread through this. Turn it off again once you're done.	WannaCry 就是透過它傳播的。用完後請再次關閉。
+Warmer screen colours at night	夜間讓螢幕顏色更暖
+Watch films in sync with friends	與朋友同步看電影
+Watch is off	監視已關閉
+Watch is on	監視已開啟
+Watches the health of drives	監視硬碟健康
+Weather	天氣
+Web server (IIS)	網頁伺服器（IIS）
+Web-based mail with ads	含廣告的網頁信箱
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 似乎也不見了。如果有應用程式無法開啟，請從 microsoft.com 重新安裝。
+Webcam app	相機應用程式
+What Windows and Microsoft apps collect about you	Windows 和微軟應用程式收集的關於你的資訊
+What it does	作用
+What it's for	用途
+What this PC's BIOS is set to, and a restart straight into it	這台電腦的 BIOS 設定，以及直接重新啟動進入 BIOS
+What you pick goes to the Recycle Bin, space is freed once you empty it.	你選的內容會進入資源回收筒，清空後才釋放空間。
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	這裡的內容絕不會被選取、移除或變更，清理也不會動這些資料夾。在應用程式或設定的詳細資料中開啟「保護」即可新增。程式內附的解除安裝程式不知道這個清單。
+What's new	新功能
+When GitHub is busy, you see when to try again and new versions are still found	GitHub 繁忙時會告訴你何時重試，並且仍能找到新版本
+When and how updates arrive	更新何時以及如何到來
+When removed	移除後
+When turned off	關閉後
+When turned on	開啟後
+Whether frames wait for the screen	畫格是否等待螢幕
+Whether the card may slow down during a game	遊戲時顯示卡是否可以降速
+Which program uses the CPU, disk and network	哪個程式在使用 CPU、磁碟和網路
+While you play	玩遊戲時
+Whiteboard for teaching	上課用的白板
+Whole Windows shell in Rust: taskbar, files, search	用 Rust 編寫的完整 Windows 殼層：工作列、檔案、搜尋
+Widget content	小工具內容
+Widget panel	小工具面板
+Widget platform	小工具平台
+Widgets	小工具
+Wikipedia without internet	離線維基百科
+Will be applied	將會套用
+Will be cleaned	將會清理
+Will be installed	將會安裝
+Will be removed	將會移除
+Will be removed from startup	將會從啟動項移除
+Will be turned off	將會關閉
+Will be turned on	將會開啟
+Will be undone	將會復原
+Will be updated	將會更新
+Win+G panel and clip recording	Win+G 面板和剪輯錄製
+Win+Shift+S relies on it	Win+Shift+S 依賴它
+WinGet isn't on this PC	這台電腦上沒有 WinGet
+WinGet isn't on this PC.	這台電腦上沒有 WinGet。
+WinGet stopped with error {0}.	WinGet 因錯誤 {0} 停止。
+WinGet, Microsoft's app catalogue	WinGet，微軟的應用程式目錄
+Window for Git	Git 的視窗介面
+Window for Kubernetes	Kubernetes 的視窗介面
+Window for MongoDB	MongoDB 的視窗介面
+Window for MySQL	MySQL 的視窗介面
+Window for Neovim with smooth scrolling	Neovim 的視窗介面，捲動流暢
+Window for PostgreSQL	PostgreSQL 的視窗介面
+Window for Syncthing	Syncthing 的視窗介面
+Window for WinGet and other package managers	WinGet 和其他套件管理員的視窗介面
+Window for yt-dlp	yt-dlp 的視窗介面
+Window layouts, colour picker, key remapping	視窗版面配置、色彩選擇器、按鍵對應
+Windows 10 look	Windows 10 外觀
+Windows 10 or 11 ISO	Windows 10 或 11 ISO
+Windows Firewall	Windows 防火牆
+Windows Hypervisor Platform	Windows Hypervisor 平台
+Windows ISO	Windows ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player 舊版
+Windows Sandbox	Windows 沙箱
+Windows Subsystem for Linux (WSL)	Windows 子系統 Linux 版（WSL）
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows 無法下載所需檔案。請檢查網路連線，並確認 Windows 更新沒有關閉。
+Windows couldn't open this ISO file.	Windows 無法開啟此 ISO 檔案。
+Windows default: {0}	Windows 預設：{0}
+Windows didn't accept the change	Windows 沒有接受變更
+Windows didn't list its features.	Windows 沒有列出它的功能。
+Windows didn't remove it	Windows 沒有移除它
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows 沒有說明你的個人資料夾在哪裡，因此沒有刪除任何東西。
+Windows doesn't allow this account name.	Windows 不允許此帳戶名稱。
+Windows doesn't start the game on the power saving one.	避免 Windows 用省電顯示卡啟動遊戲。
+Windows feature	Windows 功能
+Windows forgets the site addresses it remembered and asks for them again.	Windows 會忘掉記住的網站位址並重新查詢。
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows 還沒有測量過登入。請重新啟動電腦後重試。
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows 安裝時問題更少，第一次登入時已經設定好。
+Windows introduction	Windows 簡介
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows 會再次在 System32\config\RegBack 中保留登錄檔副本。自 2018 年起預設關閉。
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows 在查詢 DNS 之前先看這裡。輸入網站可將其封鎖，或輸入位址和名稱。
+Windows may ask for permission again for some of them.	對其中一些，Windows 可能會再次請求權限。
+Windows may download the files it needs from Windows Update.	Windows 可能會從 Windows 更新下載所需檔案。
+Windows music and video player	Windows 音樂和影片播放器
+Windows search reads the text in scanned fax and TIFF files.	Windows 搜尋會讀取掃描傳真和 TIFF 檔案中的文字。
+Windows settings	Windows 設定
+Windows startup	Windows 啟動
+Windows temp folder	Windows 暫存資料夾
+Windows throws the index away and builds it again in the background.	Windows 會丟棄索引並在背景重新增立。
+Windows troubleshooters use it	Windows 疑難排解工具會用到它
+Windows turned these back on: {0}.	Windows 重新開啟了這些：{0}。
+Windows will ask for permission once.	Windows 會請求一次權限。
+With side effects	有副作用
+Without it Minecraft and Game Pass games won't open	沒有它，Minecraft 和 Game Pass 遊戲無法開啟
+Without it games with Xbox sign-in can't open invites	沒有它，使用 Xbox 登入的遊戲無法開啟邀請
+Won't work without it: {0}.	沒有它就無法工作：{0}。
+Word, Excel, PowerPoint, needs a licence	Word、Excel、PowerPoint，需要授權
+Work Folders	工作資料夾
+Work and personal meetings	工作和個人會議
+Works on several Git branches at once	同時在多個 Git 分支上工作
+Worth doing before a format or before trying network settings, so you don't have to type them again.	適合在重新安裝系統或嘗試網路設定之前做，免得重新輸入。
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	把它寫入 USB 隨身碟並從該隨身碟啟動電腦。安裝程式只會清除你在那裡選擇的磁碟。
+Writes change lists from Git	根據 Git 編寫更新紀錄
+Writes every program start and connection to the event log.	把每次程式啟動和連線寫入事件記錄檔。
+Writes images to USB and SD cards	把映像寫入 USB 隨身碟和 SD 卡
+Writes sheet music	編寫樂譜
+Writes systems for Raspberry Pi	為 Raspberry Pi 寫入系統
+Writing for studies and research	用於學校和研究的寫作
+Written in Rust	用 Rust 編寫
+XMPP chat client	XMPP 聊天用戶端
+XPS Document Writer	XPS 文件寫入器
+Xbox games are installed: Xbox apps and services stay	已安裝 Xbox 遊戲：Xbox 應用程式和服務會保留
+Xbox in-game overlay	Xbox 遊戲內覆蓋層
+Xbox in-game windows	Xbox 遊戲內視窗
+Xbox sign-in	Xbox 登入
+Xbox speech to text	Xbox 語音轉文字
+Yes	是
+You added this game	此遊戲由你新增
+You already have a preset with this name.	你已有同名預設組合。
+You can change it later in Options.	以後可以在「選項」中變更。
+You can find it in the Start menu. It tells you when a new version is out.	你可以在開始功能表中找到它。有新版本時它會通知你。
+You cancelled it, or permission wasn't given.	你已取消，或未授予權限。
+You cancelled, the program is still installed.	你已取消，程式仍已安裝。
+You have Xbox games installed, they need this.	你安裝了 Xbox 遊戲，它們需要這個。
+You have a printer set up, it would stop printing.	你設定了印表機，關閉後將無法列印。
+You have the newest version.	你使用的是最新版本。
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	你的版本是 {0}。新版本從 GitHub 下載，與那裡的總和檢查碼比對後替換目前版本開啟。
+You play games: the gaming settings are in	你玩遊戲：已包含遊戲設定
+You stopped it. The rest wasn't installed.	你停止了它。其餘的沒有安裝。
+You stopped waiting, the uninstaller may still be running.	你停止了等待，解除安裝程式可能仍在執行。
+YouTube Music in its own window	獨立視窗的 YouTube Music
+YouTube without ads or an account	沒有廣告、不需要帳戶的 YouTube
+Your DNS	你的 DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	你的 HOSTS 檔案是一個很長的清單。請改用記事本編輯。
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	你的位址、DNS、Proxy 和 HOSTS 檔案會存入一個檔案。以後在這裡開啟即可還原。
+Your devices in one private network	把你的裝置連成一個私人網路
+Your files are no longer backed up to the cloud.	你的檔案不再備份到雲端。
+Your files are still there: {0}	你的檔案仍在那裡：{0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	製造商沒有公布從 Windows 變更的方法。強行變更可能導致電腦無法啟動，因此 RustDebloat 只讀取。
+Your own	你自己的
+Your own film library on every device	在任何裝置上看你的電影
+Your own plan comes back when the game closes.	遊戲關閉後會還原你原來的計劃。
+Your own programs in the menu	功能表中你自己的程式
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	右鍵功能表中你自己的程式。在 Windows 11 中它們位於「顯示更多選項」下，除非你使用傳統功能表。
+Your own shortcuts and small scripts	自訂快速鍵和小指令碼
+Your preset, {0}	你的預設組合，{0}
+Your router	你的路由器
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	你的 {0} 資料夾在 OneDrive 中。請先在 OneDrive 設定中停止備份，讓檔案回到原處。
+Zig language	Zig 語言
+Zooms and draws during presentations	簡報時放大和繪畫
+adb and fastboot for Android	適用於 Android 的 adb 和 fastboot
+already {0}	已經是 {0}
+and {0} more	還有 {0} 項
+automatic	自動
+checking	正在檢查
+delayed	延遲
+disk cleanup	磁碟清理
+driver default	驅動程式預設
+empty	空
+example.com, or 192.168.1.5 nas	example.com，或 192.168.1.5 nas
+high	高
+jitter {0}	抖動 {0}
+low	低
+manual	手動
+measuring	正在測量
+medium	中
+no answer	無回應
+none	無
+not noticeable	感覺不到
+not on this PC	不在這台電腦上
+not open	未執行
+not with this tool	不能用此工具
+off	關
+on	開
+pauses {0} app|pauses {0} apps	暫停 {0} 個應用程式
+since {0}	自 {0}
+system	系統
+the name doesn't match the program, look inside first	名稱與程式不符，請先檢視內容
+this may be the only copy of your data	這可能是你資料的唯一副本
+unreadable	無法讀取
+was {0}	原為 {0}
+your game saves may be here	你的遊戲存檔可能在這裡
+{0} (file missing)	{0}（檔案缺失）
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB，{1} 條，{2} MT/s
+{0} Windows feature|{0} Windows features	{0} 項 Windows 功能
+{0} and {1} more	{0} 和另外 {1} 項
+{0} app installed|{0} apps installed	已安裝 {0} 個應用程式
+{0} app to install|{0} apps to install	{0} 個應用程式待安裝
+{0} app to remove|{0} apps to remove	{0} 個應用程式待移除
+{0} app to update|{0} apps to update	{0} 個應用程式待更新
+{0} app uninstalled|{0} apps uninstalled	已解除安裝 {0} 個應用程式
+{0} app updated|{0} apps updated	已更新 {0} 個應用程式
+{0} applied	已套用 {0} 項
+{0} apps, {1} on this PC	{0} 個應用程式，這台電腦上有 {1} 個
+{0} app|{0} apps	{0} 個應用程式
+{0} can be freed: {1}	可釋放 {0}：{1}
+{0} can't be removed right now	現在無法移除 {0}
+{0} change made|{0} changes made	已做 {0} 項變更
+{0} change|{0} changes	{0} 項變更
+{0} cleanup	{0} 清理
+{0} document deleted|{0} documents deleted	已刪除 {0} 個文件
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} 為其商用電腦提供了變更方法，但因型號而異，因此 RustDebloat 只讀取。
+{0} done, the rest stopped	完成 {0} 項，其餘已停止
+{0} done, {1} failed	完成 {0} 項，失敗 {1} 項
+{0} entry|{0} entries	{0} 個項目
+{0} features on	已開啟 {0} 項功能
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} 個檔案無法刪除，可能正被其他程式使用。
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} 個檔案只在雲端，在這台電腦上無法開啟。請先以滑鼠右鍵按一下資料夾並選擇「一律保留在此裝置上」，或從 onedrive.com 下載。
+{0} file type entry|{0} file type entries	{0} 個檔案類型項目
+{0} file|{0} files	{0} 個檔案
+{0} firewall rule|{0} firewall rules	{0} 條防火牆規則
+{0} free	可用 {0}
+{0} free of {1}	可用 {0}，共 {1}
+{0} freed	已釋放 {0}
+{0} freed, {1} files in use were left	已釋放 {0}，保留了 {1} 個使用中的檔案
+{0} game|{0} games	{0} 個遊戲
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} 有錯誤，需要重新啟動才能修復。請以系統管理員身分執行 chkdsk {0} /spotfix。
+{0} installed	已安裝 {0} 個
+{0} is a link, not safe.	{0} 是連結，不安全。
+{0} is on your protection list, left alone	{0} 在你的保護清單中，未作處理
+{0} is protected	{0} 受保護
+{0} is set up: printing stays on	已設定 {0}：列印保持開啟
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	已刪除 {0} 項，{1} 在資源回收筒中。
+{0} item deleted.|{0} items deleted.	已刪除 {0} 項。
+{0} item selected, {1}|{0} items selected, {1}	已選擇 {0} 項，{1}
+{0} item selected|{0} items selected	已選擇 {0} 項
+{0} item under 1 MB|{0} items under 1 MB	{0} 項小於 1 MB
+{0} item|{0} items	{0} 項
+{0} left	剩餘 {0}
+{0} left nothing behind	{0} 沒有留下任何東西
+{0} leftover from the removed programs|{0} leftovers from the removed programs	已移除程式的 {0} 項殘留
+{0} leftovers	{0} 的殘留
+{0} leftovers: {1}	{0} 的殘留：{1}
+{0} line|{0} lines	{0} 行
+{0} may use it too	{0} 也可能使用它
+{0} min {1} s	{0} 分 {1} 秒
+{0} moved to the Recycle Bin	{0} 已移到資源回收筒
+{0} ms	{0} 毫秒
+{0} of {1}	{0} / {1}
+{0} of {1} changed	已變更 {0} / {1}
+{0} older lines aren't shown, they stay in the file.	未顯示 {0} 行較早的內容，它們仍在檔案中。
+{0} on	開啟 {0} 項
+{0} on, {1} off	開啟 {0} 項，關閉 {1} 項
+{0} paused	已暫停 {0} 個
+{0} program is missing|{0} programs are missing	缺少 {0} 個程式
+{0} program turned off|{0} programs turned off	已關閉 {0} 個程式
+{0} program turned on|{0} programs turned on	已開啟 {0} 個程式
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	已安裝 {0} 個程式，其中 {1} 個可由 WinGet 還原。儲存清單，重新安裝系統後開啟它安裝缺少的程式。
+{0} programs, was {1}	{0} 個程式，原為 {1}
+{0} program|{0} programs	{0} 個程式
+{0} removed	已移除 {0}
+{0} result|{0} results	{0} 個結果
+{0} s	{0} 秒
+{0} selected	已選擇 {0} 項
+{0} setting applied|{0} settings applied	已套用 {0} 項設定
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} 項設定可調為速度優先
+{0} setting on|{0} settings on	{0} 項設定已開啟
+{0} setting undone|{0} settings undone	已復原 {0} 項設定
+{0} settings, {1} applied	{0} 項設定，已套用 {1} 項
+{0} setting|{0} settings	{0} 項設定
+{0} startup program|{0} startup programs	{0} 個啟動程式
+{0} value changed|{0} values changed	已變更 {0} 個值
+{0} value picked, not applied yet|{0} values picked, not applied yet	已選 {0} 個值，尚未套用
+{0} was skipped because it is open.	{0} 正在執行，已跳過。
+{0}% lost	遺失 {0}%
+{0}, in use	{0}，使用中
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}，上次登入佔用 {1} 秒 CPU 時間和 {2} 磁碟讀寫
+{0}. It goes to Home, next to the ready ones.	{0}。它會出現在首頁，與現成的預設組合併列。
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}。在全新安裝 Windows 後或另一台電腦上開啟該檔案。套用前你可以看到其中的全部內容。
+{0}. Windows has no measurement for it.	{0}。Windows 沒有它的測量資料。
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}。Windows 只向系統管理員提供此資訊，請按一下「讀取啟動影響」。
+{0}/s	{0}/秒
+{0}: couldn't be backed up, left alone. {1}	{0}：無法備份，未作處理。{1}
+{0}: done	{0}：完成
+725 apps to install, up from 209, with tabs for design and system tools	可安裝的應用程式從 209 個增加到 725 個，新增設計和系統工具分頁
+32 languages, and the setup asks which one you want	32 種語言，安裝時會詢問你要用哪一種
+A drive that stops answering no longer keeps the window from opening	停止回應的磁碟機不再妨礙視窗開啟

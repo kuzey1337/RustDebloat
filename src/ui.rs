@@ -48,6 +48,7 @@ pub enum Area {
     List,
     Details,
     Dialog,
+    Langs,
 }
 #[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
 pub enum Action {
@@ -108,6 +109,7 @@ pub enum Action {
     RestoreMode(bool),
     OnlyMe(bool),
     Lang(usize),
+    Langs,
     Theme(usize),
     Size(usize),
     SetRestoreMode(usize),
@@ -740,6 +742,8 @@ pub struct Ui {
     pub scroll_details: Scroll,
     pub large: bool,
     pub smooth: bool,
+    pub all_langs: bool,
+    pub scroll_langs: Scroll,
     pub prefs: Prefs,
     pub contents: Vec<(&'static str, Vec<Part>)>,
     pub disk: Option<(u64, u64)>,
@@ -821,6 +825,8 @@ impl Ui {
             scroll_details: Scroll::default(),
             large: false,
             smooth: true,
+            all_langs: false,
+            scroll_langs: Scroll::default(),
             prefs,
             contents: vec![],
             disk: None,
@@ -1433,6 +1439,7 @@ impl Ui {
         }
     }
     fn relist(&mut self) {
+        self.all_langs = false;
         self.scroll_list = Scroll::default();
         self.arrange = None;
         self.active = None;
@@ -3276,7 +3283,9 @@ impl Ui {
                 self.prefs.write();
                 self.animate(on);
             }
+            Action::Langs => self.open_langs(!self.all_langs),
             Action::Lang(i) => {
+                self.open_langs(false);
                 lang::select(i);
                 self.option_changed();
                 self.lang_changed();
@@ -3536,17 +3545,29 @@ impl Ui {
         });
     }
 
+    fn open_langs(&mut self, on: bool) {
+        self.all_langs = on;
+        if on {
+            self.scroll_langs = Scroll::default();
+        }
+        if self.frame.focus_visible {
+            self.frame.focus = Some(if on { Action::Lang(lang::selected()) } else { Action::Langs });
+        }
+    }
+
     fn scroll(&mut self, a: Area) -> Option<&mut Scroll> {
         match a {
             Area::Overview => Some(&mut self.scroll_overview),
             Area::List => Some(&mut self.scroll_list),
             Area::Details => Some(&mut self.scroll_details),
             Area::Dialog => self.dialog.as_mut().map(|p| &mut p.scroll),
+            Area::Langs => Some(&mut self.scroll_langs),
         }
     }
     fn area(&self) -> Area {
         match self.mouse_x {
             _ if self.covered() => Area::Dialog,
+            _ if self.all_langs => Area::Langs,
             _ if self.on_overview() || self.in_options() => match self.mouse_x {
                 Some(x) if x >= self.details_x => Area::Details,
                 _ => Area::Overview,
@@ -3621,6 +3642,7 @@ impl Ui {
     pub fn step(&mut self, sn: f32) -> bool {
         let (y, moving) = (self.smooth, self.frame.step(sn));
         let mut l = vec![&mut self.scroll_overview, &mut self.scroll_list, &mut self.scroll_details];
+        l.push(&mut self.scroll_langs);
         l.extend(self.dialog.as_mut().map(|p| &mut p.scroll));
         l.into_iter().fold(moving, |d, k| k.step(sn, y) || d)
     }
@@ -3630,7 +3652,10 @@ impl Ui {
             Action::Page(i) => i == self.page_order(),
             Action::Preset(i) => i == self.preset,
             Action::Filter(i) => i == self.filter_no,
-            Action::Lang(i) => i == lang::selected(),
+            Action::Lang(i) => match self.frame.focus {
+                Some(Action::Lang(n)) => i == n,
+                _ => i == lang::selected(),
+            },
             Action::Theme(i) => i == theme::selected(),
             Action::Size(i) => i == self.prefs.size,
             Action::Animations(on) => on == self.smooth,
@@ -3653,6 +3678,7 @@ impl Ui {
             ESC if self.covered() => {
                 self.perform(if self.busy() { Action::Hide } else { Action::Cancel });
             }
+            ESC if self.all_langs => self.open_langs(false),
             ESC if !self.search.is_empty() => {
                 let s = self.page.clone();
                 self.open(&s);
@@ -3722,6 +3748,10 @@ impl Ui {
         match e {
             Action::Search => self.requests.push(Request::FocusSearch),
             Action::Name => self.requests.push(Request::FocusName),
+            Action::Lang(i) => {
+                let row = lang::listed().iter().position(|n| *n == i).unwrap_or(0) as f32;
+                self.scroll_langs.show(row * ENTRY, ENTRY);
+            }
             Action::SelectDialogRow(i) => {
                 if let Some(p) = &mut self.dialog {
                     p.order = i;
@@ -3778,11 +3808,27 @@ impl Ui {
             };
             return self.set_focus(Action::SelectDialogRow(l[y]));
         }
+        if self.all_langs && !self.covered() {
+            let l = lang::listed();
+            let now = match self.frame.focus.filter(|_| self.frame.focus_visible) {
+                Some(Action::Lang(i)) => i,
+                _ => lang::selected(),
+            };
+            let (n, last) = (l.iter().position(|i| *i == now).unwrap_or(0), l.len() - 1);
+            let page = ((self.scroll_langs.viewport / ENTRY) as usize).max(1);
+            let n = match vk {
+                33 => n.saturating_sub(page),
+                34 => (n + page).min(last),
+                35 => last,
+                36 => 0,
+                _ => scroll_by(n, last),
+            };
+            return self.set_focus(Action::Lang(l[n]));
+        }
         if !self.covered() {
             let back = matches!(vk, 37 | 38);
             let in_order = |n: usize, number: usize| if back { n.saturating_sub(1) } else { (n + 1).min(number - 1) };
             let fresh = match self.frame.focus.filter(|_| self.frame.focus_visible && (37..=40).contains(&vk)) {
-                Some(Action::Lang(i)) => Some(Action::Lang(in_order(i, lang::LANGS.len()))),
                 Some(Action::Theme(i)) => Some(Action::Theme(in_order(i, theme::THEMES.len()))),
                 Some(Action::Size(i)) => Some(Action::Size(in_order(i, prefs::SIZES.len()))),
                 Some(Action::Animations(_)) => Some(Action::Animations(back)),

@@ -1,0 +1,2775 @@
+(Default)	(Alapértelmezett)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET-keretrendszer, DirectPlay és régi programok által kért részek
+1 to 10 minutes	1-10 perc
+10 to 40 minutes	10-40 perc
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Műszaki rajz 2D-ben
+30 seconds after you confirm. Save your work first.	30 másodperccel a megerősítés után. Előbb mentsd a munkádat.
+3D Viewer	3D-megjelenítő
+3D design for parts and machines	Alkatrészek és gépek 3D-tervezése
+3D modelling and animation	3D-modellezés és animáció
+3D models for buildings	Épületek 3D-modelljei
+3D models written as code	Kóddal leírt 3D-modellek
+3D printing	3D-nyomtatás
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip a Windows 11 jobb gombos menüjében
+8x	8x
+@accent-taskbar.desc	A Windowsban választott színt veszik fel. A sötét tálcával működik.
+@accent-taskbar.name	Kiemelőszín a Starton és a tálcán
+@accent-titles.desc	Rögtön látszik, melyik ablak van elöl.
+@accent-titles.name	Kiemelőszín a címsorokon
+@accent-wallpaper.desc	A Windows újat választ, amikor a kép változik.
+@accent-wallpaper.name	Kiemelőszín átvétele a háttérképből
+@account-reminders.desc	A Startban és a Gépházban eltűnnek a Microsoft-fiók értesítései.
+@account-reminders.name	Fiókemlékeztetők kikapcsolása
+@activity-history.desc	A megnyitott fájlok és webhelyek nem kerülnek a fiókodba.
+@activity-history.name	Tevékenységelőzmények kikapcsolása
+@advertising-id.desc	Az alkalmazások nem látják azt a közös számot, amelyről a hirdetések felismernek.
+@advertising-id.name	Hirdetésazonosító kikapcsolása
+@ai-service.desc	A WSAIFabricSvc csak szükség esetén fut, nem az indítástól.
+@ai-service.name	Az MI-szolgáltatás ne induljon el magától
+@ai-service.use	Az MI-összetevők szolgáltatása az indítástól a memóriában ül. Ha csak egy program kérésére indul, ez a RAM szabad marad.
+@ai-settings-page.desc	Az MI-összetevők oldala nem jelenik meg.
+@ai-settings-page.name	MI-oldal elrejtése a Gépházban
+@alt-tab-old.desc	Kis ikonok bélyegképek nélkül, mint a Windows XP-ben. Azonnal megnyílik.
+@alt-tab-old.name	A régi Alt+Tab lista használata
+@alt-tab-tabs.desc	A listában csak az ablakok vannak.
+@alt-tab-tabs.name	Ne legyenek lapok az Alt+Tabban
+@amd-aniso-16.desc	A legélesebb, modern kártyákon szinte semmibe nem kerül.
+@amd-aniso-16.name	Anizotropikus szűrés 16x
+@amd-aniso-8.desc	A távoli padlók és falak élesek maradnak.
+@amd-aniso-8.name	Anizotropikus szűrés 8x
+@amd-aniso-game.desc	Minden játék a saját beállítását használja.
+@amd-aniso-game.name	Az anizotropikus szűrésről a játék döntsön
+@amd-chill-off.desc	A játékok annyi képkockát rajzolnak, amennyit bírnak.
+@amd-chill-off.name	Radeon Chill ki
+@amd-chill-on.breaks	Nem lehet bekapcsolva a Radeon Anti-Laggel együtt, és a lövöldözős játékok lassabbnak érződnek.
+@amd-chill-on.desc	A képkockák száma csökken, amíg nem mozogsz.
+@amd-chill-on.name	Radeon Chill bekapcsolása
+@amd-chill-on.use	A kártya hűvösebb és halkabb a lassabb játékokban.
+@amd-lag-off.desc	A játék maga dönti el, hány képkockát készít elő.
+@amd-lag-off.name	Radeon Anti-Lag ki
+@amd-lag-on.breaks	Nem lehet bekapcsolva a Radeon Chill-lel együtt.
+@amd-lag-on.desc	A processzor nem készít elő képkockákat.
+@amd-lag-on.name	Radeon Anti-Lag bekapcsolása
+@amd-lag-on.use	Kisebb késés az egér és a képernyő között, ha a videokártya a leglassabb.
+@amd-sync-off.desc	A képtörésről csak a VSync dönt.
+@amd-sync-off.name	Enhanced Sync ki
+@amd-sync-on.breaks	Alacsonyabb képkockaszámnál a mozgás egyenetlennek tűnhet.
+@amd-sync-on.desc	Nincs képtörés, és kicsi a késés, ha jóval több a képkocka, mint amennyit a képernyő mutat.
+@amd-sync-on.name	Enhanced Sync bekapcsolása
+@amd-tess-8.breaks	A lekerekített szélek kicsit durvábbak.
+@amd-tess-8.desc	Az ívelt felületek kevesebb háromszöget kapnak.
+@amd-tess-8.name	Tesszelláció korlátozása 8x-ra
+@amd-tess-8.use	Néhány régebbi játékban segít, amely túl sokat használ belőle. A többiben szinte nincs különbség.
+@amd-tess-auto.desc	Az illesztőprogramnak minden játékhoz van értéke.
+@amd-tess-auto.name	A tesszellációról az AMD döntsön
+@amd-tess-game.desc	Minden játék a saját beállítását használja.
+@amd-tess-game.name	A tesszellációról a játék döntsön
+@amd-vsync-game.desc	Minden játék a saját beállítását használja.
+@amd-vsync-game.name	A VSyncről a játék döntsön
+@amd-vsync-off.breaks	Gyors jeleneteknél a kép megtörhet.
+@amd-vsync-off.desc	A képkockák várakozás nélkül kerülnek a képernyőre.
+@amd-vsync-off.name	VSync kikapcsolása
+@amd-vsync-off.use	A legkisebb bemeneti késés, lövöldözős játékokhoz a szokásos választás.
+@amd-vsync-on.breaks	Az egérmozgás késve érződik, hacsak nem FreeSyncet és képkockakorlátot is használsz vele.
+@amd-vsync-on.desc	Egyetlen játékban sincs képtörés.
+@amd-vsync-on.name	VSync bekapcsolása
+@animations.desc	Az ablakok azonnal megnyílnak, a rendszer fürgébbnek érződik.
+@animations.name	Animációk kikapcsolása
+@animations.use	Nem vársz az átmenetekre, amikor az ablakok nyílnak és záródnak. A gép nem lesz gyorsabb, de a kattintásonkénti kis várakozás eltűnik.
+@app-archiving.desc	A ritkán megnyitott Store-alkalmazások nem zsugorodnak letöltési hivatkozássá.
+@app-archiving.name	Ne archiválja a nem használt alkalmazásokat
+@app-camera-mic.breaks	A Store-ból telepített WhatsAppban, Kamerában és Teamsben nem működik a hang és a videó.
+@app-camera-mic.desc	Házirend állítja be, egyetlen alkalmazás nem engedélyezhető külön.
+@app-camera-mic.name	Nincs kamera és mikrofon a Store-alkalmazásoknak
+@app-diagnostics.desc	A Store-alkalmazások nem látják, mi fut még.
+@app-diagnostics.name	Diagnosztikai adatok elrejtése az alkalmazások elől
+@app-launch-tracking.breaks	A Start leggyakrabban használt listája üres marad.
+@app-launch-tracking.desc	A Windows nem jegyzi fel, mely alkalmazásokat nyitod meg és milyen gyakran.
+@app-launch-tracking.name	Alkalmazáskövetés kikapcsolása
+@app-personal-data.breaks	A Naptár és a Telefonkapcsolat nem tudja megjeleníteni ezeket az adatokat.
+@app-personal-data.desc	A Store-alkalmazások nem olvashatják a névjegyeket, a naptárt, a leveleket és a híváslistát.
+@app-personal-data.name	Névjegyek, naptár és üzenetek elérésének tiltása
+@auto-encryption.breaks	Ha ellopják a laptopot, a lemeze olvasható.
+@auto-encryption.desc	Nem fejti vissza a már titkosítottat, csak megakadályozza, hogy a titkosítás magától bekapcsoljon.
+@auto-encryption.name	Automatikus titkosítás tiltása
+@auto-restart.desc	A Windows nem zárja be a munkamenetedet egy frissítés miatt.
+@auto-restart.name	Ne induljon újra, amíg be vagy jelentkezve
+@autoplay.desc	Semmi nem nyílik meg magától, amikor bedugsz egy pendrive-ot.
+@autoplay.name	Automatikus lejátszás kikapcsolása
+@background-apps.breaks	A Store-alkalmazások, például a WhatsApp, bezárva nem értesítenek.
+@background-apps.desc	A bezárt alkalmazások nem használnak RAM-ot és akkumulátort.
+@background-apps.name	A Store-alkalmazások ne fussanak a háttérben
+@background-apps.use	A Store-alkalmazások bezárva is felébrednek az értesítések és a szinkronizálás miatt. A tiltás RAM-ot, akkumulátort és adatforgalmat takarít meg. A szokásos programokat nem érinti.
+@battery-percent.desc	Laptopon a százalék az akkumulátorikon mellett látszik.
+@battery-percent.name	Akkumulátor százalékának megjelenítése
+@bell-hidden.desc	Az értesítések továbbra is megjönnek, a Win+N nyitja meg őket.
+@bell-hidden.name	Értesítési harang elrejtése
+@bing-search.desc	A Start keresése csak azt mutatja, ami a gépen van, és gyorsabban fut.
+@bing-search.name	Bing eltávolítása a keresésből
+@bing-search.use	A Startba írt minden betű az internetre megy, és a találatok a válaszra várnak. Enélkül a lista csak a gépről jön. Lassú interneten érezhető a különbség.
+@bluetooth-ads.desc	A gép nem jelentkezik be hirdetések miatt a közeli eszközöknél.
+@bluetooth-ads.name	Bluetooth-hirdetés kikapcsolása
+@brave-extras.breaks	Ha a Brave tárcáját használod, nem férsz hozzá. A beállításokban a „szervezeted kezeli” felirat látszik.
+@brave-extras.desc	A jutalmak, a tárca, a VPN, a hírek, a Talk, a Leo és a statisztikák kikapcsolnak.
+@brave-extras.name	A Brave extráinak kikapcsolása
+@bsod-details.desc	A hibakód és a paraméterek a szomorú arc helyett.
+@bsod-details.name	Részletek a kék képernyőn
+@caret-wide.desc	A villogó vonalat könnyebb megtalálni a szövegben.
+@caret-wide.name	Vastagabb szövegkurzor
+@chat-button.desc	A Teams parancsikonja eltűnik a tálcáról.
+@chat-button.name	Csevegés gomb elrejtése
+@chrome-ai.breaks	A Chrome beállításaiban a „szervezeted kezeli” felirat látszik.
+@chrome-ai.desc	A helyi modell sem töltődik le, ami néhány GB-ot megtakarít.
+@chrome-ai.name	MI kikapcsolása a Chrome-ban
+@chrome-ai.use	A Chrome kérdés nélkül letölt egy több GB-os MI-modellt. Ha házirend tiltja, a modell törlődik, és nem jön vissza.
+@chrome-background.desc	Bezárás után nem marad az értesítési területen.
+@chrome-background.name	A Chrome ne fusson a háttérben
+@chrome-background.use	A Chrome bezárva is a memóriában maradhat a bővítmények miatt. Enélkül tényleg bezáródik, és felszabadítja a RAM-ot.
+@classic-context-menu.desc	A teljes menü azonnal megnyílik, a „További lehetőségek megjelenítése” lépés nélkül.
+@classic-context-menu.name	A Windows 10 jobb gombos menüjének használata
+@click-to-do.desc	A Win+kattintás MI-menüje nem működik.
+@click-to-do.name	Click to Do kikapcsolása
+@clipboard-history.desc	A Win+V megmutatja a legutóbb másolt dolgokat. Minden ezen a gépen marad.
+@clipboard-history.name	Vágólap előzményeinek bekapcsolása
+@clock-big.desc	Kattints a dátumra, és másodpercekkel együtt látod.
+@clock-big.name	Nagy óra a naptár felett
+@clock-hidden.desc	Az idő és a dátum eltűnik a tálcáról.
+@clock-hidden.name	Óra elrejtése
+@clock-seconds.desc	A tálca órája másodperceket is mutat.
+@clock-seconds.name	Másodpercek az órán
+@cloud-clipboard.desc	A másolt dolgok nem szinkronizálódnak más eszközökre. A Win+V továbbra is működik.
+@cloud-clipboard.name	A vágólap ne kerüljön a felhőbe
+@cloud-search.desc	A keresés nem néz bele a OneDrive-ba és az Outlookba.
+@cloud-search.name	Felhőbeli keresés kikapcsolása
+@compact-view.desc	Kevesebb hely a sorok között, mint a Windows 10-ben.
+@compact-view.name	Tömör fájllista
+@copilot.desc	A tálca gombja, a jobb gombos menüpont és a hirdetések eltűnnek.
+@copilot.name	Copilot kikapcsolása
+@cortana.desc	A régi hangsegédet házirend kapcsolja ki.
+@cortana.name	Cortana kikapcsolása
+@cpu-parking.breaks	Kicsit több hő és fogyasztás.
+@cpu-parking.desc	A Windows nem parkoltatja a tétlen magokat.
+@cpu-parking.name	Minden CPU-mag ébren tartása
+@cpu-parking.use	A parkoltatott magnak kell egy pillanat, hogy felébredjen, ami játékban rövid akadásként látszhat.
+@dark-bar-light-apps.desc	A Start és a tálca sötét lesz, az ablakok fehérek maradnak.
+@dark-bar-light-apps.name	Sötét tálca, világos alkalmazások
+@dark-theme.desc	A Windows és az alkalmazások sötétek lesznek.
+@dark-theme.name	Váltás sötét témára
+@desktop-control-panel.desc	A klasszikus beállítások egy dupla kattintásra vannak.
+@desktop-control-panel.name	Vezérlőpult megjelenítése az asztalon
+@desktop-icons-hidden.desc	A fájlok az Asztal mappában maradnak, csak a háttérképet látod.
+@desktop-icons-hidden.name	Minden asztali ikon elrejtése
+@desktop-recycle-bin.desc	A törölt fájlok továbbra is oda kerülnek, csak az ikon rejtett.
+@desktop-recycle-bin.name	Lomtár elrejtése
+@desktop-spotlight.desc	A háttér nem változik naponta a Microsoft képére.
+@desktop-spotlight.name	Asztali Reflektorfény kikapcsolása
+@desktop-this-pc.desc	Az az ikon, amely a régebbi Windowsokban volt.
+@desktop-this-pc.name	Ez a gép megjelenítése az asztalon
+@desktop-user-files.desc	A mappa a dokumentumaiddal, képeiddel és letöltéseiddel.
+@desktop-user-files.name	Felhasználói mappád megjelenítése az asztalon
+@desktop-version.desc	Kiadás és buildszám jobbra lent.
+@desktop-version.name	Windows-verzió kiírása az asztalra
+@developer-mode.breaks	Megbízható aláírás nélküli alkalmazáscsomagok is telepíthetők.
+@developer-mode.desc	Telepítheted a saját aláíratlan alkalmazásaidat, és készíthetsz szimbolikus hivatkozásokat.
+@developer-mode.name	Fejlesztői mód bekapcsolása
+@developer-telemetry.desc	A parancssori eszközök nem jelentik, hogyan használod őket.
+@developer-telemetry.name	PowerShell- és .NET-telemetria kikapcsolása
+@device-apps.desc	Ha egeret vagy nyomtatót csatlakoztatsz, a gyártó programja nem töltődik le.
+@device-apps.name	Eszköz csatlakoztatásakor ne töltsön le alkalmazást
+@device-resume.desc	Nem ajánlja fel, hogy a gépen folytasd, ami a telefonon meg van nyitva.
+@device-resume.name	Folytatás a telefonról kikapcsolása
+@diagnostic-logs.desc	A memóriaképek és a részletes naplók nem kerülnek elküldésre.
+@diagnostic-logs.name	Diagnosztikai naplók korlátozása
+@disk-sleep.desc	A merevlemezek akkor is forognak, ha semmi sem olvas róluk.
+@disk-sleep.name	Ne kapcsolja ki a lemezt
+@disk-sleep.use	A második merevlemezen lévő mappa néhány másodperc várakozás nélkül nyílik meg. SSD-n nincs különbség.
+@dns-adguard.breaks	Néhány hirdetéskiszolgálóra támaszkodó oldal nem biztos, hogy jól nyílik meg.
+@dns-adguard.desc	94.140.14.14, minden programban letiltja a legtöbb hirdetést és nyomkövetőt.
+@dns-adguard.name	AdGuard DNS használata
+@dns-adguard.use	Kevesebb hirdetés bővítmény nélkül. A YouTube hirdetései maradnak.
+@dns-cloudflare.breaks	A céges hálózat nevesített eszközeit lehet, hogy nem találja meg.
+@dns-cloudflare.desc	1.1.1.1, általában a leggyorsabb, és nem őriz naplót a címeddel.
+@dns-cloudflare.name	Cloudflare DNS használata
+@dns-cloudflare.use	A webhelyeket gyorsabban találja meg, mint egy lassú szolgáltató DNS-e. A letöltési sebesség és a játékok pingje nem változik.
+@dns-google.breaks	A Google látja, mely oldalakat keresed.
+@dns-google.desc	8.8.8.8, szinte mindenhol működik.
+@dns-google.name	Google DNS használata
+@dns-google.use	Megbízható választás, ha a szolgáltatód DNS-e gyakran kihagy.
+@dns-quad9.breaks	A céges hálózat nevesített eszközeit lehet, hogy nem találja meg.
+@dns-quad9.desc	9.9.9.9, nem nyitja meg az ismert kártékony webhelyeket.
+@dns-quad9.name	Quad9 DNS használata
+@dns-quad9.use	Inkább a biztonságról szól, mint a sebességről. Svájci nonprofit szervezet működteti.
+@drive-letter-first.desc	„(C:) Helyi lemez” a „Helyi lemez (C:)” helyett.
+@drive-letter-first.name	A meghajtó betűjele legyen elöl
+@driver-coinstallers.breaks	Néhány eszköz extra funkcióit kézzel kell telepíteni.
+@driver-coinstallers.desc	Az olyan telepítők, mint a Razer Synapse, nem nyílnak meg egér csatlakoztatásakor.
+@driver-coinstallers.name	Illesztőprogram-telepítők felugró ablakainak tiltása
+@driver-updates.breaks	Az új hardver illesztőprogramjait neked kell telepíteni.
+@driver-updates.desc	Régebbi verzió nem váltja le a grafikus illesztőprogramodat.
+@driver-updates.name	Az illesztőprogramok maradjanak ki a frissítésekből
+@early-features.desc	A biztonsági javítások ugyanolyan gyorsan megjönnek.
+@early-features.name	Ne kapj új funkciókat korábban
+@edge-ads.breaks	Az Edge beállításaiban a „szervezeted kezeli” felirat látszik.
+@edge-ads.desc	A hírfolyam, a vásárlás, a jutalmak és az előfizetési ablakok eltűnnek.
+@edge-ads.name	Az Edge hirdetéseinek kikapcsolása
+@edge-ai.desc	Az oldalsáv, az oldalak olvasása és az írássegítség kikapcsol.
+@edge-ai.name	MI kikapcsolása az Edge-ben
+@edge-background.desc	Tényleg bezáródik, és nem töltődik be előre indításkor.
+@edge-background.name	Az Edge ne fusson a háttérben
+@edge-background.use	Az Edge a Windowszal együtt töltődik be, hogy gyorsan nyíljon, és bezárás után is marad. A kikapcsolás RAM-ot szabadít fel, az Edge első megnyitása kicsit tovább tart.
+@edge-shortcut.desc	A frissítések után megjelenő parancsikon nem jön vissza.
+@edge-shortcut.name	Az Edge ne tegyen parancsikont az asztalra
+@edge-telemetry.desc	A böngészési adatok nem kerülnek elküldésre hirdetéshez és diagnosztikához.
+@edge-telemetry.name	Edge-telemetria kikapcsolása
+@error-reporting.desc	A programok összeomlásáról szóló jelentések nem mennek a Microsofthoz.
+@error-reporting.name	Hibajelentések kikapcsolása
+@explorer-ads.desc	A OneDrive és a Microsoft 365 hirdetései nem jelennek meg az Intézőben.
+@explorer-ads.name	Hirdetések kikapcsolása az Intézőben
+@explorer-colour-files.desc	A nevük kék vagy zöld lesz.
+@explorer-colour-files.name	Tömörített és titkosított fájlok színezése
+@explorer-copy-details.desc	A másolási ablak grafikonnal nyílik meg az egyszerű sáv helyett.
+@explorer-copy-details.name	Sebesség és részletek másolás közben
+@explorer-delete-ask.desc	A régi kérdés visszatér, egy véletlen gombnyomás nem küld fájlokat a Lomtárba.
+@explorer-delete-ask.name	Kérdezzen rá fájl törlése előtt
+@explorer-downloads.desc	Elsőként a Letöltések mappa nyílik meg.
+@explorer-downloads.name	Az Intéző a Letöltéseknél nyíljon meg
+@explorer-empty-drives.desc	A kártyaolvasók és lemezmeghajtók adathordozó nélkül is látszanak.
+@explorer-empty-drives.name	Üres meghajtók megjelenítése
+@explorer-gallery.desc	A Képek mappa a helyén marad.
+@explorer-gallery.name	Gyűjtemény eltávolítása a menüből
+@explorer-home.desc	A legutóbbi fájlok oldala nem jelenik meg a bal oldali panelen.
+@explorer-home.name	Kezdőlap eltávolítása a menüből
+@explorer-icons-only.desc	A sok fotót és videót tartalmazó mappák gyorsabban nyílnak meg, főleg merevlemezen.
+@explorer-icons-only.name	Ikonok előnézetek helyett
+@explorer-merge.desc	Amikor már van ilyen nevű mappa.
+@explorer-merge.name	Figyelmeztessen mappák egyesítése előtt
+@explorer-network.desc	A megosztott mappák címmel továbbra is megnyílnak.
+@explorer-network.name	Hálózat eltávolítása a bal oldali panelről
+@explorer-number-sort.desc	A 10 a 2 előtt áll, mint a régi programokban és a Linuxban.
+@explorer-number-sort.name	Számok rendezése szövegként
+@explorer-onedrive.desc	Csak a hivatkozást rejti el, a fájlokhoz és a szinkronizáláshoz nem nyúl.
+@explorer-onedrive.name	OneDrive eltávolítása a menüből
+@explorer-online-files.desc	A Microsoft-fiókodból és az Office-ból származó fájlok már nem látszanak ott.
+@explorer-online-files.name	Online fájlok elrejtése az Intéző kezdőlapján
+@explorer-own-process.desc	Ha egy mappaablak lefagy, a tálca és az asztal tovább fut. Kicsivel több RAM-ot használ.
+@explorer-own-process.name	Mappák megnyitása külön folyamatban
+@explorer-pane-all.desc	A Vezérlőpult, a Lomtár és a saját mappád megjelenik a fában.
+@explorer-pane-all.name	Minden mappa a bal oldali panelen
+@explorer-pane-follow.desc	A fa kinyílik ahhoz a mappához, amelyben vagy.
+@explorer-pane-follow.name	A bal oldali panel kövesse a megnyitott mappát
+@explorer-preload.breaks	Az első ablak kicsit később nyílik meg.
+@explorer-preload.desc	Felszabadítja a háttérben várakozó Intéző RAM-ját.
+@explorer-preload.name	Az Intéző előtöltésének kikapcsolása
+@explorer-preload.use	A Windows 11 egy rejtett Intéző-ablakot tart készenlétben, hogy az első gyorsan nyíljon. 8 GB RAM-mal vagy kevesebbel megéri visszavenni ezt a memóriát, különben nem kell.
+@explorer-reopen.desc	A megnyitott mappák bejelentkezés után visszatérnek.
+@explorer-reopen.name	Mappák újranyitása bejelentkezés után
+@explorer-status-bar.desc	Eggyel több sor fájl fér ki. Az elemszám eltűnik.
+@explorer-status-bar.name	Alsó sáv elrejtése
+@explorer-this-pc.desc	A Kezdőlap helyett a meghajtók látszanak.
+@explorer-this-pc.name	Az Intéző az Ez a gépnél nyíljon meg
+@explorer-tips.desc	Nincs méretet és dátumot mutató buborék, amikor az egér egy fájlon áll.
+@explorer-tips.name	Felugró fájltippek kikapcsolása
+@explorer-typing.desc	A betűk a keresőmezőbe kerülnek, nem ugranak egy fájlra.
+@explorer-typing.name	A gépelés keresést indít
+@fast-startup.breaks	SSD-n az indítás néhány másodperccel tovább tart.
+@fast-startup.desc	A leállítás tényleg kikapcsolja a gépet, kevesebb az illesztőprogram-gond.
+@fast-startup.name	Gyors rendszerindítás kikapcsolása
+@fast-startup.use	Leállításkor a Windows a lemezre menti a rendszermagot, később onnan folytatja. Ezért a ki- és bekapcsolás nem tünteti el az illesztőprogram-hibákat. Ez a stabilitásról szól, nem a sebességről.
+@feedback-requests.desc	A Windows többé nem kérdezi a véleményedet.
+@feedback-requests.name	Visszajelzési kérések kikapcsolása
+@file-extensions.desc	Észreveszed az olyan csapdákat, mint az invoice.pdf.exe.
+@file-extensions.name	Fájlkiterjesztések megjelenítése
+@find-my-device.breaks	Ha ellopják a laptopot, nem találod meg térképen.
+@find-my-device.desc	A gép helye nem kerül rendszeresen a Microsofthoz.
+@find-my-device.name	Saját eszköz megkeresése kikapcsolása
+@firefox-telemetry.desc	A használati adatok és a kísérletek kikapcsolnak.
+@firefox-telemetry.name	Firefox-telemetria kikapcsolása
+@folder-type-discovery.desc	A nagy mappák a tartalom átnézése nélkül nyílnak meg, a Letöltések gyorsabb.
+@folder-type-discovery.name	Mappatípus találgatásának kikapcsolása
+@folder-type-discovery.use	Mappa megnyitásakor az Intéző megnézi, van-e benne kép vagy zene. Innen a várakozás a több ezer fájlos mappáknál. Kicsiknél nincs különbség.
+@full-path-title.desc	Látszik, melyik mappához tartozik egy ablak vagy lap.
+@full-path-title.name	Teljes elérési út a címben
+@fullscreen-optimisations.breaks	Lassabb kilépni a játékból Alt+Tabbal.
+@fullscreen-optimisations.desc	A régebbi játékok újra valódi teljes képernyőt kapnak.
+@fullscreen-optimisations.name	Teljes képernyős optimalizálások kikapcsolása
+@fullscreen-optimisations.use	Próbáld ki, ha egy régi DirectX 9-es vagy 11-es játék akadozik. Az új játékokat nem érinti.
+@game-bar.breaks	A Win+G nem működik többé.
+@game-bar.desc	A kontroller gombja nem nyitja meg, és a Game Bar eltávolítása utáni figyelmeztetés is eltűnik.
+@game-bar.name	A Game Bar ne nyíljon meg magától
+@game-bar.use	A kontroller középső gombja megnyitja a Game Bart a játék fölött. Ha a Steam kezeli a kontrollert, mindkettő megnyílik, ez pedig megakadályozza.
+@game-dvr.breaks	Nem tudsz klipet felvenni az Xbox Game Barral.
+@game-dvr.desc	Leállítja a Game DVR-t, amely játék közben a képernyőt rögzíti.
+@game-dvr.name	Háttérben futó játékfelvétel kikapcsolása
+@game-dvr.use	Háttérfelvételkor a videokártya a játék mellett folyamatosan videót tömörít, a kikapcsolás leveszi ezt a terhet. Ha a felvétel már ki volt kapcsolva, a képkockák száma nem változik.
+@game-mode.desc	A frissítések és a háttérmunka várnak, amíg játszol.
+@game-mode.name	Játék mód bekapcsolása
+@game-mode.use	Amíg a játék van elöl, a frissítések és az illesztőprogramok várnak, a processzor pedig előbb a játékot szolgálja ki. Erős gépen kicsi a haszon, gyenge processzoron nagyobb.
+@game-priority.desc	Kevesebb processzoridő megy a háttérmunkára.
+@game-priority.name	Nagyobb CPU-prioritás a játékoknak
+@game-priority.use	Csak azok a játékok nyernek vele, amelyek bejelentkeznek a Windows multimédia-ütemezőjénél, és a haszon kicsi.
+@gpu-scheduling.breaks	Régi grafikus illesztőprogramokkal akadozást okozhat.
+@gpu-scheduling.desc	A képkocka-generálásnak (DLSS 3 és újabb) szüksége van rá.
+@gpu-scheduling.name	GPU-ütemezés bekapcsolása
+@gpu-scheduling.use	A videokártya maga kezeli a sorát a processzor helyett. A legtöbb játékban ez néhány százalék, a fő ok az, hogy enélkül a képkocka-generálás nem működik.
+@hibernation.breaks	Laptopon a nyitott munka elvész, ha lemerül az akkumulátor.
+@hibernation.desc	A RAM nagyjából 40 százalékának megfelelő lemezterületet szabadít fel.
+@hibernation.name	Hibernálás kikapcsolása
+@hibernation.use	Törli a hiberfil.sys fájlt, ahová a gép a RAM-ot írja. Ez 16 GB RAM-nál nagyjából 6 GB. Vele együtt a gyorsindítás is kikapcsol.
+@hidden-files.desc	Az olyan mappák, mint az AppData, halvány színnel jelennek meg.
+@hidden-files.name	Rejtett fájlok megjelenítése
+@icon-spacing.desc	Több ikon fér a képernyőre.
+@icon-spacing.name	Asztali ikonok közelebb egymáshoz
+@in-aniso-16.desc	A legélesebb, modern kártyákon szinte semmibe nem kerül.
+@in-aniso-16.name	Anizotropikus szűrés 16x
+@in-aniso-8.desc	A távoli padlók és falak élesek maradnak.
+@in-aniso-8.name	Anizotropikus szűrés 8x
+@in-aniso-game.desc	Minden játék a saját beállítását használja.
+@in-aniso-game.name	Az anizotropikus szűrésről a játék döntsön
+@in-latency-boost.breaks	A kártya melegebb és többet fogyaszt.
+@in-latency-boost.desc	A kártya is magasan tartja az órajelét.
+@in-latency-boost.name	Alacsony késleltetésű mód boosttal
+@in-latency-boost.use	Könnyű játékokban kicsit simább, mint a szokásos alacsony késleltetésű mód.
+@in-latency-off.desc	A játék maga dönti el, hány képkockát készít elő.
+@in-latency-off.name	Alacsony késleltetésű mód ki
+@in-latency-on.desc	A processzor nem készít elő képkockákat.
+@in-latency-on.name	Alacsony késleltetésű mód bekapcsolása
+@in-latency-on.use	Kisebb késés az egér és a képernyő között, ha a videokártya a leglassabb.
+@in-texture-fast.breaks	A távoli talaj és falak kicsit rosszabbul néznek ki.
+@in-texture-fast.desc	A textúraszűrés minősége Teljesítményre vált.
+@in-texture-fast.name	Textúraszűrés sebességre
+@in-texture-fast.use	Néhány százalék régebbi kártyákon, szinte semmi az újakon.
+@in-texture-normal.desc	Amit az Intel minden kártyához választ.
+@in-texture-normal.name	Normál textúraszűrés
+@in-texture-sharp.breaks	Régebbi kártyákon néhány százalék képkockába kerül.
+@in-texture-sharp.desc	A legtisztább textúrák.
+@in-texture-sharp.name	Textúraszűrés minőségre
+@in-vsync-game.desc	Minden játék a saját beállítását használja.
+@in-vsync-game.name	A VSyncről a játék döntsön
+@in-vsync-off.breaks	Gyors jeleneteknél a kép megtörhet.
+@in-vsync-off.desc	A képkockák várakozás nélkül kerülnek a képernyőre.
+@in-vsync-off.name	VSync kikapcsolása
+@in-vsync-off.use	A legkisebb bemeneti késés, lövöldözős játékokhoz a szokásos választás.
+@in-vsync-on.breaks	Az egérmozgás késve érződik.
+@in-vsync-on.desc	Egyetlen játékban sincs képtörés.
+@in-vsync-on.name	VSync bekapcsolása
+@in-vsync-smooth.desc	A képtörés széle elmosódik, plusz késés nélkül.
+@in-vsync-smooth.name	Smooth Sync használata
+@ipv6-off.breaks	Néhány szolgáltatónál a kapcsolat teljesen megszűnik.
+@ipv6-off.desc	A Microsoft nem ajánlja, csak egy adott hiba megoldására.
+@ipv6-off.name	IPv6 teljes kikapcsolása
+@item-checkboxes.desc	Nem jelenik meg jelölőnégyzet a mutató alatti fájlnál.
+@item-checkboxes.name	Fájlok jelölőnégyzeteinek elrejtése
+@language-list.desc	Ezt a listát a böngésződ felismerésére használják.
+@language-list.name	Nyelvlistád elrejtése a webhelyek elől
+@last-access.desc	Egy fájl megnyitása többé nem okoz apró írást a lemezre.
+@last-access.name	Ne jegyezze fel, mikor olvasták utoljára a fájlokat
+@last-access.use	Kicsit könnyít a sok apró fájlt tároló merevlemezeken.
+@last-active-click.desc	Több ablaknál a legutóbbi nyílik meg, nem a miniatűrök.
+@last-active-click.name	A kattintás az utolsó ablakot nyissa meg
+@licence-telemetry.desc	Az aktiválás állapota nem megy el többletadatként. A licenced nem változik.
+@licence-telemetry.name	Licenctelemetria kikapcsolása
+@location.breaks	Az időjárás, a térkép és az automatikus időzóna nem találja a helyedet.
+@location.desc	Egyetlen alkalmazás sem látja, hol vagy.
+@location.name	Helymeghatározás kikapcsolása
+@lock-screen-camera.desc	A kamera bejelentkezés előtt nem használható.
+@lock-screen-camera.name	Kamera kikapcsolása a zárolási képernyőn
+@lock-screen-tips.desc	Érdekességek és hirdetések nem jelennek meg a zárolási képernyőn.
+@lock-screen-tips.name	A zárolási képernyő hirdetéseinek kikapcsolása
+@lock-screen.desc	A jelszó képernyője azonnal megjön, a jelszó marad.
+@lock-screen.name	Zárolási képernyő kihagyása
+@long-paths.desc	Megszünteti a 260 karakteres korlátot, nincs több gond a node_modules mappával.
+@long-paths.name	Hosszú elérési utak engedélyezése
+@m365-ad.desc	Az előfizetés kártyája eltűnik a Gépház kezdőlapjáról.
+@m365-ad.name	A Microsoft 365 hirdetésének kikapcsolása
+@memory-integrity.breaks	Kártékony illesztőprogram könnyebben juthat a Windowsba, és néhány csalásvédelem megköveteli ezt a védelmet.
+@memory-integrity.desc	A Windows nem ellenőrzi többé az illesztőprogramokat védett területen.
+@memory-integrity.name	Memóriaintegritás kikapcsolása
+@memory-integrity.use	Az ellenőrzés néhány százalékba kerül a játékokban, többe a Ryzen 3000-nél és a 7. generációs Intelnél régebbi processzorokon.
+@menu-cast.desc	Az átküldés magából a lejátszóból továbbra is működik.
+@menu-cast.name	Átküldés eszközre eltávolítása a jobb gombos menüből
+@menu-command.desc	A jobb gomb egy mappában parancsablakot nyit ott. A klasszikus menüben.
+@menu-command.name	Parancssor hozzáadása a mappákhoz
+@menu-compatibility.desc	A Kompatibilitás lap a Tulajdonságokban marad.
+@menu-compatibility.name	Kompatibilitási hibaelhárítás eltávolítása a jobb gombos menüből
+@menu-control-panel.desc	Az asztalon a jobb gomb nyitja meg. A klasszikus menüben.
+@menu-control-panel.name	Vezérlőpult hozzáadása az asztal menüjéhez
+@menu-copy-move.desc	Két sor a klasszikus menüben, amely megkérdezi, hová kerüljön a fájl.
+@menu-copy-move.name	Másolás mappába és Áthelyezés mappába hozzáadása
+@menu-delay.desc	Az almenük 400 helyett 100 ezredmásodperc alatt nyílnak meg.
+@menu-delay.name	Menü késleltetésének rövidítése
+@menu-delay.use	A Windows 0,4 másodpercet vár, mielőtt megnyit egy almenüt, a módosítás után 0,1-et. Leginkább a klasszikus jobb gombos menüben érezni.
+@menu-give-access.desc	A hálózati megosztás a mappa tulajdonságaiból továbbra is működik.
+@menu-give-access.name	Hozzáférés megadása eltávolítása a jobb gombos menüből
+@menu-library.desc	Rövidebb menü, ha nem használsz könyvtárakat.
+@menu-library.name	Felvétel könyvtárba eltávolítása a jobb gombos menüből
+@menu-notepad.desc	A Jegyzettömb a Társításban marad.
+@menu-notepad.name	Szerkesztés Jegyzettömbbel eltávolítása a jobb gombos menüből
+@menu-paint.desc	A Paint a Társításban marad.
+@menu-paint.name	Szerkesztés Painttel eltávolítása a jobb gombos menüből
+@menu-photos.desc	A Fényképek a Társításban marad.
+@menu-photos.name	Szerkesztés Fényképekkel eltávolítása a jobb gombos menüből
+@menu-scan.desc	A védelem bekapcsolva marad, csak a menüpont tűnik el.
+@menu-scan.name	Microsoft Defender-vizsgálat eltávolítása a jobb gombos menüből
+@menu-share.desc	A Megosztás menüpont eltűnik a klasszikus menüből.
+@menu-share.name	Megosztás eltávolítása a jobb gombos menüből
+@menu-store.desc	Az a menüpont tűnik el, amely a Microsoft Store-ban keres alkalmazást.
+@menu-store.name	Ne ajánlja a Store-t a Társításnál
+@menu-task-manager.desc	Az asztalon a jobb gomb nyitja meg. A klasszikus menüben.
+@menu-task-manager.name	Feladatkezelő hozzáadása az asztal menüjéhez
+@menu-terminal.desc	A Terminál a Win+X menüben marad.
+@menu-terminal.name	Megnyitás Terminálban eltávolítása a jobb gombos menüből
+@menu-versions.desc	A Tulajdonságok Előző verziók lapja is eltűnik.
+@menu-versions.name	Előző verziók visszaállítása eltávolítása a jobb gombos menüből
+@mobile-suggestions.breaks	Ha a telefonod már csatolva van, a mobileszközök hozzáférése kikapcsol.
+@mobile-suggestions.desc	A telefon csatlakoztatására szóló javaslatok megszűnnek.
+@mobile-suggestions.name	Mobileszköz-javaslatok kikapcsolása
+@mouse-acceleration.breaks	Az első napon furcsa az egér az asztalon.
+@mouse-acceleration.desc	A mutató pontosan követi a kezedet, a célzás egyenletes lesz.
+@mouse-acceleration.name	Egérgyorsítás kikapcsolása
+@mouse-acceleration.use	Gyors mozdulatnál a Windows messzebbre löki a mutatót. Enélkül ugyanaz a kézmozdulat mindig ugyanakkora távot tesz meg, és megszokod. A képkockák számára nincs hatása.
+@mpo.breaks	Ne nyúlj hozzá, ha nincs gondod, ablakos játékoknál késleltetést okozhat.
+@mpo.desc	Próbáld ki, ha több monitorral villog vagy elsötétül a képernyő.
+@mpo.name	MPO kikapcsolása
+@mpo.use	A Windows egyes ablakokat külön rétegként ad át a videokártyának, és ez néhány illesztőprogramon villog. Ez javítás, nem gyorsítás.
+@network-throttling.desc	A Windows nem fogja vissza a hálózati forgalmat hang vagy videó közben.
+@network-throttling.name	Hálózatkorlátozás kikapcsolása lejátszás közben
+@network-throttling.use	Zenehallgatás közbeni gigabites letöltésnél számíthat. Szokásos kapcsolaton nem veszed észre.
+@notepad-ai.desc	A Copilot gomb és az átírás eltűnik.
+@notepad-ai.name	MI kikapcsolása a Jegyzettömbben
+@notification-center.breaks	A naptárpanel is eltűnik.
+@notification-center.desc	Az órára kattintva semmi sem nyílik meg.
+@notification-center.name	Értesítési központ és naptár eltávolítása
+@notifications-off.breaks	Lemaradsz az üzenet- és naptárértesítésekről.
+@notifications-off.desc	Az értesítések nem ugranak fel a képernyőre.
+@notifications-off.name	Minden értesítés kikapcsolása
+@numlock.desc	A számbillentyűzet készen áll, amikor a PIN-kódot írod.
+@numlock.name	Indulás bekapcsolt NumLockkal
+@nv-aniso-16.desc	A legélesebb, modern kártyákon szinte semmibe nem kerül.
+@nv-aniso-16.name	Anizotropikus szűrés 16x
+@nv-aniso-8.desc	A távoli padlók és falak élesek maradnak.
+@nv-aniso-8.name	Anizotropikus szűrés 8x
+@nv-aniso-game.desc	Minden játék a saját beállítását használja.
+@nv-aniso-game.name	Az anizotropikus szűrésről a játék döntsön
+@nv-cache-100.desc	Hely több tucat játéknak, de korláttal.
+@nv-cache-100.name	100 GB-os shader-gyorsítótár
+@nv-cache-normal.desc	Az illesztőprogram maga korlátozza a gyorsítótárat.
+@nv-cache-normal.name	Normál méretű shader-gyorsítótár
+@nv-cap-120.desc	120 Hz-es és gyorsabb képernyőkhöz.
+@nv-cap-120.name	Képkockák korlátozása 120-ra
+@nv-cap-60.desc	A kártya hűvösebb és halkabb, a lassabb játékokhoz ez elég.
+@nv-cap-60.name	Képkockák korlátozása 60-ra
+@nv-cap-off.desc	A játékok annyi képkockát rajzolnak, amennyit bírnak.
+@nv-cap-off.name	Nincs képkockakorlát
+@nv-frame-cap.breaks	A képkockaszám nem megy a képernyő frissítési gyakorisága fölé.
+@nv-frame-cap.desc	A korlát a fő képernyődből számolva.
+@nv-frame-cap.name	Korlát kevéssel a frissítési gyakoriság alatt
+@nv-frame-cap.use	Bekapcsolva tartja a G-SYNC-et, rövidíti a képkockasort, és halkítja a kártyát.
+@nv-latency-off.desc	A játék maga dönti el, hány képkockát készít elő.
+@nv-latency-off.name	Alacsony késleltetésű mód ki
+@nv-performance.breaks	A kártya melegebb és többet fogyaszt.
+@nv-performance.desc	A videokártya játék közben nem csökkenti az órajelét.
+@nv-performance.name	Maximális teljesítmény előnyben
+@nv-performance.use	Könnyű játékokban segít a legtöbbet, ahol a kártya úgy véli, kevés a dolga, és lelassul.
+@nv-power-normal.desc	A kártya lelassul, ha kevés a dolga.
+@nv-power-normal.name	Energiamód vissza normálra
+@nv-prerendered.breaks	Lassú CPU-n csökkenhet a képkockaszám.
+@nv-prerendered.desc	A processzor nem készít elő képkockákat.
+@nv-prerendered.name	Egy képkocka maradjon a sorban
+@nv-prerendered.use	Kisebb késés az egér és a képernyő között, ha a videokártya a leglassabb. DirectX 12-es és Vulkan-játékokban nincs hatása.
+@nv-refresh-game.desc	Minden játék a saját beállítását használja.
+@nv-refresh-game.name	A frissítési gyakoriságot a játék válassza
+@nv-refresh.desc	A teljes képernyős játékok nem esnek vissza 60 Hz-re.
+@nv-refresh.name	Mindig a legmagasabb frissítési gyakoriság
+@nv-refresh.use	Régebbi játékokhoz jó, amelyekben nem lehet képfrissítési gyakoriságot választani.
+@nv-shader-cache.breaks	Több tíz GB-ra is megnőhet a Windows meghajtóján.
+@nv-shader-cache.desc	A kész árnyalók nem vesznek el, amikor a gyorsítótár megtelik.
+@nv-shader-cache.name	Korlátlan shader-gyorsítótár
+@nv-shader-cache.use	Kevesebb akadás azokban a játékokban, amelyekhez visszatérsz, mert az árnyalókat nem kell újra elkészíteni.
+@nv-telemetry.desc	Az illesztőprogram nem küld használati adatokat az NVIDIA-nak.
+@nv-telemetry.name	NVIDIA-telemetria kikapcsolása
+@nv-texture-normal.desc	Amit az NVIDIA minden kártyához választ.
+@nv-texture-normal.name	Normál textúraszűrés
+@nv-texture-sharp.breaks	Régebbi kártyákon néhány százalék képkockába kerül.
+@nv-texture-sharp.desc	A legtisztább textúrák.
+@nv-texture-sharp.name	Textúraszűrés minőségre
+@nv-texture.breaks	A távoli talaj és falak kicsit rosszabbul néznek ki.
+@nv-texture.desc	A textúraszűrés minősége Magas teljesítményre vált.
+@nv-texture.name	Textúraszűrés sebességre
+@nv-texture.use	Néhány százalék régebbi kártyákon, szinte semmi az újakon.
+@nv-threaded.desc	Az illesztőprogram több magra osztja a munkát.
+@nv-threaded.name	Szálas optimalizálás kényszerítése OpenGL-ben
+@nv-threaded.use	Csak OpenGL-játékokban számít, mint a Minecraft Java, és régebbi emulátorokban.
+@nv-threads-auto.desc	Az illesztőprogram játékonként dönt.
+@nv-threads-auto.name	Automatikus OpenGL-szálak
+@nv-threads-off.desc	Érdemes kipróbálni, ha egy OpenGL-játék akadozik vagy összeomlik.
+@nv-threads-off.name	Szálas optimalizálás kikapcsolása
+@nv-vsync-fast.breaks	Alacsonyabb képkockaszámnál a mozgás egyenetlennek tűnhet.
+@nv-vsync-fast.desc	Nincs képtörés, és kicsi a késés, ha jóval több a képkocka, mint amennyit a képernyő mutat.
+@nv-vsync-fast.name	Fast Sync használata
+@nv-vsync-game.desc	Minden játék a saját beállítását használja.
+@nv-vsync-game.name	A VSyncről a játék döntsön
+@nv-vsync-off.breaks	Gyors jeleneteknél a kép megtörhet.
+@nv-vsync-off.desc	A képkockák várakozás nélkül kerülnek a képernyőre.
+@nv-vsync-off.name	VSync kikapcsolása
+@nv-vsync-off.use	A legkisebb bemeneti késés, lövöldözős játékokhoz a szokásos választás.
+@nv-vsync-on.breaks	Az egérmozgás késve érződik, hacsak nem G-SYNC-et és képkockakorlátot is használsz vele.
+@nv-vsync-on.desc	Egyetlen játékban sincs képtörés.
+@nv-vsync-on.name	VSync bekapcsolása
+@office-copilot.desc	A gombok eltűnnek a Wordből, az Excelből, a PowerPointból és a OneNote-ból.
+@office-copilot.name	Copilot kikapcsolása az Office-ban
+@office-telemetry.desc	A Word, az Excel és a többi nem küld használati adatokat.
+@office-telemetry.name	Office-telemetria kikapcsolása
+@online-speech.breaks	A Win+H hangbevitel nem működik többé.
+@online-speech.desc	A hangod nem megy a Microsoft kiszolgálóira.
+@online-speech.name	Ne küldjön hangot a felhőbe
+@paint-ai.breaks	A háttéreltávolító gomb is eltűnik.
+@paint-ai.desc	A Cocreator, a generatív kitöltés és törlés eltűnik.
+@paint-ai.name	MI kikapcsolása a Paintben
+@password-reveal.desc	A szem ikon eltűnik a Windows jelszómezőiből.
+@password-reveal.name	Jelszó-megjelenítő gomb elrejtése
+@pcie-link.desc	A videokártya és az SSD kapcsolata teljes sebességen marad.
+@pcie-link.name	PCI Express energiatakarékosság kikapcsolása
+@pcie-link.use	Megszünteti a kapcsolat ébredésének rövid késését. Egyes alaplapokon a véletlenszerű lefagyásokat is megoldja.
+@photo-viewer.desc	A Windows 7 könnyű megjelenítője megjelenik a Társításban.
+@photo-viewer.name	Windows Fotómegjelenítő visszahozása
+@plan-balanced.desc	A Windows alapbeállítása, lassítja a processzort, ha kevés a dolga.
+@plan-balanced.name	Vissza a Kiegyensúlyozott sémára
+@plan-balanced.use	A leghalkabb és leghűvösebb választás a mindennapokra.
+@plan-high.breaks	Többet fogyaszt, a laptop akkumulátora hamarabb lemerül.
+@plan-high.desc	A processzor magasan tartja az órajelét, és nem lassul két feladat között.
+@plan-high.name	Nagy teljesítményű séma használata
+@plan-high.use	A kiegyensúlyozott séma leviszi az órajelet, és szükség esetén felemeli. Ez a rövid várakozás eltűnik. Új gépen kicsi a haszon, régebbieken nagyobb.
+@plan-ultimate.breaks	Tétlenül is többet fogyaszt és melegszik.
+@plan-ultimate.desc	Rejtett séma munkaállomásokhoz, az alkatrészek sosem alszanak el.
+@plan-ultimate.name	Végső teljesítményű séma használata
+@plan-ultimate.use	Egy fokkal a nagy teljesítmény fölött. A kettő közti különbség rendszerint túl kicsi ahhoz, hogy játékban mérhető legyen.
+@pointer-black.desc	Fehér oldalakon könnyebb észrevenni. A Windows része.
+@pointer-black.name	Fekete egérmutató
+@pointer-inverted.desc	Fehér alapon fekete, fekete alapon fehér.
+@pointer-inverted.name	Színt fordító egérmutató
+@power-throttling.breaks	Rövidebb üzemidő laptopokon.
+@power-throttling.desc	A háttérben futó programok is teljes sebességgel dolgoznak.
+@power-throttling.name	Energiakorlátozás kikapcsolása
+@power-throttling.use	A Windows takarékosságból lassítja a nem használt ablakokat. Hasznos, ha a háttérben renderelés, kiszolgáló vagy letöltéskezelő fut.
+@prefer-ipv4.desc	Az IPv6 bekapcsolva marad, de előbb az IPv4-et próbálja.
+@prefer-ipv4.name	IPv4 előnyben
+@prefer-ipv4.use	Egyes szolgáltatóknál az IPv6 rosszul működik, és a webhelyek későn nyílnak meg. Ha előbb az IPv4-et próbálja, a várakozás eltűnik. E hiba nélkül nincs különbség.
+@previous-start.breaks	Kísérleti. Nem működik többé, ha a Microsoft eltávolítja a régi elrendezést.
+@previous-start.desc	Az új, egyoldalas Start helyét a régi kinézet veszi át.
+@previous-start.name	Vissza a Start korábbi elrendezésére
+@print-screen.desc	A billentyű nem nyitja meg a Képmetszőt. A Win+Shift+S továbbra is.
+@print-screen.name	A Print Screen az egész képernyőt másolja
+@program-inventory.desc	A telepített programok listája nem megy a Microsofthoz, a lépésrögzítés ki van kapcsolva.
+@program-inventory.name	Programleltár kikapcsolása
+@recall.desc	A képernyődről nem készül kép, és nem kerül mentésre.
+@recall.name	Recall kikapcsolása
+@recent-files.desc	A megnyitott fájlok és mappák nem látszanak a Kezdőlapon.
+@recent-files.name	Ne mutassa a legutóbbi fájlokat az Intézőben
+@remote-assistance.desc	Nem kell nyitva lennie, ha nem használod. A Távoli asztalt nem érinti.
+@remote-assistance.name	Távsegítség kikapcsolása
+@remote-desktop.breaks	Ha máshonnan Távoli asztallal csatlakozol ehhez a géphez, az nem fog menni.
+@remote-desktop.desc	Senki sem csatlakozhat ehhez a géphez Távoli asztallal.
+@remote-desktop.name	Távoli asztal kikapcsolva tartása
+@reserved-storage.breaks	Teli lemez esetén egy Windows-frissítés meghiúsulhat.
+@reserved-storage.desc	Nagyjából 7 GB-ot szabadít fel a lemezen.
+@reserved-storage.name	Fenntartott tárhely felszabadítása
+@reserved-storage.use	A Windows helyet tart fenn a frissítéseknek, és az foglaltnak látszik. A felszabadítás visszaadja. Kis meghajtókon, például 128 GB-oson hasznos.
+@rgb-lights.desc	Továbbra is a billentyűzet vagy az egér saját programja irányít.
+@rgb-lights.name	Ne a Windows vezérelje az RGB-fényeket
+@s3-sleep.breaks	Ha a BIOS nem támogatja az S3-at, a gép nem ébred fel.
+@s3-sleep.desc	A Modern Standby helyett a szokásos alvás működik.
+@s3-sleep.name	A régi S3 alvás kényszerítése
+@scroll-bars.desc	Nem zsugorodnak össze és nem tűnnek el.
+@scroll-bars.name	Mindig látsszanak a görgetősávok
+@search-box-hidden.desc	A keresés továbbra is működik, ha megnyomod a Win billentyűt és írsz.
+@search-box-hidden.name	Keresőmező elrejtése
+@search-box-icon.desc	A nagy mezőt egy kis nagyító váltja fel.
+@search-box-icon.name	Keresés csak ikonként
+@search-highlights.desc	A keresőmező napi képei és trendjei eltűnnek.
+@search-highlights.name	Keresési kiemelések kikapcsolása
+@search-webview.breaks	Kísérleti. A következő Windows-frissítés visszavonhatja, vagy elronthatja a keresést.
+@search-webview.desc	A Microsoft rejtett funkciókapcsolója, dokumentáció nélkül.
+@search-webview.name	WebView2 kikapcsolása a keresésben
+@settings-home.desc	A Gépház rögtön a Rendszer oldalon nyílik meg.
+@settings-home.name	A Gépház kezdőlapjának elrejtése
+@settings-suggestions.desc	A Gépház nem mutat hirdetéseket.
+@settings-suggestions.name	Javaslatok kikapcsolása a Gépházban
+@settings-sync.breaks	A beállításaid nem követnek egy új gépre.
+@settings-sync.desc	A téma, a nyelv és a jelszavak nem kerülnek a fiókodba.
+@settings-sync.name	Beállítások szinkronizálásának kikapcsolása
+@share-suggestions.desc	A nem telepített alkalmazások nem látszanak a Megosztás listájában.
+@share-suggestions.name	Megosztási javaslatok kikapcsolása
+@shortcut-arrow.desc	A parancsikonok úgy néznek ki, mint magának a programnak az ikonja.
+@shortcut-arrow.name	Nyíl eltávolítása a parancsikonokról
+@shortcut-suffix.desc	Az új parancsikonok csak a program nevét kapják.
+@shortcut-suffix.name	Ne tegye a Parancsikon szót a nevekbe
+@sign-in-blur.desc	A jelszó képernyőjének háttere éles.
+@sign-in-blur.name	Éles bejelentkezési képernyő
+@sign-in-picture.desc	A kép eltűnik, a képernyőt a kiemelőszíned tölti ki.
+@sign-in-picture.name	Egyszínű bejelentkezési képernyő
+@silent-app-installs.desc	Az olyan reklámalkalmazások, mint a Candy Crush, nem jelennek meg maguktól.
+@silent-app-installs.name	Csendes alkalmazástelepítések tiltása
+@sleep-network.breaks	Alvás közben a letöltések és értesítések szünetelnek.
+@sleep-network.desc	Kevesebb meleg a táskában és kisebb fogyasztás Modern Standby közben.
+@sleep-network.name	Hálózat leválasztása alvás közben
+@sleep-network.use	Modern Standby közben a gép bekapcsolt hálózattal alszik, és néha felébred. Hálózat nélkül kevesebb a meleg a táskában és kisebb az éjszakai fogyasztás.
+@sleep-never.breaks	A gép bekapcsolva marad, amíg le nem állítod.
+@sleep-never.desc	A hosszú letöltések és renderelések nem szakadnak meg. A képernyő továbbra is kikapcsol.
+@sleep-never.name	Soha ne aludjon el magától
+@snap-layouts.desc	Az elrendezések ábrái nem jelennek meg a mutató alatt.
+@snap-layouts.name	A teljes méret gomb elrendezéseinek kikapcsolása
+@snap-suggestions.desc	Ablak igazításakor nem kérdez a többiről.
+@snap-suggestions.name	Dokkolási javaslatok kikapcsolása
+@spotlight-icon.desc	A „További információ erről a képről” ikon eltűnik.
+@spotlight-icon.name	A Reflektorfény asztali ikonjának elrejtése
+@start-all-grid.desc	Az alkalmazások betűrendben, rácsban állnak.
+@start-all-grid.name	Összes alkalmazás rácsban
+@start-all-hidden.breaks	A nem rögzített alkalmazásokat keresővel nyithatod meg.
+@start-all-hidden.desc	A Startban csak az van, amit kitűztél.
+@start-all-hidden.name	Összes alkalmazás szakasz elrejtése
+@start-all-list.desc	Az alkalmazások klasszikus listában állnak.
+@start-all-list.name	Összes alkalmazás listában
+@start-all-pins.desc	A Start két sor helyett minden kitűzött alkalmazással nyílik meg.
+@start-all-pins.name	Mindig látsszon minden rögzített elem
+@start-folders.desc	Két kis ikon a Start alján. Lecserélik az ott választott többi mappát.
+@start-folders.name	Gépház és Intéző a bekapcsológomb mellett
+@start-hibernate.desc	A nyitott munkát a lemezre menti, és nem fogyaszt áramot. A hibernálásnak bekapcsolva kell lennie.
+@start-hibernate.name	Hibernálás az energiamenüben
+@start-more-pins.desc	A kitűzött rész nő, az ajánlott csökken.
+@start-more-pins.name	Több rögzített alkalmazás megjelenítése
+@start-most-used.desc	A Start többé nem mutatja, mit nyitsz meg a legtöbbször.
+@start-most-used.name	Leggyakrabban használt alkalmazások elrejtése
+@start-phone-panel.desc	Az oldalsó Telefonkapcsolat rész nem jelenik meg.
+@start-phone-panel.name	Telefonpanel kikapcsolása a Startban
+@start-recently-added.desc	Az új telepítések már nem látszanak felül.
+@start-recently-added.name	Nemrég hozzáadott alkalmazások elrejtése
+@start-recommended.breaks	Hogy Pro és Home alatt is működjön, a Windows úgy tudja, hogy ez iskolai gép.
+@start-recommended.desc	Több hely a kitűzött alkalmazásoknak.
+@start-recommended.name	Ajánlott szakasz elrejtése
+@start-site-suggestions.desc	A böngésző előzményeiből nem ajánl webhelyeket.
+@start-site-suggestions.name	Webhelyjavaslatok kikapcsolása a Startban
+@start-suggestions.desc	A javasolt alkalmazások és tippek nem jelennek meg.
+@start-suggestions.name	Javaslatok kikapcsolása a Startban
+@start-user-name.desc	A fiókod adatai nem látszanak, amikor a képernyődet mutatod.
+@start-user-name.name	Neved elrejtése a Startban
+@startup-delay.desc	A programok azonnal megnyílnak, amint az asztal megjelenik.
+@startup-delay.name	Indítási késleltetés eltávolítása
+@startup-delay.use	A Windows az asztal megjelenése után néhány másodpercig visszatartja az indítóprogramokat. Ez a várakozás eltűnik. Merevlemezen (HDD) az asztal eleinte lomha lehet.
+@startup-sound.desc	A Windows hang nélkül indul.
+@startup-sound.name	Indítási hang kikapcsolása
+@sticky-keys.desc	A beragadó billentyűk parancsa nem szakítja félbe a játékot.
+@sticky-keys.name	Beragadó billentyűk kérdésének kikapcsolása
+@sticky-keys.use	A Shift ötszöri megnyomása egy kérdést hoz fel, amely kis méretre teszi a játékot. Ezért kerülsz az asztalra azokban a játékokban, ahol a Shift a futás.
+@storage-sense.desc	A Windows nem törli magától az ideiglenes fájlokat.
+@storage-sense.name	Tárérzékelő kikapcsolása
+@storage-sense.use	Ha a lemez megtelik, a Windows csendben kiürítheti az ideiglenes fájlokat és a Lomtárat. Enélkül te döntöd el, mi törlődjön. Sebességet nem ad.
+@store-search.desc	A nem telepített alkalmazások nem látszanak a találatok között.
+@store-search.name	Store-javaslatok kikapcsolása a keresésben
+@sudo.desc	Egyetlen parancsot futtat rendszergazdaként egy szokásos terminálból, új ablakban.
+@sudo.name	A sudo parancs bekapcsolása
+@suggested-notifications.desc	A „Kapcsold be a biztonsági mentést” és a hasonló értesítések nem jönnek.
+@suggested-notifications.name	Javasolt értesítések kikapcsolása
+@svc-connection-sharing.breaks	Nem működik a mobil hotspot, a WSL és a Hyper-V hálózata.
+@svc-connection-sharing.desc	A SharedAccess szolgáltatás nem fut.
+@svc-connection-sharing.name	Kapcsolatmegosztás kikapcsolása
+@svc-error-reporting.desc	A WerSvc többé nem indul el.
+@svc-error-reporting.name	Hibajelentő szolgáltatás kikapcsolása
+@svc-fax.desc	Nem kell, ha nem küldesz faxot.
+@svc-fax.name	Faxszolgáltatás kikapcsolása
+@svc-insider.breaks	Nincs új build az Insider csatornából.
+@svc-insider.desc	Nem kell, ha nem kapsz előzetes buildeket.
+@svc-insider.name	Insider szolgáltatás kikapcsolása
+@svc-inventory.desc	Az InventorySvc nem indul a Windowszal.
+@svc-inventory.name	Kompatibilitási leltár visszatartása
+@svc-inventory.use	A szolgáltatás időnként megnézi, hogy a programjaid és illesztőprogramjaid megfelelnek-e a következő nagy verziónak. Szüneteltetve indításkor nem végzi el ezt az ellenőrzést.
+@svc-maps.desc	A MapsBroker nem indul a Windowszal.
+@svc-maps.name	Térképletöltő szolgáltatás visszatartása
+@svc-maps.use	Ha nem töltöttél le offline térképeket, ennek a szolgáltatásnak nincs dolga. Eggyel kevesebb szolgáltatás indításkor, ne várj észrevehető különbséget.
+@svc-media-sharing.desc	A zenéid nem osztódnak meg a hálózaton.
+@svc-media-sharing.name	A Media Player hálózati megosztásának kikapcsolása
+@svc-offline-files.desc	Csak céges hálózatokban használják.
+@svc-offline-files.name	Kapcsolat nélküli fájlok kikapcsolása
+@svc-print.breaks	A nyomtatás leáll, a PDF-be nyomtatás is.
+@svc-print.desc	Nyomtató nélküli gépekhez.
+@svc-print.name	Nyomtatási szolgáltatás kikapcsolása
+@svc-print.use	Néhány MB-ot szabadít fel, és bezár egy szolgáltatást, amelyben gyakran találtak rést.
+@svc-remote-registry.desc	A beállításjegyzékhez nem lehet hálózaton át csatlakozni.
+@svc-remote-registry.name	Távoli beállításjegyzék kikapcsolása
+@svc-retail-demo.desc	A RetailDemo csak a boltok bemutatógépeihez kell.
+@svc-retail-demo.name	Bolti bemutató szolgáltatás kikapcsolása
+@svc-search.breaks	A Start és az Intéző keresése érezhetően lassabb.
+@svc-search.desc	A lemez és a processzor nem nézi át a fájlokat a háttérben.
+@svc-search.name	Keresési index kikapcsolása
+@svc-search.use	A Windows folyamatosan átnézi a fájlok tartalmát a gyors keresésért. A kikapcsolás tehermentesíti a lassú lemezeket és a régi processzorokat, a keresés viszont lassabb lesz.
+@svc-sysmain.breaks	SSD-n nincs különbség, a programok először lassabban indulhatnak.
+@svc-sysmain.desc	Megszüntetheti a merevlemez (HDD) állandó 100 százalékos terhelését.
+@svc-sysmain.name	SysMain kikapcsolása
+@svc-sysmain.use	A SysMain előre betölti a RAM-ba a gyakran használt programokat. Merevlemezen ez az olvasás az egész lemezt lefoglalhatja. SSD-n a kikapcsolás nem hoz semmit.
+@svc-telemetry.desc	A DiagTrack az a szolgáltatás, amely adatokat gyűjt és küld.
+@svc-telemetry.name	Telemetriaszolgáltatás leállítása
+@svc-telemetry.use	E szolgáltatás nélkül véget ér a gyűjtés, amely néha lefoglalja a lemezt és az internetet. A sebességkülönbség kicsi, az igazi haszon a magánélet védelme.
+@svc-xbox.breaks	A Game Pass, a Minecraft és az Xbox-bejelentkezéses játékok nem nyílnak meg.
+@svc-xbox.desc	Négy szolgáltatás egyszerre: bejelentkezés, mentések, hálózat, kiegészítők.
+@svc-xbox.name	Xbox-szolgáltatások kikapcsolása
+@svc-xbox.use	Ezek a szolgáltatások rendszerint csak akkor futnak, ha nyitva van egy Xbox-játék. A RAM-ban nem fogod érezni, azoknak való, akik nem akarnak felesleges szolgáltatást.
+@svchost-grouping.breaks	Ha egy szolgáltatás összeomlik, a folyamatában lévő többi is.
+@svchost-grouping.desc	Kevesebb svchost sor a Feladatkezelőben, egy kis RAM felszabadul.
+@svchost-grouping.name	Szolgáltatások egy folyamatba csoportosítása
+@svchost-grouping.use	3,5 GB-nál több RAM-mal a Windows minden szolgáltatásnak külön folyamatot ad. A csoportosítás rövidíti a listát, és legfeljebb néhány száz MB-ot szabadít fel, a sebesség nem változik.
+@tailored-experiences.desc	A Microsoft nem készít tippeket és hirdetéseket a diagnosztikai adatokból.
+@tailored-experiences.name	Személyre szabott javaslatok kikapcsolása
+@task-ceip.desc	Az adatokat gyűjtő ütemezett feladatok leállnak.
+@task-ceip.name	Felhasználói élmény feladatainak kikapcsolása
+@task-compatibility.desc	A processzort időnként leterhelő CompatTelRunner nem fut.
+@task-compatibility.name	Kompatibilitási vizsgálat kikapcsolása
+@task-compatibility.use	Naponta egyszer a CompatTelRunner átnézi a programjaidat és jelentést ír, a lemez- és processzorhasználat pedig megugrik. A feladat nélkül nincs hirtelen lassulás.
+@task-disk-diagnostics.desc	A lemezadatok nem mennek a Microsofthoz. A lemez saját ellenőrzése tovább fut.
+@task-disk-diagnostics.name	Ne küldjön lemezdiagnosztikát
+@task-error-reports.desc	A várakozó jelentések később sem kerülnek elküldésre.
+@task-error-reports.name	Sorban álló hibajelentések kikapcsolása
+@task-feedback.desc	A DmClient feladatai nem futnak.
+@task-feedback.name	Visszajelzési feladatok kikapcsolása
+@task-maps.desc	Az offline térképek emlékeztetői nem jönnek.
+@task-maps.name	Térképértesítések kikapcsolása
+@task-view.desc	A Win+Tab továbbra is működik.
+@task-view.name	Feladatnézet gomb elrejtése
+@taskbar-badges.desc	Az olvasatlanok száma már nem látszik a tálcán.
+@taskbar-badges.name	Számjelvények elrejtése az ikonokon
+@taskbar-combine-full.desc	Az ablakok külön maradnak, amíg a tálca meg nem telik.
+@taskbar-combine-full.name	Ablakok összevonása, ha a tálca megtelt
+@taskbar-corner.desc	A tálca jobb szélső sarka minden ablakot elrejt, mint a Windows 10-ben.
+@taskbar-corner.name	Kattintás a sarokba az asztal megjelenítéséhez
+@taskbar-end-task.desc	Bezárja a lefagyott programot Feladatkezelő nélkül.
+@taskbar-end-task.name	Feladat befejezése a jobb gombos menüben
+@taskbar-flashing.desc	Ha egy alkalmazás akar valamit, nem villog a tálcán.
+@taskbar-flashing.name	Az ikonok ne villogjanak
+@taskbar-left.desc	A Start gomb visszakerül a régi helyére.
+@taskbar-left.name	Ikonok balra igazítása
+@taskbar-never-combine.desc	Minden ablak külön látszik, címmel.
+@taskbar-never-combine.name	Ne vonja össze az ablakokat
+@taskbar-one-screen.desc	A többi monitoron nincs tálca.
+@taskbar-one-screen.name	Tálca csak a fő képernyőn
+@taskbar-other-combine.desc	A többi monitoron is külön állnak az ablakok, címmel.
+@taskbar-other-combine.name	Ne vonja össze az ablakokat a többi képernyőn
+@taskbar-own-screen.desc	Több monitorral minden tálca a saját ablakait mutatja.
+@taskbar-own-screen.name	Ikonok az ablak saját képernyőjén
+@taskbar-pen-keyboard.desc	Mindkét funkció tovább működik, csak az ikonok tűnnek el.
+@taskbar-pen-keyboard.name	Toll- és érintőbillentyűzet-gomb elrejtése
+@taskbar-share.desc	A miniatűrök feletti megosztás gomb hívás közben eltűnik.
+@taskbar-share.name	Ne lehessen ablakot megosztani a tálcáról
+@taskbar-small.desc	Több ikon fér ki, a tálca magassága nem változik.
+@taskbar-small.name	Kisebb ikonok a tálcán
+@taskbar-thin.desc	Kis gombok, több hely az ablakoknak.
+@taskbar-thin.name	Vékonyabb tálca
+@telemetry.breaks	Ha az Insider csatornában vagy, nem érkeznek új tesztverziók.
+@telemetry.desc	Home és Pro kiadáson nem kapcsolható ki teljesen, a Windows csak a kötelező adatokat küldi.
+@telemetry.name	Telemetria csökkentése a minimumra
+@teredo-off.breaks	Régi Xbox-játékokban elromolhat a csoportos csevegés.
+@teredo-off.desc	Kikapcsolja a régi IPv6-alagutat.
+@teredo-off.name	Teredo kikapcsolása
+@teredo-off.use	A Teredo régi híd az IPv6 nélküli hálózatokhoz. A kikapcsolás nem gyorsít, hanem bezár egy kifelé vezető utat.
+@transparency.desc	Gyenge videokártyákon segít.
+@transparency.name	Átlátszóság kikapcsolása
+@transparency.use	A videokártya folyamatosan számolja a tálca és a menük mögötti elmosást. Integrált grafikán az ablakok kicsit simábbak lesznek, külön kártyán nincs különbség.
+@tray-all.desc	Semmi sem bújik meg a nyíl mögött.
+@tray-all.name	Mindig látsszon minden ikon az óra mellett
+@typing-data.desc	A beírt szöveget nem gyűjti és nem küldi el a személyes szótárhoz.
+@typing-data.name	Ne gyűjtse, amit gépelsz
+@update-deferral.breaks	Az új Windows-funkciók későn érkeznek.
+@update-deferral.desc	A hibás frissítést kijavítják, mielőtt hozzád érne.
+@update-deferral.name	Nagy kiadások 1 év, javítások 4 nap késéssel
+@update-notify.breaks	A biztonsági javítások is várnak, amíg nem engedélyezed őket.
+@update-notify.desc	A Windows szól a frissítésről, és megvár.
+@update-notify.name	Kérdezzen rá frissítések letöltése előtt
+@update-off.breaks	Nincsenek biztonsági javítások, így a gép hónapról hónapra kevésbé biztonságos. A Store-alkalmazások és Windows-funkciók lehet, hogy nem települnek. A Windows visszakapcsolhatja, hagyd bekapcsolva a Frissítésfigyelőt.
+@update-off.desc	A frissítések nem töltődnek le és nem települnek, amíg vissza nem vonod.
+@update-off.name	Windows Update kikapcsolása
+@update-sharing.desc	Az internetkapcsolatod nem osztja a Windows-frissítéseket másoknak.
+@update-sharing.name	Frissítésmegosztás kikapcsolása
+@update-sharing.use	A géped részeket küld a letöltött frissítésekből más gépeknek. Enélkül a feltöltési sebesség neked marad, és ritkulhatnak a hirtelen lagok a játékokban.
+@usb-suspend.desc	A Windows nem veszi el az áramot a tétlennek látszó USB-portoktól.
+@usb-suspend.name	Az USB-eszközök ne aludjanak el
+@usb-suspend.use	Akkor segít, ha az egér, a billentyűzet vagy a fejhallgató egy másodpercre eltűnik.
+@utc-clock.breaks	Két rendszer nélkül ne nyúlj hozzá, rossz lesz az órád.
+@utc-clock.desc	Vége az elcsúszott órának a Linuxszal közös kettős indításnál.
+@utc-clock.name	A hardveróra UTC-ként kezelése
+@verbose-startup.desc	Az aktuális lépést mutatja a „Kis türelmet” helyett.
+@verbose-startup.name	Mutassa, mi történik indítás közben
+@visual-studio-telemetry.desc	Kilépsz a termékfejlesztési programból.
+@visual-studio-telemetry.name	Visual Studio-telemetria kikapcsolása
+@voice-activation.desc	Az alkalmazások nem figyelnek kulcsszóra a háttérben.
+@voice-activation.name	Hangaktiválás kikapcsolása
+@volume-ducking.desc	A játék és a zene hangereje nem változik, amíg a Discordon beszélsz.
+@volume-ducking.name	Ne halkítsa a többi hangot hívás közben
+@wallpaper-quality.desc	A Windows nem tömöríti a JPEG háttérképeket. Ezután válaszd ki újra a képet.
+@wallpaper-quality.name	Háttérkép teljes minőségben
+@welcome-screen.desc	A „Fejezzük be az eszköz beállítását” képernyő nem tér vissza.
+@welcome-screen.name	Frissítés utáni üdvözlőképernyő kikapcsolása
+@widgets.desc	A hírek és az időjárás panelje eltűnik, WebView2-folyamatai bezárulnak.
+@widgets.name	Widgetek kikapcsolása
+@widgets.use	A panel bezárt állapotában is marad mögötte néhány WebView2-folyamat. A kikapcsolás bezárja őket, és akár néhány száz MB RAM-ot szabadít fel.
+@wifi-auto-connect.desc	Nem csatlakozik magától a javasolt nyilvános hálózatokhoz.
+@wifi-auto-connect.name	Ne csatlakozzon magától nyílt Wi-Fihez
+@wifi-power.desc	Kikapcsolja a vezeték nélküli adapter energiatakarékosságát.
+@wifi-power.name	Wi-Fi teljes teljesítményen
+@wifi-power.use	Egyenletesebb ping vezeték nélküli hálózaton. Kábelen nem hoz semmit.
+@window-shake.desc	Fogd meg egy ablak címsorát, és rázd meg. A Windows 11-ben ki volt kapcsolva.
+@window-shake.name	Egy ablak megrázása elrejti a többit
+@window-snapping.breaks	A Win+nyilak sem működnek többé.
+@window-snapping.desc	A szélhez húzás nem méretezi át az ablakot.
+@window-snapping.name	Ablakok dokkolásának teljes kikapcsolása
+@windows-tips.desc	A munka közbeni tippértesítések megszűnnek.
+@windows-tips.name	Windows-tippek kikapcsolása
+@wpbt.breaks	A laptopkövető szoftver nem működik többé.
+@wpbt.desc	A gyártó programjai tiszta telepítés után nem jönnek vissza.
+@wpbt.name	BIOS-ból induló szoftvertelepítések tiltása
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Tiszta Windows egy ablakban, gyanús fájlok kipróbálásához. Bezáráskor minden törlődik.
+A few seconds	Néhány másodperc
+A larger one means fewer stutters	A nagyobb kevesebb akadást jelent
+A newer version was already installed.	Már újabb verzió volt telepítve.
+A pending update will download again.	Egy függőben lévő frissítés újra letöltődik.
+A rule on this PC blocks it.	A gépen egy szabály letiltja.
+A site or an address	Egy webhely vagy egy cím
+A small directory server for testing programs.	Kis címtárkiszolgáló programok teszteléséhez.
+A wrong clock breaks sign-ins and secure sites.	A rossz óra miatt nem működnek a bejelentkezések és a biztonságos oldalak.
+AI	MI
+AI assistant from OpenAI	Az OpenAI MI-segédje
+AI that codes in the terminal	MI, amely kódot ír a terminálban
+AMD	AMD
+AMD and Intel graphics settings	AMD és Intel grafikus beállítások
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS képernyőmegosztás
+ASUS second screen	ASUS második képernyő
+About a minute	Körülbelül egy perc
+About this app	Az alkalmazásról
+Account name	Fióknév
+Accounts, groups and automatic sign-in	Fiókok, csoportok és automatikus bejelentkezés
+Acer registration form	Acer regisztrációs űrlap
+Acer support tool	Acer támogatási eszköz
+Active plan	Aktív séma
+Adapters, IP addresses and bridges	Adapterek, IP-címek és hidak
+Add	Hozzáadás
+Add a folder	Mappa hozzáadása
+Add a game	Játék hozzáadása
+Add a program	Program hozzáadása
+Add to the right-click menu	Hozzáadás a jobb gombos menühöz
+Added	Hozzáadva
+Added by you	Te adtad hozzá
+Adds web results to Start search	Webes találatokat ad a Start kereséséhez
+Adds your own programs to the menu of files, folders and the desktop	A saját programjaidat a fájlok, mappák és az asztal menüjébe teszi
+Administrator permission wasn't given.	Nem kapott rendszergazdai engedélyt.
+Ads and suggestions	Hirdetések és javaslatok
+Advanced startup	Speciális indítás
+After Explorer restarts	Az Intéző újraindítása után
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Formázás után nyisd meg a listát, és egyszerre visszakapod a programjaidat. A neveket és verziókat őrzi, a fájlokat és beállításokat nem.
+After a restart	Újraindítás után
+After signing out and in	Ki- és bejelentkezés után
+Alarms, timer and focus	Riasztások, időzítő és fókusz
+All	Összes
+All accounts, new ones too.	Minden fiók, az újak is.
+All of Microsoft's expert tools	A Microsoft összes eszköze szakembereknek
+Allowed programs and rules	Engedélyezett programok és szabályok
+Always	Mindig
+Amazon cloud from the terminal	Az Amazon felhője a terminálból
+Android app development	Android-alkalmazások fejlesztése
+Animations	Animációk
+Anisotropic filtering	Anizotropikus szűrés
+Another DNS address	Másik DNS-cím
+Another install is running. Wait for it to finish.	Egy másik telepítés fut. Várd meg, amíg befejeződik.
+Another system inside Windows	Másik rendszer a Windowson belül
+Anthropic's AI assistant	Az Anthropic MI-segédje
+Anti-cheat. Games that need it won't start without it.	Csalásvédelem. Az ezt igénylő játékok nélküle nem indulnak el.
+Antivirus	Víruskereső
+App	Alkalmazás
+App Installer {0}	Alkalmazástelepítő {0}
+App caches	Alkalmazások gyorsítótárai
+App path	Alkalmazás elérési útja
+Appearance	Megjelenés
+Applied	Alkalmazva
+Applied settings	Alkalmazott beállítások
+Apply	Alkalmazás
+Apply recommended	Ajánlottak alkalmazása
+Apply what suits that PC	Ahhoz a géphez illők alkalmazása
+Apply what this PC has now	A gép mostani beállításainak alkalmazása
+Apply {0} change|Apply {0} changes	{0} módosítás alkalmazása
+Apply {0} setting|Apply {0} settings	{0} beállítás alkalmazása
+Applying	Alkalmazás folyamatban
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Az alkalmazásokat a WinGet telepíti, a Windows egy része, ami itt hiányzik. A RustDebloat le tudja tölteni a Microsofttól. A kijelölésed megmarad.
+Apps to install	Telepítendő alkalmazások
+Apps to remove	Eltávolítandó alkalmazások
+Apps to update	Frissítendő alkalmazások
+Archive	Archívum
+Arranging windows	Ablakok elrendezése
+Ask every time	Mindig kérdezzen rá
+Asking GitHub	GitHub lekérdezése
+Asking Windows which features are on	A Windows bekapcsolt funkcióinak lekérdezése
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Minden indításkor megkérdezi, van-e újabb verzió a RustDebloatból (GitHub) vagy az alkalmazásaidból (WinGet). Semmi sem töltődik le, amíg nem kéred.
+At the first sign-in	Az első bejelentkezéskor
+Audio	Hang
+Auto	Automatikus
+Automatic	Automatikus
+Automatic registry backup	Beállításjegyzék automatikus mentése
+BIOS	BIOS
+BIOS version	BIOS-verzió
+Background part of Vantage	A Vantage háttérrésze
+Background services and scheduled tasks	Háttérszolgáltatások és ütemezett feladatok
+Backs up the whole PC	Az egész gép biztonsági mentése
+Balanced	Kiegyensúlyozott
+Balanced, adjusted to this PC and to what you use on it.	Kiegyensúlyozott, ehhez a géphez és ahhoz igazítva, amit használsz rajta.
+Battery	Akkumulátor
+Before and after	Előtte és utána
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Az Előtte és utána az indítási időt és a szabad helyet mutatja. A RAM kikerült, mert csak a megnyitott alkalmazásokat követte
+Best picture	Legjobb kép
+Better editing in Command Prompt	Jobb szerkesztés a parancssorban
+Better looking folder listing	Szebb mappalisták
+Bing Search	Bing keresés
+Bing Translator	Bing fordító
+Black	Fekete
+Blocked, {0}	Letiltva, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Bővítmény nélkül letilt egy webhelyet az egész gépen, vagy nevet ad egy otthoni eszköznek.
+Blocks ads and trackers by itself	Magától blokkolja a hirdetéseket és nyomkövetőket
+Blocks ads for the whole network	Az egész hálózatban blokkolja a hirdetéseket
+Blocks ads in every app	Minden alkalmazásban blokkolja a hirdetéseket
+Blocks sites or sends a name to an address, in every browser and app	Webhelyeket tilt le vagy nevet irányít egy címre, minden böngészőben és alkalmazásban
+Boost	Boost
+Boot mode	Rendszerindítási mód
+Brightness for every monitor	Minden monitor fényereje
+Brings back the old taskbar and Start	Visszahozza a régi tálcát és Startot
+Browser caches	Böngészők gyorsítótárai
+Browser driven by the keyboard	Billentyűzettel irányított böngésző
+Browser made in Vietnam	Böngésző Vietnámból
+Browser registration	Böngésző regisztrációja
+Browser with a side panel	Böngésző oldalsávval
+Browser with an AI assistant	Böngésző MI-segéddel
+Browser with built-in notes	Böngésző beépített jegyzetekkel
+Browsers	Böngészők
+Browses folders in the terminal	Mappák böngészése a terminálban
+Build	Build
+Building the ISO	Az ISO készítése
+Builds .NET programs	.NET-alkalmazásokat fordít
+Builds C and C++ projects	C- és C++-projekteket fordít
+Builds an install ISO with your account, choices and settings in it	Telepítő ISO-t készít a fiókoddal, választásaiddal és beállításaiddal
+Builds and runs Java programs	Java-programokat fordít és futtat
+Builds websites from text	Szövegből webhelyet készít
+Burns disc images	Lemezképeket ír lemezre
+Business reports	Üzleti jelentések
+C and C++ editor	Szerkesztő C-hez és C++-hoz
+C# and game code editor	Szerkesztő C#-hoz és játékkódhoz
+CPU	CPU
+Calculator	Számológép
+Calendar	Naptár
+Calendar linked to Notion	Notionnel összekötött naptár
+Calendars and tasks in one place	Naptárak és teendők egy helyen
+Camera	Kamera
+Camera effects	Kameraeffektusok
+Can be installed	Telepíthető
+Can be restored from the Recycle Bin.	Visszaállítható a Lomtárból.
+Can block key combinations such as Ctrl+Alt+Del.	Letilthat billentyűkombinációkat, például a Ctrl+Alt+Del-t.
+Can limit its own CPU, RAM and network use	Korlátozhatja a saját processzor-, RAM- és hálózathasználatát
+Can throw away every change on the disk at each restart.	Minden újraindításkor eldobhatja a lemez összes módosítását.
+Can't be measured without administrator rights	Rendszergazdai jogok nélkül nem mérhető
+Can't be removed	Nem távolítható el
+Cancel	Mégse
+Cancel the restart	Újraindítás megszakítása
+Cancelled	Megszakítva
+Cancelling	Megszakítás
+Card games with ads	Kártyajátékok hirdetésekkel
+Catppuccin	Catppuccin
+Caution	Óvatosan
+Changing them	Módosításuk
+Channels for work teams	Csatornák munkahelyi csapatoknak
+Charts and reports from data	Diagramok és jelentések adatokból
+Chat	Csevegés
+Chat and calls	Csevegés és hívások
+Chat on the open Matrix network	Csevegés a nyílt Matrix-hálózaton
+Chat that runs over e-mail	E-mailen át működő csevegés
+Chat without any user ID	Csevegés bármiféle azonosító nélkül
+Check RustDebloat now	RustDebloat ellenőrzése most
+Check for updates	Frissítések keresése
+Check the Windows drive	A Windows meghajtójának ellenőrzése
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	A bejelölt elemek törlődnek. A mappák a Lomtárba kerülnek, a beállításjegyzék bejegyzéseiről előbb mentés készül.
+Checking	Ellenőrzés
+Checking system files	Rendszerfájlok ellenőrzése
+Checking the Windows image	A Windows-lemezkép ellenőrzése
+Checking {0}	{0} ellenőrzése
+Checks and formats Python code	Python-kódot ellenőriz és formáz
+Checks and formats web code	Webes kódot ellenőriz és formáz
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	A DISM-mel ellenőrzi a Windows lemezképét, sérülés esetén a Windows Update-ből javítja, majd az SFC-vel minden rendszerfájlt ellenőriz. A saját fájljaidhoz és programjaidhoz nem nyúl.
+Checks your English writing	Az angol szövegeidet ellenőrzi
+Choose	Választás
+Choose your language	Válassz nyelvet
+Chromium compiled for speed	Sebességre épített Chromium
+Chromium with an ad blocker	Chromium hirdetésblokkolóval
+Chromium with more tab options	Chromium további lapbeállításokkal
+Chromium without Google services	Chromium Google-szolgáltatások nélkül
+Chromium-based, with a built-in translator	Chromium-alapú, beépített fordítóval
+Clang and other compiler tools	Clang és más fordítóeszközök
+Classic Start menu	Klasszikus Start menü
+Classic Windows tools	Klasszikus Windows-eszközök
+Classic browser for older PCs	Klasszikus böngésző régebbi gépekre
+Cleaning: {0}	Tisztítás: {0}
+Cleans the disk	Kitakarítja a lemezt
+Cleanup	Tisztítás
+Cleanup finished	A tisztítás kész
+Clear	Törlés
+Clear history	Előzmények törlése
+Clear selection	Kijelölés törlése
+Clear the DNS cache	DNS-gyorsítótár ürítése
+Clear the print queue	Nyomtatási sor törlése
+Clears standby memory	Kiüríti a készenléti memóriát
+Click a group to see what's inside and pick items one by one.	Kattints egy csoportra, hogy lásd a tartalmát, és egyenként válassz az elemekből.
+Client for Apple Music	Kliens az Apple Musichoz
+Client for Facebook Messenger	Kliens a Facebook Messengerhez
+Client for Soulseek	Kliens a Soulseekhez
+Clipboard history with tabs	Vágólapelőzmények lapokkal
+Clock	Óra
+Clocks, meters and skins on the desktop	Órák, mérők és felületek az asztalon
+Close	Bezárás
+Close RustDebloat and try again.	Zárd be a RustDebloatot, és próbáld újra.
+Close the apps first. Windows may ask for permission for each one.	Előbb zárd be az alkalmazásokat. A Windows mindegyikhez engedélyt kérhet.
+Cloud folder	Felhőmappa
+Cloud folder on your own server	Felhőmappa a saját kiszolgálódon
+Cloud storage	Felhőtárhely
+Cloudflare's free tunnel, 1.1.1.1	A Cloudflare ingyenes alagútja, 1.1.1.1
+Code editor with AI	Kódszerkesztő MI-vel
+Code editor with add-ons	Kódszerkesztő bővítményekkel
+Codecs and the media base that many programs and games use.	Kodekek és a médiaalap, amelyet sok program és játék használ.
+Collects and sorts design files	Grafikai fájlokat gyűjt és rendez
+Collects sources for papers	Forrásokat gyűjt cikkekhez
+Colour theme	Színtéma
+Coloured prompt for every shell	Színes készenléti jel bármely parancshéjhoz
+Colours, animations and visual effects	Színek, animációk és vizuális effektusok
+Command	Parancs
+Command line	Parancssor
+Command line with tabs	Parancssor lapokkal
+Compares files and folders	Fájlokat és mappákat hasonlít össze
+Compilers without the editor	Fordítók szerkesztő nélkül
+Computer Management	Számítógép-kezelés
+Connected adapters	Csatlakoztatott adapterek
+Connects to cloud PCs	Felhőalapú gépekhez csatlakozik
+Connects to printers by web address. Some network printers use it.	Webcímen keresztül csatlakozik nyomtatókhoz. Néhány hálózati nyomtató használja.
+Connects with .ovpn files	.ovpn-fájlokkal csatlakozik
+Contact, calendar and file shortcuts	Névjegy-, naptár- és fájlparancsikonok
+Containers	Tárolók
+Containers and Kubernetes on your PC	Konténerek és Kubernetes a gépeden
+Containers without Docker	Konténerek Docker nélkül
+Containers, needs WSL or Hyper-V	Konténerek, WSL vagy Hyper-V kell hozzá
+Continue in background	Folytatás a háttérben
+Control Panel	Vezérlőpult
+Control another PC from afar	Másik gép irányítása távolról
+Controls Kubernetes clusters	Kubernetes-fürtöket irányít
+Controls lights of many brands	Sok márka lámpáit irányítja
+Controls processor core parking	A processzormagok parkoltatását irányítja
+Converts and shrinks videos	Videókat alakít át és kicsinyít
+Converts between document formats	Dokumentumformátumokat alakít át
+Converts many images at once	Sok képet alakít át egyszerre
+Converts sound and video by command	Hangot és videót alakít át parancsokkal
+Converts sound files and rips CDs	Hangot alakít át és CD-t másol
+Converts video, sound and pictures	Videót, hangot és képet alakít át
+Copies audio CDs without errors	Hibátlanul másol hang-CD-ket
+Copies files between clouds	Fájlokat másol felhők között
+Copies files faster and checks them	Gyorsabban másol fájlokat, és ellenőrzi őket
+Copies text out of pictures	Szöveget másol ki képekből
+Copilot+ promo app	Copilot+ reklámalkalmazás
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall és az alkalmazásokba tett MI-gombok
+Couldn't add the game	Nem sikerült hozzáadni a játékot
+Couldn't build the ISO	Nem sikerült elkészíteni az ISO-t
+Couldn't delete	Nem sikerült törölni
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Nem sikerült törölni: {0}. Lehet, hogy használatban van, indítsd újra a gépet, és keress újra az Előzményekből.
+Couldn't look for leftovers	Nem sikerült maradványokat keresni
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Nem sikerült visszaállítási pontot készíteni, semmi sem változott. A Windows üzenete: {0}
+Couldn't open the Store	Nem sikerült megnyitni a Store-t
+Couldn't open the folder	Nem sikerült megnyitni a mappát
+Couldn't open the installer	Nem sikerült megnyitni a telepítőt
+Couldn't open the page	Nem sikerült megnyitni az oldalt
+Couldn't open the window	Nem sikerült megnyitni az ablakot
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Nem sikerült előkészíteni a(z) {0} mappát. Ha nem rendszergazda hozta létre, nézd meg, mi van benne, és töröld.
+Couldn't read a value in the undo record: {0}	Nem sikerült beolvasni egy értéket a visszavonási naplóból: {0}
+Couldn't read the file	Nem sikerült beolvasni a fájlt
+Couldn't read the undo record: {0}	Nem sikerült beolvasni a visszavonási naplót: {0}
+Couldn't save	Nem sikerült menteni
+Couldn't start the game	Nem sikerült elindítani a játékot
+Couldn't write the undo record: {0}	Nem sikerült írni a visszavonási naplót: {0}
+Crash dump	Összeomlási memóriakép
+Crash dumps	Összeomlási memóriaképek
+Creates and edits fonts	Betűtípusokat készít és szerkeszt
+Creates and fixes subtitles	Feliratokat készít és javít
+Cross Device Experience	Eszközök közötti élmény
+Customize	Testreszabás
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Testreszabás oldal 65 új beállítással: jobb gombos menü, tálca, Start, Intéző és asztal
+Customizes the right-click menu	Testre szabja a jobb gombos menüt
+Cuts videos without quality loss	Minőségromlás nélkül vág videót
+DJ mixing	DJ-keverés
+DNS servers	DNS-kiszolgálók
+DNS speed	DNS sebessége
+DNS that blocks ads and trackers	Hirdetéseket és nyomkövetőket blokkoló DNS
+Data Center Bridging	Data Center Bridging
+Database client	Adatbázis-kliens
+Database server	Adatbázis-kiszolgáló
+Date and time	Dátum és idő
+Date, number and currency formats	Dátum-, szám- és pénznemformátumok
+Dead entry left in the uninstall list: {0}	Az eltávolítási listában maradt holt bejegyzés: {0}
+Debugger for Windows programs	Hibakereső Windows-programokhoz
+Default image viewer	Alapértelmezett képnézegető
+Defender's tray icon. Protection stays on but you won't see its warnings.	A Defender ikonja az óra mellett. A védelem bekapcsolva marad, de a figyelmeztetéseit nem látod.
+Delete	Törlés
+Delete selected	Kijelöltek törlése
+Delete {0}	{0} törlése
+Delete {0}?	Törlöd ezt: {0}?
+Deletes files beyond recovery	Visszaállíthatatlanul töröl fájlokat
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Törli a tárolt ikonokat és miniatűröket. A Windows újra megrajzolja őket, ahogy mappákat nyitsz meg.
+Deleting	Törlés
+Deleting leftovers	Maradványok törlése
+Deleting {0} leftovers	{0} maradványainak törlése
+Delivery Optimization cache	Kézbesítésoptimalizálás gyorsítótára
+Dell drivers and support	Dell-illesztőprogramok és támogatás
+Dell software delivery	Dell szoftverkézbesítés
+Design	Dizájn
+Designs circuit boards	Nyomtatott áramköröket tervez
+Designs from ready templates	Tervezés kész sablonokból
+Desktop	Asztal
+Desktop shortcut	Asztali parancsikon
+Detailed task manager	Részletes feladatkezelő
+Developer	Fejlesztés
+Develops raw photos	RAW-fotókat hív elő
+Device Manager	Eszközkezelő
+Devices and Printers	Eszközök és nyomtatók
+Different DNS servers for apps	Külön DNS-kiszolgálók az alkalmazásoknak
+Digital painting	Digitális festés
+DirectPlay	DirectPlay
+Discontinued chat app	Megszűnt csevegőalkalmazás
+Disk	Lemez
+Disk Management	Lemezkezelés
+Disk cleanup can't be undone.	A lemeztisztítás nem vonható vissza.
+Disk image	Lemezkép
+Disk space	Lemezterület
+Disk use as coloured blocks	A foglalt hely színes blokkokban
+Disks, users, events and tasks in one window	Lemezek, felhasználók, események és feladatok egy ablakban
+Document	Dokumentum
+Documents	Dokumentumok
+Documents from text, simpler than LaTeX	Dokumentumok szövegből, könnyebb a LaTeXnél
+Documents, tables and slides	Dokumentumok, táblázatok és diák
+Don't have one?	Nincs ilyened?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	A kiadójától töltődik le, ellenőrzés után a régire települ. Előbb zárd be az alkalmazást.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	A kiadójától töltődik le, ellenőrzés után kérdések nélkül települ. A Windows engedélyt kérhet.
+Downloaded update files	Letöltött frissítési fájlok
+Downloading {0}	{0} letöltése
+Downloads	Letöltések
+Downloads and chats with local AI models	Helyi MI-modelleket tölt le és beszélget velük
+Downloads many files from hosting sites	Sok fájlt tölt le fájlmegosztókról
+Downloads videos from the command line	Videókat tölt le a parancssorból
+Dracula	Dracula
+Drawing and simple editing	Rajzolás és egyszerű szerkesztés
+Drawing without distractions	Rajzolás zavaró dolgok nélkül
+Draws diagrams offline	Internet nélkül rajzol ábrákat
+Draws graphs from text	Szövegből gráfokat rajzol
+Drive health and temperature	A meghajtók állapota és hőmérséklete
+Driver default	Alapérték
+Driver for Wacom tablets	Illesztőprogram Wacom-táblákhoz
+Driver for many drawing tablets	Illesztőprogram sok rajztáblához
+Driver settings for all games, the same ones as in AMD Software	Az illesztőprogram beállításai minden játékhoz, ugyanazok, mint az AMD Software-ben
+Driver settings for all games, the same ones as in Intel Graphics Software	Az illesztőprogram beállításai minden játékhoz, ugyanazok, mint az Intel Graphics Software-ben
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Az illesztőprogram beállításai minden játékhoz, ugyanazok, mint az NVIDIA vezérlőpultján
+Driver. If you remove it, its hardware may not work properly.	Illesztőprogram. Ha eltávolítod, a hozzá tartozó hardver nem biztos, hogy jól működik.
+Drivers and hardware	Illesztőprogramok és hardver
+Drivers and runtimes	Illesztőprogramok és futtatókörnyezetek
+During setup	Telepítés közben
+E-book library and converter	E-könyvtár és átalakító
+E-mail for several accounts	Levelezés több fiókhoz
+E-mail, calendar and contacts	Levelezés, naptár és névjegyek
+Each one says what it does and asks before it starts	Mindegyik megmondja, mit csinál, és kérdez, mielőtt elindul
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Korai, aláíratlan verzió, a Windows figyelmeztethet. A tálca helyét foglalja el, amíg ki nem lépsz.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Korai, aláíratlan verzió. Kikapcsolja a Windows Searchöt, elrejti a tálcát, és lecserélheti az Intézőt. Előbb készíts visszaállítási pontot.
+Easier control of the Windows firewall	A Windows tűzfalának könnyebb kezelése
+Echo, daytime and similar test services.	Echo, daytime és hasonló tesztszolgáltatások.
+Edge isn't installed	Az Edge nincs telepítve
+Edit	Szerkesztés
+Editor for R	Szerkesztő R-hez
+Editor for the terminal	Szerkesztő a terminálhoz
+Edits and converts PDFs	PDF-eket szerkeszt és alakít át
+Edits images from the command line	Képeket szerkeszt a parancssorból
+Edits the tags of music files	Zenefájlok címkéit szerkeszti
+Empty command	Üres parancs
+Encrypted backups to the cloud	Titkosított mentések a felhőbe
+Encrypted chat and calls	Titkosított csevegés és hívások
+Encrypted cloud storage	Titkosított felhőtárhely
+Encrypted e-mail	Titkosított e-mail
+Encrypted mail app	Alkalmazás titkosított e-mailhez
+Encrypted notes	Titkosított jegyzetek
+Encrypted passwords and mail aliases	Titkosított jelszavak és e-mail-álnevek
+Encrypts cloud folders	Felhőmappákat titkosít
+Encrypts drives and folders	Lemezeket és mappákat titkosít
+Encrypts files and e-mail	Fájlokat és e-maileket titkosít
+Encrypts single files	Egyes fájlokat titkosít
+End-to-end encrypted messages and calls	Végpontok között titkosított üzenetek és hívások
+Engine for 2D games	Motor 2D-s játékokhoz
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Képeket nagyít MI-vel
+Environments for any language	Környezetek minden nyelvhez
+Error and warning records of Windows	A Windows hiba- és figyelmeztetési bejegyzései
+Errors on {0} were found and fixed	A(z) {0} hibái megtalálva és kijavítva
+Event Viewer	Eseménynapló
+Every background service and how it starts	Minden háttérszolgáltatás és az indítási módjuk
+Every program in the list is already on this PC.	A lista minden programja megvan már ezen a gépen.
+Every sensor in the PC	A gép minden érzékelője
+Everyone	Mindenki
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Minden az Enyhéből, továbbá a Copilot, a widgetek és az előre telepített alkalmazások is eltűnnek.
+Everything in it is already applied or doesn't exist on this PC.	Minden, ami benne van, már alkalmazva van, vagy nem létezik ezen a gépen.
+Everything in this selection is already applied.	Ebben a kijelölésben már minden alkalmazva van.
+Everything that starts with Windows	Minden, ami a Windowszal indul
+Everything waiting to be printed is deleted.	Minden, ami nyomtatásra vár, törlődik.
+Experimental browser engine written in Rust	Kísérleti böngészőmotor Rustban
+Explorer must restart for the taskbar changes, open folders will close.	A tálca módosításaihoz az Intézőnek újra kell indulnia, a megnyitott mappák bezárulnak.
+Explorer restarts and open folders close.	Az Intéző újraindul, a megnyitott mappák bezárulnak.
+Explorer's image previews. Rebuilt when needed.	Az Intéző képelőnézetei. Szükség esetén újra elkészülnek.
+Export	Exportálás
+Family	Család
+Fast	Gyors
+Fast JavaScript runtime	Gyors JavaScript-környezet
+Fast VPN tunnel to your own server	Gyors VPN-alagút a saját kiszolgálódhoz
+Fast code editor written in Rust	Gyors kódszerkesztő Rustban
+Fast remote desktop for games	Gyors távoli asztal játékhoz
+Faster downloads	Gyorsabb letöltések
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Gyorsabb fájlmegosztás RDMA-s kiszolgálókártyákkal. Otthoni gépen semmit sem csinál.
+Features and repair	Funkciók és javítás
+Feedback Hub	Visszajelzési központ
+Fewer frames while nothing moves	Kevesebb képkocka, amikor semmi sem mozog
+File	Fájl
+File Explorer	Fájlkezelő
+File list, left pane and what opens first	Fájllista, bal oldali panel, és hogy mi nyílik meg elsőként
+File manager in the terminal	Fájlkezelő a terminálban
+File manager with columns	Fájlkezelő oszlopokkal
+File manager with four panels	Fájlkezelő négy panellel
+File manager with tabs	Fájlkezelő lapokkal
+File manager with tabs and panes	Fájlkezelő lapokkal és panelekkel
+File manager with two panels	Fájlkezelő két panellel
+File or link type	Fájl- vagy hivatkozástípus
+Files	Fájlok
+Files games compile for your graphics card.	Fájlok, amelyeket a játékok a videokártyádhoz fordítanak.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	A mappa fájljai nem módosíthatók: {0} Tedd át a RustDebloat.exe fájlt egy másik mappába, és próbáld újra.
+Files on a server over SFTP	Fájlok a kiszolgálón SFTP-vel
+Files piled up by Discord, Steam and similar apps. You stay signed in.	A Discord, a Steam és hasonló alkalmazások által felhalmozott fájlok. Bejelentkezve maradsz.
+Files you deleted that still take up space.	Törölt fájlok, amelyek még helyet foglalnak.
+Files you downloaded. None are selected for you, you tick them one by one.	Letöltött fájlok. Egyik sincs előre kijelölve, egyenként pipálod ki őket.
+Films and series gathered in one place	Filmek és sorozatok egy helyen
+Find leftovers	Maradványok keresése
+Finds Intel driver updates	Frissítéseket talál az Intel illesztőprogramjaihoz
+Finds and changes code by structure	Szerkezet szerint keres és módosít kódot
+Finds and fixes music tags by itself	Magától megtalálja és javítja a zenei címkéket
+Finds anything in the terminal	Bármit megtalál a terminálban
+Finds damaged system files and puts healthy copies back.	Megkeresi a sérült rendszerfájlokat, és ép másolatokat tesz vissza.
+Finds duplicate files	Megtalálja a kétszer meglévő fájlokat
+Finds files as you type	Gépelés közben megtalálja a fájlokat
+Finds files with a short command	Rövid paranccsal talál fájlokat
+Finds missing drivers	Megtalálja a hiányzó illesztőprogramokat
+Finds what makes sound crackle	Megtalálja a hang recsegésének okát
+Finds where a connection slows down	Megtalálja, hol lassul le a kapcsolat
+Firefox for older Windows versions	Firefox régebbi Windowsokhoz
+Firefox with extra tools for web developers	Firefox webfejlesztői eszközökkel
+Firefox with slower, long-term updates	Firefox ritka, hosszú távú frissítésekkel
+Firefox with telemetry removed	Firefox telemetria nélkül
+Firefox-based, blocks trackers	Firefox-alapú, blokkolja a nyomkövetőket
+Firefox-based, keeps older add-ons working	Firefox-alapú, támogatja a régi bővítményeket
+Firefox-based, with side panels and workspaces	Firefox-alapú, oldalpanelekkel és terekkel
+Firefox-based, with vertical tabs	Firefox-alapú, függőleges lapokkal
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	A rögzített IP-címek törlődnek, a VPN-programokat lehet, hogy újra kell telepíteni.
+Flash cards for memorising	Szókártyák tanuláshoz
+Folder	Mappa
+Folders	Mappák
+Food	Étel
+For Minecraft Java and old emulators	Minecraft Java és régi emulátorok számára
+For Start or Explorer search that misses files.	Ha a Start vagy az Intéző keresése nem talál meg fájlokat.
+For Terraria-era games	A Terraria korabeli játékokhoz
+For a document that is stuck and blocks the printer.	Ha egy elakadt dokumentum blokkolja a nyomtatót.
+For a site that moved but still opens the old address.	Ha egy webhely elköltözött, de még a régi cím nyílik meg.
+For fullscreen games that can't choose it	Teljes képernyős játékokhoz, amelyek ezt nem tudják beállítani
+For internet that is connected but doesn't work.	Ha az internet csatlakozik, de nem működik.
+For modems and switches, or to test whether a port is open.	Modemekhez és switchekhez, vagy annak kipróbálásához, hogy nyitva van-e egy port.
+For old web applications that run in IIS.	Régi, IIS-ben futó webalkalmazásokhoz.
+For older programs, no longer updated	Régebbi alkalmazásokhoz, már nem frissül
+For printers that sit behind a Unix print server.	Unixos nyomtatókiszolgáló mögötti nyomtatókhoz.
+For programs that can't connect because of an old rule.	Olyan programokhoz, amelyek egy régi szabály miatt nem tudnak csatlakozni.
+For programs written with .NET 10	.NET 10-es alkalmazásokhoz
+For programs written with .NET 8	.NET 8-as alkalmazásokhoz
+For the startup time, restart the PC and press Measure again.	Az indítási időhöz indítsd újra a gépet, majd nyomd meg az Újramérés gombot.
+For this game only	Csak ehhez a játékhoz
+For updates that are stuck or keep failing.	Elakadt vagy folyton meghiúsuló frissítésekhez.
+For wrong, blank or old icons.	Hibás, üres vagy régi ikonokhoz.
+Found on this PC, not in the list	Ezen a gépen található, nincs a listában
+Frame rate cap	Képkockakorlát
+Free Word, Excel and PowerPoint alternative	A Word, az Excel és a PowerPoint ingyenes helyettese
+Free disk space	Szabad lemezterület
+Free music studio	Ingyenes zenei stúdió
+Free video editor	Ingyenes videószerkesztő
+Full environment for C#, C++ and games	Teljes környezet C#-hoz, C++-hoz és játékokhoz
+Full hardware and driver list	Teljes hardver- és illesztőprogram-lista
+Fully gone after a restart.	Újraindítás után tűnik el teljesen.
+Gain	Nyereség
+Game	Játék
+Game Pass and Xbox library	Game Pass- és Xbox-könyvtár
+Games	Játékok
+Games and other programs rely on this, some may stop opening if you remove it.	Játékok és más programok támaszkodnak rá, néhány nem fog megnyílni, ha eltávolítod.
+Games may stutter on first launch, then it settles.	A játékok az első indításkor akadozhatnak, aztán rendeződik.
+Gaming	Játék
+Get Help	Segítségkérés
+Gets new Discord features early	Korán megkapja a Discord újdonságait
+Gets new Discord features first, may be unstable	Elsőként kapja a Discord újdonságait, ingatag lehet
+Gets new VS Code features first	Elsőként kapja a VS Code újdonságait
+Getting it back	Visszaszerzése
+Getting ready to restart	Felkészülés az újraindításra
+Git in the right-click menu	Git a jobb gombos menüben
+Git in the terminal	Git a terminálban
+Git with windows and buttons	Git ablakokkal és gombokkal
+GitHub from the command line	GitHub a parancssorból
+GitHub's request limit is reached. Try again at {0}.	Elérted a GitHub kéréskorlátját. Próbáld újra ekkor: {0}.
+Globe with satellite pictures	Földgömb műholdképekkel
+Go editor	Szerkesztő Góhoz
+Go language	A Go nyelv
+Goes from Downloads to the Recycle Bin	A Letöltésekből a Lomtárba kerül
+Google cloud from the terminal	A Google felhője a terminálból
+Google's cloud storage as a drive	A Google tárhelye meghajtóként
+Graphics card clock, fan and in-game overlay	A videokártya órajele és ventilátora, adatok a játék fölött
+Graphics card details	A videokártya részletei
+Graphics driver	Grafikus illesztőprogram
+Graphite	Grafit
+Groups desktop icons	Csoportosítja az asztal ikonjait
+Gruvbox	Gruvbox
+HOSTS file	HOSTS fájl
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP szünetemlékeztető
+HP data permissions	HP adatengedélyek
+HP device settings	HP eszközbeállítások
+HP drivers and support	HP-illesztőprogramok és támogatás
+HP fan and light control	HP ventilátor- és fényvezérlés
+HP file transfer	HP fájlátvitel
+HP hardware test	HP hardverteszt
+HP promotion	HP reklám
+HP registration form	HP regisztrációs űrlap
+HP security tool	HP biztonsági eszköz
+Hand-drawn 2D animation	Kézzel rajzolt 2D-animáció
+Handwriting and sketches	Kézírás és vázlatok
+Handwriting on PDFs	Kézzel írt jegyzetek PDF-eken
+Health	Egészség
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Segít néhány régebbi játékon, amely teljes képernyőn akadozik. Hagyd kikapcsolva, ha a tiéd jól fut.
+Hex editor	Hexadecimális szerkesztő
+Hex editor for experts	Hexadecimális szerkesztő hozzáértőknek
+Hidden driver settings for each game	Az illesztőprogram rejtett beállításai játékonként
+Hides controllers from games	Elrejti a kontrollereket a játékok elől
+Hides who you are and where you connect from	Elrejti, ki vagy és honnan csatlakozol
+High	Magas
+High CPU priority	Magas CPU-prioritás
+High impact	Nagy hatás
+High performance power plan	Nagy teljesítményű energiaséma
+Highest	Legmagasabb
+History	Előzmények
+Home	Kezdőlap
+How fine curved surfaces are in older games	Mennyire finomak az ívelt felületek a régebbi játékokban
+How it installs	Hogyan települ
+How it updates	Hogyan frissül
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Mennyi idő alatt válaszolnak a kiszolgálók erről a gépről, a kevesebb a jobb. Azt változtatja, milyen gyorsan kezdenek megnyílni az oldalak, a letöltési sebességet nem.
+How long frames wait before they are drawn	Mennyit várnak a képkockák a kirajzolás előtt
+How sharp distant floors and walls are	Mennyire élesek a távoli padlók és falak
+How the internet connection is made	Hogyan jön létre az internetkapcsolat
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	A Hyper-V, a WSL és a Windows Sandbox igényli (SVM az AMD-nél, VT-x az Intelnél).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH és kiszolgálórészek
+ID	Azonosító
+IRC chat client	IRC-kliens
+ISO file	ISO-fájl
+Icons, shortcuts and wallpaper	Ikonok, parancsikonok és háttérkép
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Ha a modulokat gyorsabbként árulják, kapcsold be a memóriaprofilt (XMP, EXPO vagy DOCP) a BIOS-ban.
+If you're investigating a crash, the evidence goes.	Ha egy összeomlást vizsgálsz, a bizonyíték eltűnik.
+Image	Kép
+Image viewer with quick edits	Képmegjelenítő gyors szerkesztéssel
+Image viewer without buttons	Képmegjelenítő gombok nélkül
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Webhelyek által mentett képek és szkriptek. Az előzmények, jelszavak és nyitott munkamenetek megmaradnak.
+In the Recycle Bin	A Lomtárban
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Tartalmazza a 2.0-t és a 3.0-t. Sok 2012 előtti program nem indul el nélküle.
+Independent browser with its own engine	Független böngésző saját motorral
+Indexing takes much more CPU time.	Az indexelés sokkal több CPU-időt visz el.
+Informative prompt for any shell	Informatív készenléti jel bármely parancshéjhoz
+Install	Telepítés
+Install RustDebloat	RustDebloat telepítése
+Install WinGet	WinGet telepítése
+Install and update	Telepítés és frissítés
+Install apps needs WinGet. Use this if it's missing or gives errors.	Az alkalmazások telepítéséhez a WinGet kell. Használd ezt, ha hiányzik vagy hibát ad.
+Install folder	Telepítési mappa
+Install on PCs Windows 11 doesn't support	Telepítés a Windows 11 által nem támogatott gépekre
+Install {0}	{0} telepítése
+Install {0} app|Install {0} apps	{0} alkalmazás telepítése
+Installed	Telepítve
+Installed on	Telepítés dátuma
+Installed on this PC	Telepítve ezen a gépen
+Installing apps	Alkalmazások telepítése
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	A telepítéssel elfogadod az alkalmazások licencfeltételeit. A Windows mindegyikhez engedélyt kérhet.
+Installing means you accept its licence terms.	A telepítéssel elfogadod a licencfeltételeit.
+Installing {0}	{0} telepítése
+Installs IntelliJ, PyCharm, Rider and others	Telepíti az IntelliJ-t, a PyCharmot, a Ridert és társaikat
+Installs NVIDIA drivers without extras	Ráadások nélkül telepíti az NVIDIA illesztőprogramját
+Installs Rust and keeps it current	Telepíti és naprakészen tartja a Rustot
+Installs apps on Kubernetes	Alkalmazásokat telepít Kubernetesbe
+Intel	Intel
+Interface design that works offline	Felületek tervezése internet nélkül
+Interface design with others	Felületek tervezése másokkal
+Internet	Internet
+Internet phone calls	Telefonhívások az interneten
+Internet printing	Internetes nyomtatás
+Invalid package name	Érvénytelen csomagnév
+It can't be installed as administrator.	Rendszergazdaként nem telepíthető.
+It goes back to how it was before RustDebloat.	Visszaáll arra, ami a RustDebloat előtt volt.
+It goes back to the value Windows comes with.	Visszaáll arra az értékre, amellyel a Windows érkezik.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	A saját felhasználói mappádba és a Start menübe kerül. Nem kell rendszergazdai engedély.
+It had no uninstaller, leftovers were searched.	Nem volt eltávolítója, a maradványait kerestük meg.
+It has no uninstaller, so only leftovers are searched.	Nincs eltávolítója, ezért csak a maradványait keressük.
+It has to be installed as administrator.	Rendszergazdaként kell telepíteni.
+It is removed for every account on this PC, and their folders can't be checked from here.	A gép minden fiókjából törlődik, a mappáik innen nem ellenőrizhetők.
+It needs {0} of free space there.	Ott {0} szabad hely kell neki.
+It was already installed.	Már telepítve volt.
+It was already up to date.	Már naprakész volt.
+It's no longer in the WinGet catalogue.	Már nincs a WinGet katalógusában.
+It's on your protection list, so nothing selects, removes or changes it.	A védelmi listádon van, ezért semmi sem jelöli ki, távolítja el vagy módosítja.
+It's open, close it first.	Nyitva van, előbb zárd be.
+Items deleted here can't be recovered.	Az itt törölt elemek nem állíthatók vissza.
+Its entry in the uninstall list	A bejegyzése az eltávolítási listában
+Its file is gone, entry does nothing	A fájlja eltűnt, a bejegyzés nem csinál semmit
+Its installer gave an error. Try the installer from its own site.	A telepítője hibát adott. Próbáld a saját oldaláról származó telepítőt.
+Its installer is open, continue there.	A telepítője nyitva van, ott folytasd.
+Its installer is running	Fut a telepítője
+Its installer stopped with error {0}.	A telepítője {0} hibával leállt.
+Its own uninstaller runs without asking anything.	A saját eltávolítója kérdések nélkül fut.
+Its own uninstaller window opens and you confirm there.	Megnyílik a saját eltávolítójának ablaka, ott erősíted meg.
+Its project page has no file that can be checked, nothing was downloaded.	A projekt oldalán nincs ellenőrizhető fájl, semmi sem töltődött le.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Az eltávolítója eltűnt. A hátrahagyott fájlokat megkeressük, és rákérdezünk.
+Its updates are no longer offered	Már nem kap frissítést
+Java and Kotlin editor	Szerkesztő Javához és Kotlinhoz
+Java and PHP editor	Szerkesztő Javához és PHP-hoz
+Java for programs and Minecraft servers	Java programokhoz és Minecraft-kiszolgálókhoz
+JavaScript editor	Szerkesztő JavaScripthez
+JavaScript outside the browser, long support	JavaScript a böngészőn kívül, hosszú támogatással
+JavaScript package manager	JavaScript-csomagkezelő
+Joins and splits MKV files	MKV-fájlokat fűz össze és darabol
+Joins your devices in one network	Egy hálózatba fogja az eszközeidet
+Joins, splits and shrinks PDFs	PDF-eket fűz össze, darabol és kicsinyít
+Jumps to folders you use often	A gyakran használt mappákba ugrik
+Keep in mind	Tartsd szem előtt
+Keeps accounts	Könyvelést vezet
+Keeps passwords in a local file	Helyi fájlban tartja a jelszavakat
+Key at power-on	Billentyű bekapcsoláskor
+Keyboard Filter	Billentyűzetszűrő
+Keyboard lock	Billentyűzetzár
+Keyboard-driven text editor	Billentyűzettel irányított szövegszerkesztő
+Kiosk and shared PCs	Kioszkok és közös gépek
+LG monitor installer	LG monitortelepítő
+LPD print server	LPD-nyomtatókiszolgáló
+LPR printer port	LPR-nyomtatóport
+LaTeX editor	LaTeX-szerkesztő
+LaTeX for Windows	LaTeX Windowsra
+LaTeX without writing code	LaTeX kódírás nélkül
+Language	Nyelv
+Language for science and numbers	Nyelv tudományhoz és számításokhoz
+Language for statistics	Nyelv statisztikához
+Language learning	Nyelvtanulás
+Laptop: battery settings are in, the ones that drain it are out	Laptop: az akkumulátoros beállítások benne vannak, az azt merítők nem
+Large	Nagy
+Largest	Legnagyobb
+Last one: {0}	Legutóbbi: {0}
+Last: {0}, {1}	Legutóbb: {0}, {1}
+Later	Később
+Launches apps and finds files	Alkalmazásokat indít és fájlokat keres
+Learning games for children	Tanító játékok gyerekeknek
+Leave Windows as it is	A Windows marad, ahogy van
+Leave them	Maradjanak
+Leftovers deleted	Maradványok törölve
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Programok maradványai. Az elmúlt 24 órában módosult fájlokhoz nem nyúl.
+Legacy components	Örökölt összetevők
+Lenovo Vantage service	Lenovo Vantage szolgáltatás
+Lenovo drivers and battery settings	Lenovo-illesztőprogramok és akkumulátor-beállítások
+Less tearing without the delay of VSync	Kevesebb képtörés a VSync késleltetése nélkül
+Lets Moonlight connect to this PC	A Moonlight csatlakozhat ehhez a géphez
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Lehetővé teszi a VirtualBox, a VMware és a QEMU futását bekapcsolt Hyper-V mellett.
+Lets any player open almost every video	Bármely lejátszóval szinte minden videó megnyílik
+Lets only the programs you pick go online	Csak a kiválasztott programokat engedi a hálózatra
+Lets programs act as a controller	A programok kontrollerként viselkedhetnek
+Lets programs add their own drives	A programok saját meghajtókat adhatnak hozzá
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Az egész Windowst visszaállíthatod a mai napra, körülbelül egy perc elkészíteni. Nélküle is visszavonhatók a beállítások egyenként az Előzményekben.
+Licence	Licenc
+Light	Enyhe
+Light Chromium with an ad blocker inside	Könnyű Chromium beépített blokkolóval
+Light but complete recording studio	Könnyű, mégis teljes hangstúdió
+Light code editor	Könnyű kódszerkesztő
+Light image viewer	Könnyű képmegjelenítő
+Light music player	Könnyű zenelejátszó
+Light music player for your own files	Könnyű lejátszó saját zenékhez
+Light screenshot tool	Könnyű képernyőképek
+Light theme	Világos téma
+Light torrent client	Könnyű torrentkliens
+Lighter Discord client	Könnyebb Discord-kliens
+Lighter Discord client with add-ons	Könnyebb Discord-kliens kiegészítőkkel
+Lightweight directory (AD LDS)	Egyszerűsített címtár (AD LDS)
+Linked notes kept as plain files	Összekapcsolt jegyzetek egyszerű fájlokban
+Links your phone and PC	Összeköti a telefont és a gépet
+Linux (WSL) is in use on this PC and needs this.	A Linux (WSL) használatban van ezen a gépen, és szüksége van erre.
+Linux (WSL) is in use: the virtual machine parts stay	A Linux (WSL) használatban van: a virtuális gép részei maradnak
+Linux commands for Windows	Linux-parancsok Windowsra
+Linux tools and compilers for Windows	Linuxos eszközök és fordítók Windowsra
+Linux tools for Windows	Linuxos eszközök Windowsra
+Listed as	Listázva mint
+Lists files with colours and icons	Színekkel és ikonokkal listázza a fájlokat
+Lists the devices on your network	Megmutatja a hálózatod eszközeit
+Lists the parts of your PC	Megmutatja a gép alkatrészeit
+Live streaming with ready layouts	Élő közvetítés kész elrendezésekkel
+Local web server with PHP	Helyi webkiszolgáló PHP-val
+Location	Hely
+Lock screen, sign-in picture, sound and messages	Zárolási képernyő, bejelentkezési kép, hang és üzenetek
+Locks for PCs in shops, schools and internet cafes	Zárak boltok, iskolák és internetkávézók gépeihez
+Looking for leftovers	Maradványok keresése
+Looking for your games	A játékaid keresése
+Looking for {0} leftovers	{0} maradványainak keresése
+Looks for file system errors while Windows keeps running.	Fájlrendszerhibákat keres, miközben a Windows tovább fut.
+Low	Alacsony
+Low latency mode	Alacsony késleltetésű mód
+Low-poly 3D models	Low poly 3D-modellek
+MSI business tools	MSI üzleti eszközök
+MSI fan and light control	MSI ventilátor- és fényvezérlés
+MSN finance news	MSN Pénzügy
+MSN health	MSN Egészség
+MSN news	MSN Hírek
+MSN recipes	MSN Receptek
+MSN sports	MSN Sport
+MSN travel	MSN Utazás
+MSN weather	MSN Időjárás
+Mail and Calendar	Posta és Naptár
+Mail and calendar in one place	Levelek és naptár egy helyen
+Make a restore point first?	Előbb készüljön visszaállítási pont?
+Makes a Windows installation USB stick	Telepítő pendrive-ot készít Windowshoz
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Módosított másolatot készít, a saját ISO-d marad, ahogy van. Írj be egy nevet jelszó nélküli helyi fiókhoz, vagy hagyd üresen, és a Windows a szokásos módon kérdez.
+Makes books from Markdown	Markdownból könyvet készít
+Makes games without code	Játékot készít kód nélkül
+Makes the taskbar transparent	Átlátszóvá teszi a tálcát
+Making a restore point	Visszaállítási pont készítése
+Manages SQL Server	SQL Servert kezel
+Manages iPhone and iPad	iPhone-okat és iPadeket kezel
+Manages sources for papers	Cikkek forrásait kezeli
+Manufacturer software	Gyártói szoftver
+Manufacturer tool, warranty and drivers	Gyártói eszköz, garancia és illesztőprogramok
+Manufacturer wallpaper	Gyártói háttérkép
+Many AI models in one window	Sok MI-modell egy ablakban
+Many ISO files on one USB stick	Sok ISO-fájl egy pendrive-on
+Many chat networks in one program	Sok csevegőhálózat egy programban
+Many chat services in one window	Sok csevegőszolgáltatás egy ablakban
+Many remote connections in tabs	Sok távoli kapcsolat lapokon
+Map editor for 2D games	Pályaszerkesztő 2D-s játékokhoz
+Maps	Térképek
+Maps and geographic data	Térképek és földrajzi adatok
+Markdown editor	Markdown-szerkesztő
+Maths and geometry	Matematika és geometria
+Matrix chat client	Matrix-kliens
+Maximum	Maximum
+May contain your personal data: {0}	Személyes adataidat tartalmazhatja: {0}
+Measure	Mérés
+Measure again	Újramérés
+Measured	Mérve
+Measures DNS servers from this PC and switches to the one you pick	Erről a gépről méri a DNS-kiszolgálókat, és átvált arra, amelyiket választod
+Measures drive speed	A meghajtók sebességét méri
+Measures internet speed	Az internet sebességét méri
+Measures processor and graphics speed	A processzor és a grafika sebességét méri
+Measures processor speed	A processzor sebességét méri
+Measures the speed of the whole PC	Az egész gép sebességét méri
+Measuring	Mérés
+Measuring leftover files	Megmaradt fájlok mérése
+Media	Média
+Media and printing	Média és nyomtatás
+Media centre for the TV	Médiaközpont a tévéhez
+Media features	Médiafunkciók
+Medium	Közepes
+Meetings and chat for work and school	Megbeszélések és csevegés munkához, iskolához
+Memory	Memória
+Memory dumps and error reports from crashed programs.	Összeomlott programok memóriaképei és hibajelentései.
+Message queue (MSMQ)	Üzenetsor (MSMQ)
+Messages and calls with your phone number	Üzenetek és hívások a telefonszámoddal
+Messages synced across devices	Üzenetek minden eszközön
+Messaging	Üzenetek
+Messenger that asks for no phone number	Üzenetküldő, amelyhez nem kell telefonszám
+Microsoft 365 companions	Microsoft 365 kísérőalkalmazások
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	A Microsoft felhője a terminálból
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	A Microsoft ezt Európán kívül nem támogatja. A Windows keresésének és a widgeteknek a hivatkozásai nem nyílnak meg, és egy frissítés visszahozhatja az Edge-et. Előbb zárd be az Edge ablakait.
+Microsoft offers it for free on its own site.	A Microsoft ingyen kínálja a saját oldalán.
+Microsoft's AI chat	A Microsoft MI-csevegője
+Microsoft's cleanup tool	A Microsoft tisztítóeszköze
+Microsoft's old rival to PDF. Hardly anyone needs it.	A PDF régi riválisa a Microsofttól. Szinte senkinek sem kell.
+Microsoft's own virtual machines, with the manager window.	A Microsoft saját virtuális gépei, a kezelőablakkal.
+Mind maps	Gondolattérképek
+Mixed Reality Portal	Vegyes valóság portál
+Mixes microphone, game and music sound	A mikrofon, a játék és a zene hangját keveri
+Mixes sound for streams	Hangot kever közvetítéshez
+Mixes the sound of apps and microphones	Alkalmazások és mikrofonok hangját keveri
+Mobile Plans	Mobil-előfizetések
+Modern terminal	Modern terminál
+Modern, light image viewer	Modern, könnyű képmegjelenítő
+Modified	Módosítva
+Money	Pénz
+Monitor brightness from the taskbar	A monitor fényereje a tálcáról
+More options for the taskbar	További tálcabeállítások
+Most Windows programs run on it. Leave it on.	A legtöbb Windows-program ezen fut. Hagyd bekapcsolva.
+Most programs and games need it	A legtöbb alkalmazásnak és játéknak kell
+Motherboard	Alaplap
+Mouse and keyboard	Egér és billentyűzet
+Moves files to servers and clouds	Fájlokat visz kiszolgálókra és felhőkbe
+Moves windows with the Alt key	Az Alt billentyűvel mozgat ablakokat
+Movies & TV	Filmek és TV
+Moving wallpapers	Mozgó háttérképek
+Music	Zene
+Music and backups for iPhone	Zene és mentések iPhone-hoz
+Music player for large collections	Lejátszó nagy zenegyűjteményekhez
+Music player with an equaliser	Lejátszó hangszínszabályzóval
+Music streaming	Zene az internetről
+MySQL and MariaDB manager	MySQL és MariaDB kezelése
+NFS client	NFS-ügyfél
+NFS file access	NFS-fájlelérés
+NFS management tools	NFS-kezelőeszközök
+NFS, old file sharing, Telnet and TFTP	NFS, régi fájlmegosztás, Telnet és TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA kártya: a teljesítménybeállításai benne vannak
+NVIDIA driver	NVIDIA-illesztőprogram
+Name	Név
+Name in the menu	Név a menüben
+Nearly everything. A feature you use may go too.	Szinte minden. Olyan funkció is eltűnhet, amelyet használsz.
+Needed by apps made with .NET 7	A .NET 7-es alkalmazásoknak kell
+Needed by apps made with .NET 9	A .NET 9-es alkalmazásoknak kell
+Needed by apps made with .NET Core 3.1	A .NET Core 3.1-es alkalmazásoknak kell
+Needed by newer Windows apps	Újabb Windows-alkalmazásoknak kell
+Needed by older programs and games	Régebbi alkalmazásoknak és játékoknak kell
+Needed by some games and emulators	Néhány játéknak és emulátornak kell
+Needed by some web servers	Néhány webkiszolgálónak kell
+Needed for Windows containers in Docker.	A Docker Windows-tárolóihoz kell.
+Needs administrator rights	Rendszergazdai jogok kellenek hozzá
+Network	Hálózat
+Network Speed Test	Hálózati sebességteszt
+Network adapters	Hálózati adapterek
+Network backup	Hálózati mentés
+Network connections	Hálózati kapcsolatok
+Network features	Hálózati funkciók
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Hálózati játék a Windows 98 és XP korából való játékokban. Az Age of Empires II és a GTA San Andreas kéri.
+Never	Soha
+Never selected, removed or changed	Soha nem jelöli ki, távolítja el vagy módosítja
+Never update	Soha ne frissüljön
+Never updated from here	Innen soha nem frissül
+New Outlook	Új Outlook
+New desktop with a dock and tiling	Új asztal dokkal és ablakrendezéssel
+New or another PC	Új vagy másik gép
+New version	Új verzió
+Newer PowerShell beside the built-in one	Újabb PowerShell a beépített mellé
+News	Hírek
+News feed in the widget panel	Hírfolyam a widgetek panelén
+News reader	Hírolvasó
+Next	Tovább
+No	Nem
+No errors on {0}	Nincs hiba itt: {0}
+No games found. Add one with its .exe file.	Nem található játék. Adj hozzá egyet az .exe fájljával.
+No leftovers to delete	Nincs törölhető maradvány
+No other browser is installed. Install one first or you won't be able to go online.	Nincs másik böngésző telepítve. Előbb telepíts egyet, különben nem tudsz internetezni.
+No permission needed	Nem kell engedély
+No publisher given	Nincs megadva kiadó
+No recent changes.	Nincsenek friss módosítások.
+No such address	Nincs ilyen cím
+No undo record for this	Ehhez nincs visszavonási napló
+None, deleted files can't be recovered.	Nincs, a törölt fájlok nem állíthatók vissza.
+Nord	Nord
+Normal	Normál
+Not applied	Nincs alkalmazva
+Not chosen yet	Még nincs kiválasztva
+Not from here. It's either how Windows comes or its old value isn't known.	Innen nem. Vagy így érkezik a Windows, vagy a régi értéke nem ismert.
+Not in WinGet, get these from their own site	Nincsenek a WinGetben, töltsd le őket a saját oldalukról
+Not installed	Nincs telepítve
+Not recognised, you may have installed it.	Nem ismerhető fel, lehet, hogy te telepítetted.
+Notepad	Jegyzettömb
+Notes and databases on your PC	Jegyzetek és adatbázisok a gépeden
+Notes in a tree	Jegyzetek fában
+Notes in plain text files	Jegyzetek egyszerű szövegfájlokban
+Notes linked to each other	Egymásra hivatkozó jegyzetek
+Notes not saved to your account are deleted	A fiókodba nem mentett jegyzetek törlődnek
+Notes on all your devices	Jegyzetek minden eszközön
+Notes with a pen	Jegyzetek tollal
+Notes, tables and plans online	Jegyzetek, táblázatok és tervek online
+Nothing here. What you change shows up on this page.	Itt nincs semmi. Amit módosítasz, ezen az oldalon jelenik meg.
+Nothing is added yet.	Még nincs hozzáadva semmi.
+Nothing is missing	Semmi sem hiányzik
+Nothing like that on this PC.	Ilyesmi nincs ezen a gépen.
+Nothing matches this filter.	Semmi sem felel meg ennek a szűrőnek.
+Nothing special found, so it follows Balanced	Nem találtunk semmi különöset, így a Kiegyensúlyozottat követi
+Nothing to do	Nincs teendő
+Nothing to save	Nincs mit menteni
+Nothing was changed	Semmi sem változott
+Off	Ki
+Offered again at the next version	A következő verziónál újra felajánljuk
+Office	Iroda
+Office files with a familiar layout	Office-fájlok ismerős felületen
+Office promo shortcut, not Office itself	Office-reklámparancsikon, nem maga az Office
+Old 3D modelling	Régi 3D-modellezés
+Old DirectX 9 to 11 files for older games	Régi DirectX 9-11 fájlok régebbi játékokhoz
+Old F8 recovery menu	Régi F8 helyreállítási menü
+Old OneNote version	Régi OneNote-verzió
+Old SMS app	Régi SMS-alkalmazás
+Old Windows components	Régi Windows-összetevők
+Old Xbox app	Régi Xbox-alkalmazás
+Old chat app	Régi csevegőalkalmazás
+Old file sharing (SMB 1.0)	Régi fájlmegosztás (SMB 1.0)
+Old files in C:\Windows\Temp.	Régi fájlok a C:\Windows\Temp mappában.
+Old media player, PDF and network printers	Régi médialejátszó, PDF és hálózati nyomtatók
+Old part of Game Bar	A Game Bar régi része
+Old programs and games	Régi programok és játékok
+Old rules: {0}	Régi szabályok: {0}
+Old scripts and some installers still call it.	Régi szkriptek és néhány telepítő még meghívja.
+Old settings: {0}	Régi beállítások: {0}
+Old speed test	Régi sebességteszt
+Old video player	Régi videolejátszó
+Old windows that Settings no longer shows	Régi ablakok, amelyeket a Gépház már nem mutat
+On	Be
+On files	Fájlokon
+On folders	Mappákon
+On the desktop	Az asztalon
+On this PC	Ezen a gépen
+On your protection list	A védelmi listádon
+One button brings back the Windows 10 look, right-click menu included	Egy gomb visszahozza a Windows 10 kinézetét, a jobb gombos menüvel együtt
+One mouse and keyboard for several PCs	Egy egér és billentyűzet több géphez
+One of its files is in use. Close the program or restart the PC.	Az egyik fájlja használatban van. Zárd be a programot, vagy indítsd újra a gépet.
+OneDrive isn't installed	A OneDrive nincs telepítve
+Only for very old NAS devices, printers and Windows XP.	Csak nagyon régi NAS-eszközökhöz, nyomtatókhoz és Windows XP-hez.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Csak neked, vagy minden fióknak, az újaknak is. Indulás előtt választasz.
+Only me	Csak én
+Only the list forgets it.	Csak a lista felejti el.
+Only the preset goes. What it changed on this PC stays.	Csak a sablon tűnik el. Amit ezen a gépen módosított, megmarad.
+Only this file goes to the Recycle Bin: {0}	Csak ez a fájl kerül a Lomtárba: {0}
+Only when you change something	Csak amikor módosítasz valamit
+Open	Megnyitás
+Open a backup	Mentés megnyitása
+Open a file	Fájl megnyitása
+Open a list	Lista megnyitása
+Open folder	Mappa megnyitása
+Open history folder	Előzmények mappájának megnyitása
+Open in Store	Megnyitás a Store-ban
+Open it from Network backup when you want these settings back.	Nyisd meg a Hálózati mentésből, ha vissza akarod kapni ezeket a beállításokat.
+Open it from Program list after a format to install what is missing.	Formázás után nyisd meg a Programlistából a hiányzók telepítéséhez.
+Open page	Oldal megnyitása
+Open project page	A projekt oldalának megnyitása
+Open source game engine	Nyílt forráskódú játékmotor
+Open source notes with sync	Nyílt forráskódú jegyzetek szinkronizálással
+Open source video editor	Nyílt forráskódú videószerkesztő
+Open source virus scanner	Nyílt forráskódú víruskereső
+Open source voice chat for games	Nyílt forráskódú hangcsevegés játékhoz
+OpenGL threads	OpenGL-szálak
+Opens 3D models	3D-modelleket nyit meg
+Opens a door from the network. Use a strong password.	Ajtót nyit a hálózat felől. Használj erős jelszót.
+Opens a file or folder in the program you want with two clicks.	Két kattintással megnyit egy fájlt vagy mappát a kívánt programban.
+Opens a local site to the internet	Helyi webhelyet nyit meg az internet felé
+Opens a single program in place of the desktop.	Az asztal helyett egyetlen programot nyit meg.
+Opens and creates archives	Archívumokat nyit meg és készít
+Opens and edits SQLite files	SQLite-fájlokat nyit meg és szerkeszt
+Opens and packs every archive type	Mindenféle archívumot megnyit és készít
+Opens old test ports to the network.	Régi tesztportokat nyit a hálózat felé.
+Opens programs and files from a search box	Keresőmezőből nyit meg programokat és fájlokat
+Opens shared folders on Linux servers and NAS devices.	Megosztott mappákat nyit meg Linux-kiszolgálókon és NAS-eszközökön.
+Options	Beállítások
+Other accounts keep them.	A többi fiók megtartja őket.
+Other settings	Egyéb beállítások
+Others can open a terminal on this PC with your account.	Mások terminált nyithatnak ezen a gépen a te fiókoddal.
+PC Manager (old)	PC Manager (régi)
+PC name, performance options and environment variables	A gép neve, teljesítménybeállítások és környezeti változók
+PDF reader with comments	PDF-olvasó megjegyzésekkel
+PHP editor	Szerkesztő PHP-hoz
+PHP language	A PHP nyelv
+Package	Csomag
+Page layout for print	Oldaltördelés nyomtatáshoz
+Pages, groups and buttons move softly. Off means everything appears at once.	Az oldalak, csoportok és gombok finoman mozognak. Kikapcsolva minden egyszerre jelenik meg.
+Paid VPN	Fizetős VPN
+Paid archiver	Fizetős tömörítő
+Paid password manager for families and teams	Fizetős jelszókezelő családoknak és csapatoknak
+Parental controls	Szülői felügyelet
+Partial	Részleges
+Partitions and drive letters	Partíciók és meghajtóbetűjelek
+Password manager	Jelszókezelő
+Passwords in a file on this PC	Jelszavak egy fájlban ezen a gépen
+Passwords on all your devices	Jelszavak minden eszközön
+Pause these apps while you play	Ezek az alkalmazások szüneteljenek játék közben
+People	Kapcsolatok
+Performance	Teljesítmény
+Perl language with build tools	A Perl nyelv fordítóeszközökkel
+Permission	Engedély
+Phone Link	Telefonkapcsolat
+Phone as camera and file sharing	Telefon kameraként és fájlmegosztás
+Photo editor, free Photoshop alternative	Fotószerkesztő, a Photoshop ingyenes helyettese
+Photo, vector and page design	Fotó-, vektor- és oldaltervezés
+Photos	Fényképek
+Pick a program, a name and a place for it.	Válassz egy programot, nevet és helyet hozzá.
+Pick an area, draw on it, share it	Jelölj ki egy részt, rajzolj rá, oszd meg
+Pick one and it fills in the rows below.	Válassz egyet, és kitölti az alábbi sorokat.
+Pick one by one	Választás egyenként
+Pick the .exe file that starts the game.	Válaszd ki a játékot indító .exe fájlt.
+Pictures	Képek
+Ping and packet loss	Ping és csomagvesztés
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	A ping a válasz ideje, a jitter pedig az, mennyire ingadozik. Az elveszett csomagokat érzed akadásnak játékokban és hívásokban.
+Pins screenshots on the screen	Képernyőképeket tűz a képernyőre
+Pixel art editor	Pixelgrafika-szerkesztő
+Plans projects	Projekteket tervez
+Plans, buttons and Fast Startup	Sémák, gombok és Gyors rendszerindítás
+Play	Játék
+Playback and recording devices, sample rate, levels	Lejátszó és felvevő eszközök, mintavételezés, szintek
+Plays from your Jellyfin server	A Jellyfin-kiszolgálódról játszik le
+Plays nearly every video and audio file	Szinte minden videót és hangot lejátszik
+Pointer, text cursor, NumLock and clipboard	Mutató, szövegkurzor, NumLock és vágólap
+Portable	Hordozható
+Portable programs	Hordozható programok
+Portable programs are found and can be removed	A hordozható programokat is megtalálja, és el lehet távolítani őket
+Power	Energia
+Power mode	Energiamód
+Power options	Energiagazdálkodási lehetőségek
+Power plan	Energiaséma
+Power plan, sleep and power saving of the parts	Energiaséma, alvás és az alkatrészek energiatakarékossága
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	A PowerShell idő előtt leállt ({0}): {1}
+Preinstalled PDF tool	Előre telepített PDF-eszköz
+Preinstalled drawing app	Előre telepített rajzalkalmazás
+Preinstalled gambling game	Előre telepített szerencsejáték
+Preinstalled game	Előre telepített játék
+Preinstalled player	Előre telepített lejátszó
+Preinstalled promo	Előre telepített reklám
+Prepares models for 3D printing	Modelleket készít elő 3D-nyomtatáshoz
+Preparing {0}	{0} előkészítése
+Presentation tool	Bemutatókészítő
+Preset	Sablon
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Ha a gép indulásakor megnyomod az F8-at, újra a csökkentett mód nyílik meg, mint a Windows 7-ben.
+Prints files in colour	Színesen mutatja a fájlokat a terminálban
+Privacy	Adatvédelem
+Processor and memory details	A processzor és a memória részletei
+Program	Program
+Program data	Programadatok
+Program list	Programlista
+Program or installer	Program vagy telepítő
+Program settings	A program beállításai
+Programming and virtual machines	Programozás és virtuális gépek
+Programs	Programok
+Programs Arduino boards	Arduino-lapokat programoz
+Programs and Features	Programok és szolgáltatások
+Programs go with their own uninstaller, then you're asked about what's left behind.	A programok a saját eltávolítójukkal mennek el, utána rákérdezünk arra, ami ottmaradt.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Reklámok a Startban, a zárolási képernyőn, a Gépházban és az Intézőben
+Protect	Védelem
+Protected	Védett
+Protection list	Védelmi lista
+Proxy client	Proxykliens
+Publisher	Kiadó
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	A Windows tűzfalszabályait visszaállítja a Windows telepítésekori állapotra. A mostani szabályokat előbb fájlba menti.
+Puzzle	Kirakó
+Python editor	Szerkesztő Pythonhoz
+Python environments, small install	Python-környezetek, kis telepítés
+Python language	A Python nyelv
+Python with science packages	Python tudományos csomagokkal
+Quality or speed of surfaces	A felületek minősége vagy sebessége
+Quick Assist	Gyors segítség
+Quick setup	Gyors beállítás
+Quick video cutting and converting	Gyors videóvágás és -átalakítás
+Quick video editor with ready effects	Gyors videószerkesztő kész effektekkel
+RAM	RAM
+RAR and ZIP archives, trial version	RAR- és ZIP-archívumok, próbaverzió
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Rádió
+Read startup impact	Indítási hatás beolvasása
+Reading how long Windows takes to start	A Windows indítási idejének beolvasása
+Reading startup impact	Indítási hatás beolvasása folyamatban
+Reading the installed programs, it takes a few seconds.	A telepített programok beolvasása, néhány másodperc.
+Reading the settings of this game.	A játék beállításainak beolvasása.
+Reading this PC	A gép beolvasása
+Reads JSON in the terminal	JSON-t olvas a terminálban
+Reads PDFs and many other formats	PDF-et és sok más formátumot olvas
+Reads books from Kobo	Kobo-könyveket olvas
+Reads e-books	E-könyveket olvas
+Reads the code of .NET programs	.NET-programok kódját olvassa
+Reads, fills and signs PDFs	PDF-eket olvas, tölt ki és ír alá
+Reassigns keys in layers	Rétegekben osztja újra a billentyűket
+Rebuild the icon cache	Ikongyorsítótár újraépítése
+Rebuild the search index	Keresési index újraépítése
+Recommended	Ajánlott
+Records and reads network traffic	Hálózati forgalmat rögzít és olvas
+Records and shares screen videos	Képernyővideókat vesz fel és oszt meg
+Records the screen and games	Felveszi a képernyőt és a játékokat
+Records the screen as a GIF	GIF-be veszi fel a képernyőt
+Recovers deleted files	Visszahozza a törölt fájlokat
+Recovers lost partitions and files	Visszahozza az elveszett partíciókat és fájlokat
+Recovery and BIOS	Helyreállítás és BIOS
+Recycle Bin	Lomtár
+Refresh rate	Frissítési gyakoriság
+Region	Régió
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Regisztrálja a gépen már meglévő példányt. Ha nincs ilyen, letölti az Alkalmazástelepítőt a Microsofttól, ellenőrzi az aláírását, és telepíti.
+Registry	Beállításjegyzék
+Registry backup: {0}	Beállításjegyzék mentése: {0}
+Registry entry	Beállításjegyzék-bejegyzés
+Reinstall	Újratelepítés
+Reinstall WinGet	WinGet újratelepítése
+Reinstall from the Store.	Telepítsd újra a Store-ból.
+Reinstall with Microsoft's installer.	Telepítsd újra a Microsoft telepítőjével.
+Remembers everything you copied	Emlékszik mindenre, amit másolsz
+Remote Desktop (Store)	Távoli asztal (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Távoli asztal
+Remote help, free for personal use	Távsegítség, magáncélra ingyenes
+Remote support, also used by scammers	Távsegítség, csalók is használják
+Remove	Eltávolítás
+Remove the apps for	Alkalmazások eltávolítása nekik
+Removed	Eltávolítva
+Removed from startup	Eltávolítva az indításból
+Removes graphics drivers completely	Teljesen eltávolítja a grafikus illesztőprogramokat
+Removes many programs at once	Sok alkalmazást távolít el egyszerre
+Removes programs and what they leave	Eltávolítja a programokat és ami utánuk marad
+Removing {0}	{0} eltávolítása
+Removing {0}. If its own window opens, continue there.	{0} eltávolítása. Ha megnyílik a saját ablaka, ott folytasd.
+Renames many files at once	Sok fájlt nevez át egyszerre
+Repairing the Windows image	A Windows-lemezkép javítása
+Repairs	Javítások
+Repairs 3D meshes	3D-hálókat javít
+Replace	Csere
+Replace {0}?	Lecseréled ezt: {0}?
+Replaces	Lecseréli
+Replaces the Start menu	Lecseréli a Start menüt
+Reports bugs to Microsoft	Hibákat jelent a Microsoftnak
+Reset Windows Update	Windows Update visszaállítása
+Reset the firewall rules	Tűzfalszabályok visszaállítása
+Reset the network	Hálózat visszaállítása
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Visszaállítja a Winsockot és a TCP/IP-t, eltávolítja a rendszerproxyt, és üríti a DNS-gyorsítótárat. A régi hálózati beállításokat előbb fájlba menti.
+Resizes and moves partitions	Partíciókat méretez át és helyez át
+Resource Monitor	Erőforrás-figyelő
+Responsiveness	Válaszkészség
+Restart	Újraindítás
+Restart Explorer	Intéző újraindítása
+Restart into advanced startup?	Újraindítod speciális indítással?
+Restart into the BIOS?	Újraindítod a BIOS-ba?
+Restart the PC for some of these.	Néhányhoz indítsd újra a gépet.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Újraindítás a kék menübe: csökkentett mód, indítási javítás és USB-s indítás
+Restore	Visszaállítás
+Restore point	Visszaállítási pont
+Restore the network	Hálózat visszaállítása mentésből
+Restore {0} setting?|Restore {0} settings?	Visszaállítasz {0} beállítást?
+Retired 3D drawing app	Megszűnt 3D-rajzalkalmazás
+Retired VR platform	Megszűnt VR-platform
+Retired contact list	Megszűnt névjegylista
+Retired developer dashboard	Megszűnt fejlesztői irányítópult
+Retired mail app	Megszűnt levelezőalkalmazás
+Retired maps app	Megszűnt térképalkalmazás
+Retired phone link	Megszűnt telefonkapcsolat
+Retired voice assistant	Megszűnt hangsegéd
+Right away	Azonnal
+Right now	Épp most
+Right-click menu	Jobb gombos menü
+Right-click menu or open command	Jobb gombos menü vagy megnyitási parancs
+Risk	Kockázat
+Risky	Kockázatos
+Ruby language with build tools	A Ruby nyelv fordítóeszközökkel
+Rules you or your programs added are removed, programs may ask for permission again.	A te és a programjaid által hozzáadott szabályok törlődnek, a programok újra engedélyt kérhetnek.
+Runs AI models on this PC	MI-modelleket futtat ezen a gépen
+Runs AI models on your PC	MI-modelleket futtat a gépeden
+Runs Android apps	Android-alkalmazásokat futtat
+Runs Java programs	Java-programokat futtat
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Linux-eszközöket futtat a Windowson belül. A WSL 2-höz a Virtual Machine Platform is kell.
+Runs a command when files change	Parancsot futtat, amikor a fájlok változnak
+Runs a program shut off from the rest	A többitől elkülönítve futtat egy programot
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Működés közbeni chkdsk-ellenőrzést futtat a Windows meghajtóján. Ha valami csak a Windowson kívül javítható, szólunk, és semmit sem erőltetünk.
+Runs older Java programs	Régebbi Java-programokat futtat
+Runs saved project commands	Egy projekt mentett parancsait futtatja
+Runs without being installed	Telepítés nélkül fut
+Runtime for widgets	Widgetek futtatókörnyezete
+Runtimes	Futtatókörnyezetek
+RustDebloat file	RustDebloat-fájl
+RustDebloat hit an unexpected error	A RustDebloat váratlan hibába ütközött
+RustDebloat is installed	A RustDebloat telepítve van
+RustDebloat is uninstalled	A RustDebloat eltávolítva
+RustDebloat {0} is out, you have {1}.	Megjelent a RustDebloat {0}, neked a(z) {1} van meg.
+SMB Direct	SMB Direct
+SSH client	SSH-ügyfél
+SSH connection	SSH-kapcsolat
+SSH on all your devices	SSH minden eszközön
+SSH server	SSH-kiszolgáló
+SSH, files and remote windows	SSH, fájlok és távoli ablakok
+Safer JavaScript runtime	Biztonságosabb JavaScript-környezet
+Same package for 32-bit programs	Ugyanez a csomag 32 bites programokhoz
+Samsung assistant	Samsung asszisztens
+Samsung drawing community	Samsung rajzközösség
+Samsung file transfer	Samsung fájlátvitel
+Samsung notes app	Samsung jegyzetalkalmazás
+Samsung photos	Samsung fényképek
+Samsung promotion	Samsung reklám
+Samsung smart home	Samsung okosotthon
+Save	Mentés
+Save as preset	Mentés sablonként
+Save it under another name, the original stays as it is.	Mentsd más néven, az eredeti marad, ahogy van.
+Save to a file	Mentés fájlba
+Saved	Mentve
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Mentve: {0}. A címek, a DNS, a proxy és a HOSTS fájl erre áll vissza. Az Előzményekből visszavonhatod.
+Saves anything you can print as a PDF.	PDF-be ment bármit, amit ki tudsz nyomtatni.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Elmenti a gép beállításait, az eltávolított alkalmazásokat és a listából meglévőket. Nyisd meg a fájlt friss Windows-telepítés után vagy egy másik gépen, nézd át, és alkalmazd.
+Saves videos from the web	Videókat ment a webről
+Saves what is installed, and installs what is missing from a saved list	Elmenti, mi van telepítve, és egy mentett listából telepíti a hiányzókat
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Elmenti a címeket, a DNS-t, a proxyt és a HOSTS fájlt, és visszahozza őket
+Scan Windows for corruption	A Windows sérüléseinek keresése
+Scan failed	A vizsgálat meghiúsult
+Scanning this PC	A gép vizsgálata
+Scans networks and ports	Hálózatokat és portokat vizsgál
+Scheduled task	Ütemezett feladat
+Screen recording and live streaming	Képernyőfelvétel és élő közvetítés
+Screenshots and screen recording	Képernyőképek és -felvétel
+Screenshots with arrows and notes	Képernyőképek nyilakkal és megjegyzésekkel
+Screenshots, recording and quick sharing	Képernyőképek, felvétel és gyors feltöltés
+Screenshots, ruler and colour picker	Képernyőképek, vonalzó és színpipetta
+Search	Keresés
+Search finds less until the index is ready, which can take hours.	A keresés kevesebbet talál, amíg az index el nem készül, ami órákig is eltarthat.
+Search inside TIFF scans	Keresés TIFF-szkennelésekben
+Searchable command history	Kereshető parancselőzmények
+Searches inside files	Fájlok tartalmában keres
+Searches inside files very fast	Nagyon gyorsan keres fájlok tartalmában
+Secure Boot	Biztonságos rendszerindítás
+Security	Biztonság
+Select all	Összes kijelölése
+Select leftovers	Maradványok kijelölése
+Select or apply a few things first.	Előbb jelölj ki vagy alkalmazz valamit.
+Select recommended	Ajánlottak kijelölése
+Selected	Kijelölve
+Sells mobile data plans	Mobilnetes előfizetéseket árul
+Sends and tests web requests	Webes kéréseket küld és próbál ki
+Sends files to your phone over Wi-Fi	Wi-Fin küld fájlokat a telefonra
+Sends only the changed parts of files to some servers.	Egyes kiszolgálóknak csak a fájlok megváltozott részeit küldi.
+Series and films	Sorozatok és filmek
+Serves websites from this PC.	Webhelyeket szolgál ki erről a gépről.
+Service	Szolgáltatás
+Services	Szolgáltatások
+Services and tasks	Szolgáltatások és feladatok
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Egyszer kell beállítani. A Játék gomb elindítja a játékot, szünetelteti a kiválasztott alkalmazásokat, és mindent visszatesz, amikor a játék bezárul.
+Set up	Beállítás
+Sets fan speeds by temperature	Hőmérséklet szerint állítja a ventilátorokat
+Sets processor rules for apps	Processzorszabályokat ad az alkalmazásoknak
+Sets up Audient sound cards	Audient-hangkártyákat állít be
+Sets up Corsair devices	Corsair-eszközöket állít be
+Sets up Elgato button panels	Elgato-gombpaneleket állít be
+Sets up Elgato cameras	Elgato-kamerákat állít be
+Sets up Focusrite sound cards	Focusrite-hangkártyákat állít be
+Sets up Logitech mice and keyboards	Logitech egereket és billentyűzeteket állít be
+Sets up NZXT devices	NZXT-eszközöket állít be
+Sets up YubiKeys	YubiKey-kulcsokat állít be
+Sets up mechanical keyboards	Mechanikus billentyűzeteket állít be
+Sets up servers from files	Fájlokból állít be kiszolgálókat
+Settings	Gépház
+Settings for Logitech G devices	Logitech G-eszközök beállításai
+Settings for Razer devices	Razer-eszközök beállításai
+Settings for SteelSeries devices	SteelSeries-eszközök beállításai
+Settings for each game, and background apps pause while you play	Játékonkénti beállítások, és a háttéralkalmazások szünetelnek játék közben
+Settings, removed apps and apps from the catalogue	Beállítások, eltávolított alkalmazások és a katalógus alkalmazásai
+Setup packages of updates already installed.	Már telepített frissítések telepítőcsomagjai.
+Shader cache	Shader-gyorsítótár
+Shared whiteboard	Megosztott rajztábla
+Shares a folder as a web page	Weboldalként mutat egy mappát
+Sharp	Éles
+Shell Launcher	Shell Launcher
+Shell that works with tables	Táblázatokkal dolgozó parancshéj
+Short examples for commands	Rövid parancspéldák
+Shortcuts	Parancsikonok
+Show in folder	Megjelenítés a mappában
+Shows Linux windows on Windows	Linux-ablakokat mutat a Windowsban
+Shows a summary of a Git project	Egy Git-projekt összefoglalóját mutatja
+Shows and blocks each program's connections	Mutatja és tiltja a programok kapcsolatait
+Shows and controls an Android phone	Mutat és irányít egy androidos telefont
+Shows phone notifications	A telefon értesítéseit mutatja
+Shows the codes of a YubiKey	A YubiKey kódjait mutatja
+Shows the details of media files	Médiafájlok részleteit mutatja
+Shows the difference between two files	Két fájl különbségét mutatja
+Shows the night sky	Az éjszakai égboltot mutatja
+Shows the web traffic of apps	Az alkalmazások webes forgalmát mutatja
+Shows web pages inside programs	Weboldalakat mutat alkalmazásokon belül
+Shows what caused a blue screen	A kék képernyő okát mutatja
+Shows what fills the disk	Megmutatja, mi foglalja a lemezt
+Shows what fills the disk in seconds	Másodpercek alatt megmutatja, mi foglalja a lemezt
+Shows what keeps a file locked	Megmutatja, mi tart foglalva egy fájlt
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Megmutatja, honnan ered a lassú vagy akadozó kapcsolat. Ha már a routered is csomagokat veszít, a baj otthon van, nem a szolgáltatónál.
+Shows which app uses the network	Megmutatja, melyik alkalmazás használja a hálózatot
+Shows which folder is big	Megmutatja, melyik mappa nagy
+Shrinks PNG images	PNG-képeket kicsinyít
+Shrinks image files	Képfájlokat kicsinyít
+Side effect	Mellékhatás
+Side panel and built-in ad blocker	Oldalsáv és beépített hirdetésblokkoló
+Sign out and back in for some of these.	Néhányhoz jelentkezz ki, majd be.
+Sign-in part for old company programs.	Régi céges programok bejelentkezési része.
+Simple TCP/IP services	Egyszerű TCP/IP-szolgáltatások
+Simple audio recording	Egyszerű hangfelvétel
+Simple browser that blocks trackers	Egyszerű böngésző, amely blokkolja a nyomkövetőket
+Simple image editor with layers	Egyszerű képszerkesztő rétegekkel
+Simple notes on all your devices	Egyszerű jegyzetek minden eszközön
+Simple sound editor	Egyszerű hangszerkesztő
+Simple video editor	Egyszerű videószerkesztő
+Sites load a little slower the first time.	Az oldalak első alkalommal kicsit lassabban töltődnek be.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Gyorsan válaszoló kiszolgálóval az oldalak hamarabb kezdenek megnyílni. A letöltés és a játékok pingje ugyanaz marad.
+Size	Méret
+Skip the privacy questions	Az adatvédelmi kérdések kihagyása
+Skip this version	A verzió kihagyása
+Skipped	Kihagyva
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Kihagyja a TPM, a biztonságos rendszerindítás és a memória ellenőrzését. A Microsoft nem ígér frissítést az ilyen gépekre.
+Small Kubernetes on your PC	Kis Kubernetes a gépeden
+Small and simple browser	Kicsi és egyszerű böngésző
+Small helpers for developers	Kis segítők fejlesztőknek
+Small mods for Windows itself	Apró módosítások magán a Windowson
+Small, plain video player	Kicsi, egyszerű videólejátszó
+Smooth	Sima
+Snapping, shaking and Alt+Tab	Dokkolás, rázás és Alt+Tab
+Snipping Tool	Képmetsző
+Some features need a restart, you're told if so.	Néhány funkcióhoz újraindítás kell, ilyenkor szólunk.
+Some games with anti-cheat want it on.	Néhány csalásvédelmes játék bekapcsolva kéri.
+Some old company programs need it.	Néhány régi céges programnak kell.
+Something it depends on couldn't be installed.	Nem sikerült telepíteni valamit, amitől függ.
+Something went wrong	Valami elromlott
+Sorts and previews fonts	Betűtípusokat rendez és mutat
+Sorts large photo collections	Nagy fotógyűjteményeket rendez
+Sound	Hang
+Sound Recorder	Hangrögzítő
+Sound enhancer with an equaliser	Javítja a hangot, hangszínszabályzóval
+Sound library some games ask for	Hangkönyvtár, amelyet néhány játék kér
+Sound recording and editing	Hangfelvétel és -szerkesztés
+Source	Forrás
+Space bar previews a file	A szóköz előnézetet mutat a fájlról
+Speeds up	Gyorsít
+Splits and joins PDFs	PDF-eket darabol és fűz össze
+Splits the terminal into panes	Panelekre osztja a terminált
+Sports	Sport
+Standard and scientific calculator	Általános és tudományos számológép
+Start	Start
+Start and search	Start és keresés
+Start menu layout and where search looks	A Start menü elrendezése, és hogy hol keres
+Start menu shortcut	Parancsikon a Start menüben
+Start over	Újrakezdés
+Start over?	Újrakezded?
+Starting	Indítás
+Starting {0} {1}	{0} {1} indítása
+Starts a service that listens on port 80.	A 80-as porton figyelő szolgáltatást indít.
+Starts the Windows time service and gets the time from its server right away.	Elindítja a Windows időszolgáltatását, és azonnal lekéri az időt a kiszolgálójától.
+Starts the game the same way, without opening RustDebloat.	Ugyanúgy indítja a játékot, a RustDebloat megnyitása nélkül.
+Starts with Windows	A Windowszal indul
+Startup	Indítás
+Startup and sign-in	Indítás és bejelentkezés
+Startup entry	Indítási bejegyzés
+Startup folder	Indítópult mappa
+Startup impact	Indítási hatás
+Startup impact is up to date	Az indítási hatás naprakész
+Startup time	Indítási idő
+Startup, services and permissions	Indítás, szolgáltatások és engedélyek
+Startup, sleep, disk and remote access	Indítás, alvás, lemez és távoli elérés
+Status	Állapot
+Steadies video with gyro data	Giroszkópadatokkal stabilizálja a videót
+Steam game	Steam-játék
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	A Steam eltávolítója a(z) {0} telepített játékot is törli. Ami mentés nincs a felhőben, vele együtt elvész.
+Sticky Notes	Cetlik
+Stop after this one	Leállítás ez után
+Stop protecting	Védelem megszüntetése
+Stop waiting	Ne várjon tovább
+Stopping after this one	Leáll ez után
+Stops the print service, deletes the waiting documents and starts it again.	Leállítja a nyomtatási szolgáltatást, törli a várakozó dokumentumokat, és újraindítja.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Leállítja a frissítési szolgáltatásokat, félreteszi a letöltési és az aláírási mappát, majd újraindítja a szolgáltatásokat. A Windows mindkét mappát újra létrehozza.
+Store	Store
+Store app	Store-alkalmazás
+Store apps	Store-alkalmazások
+Streams games from another PC	Játékot közvetít egy másik gépről
+Streams music	Online zene
+Streams music from free sources	Zene ingyenes forrásokból
+Streams music in high quality	Online zene magas minőségben
+Streams your own films at home	A filmjeid otthon minden képernyőn
+Strong	Erős
+Studio tool for 2D animation	Stúdióeszköz 2D-animációhoz
+Subversion in the right-click menu	Subversion a jobb gombos menüben
+Suggested for removal	Eltávolításra javasolt
+Suggested for this PC	Javaslatok ehhez a géphez
+Suggestions for this PC, picked from its hardware and what you use	Javaslatok ehhez a géphez, a hardver és a használatod alapján
+Surface device settings	Surface-eszközök beállításai
+Switches between Node.js versions	Node.js-verziók között vált
+Switches between tool versions	Eszközverziók között vált
+Switches light and dark by the hour	Napszak szerint vált világos és sötét téma között
+Switches speakers with a shortcut	Billentyűparanccsal vált hangszórót
+Synchronise the clock	Óra szinkronizálása
+Syncs files with a company server. No use at home.	Fájlokat szinkronizál egy céges kiszolgálóval. Otthon nincs haszna.
+Syncs folders between devices without a cloud	Felhő nélkül szinkronizál mappákat eszközök között
+Syncs with your own server	A saját kiszolgálóddal szinkronizál
+Sysmon	Sysmon
+System	Rendszer
+System Information	Rendszerinformáció
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Lecserélt rendszerfájlok. A DISM-et használja, 5-20 percig tart.
+System monitor in the terminal	Rendszerfigyelő a terminálban
+System properties	Rendszertulajdonságok
+System registry	Rendszerszintű beállításjegyzék
+System registry, 32-bit	Rendszerszintű beállításjegyzék, 32 bites
+TFTP client	TFTP-ügyfél
+Tabs live in a side bar with spaces	Lapok oldalt, terekkel
+Tabs, panels and shortcuts are all adjustable	Lapok, panelek és billentyűk, teljesen átszabhatók
+Takes	Időtartam
+Takes about a minute. Last one: {0}	Körülbelül egy perc. Legutóbbi: {0}
+Takes about a minute. Settings can be undone without it.	Körülbelül egy perc. A beállítások nélküle is visszavonhatók.
+Takes effect	Érvénybe lép
+Task Manager with far more detail	Feladatkezelő sokkal több részlettel
+Task automation	Feladatok automatizálása
+Taskbar	Tálca
+Taskbar buttons, windows and notifications	A tálca gombjai, ablakok és értesítések
+Taskbar shortcut	Parancsikon a tálcán
+Taskbar, Start and window switcher in Rust	Tálca, Start és ablakváltó Rustban
+Taskbars and wallpapers for several monitors	Tálcák és háttérképek több monitorhoz
+Tasks for teams	Feladatok csapatoknak
+Teaches programming to children	Programozni tanítja a gyerekeket
+Team chat sorted by topic	Csapatcsevegés témák szerint
+Team chat you can host yourself	Csapatcsevegés a saját kiszolgálódon
+Teams (personal)	Teams (személyes)
+Technical details	Műszaki részletek
+Telegram client with extra options	Telegram-kliens további beállításokkal
+Tells you if a Windows update turns something back on.	Szól, ha egy Windows-frissítés visszakapcsol valamit.
+Telnet client	Telnet-ügyfél
+Temperatures, fans and voltages	Hőmérsékletek, ventilátorok és feszültségek
+Temperatures, voltages and fans	Hőmérsékletek, feszültségek és ventilátorok
+Temporary files	Ideiglenes fájlok
+Terminal and files over SSH	Terminál és fájlok SSH-n
+Terminal drawn by the graphics card	Terminál, amelyet a videokártya rajzol
+Terminal editor that works without setup	Terminálos szerkesztő, beállítás nélkül is működik
+Terminal with AI and blocks	Terminál MI-vel és blokkokkal
+Terminal with add-ons	Terminál bővítményekkel
+Terminal with tabs	Terminál lapokkal
+Terminal with tabs and SSH	Terminál lapokkal és SSH-val
+Terminal with tabs and splits	Terminál lapokkal és panelekkel
+Tessellation	Tesszelláció
+Test	Teszt
+Test again	Teszt újra
+Tests stability under full load	Teljes terhelésen próbálja a stabilitást
+Tests the graphics card under full load	Teljes terhelésen próbálja a videokártyát
+Tests web APIs	Webes API-kat próbál ki
+Tests web APIs, works offline	Webes API-kat próbál ki, internet nélkül is működik
+Tests your router, the internet and any address you type	Teszteli a routeredet, az internetet és bármelyik beírt címet
+Text and interface size	Szöveg és felület mérete
+Text editor	Szövegszerkesztő
+Text editor with tabs	Szövegszerkesztő lapokkal
+Text editor you can reprogram	Szövegszerkesztő, amelyet átprogramozhatsz
+Texture filtering	Textúraszűrés
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	A gép BIOS-a nem nyitható meg a Windowsból. Használd az induláskor mutatott billentyűt.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Az Edge eltávolítója {0} kóddal leállt, az Edge még megvan.
+The ISO is ready	Az ISO elkészült
+The NVIDIA driver refused the change (code {0}).	Az NVIDIA-illesztőprogram elutasította a módosítást (kód: {0}).
+The NVIDIA driver wants administrator rights for this.	Az NVIDIA-illesztőprogram ehhez rendszergazdai jogokat kér.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	A OneDrive eltávolítója {0} kódot adott vissza, de a OneDrive még telepítve van.
+The PC has to restart before this can be installed.	A telepítés előtt újra kell indítani a gépet.
+The PC restarts 30 seconds after you confirm. Save your work first.	A gép a megerősítés után 30 másodperccel újraindul. Előbb mentsd a munkádat.
+The PC restarts in 30 seconds	A gép 30 másodperc múlva újraindul
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	A WinGet katalógusa nem érhető el. Ha ez ismétlődik, használd a WinGet újratelepítése lehetőséget a Funkciók és javítás alatt.
+The Windows 10 menu, your own programs and lines you don't need	A Windows 10 menüje, a saját programjaid és a felesleges sorok
+The Windows image is healthy.	A Windows lemezképe ép.
+The Windows image was repaired.	A Windows lemezképe kijavítva.
+The administrator part stopped early (code {0}).	A rendszergazdai rész idő előtt leállt (kód: {0}).
+The app loads a little slower the first time.	Az alkalmazás első alkalommal kicsit lassabban tölt be.
+The base for WSL 2 and Android emulators.	A WSL 2 és az Android-emulátorok alapja.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Maga a böngésző tűnik el. A WebView2 marad, a könyvjelzők és jelszavak a lemezen maradnak.
+The browser that comes with Windows	A Windows saját böngészője
+The built-in Remote Desktop stays	A beépített Távoli asztal marad
+The classic music player	A klasszikus zenelejátszó
+The commands mount, showmount and nfsadmin.	A mount, showmount és nfsadmin parancsok.
+The disk is full.	A lemez megtelt.
+The download address answered with error {0}.	A letöltési cím {0} hibával válaszolt.
+The download broke off, error {0}. Check the internet connection.	A letöltés megszakadt, hiba: {0}. Ellenőrizd az internetkapcsolatot.
+The download broke off. Check the internet connection.	A letöltés megszakadt. Ellenőrizd az internetkapcsolatot.
+The downloaded archive couldn't be opened.	Nem sikerült megnyitni a letöltött archívumot.
+The downloaded file didn't pass the security check, so it wasn't opened.	A letöltött fájl nem ment át a biztonsági ellenőrzésen, ezért nem nyitottuk meg.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	A letöltött fájl nem az, amelyet ellenőriztünk, ezért nem nyitottuk meg. Lehet, hogy a kiadó épp most frissítette, próbáld később.
+The driver goes back to how it was before RustDebloat.	Az illesztőprogram visszaáll arra, ami a RustDebloat előtt volt.
+The driver is set up for speed.	Az illesztőprogram sebességre van állítva.
+The driver is set up for the best picture.	Az illesztőprogram a legjobb képre van állítva.
+The driver uses its own values.	Az illesztőprogram a saját értékeit használja.
+The extras in Edge, Chrome, Brave and Firefox	Az Edge, a Chrome, a Brave és a Firefox extrái
+The first measurement, from {0}, is replaced by how the PC is now.	Az első mérést ({0}) felváltja a gép mostani állapota.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Az első rész mindig működik. A többi akkor, ha a játékot a Játék gombbal vagy a parancsikonnal indítod, és a bezárásával véget ér.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	A(z) {0} mappát nem rendszergazda hozta létre. Nézd meg, mi van benne, és töröld.
+The game goes first when background apps want the processor too.	A játéké az elsőbbség, ha a háttéralkalmazások is a processzort kérik.
+The graphics driver didn't answer.	A grafikus illesztőprogram nem válaszolt.
+The graphics driver refused the change (code {0}).	A grafikus illesztőprogram elutasította a módosítást (kód: {0}).
+The group that DirectPlay belongs to.	A csoport, amelyhez a DirectPlay tartozik.
+The history is kept, so you can still undo your settings if you install it again.	Az előzmények megmaradnak, így újratelepítés után is visszavonhatod a beállításaidat.
+The leftover record is damaged	A maradványok naplója sérült
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	A lista kiürül. A beállításaid maradnak, ahogy vannak, és a saját oldalukon továbbra is visszavonhatók.
+The list opens by itself in a few seconds.	A lista néhány másodperc múlva magától megnyílik.
+The most customizable file manager	A legtöbb beállítást kínáló fájlkezelő
+The most frames a game may draw per second	Legfeljebb ennyi képkocka másodpercenként
+The most widely used browser	A legtöbbet használt böngésző
+The new ISO file isn't complete.	Az új ISO-fájl nem teljes.
+The newest Node.js	A legújabb Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	A legújabb kiadás a projekt oldaláról töltődik le, összevetjük az ottani ellenőrzőösszeggel, majd elindul.
+The newest versions are installed. Installing means you accept each app's licence terms.	A legújabb verziók települnek. A telepítéssel elfogadod az alkalmazások licencfeltételeit.
+The old F8 menu, registry backup, restart into the BIOS	A régi F8 menü, a beállításjegyzék mentése, újraindítás a BIOS-ba
+The old page for printers and connected devices	A nyomtatók és csatlakoztatott eszközök régi oldala
+The old player from Windows 7. Some games open their videos with it.	A Windows 7 régi lejátszója. Néhány játék ezzel nyitja meg a videóit.
+The old script editor. No longer developed.	A régi szkriptszerkesztő. Már nem fejlesztik.
+The old settings window with every classic page	A régi beállítóablak minden klasszikus oldallal
+The old uninstall list	A régi eltávolítási lista
+The open source base of Chrome	A Chrome nyílt alapja
+The part of the NFS client that connects drives.	Az NFS-ügyfél meghajtókat csatlakoztató része.
+The plan file changed after permission was given, stopped for safety.	A tervfájl az engedély megadása után megváltozott, biztonsági okból leálltunk.
+The program is open. Close it and try again.	A program nyitva van. Zárd be, és próbáld újra.
+The program is open. Close it before removing.	A program nyitva van. Zárd be az eltávolítás előtt.
+The program is open. It is skipped unless you close it.	A program nyitva van. Kimarad, ha nem zárod be.
+The program no longer appears to be installed.	Úgy tűnik, a program már nincs telepítve.
+The program stays, it just won't start with Windows.	A program marad, csak nem indul el a Windowszal.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	A kiadó visszavonta ezt a verziót, az újat pedig a WinGet még nem ismeri. Próbáld néhány nap múlva.
+The same as Suggested for this PC on Home	Ugyanaz, mint a Javaslatok ehhez a géphez a Kezdőlapon
+The settings you applied stay as they are. To turn them back, undo them in History first.	Az alkalmazott beállítások maradnak, ahogy vannak. Ha vissza akarod állítani őket, előbb vond vissza az Előzményekben.
+The ssh and scp commands for connecting to servers.	Az ssh és scp parancsok kiszolgálókhoz csatlakozáshoz.
+The sync app goes. Your OneDrive folder and its files stay.	A szinkronizáló alkalmazás tűnik el. A OneDrive mappád és a fájljai maradnak.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Az eltávolító {0} kóddal bezárult, de a program még telepítve van. Ha nem te szakítottad meg, zárd be a programot, és próbáld újra.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Az eltávolító 10 perc alatt nem végzett, lehet, hogy még fut.
+The uninstaller said it was done but Edge is still there.	Az eltávolító késznek jelezte magát, de az Edge még megvan.
+The update history list in Settings starts empty. Installed updates stay.	A Gépház frissítési előzményei üresen indulnak. A telepített frissítések maradnak.
+The whole folder goes to the Recycle Bin: {0}	Az egész mappa a Lomtárba kerül: {0}
+Then you pick which of its leftovers to delete.	Utána kiválasztod, mely maradványait töröljük.
+There is no NVIDIA driver on this PC.	Ezen a gépen nincs NVIDIA-illesztőprogram.
+There is no internet connection.	Nincs internetkapcsolat.
+There is no version of it for this PC.	Ehhez a géphez nincs belőle verzió.
+There isn't enough memory.	Nincs elég memória.
+They are answered with no.	A válasz rájuk nem lesz.
+Things that interrupt games or affect frame rate	Ami megszakítja a játékot vagy hat a képkockaszámra
+This PC	Ez a gép
+This doesn't bring back removed apps.	Ez nem hozza vissza az eltávolított alkalmazásokat.
+This isn't a RustDebloat file.	Ez nem RustDebloat-fájl.
+This isn't a Windows 10 or 11 install ISO.	Ez nem Windows 10 vagy 11 telepítő ISO.
+This isn't a network backup of RustDebloat.	Ez nem a RustDebloat hálózati mentése.
+This isn't a program list of RustDebloat.	Ez nem a RustDebloat programlistája.
+This name is already in the list.	Ez a név már szerepel a listában.
+This program can't be added.	Ez a program nem adható hozzá.
+This wasn't set with RustDebloat, so it stays.	Ezt nem a RustDebloat állította be, ezért marad.
+Thumbnail cache	Miniatűrök gyorsítótára
+Thunderbird with extra fixes	Thunderbird további javításokkal
+Tiles windows by itself	Magától egymás mellé rendezi az ablakokat
+Tiling window manager by shortcut	Billentyűparancsokkal rendez el ablakokat
+Time zone and internet time	Időzóna és internetes idő
+Timed out	Időtúllépés
+Tiny and quick PDF reader	Pici és gyors PDF-olvasó
+Tips	Tippek
+To be deleted from disk	Törlődik a lemezről
+To-do list	Teendőlista
+To-do list on all your devices	Teendőlista minden eszközön
+To-do list with time tracking	Teendőlista időméréssel
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	A holnap Chrome-ja, ingatag lehet
+Tools	Eszközök
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Eszközök: DNS sebessége, ping, HOSTS fájl, hálózati mentés, programlista és Windows ISO
+Tor Browser's protection without the Tor network	A Tor Browser védelme a Tor hálózat nélkül
+Torrent client with add-ons	Torrentkliens bővítményekkel
+Torrent client without ads	Torrentkliens hirdetések nélkül
+Traffic priorities for server network cards.	Forgalmi prioritások kiszolgálói hálózati kártyákhoz.
+Translates selected text and screenshots	Lefordítja a kijelölt szöveget és a képernyőképeket
+Translates text	Szöveget fordít
+Translator	Fordító
+Travel	Utazás
+Try again	Próbáld újra
+Tunes laptop processors	Laptop-processzorokat hangol
+Turn off	Kikapcsolás
+Turn off again	Kikapcsolás újra
+Turn off full screen optimisations	Teljes képernyős optimalizálás kikapcsolása
+Turn off {0}	{0} kikapcsolása
+Turn off {0} feature|Turn off {0} features	{0} funkció kikapcsolása
+Turn off {0} program|Turn off {0} programs	{0} program kikapcsolása
+Turn on	Bekapcsolás
+Turn on {0}	{0} bekapcsolása
+Turn on {0} feature|Turn on {0} features	{0} funkció bekapcsolása
+Turn on {0} program|Turn on {0} programs	{0} program bekapcsolása
+Turned back on: {0}	Visszakapcsolva: {0}
+Turning off	Kikapcsolás folyamatban
+Turning on	Bekapcsolás folyamatban
+Turning the watch off	A figyelés kikapcsolása
+Turning the watch on	A figyelés bekapcsolása
+Turns in-game chat into text	Szöveggé alakítja a játékon belüli csevegést
+Turns off ads and telemetry, nothing you use daily goes missing.	Kikapcsolja a hirdetéseket és a telemetriát, semmi sem tűnik el, amit naponta használsz.
+Turns off interruptions, recording and background work during games.	Kikapcsolja a megszakításokat, a felvételt és a háttérmunkát játék közben.
+Turns speech into text on your PC	A gépeden alakítja szöveggé a beszédet
+Twitch chat client	Twitch-csevegőkliens
+Two-step codes with a backup	Kétlépcsős bejelentkezési kódok mentéssel
+Type	Típus
+Type a site name, or an address and a name.	Írd be egy webhely nevét, vagy egy címet és egy nevet.
+Type the address in numbers, for example 9.9.9.9.	Számokkal írd be a címet, például 9.9.9.9.
+Types long text from a short word	Rövid szóból hosszú szöveget ír
+Types saved texts for you	Beírja helyetted a mentett szövegeket
+Types what you say	Leírja, amit mondasz
+Undo	Visszavonás
+Undo all	Összes visszavonása
+Undo {0} setting|Undo {0} settings	{0} beállítás visszavonása
+Undo: {0}	Visszavonás: {0}
+Undoing	Visszavonás folyamatban
+Undone	Visszavonva
+Unexpected location	Váratlan hely
+Unexpected location, left alone: {0}	Váratlan hely, érintetlenül hagyva: {0}
+Unexpected uninstall command: {0}	Váratlan eltávolítási parancs: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Eltávolítás
+Uninstall RustDebloat	RustDebloat eltávolítása
+Uninstall apps	Alkalmazások eltávolítása
+Uninstall {0}	{0} eltávolítása
+Uninstall {0} app|Uninstall {0} apps	{0} alkalmazás eltávolítása
+Uninstaller	Eltávolító
+Uninstaller is outside Program Files: {0}	Az eltávolító a Program Files mappán kívül van: {0}
+Uninstaller isn't where expected: {0}	Az eltávolító nincs a várt helyen: {0}
+Uninstalling	Eltávolítás folyamatban
+Unity game engine versions	A Unity játékmotor verziói
+Unix and Linux computers print through this PC.	Unix- és Linux-gépek ezen a gépen át nyomtatnak.
+Unknown	Ismeretlen
+Unknown cleanup	Ismeretlen tisztítás
+Unknown program: {0}	Ismeretlen program: {0}
+Unlimited	Korlátlan
+Unselect all	Összes kijelölés törlése
+Unselect leftovers	Maradványok kijelölésének törlése
+Update	Frissítés
+Update RustDebloat to {0}	RustDebloat frissítése erre: {0}
+Update available	Frissítés érhető el
+Update to {0}	Frissítés erre: {0}
+Update watch	Frissítésfigyelő
+Update {0}	{0} frissítése
+Update {0} app|Update {0} apps	{0} alkalmazás frissítése
+Updates	Frissítések
+Updates drivers on Dell PCs	Frissíti a Dell gépek illesztőprogramjait
+Updates drivers on Lenovo PCs	Frissíti a Lenovo gépek illesztőprogramjait
+Updates kept to send to other PCs.	Más gépeknek küldésre félretett frissítések.
+Updating RustDebloat	RustDebloat frissítése
+Updating apps	Alkalmazások frissítése
+Updating {0}	{0} frissítése
+Use the fast graphics card	A gyors videokártya használata
+Use the same switch, or Undo in History.	Használd ugyanezt a kapcsolót, vagy a Visszavonást az Előzményekben.
+Use this DNS	Ennek a DNS-nek a használata
+Used by Git for very large repositories.	A Git használja nagyon nagy tárolókhoz.
+Used to load firmware onto routers.	Firmware routerekre töltéséhez használják.
+User accounts	Felhasználói fiókok
+User registry	Felhasználói beállításjegyzék
+VPN	VPN
+VPN client of AirVPN	Az AirVPN VPN-kliense
+VPN on your own server	VPN a saját kiszolgálódon
+VPN with a free plan	VPN ingyenes csomaggal
+VPN without an account	VPN fiók nélkül
+VPN without an e-mail address	VPN e-mail-cím nélkül
+VS Code without Microsoft telemetry	VS Code a Microsoft telemetriája nélkül
+VS Code-based editor with AI	VS Code-alapú szerkesztő MI-vel
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	A Valorant csalásvédelme. Ha ez ki van kapcsolva, a játék lehet, hogy nem indul el.
+Values it changes	Módosított értékek
+Values restored by undo	Visszavonáskor visszaállított értékek
+Values that will change	Megváltozó értékek
+Vector animation	Vektoros animáció
+Vector drawing	Vektoros rajz
+Version	Verzió
+Version control	Verziókezelés
+Version control that works with Git	Verziókezelés, amely a Gittel is működik
+Version {0}	{0} verzió
+Version {0}, you have {1}	{0} verzió, neked a(z) {1} van meg
+Very fast Python package manager	Nagyon gyors Python-csomagkezelő
+Very fast image viewer	Nagyon gyors képmegjelenítő
+Very fast text editor	Nagyon gyors szövegszerkesztő
+Very large	Nagyon nagy
+Video	Videó
+Video editor	Videoszerkesztő
+Video meetings	Videómegbeszélések
+Video meetings without an account	Videómegbeszélések fiók nélkül
+Video player	Videólejátszó
+Video player driven by the keyboard	Billentyűzettel irányított videólejátszó
+Video player that remembers every setting	Videólejátszó, amely minden beállításra emlékszik
+Video player with many settings	Videólejátszó sok beállítással
+Videos	Videók
+Views and edits databases	Adatbázisok megtekintése és szerkesztése
+Views and sorts almost every image format	Szinte minden képet megmutat és rendez
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuális gépek fájlokból
+Virtual machines from the command line	Virtuális gépek a parancssorból
+VirtualBox and VMware get slower and some anti-cheats complain.	A VirtualBox és a VMware lassabb lesz, és néhány csalásvédelem panaszkodik.
+VirtualBox and VMware get slower while it's on.	A VirtualBox és a VMware lassabb, amíg be van kapcsolva.
+Virtualization	Virtualizáció
+Voice servers with low delay	Hangszerverek kis késéssel
+Voice, text and screen sharing with friends	Hang, szöveg és képernyőmegosztás barátokkal
+Voicemeeter with the most channels	A legtöbb csatornás Voicemeeter
+Volume for each program from the tray	Minden program hangereje az értesítési területről
+WMIC command	WMIC parancs
+Waiting	Várakozás
+Waiting for the Windows permission prompt	Várakozás a Windows engedélykérésére
+WannaCry spread through this. Turn it off again once you're done.	Ezen át terjedt a WannaCry. Ha végeztél, kapcsold ki újra.
+Warmer screen colours at night	Melegebb képernyőszínek éjszaka
+Watch films in sync with friends	Filmek a barátokkal, egy időben
+Watch is off	A figyelés ki van kapcsolva
+Watch is on	A figyelés be van kapcsolva
+Watches the health of drives	Figyeli a meghajtók egészségét
+Weather	Időjárás
+Web server (IIS)	Webkiszolgáló (IIS)
+Web-based mail with ads	Webes levelezés hirdetésekkel
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Úgy tűnik, a WebView2 is eltűnt. Ha néhány alkalmazás nem nyílik meg, telepítsd újra a microsoft.com oldalról.
+Webcam app	Webkamera-alkalmazás
+What Windows and Microsoft apps collect about you	Amit a Windows és a Microsoft alkalmazásai gyűjtenek rólad
+What it does	Mit csinál
+What it's for	Mire való
+What this PC's BIOS is set to, and a restart straight into it	Hogyan van beállítva a gép BIOS-a, és újraindítás egyenesen bele
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Amit választasz, a Lomtárba kerül, a hely az ürítésekor szabadul fel.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Ami itt van, azt semmi sem jelöli ki, távolítja el vagy módosítja, és a tisztítás is békén hagyja ezeket a mappákat. Hozzáadáshoz kapcsold be a Védelmet egy alkalmazás vagy beállítás részleteinél. A programok saját eltávolítója nem ismeri ezt a listát.
+What's new	Újdonságok
+When GitHub is busy, you see when to try again and new versions are still found	Ha a GitHub foglalt, látod, mikor próbálhatod újra, és az új verziókat így is megtalálja
+When and how updates arrive	Mikor és hogyan érkeznek a frissítések
+When removed	Eltávolításkor
+When turned off	Kikapcsoláskor
+When turned on	Bekapcsoláskor
+Whether frames wait for the screen	A képkockák várnak-e a képernyőre
+Whether the card may slow down during a game	Lassulhat-e a kártya játék közben
+Which program uses the CPU, disk and network	Melyik program használja a CPU-t, a lemezt és a hálózatot
+While you play	Játék közben
+Whiteboard for teaching	Rajztábla órákhoz
+Whole Windows shell in Rust: taskbar, files, search	Teljes Windows-felület Rustban: tálca, fájlok, keresés
+Widget content	Widgettartalom
+Widget panel	Widgetpanel
+Widget platform	Widgetplatform
+Widgets	Widgetek
+Wikipedia without internet	Wikipédia internet nélkül
+Will be applied	Alkalmazásra kerül
+Will be cleaned	Megtisztítjuk
+Will be installed	Telepítésre kerül
+Will be removed	Eltávolításra kerül
+Will be removed from startup	Kikerül az indításból
+Will be turned off	Kikapcsolásra kerül
+Will be turned on	Bekapcsolásra kerül
+Will be undone	Visszavonásra kerül
+Will be updated	Frissítésre kerül
+Win+G panel and clip recording	Win+G panel és klipfelvétel
+Win+Shift+S relies on it	A Win+Shift+S ezen múlik
+WinGet isn't on this PC	A WinGet nincs ezen a gépen
+WinGet isn't on this PC.	A WinGet nincs ezen a gépen.
+WinGet stopped with error {0}.	A WinGet {0} hibával leállt.
+WinGet, Microsoft's app catalogue	WinGet, a Microsoft alkalmazáskatalógusa
+Window for Git	Ablak a Githez
+Window for Kubernetes	Ablak a Kuberneteshez
+Window for MongoDB	Ablak a MongoDB-hez
+Window for MySQL	Ablak a MySQL-hez
+Window for Neovim with smooth scrolling	Ablak a Neovimhoz, sima görgetéssel
+Window for PostgreSQL	Ablak a PostgreSQL-hez
+Window for Syncthing	Ablak a Syncthinghez
+Window for WinGet and other package managers	Ablak a WinGethez és más csomagkezelőkhöz
+Window for yt-dlp	Ablak a yt-dlp-hez
+Window layouts, colour picker, key remapping	Ablakelrendezések, színpipetta, billentyűk átosztása
+Windows 10 look	Windows 10 kinézet
+Windows 10 or 11 ISO	Windows 10 vagy 11 ISO
+Windows Firewall	Windows tűzfal
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Régi Windows Media Player
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Linuxos Windows-alrendszer (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	A Windows nem tudta letölteni a szükséges fájlokat. Ellenőrizd az internetkapcsolatot, és hogy a Windows Update nincs-e kikapcsolva.
+Windows couldn't open this ISO file.	A Windows nem tudta megnyitni ezt az ISO-fájlt.
+Windows default: {0}	Windows-alapérték: {0}
+Windows didn't accept the change	A Windows nem fogadta el a módosítást
+Windows didn't list its features.	A Windows nem sorolta fel a funkcióit.
+Windows didn't remove it	A Windows nem távolította el
+Windows didn't say where your personal folders are, so nothing was deleted.	A Windows nem mondta meg, hol vannak a személyes mappáid, ezért semmi sem törlődött.
+Windows doesn't allow this account name.	A Windows nem engedélyezi ezt a fióknevet.
+Windows doesn't start the game on the power saving one.	A Windows nem a takarékos kártyán indítja a játékot.
+Windows feature	Windows-funkció
+Windows forgets the site addresses it remembered and asks for them again.	A Windows elfelejti a megjegyzett webcímeket, és újra lekéri őket.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	A Windows még nem mért bejelentkezést. Indítsd újra a gépet, és próbáld újra.
+Windows installs with fewer questions and is already set up at the first sign-in.	A Windows kevesebb kérdéssel települ, és az első bejelentkezéskor már be van állítva.
+Windows introduction	Windows-bemutató
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	A Windows újra másolatot tart a beállításjegyzékről a System32\config\RegBack mappában. 2018 óta alapból ki van kapcsolva.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	A Windows itt néz körül, mielőtt a DNS-t kérdezné. Írj be egy webhelyet a letiltásához, vagy egy címet és egy nevet.
+Windows may ask for permission again for some of them.	A Windows néhányhoz újra engedélyt kérhet.
+Windows may download the files it needs from Windows Update.	A Windows a szükséges fájlokat a Windows Update-ből töltheti le.
+Windows music and video player	A Windows zene- és videolejátszója
+Windows search reads the text in scanned fax and TIFF files.	A Windows keresése elolvassa a beolvasott faxok és TIFF-fájlok szövegét.
+Windows settings	Windows-beállítások
+Windows startup	Windows-indítás
+Windows temp folder	A Windows ideiglenes mappája
+Windows throws the index away and builds it again in the background.	A Windows eldobja az indexet, és a háttérben újra felépíti.
+Windows troubleshooters use it	A Windows hibaelhárítói használják
+Windows turned these back on: {0}.	A Windows visszakapcsolta ezeket: {0}.
+Windows will ask for permission once.	A Windows egyszer fog engedélyt kérni.
+With side effects	Mellékhatásokkal
+Without it Minecraft and Game Pass games won't open	Nélküle a Minecraft és a Game Pass játékai nem nyílnak meg
+Without it games with Xbox sign-in can't open invites	Nélküle az Xbox-bejelentkezéses játékok nem tudnak meghívót megnyitni
+Won't work without it: {0}.	Nem működik nélküle: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, licenc kell hozzá
+Work Folders	Munkahelyi mappák
+Work and personal meetings	Munkahelyi és személyes értekezletek
+Works on several Git branches at once	Egyszerre több Git-ágon dolgozik
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Érdemes formázás vagy hálózati beállítások próbálgatása előtt megcsinálni, hogy ne kelljen újra beírni őket.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Írd egy USB-meghajtóra, és arról indítsd a gépet. A telepítő csak az ott kiválasztott lemezt törli.
+Writes change lists from Git	A Gitből változáslistát ír
+Writes every program start and connection to the event log.	Minden programindítást és kapcsolatot az eseménynaplóba ír.
+Writes images to USB and SD cards	Lemezképeket ír pendrive-ra és SD-kártyára
+Writes sheet music	Kottát ír
+Writes systems for Raspberry Pi	Rendszereket ír Raspberry Pi-hez
+Writing for studies and research	Írás iskolához és kutatáshoz
+Written in Rust	Rustban íródott
+XMPP chat client	XMPP-kliens
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox-játékok vannak telepítve: az Xbox alkalmazásai és szolgáltatásai maradnak
+Xbox in-game overlay	Xbox játékon belüli réteg
+Xbox in-game windows	Xbox játékon belüli ablakok
+Xbox sign-in	Xbox-bejelentkezés
+Xbox speech to text	Xbox beszéd szöveggé alakítása
+Yes	Igen
+You added this game	Ezt a játékot te adtad hozzá
+You already have a preset with this name.	Már van ilyen nevű sablonod.
+You can change it later in Options.	Később módosíthatod a Beállításokban.
+You can find it in the Start menu. It tells you when a new version is out.	A Start menüben találod. Szól, ha új verzió jelenik meg.
+You cancelled it, or permission wasn't given.	Megszakítottad, vagy nem kapott engedélyt.
+You cancelled, the program is still installed.	Megszakítottad, a program még telepítve van.
+You have Xbox games installed, they need this.	Xbox-játékaid vannak telepítve, nekik ez kell.
+You have a printer set up, it would stop printing.	Van beállított nyomtatód, nem tudna nyomtatni.
+You have the newest version.	A legújabb verziód van.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Neked {0} van meg. Az új a GitHubról töltődik le, összevetjük az ottani ellenőrzőösszeggel, és ennek a helyén nyílik meg.
+You play games: the gaming settings are in	Játszol: a játékbeállítások benne vannak
+You stopped it. The rest wasn't installed.	Leállítottad. A többi nem települt.
+You stopped waiting, the uninstaller may still be running.	Nem vártál tovább, az eltávolító lehet, hogy még fut.
+YouTube Music in its own window	YouTube Music saját ablakban
+YouTube without ads or an account	YouTube hirdetések és fiók nélkül
+Your DNS	A te DNS-ed
+Your HOSTS file is a very long list. Edit it in Notepad instead.	A HOSTS fájlod nagyon hosszú lista. Inkább a Jegyzettömbben szerkeszd.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	A címek, a DNS, a proxy és a HOSTS fájl egyetlen fájlba kerül. Később itt nyisd meg a visszaállításhoz.
+Your devices in one private network	Az eszközeid egy magánhálózaton
+Your files are no longer backed up to the cloud.	A fájljaidról többé nem készül felhőmentés.
+Your files are still there: {0}	A fájljaid még megvannak: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	A gyártód nem ír le módszert arra, hogyan tehető meg a Windowsból. Az erőltetés után a gép lehet, hogy nem indul el, ezért a RustDebloat csak olvas.
+Your own	Sajátok
+Your own film library on every device	A filmjeid bármely eszközön
+Your own plan comes back when the game closes.	A saját sémád visszatér, amikor a játék bezárul.
+Your own programs in the menu	Saját programjaid a menüben
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Saját programjaid a jobb gombos menüben. A Windows 11-ben a További lehetőségek megjelenítése alatt vannak, hacsak nem a klasszikus menüt használod.
+Your own shortcuts and small scripts	Saját billentyűparancsok és kis szkriptek
+Your preset, {0}	A sablonod, {0}
+Your router	A routered
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	A(z) {0} mappád a OneDrive-on belül van. Előbb állítsd le a mentést a OneDrive beállításaiban, hogy a fájlok visszakerüljenek a helyükre.
+Zig language	A Zig nyelv
+Zooms and draws during presentations	Bemutató közben nagyít és rajzol
+adb and fastboot for Android	adb és fastboot Androidhoz
+already {0}	már {0}
+and {0} more	és még {0}
+automatic	automatikus
+checking	ellenőrzés
+delayed	késleltetett
+disk cleanup	lemeztisztítás
+driver default	az illesztőprogram alapértéke
+empty	üres
+example.com, or 192.168.1.5 nas	example.com, vagy 192.168.1.5 nas
+high	magas
+jitter {0}	jitter {0}
+low	alacsony
+manual	kézi
+measuring	mérés
+medium	közepes
+no answer	nincs válasz
+none	nincs
+not noticeable	nem észrevehető
+not on this PC	nincs ezen a gépen
+not open	nincs nyitva
+not with this tool	nem ezzel az eszközzel
+off	ki
+on	be
+pauses {0} app|pauses {0} apps	{0} alkalmazást szüneteltet
+since {0}	{0} óta
+system	rendszer
+the name doesn't match the program, look inside first	a név nem egyezik a programmal, előbb nézd meg, mi van benne
+this may be the only copy of your data	lehet, hogy ez az adataid egyetlen példánya
+unreadable	olvashatatlan
+was {0}	korábban {0}
+your game saves may be here	itt lehetnek a játékmentéseid
+{0} (file missing)	{0} (hiányzó fájl)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} modul {2} MT/s sebességgel
+{0} Windows feature|{0} Windows features	{0} Windows-funkció
+{0} and {1} more	{0} és még {1}
+{0} app installed|{0} apps installed	{0} alkalmazás telepítve
+{0} app to install|{0} apps to install	{0} telepítendő alkalmazás
+{0} app to remove|{0} apps to remove	{0} eltávolítandó alkalmazás
+{0} app to update|{0} apps to update	{0} frissítendő alkalmazás
+{0} app uninstalled|{0} apps uninstalled	{0} alkalmazás eltávolítva
+{0} app updated|{0} apps updated	{0} alkalmazás frissítve
+{0} applied	{0} alkalmazva
+{0} apps, {1} on this PC	{0} alkalmazás, {1} ezen a gépen
+{0} app|{0} apps	{0} alkalmazás
+{0} can be freed: {1}	{0} szabadítható fel: {1}
+{0} can't be removed right now	{0} most nem távolítható el
+{0} change made|{0} changes made	{0} módosítás kész
+{0} change|{0} changes	{0} módosítás
+{0} cleanup	{0} tisztítása
+{0} document deleted|{0} documents deleted	{0} dokumentum törölve
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	A(z) {0} leír egy módot a módosításukra az üzleti gépein, de ez modellenként eltér, ezért a RustDebloat csak olvas.
+{0} done, the rest stopped	{0} kész, a többi leállt
+{0} done, {1} failed	{0} kész, {1} sikertelen
+{0} entry|{0} entries	{0} bejegyzés
+{0} features on	{0} funkció bekapcsolva
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fájlt nem sikerült törölni, lehet, hogy egy másik program használja.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fájl csak a felhőben van, és nem nyílik meg ezen a gépen. Előbb kattints jobb gombbal a mappára, és válaszd a „Mindig maradjon ezen az eszközön” lehetőséget, vagy töltsd le az onedrive.com oldalról.
+{0} file type entry|{0} file type entries	{0} fájltípus-bejegyzés
+{0} file|{0} files	{0} fájl
+{0} firewall rule|{0} firewall rules	{0} tűzfalszabály
+{0} free	{0} szabad
+{0} free of {1}	{0} szabad ebből: {1}
+{0} freed	{0} felszabadítva
+{0} freed, {1} files in use were left	{0} felszabadítva, {1} használatban lévő fájl kimaradt
+{0} game|{0} games	{0} játék
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	A(z) {0} olyan hibákat tartalmaz, amelyek javításához újraindítás kell. Futtasd rendszergazdaként: chkdsk {0} /spotfix.
+{0} installed	{0} telepítve
+{0} is a link, not safe.	A(z) {0} hivatkozás, nem biztonságos.
+{0} is on your protection list, left alone	A(z) {0} a védelmi listádon van, érintetlenül hagyva
+{0} is protected	{0} védett
+{0} is set up: printing stays on	{0} be van állítva: a nyomtatás bekapcsolva marad
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} elem törölve, {1} a Lomtárban van.
+{0} item deleted.|{0} items deleted.	{0} elem törölve.
+{0} item selected, {1}|{0} items selected, {1}	{0} elem kijelölve, {1}
+{0} item selected|{0} items selected	{0} elem kijelölve
+{0} item under 1 MB|{0} items under 1 MB	{0} elem 1 MB alatt
+{0} item|{0} items	{0} elem
+{0} left	{0} maradt
+{0} left nothing behind	{0} semmit sem hagyott hátra
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} maradvány az eltávolított programokból
+{0} leftovers	{0} maradványai
+{0} leftovers: {1}	{0} maradványai: {1}
+{0} line|{0} lines	{0} sor
+{0} may use it too	{0} is használhatja
+{0} min {1} s	{0} p {1} mp
+{0} moved to the Recycle Bin	{0} a Lomtárba helyezve
+{0} ms	{0} ms
+{0} of {1}	{0} / {1}
+{0} of {1} changed	{0} módosult ebből: {1}
+{0} older lines aren't shown, they stay in the file.	{0} régebbi sor nem látszik, a fájlban megmaradnak.
+{0} on	{0} bekapcsolva
+{0} on, {1} off	{0} be, {1} ki
+{0} paused	{0} szünetel
+{0} program is missing|{0} programs are missing	{0} program hiányzik
+{0} program turned off|{0} programs turned off	{0} program kikapcsolva
+{0} program turned on|{0} programs turned on	{0} program bekapcsolva
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} program van telepítve, a WinGet {1} programot tud visszahozni. Mentsd el a listát, majd formázás után nyisd meg a hiányzók telepítéséhez.
+{0} programs, was {1}	{0} program, korábban {1}
+{0} program|{0} programs	{0} program
+{0} removed	{0} eltávolítva
+{0} result|{0} results	{0} találat
+{0} s	{0} mp
+{0} selected	{0} kijelölve
+{0} setting applied|{0} settings applied	{0} beállítás alkalmazva
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} beállítás állítható sebességre
+{0} setting on|{0} settings on	{0} beállítás bekapcsolva
+{0} setting undone|{0} settings undone	{0} beállítás visszavonva
+{0} settings, {1} applied	{0} beállítás, {1} alkalmazva
+{0} setting|{0} settings	{0} beállítás
+{0} startup program|{0} startup programs	{0} indítóprogram
+{0} value changed|{0} values changed	{0} érték módosult
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} érték kiválasztva, még nincs alkalmazva
+{0} was skipped because it is open.	{0} kimaradt, mert nyitva van.
+{0}% lost	{0}% elveszett
+{0}, in use	{0}, használatban
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} mp CPU-idő és {2} lemezhasználat a legutóbbi bejelentkezéskor
+{0}. It goes to Home, next to the ready ones.	{0}. A Kezdőlapra kerül, a készek mellé.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Nyisd meg a fájlt friss Windows-telepítés után vagy egy másik gépen. Alkalmazás előtt mindent látsz benne.
+{0}. Windows has no measurement for it.	{0}. A Windowsnak nincs róla mérése.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. A Windows ezt csak rendszergazdáknak mutatja, nyomd meg az Indítási hatás beolvasása gombot.
+{0}/s	{0}/mp
+{0}: couldn't be backed up, left alone. {1}	{0}: nem sikerült menteni, érintetlenül hagyva. {1}
+{0}: done	{0}: kész
+725 apps to install, up from 209, with tabs for design and system tools	725 telepíthető alkalmazás 209 helyett, külön lappal a tervezésnek és a rendszereszközöknek
+32 languages, and the setup asks which one you want	32 nyelv, és a telepítő megkérdezi, melyiket szeretnéd
+A drive that stops answering no longer keeps the window from opening	Egy nem válaszoló meghajtó már nem akadályozza az ablak megnyitását

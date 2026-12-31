@@ -1,0 +1,2775 @@
+(Default)	(Standard)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay og deler som gamle programmer ber om
+1 to 10 minutes	1 til 10 minutter
+10 to 40 minutes	10 til 40 minutter
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Teknisk tegning i 2D
+30 seconds after you confirm. Save your work first.	30 sekunder etter at du bekrefter. Lagre arbeidet ditt først.
+3D Viewer	3D-visning
+3D design for parts and machines	3D-design av deler og maskiner
+3D modelling and animation	3D-modellering og animasjon
+3D models for buildings	3D-modeller av bygninger
+3D models written as code	3D-modeller skrevet som kode
+3D printing	3D-utskrift
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip i høyreklikkmenyen i Windows 11
+8x	8x
+@accent-taskbar.desc	De får fargen du har valgt i Windows. Virker med mørk oppgavelinje.
+@accent-taskbar.name	Uthevingsfarge på Start og oppgavelinjen
+@accent-titles.desc	Viser med et blikk hvilket vindu som er forrest.
+@accent-titles.name	Uthevingsfarge på tittellinjer
+@accent-wallpaper.desc	Windows velger en ny når bildet byttes.
+@accent-wallpaper.name	Hent uthevingsfargen fra bakgrunnsbildet
+@account-reminders.desc	Varsler om Microsoft-kontoen i Start og Innstillinger forsvinner.
+@account-reminders.name	Slå av kontopåminnelser
+@activity-history.desc	Filer og nettsteder du åpner, lastes ikke opp til kontoen din.
+@activity-history.name	Slå av aktivitetslogg
+@advertising-id.desc	Apper ser ikke det felles nummeret som kjenner deg igjen for reklame.
+@advertising-id.name	Slå av annonse-ID
+@ai-service.desc	WSAIFabricSvc kjører bare når det trengs, ikke ved oppstart.
+@ai-service.name	Ikke start KI-tjenesten av seg selv
+@ai-service.use	Tjenesten som styrer KI-komponenter, ligger i minnet fra oppstart. Hvis den bare starter når et program ber om det, forblir den RAM-en ledig.
+@ai-settings-page.desc	Siden med KI-komponenter vises ikke.
+@ai-settings-page.name	Skjul KI-siden i Innstillinger
+@alt-tab-old.desc	Små ikoner uten forhåndsvisning, som i Windows XP. Åpnes med en gang.
+@alt-tab-old.name	Bruk den gamle Alt+Tab-listen
+@alt-tab-tabs.desc	Bare vinduer vises i listen.
+@alt-tab-tabs.name	Ikke vis faner i Alt+Tab
+@amd-aniso-16.desc	Det skarpeste, koster nesten ingenting på dagens kort.
+@amd-aniso-16.name	Anisotropisk filtrering 16x
+@amd-aniso-8.desc	Gulv og vegger langt unna forblir skarpe.
+@amd-aniso-8.name	Anisotropisk filtrering 8x
+@amd-aniso-game.desc	Hvert spill bruker sin egen innstilling.
+@amd-aniso-game.name	La spillet bestemme anisotropisk filtrering
+@amd-chill-off.desc	Spillene tegner så mange bilder de kan.
+@amd-chill-off.name	Radeon Chill av
+@amd-chill-on.breaks	Kan ikke være på sammen med Radeon Anti-Lag, og skytespill føles tregere.
+@amd-chill-on.desc	Bildefrekvensen faller mens du ikke beveger deg.
+@amd-chill-on.name	Slå på Radeon Chill
+@amd-chill-on.use	Et kjøligere og stillere kort i trege spill.
+@amd-lag-off.desc	Spillet bestemmer hvor mange bilder som klargjøres på forhånd.
+@amd-lag-off.name	Radeon Anti-Lag av
+@amd-lag-on.breaks	Kan ikke være på sammen med Radeon Chill.
+@amd-lag-on.desc	Prosessoren klargjør ikke bilder på forhånd.
+@amd-lag-on.name	Slå på Radeon Anti-Lag
+@amd-lag-on.use	Mindre forsinkelse mellom mus og skjerm når grafikkortet er den trege delen.
+@amd-sync-off.desc	Bare VSync avgjør om bildet rives.
+@amd-sync-off.name	Enhanced Sync av
+@amd-sync-on.breaks	Bevegelser kan se ujevne ut ved lavere bildefrekvens.
+@amd-sync-on.desc	Ingen riving og liten forsinkelse når bildene kommer mye raskere enn skjermen viser dem.
+@amd-sync-on.name	Slå på Enhanced Sync
+@amd-tess-8.breaks	Avrundede kanter ser litt grovere ut.
+@amd-tess-8.desc	Buede flater får færre trekanter.
+@amd-tess-8.name	Begrens tessellering til 8x
+@amd-tess-8.use	Hjelper i noen få eldre spill som bruker altfor mange. Knapt noen forskjell i resten.
+@amd-tess-auto.desc	Driveren har en verdi for hvert spill.
+@amd-tess-auto.name	La AMD bestemme tessellering
+@amd-tess-game.desc	Hvert spill bruker sin egen innstilling.
+@amd-tess-game.name	La spillet bestemme tessellering
+@amd-vsync-game.desc	Hvert spill bruker sin egen innstilling.
+@amd-vsync-game.name	La spillet bestemme VSync
+@amd-vsync-off.breaks	Bildet kan rives i raske scener.
+@amd-vsync-off.desc	Bildene går til skjermen uten å vente.
+@amd-vsync-off.name	Slå av VSync
+@amd-vsync-off.use	Lavest forsinkelse, det vanlige valget for skytespill.
+@amd-vsync-on.breaks	Musebevegelser føles senere, med mindre FreeSync og en bildegrense brukes sammen med det.
+@amd-vsync-on.desc	Ingen bilderiving i noe spill.
+@amd-vsync-on.name	Slå på VSync
+@animations.desc	Vinduer åpnes med en gang og systemet føles kvikkere.
+@animations.name	Slå av animasjoner
+@animations.use	Du venter ikke på overganger når vinduer åpnes og lukkes. PC-en er ikke egentlig raskere, men den lille ventingen ved hvert klikk forsvinner.
+@app-archiving.desc	Store-apper du sjelden åpner, krympes ikke til en nedlastingslenke.
+@app-archiving.name	Ikke arkiver ubrukte apper
+@app-camera-mic.breaks	Lyd og video slutter å virke i WhatsApp, Kamera og Teams fra Store.
+@app-camera-mic.desc	Styrt av en policy, kan ikke tillates per app.
+@app-camera-mic.name	Ikke kamera eller mikrofon for Store-apper
+@app-diagnostics.desc	Store-apper ser ikke hvilke andre apper som kjører.
+@app-diagnostics.name	Skjul diagnoseinformasjon for apper
+@app-launch-tracking.breaks	Listen over mest brukte i Start forblir tom.
+@app-launch-tracking.desc	Windows registrerer ikke hvilke apper du åpner og hvor ofte.
+@app-launch-tracking.name	Slå av appsporing
+@app-personal-data.breaks	Kalender og Telefonkobling kan ikke vise disse dataene.
+@app-personal-data.desc	Store-apper kan ikke lese kontakter, kalender, e-post og anropslogg.
+@app-personal-data.name	Blokker tilgang til kontakter, kalender og meldinger
+@auto-encryption.breaks	Hvis den bærbare PC-en blir stjålet, kan disken leses.
+@auto-encryption.desc	Dekrypterer ikke det som er kryptert, hindrer bare ny automatisk kryptering.
+@auto-encryption.name	Blokker automatisk kryptering
+@auto-restart.desc	Windows lukker ikke økten din for en oppdatering.
+@auto-restart.name	Ikke start på nytt mens du er pålogget
+@autoplay.desc	Ingenting åpnes av seg selv når du setter inn en minnepinne.
+@autoplay.name	Slå av Autokjør
+@background-apps.breaks	Store-apper som WhatsApp varsler deg ikke mens de er lukket.
+@background-apps.desc	Lukkede apper bruker verken RAM eller batteri.
+@background-apps.name	Ikke kjør Store-apper i bakgrunnen
+@background-apps.use	Store-apper våkner for varsler og synkronisering selv når de er lukket. Å blokkere det sparer RAM, batteri og data. Vanlige skrivebordsprogrammer påvirkes ikke.
+@battery-percent.desc	På bærbare PC-er vises prosenten ved siden av batteriikonet.
+@battery-percent.name	Vis batteriprosent
+@bell-hidden.desc	Varsler kommer fortsatt, Win+N åpner dem.
+@bell-hidden.name	Skjul varselbjellen
+@bing-search.desc	Søket i Start viser bare det som er på PC-en, og blir raskere.
+@bing-search.name	Fjern Bing fra søket
+@bing-search.use	Hver bokstav du skriver i Start, sendes til internett, og resultatene venter på det. Med dette av kommer listen bare fra PC-en. Forskjellen er tydelig på tregt internett.
+@bluetooth-ads.desc	PC-en gir seg ikke til kjenne for enheter i nærheten for reklame.
+@bluetooth-ads.name	Slå av Bluetooth-reklame
+@brave-extras.breaks	Hvis du bruker lommeboken i Brave, mister du tilgangen til den. Innstillingene viser 'administreres av organisasjonen din'.
+@brave-extras.desc	Belønninger, lommebok, VPN, nyheter, Talk, Leo og statistikk slås av.
+@brave-extras.name	Slå av ekstrafunksjonene i Brave
+@bsod-details.desc	Feilkode og parametere i stedet for et trist ansikt.
+@bsod-details.name	Vis detaljer på blåskjermen
+@caret-wide.desc	Den blinkende streken der du skriver, er lettere å finne.
+@caret-wide.name	Tykkere tekstmarkør
+@chat-button.desc	Teams-snarveien forsvinner fra oppgavelinjen.
+@chat-button.name	Skjul Chat-knappen
+@chrome-ai.breaks	Innstillingene i Chrome viser 'administreres av organisasjonen din'.
+@chrome-ai.desc	Den lokale modellen lastes heller ikke ned, det sparer noen GB.
+@chrome-ai.name	Slå av KI i Chrome
+@chrome-ai.use	Chrome laster ned KI-modellen sin uten å spørre, og den tar noen GB. Med policyen av slettes modellen og kommer ikke tilbake.
+@chrome-background.desc	Den blir ikke liggende i systemstatusfeltet etter lukking.
+@chrome-background.name	Ikke kjør Chrome i bakgrunnen
+@chrome-background.use	Selv når du lukker Chrome, kan den holde seg åpen for utvidelser. Med dette av lukkes Chrome på ordentlig, og RAM-en den brukte, frigjøres.
+@classic-context-menu.desc	Hele menyen åpnes med en gang, uten 'Vis flere alternativer'.
+@classic-context-menu.name	Bruk høyreklikkmenyen fra Windows 10
+@click-to-do.desc	KI-menyen som åpnes med Win+klikk, virker ikke.
+@click-to-do.name	Slå av Click to Do
+@clipboard-history.desc	Win+V viser det siste du har kopiert. Det blir på denne PC-en.
+@clipboard-history.name	Slå på utklippstavlelogg
+@clock-big.desc	Klikk på datoen for å se den, med sekunder.
+@clock-big.name	Vis en stor klokke over kalenderen
+@clock-hidden.desc	Klokkeslett og dato forsvinner fra oppgavelinjen.
+@clock-hidden.name	Skjul klokken
+@clock-seconds.desc	Klokken på oppgavelinjen viser sekunder.
+@clock-seconds.name	Vis sekunder på klokken
+@cloud-clipboard.desc	Det du kopierer, synkroniseres ikke til andre enheter. Win+V virker fortsatt.
+@cloud-clipboard.name	Hold utklippstavlen unna skyen
+@cloud-search.desc	Søket ser ikke i OneDrive og Outlook.
+@cloud-search.name	Slå av skysøk
+@compact-view.desc	Mindre plass mellom radene, som i Windows 10.
+@compact-view.name	Kompakt filliste
+@copilot.desc	Knappen på oppgavelinjen, linjen i høyreklikkmenyen og reklamen forsvinner.
+@copilot.name	Slå av Copilot
+@cortana.desc	Den gamle stemmeassistenten slås av med en policy.
+@cortana.name	Slå av Cortana
+@cpu-parking.breaks	Litt mer varme og strømforbruk.
+@cpu-parking.desc	Windows parkerer ikke ledige kjerner.
+@cpu-parking.name	Hold alle CPU-kjerner våkne
+@cpu-parking.use	En parkert kjerne trenger et øyeblikk på å våkne, noe som kan vises som et kort hakk i spill.
+@dark-bar-light-apps.desc	Start og oppgavelinjen blir mørke, vinduene forblir hvite.
+@dark-bar-light-apps.name	Mørk oppgavelinje, lyse apper
+@dark-theme.desc	Windows og appene blir mørke.
+@dark-theme.name	Bytt til mørkt tema
+@desktop-control-panel.desc	De klassiske innstillingene er ett dobbeltklikk unna.
+@desktop-control-panel.name	Vis Kontrollpanel på skrivebordet
+@desktop-icons-hidden.desc	Filene ligger fortsatt i mappen Skrivebord, du ser bare bakgrunnen.
+@desktop-icons-hidden.name	Skjul alle skrivebordsikoner
+@desktop-recycle-bin.desc	Slettede filer havner fortsatt der, bare ikonet er skjult.
+@desktop-recycle-bin.name	Skjul Papirkurven
+@desktop-spotlight.desc	Bakgrunnen er ikke et daglig bilde fra Microsoft.
+@desktop-spotlight.name	Slå av Spotlight på skrivebordet
+@desktop-this-pc.desc	Ikonet gamle Windows-versjoner hadde.
+@desktop-this-pc.name	Vis Denne PC-en på skrivebordet
+@desktop-user-files.desc	Mappen med dokumentene, bildene og nedlastingene dine.
+@desktop-user-files.name	Vis brukermappen din på skrivebordet
+@desktop-version.desc	Utgave og byggnummer nederst til høyre.
+@desktop-version.name	Skriv Windows-versjonen på skrivebordet
+@developer-mode.breaks	Apppakker uten klarert signatur kan også installeres.
+@developer-mode.desc	Lar deg installere egne usignerte apper og lage symbolske lenker.
+@developer-mode.name	Slå på utviklermodus
+@developer-telemetry.desc	Kommandolinjeverktøyene melder ikke fra om hvordan du bruker dem.
+@developer-telemetry.name	Slå av telemetri i PowerShell og .NET
+@device-apps.desc	Å koble til en mus eller skriver henter ikke produsentens programvare.
+@device-apps.name	Ikke last ned apper når en enhet kobles til
+@device-resume.desc	Ingen spørsmål om å fortsette på PC-en med det du åpnet på telefonen.
+@device-resume.name	Slå av Fortsett fra telefonen
+@diagnostic-logs.desc	Minnedumper og detaljerte logger sendes ikke.
+@diagnostic-logs.name	Begrens diagnoselogger
+@disk-sleep.desc	Harddisker fortsetter å snurre når ingenting leses.
+@disk-sleep.name	Ikke slå av disken
+@disk-sleep.use	Ingen venting på noen sekunder når du åpner en mappe på en ekstra harddisk. Gjør ingen forskjell på en SSD.
+@dns-adguard.breaks	Noen få nettsteder som er avhengige av annonseservere, åpnes kanskje ikke riktig.
+@dns-adguard.desc	94.140.14.14, blokkerer de fleste annonser og sporere i alle programmer.
+@dns-adguard.name	Bruk DNS fra AdGuard
+@dns-adguard.use	Færre annonser uten utvidelse. YouTube-annonser vises fortsatt.
+@dns-cloudflare.breaks	Enheter med navn på et firmanettverk blir kanskje ikke funnet.
+@dns-cloudflare.desc	1.1.1.1, vanligvis raskest og lagrer ingen logger med adressen din.
+@dns-cloudflare.name	Bruk DNS fra Cloudflare
+@dns-cloudflare.use	Nettsteder finnes raskere enn med DNS-en til en treg leverandør. Nedlastingshastighet og ping i spill er uendret.
+@dns-google.breaks	Google ser hvilke nettsteder du slår opp.
+@dns-google.desc	8.8.8.8, virker nesten overalt.
+@dns-google.name	Bruk DNS fra Google
+@dns-google.use	Et trygt valg hvis DNS-en til leverandøren din ofte svikter.
+@dns-quad9.breaks	Enheter med navn på et firmanettverk blir kanskje ikke funnet.
+@dns-quad9.desc	9.9.9.9, åpner ikke kjente skadelige nettsteder.
+@dns-quad9.name	Bruk DNS fra Quad9
+@dns-quad9.use	Mer for sikkerhet enn for fart. Drives av en ideell organisasjon i Sveits.
+@drive-letter-first.desc	'(C:) Lokal disk' i stedet for 'Lokal disk (C:)'.
+@drive-letter-first.name	Vis stasjonsbokstaven først
+@driver-coinstallers.breaks	Noen enheter trenger at ekstrafunksjonene installeres for hånd.
+@driver-coinstallers.desc	Installasjonsprogrammer som Razer Synapse åpnes ikke når du kobler til en mus.
+@driver-coinstallers.name	Blokker popup-vinduer fra driverinstallasjoner
+@driver-updates.breaks	Du installerer selv drivere til ny maskinvare.
+@driver-updates.desc	En eldre versjon skriver ikke over grafikkdriveren din.
+@driver-updates.name	Hold drivere utenfor oppdateringer
+@early-features.desc	Sikkerhetsrettelser kommer like raskt.
+@early-features.name	Ikke få nye funksjoner tidlig
+@edge-ads.breaks	Innstillingene i Edge viser 'administreres av organisasjonen din'.
+@edge-ads.desc	Nyhetsstrøm, shopping, belønninger og abonnementsbokser forsvinner.
+@edge-ads.name	Slå av annonser i Edge
+@edge-ai.desc	Sidefeltet, sidelesingen og skrivehjelpen slås av.
+@edge-ai.name	Slå av KI i Edge
+@edge-background.desc	Den lukkes på ordentlig når du lukker den, og lastes ikke på forhånd ved oppstart.
+@edge-background.name	Ikke kjør Edge i bakgrunnen
+@edge-background.use	Edge lastes med Windows for å åpnes raskt, og blir liggende etter at du lukker den. Å slå dette av frigjør RAM, første start av Edge tar litt lengre tid.
+@edge-shortcut.desc	Snarveien som dukker opp etter oppdateringer, kommer ikke.
+@edge-shortcut.name	Hindre Edge i å lage en snarvei på skrivebordet
+@edge-telemetry.desc	Nettleserdataene dine sendes ikke for reklame og diagnostikk.
+@edge-telemetry.name	Slå av telemetri i Edge
+@error-reporting.desc	Rapporter fra krasjede programmer går ikke til Microsoft.
+@error-reporting.name	Slå av feilrapporter
+@explorer-ads.desc	Reklame for OneDrive og Microsoft 365 vises ikke i Utforsker.
+@explorer-ads.name	Slå av annonser i Utforsker
+@explorer-colour-files.desc	Navnene deres blir blå eller grønne.
+@explorer-colour-files.name	Fargelegg komprimerte og krypterte filer
+@explorer-copy-details.desc	Kopieringsvinduet åpnes med grafen i stedet for en enkel stolpe.
+@explorer-copy-details.name	Vis hastighet og detaljer ved kopiering
+@explorer-delete-ask.desc	Det gamle spørsmålet kommer tilbake, så en glipp ikke sender filer til Papirkurven.
+@explorer-delete-ask.name	Spør før en fil slettes
+@explorer-downloads.desc	Den første mappen du ser, er Nedlastinger.
+@explorer-downloads.name	Åpne Utforsker i Nedlastinger
+@explorer-empty-drives.desc	Kortlesere og DVD-stasjoner vises også uten plate.
+@explorer-empty-drives.name	Vis tomme stasjoner
+@explorer-gallery.desc	Mappen Bilder blir der den er.
+@explorer-gallery.name	Fjern Galleri fra menyen
+@explorer-home.desc	Siden med nylige filer vises ikke i venstre rute.
+@explorer-home.name	Fjern Hjem fra menyen
+@explorer-icons-only.desc	Mapper fulle av bilder og videoer åpnes raskere, særlig på en harddisk.
+@explorer-icons-only.name	Vis ikoner i stedet for forhåndsvisninger
+@explorer-merge.desc	Når det allerede finnes en mappe med samme navn.
+@explorer-merge.name	Advar før mapper slås sammen
+@explorer-network.desc	Delte mapper åpnes fortsatt når du skriver adressen.
+@explorer-network.name	Fjern Nettverk fra venstre rute
+@explorer-number-sort.desc	10 kommer før 2, som i eldre programmer og Linux.
+@explorer-number-sort.name	Sorter tall som tekst
+@explorer-onedrive.desc	Skjuler bare snarveien, filene og synkroniseringen røres ikke.
+@explorer-onedrive.name	Fjern OneDrive fra menyen
+@explorer-online-files.desc	Filer fra Microsoft-kontoen din og Office vises ikke lenger der.
+@explorer-online-files.name	Skjul nettbaserte filer på startsiden i Utforsker
+@explorer-own-process.desc	Hvis et mappevindu henger, virker oppgavelinjen og skrivebordet fortsatt. Bruker litt mer RAM.
+@explorer-own-process.name	Åpne mapper i sin egen prosess
+@explorer-pane-all.desc	Kontrollpanel, Papirkurv og brukermappen din blir med i treet.
+@explorer-pane-all.name	Vis alle mapper i venstre rute
+@explorer-pane-follow.desc	Treet åpnes ned til mappen du er i.
+@explorer-pane-follow.name	Venstre rute følger den åpne mappen
+@explorer-preload.breaks	Det første vinduet åpnes litt senere.
+@explorer-preload.desc	Frigjør RAM-en til Utforsker som venter i bakgrunnen.
+@explorer-preload.name	Slå av forhåndslasting av Utforsker
+@explorer-preload.use	Windows 11 holder et skjult Utforsker-vindu åpent så det første vises raskt. Verdt å ta tilbake med 8 GB RAM eller mindre, ikke nødvendig med mer.
+@explorer-reopen.desc	Mappevinduene du lot stå åpne, kommer tilbake.
+@explorer-reopen.name	Åpne mapper på nytt etter pålogging
+@explorer-status-bar.desc	Det blir plass til en linje filer til. Antall elementer forsvinner.
+@explorer-status-bar.name	Skjul linjen nederst
+@explorer-this-pc.desc	Stasjonene vises i stedet for siden Hjem.
+@explorer-this-pc.name	Åpne Utforsker i Denne PC-en
+@explorer-tips.desc	Ingen boks med størrelse og dato når musen hviler på en fil.
+@explorer-tips.name	Slå av popup-tips for filer
+@explorer-typing.desc	Bokstaver går til søkefeltet i stedet for å hoppe til en fil.
+@explorer-typing.name	Skriving starter et søk
+@fast-startup.breaks	Oppstarten tar noen sekunder lenger på en SSD.
+@fast-startup.desc	Slå av slår PC-en virkelig av, med færre driverproblemer.
+@fast-startup.name	Slå av Hurtigoppstart
+@fast-startup.use	Windows lagrer kjernen på disken ved avslutning og fortsetter derfra. Derfor fjerner ikke av og på driverfeil. Dette er for stabilitet, ikke fart.
+@feedback-requests.desc	Windows spør ikke om meningen din igjen.
+@feedback-requests.name	Slå av forespørsler om tilbakemelding
+@file-extensions.desc	Du oppdager feller som faktura.pdf.exe.
+@file-extensions.name	Vis filetternavn
+@find-my-device.breaks	Hvis den bærbare PC-en blir stjålet, kan du ikke finne den på et kart.
+@find-my-device.desc	PC-ens plassering sendes ikke jevnlig til Microsoft.
+@find-my-device.name	Slå av Finn enheten min
+@firefox-telemetry.desc	Bruksdata og eksperimenter slås av.
+@firefox-telemetry.name	Slå av telemetri i Firefox
+@folder-type-discovery.desc	Store mapper åpnes uten at innholdet gjennomgås, Nedlastinger blir raskere.
+@folder-type-discovery.name	Slå av gjetting av mappetype
+@folder-type-discovery.use	Når Utforsker åpner en mappe, sjekker den om det er bilder eller musikk i den. Det er årsaken til ventingen i mapper med tusenvis av filer. Ingen forskjell i små.
+@full-path-title.desc	Du ser hvilken mappe et vindu eller en fane hører til.
+@full-path-title.name	Vis hele banen i tittelen
+@fullscreen-optimisations.breaks	Å gå ut av et spill med Alt+Tab blir tregere.
+@fullscreen-optimisations.desc	Eldre spill får ekte eksklusiv fullskjerm igjen.
+@fullscreen-optimisations.name	Slå av fullskjermoptimaliseringer
+@fullscreen-optimisations.use	Prøv det hvis et eldre DirectX 9- eller 11-spill hakker. Nye spill påvirkes ikke.
+@game-bar.breaks	Win+G slutter å virke.
+@game-bar.desc	Knappen på kontrolleren åpner den ikke, og advarselen etter at Game Bar er fjernet, forsvinner også.
+@game-bar.name	Ikke åpne Game Bar av seg selv
+@game-bar.use	Midtknappen på kontrolleren åpner Game Bar over spillet. Hvis Steam styrer kontrolleren, åpnes begge samtidig, og dette hindrer det.
+@game-dvr.breaks	Du kan ikke ta opp klipp med Xbox Game Bar.
+@game-dvr.desc	Stopper Game DVR, som tar opp skjermen mens du spiller.
+@game-dvr.name	Slå av spillopptak i bakgrunnen
+@game-dvr.use	Med bakgrunnsopptak på komprimerer grafikkortet video ved siden av spillet, og å slå det av fjerner den lasten. Var det allerede av, endres ikke bildefrekvensen.
+@game-mode.desc	Oppdateringer og bakgrunnsarbeid venter mens du spiller.
+@game-mode.name	Slå på Spillmodus
+@game-mode.use	Mens et spill er forrest, venter oppdateringer og drivere, og prosessoren betjener spillet først. Liten gevinst på en sterk PC, mer på en svak prosessor.
+@game-priority.desc	Mindre prosessortid settes av til bakgrunnsarbeid.
+@game-priority.name	Gi spill høyere CPU-prioritet
+@game-priority.use	Bare spill som registrerer seg hos multimedieplanleggeren i Windows, tjener på dette, og gevinsten er liten.
+@gpu-scheduling.breaks	Kan gi hakking med gamle grafikkdrivere.
+@gpu-scheduling.desc	Bildegenerering (DLSS 3 og nyere) trenger det.
+@gpu-scheduling.name	Slå på GPU-planlegging
+@gpu-scheduling.use	Grafikkortet styrer sin egen arbeidskø i stedet for prosessoren. I de fleste spill er gevinsten noen få prosent, den egentlige grunnen er at bildegenerering ikke virker uten.
+@hibernation.breaks	På en bærbar PC går åpent arbeid tapt når batteriet blir tomt.
+@hibernation.desc	Frigjør diskplass tilsvarende omtrent 40 prosent av RAM-en.
+@hibernation.name	Slå av dvalemodus
+@hibernation.use	Filen hiberfil.sys, der PC-en skriver RAM-en, slettes. Det er omtrent 6 GB med 16 GB RAM. Hurtigstart slås av samtidig.
+@hidden-files.desc	Mapper som AppData vises i en blek farge.
+@hidden-files.name	Vis skjulte filer
+@icon-spacing.desc	Det blir plass til flere ikoner på skjermen.
+@icon-spacing.name	Plasser skrivebordsikonene tettere
+@in-aniso-16.desc	Det skarpeste, koster nesten ingenting på dagens kort.
+@in-aniso-16.name	Anisotropisk filtrering 16x
+@in-aniso-8.desc	Gulv og vegger langt unna forblir skarpe.
+@in-aniso-8.name	Anisotropisk filtrering 8x
+@in-aniso-game.desc	Hvert spill bruker sin egen innstilling.
+@in-aniso-game.name	La spillet bestemme anisotropisk filtrering
+@in-latency-boost.breaks	Kortet blir varmere og bruker mer strøm.
+@in-latency-boost.desc	Kortet holder også klokkefrekvensen oppe.
+@in-latency-boost.name	Modus for lav forsinkelse med boost
+@in-latency-boost.use	Litt jevnere enn vanlig modus for lav latens i lette spill.
+@in-latency-off.desc	Spillet bestemmer hvor mange bilder som klargjøres på forhånd.
+@in-latency-off.name	Modus for lav forsinkelse av
+@in-latency-on.desc	Prosessoren klargjør ikke bilder på forhånd.
+@in-latency-on.name	Slå på modus for lav forsinkelse
+@in-latency-on.use	Mindre forsinkelse mellom mus og skjerm når grafikkortet er den trege delen.
+@in-texture-fast.breaks	Bakke og vegger på avstand ser litt dårligere ut.
+@in-texture-fast.desc	Kvaliteten på teksturfiltreringen settes til Ytelse.
+@in-texture-fast.name	Filtrer teksturer for hastighet
+@in-texture-fast.use	Noen få prosent på eldre kort, nesten ingenting på nye.
+@in-texture-normal.desc	Det Intel velger for hvert kort.
+@in-texture-normal.name	Vanlig teksturfiltrering
+@in-texture-sharp.breaks	Koster noen prosent av bildefrekvensen på eldre kort.
+@in-texture-sharp.desc	De reneste teksturene.
+@in-texture-sharp.name	Filtrer teksturer for kvalitet
+@in-vsync-game.desc	Hvert spill bruker sin egen innstilling.
+@in-vsync-game.name	La spillet bestemme VSync
+@in-vsync-off.breaks	Bildet kan rives i raske scener.
+@in-vsync-off.desc	Bildene går til skjermen uten å vente.
+@in-vsync-off.name	Slå av VSync
+@in-vsync-off.use	Lavest forsinkelse, det vanlige valget for skytespill.
+@in-vsync-on.breaks	Musebevegelser føles senere.
+@in-vsync-on.desc	Ingen bilderiving i noe spill.
+@in-vsync-on.name	Slå på VSync
+@in-vsync-smooth.desc	Kanten der bildet rives, gjøres uskarp, uten ekstra forsinkelse.
+@in-vsync-smooth.name	Bruk Smooth Sync
+@ipv6-off.breaks	Hos enkelte leverandører faller tilkoblingen helt ut.
+@ipv6-off.desc	Microsoft fraråder det, bare for å løse et bestemt problem.
+@ipv6-off.name	Slå av IPv6 helt
+@item-checkboxes.desc	Ingen avmerkingsboks vises ved siden av filen du peker på.
+@item-checkboxes.name	Skjul avmerkingsboksene for filer
+@language-list.desc	Listen brukes til å kjenne igjen nettlesere.
+@language-list.name	Skjul språklisten din for nettsteder
+@last-access.desc	Å åpne en fil gir ikke lenger en liten skriving til disken.
+@last-access.name	Ikke registrer når filer sist ble lest
+@last-access.use	Sparer litt arbeid på harddisker med mange små filer.
+@last-active-click.desc	Med flere vinduer åpnes det sist brukte i stedet for miniatyrer.
+@last-active-click.name	Klikk åpner det siste vinduet
+@licence-telemetry.desc	Aktiveringsstatus sendes ikke som ekstra data. Lisensen din røres ikke.
+@licence-telemetry.name	Slå av lisenstelemetri
+@location.breaks	Vær, kart og automatisk tidssone finner ikke plasseringen din.
+@location.desc	Ingen app kan se hvor du er.
+@location.name	Slå av plassering
+@lock-screen-camera.desc	Kameraet kan ikke brukes før pålogging.
+@lock-screen-camera.name	Slå av kameraet på låseskjermen
+@lock-screen-tips.desc	Fakta og reklame vises ikke på låseskjermen.
+@lock-screen-tips.name	Slå av annonser på låseskjermen
+@lock-screen.desc	Passordskjermen kommer med en gang, passordet ditt er der fortsatt.
+@lock-screen.name	Hopp over låseskjermen
+@long-paths.desc	Fjerner grensen på 260 tegn, slutt på trøbbel med node_modules.
+@long-paths.name	Tillat lange filbaner
+@m365-ad.desc	Abonnementskortet på startsiden i Innstillinger forsvinner.
+@m365-ad.name	Slå av Microsoft 365-annonsen
+@memory-integrity.breaks	En skadelig driver kommer lettere inn i Windows, og noen antijuksprogrammer krever denne beskyttelsen.
+@memory-integrity.desc	Windows slutter å kontrollere drivere i et beskyttet område.
+@memory-integrity.name	Slå av Minneintegritet
+@memory-integrity.use	Kontrollen koster noen få prosent i spill, mer på prosessorer eldre enn Ryzen 3000 og Intel 7. generasjon.
+@menu-cast.desc	Casting virker fortsatt fra selve avspilleren.
+@menu-cast.name	Fjern Send til enhet fra høyreklikk
+@menu-command.desc	Høyreklikk i en mappe for å åpne et kommandovindu der. I den klassiske menyen.
+@menu-command.name	Legg Ledetekst til på mapper
+@menu-compatibility.desc	Fanen Kompatibilitet blir i Egenskaper.
+@menu-compatibility.name	Fjern Feilsøk kompatibilitet fra høyreklikk
+@menu-control-panel.desc	Høyreklikk på skrivebordet for å åpne det. I den klassiske menyen.
+@menu-control-panel.name	Legg Kontrollpanel til på skrivebordsmenyen
+@menu-copy-move.desc	To linjer i den klassiske menyen som spør hvor filen skal.
+@menu-copy-move.name	Legg til Kopier til mappe og Flytt til mappe
+@menu-delay.desc	Undermenyer åpnes på 100 millisekunder i stedet for 400.
+@menu-delay.name	Kort ned menyforsinkelsen
+@menu-delay.use	Windows venter 0,4 sekunder før en undermeny åpnes, det blir 0,1. Du merker det mest i den klassiske høyreklikkmenyen.
+@menu-give-access.desc	Nettverksdeling virker fortsatt fra egenskapene til mappen.
+@menu-give-access.name	Fjern Gi tilgang til fra høyreklikk
+@menu-library.desc	En kortere meny hvis du ikke bruker biblioteker.
+@menu-library.name	Fjern Inkluder i bibliotek fra høyreklikk
+@menu-notepad.desc	Notisblokk blir i Åpne med.
+@menu-notepad.name	Fjern Rediger i Notisblokk fra høyreklikk
+@menu-paint.desc	Paint blir i Åpne med.
+@menu-paint.name	Fjern Rediger med Paint fra høyreklikk
+@menu-photos.desc	Bilder blir i Åpne med.
+@menu-photos.name	Fjern Rediger med Bilder fra høyreklikk
+@menu-scan.desc	Beskyttelsen er fortsatt på, bare menylinjen forsvinner.
+@menu-scan.name	Fjern Skann med Microsoft Defender fra høyreklikk
+@menu-share.desc	Linjen Del i den klassiske menyen forsvinner.
+@menu-share.name	Fjern Del fra høyreklikk
+@menu-store.desc	Linjen som leter etter en app i Microsoft Store, forsvinner.
+@menu-store.name	Ikke foreslå Store i Åpne i
+@menu-task-manager.desc	Høyreklikk på skrivebordet for å åpne det. I den klassiske menyen.
+@menu-task-manager.name	Legg Oppgavebehandling til på skrivebordsmenyen
+@menu-terminal.desc	Terminal blir i Win+X-menyen.
+@menu-terminal.name	Fjern Åpne i Terminal fra høyreklikk
+@menu-versions.desc	Fanen Tidligere versjoner i Egenskaper forsvinner også.
+@menu-versions.name	Fjern Gjenopprett tidligere versjoner fra høyreklikk
+@mobile-suggestions.breaks	Hvis telefonen allerede er koblet til, slås tilgangen til mobile enheter av.
+@mobile-suggestions.desc	Spørsmålene om å koble til telefonen stopper.
+@mobile-suggestions.name	Slå av forslag om mobile enheter
+@mouse-acceleration.breaks	Musen føles rar på skrivebordet den første dagen.
+@mouse-acceleration.desc	Pekeren følger hånden nøyaktig, siktet blir jevnt.
+@mouse-acceleration.name	Slå av museakselerasjon
+@mouse-acceleration.use	Når du beveger deg raskt, skyver Windows pekeren lenger. Med dette av dekker samme håndbevegelse alltid samme avstand, og du får det inn i hånden. Ingen effekt på bildefrekvensen.
+@mpo.breaks	La det være hvis du ikke har problemer, det kan gi forsinkelse i spill i vindu.
+@mpo.desc	Prøv det hvis du får flimring eller svarte skjermer med flere skjermer.
+@mpo.name	Slå av MPO
+@mpo.use	Windows gir noen vinduer til grafikkortet som egne lag, noe som flimrer med enkelte drivere. Det er en løsning på det, ikke en fartsinnstilling.
+@network-throttling.desc	Windows bremser ikke nettverkstrafikken mens lyd eller video spilles av.
+@network-throttling.name	Slå av nettverksbegrensning under avspilling
+@network-throttling.use	Kan bety noe ved gigabitnedlastinger mens musikk spilles. På en vanlig linje merker du det ikke.
+@notepad-ai.desc	Copilot-knappen og omskrivingen forsvinner.
+@notepad-ai.name	Slå av KI i Notisblokk
+@notification-center.breaks	Kalenderpanelet forsvinner også.
+@notification-center.desc	Klikk på klokken åpner ingenting.
+@notification-center.name	Fjern varselsenter og kalender
+@notifications-off.breaks	Du går glipp av varsler om meldinger og kalender.
+@notifications-off.desc	Ingen varsler spretter opp på skjermen.
+@notifications-off.name	Slå av alle varsler
+@numlock.desc	Talltastaturet er klart når du skriver PIN-koden.
+@numlock.name	Start med NumLock på
+@nv-aniso-16.desc	Det skarpeste, koster nesten ingenting på dagens kort.
+@nv-aniso-16.name	Anisotropisk filtrering 16x
+@nv-aniso-8.desc	Gulv og vegger langt unna forblir skarpe.
+@nv-aniso-8.name	Anisotropisk filtrering 8x
+@nv-aniso-game.desc	Hvert spill bruker sin egen innstilling.
+@nv-aniso-game.name	La spillet bestemme anisotropisk filtrering
+@nv-cache-100.desc	Plass til dusinvis av spill, men med en grense.
+@nv-cache-100.name	Shader-buffer på 100 GB
+@nv-cache-normal.desc	Driveren begrenser hurtigbufferen selv.
+@nv-cache-normal.name	Vanlig størrelse på shader-bufferen
+@nv-cap-120.desc	For skjermer med 120 Hz eller mer.
+@nv-cap-120.name	Begrens bildefrekvensen til 120
+@nv-cap-60.desc	Et kjøligere og stillere kort, nok for trege spill.
+@nv-cap-60.name	Begrens bildefrekvensen til 60
+@nv-cap-off.desc	Spillene tegner så mange bilder de kan.
+@nv-cap-off.name	Ingen grense for bildefrekvens
+@nv-frame-cap.breaks	Bildefrekvensen går ikke over skjermens oppdateringsfrekvens.
+@nv-frame-cap.desc	Taket regnes ut fra hovedskjermen din.
+@nv-frame-cap.name	Begrens like under oppdateringsfrekvensen
+@nv-frame-cap.use	Holder G-SYNC aktivt, korter ned bildekøen og gjør kortet stillere.
+@nv-latency-off.desc	Spillet bestemmer hvor mange bilder som klargjøres på forhånd.
+@nv-latency-off.name	Modus for lav forsinkelse av
+@nv-performance.breaks	Kortet blir varmere og bruker mer strøm.
+@nv-performance.desc	Grafikkortet senker ikke klokkefrekvensen under et spill.
+@nv-performance.name	Foretrekk maksimal ytelse
+@nv-performance.use	Hjelper mest i lette spill, der kortet tror det er lite å gjøre og bremser ned.
+@nv-power-normal.desc	Kortet bremser ned når det er lite å gjøre.
+@nv-power-normal.name	Strømmodus tilbake til normal
+@nv-prerendered.breaks	Bildefrekvensen kan synke på en treg CPU.
+@nv-prerendered.desc	Prosessoren klargjør ikke bilder på forhånd.
+@nv-prerendered.name	Hold ett bilde i køen
+@nv-prerendered.use	Mindre forsinkelse mellom mus og skjerm når grafikkortet er den trege delen. Ingen effekt i DirectX 12- og Vulkan-spill.
+@nv-refresh-game.desc	Hvert spill bruker sin egen innstilling.
+@nv-refresh-game.name	La spillet velge oppdateringsfrekvens
+@nv-refresh.desc	Fullskjermspill faller ikke tilbake til 60 Hz.
+@nv-refresh.name	Bruk alltid høyeste oppdateringsfrekvens
+@nv-refresh.use	Nyttig for gamle spill som ikke lar deg velge oppdateringsfrekvens.
+@nv-shader-cache.breaks	Kan vokse til titalls GB på Windows-stasjonen.
+@nv-shader-cache.desc	Kompilerte shadere kastes ikke når hurtigbufferen blir full.
+@nv-shader-cache.name	Ubegrenset shader-buffer
+@nv-shader-cache.use	Færre hakk i spill du går tilbake til, siden shadere ikke må kompileres på nytt.
+@nv-telemetry.desc	Driveren sender ikke bruksdata til NVIDIA.
+@nv-telemetry.name	Slå av NVIDIA-telemetri
+@nv-texture-normal.desc	Det NVIDIA velger for hvert kort.
+@nv-texture-normal.name	Vanlig teksturfiltrering
+@nv-texture-sharp.breaks	Koster noen prosent av bildefrekvensen på eldre kort.
+@nv-texture-sharp.desc	De reneste teksturene.
+@nv-texture-sharp.name	Filtrer teksturer for kvalitet
+@nv-texture.breaks	Bakke og vegger på avstand ser litt dårligere ut.
+@nv-texture.desc	Kvaliteten på teksturfiltreringen settes til Høy ytelse.
+@nv-texture.name	Filtrer teksturer for hastighet
+@nv-texture.use	Noen få prosent på eldre kort, nesten ingenting på nye.
+@nv-threaded.desc	Driveren fordeler arbeidet på flere kjerner.
+@nv-threaded.name	Tving trådet optimalisering i OpenGL
+@nv-threaded.use	Betyr bare noe i OpenGL-spill som Minecraft Java og gamle emulatorer.
+@nv-threads-auto.desc	Driveren bestemmer for hvert spill.
+@nv-threads-auto.name	Automatiske OpenGL-tråder
+@nv-threads-off.desc	Verdt et forsøk når et OpenGL-spill hakker eller krasjer.
+@nv-threads-off.name	Slå av trådet optimalisering
+@nv-vsync-fast.breaks	Bevegelser kan se ujevne ut ved lavere bildefrekvens.
+@nv-vsync-fast.desc	Ingen riving og liten forsinkelse når bildene kommer mye raskere enn skjermen viser dem.
+@nv-vsync-fast.name	Bruk Fast Sync
+@nv-vsync-game.desc	Hvert spill bruker sin egen innstilling.
+@nv-vsync-game.name	La spillet bestemme VSync
+@nv-vsync-off.breaks	Bildet kan rives i raske scener.
+@nv-vsync-off.desc	Bildene går til skjermen uten å vente.
+@nv-vsync-off.name	Slå av VSync
+@nv-vsync-off.use	Lavest forsinkelse, det vanlige valget for skytespill.
+@nv-vsync-on.breaks	Musebevegelser føles senere, med mindre G-SYNC og en bildegrense brukes sammen med det.
+@nv-vsync-on.desc	Ingen bilderiving i noe spill.
+@nv-vsync-on.name	Slå på VSync
+@office-copilot.desc	Knappene i Word, Excel, PowerPoint og OneNote forsvinner.
+@office-copilot.name	Slå av Copilot i Office
+@office-telemetry.desc	Word, Excel og resten sender ikke bruksdata.
+@office-telemetry.name	Slå av Office-telemetri
+@online-speech.breaks	Taleskriving med Win+H slutter å virke.
+@online-speech.desc	Stemmen din går ikke til Microsofts servere.
+@online-speech.name	Slutt å sende stemmen til skyen
+@paint-ai.breaks	Knappen for å fjerne bakgrunnen forsvinner også.
+@paint-ai.desc	Cocreator, generativ fylling og sletting forsvinner.
+@paint-ai.name	Slå av KI i Paint
+@password-reveal.desc	Øyeikonet forsvinner fra passordfeltene i Windows.
+@password-reveal.name	Skjul knappen for å vise passord
+@pcie-link.desc	Forbindelsen til grafikkortet og SSD-en holder full fart.
+@pcie-link.name	Slå av strømsparing for PCI Express
+@pcie-link.use	Fjerner den korte forsinkelsen når forbindelsen våkner. På noen hovedkort kurerer det også tilfeldige frys.
+@photo-viewer.desc	Den lette viseren fra Windows 7 dukker opp i Åpne med.
+@photo-viewer.name	Hent tilbake Windows Fotovisning
+@plan-balanced.desc	Windows-standarden, bremser prosessoren når det er lite å gjøre.
+@plan-balanced.name	Gå tilbake til planen Balansert
+@plan-balanced.use	Det stilleste og kjøligste valget til daglig bruk.
+@plan-high.breaks	Bruker mer strøm, batteriet på en bærbar PC går tomt tidligere.
+@plan-high.desc	Prosessoren holder høy klokkefrekvens i stedet for å bremse mellom oppgaver.
+@plan-high.name	Bruk planen Høy ytelse
+@plan-high.use	Den balanserte planen senker klokkefrekvensen og hever den igjen ved behov. Den korte ventingen forsvinner. Gevinsten er liten på en ny stasjonær, større på eldre PC-er.
+@plan-ultimate.breaks	Bruker mer strøm og blir varmt selv i ro.
+@plan-ultimate.desc	Den skjulte planen for arbeidsstasjoner, delene går aldri i dvale.
+@plan-ultimate.name	Bruk planen Ultimat ytelse
+@plan-ultimate.use	Ett trinn over Høy ytelse. Forskjellen mellom de to er vanligvis for liten til å måles i spill.
+@pointer-black.desc	Lettere å se på hvite sider. Følger med Windows.
+@pointer-black.name	Svart musepeker
+@pointer-inverted.desc	Svart på hvitt, hvitt på svart.
+@pointer-inverted.name	Musepeker som inverterer fargen
+@power-throttling.breaks	Kortere batteritid på bærbare PC-er.
+@power-throttling.desc	Bakgrunnsprogrammer kjører også i full fart.
+@power-throttling.name	Slå av strømbegrensning
+@power-throttling.use	Windows bremser vinduer du ikke bruker for å spare strøm. Nyttig hvis en gjengivelse, en server eller en nedlastingsbehandler jobber i bakgrunnen.
+@prefer-ipv4.desc	IPv6 er fortsatt på, men IPv4 prøves først.
+@prefer-ipv4.name	Foretrekk IPv4
+@prefer-ipv4.use	Hos noen leverandører virker IPv6-ruten dårlig, og nettsteder åpnes sent. Å prøve IPv4 først fjerner den ventingen. Ingen forskjell hvis du ikke har problemet.
+@previous-start.breaks	Eksperimentelt. Slutter å virke når Microsoft fjerner det gamle oppsettet.
+@previous-start.desc	Den gamle visningen erstatter den nye Start på én side.
+@previous-start.name	Gå tilbake til det forrige Start-oppsettet
+@print-screen.desc	Tasten åpner ikke Utklippsverktøyet. Det gjør Win+Shift+S fortsatt.
+@print-screen.name	Print Screen kopierer hele skjermen
+@program-inventory.desc	Listen over installerte programmer går ikke til Microsoft, Trinnopptaker er av.
+@program-inventory.name	Slå av programoversikten
+@recall.desc	Skjermen din tas ikke bilde av og lagres ikke.
+@recall.name	Slå av Recall
+@recent-files.desc	Filer og mapper du har åpnet, vises ikke på siden Hjem.
+@recent-files.name	Ikke vis nylige filer i Utforsker
+@remote-assistance.desc	Trenger ikke stå åpen hvis du ikke bruker den. Eksternt skrivebord røres ikke.
+@remote-assistance.name	Slå av Fjernhjelp
+@remote-desktop.breaks	Hvis du kobler til denne PC-en utenfra med Eksternt skrivebord, slutter det å virke.
+@remote-desktop.desc	Ingen kan koble til denne PC-en via Eksternt skrivebord.
+@remote-desktop.name	Hold Eksternt skrivebord av
+@reserved-storage.breaks	En Windows-oppdatering kan mislykkes når disken er full.
+@reserved-storage.desc	Frigjør omtrent 7 GB diskplass.
+@reserved-storage.name	Frigjør reservert lagringsplass
+@reserved-storage.use	Windows setter av plass til oppdateringer, og den ser brukt ut. Å frigjøre den gir plassen til deg. Nyttig på små disker som 128 GB.
+@rgb-lights.desc	Programmet til tastaturet eller musen din har fortsatt kontrollen.
+@rgb-lights.name	Ikke la Windows styre RGB-lys
+@s3-sleep.breaks	Hvis BIOS-en din ikke støtter S3, våkner ikke PC-en fra hvilemodus.
+@s3-sleep.desc	Klassisk hvilemodus brukes i stedet for Modern Standby.
+@s3-sleep.name	Tving den gamle S3-hvilemodusen
+@scroll-bars.desc	De krymper og forsvinner ikke.
+@scroll-bars.name	Vis alltid rullefelt
+@search-box-hidden.desc	Søket virker fortsatt når du trykker Win og skriver.
+@search-box-hidden.name	Skjul søkeboksen
+@search-box-icon.desc	Et lite forstørrelsesglass erstatter den store boksen.
+@search-box-icon.name	Vis søk bare som ikon
+@search-highlights.desc	De daglige bildene og trendene i søkefeltet forsvinner.
+@search-highlights.name	Slå av søkehøydepunkter
+@search-webview.breaks	Eksperimentelt. Neste Windows-oppdatering kan angre det eller ødelegge søket.
+@search-webview.desc	En skjult funksjonsbryter fra Microsoft uten dokumentasjon.
+@search-webview.name	Slå av WebView2 i søket
+@settings-home.desc	Innstillinger åpnes rett på siden System.
+@settings-home.name	Skjul startsiden i Innstillinger
+@settings-suggestions.desc	Appen Innstillinger viser ingen reklame.
+@settings-suggestions.name	Slå av forslag i Innstillinger
+@settings-sync.breaks	Innstillingene dine følger ikke med til en ny PC.
+@settings-sync.desc	Tema, språk og passord lastes ikke opp til kontoen din.
+@settings-sync.name	Slå av synkronisering av innstillinger
+@share-suggestions.desc	Apper som ikke er installert, vises ikke i delingslisten.
+@share-suggestions.name	Slå av forslag i Del
+@shortcut-arrow.desc	Snarveier ser ut som programmets eget ikon.
+@shortcut-arrow.name	Fjern pilen fra snarveier
+@shortcut-suffix.desc	Nye snarveier får bare navnet på programmet.
+@shortcut-suffix.name	Ikke legg snarvei til i navn
+@sign-in-blur.desc	Bakgrunnen er klar på passordskjermen.
+@sign-in-blur.name	Gjør påloggingsskjermen skarp
+@sign-in-picture.desc	Bildet forsvinner, aksentfargen din fyller skjermen.
+@sign-in-picture.name	Ensfarget påloggingsskjerm
+@silent-app-installs.desc	Sponsede apper som Candy Crush kommer ikke av seg selv.
+@silent-app-installs.name	Blokker stille appinstallasjoner
+@sleep-network.breaks	Nedlastinger og varsler stopper i hvilemodus.
+@sleep-network.desc	Mindre varme i vesken og mindre batteribruk i Modern Standby.
+@sleep-network.name	Koble fra nettverket i hvilemodus
+@sleep-network.use	I Modern Standby er PC-en på nett mens den sover og våkner nå og da. Å kutte nettverket reduserer varmen i vesken og batteritapet over natten.
+@sleep-never.breaks	PC-en er på til du slår den av.
+@sleep-never.desc	Lange nedlastinger og gjengivelser avbrytes ikke. Skjermen slår seg fortsatt av.
+@sleep-never.name	Gå aldri i hvilemodus av seg selv
+@snap-layouts.desc	Oppsettboksene under pekeren vises ikke.
+@snap-layouts.name	Slå av oppsettene på maksimeringsknappen
+@snap-suggestions.desc	Å feste et vindu spør ikke om de andre.
+@snap-suggestions.name	Slå av forslag ved festing
+@spotlight-icon.desc	Ikonet 'Lær mer om dette bildet' forsvinner.
+@spotlight-icon.name	Skjul Spotlight-ikonet på skrivebordet
+@start-all-grid.desc	Appene danner et alfabetisk rutenett.
+@start-all-grid.name	Vis Alle apper som rutenett
+@start-all-hidden.breaks	Du må søke for å åpne apper du ikke har festet.
+@start-all-hidden.desc	Start viser bare det du har festet.
+@start-all-hidden.name	Skjul delen Alle apper
+@start-all-list.desc	Appene danner den klassiske listen.
+@start-all-list.name	Vis Alle apper som liste
+@start-all-pins.desc	Start åpnes med alle festede apper i stedet for to rader.
+@start-all-pins.name	Vis alltid alt som er festet
+@start-folders.desc	To små ikoner nederst i Start. De erstatter andre mapper du har valgt der.
+@start-folders.name	Innstillinger og Utforsker ved siden av av/på-knappen
+@start-hibernate.desc	Lagrer det åpne arbeidet på disken og bruker ikke strøm. Dvalemodus må være på.
+@start-hibernate.name	Vis Dvalemodus på strømmenyen
+@start-more-pins.desc	Den festede delen vokser og den anbefalte krymper.
+@start-more-pins.name	Vis flere festede apper
+@start-most-used.desc	Start viser ikke lenger det du åpner mest.
+@start-most-used.name	Skjul mest brukte apper
+@start-phone-panel.desc	Delen Telefonkobling på siden vises ikke.
+@start-phone-panel.name	Slå av telefonpanelet i Start
+@start-recently-added.desc	Nye installasjoner vises ikke lenger øverst.
+@start-recently-added.name	Skjul nylig tillagte apper
+@start-recommended.breaks	For at det skal virke på Pro og Home, får Windows beskjed om at dette er en skole-PC.
+@start-recommended.desc	Mer plass til festede apper.
+@start-recommended.name	Skjul delen Anbefalt
+@start-site-suggestions.desc	Ingen nettsteder foreslås fra nettleserloggen din.
+@start-site-suggestions.name	Slå av nettstedsforslag i Start
+@start-suggestions.desc	Foreslåtte apper og tips vises ikke.
+@start-suggestions.name	Slå av forslag i Start
+@start-user-name.desc	Kontodetaljene dine vises ikke når du deler skjermen.
+@start-user-name.name	Skjul navnet ditt i Start
+@startup-delay.desc	Programmene dine åpnes straks skrivebordet vises.
+@startup-delay.name	Fjern oppstartsforsinkelsen
+@startup-delay.use	Windows holder tilbake oppstartsprogrammer noen sekunder etter at skrivebordet vises. Den ventingen forsvinner. På en harddisk (HDD) kan skrivebordet føles tungt i starten.
+@startup-sound.desc	Windows starter lydløst.
+@startup-sound.name	Slå av oppstartslyden
+@sticky-keys.desc	Hurtigtasten for Trege taster avbryter ikke spillet ditt.
+@sticky-keys.name	Slå av spørsmålet om Trege taster
+@sticky-keys.use	Fem trykk på Shift viser et spørsmål som minimerer spillet. Derfor havner du på skrivebordet i spill der Shift er sprint.
+@storage-sense.desc	Windows sletter ikke midlertidige filer på egen hånd.
+@storage-sense.name	Slå av Lagringssensor
+@storage-sense.use	Når disken blir full, kan Windows tømme midlertidige filer og Papirkurven uten å si fra. Med dette av bestemmer du hva som ryker. Det gir ingen fart.
+@store-search.desc	Apper som ikke er installert, vises ikke i resultatene.
+@store-search.name	Slå av Store-forslag i søket
+@sudo.desc	Kjører én kommando som administrator fra en vanlig terminal, i et nytt vindu.
+@sudo.name	Slå på kommandoen sudo
+@suggested-notifications.desc	'Slå på sikkerhetskopiering' og lignende varsler kommer ikke.
+@suggested-notifications.name	Slå av foreslåtte varsler
+@svc-connection-sharing.breaks	Mobil trådløssone, WSL og Hyper-V-nettverk slutter å virke.
+@svc-connection-sharing.desc	Tjenesten SharedAccess kjører ikke.
+@svc-connection-sharing.name	Slå av tilkoblingsdeling
+@svc-error-reporting.desc	WerSvc starter ikke igjen.
+@svc-error-reporting.name	Slå av tjenesten for feilrapportering
+@svc-fax.desc	Unødvendig hvis du ikke sender faks.
+@svc-fax.name	Slå av fakstjenesten
+@svc-insider.breaks	Ingen nye builder fra Insider-kanalen.
+@svc-insider.desc	Unødvendig hvis du ikke får forhåndsversjoner.
+@svc-insider.name	Slå av Insider-tjenesten
+@svc-inventory.desc	InventorySvc starter ikke med Windows.
+@svc-inventory.name	Sett kompatibilitetsoversikten på vent
+@svc-inventory.use	Tjenesten gjennomgår av og til programmene og driverne dine for å se om de passer til neste store versjon. På vent er den ikke i veien ved oppstart.
+@svc-maps.desc	MapsBroker starter ikke med Windows.
+@svc-maps.name	Sett tjenesten for kartnedlasting på vent
+@svc-maps.use	Hvis du ikke har lastet ned frakoblede kart, har denne tjenesten ingenting å gjøre. Én tjeneste mindre ved oppstart, ikke vent deg en synlig forskjell.
+@svc-media-sharing.desc	Musikkbiblioteket ditt deles ikke i nettverket.
+@svc-media-sharing.name	Slå av nettverksdeling i Media Player
+@svc-offline-files.desc	Brukes bare i bedriftsnettverk.
+@svc-offline-files.name	Slå av frakoblede filer
+@svc-print.breaks	Utskrift slutter å virke, også til PDF.
+@svc-print.desc	For PC-er uten skriver.
+@svc-print.name	Slå av utskriftstjenesten
+@svc-print.use	Frigjør noen MB og lukker en tjeneste som ofte har hatt sikkerhetshull.
+@svc-remote-registry.desc	Registeret kan ikke nås over nettverket.
+@svc-remote-registry.name	Slå av eksternt register
+@svc-retail-demo.desc	RetailDemo er bare for demo-PC-er i butikker.
+@svc-retail-demo.name	Slå av butikkdemotjenesten
+@svc-search.breaks	Søket i Start og Utforsker blir merkbart tregere.
+@svc-search.desc	Disk og prosessor gjennomgår ikke filer i bakgrunnen.
+@svc-search.name	Slå av søkeindeksen
+@svc-search.use	Windows gjennomgår stadig innholdet i filene dine for at søket skal være raskt. Å slå det av avlaster trege disker og gamle prosessorer, til gjengjeld blir søket tregere.
+@svc-sysmain.breaks	Ingen forskjell på en SSD, programmer kan starte tregere første gang.
+@svc-sysmain.desc	Kan løse konstant 100 prosent bruk på en harddisk (HDD).
+@svc-sysmain.name	Slå av SysMain
+@svc-sysmain.use	SysMain laster programmer du ofte bruker, i RAM på forhånd. På en harddisk kan lesingen holde den opptatt. På en SSD gir det ingenting å slå den av.
+@svc-telemetry.desc	DiagTrack er tjenesten som samler inn og sender dataene.
+@svc-telemetry.name	Stopp telemetritjenesten
+@svc-telemetry.use	Uten tjenesten slutter innsamlingen som nå og da bruker disken og internettet ditt. Fartsforskjellen er liten i det daglige, den egentlige gevinsten er personvern.
+@svc-xbox.breaks	Game Pass, Minecraft og spill med Xbox-pålogging åpnes ikke.
+@svc-xbox.desc	Fire tjenester på en gang: pålogging, lagringer, nettverk, tilbehør.
+@svc-xbox.name	Slå av Xbox-tjenestene
+@svc-xbox.use	Disse tjenestene kjører mest når et Xbox-spill åpnes. Du merker det ikke i RAM, det er for dem som ikke vil ha ubrukte tjenester.
+@svchost-grouping.breaks	Hvis én tjeneste krasjer, krasjer også de andre i samme prosess.
+@svchost-grouping.desc	Færre svchost-linjer i Oppgavebehandling, litt RAM frigjøres.
+@svchost-grouping.name	Samle tjenester i én prosess
+@svchost-grouping.use	På PC-er med mer enn 3,5 GB RAM gir Windows hver tjeneste sin egen prosess. Gruppering korter ned listen og frigjør høyst noen hundre MB, farten endres ikke.
+@tailored-experiences.desc	Microsoft lager ikke tips og annonser av diagnosedataene dine.
+@tailored-experiences.name	Slå av skreddersydde forslag
+@task-ceip.desc	De planlagte oppgavene som samler bruksdata, stopper.
+@task-ceip.name	Slå av oppgaver for kundeopplevelse
+@task-compatibility.desc	CompatTelRunner, som belaster prosessoren nå og da, kjører ikke.
+@task-compatibility.name	Slå av kompatibilitetsskanningen
+@task-compatibility.use	En gang om dagen gjennomgår CompatTelRunner programmene dine og skriver en rapport, og disk- og prosessorbruken skyter i været. Med oppgaven av kommer ikke den plutselige tregheten.
+@task-disk-diagnostics.desc	Diskdata går ikke til Microsoft. Diskens egen helsesjekk fortsetter.
+@task-disk-diagnostics.name	Slutt å sende diskdiagnostikk
+@task-error-reports.desc	Rapporter som har hopet seg opp, sendes ikke senere.
+@task-error-reports.name	Slå av feilrapporter i kø
+@task-feedback.desc	DmClient-oppgaver kjører ikke.
+@task-feedback.name	Slå av tilbakemeldingsoppgaver
+@task-maps.desc	Varsler om frakoblede kart kommer ikke.
+@task-maps.name	Slå av kartvarsler
+@task-view.desc	Win+Tab virker fortsatt.
+@task-view.name	Skjul Oppgavevisning-knappen
+@taskbar-badges.desc	Antall uleste meldinger vises ikke lenger på oppgavelinjen.
+@taskbar-badges.name	Skjul tallmerkene på ikoner
+@taskbar-combine-full.desc	Vinduer holdes adskilt til linjen er full.
+@taskbar-combine-full.name	Kombiner vinduer når oppgavelinjen er full
+@taskbar-corner.desc	Den ytterste høyre enden av oppgavelinjen skjuler alle vinduer, som i Windows 10.
+@taskbar-corner.name	Klikk i hjørnet for å vise skrivebordet
+@taskbar-end-task.desc	Lukk et program som henger, uten å åpne Oppgavebehandling.
+@taskbar-end-task.name	Legg Avslutt oppgave til på høyreklikk
+@taskbar-flashing.desc	En app som vil noe, står stille på oppgavelinjen.
+@taskbar-flashing.name	Ikke la ikoner blinke
+@taskbar-left.desc	Startknappen går tilbake til den gamle plassen.
+@taskbar-left.name	Venstrejuster ikonene
+@taskbar-never-combine.desc	Hvert vindu vises for seg med tittel.
+@taskbar-never-combine.name	Ikke kombiner vinduer
+@taskbar-one-screen.desc	De andre skjermene slipper den.
+@taskbar-one-screen.name	Vis oppgavelinjen bare på hovedskjermen
+@taskbar-other-combine.desc	Også på andre skjermer holdes vinduer adskilt med titler.
+@taskbar-other-combine.name	Ikke kombiner vinduer på andre skjermer
+@taskbar-own-screen.desc	Med flere skjermer viser hver oppgavelinje sine egne vinduer.
+@taskbar-own-screen.name	Hold ikoner på vinduets egen skjerm
+@taskbar-pen-keyboard.desc	Begge virker fortsatt, bare ikonene forsvinner.
+@taskbar-pen-keyboard.name	Skjul knappene for penn og skjermtastatur
+@taskbar-share.desc	Delingsknappen over forhåndsvisningene forsvinner under samtaler.
+@taskbar-share.name	Ikke del vinduer fra oppgavelinjen
+@taskbar-small.desc	Det blir plass til flere ikoner, linjen beholder høyden.
+@taskbar-small.name	Bruk mindre ikoner på oppgavelinjen
+@taskbar-thin.desc	Små knapper, mer plass til vinduer.
+@taskbar-thin.name	Gjør oppgavelinjen smalere
+@telemetry.breaks	Hvis du er i Insider-kanalen, slutter nye testbuilder å komme.
+@telemetry.desc	Kan ikke slås helt av på Home og Pro, Windows sender bare påkrevde data.
+@telemetry.name	Reduser telemetrien til et minimum
+@teredo-off.breaks	Gruppechat kan slutte å virke i gamle Xbox-spill.
+@teredo-off.desc	Slår av den gamle IPv6-tunnelen.
+@teredo-off.name	Slå av Teredo
+@teredo-off.use	Teredo er en gammel bro for nettverk uten IPv6. Å slå den av gir ingen fart, det fjerner en åpen vei utover.
+@transparency.desc	Hjelper på svake grafikkort.
+@transparency.name	Slå av gjennomsiktighet
+@transparency.use	Grafikkortet beregner hele tiden uskarpheten bak oppgavelinjen og menyene. Vinduer blir litt jevnere på integrert grafikk, ingen forskjell på et eget kort.
+@tray-all.desc	Ingenting gjemmer seg bak pilen.
+@tray-all.name	Vis alltid alle ikoner i systemstatusfeltet
+@typing-data.desc	Det du skriver, samles ikke inn eller sendes for en personlig ordliste.
+@typing-data.name	Slutt å samle inn det du skriver
+@update-deferral.breaks	Nye Windows-funksjoner kommer sent.
+@update-deferral.desc	En feil i en oppdatering blir rettet før den når deg.
+@update-deferral.name	Utsett store utgaver 1 år, oppdateringer 4 dager
+@update-notify.breaks	Også sikkerhetsoppdateringer venter til du tillater dem.
+@update-notify.desc	Windows sier fra om en oppdatering og venter på deg.
+@update-notify.name	Spør før oppdateringer lastes ned
+@update-off.breaks	Ingen sikkerhetsoppdateringer, så PC-en blir mindre trygg for hver måned. Store-apper og Windows-funksjoner blir kanskje ikke installert. Windows kan slå det på igjen, la Oppdateringsvakt være på.
+@update-off.desc	Oppdateringer lastes verken ned eller installeres før du angrer dette.
+@update-off.name	Slå av Windows Update
+@update-sharing.desc	Internettet ditt brukes ikke til å sende Windows-oppdateringer til andre.
+@update-sharing.name	Slå av deling av oppdateringer
+@update-sharing.use	PC-en din sender også deler av nedlastede oppdateringer til andre PC-er. Med dette av er opplastingen din egen, og plutselig lag i spill kan avta.
+@usb-suspend.desc	Windows kutter ikke strømmen til USB-porter som ser ledige ut.
+@usb-suspend.name	Ikke la USB-enheter sove
+@usb-suspend.use	Hjelper hvis musen, tastaturet eller hodesettet faller ut et sekund.
+@utc-clock.breaks	Ikke rør det uten dobbeltoppstart, klokken blir feil.
+@utc-clock.desc	Slutt på at klokken forskyves ved dobbel oppstart med Linux.
+@utc-clock.name	Behandle maskinvareklokken som UTC
+@verbose-startup.desc	Viser gjeldende trinn i stedet for 'Vent litt'.
+@verbose-startup.name	Vis hva som skjer under oppstart
+@visual-studio-telemetry.desc	Forlater programmet for kundeopplevelse.
+@visual-studio-telemetry.name	Slå av telemetri i Visual Studio
+@voice-activation.desc	Apper lytter ikke etter et nøkkelord i bakgrunnen.
+@voice-activation.name	Slå av stemmeaktivering
+@volume-ducking.desc	Volumet på spill og musikk er det samme når du snakker på Discord.
+@volume-ducking.name	Ikke demp andre lyder under samtaler
+@wallpaper-quality.desc	Windows komprimerer ikke JPEG-bakgrunner. Velg bildet på nytt etterpå.
+@wallpaper-quality.name	Behold bakgrunnsbildet i full kvalitet
+@welcome-screen.desc	Skjermen 'La oss fullføre konfigurasjonen av enheten' kommer ikke tilbake.
+@welcome-screen.name	Slå av velkomstskjermen etter oppdateringer
+@widgets.desc	Panelet med nyheter og vær forsvinner, WebView2-prosessene lukkes.
+@widgets.name	Slå av widgeter
+@widgets.use	Selv med panelet lukket ligger noen WebView2-prosesser åpne bak det. Å slå det av lukker dem og frigjør opptil noen hundre MB RAM.
+@wifi-auto-connect.desc	Kobler seg ikke til foreslåtte åpne nettverk på egen hånd.
+@wifi-auto-connect.name	Ikke koble til åpent Wi-Fi automatisk
+@wifi-power.desc	Slår av strømsparing på det trådløse kortet.
+@wifi-power.name	Kjør Wi-Fi på full effekt
+@wifi-power.use	Jevnere ping på trådløst. Gjør ingenting på kabel.
+@window-shake.desc	Hold i tittellinjen og rist. Windows 11 hadde slått dette av.
+@window-shake.name	Rist et vindu for å skjule de andre
+@window-snapping.breaks	Win+piltastene slutter også å virke.
+@window-snapping.desc	Å dra til kanten endrer ikke størrelsen på vinduet.
+@window-snapping.name	Slå av vindusfesting helt
+@windows-tips.desc	Varslene med råd under bruk stopper.
+@windows-tips.name	Slå av Windows-tips
+@wpbt.breaks	Sporingsprogramvare for bærbare PC-er slutter å virke.
+@wpbt.desc	Produsentens programvare kan ikke legge seg tilbake etter en ren installasjon.
+@wpbt.name	Blokker programinstallasjoner fra BIOS
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Et rent Windows i et vindu for å prøve mistenkelige filer. Når du lukker det, slettes alt.
+A few seconds	Noen sekunder
+A larger one means fewer stutters	Jo større, desto mindre hakking
+A newer version was already installed.	En nyere versjon var allerede installert.
+A pending update will download again.	En ventende oppdatering lastes ned på nytt.
+A rule on this PC blocks it.	En regel på denne PC-en blokkerer det.
+A site or an address	Et nettsted eller en adresse
+A small directory server for testing programs.	En liten katalogserver for å teste programmer.
+A wrong clock breaks sign-ins and secure sites.	Feil klokke ødelegger pålogginger og sikre nettsteder.
+AI	KI
+AI assistant from OpenAI	KI-assistent fra OpenAI
+AI that codes in the terminal	KI som koder i terminalen
+AMD	AMD
+AMD and Intel graphics settings	Grafikkinnstillinger for AMD og Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS-skjermdeling
+ASUS second screen	Andre skjerm fra ASUS
+About a minute	Omtrent ett minutt
+About this app	Om denne appen
+Account name	Kontonavn
+Accounts, groups and automatic sign-in	Kontoer, grupper og automatisk pålogging
+Acer registration form	Registreringsskjema fra Acer
+Acer support tool	Støtteverktøy fra Acer
+Active plan	Aktiv plan
+Adapters, IP addresses and bridges	Nettverkskort, IP-adresser og broer
+Add	Legg til
+Add a folder	Legg til en mappe
+Add a game	Legg til et spill
+Add a program	Legg til et program
+Add to the right-click menu	Legg til i høyreklikkmenyen
+Added	Lagt til
+Added by you	Lagt til av deg
+Adds web results to Start search	Legger nettresultater til i Start-søket
+Adds your own programs to the menu of files, folders and the desktop	Legger dine egne programmer til i menyen for filer, mapper og skrivebordet
+Administrator permission wasn't given.	Administratortillatelse ble ikke gitt.
+Ads and suggestions	Annonser og forslag
+Advanced startup	Avansert oppstart
+After Explorer restarts	Etter at Utforsker starter på nytt
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Etter en reinstallasjon åpner du listen og får tilbake programmene på én gang. Den lagrer navn og versjoner, ikke filer eller innstillinger.
+After a restart	Etter en omstart
+After signing out and in	Etter at du logger av og på
+Alarms, timer and focus	Alarm, tidtaker og fokus
+All	Alle
+All accounts, new ones too.	Alle kontoer, også nye.
+All of Microsoft's expert tools	Alle Microsofts ekspertverktøy
+Allowed programs and rules	Tillatte programmer og regler
+Always	Alltid
+Amazon cloud from the terminal	Amazons sky fra terminalen
+Android app development	Utvikling av Android-apper
+Animations	Animasjoner
+Anisotropic filtering	Anisotropisk filtrering
+Another DNS address	En annen DNS-adresse
+Another install is running. Wait for it to finish.	En annen installasjon pågår. Vent til den er ferdig.
+Another system inside Windows	Et annet system inne i Windows
+Anthropic's AI assistant	KI-assistenten til Anthropic
+Anti-cheat. Games that need it won't start without it.	Antijuks. Spill som trenger det, starter ikke uten.
+Antivirus	Antivirus
+App	App
+App Installer {0}	Appinstallasjonsprogram {0}
+App caches	Appbuffere
+App path	Appbane
+Appearance	Utseende
+Applied	Brukt
+Applied settings	Brukte innstillinger
+Apply	Bruk
+Apply recommended	Bruk anbefalte
+Apply what suits that PC	Bruk det som passer den PC-en
+Apply what this PC has now	Bruk det denne PC-en har nå
+Apply {0} change|Apply {0} changes	Bruk {0} endring|Bruk {0} endringer
+Apply {0} setting|Apply {0} settings	Bruk {0} innstilling|Bruk {0} innstillinger
+Applying	Tar i bruk
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Apper installeres med WinGet, en del av Windows som mangler her. RustDebloat kan hente den fra Microsoft. Utvalget ditt beholdes.
+Apps to install	Apper å installere
+Apps to remove	Apper å fjerne
+Apps to update	Apper å oppdatere
+Archive	Arkiv
+Arranging windows	Plassering av vinduer
+Ask every time	Spør hver gang
+Asking GitHub	Spør GitHub
+Asking Windows which features are on	Spør Windows hvilke funksjoner som er på
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Spør ved hver start om RustDebloat (GitHub) eller appene dine (WinGet) har en nyere versjon. Ingenting lastes ned før du sier ja.
+At the first sign-in	Ved første pålogging
+Audio	Lyd
+Auto	Auto
+Automatic	Automatisk
+Automatic registry backup	Automatisk registerkopi
+BIOS	BIOS
+BIOS version	BIOS-versjon
+Background part of Vantage	Bakgrunnsdel av Vantage
+Background services and scheduled tasks	Bakgrunnstjenester og planlagte oppgaver
+Backs up the whole PC	Sikkerhetskopierer hele PC-en
+Balanced	Balansert
+Balanced, adjusted to this PC and to what you use on it.	Balansert, tilpasset denne PC-en og det du bruker på den.
+Battery	Batteri
+Before and after	Før og etter
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Før og etter viser oppstartstid og ledig plass. RAM er borte, den fulgte bare appene du hadde åpne
+Best picture	Beste bilde
+Better editing in Command Prompt	Bedre redigering i Ledetekst
+Better looking folder listing	Penere mappelister
+Bing Search	Bing-søk
+Bing Translator	Bing Oversetter
+Black	Svart
+Blocked, {0}	Blokkert, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Blokkerer et nettsted for hele PC-en uten utvidelse, eller gir en enhet hjemme et navn.
+Blocks ads and trackers by itself	Blokkerer annonser og sporere selv
+Blocks ads for the whole network	Blokkerer annonser i hele nettverket
+Blocks ads in every app	Blokkerer annonser i alle apper
+Blocks sites or sends a name to an address, in every browser and app	Blokkerer nettsteder eller sender et navn til en adresse, i alle nettlesere og apper
+Boost	Boost
+Boot mode	Oppstartsmodus
+Brightness for every monitor	Lysstyrke for hver skjerm
+Brings back the old taskbar and Start	Henter tilbake den gamle oppgavelinjen og Start
+Browser caches	Nettleserbuffere
+Browser driven by the keyboard	Nettleser styrt med tastaturet
+Browser made in Vietnam	Nettleser laget i Vietnam
+Browser registration	Nettleserregistrering
+Browser with a side panel	Nettleser med sidepanel
+Browser with an AI assistant	Nettleser med KI-assistent
+Browser with built-in notes	Nettleser med innebygde notater
+Browsers	Nettlesere
+Browses folders in the terminal	Blar i mapper i terminalen
+Build	Build
+Building the ISO	Lager ISO-filen
+Builds .NET programs	Bygger .NET-programmer
+Builds C and C++ projects	Bygger C- og C++-prosjekter
+Builds an install ISO with your account, choices and settings in it	Lager en installasjons-ISO med kontoen, valgene og innstillingene dine
+Builds and runs Java programs	Bygger og kjører Java-programmer
+Builds websites from text	Bygger nettsteder av tekst
+Burns disc images	Brenner diskavbilder
+Business reports	Forretningsrapporter
+C and C++ editor	Redigering for C og C++
+C# and game code editor	Redigering for C# og spillkode
+CPU	CPU
+Calculator	Kalkulator
+Calendar	Kalender
+Calendar linked to Notion	Kalender koblet til Notion
+Calendars and tasks in one place	Kalendere og oppgaver på ett sted
+Camera	Kamera
+Camera effects	Kameraeffekter
+Can be installed	Kan installeres
+Can be restored from the Recycle Bin.	Kan gjenopprettes fra Papirkurven.
+Can block key combinations such as Ctrl+Alt+Del.	Kan blokkere tastekombinasjoner som Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Kan begrense egen CPU-, RAM- og nettverksbruk
+Can throw away every change on the disk at each restart.	Kan forkaste alle endringer på disken ved hver omstart.
+Can't be measured without administrator rights	Kan ikke måles uten administratorrettigheter
+Can't be removed	Kan ikke fjernes
+Cancel	Avbryt
+Cancel the restart	Avbryt omstarten
+Cancelled	Avbrutt
+Cancelling	Avbryter
+Card games with ads	Kortspill med annonser
+Catppuccin	Catppuccin
+Caution	Forsiktig
+Changing them	Slik endrer du dem
+Channels for work teams	Kanaler for arbeidsteam
+Charts and reports from data	Diagrammer og rapporter av data
+Chat	Chat
+Chat and calls	Chat og samtaler
+Chat on the open Matrix network	Chat på det åpne Matrix-nettverket
+Chat that runs over e-mail	Chat som går over e-post
+Chat without any user ID	Chat uten noen bruker-ID
+Check RustDebloat now	Sjekk RustDebloat nå
+Check for updates	Se etter oppdateringer
+Check the Windows drive	Sjekk Windows-stasjonen
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Avkryssede elementer slettes. Mapper havner i Papirkurven, og registeroppføringer sikkerhetskopieres først.
+Checking	Sjekker
+Checking system files	Sjekker systemfiler
+Checking the Windows image	Sjekker Windows-avbildningen
+Checking {0}	Sjekker {0}
+Checks and formats Python code	Kontrollerer og formaterer Python-kode
+Checks and formats web code	Kontrollerer og formaterer nettkode
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Sjekker Windows-avbildningen med DISM, reparerer den fra Windows Update hvis den er skadet, og sjekker deretter hver systemfil med SFC. Dine egne filer og programmer røres ikke.
+Checks your English writing	Kontrollerer engelsken din
+Choose	Velg
+Choose your language	Velg språk
+Chromium compiled for speed	Chromium bygget for fart
+Chromium with an ad blocker	Chromium med annonseblokkering
+Chromium with more tab options	Chromium med flere fanevalg
+Chromium without Google services	Chromium uten Google-tjenester
+Chromium-based, with a built-in translator	Basert på Chromium, med innebygd oversetter
+Clang and other compiler tools	Clang og andre kompilatorverktøy
+Classic Start menu	Klassisk Start-meny
+Classic Windows tools	Klassiske Windows-verktøy
+Classic browser for older PCs	Klassisk nettleser for eldre PC-er
+Cleaning: {0}	Rydder: {0}
+Cleans the disk	Rydder disken
+Cleanup	Opprydding
+Cleanup finished	Oppryddingen er ferdig
+Clear	Tøm
+Clear history	Tøm historikk
+Clear selection	Fjern valg
+Clear the DNS cache	Tøm DNS-bufferen
+Clear the print queue	Tøm utskriftskøen
+Clears standby memory	Tømmer ventende minne
+Click a group to see what's inside and pick items one by one.	Klikk på en gruppe for å se hva den inneholder, og velg elementer ett for ett.
+Client for Apple Music	Klient for Apple Music
+Client for Facebook Messenger	Klient for Facebook Messenger
+Client for Soulseek	Klient for Soulseek
+Clipboard history with tabs	Utklippstavlelogg med faner
+Clock	Klokke
+Clocks, meters and skins on the desktop	Klokker, målere og temaer på skrivebordet
+Close	Lukk
+Close RustDebloat and try again.	Lukk RustDebloat og prøv igjen.
+Close the apps first. Windows may ask for permission for each one.	Lukk appene først. Windows kan be om tillatelse for hver av dem.
+Cloud folder	Skymappe
+Cloud folder on your own server	Skymappe på din egen server
+Cloud storage	Skylagring
+Cloudflare's free tunnel, 1.1.1.1	Cloudflares gratis tunnel, 1.1.1.1
+Code editor with AI	Koderedigering med KI
+Code editor with add-ons	Koderedigering med utvidelser
+Codecs and the media base that many programs and games use.	Kodeker og mediegrunnlaget som mange programmer og spill bruker.
+Collects and sorts design files	Samler og sorterer designfiler
+Collects sources for papers	Samler kilder til oppgaver
+Colour theme	Fargetema
+Coloured prompt for every shell	Farget ledetekst for alle skall
+Colours, animations and visual effects	Farger, animasjoner og visuelle effekter
+Command	Kommando
+Command line	Kommandolinje
+Command line with tabs	Kommandolinje med faner
+Compares files and folders	Sammenligner filer og mapper
+Compilers without the editor	Kompilatorer uten redigeringsprogrammet
+Computer Management	Datamaskinbehandling
+Connected adapters	Tilkoblede nettverkskort
+Connects to cloud PCs	Kobler til PC-er i skyen
+Connects to printers by web address. Some network printers use it.	Kobler til skrivere via nettadresse. Noen nettverksskrivere bruker det.
+Connects with .ovpn files	Kobler til med .ovpn-filer
+Contact, calendar and file shortcuts	Snarveier til kontakter, kalender og filer
+Containers	Beholdere
+Containers and Kubernetes on your PC	Containere og Kubernetes på PC-en din
+Containers without Docker	Containere uten Docker
+Containers, needs WSL or Hyper-V	Containere, trenger WSL eller Hyper-V
+Continue in background	Fortsett i bakgrunnen
+Control Panel	Kontrollpanel
+Control another PC from afar	Styr en annen PC på avstand
+Controls Kubernetes clusters	Styrer Kubernetes-klynger
+Controls lights of many brands	Styrer lys fra mange merker
+Controls processor core parking	Styrer parkering av prosessorkjerner
+Converts and shrinks videos	Konverterer og krymper videoer
+Converts between document formats	Konverterer mellom dokumentformater
+Converts many images at once	Konverterer mange bilder på en gang
+Converts sound and video by command	Konverterer lyd og video med kommandoer
+Converts sound files and rips CDs	Konverterer lydfiler og ripper CD-er
+Converts video, sound and pictures	Konverterer video, lyd og bilder
+Copies audio CDs without errors	Kopierer lyd-CD-er uten feil
+Copies files between clouds	Kopierer filer mellom skyer
+Copies files faster and checks them	Kopierer filer raskere og sjekker dem
+Copies text out of pictures	Kopierer tekst ut av bilder
+Copilot+ promo app	Reklameapp for Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall og KI-knappene som er lagt til i apper
+Couldn't add the game	Kunne ikke legge til spillet
+Couldn't build the ISO	Kunne ikke lage ISO-filen
+Couldn't delete	Kunne ikke slette
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Kunne ikke slette: {0}. Den kan være i bruk, start på nytt og søk igjen fra Historikk.
+Couldn't look for leftovers	Kunne ikke lete etter rester
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Kunne ikke lage et gjenopprettingspunkt, ingenting ble endret. Windows sier: {0}
+Couldn't open the Store	Kunne ikke åpne Store
+Couldn't open the folder	Kunne ikke åpne mappen
+Couldn't open the installer	Kunne ikke åpne installasjonsprogrammet
+Couldn't open the page	Kunne ikke åpne siden
+Couldn't open the window	Kunne ikke åpne vinduet
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Kunne ikke klargjøre mappen {0}. Hvis en administrator ikke laget den, se hva den inneholder og slett den.
+Couldn't read a value in the undo record: {0}	Kunne ikke lese en verdi i angreloggen: {0}
+Couldn't read the file	Kunne ikke lese filen
+Couldn't read the undo record: {0}	Kunne ikke lese angreloggen: {0}
+Couldn't save	Kunne ikke lagre
+Couldn't start the game	Kunne ikke starte spillet
+Couldn't write the undo record: {0}	Kunne ikke skrive angreloggen: {0}
+Crash dump	Krasjdump
+Crash dumps	Krasjdumper
+Creates and edits fonts	Lager og redigerer skrifter
+Creates and fixes subtitles	Lager og retter undertekster
+Cross Device Experience	Opplevelse på tvers av enheter
+Customize	Tilpass
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Siden Tilpass med 65 nye innstillinger: høyreklikkmeny, oppgavelinje, Start, Utforsker og skrivebordet
+Customizes the right-click menu	Tilpasser høyreklikkmenyen
+Cuts videos without quality loss	Klipper videoer uten kvalitetstap
+DJ mixing	DJ-miksing
+DNS servers	DNS-servere
+DNS speed	DNS-hastighet
+DNS that blocks ads and trackers	DNS som blokkerer annonser og sporere
+Data Center Bridging	Data Center Bridging
+Database client	Databaseklient
+Database server	Databaseserver
+Date and time	Dato og klokkeslett
+Date, number and currency formats	Formater for dato, tall og valuta
+Dead entry left in the uninstall list: {0}	Død oppføring i avinstalleringslisten: {0}
+Debugger for Windows programs	Feilsøker for Windows-programmer
+Default image viewer	Standard bildeviser
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defender-ikonet i systemstatusfeltet. Beskyttelsen er fortsatt på, men du ser ikke advarslene.
+Delete	Slett
+Delete selected	Slett valgte
+Delete {0}	Slett {0}
+Delete {0}?	Slette {0}?
+Deletes files beyond recovery	Sletter filer uten mulighet for gjenoppretting
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Sletter de lagrede ikonene og miniatyrbildene. Windows tegner dem på nytt når du åpner mapper.
+Deleting	Sletter
+Deleting leftovers	Sletter rester
+Deleting {0} leftovers	Sletter rester etter {0}
+Delivery Optimization cache	Buffer for leveringsoptimalisering
+Dell drivers and support	Drivere og støtte fra Dell
+Dell software delivery	Programvarelevering fra Dell
+Design	Design
+Designs circuit boards	Tegner kretskort
+Designs from ready templates	Design fra ferdige maler
+Desktop	Skrivebord
+Desktop shortcut	Snarvei på skrivebordet
+Detailed task manager	Detaljert oppgavebehandling
+Developer	Utvikling
+Develops raw photos	Fremkaller raw-bilder
+Device Manager	Enhetsbehandling
+Devices and Printers	Enheter og skrivere
+Different DNS servers for apps	Ulike DNS-servere for apper
+Digital painting	Digital maling
+DirectPlay	DirectPlay
+Discontinued chat app	Nedlagt chat-app
+Disk	Disk
+Disk Management	Diskbehandling
+Disk cleanup can't be undone.	Diskopprydding kan ikke angres.
+Disk image	Diskavbildning
+Disk space	Diskplass
+Disk use as coloured blocks	Diskbruk som fargede blokker
+Disks, users, events and tasks in one window	Disker, brukere, hendelser og oppgaver i ett vindu
+Document	Dokument
+Documents	Dokumenter
+Documents from text, simpler than LaTeX	Dokumenter av tekst, enklere enn LaTeX
+Documents, tables and slides	Dokumenter, tabeller og lysbilder
+Don't have one?	Har du ingen?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Lastes ned fra utgiveren, sjekkes og installeres over den gamle. Lukk appen først.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Lastes ned fra utgiveren, sjekkes og installeres uten spørsmål. Windows kan be om tillatelse.
+Downloaded update files	Nedlastede oppdateringsfiler
+Downloading {0}	Laster ned {0}
+Downloads	Nedlastinger
+Downloads and chats with local AI models	Laster ned og chatter med lokale KI-modeller
+Downloads many files from hosting sites	Laster ned mange filer fra fildelingssteder
+Downloads videos from the command line	Laster ned videoer fra kommandolinjen
+Dracula	Dracula
+Drawing and simple editing	Tegning og enkel redigering
+Drawing without distractions	Tegning uten forstyrrelser
+Draws diagrams offline	Tegner diagrammer uten nett
+Draws graphs from text	Tegner grafer av tekst
+Drive health and temperature	Helse og temperatur på disker
+Driver default	Standard
+Driver for Wacom tablets	Driver for Wacom-brett
+Driver for many drawing tablets	Driver for mange tegnebrett
+Driver settings for all games, the same ones as in AMD Software	Driverinnstillinger for alle spill, de samme som i AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Driverinnstillinger for alle spill, de samme som i Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Driverinnstillinger for alle spill, de samme som i NVIDIA-kontrollpanelet
+Driver. If you remove it, its hardware may not work properly.	Driver. Hvis du fjerner den, virker kanskje ikke maskinvaren som den skal.
+Drivers and hardware	Drivere og maskinvare
+Drivers and runtimes	Drivere og kjøremiljøer
+During setup	Under installasjonen
+E-book library and converter	E-bokbibliotek og konvertering
+E-mail for several accounts	E-post for flere kontoer
+E-mail, calendar and contacts	E-post, kalender og kontakter
+Each one says what it does and asks before it starts	Hvert verktøy sier hva det gjør, og spør før det starter
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Tidlig versjon og usignert, Windows kan advare. Den tar plassen til oppgavelinjen til du avslutter den.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Tidlig versjon og usignert. Den slår av Windows Search, skjuler oppgavelinjen og kan erstatte Utforsker. Lag et gjenopprettingspunkt først.
+Easier control of the Windows firewall	Enklere kontroll over Windows-brannmuren
+Echo, daytime and similar test services.	Echo, daytime og lignende testtjenester.
+Edge isn't installed	Edge er ikke installert
+Edit	Rediger
+Editor for R	Redigering for R
+Editor for the terminal	Redigering for terminalen
+Edits and converts PDFs	Redigerer og konverterer PDF-er
+Edits images from the command line	Redigerer bilder fra kommandolinjen
+Edits the tags of music files	Redigerer taggene i musikkfiler
+Empty command	Tom kommando
+Encrypted backups to the cloud	Krypterte sikkerhetskopier til skyen
+Encrypted chat and calls	Kryptert chat og samtaler
+Encrypted cloud storage	Kryptert skylagring
+Encrypted e-mail	Kryptert e-post
+Encrypted mail app	App for kryptert e-post
+Encrypted notes	Krypterte notater
+Encrypted passwords and mail aliases	Krypterte passord og e-postaliaser
+Encrypts cloud folders	Krypterer skymapper
+Encrypts drives and folders	Krypterer disker og mapper
+Encrypts files and e-mail	Krypterer filer og e-post
+Encrypts single files	Krypterer enkeltfiler
+End-to-end encrypted messages and calls	Meldinger og samtaler med ende-til-ende-kryptering
+Engine for 2D games	Motor for 2D-spill
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Forstørrer bilder med KI
+Environments for any language	Miljøer for alle språk
+Error and warning records of Windows	Feil- og advarselslogger fra Windows
+Errors on {0} were found and fixed	Feil på {0} ble funnet og rettet
+Event Viewer	Hendelsesliste
+Every background service and how it starts	Alle bakgrunnstjenester og hvordan de starter
+Every program in the list is already on this PC.	Alle programmene i listen finnes allerede på denne PC-en.
+Every sensor in the PC	Alle sensorer i PC-en
+Everyone	Alle
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Alt i Lett, i tillegg fjernes Copilot, widgeter og forhåndsinstallerte apper.
+Everything in it is already applied or doesn't exist on this PC.	Alt i den er allerede brukt eller finnes ikke på denne PC-en.
+Everything in this selection is already applied.	Alt i dette utvalget er allerede brukt.
+Everything that starts with Windows	Alt som starter med Windows
+Everything waiting to be printed is deleted.	Alt som venter på utskrift, slettes.
+Experimental browser engine written in Rust	Eksperimentell nettlesermotor skrevet i Rust
+Explorer must restart for the taskbar changes, open folders will close.	Utforsker må starte på nytt for endringene i oppgavelinjen, åpne mapper lukkes.
+Explorer restarts and open folders close.	Utforsker starter på nytt og åpne mapper lukkes.
+Explorer's image previews. Rebuilt when needed.	Forhåndsvisninger av bilder i Utforsker. Lages på nytt ved behov.
+Export	Eksporter
+Family	Familie
+Fast	Rask
+Fast JavaScript runtime	Raskt JavaScript-miljø
+Fast VPN tunnel to your own server	Rask VPN-tunnel til din egen server
+Fast code editor written in Rust	Rask koderedigering skrevet i Rust
+Fast remote desktop for games	Raskt eksternt skrivebord for spill
+Faster downloads	Raskere nedlastinger
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Raskere fildeling med RDMA-serverkort. Gjør ingenting på en hjemme-PC.
+Features and repair	Funksjoner og reparasjon
+Feedback Hub	Tilbakemeldingshub
+Fewer frames while nothing moves	Færre bilder når ingenting beveger seg
+File	Fil
+File Explorer	Filutforsker
+File list, left pane and what opens first	Filliste, venstre rute og hva som åpnes først
+File manager in the terminal	Filbehandler i terminalen
+File manager with columns	Filbehandler med kolonner
+File manager with four panels	Filbehandler med fire paneler
+File manager with tabs	Filbehandler med faner
+File manager with tabs and panes	Filbehandler med faner og ruter
+File manager with two panels	Filbehandler med to paneler
+File or link type	Fil- eller lenketype
+Files	Filer
+Files games compile for your graphics card.	Filer som spill kompilerer for skjermkortet ditt.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Filene i denne mappen kan ikke endres: {0} Flytt RustDebloat.exe til en annen mappe og prøv igjen.
+Files on a server over SFTP	Filer på en server over SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Filer som har hopet seg opp fra Discord, Steam og lignende apper. Du forblir pålogget.
+Files you deleted that still take up space.	Filer du har slettet, men som fortsatt tar plass.
+Files you downloaded. None are selected for you, you tick them one by one.	Filer du har lastet ned. Ingen er valgt på forhånd, du krysser av én etter én.
+Films and series gathered in one place	Filmer og serier samlet på ett sted
+Find leftovers	Finn rester
+Finds Intel driver updates	Finner Intel-driveroppdateringer
+Finds and changes code by structure	Finner og endrer kode etter struktur
+Finds and fixes music tags by itself	Finner og retter musikktagger selv
+Finds anything in the terminal	Finner alt i terminalen
+Finds damaged system files and puts healthy copies back.	Finner skadede systemfiler og legger tilbake friske kopier.
+Finds duplicate files	Finner like filer
+Finds files as you type	Finner filer mens du skriver
+Finds files with a short command	Finner filer med en kort kommando
+Finds missing drivers	Finner drivere som mangler
+Finds what makes sound crackle	Finner det som får lyden til å sprake
+Finds where a connection slows down	Finner hvor en forbindelse blir treg
+Firefox for older Windows versions	Firefox for eldre Windows-versjoner
+Firefox with extra tools for web developers	Firefox med ekstra verktøy for nettutviklere
+Firefox with slower, long-term updates	Firefox med tregere, langsiktige oppdateringer
+Firefox with telemetry removed	Firefox uten telemetri
+Firefox-based, blocks trackers	Basert på Firefox, blokkerer sporere
+Firefox-based, keeps older add-ons working	Basert på Firefox, holder eldre utvidelser i gang
+Firefox-based, with side panels and workspaces	Basert på Firefox, med sidepaneler og arbeidsområder
+Firefox-based, with vertical tabs	Basert på Firefox, med loddrette faner
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Faste IP-adresser slettes, og VPN-programmer må kanskje installeres på nytt.
+Flash cards for memorising	Huskekort for pugging
+Folder	Mappe
+Folders	Mapper
+Food	Mat
+For Minecraft Java and old emulators	For Minecraft Java og gamle emulatorer
+For Start or Explorer search that misses files.	Når søket i Start eller Utforsker ikke finner filer.
+For Terraria-era games	For spill fra Terraria-tiden
+For a document that is stuck and blocks the printer.	Når et dokument sitter fast og blokkerer skriveren.
+For a site that moved but still opens the old address.	Når et nettsted har flyttet, men den gamle adressen fortsatt åpnes.
+For fullscreen games that can't choose it	For fullskjermspill som ikke kan velge det
+For internet that is connected but doesn't work.	Når internett er tilkoblet, men ikke virker.
+For modems and switches, or to test whether a port is open.	For modemer og svitsjer, eller for å teste om en port er åpen.
+For old web applications that run in IIS.	For gamle nettprogrammer som kjører i IIS.
+For older programs, no longer updated	For eldre programmer, oppdateres ikke lenger
+For printers that sit behind a Unix print server.	For skrivere bak en Unix-utskriftsserver.
+For programs that can't connect because of an old rule.	For programmer som ikke får koblet til på grunn av en gammel regel.
+For programs written with .NET 10	For programmer skrevet med .NET 10
+For programs written with .NET 8	For programmer skrevet med .NET 8
+For the startup time, restart the PC and press Measure again.	For oppstartstiden starter du PC-en på nytt og trykker på Mål på nytt.
+For this game only	Bare for dette spillet
+For updates that are stuck or keep failing.	For oppdateringer som henger eller stadig mislykkes.
+For wrong, blank or old icons.	For feil, tomme eller gamle ikoner.
+Found on this PC, not in the list	Funnet på denne PC-en, ikke i listen
+Frame rate cap	Grense for bildefrekvens
+Free Word, Excel and PowerPoint alternative	Gratis alternativ til Word, Excel og PowerPoint
+Free disk space	Ledig diskplass
+Free music studio	Gratis musikkstudio
+Free video editor	Gratis videoredigering
+Full environment for C#, C++ and games	Fullt miljø for C#, C++ og spill
+Full hardware and driver list	Full liste over maskinvare og drivere
+Fully gone after a restart.	Helt borte etter en omstart.
+Gain	Gevinst
+Game	Spill
+Game Pass and Xbox library	Bibliotek for Game Pass og Xbox
+Games	Spill
+Games and other programs rely on this, some may stop opening if you remove it.	Spill og andre programmer er avhengige av dette, noen kan slutte å åpne hvis du fjerner det.
+Games may stutter on first launch, then it settles.	Spill kan hakke ved første start, så gir det seg.
+Gaming	Spill
+Get Help	Få hjelp
+Gets new Discord features early	Får nye Discord-funksjoner tidlig
+Gets new Discord features first, may be unstable	Får nye Discord-funksjoner først, kan være ustabil
+Gets new VS Code features first	Får nye VS Code-funksjoner først
+Getting it back	Slik får du det tilbake
+Getting ready to restart	Gjør klar til omstart
+Git in the right-click menu	Git i høyreklikkmenyen
+Git in the terminal	Git i terminalen
+Git with windows and buttons	Git med vinduer og knapper
+GitHub from the command line	GitHub fra kommandolinjen
+GitHub's request limit is reached. Try again at {0}.	Grensen for forespørsler til GitHub er nådd. Prøv igjen kl. {0}.
+Globe with satellite pictures	Globus med satellittbilder
+Go editor	Go-redigering
+Go language	Språket Go
+Goes from Downloads to the Recycle Bin	Går fra Nedlastinger til Papirkurven
+Google cloud from the terminal	Googles sky fra terminalen
+Google's cloud storage as a drive	Googles skylagring som en stasjon
+Graphics card clock, fan and in-game overlay	Grafikkortets klokkefrekvens, vifte og visning i spill
+Graphics card details	Detaljer om grafikkortet
+Graphics driver	Grafikkdriver
+Graphite	Grafitt
+Groups desktop icons	Grupperer skrivebordsikoner
+Gruvbox	Gruvbox
+HOSTS file	HOSTS-fil
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Pausepåminnelse fra HP
+HP data permissions	Datatillatelser for HP
+HP device settings	Enhetsinnstillinger fra HP
+HP drivers and support	Drivere og støtte fra HP
+HP fan and light control	Vifte- og lysstyring fra HP
+HP file transfer	Filoverføring fra HP
+HP hardware test	Maskinvaretest fra HP
+HP promotion	Reklame fra HP
+HP registration form	Registreringsskjema fra HP
+HP security tool	Sikkerhetsverktøy fra HP
+Hand-drawn 2D animation	Håndtegnet 2D-animasjon
+Handwriting and sketches	Håndskrift og skisser
+Handwriting on PDFs	Håndskrift på PDF-er
+Health	Helse
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Hjelper noen eldre spill som hakker i fullskjerm. La det være av hvis ditt går fint.
+Hex editor	Hex-redigering
+Hex editor for experts	Hex-redigering for eksperter
+Hidden driver settings for each game	Skjulte driverinnstillinger for hvert spill
+Hides controllers from games	Skjuler kontrollere for spill
+Hides who you are and where you connect from	Skjuler hvem du er og hvor du kobler til fra
+High	Høy
+High CPU priority	Høy CPU-prioritet
+High impact	Stor påvirkning
+High performance power plan	Strømplan for høy ytelse
+Highest	Høyeste
+History	Historikk
+Home	Hjem
+How fine curved surfaces are in older games	Hvor fine buede flater er i eldre spill
+How it installs	Slik installeres det
+How it updates	Slik oppdateres det
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Hvor lang tid hver server bruker på å svare denne PC-en, mindre er bedre. Det endrer hvor fort nettsteder begynner å åpne, ikke nedlastingshastigheten.
+How long frames wait before they are drawn	Hvor lenge bilder venter før de tegnes
+How sharp distant floors and walls are	Hvor skarpe gulv og vegger er på avstand
+How the internet connection is made	Hvordan internettilkoblingen opprettes
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL og Windows Sandbox trenger det (SVM på AMD, VT-x på Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH og serverdeler
+ID	ID
+IRC chat client	IRC-chatklient
+ISO file	ISO-fil
+Icons, shortcuts and wallpaper	Ikoner, snarveier og bakgrunnsbilde
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Hvis minnebrikkene selges som raskere, slår du på minneprofilen (XMP, EXPO eller DOCP) i BIOS.
+If you're investigating a crash, the evidence goes.	Hvis du undersøker et krasj, forsvinner bevisene.
+Image	Bilde
+Image viewer with quick edits	Bildeviser med raske redigeringer
+Image viewer without buttons	Bildeviser uten knapper
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Bilder og skript lagret av nettsteder. Historikk, passord og åpne økter beholdes.
+In the Recycle Bin	I Papirkurven
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Inneholder 2.0 og 3.0. Mange programmer fra før 2012 starter ikke uten.
+Independent browser with its own engine	Uavhengig nettleser med egen motor
+Indexing takes much more CPU time.	Indekseringen bruker mye mer CPU-tid.
+Informative prompt for any shell	Informativ ledetekst for alle skall
+Install	Installer
+Install RustDebloat	Installer RustDebloat
+Install WinGet	Installer WinGet
+Install and update	Installere og oppdatere
+Install apps needs WinGet. Use this if it's missing or gives errors.	Installering av apper krever WinGet. Bruk dette hvis det mangler eller gir feil.
+Install folder	Installasjonsmappe
+Install on PCs Windows 11 doesn't support	Installer på PC-er Windows 11 ikke støtter
+Install {0}	Installer {0}
+Install {0} app|Install {0} apps	Installer {0} app|Installer {0} apper
+Installed	Installert
+Installed on	Installert den
+Installed on this PC	Installert på denne PC-en
+Installing apps	Installerer apper
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Når du installerer, godtar du lisensvilkårene for hver app. Windows kan be om tillatelse for hver av dem.
+Installing means you accept its licence terms.	Når du installerer, godtar du lisensvilkårene.
+Installing {0}	Installerer {0}
+Installs IntelliJ, PyCharm, Rider and others	Installerer IntelliJ, PyCharm, Rider og andre
+Installs NVIDIA drivers without extras	Installerer NVIDIA-drivere uten ekstra
+Installs Rust and keeps it current	Installerer Rust og holder det oppdatert
+Installs apps on Kubernetes	Installerer apper på Kubernetes
+Intel	Intel
+Interface design that works offline	Grensesnittdesign som virker uten nett
+Interface design with others	Grensesnittdesign sammen med andre
+Internet	Internett
+Internet phone calls	Telefonsamtaler over internett
+Internet printing	Utskrift via Internett
+Invalid package name	Ugyldig pakkenavn
+It can't be installed as administrator.	Den kan ikke installeres som administrator.
+It goes back to how it was before RustDebloat.	Det går tilbake til slik det var før RustDebloat.
+It goes back to the value Windows comes with.	Det går tilbake til verdien Windows leveres med.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Det havner i din egen brukermappe og på Start-menyen. Du trenger ikke administratortillatelse.
+It had no uninstaller, leftovers were searched.	Den hadde ikke noe avinstalleringsprogram, det ble søkt etter rester.
+It has no uninstaller, so only leftovers are searched.	Den har ikke noe avinstalleringsprogram, så det søkes bare etter rester.
+It has to be installed as administrator.	Den må installeres som administrator.
+It is removed for every account on this PC, and their folders can't be checked from here.	Den fjernes for alle kontoer på denne PC-en, og mappene deres kan ikke sjekkes herfra.
+It needs {0} of free space there.	Den trenger {0} ledig plass der.
+It was already installed.	Den var allerede installert.
+It was already up to date.	Den var allerede oppdatert.
+It's no longer in the WinGet catalogue.	Den finnes ikke lenger i WinGet-katalogen.
+It's on your protection list, so nothing selects, removes or changes it.	Den står på beskyttelseslisten din, så ingenting velger, fjerner eller endrer den.
+It's open, close it first.	Den er åpen, lukk den først.
+Items deleted here can't be recovered.	Elementer som slettes her, kan ikke gjenopprettes.
+Its entry in the uninstall list	Oppføringen i avinstalleringslisten
+Its file is gone, entry does nothing	Filen er borte, oppføringen gjør ingenting
+Its installer gave an error. Try the installer from its own site.	Installasjonsprogrammet ga en feil. Prøv installasjonsprogrammet fra programmets eget nettsted.
+Its installer is open, continue there.	Installasjonsprogrammet er åpent, fortsett der.
+Its installer is running	Installasjonsprogrammet kjører
+Its installer stopped with error {0}.	Installasjonsprogrammet stoppet med feil {0}.
+Its own uninstaller runs without asking anything.	Programmets eget avinstalleringsprogram kjører uten å spørre om noe.
+Its own uninstaller window opens and you confirm there.	Programmets eget avinstalleringsvindu åpnes, og du bekrefter der.
+Its project page has no file that can be checked, nothing was downloaded.	Prosjektsiden har ingen fil som kan sjekkes, ingenting ble lastet ned.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Avinstalleringsprogrammet er borte. Filene som ligger igjen, blir funnet, og du får spørsmål om dem.
+Its updates are no longer offered	Oppdateringene tilbys ikke lenger
+Java and Kotlin editor	Redigering for Java og Kotlin
+Java and PHP editor	Redigering for Java og PHP
+Java for programs and Minecraft servers	Java for programmer og Minecraft-servere
+JavaScript editor	JavaScript-redigering
+JavaScript outside the browser, long support	JavaScript utenfor nettleseren, lang støtte
+JavaScript package manager	Pakkebehandler for JavaScript
+Joins and splits MKV files	Slår sammen og deler MKV-filer
+Joins your devices in one network	Samler enhetene dine i ett nettverk
+Joins, splits and shrinks PDFs	Slår sammen, deler og krymper PDF-er
+Jumps to folders you use often	Hopper til mapper du ofte bruker
+Keep in mind	Husk på
+Keeps accounts	Fører regnskap
+Keeps passwords in a local file	Lagrer passord i en lokal fil
+Key at power-on	Tast ved oppstart
+Keyboard Filter	Tastaturfilter
+Keyboard lock	Tastaturlås
+Keyboard-driven text editor	Tekstredigering styrt med tastaturet
+Kiosk and shared PCs	Kiosker og delte PC-er
+LG monitor installer	Skjerminstallasjon fra LG
+LPD print server	LPD-utskriftsserver
+LPR printer port	LPR-skriverport
+LaTeX editor	LaTeX-redigering
+LaTeX for Windows	LaTeX for Windows
+LaTeX without writing code	LaTeX uten å skrive kode
+Language	Språk
+Language for science and numbers	Språk for vitenskap og tall
+Language for statistics	Språk for statistikk
+Language learning	Språklæring
+Laptop: battery settings are in, the ones that drain it are out	Bærbar PC: batteriinnstillingene er med, de som tapper det, er ute
+Large	Stor
+Largest	Størst
+Last one: {0}	Sist: {0}
+Last: {0}, {1}	Sist: {0}, {1}
+Later	Senere
+Launches apps and finds files	Starter apper og finner filer
+Learning games for children	Læringsspill for barn
+Leave Windows as it is	La Windows være som det er
+Leave them	La dem være
+Leftovers deleted	Rester slettet
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Rester etter programmer. Filer som er endret de siste 24 timene, røres ikke.
+Legacy components	Eldre komponenter
+Lenovo Vantage service	Tjenesten Lenovo Vantage
+Lenovo drivers and battery settings	Drivere og batteriinnstillinger fra Lenovo
+Less tearing without the delay of VSync	Mindre bilderivning uten forsinkelsen fra VSync
+Lets Moonlight connect to this PC	Lar Moonlight koble til denne PC-en
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Lar VirtualBox, VMware og QEMU kjøre mens Hyper-V er på.
+Lets any player open almost every video	Lar alle avspillere åpne nesten alle videoer
+Lets only the programs you pick go online	Slipper bare programmene du velger, ut på nett
+Lets programs act as a controller	Lar programmer opptre som en kontroller
+Lets programs add their own drives	Lar programmer legge til egne stasjoner
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Lar deg rulle hele Windows tilbake til i dag, og tar omtrent ett minutt å lage. Også uten kan innstillinger angres én etter én i Historikk.
+Licence	Lisens
+Light	Lett
+Light Chromium with an ad blocker inside	Lett Chromium med innebygd annonseblokkering
+Light but complete recording studio	Lett, men komplett opptaksstudio
+Light code editor	Lett koderedigering
+Light image viewer	Lett bildeviser
+Light music player	Lett musikkspiller
+Light music player for your own files	Lett musikkspiller for dine egne filer
+Light screenshot tool	Lett skjermbildeverktøy
+Light theme	Lyst tema
+Light torrent client	Lett torrentklient
+Lighter Discord client	Lettere Discord-klient
+Lighter Discord client with add-ons	Lettere Discord-klient med utvidelser
+Lightweight directory (AD LDS)	Lettvektskatalog (AD LDS)
+Linked notes kept as plain files	Lenkede notater lagret som vanlige filer
+Links your phone and PC	Kobler telefonen og PC-en
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) er i bruk på denne PC-en og trenger dette.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) er i bruk: delene for virtuelle maskiner beholdes
+Linux commands for Windows	Linux-kommandoer for Windows
+Linux tools and compilers for Windows	Linux-verktøy og kompilatorer for Windows
+Linux tools for Windows	Linux-verktøy for Windows
+Listed as	Oppført som
+Lists files with colours and icons	Viser filer med farger og ikoner
+Lists the devices on your network	Viser enhetene i nettverket ditt
+Lists the parts of your PC	Viser delene i PC-en din
+Live streaming with ready layouts	Direktesending med ferdige oppsett
+Local web server with PHP	Lokal nettserver med PHP
+Location	Plassering
+Lock screen, sign-in picture, sound and messages	Låseskjerm, påloggingsbilde, lyd og meldinger
+Locks for PCs in shops, schools and internet cafes	Låser for PC-er i butikker, skoler og internettkafeer
+Looking for leftovers	Leter etter rester
+Looking for your games	Leter etter spillene dine
+Looking for {0} leftovers	Leter etter rester etter {0}
+Looks for file system errors while Windows keeps running.	Leter etter feil i filsystemet mens Windows fortsetter å kjøre.
+Low	Lav
+Low latency mode	Modus for lav forsinkelse
+Low-poly 3D models	Low-poly 3D-modeller
+MSI business tools	Bedriftsverktøy fra MSI
+MSI fan and light control	Vifte- og lysstyring fra MSI
+MSN finance news	MSN Økonomi
+MSN health	MSN Helse
+MSN news	MSN Nyheter
+MSN recipes	MSN Oppskrifter
+MSN sports	MSN Sport
+MSN travel	MSN Reise
+MSN weather	MSN Vær
+Mail and Calendar	E-post og Kalender
+Mail and calendar in one place	E-post og kalender på ett sted
+Make a restore point first?	Lage et gjenopprettingspunkt først?
+Makes a Windows installation USB stick	Lager en minnepinne for Windows-installasjon
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Lager en endret kopi, din egen ISO forblir som den er. Skriv et navn for å få en lokal konto uten passord, eller la det stå tomt, så spør Windows som vanlig.
+Makes books from Markdown	Lager bøker av Markdown
+Makes games without code	Lager spill uten kode
+Makes the taskbar transparent	Gjør oppgavelinjen gjennomsiktig
+Making a restore point	Lager et gjenopprettingspunkt
+Manages SQL Server	Administrerer SQL Server
+Manages iPhone and iPad	Administrerer iPhone og iPad
+Manages sources for papers	Administrerer kilder til oppgaver
+Manufacturer software	Programvare fra produsenten
+Manufacturer tool, warranty and drivers	Produsentens verktøy, garanti og drivere
+Manufacturer wallpaper	Produsentens bakgrunnsbilde
+Many AI models in one window	Mange KI-modeller i ett vindu
+Many ISO files on one USB stick	Mange ISO-filer på én minnepinne
+Many chat networks in one program	Mange chatnettverk i ett program
+Many chat services in one window	Mange chattetjenester i ett vindu
+Many remote connections in tabs	Mange fjerntilkoblinger i faner
+Map editor for 2D games	Kartredigering for 2D-spill
+Maps	Kart
+Maps and geographic data	Kart og geografiske data
+Markdown editor	Markdown-redigering
+Maths and geometry	Matematikk og geometri
+Matrix chat client	Matrix-chatklient
+Maximum	Maksimum
+May contain your personal data: {0}	Kan inneholde dine personlige data: {0}
+Measure	Mål
+Measure again	Mål på nytt
+Measured	Målt
+Measures DNS servers from this PC and switches to the one you pick	Måler DNS-servere fra denne PC-en og bytter til den du velger
+Measures drive speed	Måler diskhastighet
+Measures internet speed	Måler internetthastighet
+Measures processor and graphics speed	Måler hastigheten på prosessor og grafikk
+Measures processor speed	Måler hastigheten på prosessoren
+Measures the speed of the whole PC	Måler hastigheten på hele PC-en
+Measuring	Måler
+Measuring leftover files	Måler gjenværende filer
+Media	Medier
+Media and printing	Medier og utskrift
+Media centre for the TV	Mediesenter for TV-en
+Media features	Mediefunksjoner
+Medium	Middels
+Meetings and chat for work and school	Møter og chat for jobb og skole
+Memory	Minne
+Memory dumps and error reports from crashed programs.	Minnedumper og feilrapporter fra programmer som har krasjet.
+Message queue (MSMQ)	Meldingskø (MSMQ)
+Messages and calls with your phone number	Meldinger og samtaler med telefonnummeret ditt
+Messages synced across devices	Meldinger synkronisert mellom enheter
+Messaging	Meldinger
+Messenger that asks for no phone number	Meldingsapp som ikke spør om telefonnummer
+Microsoft 365 companions	Følgeapper for Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Microsofts sky fra terminalen
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft støtter ikke dette utenfor Europa. Lenker i Windows-søket og widgeter åpnes ikke, og en oppdatering kan ta Edge tilbake. Lukk åpne Edge-vinduer først.
+Microsoft offers it for free on its own site.	Microsoft tilbyr det gratis på sitt eget nettsted.
+Microsoft's AI chat	KI-chatten til Microsoft
+Microsoft's cleanup tool	Oppryddingsverktøyet til Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsofts gamle konkurrent til PDF. Nesten ingen trenger det.
+Microsoft's own virtual machines, with the manager window.	Microsofts egne virtuelle maskiner, med behandlingsvinduet.
+Mind maps	Tankekart
+Mixed Reality Portal	Portal for blandet virkelighet
+Mixes microphone, game and music sound	Mikser mikrofon, spill og musikk
+Mixes sound for streams	Mikser lyd for direktesendinger
+Mixes the sound of apps and microphones	Mikser lyden fra apper og mikrofoner
+Mobile Plans	Mobilabonnementer
+Modern terminal	Moderne terminal
+Modern, light image viewer	Moderne, lett bildeviser
+Modified	Endret
+Money	Penger
+Monitor brightness from the taskbar	Lysstyrke på skjermen fra oppgavelinjen
+More options for the taskbar	Flere valg for oppgavelinjen
+Most Windows programs run on it. Leave it on.	De fleste Windows-programmer kjører på det. La det være på.
+Most programs and games need it	De fleste programmer og spill trenger det
+Motherboard	Hovedkort
+Mouse and keyboard	Mus og tastatur
+Moves files to servers and clouds	Flytter filer til servere og skyer
+Moves windows with the Alt key	Flytter vinduer med Alt-tasten
+Movies & TV	Filmer og TV
+Moving wallpapers	Levende bakgrunner
+Music	Musikk
+Music and backups for iPhone	Musikk og sikkerhetskopier for iPhone
+Music player for large collections	Musikkspiller for store samlinger
+Music player with an equaliser	Musikkspiller med equalizer
+Music streaming	Musikkstrømming
+MySQL and MariaDB manager	Behandler MySQL og MariaDB
+NFS client	NFS-klient
+NFS file access	NFS-filtilgang
+NFS management tools	NFS-administrasjonsverktøy
+NFS, old file sharing, Telnet and TFTP	NFS, gammel fildeling, Telnet og TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA-kort: ytelsesinnstillingene er med
+NVIDIA driver	NVIDIA-driver
+Name	Navn
+Name in the menu	Navn i menyen
+Nearly everything. A feature you use may go too.	Nesten alt. En funksjon du bruker, kan også forsvinne.
+Needed by apps made with .NET 7	Trengs av apper laget med .NET 7
+Needed by apps made with .NET 9	Trengs av apper laget med .NET 9
+Needed by apps made with .NET Core 3.1	Trengs av apper laget med .NET Core 3.1
+Needed by newer Windows apps	Trengs av nyere Windows-apper
+Needed by older programs and games	Trengs av eldre programmer og spill
+Needed by some games and emulators	Trengs av noen spill og emulatorer
+Needed by some web servers	Trengs av noen nettservere
+Needed for Windows containers in Docker.	Nødvendig for Windows-beholdere i Docker.
+Needs administrator rights	Krever administratorrettigheter
+Network	Nettverk
+Network Speed Test	Hastighetstest for nettverk
+Network adapters	Nettverkskort
+Network backup	Nettverkskopi
+Network connections	Nettverkstilkoblinger
+Network features	Nettverksfunksjoner
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Nettverksspill i spill fra tiden med Windows 98 og XP. Age of Empires II og GTA San Andreas ber om det.
+Never	Aldri
+Never selected, removed or changed	Velges, fjernes eller endres aldri
+Never update	Aldri oppdater
+Never updated from here	Oppdateres aldri herfra
+New Outlook	Nye Outlook
+New desktop with a dock and tiling	Nytt skrivebord med dokk og sidestilte vinduer
+New or another PC	Ny eller en annen PC
+New version	Ny versjon
+Newer PowerShell beside the built-in one	Nyere PowerShell ved siden av den innebygde
+News	Nyheter
+News feed in the widget panel	Nyhetsstrøm i widgetpanelet
+News reader	Nyhetsleser
+Next	Neste
+No	Nei
+No errors on {0}	Ingen feil på {0}
+No games found. Add one with its .exe file.	Fant ingen spill. Legg til et med .exe-filen.
+No leftovers to delete	Ingen rester å slette
+No other browser is installed. Install one first or you won't be able to go online.	Ingen annen nettleser er installert. Installer en først, ellers kommer du ikke på nett.
+No permission needed	Ingen tillatelse nødvendig
+No publisher given	Ingen utgiver oppgitt
+No recent changes.	Ingen nylige endringer.
+No such address	Adressen finnes ikke
+No undo record for this	Ingen angrelogg for dette
+None, deleted files can't be recovered.	Ingen, slettede filer kan ikke gjenopprettes.
+Nord	Nord
+Normal	Normal
+Not applied	Ikke brukt
+Not chosen yet	Ikke valgt ennå
+Not from here. It's either how Windows comes or its old value isn't known.	Ikke herfra. Enten leveres Windows slik, eller så er den gamle verdien ukjent.
+Not in WinGet, get these from their own site	Ikke i WinGet, hent disse fra deres eget nettsted
+Not installed	Ikke installert
+Not recognised, you may have installed it.	Ikke gjenkjent, du kan ha installert det selv.
+Notepad	Notisblokk
+Notes and databases on your PC	Notater og databaser på PC-en din
+Notes in a tree	Notater i et tre
+Notes in plain text files	Notater i vanlige tekstfiler
+Notes linked to each other	Notater lenket til hverandre
+Notes not saved to your account are deleted	Notater som ikke er lagret i kontoen din, slettes
+Notes on all your devices	Notater på alle enhetene dine
+Notes with a pen	Notater med penn
+Notes, tables and plans online	Notater, tabeller og planer på nett
+Nothing here. What you change shows up on this page.	Ingenting her. Det du endrer, vises på denne siden.
+Nothing is added yet.	Ingenting er lagt til ennå.
+Nothing is missing	Ingenting mangler
+Nothing like that on this PC.	Ingenting slikt på denne PC-en.
+Nothing matches this filter.	Ingenting passer til dette filteret.
+Nothing special found, so it follows Balanced	Fant ikke noe spesielt, så det følger Balansert
+Nothing to do	Ingenting å gjøre
+Nothing to save	Ingenting å lagre
+Nothing was changed	Ingenting ble endret
+Off	Av
+Offered again at the next version	Tilbys igjen ved neste versjon
+Office	Kontor
+Office files with a familiar layout	Office-filer med et kjent oppsett
+Office promo shortcut, not Office itself	Reklamesnarvei for Office, ikke selve Office
+Old 3D modelling	Gammel 3D-modellering
+Old DirectX 9 to 11 files for older games	Gamle DirectX 9 til 11-filer for eldre spill
+Old F8 recovery menu	Gammel F8-gjenopprettingsmeny
+Old OneNote version	Gammel OneNote-versjon
+Old SMS app	Gammel SMS-app
+Old Windows components	Gamle Windows-komponenter
+Old Xbox app	Gammel Xbox-app
+Old chat app	Gammel chat-app
+Old file sharing (SMB 1.0)	Gammel fildeling (SMB 1.0)
+Old files in C:\Windows\Temp.	Gamle filer i C:\Windows\Temp.
+Old media player, PDF and network printers	Gammel mediespiller, PDF og nettverksskrivere
+Old part of Game Bar	Gammel del av Game Bar
+Old programs and games	Gamle programmer og spill
+Old rules: {0}	Gamle regler: {0}
+Old scripts and some installers still call it.	Gamle skript og enkelte installasjonsprogrammer bruker det fortsatt.
+Old settings: {0}	Gamle innstillinger: {0}
+Old speed test	Gammel hastighetstest
+Old video player	Gammel videospiller
+Old windows that Settings no longer shows	Gamle vinduer som Innstillinger ikke lenger viser
+On	På
+On files	På filer
+On folders	På mapper
+On the desktop	På skrivebordet
+On this PC	På denne PC-en
+On your protection list	På beskyttelseslisten din
+One button brings back the Windows 10 look, right-click menu included	Én knapp gir tilbake utseendet fra Windows 10, også høyreklikkmenyen
+One mouse and keyboard for several PCs	Én mus og ett tastatur for flere PC-er
+One of its files is in use. Close the program or restart the PC.	En av filene er i bruk. Lukk programmet eller start PC-en på nytt.
+OneDrive isn't installed	OneDrive er ikke installert
+Only for very old NAS devices, printers and Windows XP.	Bare for svært gamle NAS-enheter, skrivere og Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Bare for deg, eller for alle kontoer og nye også. Du velger før det starter.
+Only me	Bare meg
+Only the list forgets it.	Bare listen glemmer det.
+Only the preset goes. What it changed on this PC stays.	Bare forhåndsvalget forsvinner. Det den endret på denne PC-en, blir værende.
+Only this file goes to the Recycle Bin: {0}	Bare denne filen havner i Papirkurven: {0}
+Only when you change something	Bare når du endrer noe
+Open	Åpne
+Open a backup	Åpne en sikkerhetskopi
+Open a file	Åpne en fil
+Open a list	Åpne en liste
+Open folder	Åpne mappe
+Open history folder	Åpne historikkmappen
+Open in Store	Åpne i Store
+Open it from Network backup when you want these settings back.	Åpne den fra Nettverkskopi når du vil ha disse innstillingene tilbake.
+Open it from Program list after a format to install what is missing.	Åpne den fra Programliste etter en reinstallasjon for å installere det som mangler.
+Open page	Åpne side
+Open project page	Åpne prosjektsiden
+Open source game engine	Spillmotor med åpen kildekode
+Open source notes with sync	Notater med åpen kildekode og synkronisering
+Open source video editor	Videoredigering med åpen kildekode
+Open source virus scanner	Virusskanner med åpen kildekode
+Open source voice chat for games	Talechat med åpen kildekode for spill
+OpenGL threads	OpenGL-tråder
+Opens 3D models	Åpner 3D-modeller
+Opens a door from the network. Use a strong password.	Åpner en dør fra nettverket. Bruk et sterkt passord.
+Opens a file or folder in the program you want with two clicks.	Åpner en fil eller mappe i programmet du vil, med to klikk.
+Opens a local site to the internet	Åpner et lokalt nettsted mot internett
+Opens a single program in place of the desktop.	Åpner ett enkelt program i stedet for skrivebordet.
+Opens and creates archives	Åpner og lager arkiver
+Opens and edits SQLite files	Åpner og redigerer SQLite-filer
+Opens and packs every archive type	Åpner og pakker alle arkivtyper
+Opens old test ports to the network.	Åpner gamle testporter mot nettverket.
+Opens programs and files from a search box	Åpner programmer og filer fra et søkefelt
+Opens shared folders on Linux servers and NAS devices.	Åpner delte mapper på Linux-servere og NAS-enheter.
+Options	Alternativer
+Other accounts keep them.	Andre kontoer beholder dem.
+Other settings	Andre innstillinger
+Others can open a terminal on this PC with your account.	Andre kan åpne en terminal på denne PC-en med kontoen din.
+PC Manager (old)	PC Manager (gammel)
+PC name, performance options and environment variables	PC-navn, ytelsesalternativer og miljøvariabler
+PDF reader with comments	PDF-leser med kommentarer
+PHP editor	PHP-redigering
+PHP language	Språket PHP
+Package	Pakke
+Page layout for print	Sideoppsett for trykk
+Pages, groups and buttons move softly. Off means everything appears at once.	Sider, grupper og knapper beveger seg mykt. Av betyr at alt vises med én gang.
+Paid VPN	Betalt VPN
+Paid archiver	Betalt arkiveringsprogram
+Paid password manager for families and teams	Betalt passordbehandler for familier og team
+Parental controls	Foreldrekontroll
+Partial	Delvis
+Partitions and drive letters	Partisjoner og stasjonsbokstaver
+Password manager	Passordbehandler
+Passwords in a file on this PC	Passord i en fil på denne PC-en
+Passwords on all your devices	Passord på alle enhetene dine
+Pause these apps while you play	Sett disse appene på pause mens du spiller
+People	Personer
+Performance	Ytelse
+Perl language with build tools	Språket Perl med byggeverktøy
+Permission	Tillatelse
+Phone Link	Telefonkobling
+Phone as camera and file sharing	Telefonen som kamera og fildeling
+Photo editor, free Photoshop alternative	Bilderedigering, gratis alternativ til Photoshop
+Photo, vector and page design	Design av bilder, vektorer og sider
+Photos	Bilder
+Pick a program, a name and a place for it.	Velg et program, et navn og en plass til det.
+Pick an area, draw on it, share it	Velg et område, tegn på det, del det
+Pick one and it fills in the rows below.	Velg én, så fylles radene nedenfor ut.
+Pick one by one	Velg én etter én
+Pick the .exe file that starts the game.	Velg .exe-filen som starter spillet.
+Pictures	Bilder
+Ping and packet loss	Ping og pakketap
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping er hvor lang tid et svar tar, og jitter er hvor mye det varierer. Tapte pakker merker du som hakking i spill og samtaler.
+Pins screenshots on the screen	Fester skjermbilder på skjermen
+Pixel art editor	Redigering for pikselkunst
+Plans projects	Planlegger prosjekter
+Plans, buttons and Fast Startup	Planer, knapper og Hurtigoppstart
+Play	Spill av
+Playback and recording devices, sample rate, levels	Avspillings- og opptaksenheter, samplingsfrekvens, nivåer
+Plays from your Jellyfin server	Spiller av fra Jellyfin-serveren din
+Plays nearly every video and audio file	Spiller av nesten alle video- og lydfiler
+Pointer, text cursor, NumLock and clipboard	Peker, tekstmarkør, NumLock og utklippstavle
+Portable	Bærbar
+Portable programs	Portable programmer
+Portable programs are found and can be removed	Portable programmer blir funnet og kan fjernes
+Power	Strøm
+Power mode	Strømmodus
+Power options	Alternativer for strøm
+Power plan	Strømplan
+Power plan, sleep and power saving of the parts	Strømplan, hvilemodus og strømsparing for delene
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell stoppet for tidlig ({0}): {1}
+Preinstalled PDF tool	Forhåndsinstallert PDF-verktøy
+Preinstalled drawing app	Forhåndsinstallert tegneapp
+Preinstalled gambling game	Forhåndsinstallert pengespill
+Preinstalled game	Forhåndsinstallert spill
+Preinstalled player	Forhåndsinstallert avspiller
+Preinstalled promo	Forhåndsinstallert reklame
+Prepares models for 3D printing	Klargjør modeller for 3D-utskrift
+Preparing {0}	Klargjør {0}
+Presentation tool	Presentasjonsverktøy
+Preset	Forhåndsvalg
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Når du trykker på F8 mens PC-en starter, åpnes sikkermodus igjen, som i Windows 7.
+Prints files in colour	Viser filer i farger i terminalen
+Privacy	Personvern
+Processor and memory details	Detaljer om prosessor og minne
+Program	Program
+Program data	Programdata
+Program list	Programliste
+Program or installer	Program eller installasjonsprogram
+Program settings	Programinnstillinger
+Programming and virtual machines	Programmering og virtuelle maskiner
+Programs	Programmer
+Programs Arduino boards	Programmerer Arduino-kort
+Programs and Features	Programmer og funksjoner
+Programs go with their own uninstaller, then you're asked about what's left behind.	Programmene fjernes med sitt eget avinstalleringsprogram, så får du spørsmål om det som ligger igjen.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Reklame i Start, på låseskjermen, i Innstillinger og Utforsker
+Protect	Beskytt
+Protected	Beskyttet
+Protection list	Beskyttelsesliste
+Proxy client	Proxyklient
+Publisher	Utgiver
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Setter brannmurreglene i Windows tilbake til slik de var da Windows ble installert. De nåværende reglene lagres først i en fil.
+Puzzle	Puslespill
+Python editor	Python-redigering
+Python environments, small install	Python-miljøer, liten installasjon
+Python language	Språket Python
+Python with science packages	Python med vitenskapspakker
+Quality or speed of surfaces	Kvalitet eller hastighet for flater
+Quick Assist	Hurtighjelp
+Quick setup	Hurtigoppsett
+Quick video cutting and converting	Rask klipping og konvertering av video
+Quick video editor with ready effects	Rask videoredigering med ferdige effekter
+RAM	RAM
+RAR and ZIP archives, trial version	RAR- og ZIP-arkiver, prøveversjon
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Les oppstartspåvirkning
+Reading how long Windows takes to start	Leser hvor lang tid Windows bruker på å starte
+Reading startup impact	Leser oppstartspåvirkning
+Reading the installed programs, it takes a few seconds.	Leser de installerte programmene, det tar noen sekunder.
+Reading the settings of this game.	Leser innstillingene for dette spillet.
+Reading this PC	Leser denne PC-en
+Reads JSON in the terminal	Leser JSON i terminalen
+Reads PDFs and many other formats	Leser PDF og mange andre formater
+Reads books from Kobo	Leser bøker fra Kobo
+Reads e-books	Leser e-bøker
+Reads the code of .NET programs	Leser koden i .NET-programmer
+Reads, fills and signs PDFs	Leser, fyller ut og signerer PDF-er
+Reassigns keys in layers	Gir taster nye funksjoner i lag
+Rebuild the icon cache	Bygg ikonbufferen på nytt
+Rebuild the search index	Bygg søkeindeksen på nytt
+Recommended	Anbefalt
+Records and reads network traffic	Tar opp og leser nettverkstrafikk
+Records and shares screen videos	Tar opp og deler skjermvideoer
+Records the screen and games	Tar opp skjermen og spill
+Records the screen as a GIF	Tar opp skjermen som GIF
+Recovers deleted files	Gjenoppretter slettede filer
+Recovers lost partitions and files	Gjenoppretter tapte partisjoner og filer
+Recovery and BIOS	Gjenoppretting og BIOS
+Recycle Bin	Papirkurv
+Refresh rate	Oppdateringsfrekvens
+Region	Område
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Registrerer kopien som allerede finnes på denne PC-en. Finnes det ingen, lastes Appinstallasjonsprogram ned fra Microsoft, signaturen sjekkes, og det installeres.
+Registry	Register
+Registry backup: {0}	Registerkopi: {0}
+Registry entry	Registeroppføring
+Reinstall	Installer på nytt
+Reinstall WinGet	Installer WinGet på nytt
+Reinstall from the Store.	Installer på nytt fra Store.
+Reinstall with Microsoft's installer.	Installer på nytt med Microsofts installasjonsprogram.
+Remembers everything you copied	Husker alt du har kopiert
+Remote Desktop (Store)	Eksternt skrivebord (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Eksternt skrivebord
+Remote help, free for personal use	Fjernhjelp, gratis for privat bruk
+Remote support, also used by scammers	Fjernstøtte, brukes også av svindlere
+Remove	Fjern
+Remove the apps for	Fjern appene for
+Removed	Fjernet
+Removed from startup	Fjernet fra oppstart
+Removes graphics drivers completely	Fjerner grafikkdrivere fullstendig
+Removes many programs at once	Fjerner mange programmer på en gang
+Removes programs and what they leave	Fjerner programmer og det de etterlater
+Removing {0}	Fjerner {0}
+Removing {0}. If its own window opens, continue there.	Fjerner {0}. Hvis programmets eget vindu åpnes, fortsetter du der.
+Renames many files at once	Gir mange filer nytt navn på en gang
+Repairing the Windows image	Reparerer Windows-avbildningen
+Repairs	Reparasjoner
+Repairs 3D meshes	Reparerer 3D-nett
+Replace	Erstatt
+Replace {0}?	Erstatte {0}?
+Replaces	Erstatter
+Replaces the Start menu	Erstatter Start-menyen
+Reports bugs to Microsoft	Rapporterer feil til Microsoft
+Reset Windows Update	Tilbakestill Windows Update
+Reset the firewall rules	Tilbakestill brannmurreglene
+Reset the network	Tilbakestill nettverket
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Tilbakestiller Winsock og TCP/IP, fjerner systemproxyen og tømmer DNS-bufferen. De gamle nettverksinnstillingene lagres først i en fil.
+Resizes and moves partitions	Endrer størrelse på og flytter partisjoner
+Resource Monitor	Ressursovervåking
+Responsiveness	Responstid
+Restart	Start på nytt
+Restart Explorer	Start Utforsker på nytt
+Restart into advanced startup?	Starte på nytt til avansert oppstart?
+Restart into the BIOS?	Starte på nytt til BIOS?
+Restart the PC for some of these.	Start PC-en på nytt for noen av disse.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Starter på nytt til den blå menyen med sikkermodus, oppstartsreparasjon og USB-oppstart
+Restore	Gjenopprett
+Restore point	Gjenopprettingspunkt
+Restore the network	Gjenopprett nettverket
+Restore {0} setting?|Restore {0} settings?	Gjenopprette {0} innstilling?|Gjenopprette {0} innstillinger?
+Retired 3D drawing app	Utfaset app for 3D-tegning
+Retired VR platform	Utfaset VR-plattform
+Retired contact list	Utfaset kontaktliste
+Retired developer dashboard	Utfaset instrumentbord for utviklere
+Retired mail app	Utfaset e-postapp
+Retired maps app	Utfaset kartapp
+Retired phone link	Utfaset telefonkobling
+Retired voice assistant	Utfaset taleassistent
+Right away	Med én gang
+Right now	Akkurat nå
+Right-click menu	Høyreklikkmeny
+Right-click menu or open command	Høyreklikkmeny eller åpne-kommando
+Risk	Risiko
+Risky	Risikabelt
+Ruby language with build tools	Språket Ruby med byggeverktøy
+Rules you or your programs added are removed, programs may ask for permission again.	Regler som du eller programmene dine har lagt til, fjernes, og programmer kan be om tillatelse igjen.
+Runs AI models on this PC	Kjører KI-modeller på denne PC-en
+Runs AI models on your PC	Kjører KI-modeller på PC-en din
+Runs Android apps	Kjører Android-apper
+Runs Java programs	Kjører Java-programmer
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Kjører Linux-verktøy inne i Windows. WSL 2 trenger også Virtual Machine Platform.
+Runs a command when files change	Kjører en kommando når filer endres
+Runs a program shut off from the rest	Kjører et program avstengt fra resten
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Kjører et chkdsk-søk på stasjonen med Windows mens den er i bruk. Hvis noe bare kan rettes utenfor Windows, får du vite det, og ingenting tvinges gjennom.
+Runs older Java programs	Kjører eldre Java-programmer
+Runs saved project commands	Kjører lagrede prosjektkommandoer
+Runs without being installed	Kjører uten å installeres
+Runtime for widgets	Kjøremiljø for widgeter
+Runtimes	Kjøremiljøer
+RustDebloat file	RustDebloat-fil
+RustDebloat hit an unexpected error	RustDebloat støtte på en uventet feil
+RustDebloat is installed	RustDebloat er installert
+RustDebloat is uninstalled	RustDebloat er avinstallert
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} er ute, du har {1}.
+SMB Direct	SMB Direct
+SSH client	SSH-klient
+SSH connection	SSH-tilkobling
+SSH on all your devices	SSH på alle enhetene dine
+SSH server	SSH-server
+SSH, files and remote windows	SSH, filer og eksterne vinduer
+Safer JavaScript runtime	Tryggere JavaScript-miljø
+Same package for 32-bit programs	Samme pakke for 32-bits programmer
+Samsung assistant	Assistent fra Samsung
+Samsung drawing community	Tegnefellesskap fra Samsung
+Samsung file transfer	Filoverføring fra Samsung
+Samsung notes app	Notatapp fra Samsung
+Samsung photos	Bilder fra Samsung
+Samsung promotion	Reklame fra Samsung
+Samsung smart home	Smarthus fra Samsung
+Save	Lagre
+Save as preset	Lagre som forhåndsvalg
+Save it under another name, the original stays as it is.	Lagre den under et annet navn, originalen forblir som den er.
+Save to a file	Lagre til en fil
+Saved	Lagret
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Lagret {0}. Adresser, DNS, proxy og HOSTS-filen går tilbake til dette. Du kan angre det fra Historikk.
+Saves anything you can print as a PDF.	Lagrer alt du kan skrive ut, som PDF.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Lagrer innstillingene på denne PC-en, appene du har fjernet, og appene den har fra listen. Åpne filen etter en ny Windows-installasjon eller på en annen PC, se gjennom den og ta den i bruk.
+Saves videos from the web	Lagrer videoer fra nettet
+Saves what is installed, and installs what is missing from a saved list	Lagrer det som er installert, og installerer det som mangler fra en lagret liste
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Lagrer adresser, DNS, proxy og HOSTS-fil og legger dem tilbake
+Scan Windows for corruption	Søk etter skader i Windows
+Scan failed	Søket mislyktes
+Scanning this PC	Søker gjennom denne PC-en
+Scans networks and ports	Skanner nettverk og porter
+Scheduled task	Planlagt oppgave
+Screen recording and live streaming	Skjermopptak og direktesending
+Screenshots and screen recording	Skjermbilder og skjermopptak
+Screenshots with arrows and notes	Skjermbilder med piler og notater
+Screenshots, recording and quick sharing	Skjermbilder, opptak og rask deling
+Screenshots, ruler and colour picker	Skjermbilder, linjal og fargevelger
+Search	Søk
+Search finds less until the index is ready, which can take hours.	Søket finner mindre til indeksen er klar, noe som kan ta timer.
+Search inside TIFF scans	Søk i TIFF-skanninger
+Searchable command history	Søkbar kommandologg
+Searches inside files	Søker inne i filer
+Searches inside files very fast	Søker svært raskt inne i filer
+Secure Boot	Sikker oppstart
+Security	Sikkerhet
+Select all	Velg alle
+Select leftovers	Velg rester
+Select or apply a few things first.	Velg eller ta i bruk noe først.
+Select recommended	Velg anbefalte
+Selected	Valgt
+Sells mobile data plans	Selger mobildataabonnementer
+Sends and tests web requests	Sender og tester nettforespørsler
+Sends files to your phone over Wi-Fi	Sender filer til telefonen over Wi-Fi
+Sends only the changed parts of files to some servers.	Sender bare de endrede delene av filer til enkelte servere.
+Series and films	Serier og filmer
+Serves websites from this PC.	Deler ut nettsteder fra denne PC-en.
+Service	Tjeneste
+Services	Tjenester
+Services and tasks	Tjenester og oppgaver
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Sett det opp én gang. Spill av starter spillet, setter appene du valgte på pause og legger alt tilbake når spillet lukkes.
+Set up	Sett opp
+Sets fan speeds by temperature	Styrer vifter etter temperatur
+Sets processor rules for apps	Setter prosessorregler for apper
+Sets up Audient sound cards	Setter opp lydkort fra Audient
+Sets up Corsair devices	Setter opp Corsair-enheter
+Sets up Elgato button panels	Setter opp knappepaneler fra Elgato
+Sets up Elgato cameras	Setter opp kameraer fra Elgato
+Sets up Focusrite sound cards	Setter opp lydkort fra Focusrite
+Sets up Logitech mice and keyboards	Setter opp mus og tastaturer fra Logitech
+Sets up NZXT devices	Setter opp NZXT-enheter
+Sets up YubiKeys	Setter opp YubiKey-nøkler
+Sets up mechanical keyboards	Setter opp mekaniske tastaturer
+Sets up servers from files	Setter opp servere fra filer
+Settings	Innstillinger
+Settings for Logitech G devices	Innstillinger for Logitech G-enheter
+Settings for Razer devices	Innstillinger for Razer-enheter
+Settings for SteelSeries devices	Innstillinger for SteelSeries-enheter
+Settings for each game, and background apps pause while you play	Innstillinger for hvert spill, og bakgrunnsapper settes på pause mens du spiller
+Settings, removed apps and apps from the catalogue	Innstillinger, fjernede apper og apper fra katalogen
+Setup packages of updates already installed.	Installasjonspakker for oppdateringer som allerede er installert.
+Shader cache	Shader-buffer
+Shared whiteboard	Delt tavle
+Shares a folder as a web page	Deler en mappe som nettside
+Sharp	Skarp
+Shell Launcher	Shell Launcher
+Shell that works with tables	Skall som jobber med tabeller
+Short examples for commands	Korte eksempler på kommandoer
+Shortcuts	Snarveier
+Show in folder	Vis i mappe
+Shows Linux windows on Windows	Viser Linux-vinduer i Windows
+Shows a summary of a Git project	Viser et sammendrag av et Git-prosjekt
+Shows and blocks each program's connections	Viser og blokkerer tilkoblingene til hvert program
+Shows and controls an Android phone	Viser og styrer en Android-telefon
+Shows phone notifications	Viser varsler fra telefonen
+Shows the codes of a YubiKey	Viser kodene til en YubiKey
+Shows the details of media files	Viser detaljene i mediefiler
+Shows the difference between two files	Viser forskjellen mellom to filer
+Shows the night sky	Viser nattehimmelen
+Shows the web traffic of apps	Viser nettrafikken til apper
+Shows web pages inside programs	Viser nettsider inne i programmer
+Shows what caused a blue screen	Viser hva som forårsaket en blåskjerm
+Shows what fills the disk	Viser hva som fyller disken
+Shows what fills the disk in seconds	Viser på sekunder hva som fyller disken
+Shows what keeps a file locked	Viser hva som holder en fil låst
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Viser hvor en treg eller hakkete tilkobling kommer fra. Hvis ruteren din allerede mister pakker, er problemet hjemme og ikke hos leverandøren.
+Shows which app uses the network	Viser hvilken app som bruker nettverket
+Shows which folder is big	Viser hvilken mappe som er stor
+Shrinks PNG images	Krymper PNG-bilder
+Shrinks image files	Krymper bildefiler
+Side effect	Bivirkning
+Side panel and built-in ad blocker	Sidepanel og innebygd annonseblokkering
+Sign out and back in for some of these.	Logg av og på igjen for noen av disse.
+Sign-in part for old company programs.	Påloggingsdel for gamle firmaprogrammer.
+Simple TCP/IP services	Enkle TCP/IP-tjenester
+Simple audio recording	Enkelt lydopptak
+Simple browser that blocks trackers	Enkel nettleser som blokkerer sporere
+Simple image editor with layers	Enkel bilderedigering med lag
+Simple notes on all your devices	Enkle notater på alle enhetene dine
+Simple sound editor	Enkel lydredigering
+Simple video editor	Enkel videoredigering
+Sites load a little slower the first time.	Nettsteder lastes litt tregere første gang.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Med en server som svarer raskt, begynner nettsteder å åpne tidligere. Nedlastinger og ping i spill er uendret.
+Size	Størrelse
+Skip the privacy questions	Hopp over personvernspørsmålene
+Skip this version	Hopp over denne versjonen
+Skipped	Hoppet over
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Hopper over kontrollene av TPM, sikker oppstart og minne. Microsoft lover ikke oppdateringer til slike PC-er.
+Small Kubernetes on your PC	Lite Kubernetes på PC-en din
+Small and simple browser	Liten og enkel nettleser
+Small helpers for developers	Små hjelpere for utviklere
+Small mods for Windows itself	Små endringer av selve Windows
+Small, plain video player	Liten og enkel videospiller
+Smooth	Jevn
+Snapping, shaking and Alt+Tab	Festing, risting og Alt+Tab
+Snipping Tool	Utklippsverktøy
+Some features need a restart, you're told if so.	Noen funksjoner krever omstart, i så fall får du beskjed.
+Some games with anti-cheat want it on.	Noen spill med antijuks vil ha det på.
+Some old company programs need it.	Noen gamle firmaprogrammer trenger det.
+Something it depends on couldn't be installed.	Noe den er avhengig av, kunne ikke installeres.
+Something went wrong	Noe gikk galt
+Sorts and previews fonts	Sorterer og forhåndsviser skrifter
+Sorts large photo collections	Sorterer store bildesamlinger
+Sound	Lyd
+Sound Recorder	Lydopptaker
+Sound enhancer with an equaliser	Forbedrer lyden med equalizer
+Sound library some games ask for	Lydbibliotek noen spill ber om
+Sound recording and editing	Opptak og redigering av lyd
+Source	Kilde
+Space bar previews a file	Mellomrom forhåndsviser en fil
+Speeds up	Gjør raskere
+Splits and joins PDFs	Deler og slår sammen PDF-er
+Splits the terminal into panes	Deler terminalen i ruter
+Sports	Sport
+Standard and scientific calculator	Vanlig og vitenskapelig kalkulator
+Start	Start
+Start and search	Start og søk
+Start menu layout and where search looks	Oppsettet av Start-menyen og hvor søket leter
+Start menu shortcut	Snarvei på Start-menyen
+Start over	Begynn på nytt
+Start over?	Begynne på nytt?
+Starting	Starter
+Starting {0} {1}	Starter {0} {1}
+Starts a service that listens on port 80.	Starter en tjeneste som lytter på port 80.
+Starts the Windows time service and gets the time from its server right away.	Starter Windows-tidstjenesten og henter klokkeslettet fra serveren med én gang.
+Starts the game the same way, without opening RustDebloat.	Starter spillet på samme måte, uten å åpne RustDebloat.
+Starts with Windows	Starter med Windows
+Startup	Oppstart
+Startup and sign-in	Oppstart og pålogging
+Startup entry	Oppstartsoppføring
+Startup folder	Oppstartsmappe
+Startup impact	Oppstartspåvirkning
+Startup impact is up to date	Oppstartspåvirkningen er oppdatert
+Startup time	Oppstartstid
+Startup, services and permissions	Oppstart, tjenester og tillatelser
+Startup, sleep, disk and remote access	Oppstart, hvilemodus, disk og ekstern tilgang
+Status	Status
+Steadies video with gyro data	Stabiliserer video med gyrodata
+Steam game	Steam-spill
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Avinstalleringsprogrammet til Steam sletter også det {0} installerte spillet. Lagringer som ikke ligger i skyen, forsvinner med det.|Avinstalleringsprogrammet til Steam sletter også de {0} installerte spillene. Lagringer som ikke ligger i skyen, forsvinner med dem.
+Sticky Notes	Gule lapper
+Stop after this one	Stopp etter denne
+Stop protecting	Slutt å beskytte
+Stop waiting	Slutt å vente
+Stopping after this one	Stopper etter denne
+Stops the print service, deletes the waiting documents and starts it again.	Stopper utskriftstjenesten, sletter dokumentene som venter, og starter den igjen.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Stopper oppdateringstjenestene, legger nedlastingsmappen og signaturmappen til side og starter tjenestene igjen. Windows lager begge mappene på nytt.
+Store	Store
+Store app	Store-app
+Store apps	Store-apper
+Streams games from another PC	Strømmer spill fra en annen PC
+Streams music	Strømmer musikk
+Streams music from free sources	Strømmer musikk fra gratis kilder
+Streams music in high quality	Strømmer musikk i høy kvalitet
+Streams your own films at home	Strømmer dine egne filmer hjemme
+Strong	Sterk
+Studio tool for 2D animation	Studioverktøy for 2D-animasjon
+Subversion in the right-click menu	Subversion i høyreklikkmenyen
+Suggested for removal	Foreslått for fjerning
+Suggested for this PC	Forslag for denne PC-en
+Suggestions for this PC, picked from its hardware and what you use	Forslag for denne PC-en, valgt ut fra maskinvaren og det du bruker
+Surface device settings	Innstillinger for Surface-enheter
+Switches between Node.js versions	Bytter mellom Node.js-versjoner
+Switches between tool versions	Bytter mellom verktøyversjoner
+Switches light and dark by the hour	Bytter lyst og mørkt etter klokken
+Switches speakers with a shortcut	Bytter høyttaler med en hurtigtast
+Synchronise the clock	Synkroniser klokken
+Syncs files with a company server. No use at home.	Synkroniserer filer med en firmaserver. Ingen nytte hjemme.
+Syncs folders between devices without a cloud	Synkroniserer mapper mellom enheter uten sky
+Syncs with your own server	Synkroniserer med din egen server
+Sysmon	Sysmon
+System	System
+System Information	Systeminformasjon
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Systemfiler som er erstattet. Bruker DISM, tar 5 til 20 minutter.
+System monitor in the terminal	Systemovervåking i terminalen
+System properties	Systemegenskaper
+System registry	Systemregister
+System registry, 32-bit	Systemregister, 32-biters
+TFTP client	TFTP-klient
+Tabs live in a side bar with spaces	Fanene ligger i et sidefelt med områder
+Tabs, panels and shortcuts are all adjustable	Faner, paneler og snarveier kan alle justeres
+Takes	Tar
+Takes about a minute. Last one: {0}	Tar omtrent ett minutt. Sist: {0}
+Takes about a minute. Settings can be undone without it.	Tar omtrent ett minutt. Innstillinger kan angres uten.
+Takes effect	Trer i kraft
+Task Manager with far more detail	Oppgavebehandling med mye mer detaljer
+Task automation	Oppgaveautomatisering
+Taskbar	Oppgavelinje
+Taskbar buttons, windows and notifications	Knapper på oppgavelinjen, vinduer og varsler
+Taskbar shortcut	Snarvei på oppgavelinjen
+Taskbar, Start and window switcher in Rust	Oppgavelinje, Start og vindusbytter i Rust
+Taskbars and wallpapers for several monitors	Oppgavelinjer og bakgrunner for flere skjermer
+Tasks for teams	Oppgaver for team
+Teaches programming to children	Lærer barn å programmere
+Team chat sorted by topic	Teamchat sortert etter emne
+Team chat you can host yourself	Teamchat du kan drifte selv
+Teams (personal)	Teams (personlig)
+Technical details	Tekniske detaljer
+Telegram client with extra options	Telegram-klient med ekstra valg
+Tells you if a Windows update turns something back on.	Sier fra hvis en Windows-oppdatering slår noe på igjen.
+Telnet client	Telnet-klient
+Temperatures, fans and voltages	Temperaturer, vifter og spenninger
+Temperatures, voltages and fans	Temperaturer, spenninger og vifter
+Temporary files	Midlertidige filer
+Terminal and files over SSH	Terminal og filer over SSH
+Terminal drawn by the graphics card	Terminal tegnet av grafikkortet
+Terminal editor that works without setup	Terminalredigering som virker uten oppsett
+Terminal with AI and blocks	Terminal med KI og blokker
+Terminal with add-ons	Terminal med utvidelser
+Terminal with tabs	Terminal med faner
+Terminal with tabs and SSH	Terminal med faner og SSH
+Terminal with tabs and splits	Terminal med faner og deling
+Tessellation	Tessellering
+Test	Test
+Test again	Test på nytt
+Tests stability under full load	Tester stabiliteten under full last
+Tests the graphics card under full load	Tester grafikkortet under full last
+Tests web APIs	Tester nett-API-er
+Tests web APIs, works offline	Tester nett-API-er, virker uten nett
+Tests your router, the internet and any address you type	Tester ruteren din, internett og en hvilken som helst adresse du skriver inn
+Text and interface size	Størrelse på tekst og grensesnitt
+Text editor	Tekstredigering
+Text editor with tabs	Tekstredigering med faner
+Text editor you can reprogram	Tekstredigering du kan programmere om
+Texture filtering	Teksturfiltrering
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS på denne PC-en kan ikke åpnes fra Windows. Bruk tasten som vises mens den starter.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Avinstalleringsprogrammet til Edge stoppet med kode {0}, Edge er der fortsatt.
+The ISO is ready	ISO-filen er klar
+The NVIDIA driver refused the change (code {0}).	NVIDIA-driveren avviste endringen (kode {0}).
+The NVIDIA driver wants administrator rights for this.	NVIDIA-driveren krever administratorrettigheter for dette.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Avinstalleringsprogrammet til OneDrive returnerte kode {0}, men OneDrive er fortsatt installert.
+The PC has to restart before this can be installed.	PC-en må startes på nytt før dette kan installeres.
+The PC restarts 30 seconds after you confirm. Save your work first.	PC-en starter på nytt 30 sekunder etter at du bekrefter. Lagre arbeidet ditt først.
+The PC restarts in 30 seconds	PC-en starter på nytt om 30 sekunder
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	Får ikke kontakt med WinGet-katalogen. Hvis det fortsetter, bruker du Installer WinGet på nytt under Funksjoner og reparasjon.
+The Windows 10 menu, your own programs and lines you don't need	Menyen fra Windows 10, dine egne programmer og linjer du ikke trenger
+The Windows image is healthy.	Windows-avbildningen er i orden.
+The Windows image was repaired.	Windows-avbildningen ble reparert.
+The administrator part stopped early (code {0}).	Administratordelen stoppet for tidlig (kode {0}).
+The app loads a little slower the first time.	Appen lastes litt tregere første gang.
+The base for WSL 2 and Android emulators.	Grunnlaget for WSL 2 og Android-emulatorer.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Selve nettleseren forsvinner. WebView2 blir værende, og bokmerkene og passordene ligger fortsatt på disken.
+The browser that comes with Windows	Nettleseren som følger med Windows
+The built-in Remote Desktop stays	Det innebygde Eksternt skrivebord beholdes
+The classic music player	Den klassiske musikkspilleren
+The commands mount, showmount and nfsadmin.	Kommandoene mount, showmount og nfsadmin.
+The disk is full.	Disken er full.
+The download address answered with error {0}.	Nedlastingsadressen svarte med feil {0}.
+The download broke off, error {0}. Check the internet connection.	Nedlastingen ble brutt, feil {0}. Sjekk internettilkoblingen.
+The download broke off. Check the internet connection.	Nedlastingen ble brutt. Sjekk internettilkoblingen.
+The downloaded archive couldn't be opened.	Kunne ikke åpne det nedlastede arkivet.
+The downloaded file didn't pass the security check, so it wasn't opened.	Den nedlastede filen besto ikke sikkerhetssjekken, så den ble ikke åpnet.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Den nedlastede filen er ikke den som ble sjekket, så den ble ikke åpnet. Utgiveren kan nettopp ha oppdatert den, prøv igjen senere.
+The driver goes back to how it was before RustDebloat.	Driveren går tilbake til slik den var før RustDebloat.
+The driver is set up for speed.	Driveren er satt opp for hastighet.
+The driver is set up for the best picture.	Driveren er satt opp for best mulig bilde.
+The driver uses its own values.	Driveren bruker sine egne verdier.
+The extras in Edge, Chrome, Brave and Firefox	Ekstrafunksjonene i Edge, Chrome, Brave og Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Den første målingen, fra {0}, erstattes av hvordan PC-en er nå.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Den første delen virker alltid. Resten virker når du starter spillet med Spill av eller snarveien, og slutter når det lukkes.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Mappen {0} ble ikke laget av en administrator. Se hva den inneholder, og slett den.
+The game goes first when background apps want the processor too.	Spillet går først når bakgrunnsapper også vil ha prosessoren.
+The graphics driver didn't answer.	Grafikkdriveren svarte ikke.
+The graphics driver refused the change (code {0}).	Grafikkdriveren avviste endringen (kode {0}).
+The group that DirectPlay belongs to.	Gruppen som DirectPlay hører til.
+The history is kept, so you can still undo your settings if you install it again.	Historikken beholdes, så du kan fortsatt angre innstillingene hvis du installerer det igjen.
+The leftover record is damaged	Loggen over rester er skadet
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Listen tømmes. Innstillingene forblir som de er, og du kan fortsatt angre dem på deres egne sider.
+The list opens by itself in a few seconds.	Listen åpnes av seg selv om noen sekunder.
+The most customizable file manager	Den mest tilpassbare filbehandleren
+The most frames a game may draw per second	Så mange bilder et spill kan tegne per sekund
+The most widely used browser	Den mest brukte nettleseren
+The new ISO file isn't complete.	Den nye ISO-filen er ikke fullstendig.
+The newest Node.js	Nyeste Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Den nyeste utgaven lastes ned fra prosjektsiden, sammenlignes med kontrollsummen der og startes.
+The newest versions are installed. Installing means you accept each app's licence terms.	De nyeste versjonene installeres. Når du installerer, godtar du lisensvilkårene for hver app.
+The old F8 menu, registry backup, restart into the BIOS	Den gamle F8-menyen, registerkopi, omstart til BIOS
+The old page for printers and connected devices	Den gamle siden for skrivere og tilkoblede enheter
+The old player from Windows 7. Some games open their videos with it.	Den gamle avspilleren fra Windows 7. Noen spill åpner videoene sine med den.
+The old script editor. No longer developed.	Det gamle skriptredigeringsprogrammet. Utvikles ikke lenger.
+The old settings window with every classic page	Det gamle innstillingsvinduet med alle de klassiske sidene
+The old uninstall list	Den gamle avinstalleringslisten
+The open source base of Chrome	Chromes base med åpen kildekode
+The part of the NFS client that connects drives.	Delen av NFS-klienten som kobler til stasjoner.
+The plan file changed after permission was given, stopped for safety.	Planfilen ble endret etter at tillatelse ble gitt, stoppet av sikkerhetshensyn.
+The program is open. Close it and try again.	Programmet er åpent. Lukk det og prøv igjen.
+The program is open. Close it before removing.	Programmet er åpent. Lukk det før du fjerner det.
+The program is open. It is skipped unless you close it.	Programmet er åpent. Det hoppes over hvis du ikke lukker det.
+The program no longer appears to be installed.	Programmet ser ikke lenger ut til å være installert.
+The program stays, it just won't start with Windows.	Programmet blir værende, det starter bare ikke med Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Utgiveren har trukket denne versjonen, og WinGet kjenner ikke den nye ennå. Prøv igjen om noen dager.
+The same as Suggested for this PC on Home	Det samme som Forslag for denne PC-en på Hjem
+The settings you applied stay as they are. To turn them back, undo them in History first.	Innstillingene du har brukt, forblir som de er. Vil du ha dem tilbake, angrer du dem i Historikk først.
+The ssh and scp commands for connecting to servers.	Kommandoene ssh og scp for å koble til servere.
+The sync app goes. Your OneDrive folder and its files stay.	Synkroniseringsappen forsvinner. OneDrive-mappen din og filene i den blir værende.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Avinstalleringsprogrammet ble lukket med kode {0}, men programmet er fortsatt installert. Hvis du ikke avbrøt, lukker du programmet og prøver igjen.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Avinstalleringsprogrammet ble ikke ferdig på 10 minutter, det kjører kanskje fortsatt.
+The uninstaller said it was done but Edge is still there.	Avinstalleringsprogrammet sa at det var ferdig, men Edge er der fortsatt.
+The update history list in Settings starts empty. Installed updates stay.	Oppdateringsloggen i Innstillinger starter tom. Installerte oppdateringer blir værende.
+The whole folder goes to the Recycle Bin: {0}	Hele mappen havner i Papirkurven: {0}
+Then you pick which of its leftovers to delete.	Så velger du hvilke rester som skal slettes.
+There is no NVIDIA driver on this PC.	Det finnes ingen NVIDIA-driver på denne PC-en.
+There is no internet connection.	Det er ingen internettilkobling.
+There is no version of it for this PC.	Det finnes ingen versjon av det for denne PC-en.
+There isn't enough memory.	Det er ikke nok minne.
+They are answered with no.	De besvares med nei.
+Things that interrupt games or affect frame rate	Ting som avbryter spill eller påvirker bildefrekvensen
+This PC	Denne PC-en
+This doesn't bring back removed apps.	Dette henter ikke tilbake fjernede apper.
+This isn't a RustDebloat file.	Dette er ikke en RustDebloat-fil.
+This isn't a Windows 10 or 11 install ISO.	Dette er ikke en installasjons-ISO for Windows 10 eller 11.
+This isn't a network backup of RustDebloat.	Dette er ikke en nettverkskopi fra RustDebloat.
+This isn't a program list of RustDebloat.	Dette er ikke en programliste fra RustDebloat.
+This name is already in the list.	Navnet står allerede i listen.
+This program can't be added.	Dette programmet kan ikke legges til.
+This wasn't set with RustDebloat, so it stays.	Dette ble ikke satt med RustDebloat, så det blir værende.
+Thumbnail cache	Buffer for miniatyrbilder
+Thunderbird with extra fixes	Thunderbird med ekstra rettelser
+Tiles windows by itself	Legger vinduer side om side av seg selv
+Tiling window manager by shortcut	Vinduer side om side med hurtigtaster
+Time zone and internet time	Tidssone og internettid
+Timed out	Tidsavbrudd
+Tiny and quick PDF reader	Bitte liten og rask PDF-leser
+Tips	Tips
+To be deleted from disk	Slettes fra disken
+To-do list	Gjøremålsliste
+To-do list on all your devices	Gjøremålsliste på alle enhetene dine
+To-do list with time tracking	Gjøremålsliste med tidsmåling
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Morgendagens Chrome, kan være ustabil
+Tools	Verktøy
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Verktøy: DNS-hastighet, ping, HOSTS-fil, nettverkskopi, programliste og Windows-ISO
+Tor Browser's protection without the Tor network	Beskyttelsen til Tor Browser uten Tor-nettverket
+Torrent client with add-ons	Torrentklient med utvidelser
+Torrent client without ads	Torrentklient uten annonser
+Traffic priorities for server network cards.	Trafikkprioriteringer for servernettverkskort.
+Translates selected text and screenshots	Oversetter merket tekst og skjermbilder
+Translates text	Oversetter tekst
+Translator	Oversetter
+Travel	Reise
+Try again	Prøv igjen
+Tunes laptop processors	Finjusterer prosessorer i bærbare PC-er
+Turn off	Slå av
+Turn off again	Slå av igjen
+Turn off full screen optimisations	Slå av fullskjermoptimaliseringer
+Turn off {0}	Slå av {0}
+Turn off {0} feature|Turn off {0} features	Slå av {0} funksjon|Slå av {0} funksjoner
+Turn off {0} program|Turn off {0} programs	Slå av {0} program|Slå av {0} programmer
+Turn on	Slå på
+Turn on {0}	Slå på {0}
+Turn on {0} feature|Turn on {0} features	Slå på {0} funksjon|Slå på {0} funksjoner
+Turn on {0} program|Turn on {0} programs	Slå på {0} program|Slå på {0} programmer
+Turned back on: {0}	Slått på igjen: {0}
+Turning off	Slår av
+Turning on	Slår på
+Turning the watch off	Slår av vakten
+Turning the watch on	Slår på vakten
+Turns in-game chat into text	Gjør spillchat om til tekst
+Turns off ads and telemetry, nothing you use daily goes missing.	Slår av annonser og telemetri, ingenting du bruker daglig forsvinner.
+Turns off interruptions, recording and background work during games.	Slår av avbrytelser, opptak og bakgrunnsarbeid under spill.
+Turns speech into text on your PC	Gjør tale til tekst på PC-en din
+Twitch chat client	Chatklient for Twitch
+Two-step codes with a backup	Totrinnskoder med sikkerhetskopi
+Type	Type
+Type a site name, or an address and a name.	Skriv et nettstedsnavn, eller en adresse og et navn.
+Type the address in numbers, for example 9.9.9.9.	Skriv adressen i tall, for eksempel 9.9.9.9.
+Types long text from a short word	Skriver lange tekster fra et kort ord
+Types saved texts for you	Skriver lagrede tekster for deg
+Types what you say	Skriver det du sier
+Undo	Angre
+Undo all	Angre alt
+Undo {0} setting|Undo {0} settings	Angre {0} innstilling|Angre {0} innstillinger
+Undo: {0}	Angre: {0}
+Undoing	Angrer
+Undone	Angret
+Unexpected location	Uventet plassering
+Unexpected location, left alone: {0}	Uventet plassering, ikke rørt: {0}
+Unexpected uninstall command: {0}	Uventet avinstalleringskommando: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Avinstaller
+Uninstall RustDebloat	Avinstaller RustDebloat
+Uninstall apps	Avinstaller apper
+Uninstall {0}	Avinstaller {0}
+Uninstall {0} app|Uninstall {0} apps	Avinstaller {0} app|Avinstaller {0} apper
+Uninstaller	Avinstalleringsprogram
+Uninstaller is outside Program Files: {0}	Avinstalleringsprogrammet er utenfor Program Files: {0}
+Uninstaller isn't where expected: {0}	Avinstalleringsprogrammet er ikke der det forventes: {0}
+Uninstalling	Avinstallerer
+Unity game engine versions	Versjoner av spillmotoren Unity
+Unix and Linux computers print through this PC.	Unix- og Linux-maskiner skriver ut via denne PC-en.
+Unknown	Ukjent
+Unknown cleanup	Ukjent opprydding
+Unknown program: {0}	Ukjent program: {0}
+Unlimited	Ubegrenset
+Unselect all	Fjern alle valg
+Unselect leftovers	Fjern valg av rester
+Update	Oppdater
+Update RustDebloat to {0}	Oppdater RustDebloat til {0}
+Update available	Oppdatering tilgjengelig
+Update to {0}	Oppdater til {0}
+Update watch	Oppdateringsvakt
+Update {0}	Oppdater {0}
+Update {0} app|Update {0} apps	Oppdater {0} app|Oppdater {0} apper
+Updates	Oppdateringer
+Updates drivers on Dell PCs	Oppdaterer drivere på Dell-PC-er
+Updates drivers on Lenovo PCs	Oppdaterer drivere på Lenovo-PC-er
+Updates kept to send to other PCs.	Oppdateringer som er lagret for å sendes til andre PC-er.
+Updating RustDebloat	Oppdaterer RustDebloat
+Updating apps	Oppdaterer apper
+Updating {0}	Oppdaterer {0}
+Use the fast graphics card	Bruk det raske skjermkortet
+Use the same switch, or Undo in History.	Bruk den samme bryteren, eller Angre i Historikk.
+Use this DNS	Bruk denne DNS-en
+Used by Git for very large repositories.	Brukes av Git for svært store kodelagre.
+Used to load firmware onto routers.	Brukes til å laste fastvare inn i rutere.
+User accounts	Brukerkontoer
+User registry	Brukerregister
+VPN	VPN
+VPN client of AirVPN	VPN-klient fra AirVPN
+VPN on your own server	VPN på din egen server
+VPN with a free plan	VPN med gratis plan
+VPN without an account	VPN uten konto
+VPN without an e-mail address	VPN uten e-postadresse
+VS Code without Microsoft telemetry	VS Code uten Microsofts telemetri
+VS Code-based editor with AI	Redigering med KI, basert på VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Antijukset til Valorant. Spillet kan nekte å starte hvis dette er av.
+Values it changes	Verdier det endrer
+Values restored by undo	Verdier som gjenopprettes ved angring
+Values that will change	Verdier som blir endret
+Vector animation	Vektoranimasjon
+Vector drawing	Vektortegning
+Version	Versjon
+Version control	Versjonskontroll
+Version control that works with Git	Versjonskontroll som virker med Git
+Version {0}	Versjon {0}
+Version {0}, you have {1}	Versjon {0}, du har {1}
+Very fast Python package manager	Svært rask pakkebehandler for Python
+Very fast image viewer	Svært rask bildeviser
+Very fast text editor	Svært rask tekstredigering
+Very large	Svært stor
+Video	Video
+Video editor	Videoredigering
+Video meetings	Videomøter
+Video meetings without an account	Videomøter uten konto
+Video player	Videospiller
+Video player driven by the keyboard	Videospiller styrt med tastaturet
+Video player that remembers every setting	Videospiller som husker alle innstillinger
+Video player with many settings	Videospiller med mange innstillinger
+Videos	Videoer
+Views and edits databases	Viser og redigerer databaser
+Views and sorts almost every image format	Viser og sorterer nesten alle bildeformater
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuelle maskiner fra filer
+Virtual machines from the command line	Virtuelle maskiner fra kommandolinjen
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox og VMware blir tregere, og noen antijuksprogrammer klager.
+VirtualBox and VMware get slower while it's on.	VirtualBox og VMware blir tregere mens det er på.
+Virtualization	Virtualisering
+Voice servers with low delay	Taleservere med lav forsinkelse
+Voice, text and screen sharing with friends	Tale, tekst og skjermdeling med venner
+Voicemeeter with the most channels	Voicemeeter med flest kanaler
+Volume for each program from the tray	Volum for hvert program fra systemstatusfeltet
+WMIC command	WMIC-kommando
+Waiting	Venter
+Waiting for the Windows permission prompt	Venter på tillatelsesspørsmålet fra Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry spredte seg gjennom dette. Slå det av igjen når du er ferdig.
+Warmer screen colours at night	Varmere skjermfarger om natten
+Watch films in sync with friends	Se filmer samtidig med venner
+Watch is off	Vakten er av
+Watch is on	Vakten er på
+Watches the health of drives	Følger med på helsen til disker
+Weather	Vær
+Web server (IIS)	Nettserver (IIS)
+Web-based mail with ads	Nettbasert e-post med annonser
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 ser også ut til å være borte. Hvis noen apper ikke åpnes, installerer du det på nytt fra microsoft.com.
+Webcam app	Webkamera-app
+What Windows and Microsoft apps collect about you	Hva Windows og Microsoft-apper samler inn om deg
+What it does	Hva det gjør
+What it's for	Hva det er til for
+What this PC's BIOS is set to, and a restart straight into it	Hvordan BIOS på denne PC-en er satt opp, og en omstart rett inn i det
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Det du velger, havner i Papirkurven, plassen frigjøres når du tømmer den.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Det som er her, velges, fjernes eller endres aldri, og oppryddingen lar disse mappene være i fred. Slå på Beskytt i detaljene for en app eller innstilling for å legge den til. Et programs eget avinstalleringsprogram kjenner ikke denne listen.
+What's new	Nyheter
+When GitHub is busy, you see when to try again and new versions are still found	Når GitHub er opptatt, ser du når du kan prøve igjen, og nye versjoner blir likevel funnet
+When and how updates arrive	Når og hvordan oppdateringer kommer
+When removed	Når det fjernes
+When turned off	Når det slås av
+When turned on	Når det slås på
+Whether frames wait for the screen	Om bilder venter på skjermen
+Whether the card may slow down during a game	Om kortet kan senke farten under et spill
+Which program uses the CPU, disk and network	Hvilket program som bruker CPU, disk og nettverk
+While you play	Mens du spiller
+Whiteboard for teaching	Tavle for undervisning
+Whole Windows shell in Rust: taskbar, files, search	Helt Windows-skall i Rust: oppgavelinje, filer, søk
+Widget content	Widgetinnhold
+Widget panel	Widgetpanel
+Widget platform	Widgetplattform
+Widgets	Widgeter
+Wikipedia without internet	Wikipedia uten internett
+Will be applied	Blir tatt i bruk
+Will be cleaned	Blir ryddet
+Will be installed	Blir installert
+Will be removed	Blir fjernet
+Will be removed from startup	Blir fjernet fra oppstart
+Will be turned off	Blir slått av
+Will be turned on	Blir slått på
+Will be undone	Blir angret
+Will be updated	Blir oppdatert
+Win+G panel and clip recording	Win+G-panelet og klippopptak
+Win+Shift+S relies on it	Win+Shift+S er avhengig av det
+WinGet isn't on this PC	WinGet finnes ikke på denne PC-en
+WinGet isn't on this PC.	WinGet finnes ikke på denne PC-en.
+WinGet stopped with error {0}.	WinGet stoppet med feil {0}.
+WinGet, Microsoft's app catalogue	WinGet, appkatalogen til Microsoft
+Window for Git	Vindu for Git
+Window for Kubernetes	Vindu for Kubernetes
+Window for MongoDB	Vindu for MongoDB
+Window for MySQL	Vindu for MySQL
+Window for Neovim with smooth scrolling	Vindu for Neovim med myk rulling
+Window for PostgreSQL	Vindu for PostgreSQL
+Window for Syncthing	Vindu for Syncthing
+Window for WinGet and other package managers	Vindu for WinGet og andre pakkebehandlere
+Window for yt-dlp	Vindu for yt-dlp
+Window layouts, colour picker, key remapping	Vindusoppsett, fargevelger, omkobling av taster
+Windows 10 look	Windows 10-utseende
+Windows 10 or 11 ISO	ISO for Windows 10 eller 11
+Windows Firewall	Windows-brannmur
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows-ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player (eldre)
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows-delsystem for Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows kunne ikke laste ned filene det trenger. Sjekk internettilkoblingen og at Windows Update ikke er slått av.
+Windows couldn't open this ISO file.	Windows kunne ikke åpne denne ISO-filen.
+Windows default: {0}	Windows-standard: {0}
+Windows didn't accept the change	Windows godtok ikke endringen
+Windows didn't list its features.	Windows listet ikke opp funksjonene sine.
+Windows didn't remove it	Windows fjernet det ikke
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows oppga ikke hvor de personlige mappene dine er, så ingenting ble slettet.
+Windows doesn't allow this account name.	Windows tillater ikke dette kontonavnet.
+Windows doesn't start the game on the power saving one.	Windows starter ikke spillet på det strømsparende kortet.
+Windows feature	Windows-funksjon
+Windows forgets the site addresses it remembered and asks for them again.	Windows glemmer nettstedsadressene det husket, og spør etter dem på nytt.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows har ikke målt en pålogging ennå. Start PC-en på nytt og prøv igjen.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows installeres med færre spørsmål og er allerede satt opp ved første pålogging.
+Windows introduction	Introduksjon til Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows lagrer igjen en kopi av registeret i System32\config\RegBack. Av som standard siden 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows ser her før det spør DNS. Skriv et nettsted for å blokkere det, eller en adresse og et navn.
+Windows may ask for permission again for some of them.	Windows kan be om tillatelse igjen for noen av dem.
+Windows may download the files it needs from Windows Update.	Windows kan laste ned filene det trenger fra Windows Update.
+Windows music and video player	Musikk- og videospilleren i Windows
+Windows search reads the text in scanned fax and TIFF files.	Windows-søket leser teksten i skannede fakser og TIFF-filer.
+Windows settings	Windows-innstillinger
+Windows startup	Windows-oppstart
+Windows temp folder	Windows temp-mappe
+Windows throws the index away and builds it again in the background.	Windows kaster indeksen og bygger den på nytt i bakgrunnen.
+Windows troubleshooters use it	Feilsøkingsverktøyene i Windows bruker det
+Windows turned these back on: {0}.	Windows slo på disse igjen: {0}.
+Windows will ask for permission once.	Windows vil be om tillatelse én gang.
+With side effects	Med bivirkninger
+Without it Minecraft and Game Pass games won't open	Uten det åpnes ikke Minecraft og Game Pass-spill
+Without it games with Xbox sign-in can't open invites	Uten det kan ikke spill med Xbox-pålogging åpne invitasjoner
+Won't work without it: {0}.	Virker ikke uten: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, krever lisens
+Work Folders	Arbeidsmapper
+Work and personal meetings	Møter for jobb og privat
+Works on several Git branches at once	Jobber på flere Git-grener samtidig
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Verdt å gjøre før en reinstallasjon eller før du prøver nettverksinnstillinger, så du slipper å skrive dem inn igjen.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Skriv den til en USB-stasjon og start PC-en fra den. Installasjonen sletter bare disken du velger der.
+Writes change lists from Git	Skriver endringslister fra Git
+Writes every program start and connection to the event log.	Skriver hver programstart og tilkobling til hendelsesloggen.
+Writes images to USB and SD cards	Skriver avbilder til minnepinner og SD-kort
+Writes sheet music	Skriver noter
+Writes systems for Raspberry Pi	Skriver systemer for Raspberry Pi
+Writing for studies and research	Skriving for studier og forskning
+Written in Rust	Skrevet i Rust
+XMPP chat client	XMPP-chatklient
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox-spill er installert: Xbox-apper og Xbox-tjenester beholdes
+Xbox in-game overlay	Xbox-overlegg i spill
+Xbox in-game windows	Xbox-vinduer i spill
+Xbox sign-in	Xbox-pålogging
+Xbox speech to text	Tale til tekst fra Xbox
+Yes	Ja
+You added this game	Du la til dette spillet
+You already have a preset with this name.	Du har allerede et forhåndsvalg med dette navnet.
+You can change it later in Options.	Du kan endre det senere i Alternativer.
+You can find it in the Start menu. It tells you when a new version is out.	Du finner det på Start-menyen. Det sier fra når en ny versjon er ute.
+You cancelled it, or permission wasn't given.	Du avbrøt, eller tillatelse ble ikke gitt.
+You cancelled, the program is still installed.	Du avbrøt, programmet er fortsatt installert.
+You have Xbox games installed, they need this.	Du har Xbox-spill installert, de trenger dette.
+You have a printer set up, it would stop printing.	Du har en skriver satt opp, den ville slutte å skrive ut.
+You have the newest version.	Du har den nyeste versjonen.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Du har {0}. Den nye lastes ned fra GitHub, sammenlignes med kontrollsummen der og åpnes i stedet for denne.
+You play games: the gaming settings are in	Du spiller: spillinnstillingene er med
+You stopped it. The rest wasn't installed.	Du stoppet det. Resten ble ikke installert.
+You stopped waiting, the uninstaller may still be running.	Du sluttet å vente, avinstalleringsprogrammet kjører kanskje fortsatt.
+YouTube Music in its own window	YouTube Music i eget vindu
+YouTube without ads or an account	YouTube uten annonser eller konto
+Your DNS	Din DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	HOSTS-filen din er en svært lang liste. Rediger den i Notisblokk i stedet.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Adresser, DNS, proxy og HOSTS-fil lagres i én fil. Åpne den her senere for å få dem tilbake.
+Your devices in one private network	Enhetene dine i ett privat nettverk
+Your files are no longer backed up to the cloud.	Filene dine sikkerhetskopieres ikke lenger til skyen.
+Your files are still there: {0}	Filene dine er der fortsatt: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Produsenten beskriver ingen måte å gjøre det på fra Windows. Å tvinge det kan gi en PC som ikke starter, så RustDebloat bare leser.
+Your own	Dine egne
+Your own film library on every device	Din egen filmsamling på alle enheter
+Your own plan comes back when the game closes.	Din egen plan kommer tilbake når spillet lukkes.
+Your own programs in the menu	Dine egne programmer i menyen
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Dine egne programmer i høyreklikkmenyen. I Windows 11 ligger de under Vis flere alternativer, med mindre du bruker den klassiske menyen.
+Your own shortcuts and small scripts	Egne hurtigtaster og små skript
+Your preset, {0}	Forhåndsvalget ditt, {0}
+Your router	Ruteren din
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Mappen {0} ligger i OneDrive. Stopp først sikkerhetskopieringen i OneDrive-innstillingene, så filene kommer tilbake på plass.
+Zig language	Språket Zig
+Zooms and draws during presentations	Zoomer og tegner under presentasjoner
+adb and fastboot for Android	adb og fastboot for Android
+already {0}	allerede {0}
+and {0} more	og {0} til
+automatic	automatisk
+checking	sjekker
+delayed	forsinket
+disk cleanup	diskopprydding
+driver default	driverens standard
+empty	tom
+example.com, or 192.168.1.5 nas	example.com, eller 192.168.1.5 nas
+high	høy
+jitter {0}	jitter {0}
+low	lav
+manual	manuelt
+measuring	måler
+medium	middels
+no answer	ikke noe svar
+none	ingen
+not noticeable	merkes ikke
+not on this PC	ikke på denne PC-en
+not open	ikke åpen
+not with this tool	ikke med dette verktøyet
+off	av
+on	på
+pauses {0} app|pauses {0} apps	setter {0} app på pause|setter {0} apper på pause
+since {0}	siden {0}
+system	system
+the name doesn't match the program, look inside first	navnet passer ikke til programmet, se på innholdet først
+this may be the only copy of your data	dette kan være den eneste kopien av dataene dine
+unreadable	uleselig
+was {0}	var {0}
+your game saves may be here	spillagringene dine kan ligge her
+{0} (file missing)	{0} (filen mangler)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} brikke på {2} MT/s|{0} GB, {1} brikker på {2} MT/s
+{0} Windows feature|{0} Windows features	{0} Windows-funksjon|{0} Windows-funksjoner
+{0} and {1} more	{0} og {1} til
+{0} app installed|{0} apps installed	{0} app installert|{0} apper installert
+{0} app to install|{0} apps to install	{0} app å installere|{0} apper å installere
+{0} app to remove|{0} apps to remove	{0} app å fjerne|{0} apper å fjerne
+{0} app to update|{0} apps to update	{0} app å oppdatere|{0} apper å oppdatere
+{0} app uninstalled|{0} apps uninstalled	{0} app avinstallert|{0} apper avinstallert
+{0} app updated|{0} apps updated	{0} app oppdatert|{0} apper oppdatert
+{0} applied	{0} brukt
+{0} apps, {1} on this PC	{0} apper, {1} på denne PC-en
+{0} app|{0} apps	{0} app|{0} apper
+{0} can be freed: {1}	{0} kan frigjøres: {1}
+{0} can't be removed right now	{0} kan ikke fjernes akkurat nå
+{0} change made|{0} changes made	{0} endring gjort|{0} endringer gjort
+{0} change|{0} changes	{0} endring|{0} endringer
+{0} cleanup	Opprydding av {0}
+{0} document deleted|{0} documents deleted	{0} dokument slettet|{0} dokumenter slettet
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} beskriver en måte å endre dem på bedrifts-PC-ene sine, men det varierer med modellen, så RustDebloat bare leser.
+{0} done, the rest stopped	{0} ferdig, resten stoppet
+{0} done, {1} failed	{0} ferdig, {1} mislyktes
+{0} entry|{0} entries	{0} oppføring|{0} oppføringer
+{0} features on	{0} funksjoner på
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fil kunne ikke slettes, et annet program bruker den kanskje.|{0} filer kunne ikke slettes, et annet program bruker dem kanskje.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fil ligger bare i skyen og åpnes ikke på denne PC-en. Høyreklikk først på mappen og velg 'Behold alltid på denne enheten', eller last den ned fra onedrive.com.|{0} filer ligger bare i skyen og åpnes ikke på denne PC-en. Høyreklikk først på mappen og velg 'Behold alltid på denne enheten', eller last dem ned fra onedrive.com.
+{0} file type entry|{0} file type entries	{0} filtypeoppføring|{0} filtypeoppføringer
+{0} file|{0} files	{0} fil|{0} filer
+{0} firewall rule|{0} firewall rules	{0} brannmurregel|{0} brannmurregler
+{0} free	{0} ledig
+{0} free of {1}	{0} ledig av {1}
+{0} freed	{0} frigjort
+{0} freed, {1} files in use were left	{0} frigjort, {1} filer i bruk ble latt være
+{0} game|{0} games	{0} spill|{0} spill
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} har feil som krever omstart for å rettes. Kjør chkdsk {0} /spotfix som administrator.
+{0} installed	{0} installert
+{0} is a link, not safe.	{0} er en kobling, ikke trygt.
+{0} is on your protection list, left alone	{0} står på beskyttelseslisten din, ikke rørt
+{0} is protected	{0} er beskyttet
+{0} is set up: printing stays on	{0} er satt opp: utskrift forblir på
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} element slettet, {1} ligger i Papirkurven.|{0} elementer slettet, {1} ligger i Papirkurven.
+{0} item deleted.|{0} items deleted.	{0} element slettet.|{0} elementer slettet.
+{0} item selected, {1}|{0} items selected, {1}	{0} element valgt, {1}|{0} elementer valgt, {1}
+{0} item selected|{0} items selected	{0} element valgt|{0} elementer valgt
+{0} item under 1 MB|{0} items under 1 MB	{0} element under 1 MB|{0} elementer under 1 MB
+{0} item|{0} items	{0} element|{0} elementer
+{0} left	{0} igjen
+{0} left nothing behind	{0} etterlot seg ingenting
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} rest etter de fjernede programmene|{0} rester etter de fjernede programmene
+{0} leftovers	Rester etter {0}
+{0} leftovers: {1}	Rester etter {0}: {1}
+{0} line|{0} lines	{0} linje|{0} linjer
+{0} may use it too	{0} bruker det kanskje også
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} flyttet til Papirkurven
+{0} ms	{0} ms
+{0} of {1}	{0} av {1}
+{0} of {1} changed	{0} av {1} endret
+{0} older lines aren't shown, they stay in the file.	{0} eldre linjer vises ikke, de ligger fortsatt i filen.
+{0} on	{0} på
+{0} on, {1} off	{0} på, {1} av
+{0} paused	{0} på pause
+{0} program is missing|{0} programs are missing	{0} program mangler|{0} programmer mangler
+{0} program turned off|{0} programs turned off	{0} program slått av|{0} programmer slått av
+{0} program turned on|{0} programs turned on	{0} program slått på|{0} programmer slått på
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} programmer er installert, WinGet kan hente tilbake {1} av dem. Lagre listen og åpne den etter en reinstallasjon for å installere det som mangler.
+{0} programs, was {1}	{0} programmer, var {1}
+{0} program|{0} programs	{0} program|{0} programmer
+{0} removed	{0} fjernet
+{0} result|{0} results	{0} resultat|{0} resultater
+{0} s	{0} s
+{0} selected	{0} valgt
+{0} setting applied|{0} settings applied	{0} innstilling brukt|{0} innstillinger brukt
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} innstilling kan settes opp for hastighet|{0} innstillinger kan settes opp for hastighet
+{0} setting on|{0} settings on	{0} innstilling på|{0} innstillinger på
+{0} setting undone|{0} settings undone	{0} innstilling angret|{0} innstillinger angret
+{0} settings, {1} applied	{0} innstillinger, {1} brukt
+{0} setting|{0} settings	{0} innstilling|{0} innstillinger
+{0} startup program|{0} startup programs	{0} oppstartsprogram|{0} oppstartsprogrammer
+{0} value changed|{0} values changed	{0} verdi endret|{0} verdier endret
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} verdi valgt, ikke brukt ennå|{0} verdier valgt, ikke brukt ennå
+{0} was skipped because it is open.	{0} ble hoppet over fordi det er åpent.
+{0}% lost	{0} % tapt
+{0}, in use	{0}, i bruk
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s CPU-tid og {2} diskbruk ved siste pålogging
+{0}. It goes to Home, next to the ready ones.	{0}. Det havner på Hjem, ved siden av de ferdige.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Åpne filen etter en ny Windows-installasjon eller på en annen PC. Du ser alt i den før det tas i bruk.
+{0}. Windows has no measurement for it.	{0}. Windows har ingen måling for det.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows viser dette bare til administratorer, trykk på Les oppstartspåvirkning.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: kunne ikke sikkerhetskopieres, ikke rørt. {1}
+{0}: done	{0}: ferdig
+725 apps to install, up from 209, with tabs for design and system tools	725 apper å installere i stedet for 209, med faner for design og systemverktøy
+32 languages, and the setup asks which one you want	32 språk, og installasjonen spør hvilket du vil ha
+A drive that stops answering no longer keeps the window from opening	En stasjon som slutter å svare, hindrer ikke lenger vinduet i å åpne seg

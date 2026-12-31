@@ -1,0 +1,2775 @@
+(Default)	(Implicit)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay și componente cerute de programe vechi
+1 to 10 minutes	1 până la 10 minute
+10 to 40 minutes	10 până la 40 de minute
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Desen tehnic 2D
+30 seconds after you confirm. Save your work first.	30 de secunde după confirmare. Salvează-ți mai întâi munca.
+3D Viewer	Vizualizator 3D
+3D design for parts and machines	Proiectare 3D pentru piese și mașini
+3D modelling and animation	Modelare și animație 3D
+3D models for buildings	Modele 3D pentru clădiri
+3D models written as code	Modele 3D scrise sub formă de cod
+3D printing	Imprimare 3D
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip în meniul clic dreapta din Windows 11
+8x	8x
+@accent-taskbar.desc	Preiau culoarea aleasă de tine în Windows. Merge cu bara de activități întunecată.
+@accent-taskbar.name	Culoare de accent în Start și pe bara de activități
+@accent-titles.desc	Arată dintr-o privire ce fereastră este în față.
+@accent-titles.name	Culoare de accent pe barele de titlu
+@accent-wallpaper.desc	Windows alege una nouă când se schimbă imaginea.
+@accent-wallpaper.name	Ia culoarea de accent din tapet
+@account-reminders.desc	Dispar anunțurile despre contul Microsoft din Start și Setări.
+@account-reminders.name	Dezactivează mementourile de cont
+@activity-history.desc	Fișierele și site-urile deschise nu sunt încărcate în contul tău.
+@activity-history.name	Dezactivează istoricul activității
+@advertising-id.desc	Aplicațiile nu văd numărul comun care te identifică pentru reclame.
+@advertising-id.name	Dezactivează ID-ul de publicitate
+@ai-service.desc	WSAIFabricSvc rulează doar când e nevoie, nu la pornire.
+@ai-service.name	Nu porni singur serviciul IA
+@ai-service.use	Serviciul care gestionează componentele AI stă în memorie de la pornire. Dacă pornește doar când îl cere un program, acel RAM rămâne liber.
+@ai-settings-page.desc	Pagina cu componente AI nu mai apare.
+@ai-settings-page.name	Ascunde pagina IA din Setări
+@alt-tab-old.desc	Pictograme mici fără previzualizări, ca în Windows XP. Se deschide instant.
+@alt-tab-old.name	Folosește vechea listă Alt+Tab
+@alt-tab-tabs.desc	Sunt listate doar ferestrele.
+@alt-tab-tabs.name	Nu arăta file în Alt+Tab
+@amd-aniso-16.desc	Cel mai clar, pe plăcile actuale nu costă aproape nimic.
+@amd-aniso-16.name	Filtrare anizotropică 16x
+@amd-aniso-8.desc	Podelele și pereții îndepărtați rămân clari.
+@amd-aniso-8.name	Filtrare anizotropică 8x
+@amd-aniso-game.desc	Fiecare joc folosește propria setare.
+@amd-aniso-game.name	Lasă jocul să decidă filtrarea anizotropică
+@amd-chill-off.desc	Jocurile desenează cât de multe cadre pot.
+@amd-chill-off.name	Radeon Chill dezactivat
+@amd-chill-on.breaks	Nu poate fi activat odată cu Radeon Anti-Lag, iar jocurile de împușcături se simt mai lente.
+@amd-chill-on.desc	Numărul de cadre scade cât timp nu te miști.
+@amd-chill-on.name	Activează Radeon Chill
+@amd-chill-on.use	O placă mai rece și mai silențioasă în jocurile lente.
+@amd-lag-off.desc	Jocul decide câte cadre sunt pregătite în avans.
+@amd-lag-off.name	Radeon Anti-Lag dezactivat
+@amd-lag-on.breaks	Nu poate fi activat odată cu Radeon Chill.
+@amd-lag-on.desc	Procesorul nu pregătește cadre în avans.
+@amd-lag-on.name	Activează Radeon Anti-Lag
+@amd-lag-on.use	Mai puțină întârziere între mouse și ecran când placa grafică e partea lentă.
+@amd-sync-off.desc	Doar VSync decide despre ruperea imaginii.
+@amd-sync-off.name	Enhanced Sync dezactivat
+@amd-sync-on.breaks	Mișcarea poate părea neuniformă la mai puține cadre.
+@amd-sync-on.desc	Fără rupere și cu întârziere mică atunci când cadrele vin mult mai repede decât le arată ecranul.
+@amd-sync-on.name	Activează Enhanced Sync
+@amd-tess-8.breaks	Marginile rotunjite arată puțin mai aspre.
+@amd-tess-8.desc	Suprafețele curbe primesc mai puține triunghiuri.
+@amd-tess-8.name	Limitează teselarea la 8x
+@amd-tess-8.use	Ajută în câteva jocuri vechi care folosesc mult prea multe. Aproape nicio diferență în rest.
+@amd-tess-auto.desc	Driverul are o valoare pentru fiecare joc.
+@amd-tess-auto.name	Lasă AMD să decidă teselarea
+@amd-tess-game.desc	Fiecare joc folosește propria setare.
+@amd-tess-game.name	Lasă jocul să decidă teselarea
+@amd-vsync-game.desc	Fiecare joc folosește propria setare.
+@amd-vsync-game.name	Lasă jocul să decidă VSync
+@amd-vsync-off.breaks	Imaginea se poate rupe în scenele rapide.
+@amd-vsync-off.desc	Cadrele ajung pe ecran fără să aștepte.
+@amd-vsync-off.name	Dezactivează VSync
+@amd-vsync-off.use	Cea mai mică întârziere, alegerea obișnuită pentru jocurile de tip shooter.
+@amd-vsync-on.breaks	Mișcarea mouse-ului se simte mai târziu, dacă nu se folosesc împreună cu el FreeSync și o limită de cadre.
+@amd-vsync-on.desc	Fără ruperea imaginii în niciun joc.
+@amd-vsync-on.name	Activează VSync
+@animations.desc	Ferestrele se deschid instant și sistemul pare mai sprinten.
+@animations.name	Dezactivează animațiile
+@animations.use	Nu mai aștepți tranzițiile la deschiderea și închiderea ferestrelor. PC-ul nu e cu adevărat mai rapid, dar mica așteptare la fiecare clic dispare.
+@app-archiving.desc	Aplicațiile din Store deschise rar nu sunt reduse la un link de descărcare.
+@app-archiving.name	Nu arhiva aplicațiile nefolosite
+@app-camera-mic.breaks	Sunetul și imaginea nu mai merg în WhatsApp, Cameră și Teams instalate din Store.
+@app-camera-mic.desc	Impus prin politică, nu poate fi permis pe aplicație.
+@app-camera-mic.name	Fără cameră sau microfon pentru aplicațiile din Store
+@app-diagnostics.desc	Aplicațiile din Store nu văd ce alte aplicații rulează.
+@app-diagnostics.name	Ascunde informațiile de diagnostic față de aplicații
+@app-launch-tracking.breaks	Lista celor mai folosite din Start rămâne goală.
+@app-launch-tracking.desc	Windows nu înregistrează ce aplicații deschizi și cât de des.
+@app-launch-tracking.name	Dezactivează urmărirea aplicațiilor
+@app-personal-data.breaks	Calendar și Legătură telefon nu pot arăta aceste date.
+@app-personal-data.desc	Aplicațiile din Store nu pot citi contactele, calendarul, e-mailul și istoricul apelurilor.
+@app-personal-data.name	Blochează accesul la contacte, calendar și mesaje
+@auto-encryption.breaks	Dacă laptopul e furat, discul lui poate fi citit.
+@auto-encryption.desc	Nu decriptează ce e deja criptat, doar împiedică o nouă criptare automată.
+@auto-encryption.name	Blochează criptarea automată
+@auto-restart.desc	Windows nu îți închide sesiunea pentru o actualizare.
+@auto-restart.name	Nu reporni cât ești conectat
+@autoplay.desc	Nimic nu se deschide singur când conectezi un stick USB.
+@autoplay.name	Dezactivează redarea automată
+@background-apps.breaks	Aplicațiile din Store precum WhatsApp nu te anunță cât sunt închise.
+@background-apps.desc	Aplicațiile închise nu folosesc RAM sau baterie.
+@background-apps.name	Nu rula aplicații din Store în fundal
+@background-apps.use	Aplicațiile din Store se trezesc pentru notificări și sincronizare chiar și închise. Blocarea economisește RAM, baterie și date. Programele de desktop nu sunt afectate.
+@battery-percent.desc	Pe laptopuri, procentul apare lângă pictograma bateriei.
+@battery-percent.name	Arată procentul bateriei
+@bell-hidden.desc	Notificările sosesc în continuare, Win+N le deschide.
+@bell-hidden.name	Ascunde clopoțelul de notificări
+@bing-search.desc	Căutarea din Start arată doar ce e pe PC și devine mai rapidă.
+@bing-search.name	Elimină Bing din căutare
+@bing-search.use	Fiecare literă scrisă în Start pleacă pe internet, iar rezultatele o așteaptă. Cu asta dezactivat, lista vine doar de pe PC. Diferența e clară pe internet lent.
+@bluetooth-ads.desc	PC-ul nu se anunță dispozitivelor din apropiere pentru reclame.
+@bluetooth-ads.name	Dezactivează publicitatea prin Bluetooth
+@brave-extras.breaks	Dacă folosești portofelul Brave, pierzi accesul la el. Setările arată 'gestionat de organizația ta'.
+@brave-extras.desc	Rewards, portofelul, VPN, știrile, Talk, Leo și statisticile se dezactivează.
+@brave-extras.name	Dezactivează extrasele din Brave
+@bsod-details.desc	Cod de eroare și parametri în locul feței triste.
+@bsod-details.name	Arată detalii pe ecranul albastru
+@caret-wide.desc	Linia care clipește unde scrii e mai ușor de găsit.
+@caret-wide.name	Cursor de text mai gros
+@chat-button.desc	Scurtătura Teams dispare din bara de activități.
+@chat-button.name	Ascunde butonul Chat
+@chrome-ai.breaks	Setările Chrome arată 'gestionat de organizația ta'.
+@chrome-ai.desc	Nici modelul local nu se descarcă, ceea ce economisește câțiva GB.
+@chrome-ai.name	Dezactivează IA din Chrome
+@chrome-ai.use	Chrome își descarcă modelul AI fără să întrebe, iar el ocupă câțiva GB. Cu politica dezactivată, modelul e șters și nu mai revine.
+@chrome-background.desc	Nu rămâne în zona de notificare după închidere.
+@chrome-background.name	Nu rula Chrome în fundal
+@chrome-background.use	Chiar dacă închizi Chrome, poate rămâne deschis pentru extensii. Cu asta dezactivat, se închide cu adevărat și RAM-ul folosit se eliberează.
+@classic-context-menu.desc	Meniul complet se deschide imediat, fără 'Afișați mai multe opțiuni'.
+@classic-context-menu.name	Folosește meniul clic dreapta din Windows 10
+@click-to-do.desc	Meniul AI deschis cu Win+clic nu funcționează.
+@click-to-do.name	Dezactivează Click to Do
+@clipboard-history.desc	Win+V arată ultimele lucruri copiate. Rămâne pe acest PC.
+@clipboard-history.name	Activează istoricul clipboardului
+@clock-big.desc	Dă clic pe dată ca să îl vezi, cu secunde.
+@clock-big.name	Arată un ceas mare deasupra calendarului
+@clock-hidden.desc	Ora și data dispar din bara de activități.
+@clock-hidden.name	Ascunde ceasul
+@clock-seconds.desc	Ceasul din bara de activități include secundele.
+@clock-seconds.name	Arată secundele la ceas
+@cloud-clipboard.desc	Ce copiezi nu se sincronizează cu alte dispozitive. Win+V funcționează în continuare.
+@cloud-clipboard.name	Ține clipboardul în afara cloudului
+@cloud-search.desc	Căutarea nu se uită în conținutul OneDrive și Outlook.
+@cloud-search.name	Dezactivează căutarea în cloud
+@compact-view.desc	Mai puțin spațiu între rânduri, ca în Windows 10.
+@compact-view.name	Listă de fișiere compactă
+@copilot.desc	Dispar butonul din bară, intrarea din clic dreapta și promoțiile.
+@copilot.name	Dezactivează Copilot
+@cortana.desc	Vechiul asistent vocal este dezactivat prin politică.
+@cortana.name	Dezactivează Cortana
+@cpu-parking.breaks	Puțin mai multă căldură și consum.
+@cpu-parking.desc	Windows nu parchează nucleele inactive.
+@cpu-parking.name	Ține treze toate nucleele CPU
+@cpu-parking.use	Un nucleu parcat are nevoie de o clipă ca să se trezească, ceea ce poate apărea ca o scurtă sacadare în jocuri.
+@dark-bar-light-apps.desc	Start și bara de activități devin întunecate, ferestrele rămân albe.
+@dark-bar-light-apps.name	Bară de activități întunecată, aplicații luminoase
+@dark-theme.desc	Windows și aplicațiile devin întunecate.
+@dark-theme.name	Treci la tema întunecată
+@desktop-control-panel.desc	Setările clasice sunt la un dublu clic distanță.
+@desktop-control-panel.name	Arată Panoul de control pe desktop
+@desktop-icons-hidden.desc	Fișierele rămân în folderul Desktop, vezi doar imaginea de fundal.
+@desktop-icons-hidden.name	Ascunde toate pictogramele de pe desktop
+@desktop-recycle-bin.desc	Fișierele șterse ajung tot acolo, doar pictograma e ascunsă.
+@desktop-recycle-bin.name	Ascunde Coșul de reciclare
+@desktop-spotlight.desc	Fundalul nu este o imagine zilnică de la Microsoft.
+@desktop-spotlight.name	Dezactivează Spotlight pe desktop
+@desktop-this-pc.desc	Pictograma pe care o aveau versiunile vechi de Windows.
+@desktop-this-pc.name	Arată Acest PC pe desktop
+@desktop-user-files.desc	Folderul cu documentele, imaginile și descărcările tale.
+@desktop-user-files.name	Arată folderul tău de utilizator pe desktop
+@desktop-version.desc	Ediția și numărul versiunii în colțul din dreapta jos.
+@desktop-version.name	Scrie versiunea Windows pe desktop
+@developer-mode.breaks	Se pot instala și pachete de aplicații fără semnătură de încredere.
+@developer-mode.desc	Îți permite să instalezi propriile aplicații nesemnate și să creezi linkuri simbolice.
+@developer-mode.name	Activează modul dezvoltator
+@developer-telemetry.desc	Instrumentele din linia de comandă nu raportează cum le folosești.
+@developer-telemetry.name	Dezactivează telemetria PowerShell și .NET
+@device-apps.desc	Conectarea unui mouse sau a unei imprimante nu aduce software-ul producătorului.
+@device-apps.name	Nu descărca aplicații când se conectează un dispozitiv
+@device-resume.desc	Nicio invitație de a continua pe PC ce ai deschis pe telefon.
+@device-resume.name	Dezactivează Reluare de pe telefon
+@diagnostic-logs.desc	Nu se trimit imagini de memorie și jurnale detaliate.
+@diagnostic-logs.name	Limitează jurnalele de diagnostic
+@disk-sleep.desc	Hard discurile continuă să se rotească atunci când nu se citește nimic.
+@disk-sleep.name	Nu opri discul
+@disk-sleep.use	Fără așteptare de câteva secunde când deschizi un folder de pe un al doilea hard disc. Pe SSD nu schimbă nimic.
+@dns-adguard.breaks	Câteva site-uri care depind de servere de reclame s-ar putea să nu se deschidă corect.
+@dns-adguard.desc	94.140.14.14, blochează majoritatea reclamelor și trackerelor în orice program.
+@dns-adguard.name	Folosește DNS AdGuard
+@dns-adguard.use	Mai puține reclame fără extensie. Cele de pe YouTube apar în continuare.
+@dns-cloudflare.breaks	Dispozitivele cu nume dintr-o rețea de firmă s-ar putea să nu fie găsite.
+@dns-cloudflare.desc	1.1.1.1, de obicei cel mai rapid și nu păstrează jurnale cu adresa ta.
+@dns-cloudflare.name	Folosește DNS Cloudflare
+@dns-cloudflare.use	Site-urile sunt găsite mai repede decât cu DNS-ul unui furnizor lent. Viteza de descărcare și pingul din jocuri rămân la fel.
+@dns-google.breaks	Google vede ce site-uri cauți.
+@dns-google.desc	8.8.8.8, merge aproape peste tot.
+@dns-google.name	Folosește DNS Google
+@dns-google.use	O alegere sigură dacă DNS-ul furnizorului tău pică des.
+@dns-quad9.breaks	Dispozitivele cu nume dintr-o rețea de firmă s-ar putea să nu fie găsite.
+@dns-quad9.desc	9.9.9.9, nu deschide site-uri cunoscute ca dăunătoare.
+@dns-quad9.name	Folosește DNS Quad9
+@dns-quad9.use	Mai degrabă pentru siguranță decât pentru viteză. Administrat de o organizație nonprofit din Elveția.
+@drive-letter-first.desc	'(C:) Disc local' în loc de 'Disc local (C:)'.
+@drive-letter-first.name	Arată mai întâi litera unității
+@driver-coinstallers.breaks	La unele dispozitive funcțiile suplimentare trebuie instalate manual.
+@driver-coinstallers.desc	Programe de instalare ca Razer Synapse nu se deschid când conectezi un mouse.
+@driver-coinstallers.name	Blochează ferestrele programelor de instalare a driverelor
+@driver-updates.breaks	Instalezi singur driverele pentru hardware nou.
+@driver-updates.desc	O versiune mai veche nu îți va suprascrie driverul grafic.
+@driver-updates.name	Ține driverele în afara actualizărilor
+@early-features.desc	Corecțiile de securitate sosesc la aceeași viteză.
+@early-features.name	Nu primi funcții noi mai devreme
+@edge-ads.breaks	Setările Edge arată 'gestionat de organizația ta'.
+@edge-ads.desc	Dispar fluxul de știri, cumpărăturile, recompensele și casetele de abonament.
+@edge-ads.name	Dezactivează reclamele din Edge
+@edge-ai.desc	Bara laterală, citirea paginilor și ajutorul la scris se dezactivează.
+@edge-ai.name	Dezactivează IA din Edge
+@edge-background.desc	Se închide cu adevărat când îl închizi și nu e preîncărcat la pornire.
+@edge-background.name	Nu rula Edge în fundal
+@edge-background.use	Edge se încarcă odată cu Windows ca să se deschidă rapid și rămâne după ce îl închizi. Dezactivarea eliberează RAM, prima pornire a Edge durează puțin mai mult.
+@edge-shortcut.desc	Scurtătura care apare după actualizări nu mai vine.
+@edge-shortcut.name	Nu lăsa Edge să adauge o comandă rapidă pe desktop
+@edge-telemetry.desc	Datele tale de navigare nu se trimit pentru reclame și diagnosticare.
+@edge-telemetry.name	Dezactivează telemetria Edge
+@error-reporting.desc	Rapoartele programelor blocate nu ajung la Microsoft.
+@error-reporting.name	Dezactivează rapoartele de erori
+@explorer-ads.desc	Promoțiile OneDrive și Microsoft 365 nu apar în Explorer.
+@explorer-ads.name	Dezactivează reclamele din Explorer
+@explorer-colour-files.desc	Numele lor devin albastre sau verzi.
+@explorer-colour-files.name	Colorează fișierele comprimate și criptate
+@explorer-copy-details.desc	Fereastra de copiere se deschide cu graficul în locul unei simple bare.
+@explorer-copy-details.name	Arată viteza și detaliile la copiere
+@explorer-delete-ask.desc	Vechea întrebare revine, așa că o scăpare nu trimite fișiere în Coșul de reciclare.
+@explorer-delete-ask.name	Întreabă înainte de a șterge un fișier
+@explorer-downloads.desc	Primul folder pe care îl vezi este Descărcări.
+@explorer-downloads.name	Deschide Explorer la Descărcări
+@explorer-empty-drives.desc	Cititoarele de carduri și unitățile DVD apar și fără disc.
+@explorer-empty-drives.name	Arată unitățile goale
+@explorer-gallery.desc	Folderul tău Imagini rămâne unde este.
+@explorer-gallery.name	Elimină Galerie din meniu
+@explorer-home.desc	Pagina cu fișiere recente nu apare în panoul din stânga.
+@explorer-home.name	Elimină Acasă din meniu
+@explorer-icons-only.desc	Folderele pline de fotografii și videoclipuri se deschid mai repede, mai ales pe un hard disc.
+@explorer-icons-only.name	Arată pictograme în loc de previzualizări
+@explorer-merge.desc	Când există deja acolo un folder cu același nume.
+@explorer-merge.name	Avertizează înainte de îmbinarea folderelor
+@explorer-network.desc	Folderele partajate se deschid în continuare dacă le scrii adresa.
+@explorer-network.name	Elimină Rețea din panoul din stânga
+@explorer-number-sort.desc	10 vine înainte de 2, cum fac programele mai vechi și Linux.
+@explorer-number-sort.name	Sortează numerele ca text
+@explorer-onedrive.desc	Ascunde doar scurtătura, fișierele și sincronizarea nu sunt atinse.
+@explorer-onedrive.name	Elimină OneDrive din meniu
+@explorer-online-files.desc	Fișierele din contul Microsoft și din Office nu mai apar acolo.
+@explorer-online-files.name	Ascunde fișierele online de pe pagina de pornire Explorer
+@explorer-own-process.desc	Dacă o fereastră de folder se blochează, bara de activități și desktopul merg mai departe. Folosește ceva mai mult RAM.
+@explorer-own-process.name	Deschide folderele în proces propriu
+@explorer-pane-all.desc	Panoul de control, Coșul de reciclare și folderul tău de utilizator intră în arbore.
+@explorer-pane-all.name	Arată toate folderele în panoul din stânga
+@explorer-pane-follow.desc	Arborele se deschide până la folderul în care ești.
+@explorer-pane-follow.name	Panoul din stânga urmează folderul deschis
+@explorer-preload.breaks	Prima fereastră se deschide puțin mai târziu.
+@explorer-preload.desc	Eliberează memoria RAM a Explorerului care așteaptă în fundal.
+@explorer-preload.name	Dezactivează preîncărcarea Explorer
+@explorer-preload.use	Windows 11 ține deschisă o fereastră ascunsă de Explorer ca prima să apară repede. Merită recuperată cu 8 GB de RAM sau mai puțin, cu mai mult nu e nevoie.
+@explorer-reopen.desc	Ferestrele de foldere lăsate deschise revin.
+@explorer-reopen.name	Redeschide folderele după autentificare
+@explorer-status-bar.desc	Mai încape un rând de fișiere. Numărul de elemente dispare.
+@explorer-status-bar.name	Ascunde bara de jos
+@explorer-this-pc.desc	Apar unitățile în locul paginii Pornire.
+@explorer-this-pc.name	Deschide Explorer la Acest PC
+@explorer-tips.desc	Nicio casetă cu dimensiune și dată când mouse-ul stă pe un fișier.
+@explorer-tips.name	Dezactivează sfaturile care apar la fișiere
+@explorer-typing.desc	Literele merg în caseta de căutare în loc să sară la un fișier.
+@explorer-typing.name	Tastarea începe o căutare
+@fast-startup.breaks	Pornirea durează câteva secunde în plus pe un SSD.
+@fast-startup.desc	Închidere oprește cu adevărat PC-ul, cu mai puține probleme de drivere.
+@fast-startup.name	Dezactivează Pornire rapidă
+@fast-startup.use	La închidere, Windows își salvează nucleul pe disc și continuă de acolo. De aceea oprirea și pornirea nu șterg erorile de drivere. E pentru stabilitate, nu pentru viteză.
+@feedback-requests.desc	Windows nu îți va mai cere părerea.
+@feedback-requests.name	Dezactivează cererile de feedback
+@file-extensions.desc	Vei observa capcane precum factura.pdf.exe.
+@file-extensions.name	Arată extensiile fișierelor
+@find-my-device.breaks	Dacă laptopul e furat, nu îl poți găsi pe hartă.
+@find-my-device.desc	Locația PC-ului nu se trimite regulat la Microsoft.
+@find-my-device.name	Dezactivează Găsire dispozitiv
+@firefox-telemetry.desc	Datele de utilizare și experimentele se dezactivează.
+@firefox-telemetry.name	Dezactivează telemetria Firefox
+@folder-type-discovery.desc	Folderele mari se deschid fără scanarea conținutului, Descărcări devine mai rapid.
+@folder-type-discovery.name	Dezactivează ghicirea tipului de folder
+@folder-type-discovery.use	Când Explorer deschide un folder, verifică dacă are imagini sau muzică. Asta provoacă așteptarea în folderele cu mii de fișiere. În cele mici nu e nicio diferență.
+@full-path-title.desc	Vezi cărui folder îi aparține o fereastră sau o filă.
+@full-path-title.name	Arată calea completă în titlu
+@fullscreen-optimisations.breaks	Ieșirea dintr-un joc cu Alt+Tab devine mai lentă.
+@fullscreen-optimisations.desc	Jocurile mai vechi primesc din nou ecran complet exclusiv adevărat.
+@fullscreen-optimisations.name	Dezactivează optimizările pe tot ecranul
+@fullscreen-optimisations.use	Încearcă dacă un joc vechi cu DirectX 9 sau 11 sacadează. Jocurile noi nu sunt afectate.
+@game-bar.breaks	Win+G nu mai funcționează.
+@game-bar.desc	Butonul controllerului nu o deschide, iar avertismentul de după eliminarea Game Bar dispare și el.
+@game-bar.name	Nu deschide singură Game Bar
+@game-bar.use	Butonul din mijloc al controllerului deschide Game Bar peste joc. Dacă Steam se ocupă de controller, se deschid amândouă, iar asta previne situația.
+@game-dvr.breaks	Nu poți înregistra clipuri cu Xbox Game Bar.
+@game-dvr.desc	Oprește Game DVR, care tot înregistrează ecranul cât timp joci.
+@game-dvr.name	Dezactivează înregistrarea jocurilor în fundal
+@game-dvr.use	Cu înregistrarea în fundal pornită, placa grafică tot comprimă video pe lângă joc, iar oprirea elimină sarcina. Dacă era deja oprită, numărul de cadre nu se schimbă.
+@game-mode.desc	Actualizările și lucrul în fundal așteaptă cât timp joci.
+@game-mode.name	Activează Modul de joc
+@game-mode.use	Cât timp un joc e în față, actualizările și driverele așteaptă, iar procesorul servește întâi jocul. Câștig mic pe un PC puternic, mai mare pe un procesor slab.
+@game-priority.desc	Se rezervă mai puțin timp de procesor pentru lucrul în fundal.
+@game-priority.name	Dă jocurilor prioritate CPU mai mare
+@game-priority.use	Câștigă doar jocurile care se înscriu la planificatorul multimedia din Windows, iar câștigul e mic.
+@gpu-scheduling.breaks	Poate cauza sacadări cu drivere grafice vechi.
+@gpu-scheduling.desc	Generarea de cadre (DLSS 3 și mai nou) are nevoie de ea.
+@gpu-scheduling.name	Activează planificarea GPU
+@gpu-scheduling.use	Placa grafică își gestionează singură coada de lucru în locul procesorului. În majoritatea jocurilor câștigul e de câteva procente, motivul real e că generarea de cadre nu merge fără asta.
+@hibernation.breaks	Pe un laptop, munca deschisă se pierde când se termină bateria.
+@hibernation.desc	Eliberează spațiu pe disc cât aproximativ 40 la sută din RAM.
+@hibernation.name	Dezactivează hibernarea
+@hibernation.use	Fișierul hiberfil.sys, unde PC-ul scrie memoria RAM, e șters. Sunt cam 6 GB la 16 GB de RAM. Odată cu el se dezactivează și Pornirea rapidă.
+@hidden-files.desc	Foldere ca AppData apar într-o culoare ștearsă.
+@hidden-files.name	Arată fișierele ascunse
+@icon-spacing.desc	Încap mai multe pictograme pe ecran.
+@icon-spacing.name	Apropie pictogramele de pe desktop
+@in-aniso-16.desc	Cel mai clar, pe plăcile actuale nu costă aproape nimic.
+@in-aniso-16.name	Filtrare anizotropică 16x
+@in-aniso-8.desc	Podelele și pereții îndepărtați rămân clari.
+@in-aniso-8.name	Filtrare anizotropică 8x
+@in-aniso-game.desc	Fiecare joc folosește propria setare.
+@in-aniso-game.name	Lasă jocul să decidă filtrarea anizotropică
+@in-latency-boost.breaks	Placa se încălzește mai tare și consumă mai mult.
+@in-latency-boost.desc	Placa își menține și frecvența ridicată.
+@in-latency-boost.name	Mod de latență redusă cu boost
+@in-latency-boost.use	Puțin mai stabil decât modul simplu cu latență mică în jocurile ușoare.
+@in-latency-off.desc	Jocul decide câte cadre sunt pregătite în avans.
+@in-latency-off.name	Mod de latență redusă dezactivat
+@in-latency-on.desc	Procesorul nu pregătește cadre în avans.
+@in-latency-on.name	Activează modul de latență redusă
+@in-latency-on.use	Mai puțină întârziere între mouse și ecran când placa grafică e partea lentă.
+@in-texture-fast.breaks	Solul și pereții din depărtare arată puțin mai rău.
+@in-texture-fast.desc	Calitatea filtrării texturilor trece la Performanță.
+@in-texture-fast.name	Filtrează texturile pentru viteză
+@in-texture-fast.use	Câteva procente pe plăcile vechi, aproape nimic pe cele noi.
+@in-texture-normal.desc	Ce alege Intel pentru fiecare placă.
+@in-texture-normal.name	Filtrare normală a texturilor
+@in-texture-sharp.breaks	Costă câteva procente din cadre pe plăcile mai vechi.
+@in-texture-sharp.desc	Cele mai curate texturi.
+@in-texture-sharp.name	Filtrează texturile pentru calitate
+@in-vsync-game.desc	Fiecare joc folosește propria setare.
+@in-vsync-game.name	Lasă jocul să decidă VSync
+@in-vsync-off.breaks	Imaginea se poate rupe în scenele rapide.
+@in-vsync-off.desc	Cadrele ajung pe ecran fără să aștepte.
+@in-vsync-off.name	Dezactivează VSync
+@in-vsync-off.use	Cea mai mică întârziere, alegerea obișnuită pentru jocurile de tip shooter.
+@in-vsync-on.breaks	Mișcarea mouse-ului se simte mai târziu.
+@in-vsync-on.desc	Fără ruperea imaginii în niciun joc.
+@in-vsync-on.name	Activează VSync
+@in-vsync-smooth.desc	Marginea unde se rupe imaginea e estompată, fără întârziere în plus.
+@in-vsync-smooth.name	Folosește Smooth Sync
+@ipv6-off.breaks	La unii furnizori conexiunea cade complet.
+@ipv6-off.desc	Microsoft nu o recomandă, doar pentru rezolvarea unei probleme anume.
+@ipv6-off.name	Dezactivează complet IPv6
+@item-checkboxes.desc	Nu apare nicio casetă lângă fișierul spre care indici.
+@item-checkboxes.name	Ascunde casetele de bifare ale fișierelor
+@language-list.desc	Lista e folosită pentru identificarea browserului.
+@language-list.name	Ascunde lista ta de limbi față de site-uri
+@last-access.desc	Deschiderea unui fișier nu mai provoacă o mică scriere pe disc.
+@last-access.name	Nu înregistra când au fost citite fișierele
+@last-access.use	Economisește puțin lucru pe hard discuri cu multe fișiere mici.
+@last-active-click.desc	Cu mai multe ferestre, se deschide ultima folosită în locul miniaturilor.
+@last-active-click.name	Clicul deschide ultima fereastră
+@licence-telemetry.desc	Starea activării nu se trimite ca dată suplimentară. Licența ta nu e atinsă.
+@licence-telemetry.name	Dezactivează telemetria licenței
+@location.breaks	Vremea, hărțile și fusul orar automat nu îți găsesc locația.
+@location.desc	Nicio aplicație nu poate vedea unde ești.
+@location.name	Dezactivează locația
+@lock-screen-camera.desc	Camera nu poate fi folosită înainte de conectare.
+@lock-screen-camera.name	Dezactivează camera pe ecranul de blocare
+@lock-screen-tips.desc	Curiozitățile și reclamele nu apar pe ecranul de blocare.
+@lock-screen-tips.name	Dezactivează reclamele de pe ecranul de blocare
+@lock-screen.desc	Ecranul cu parola apare direct, parola ta rămâne.
+@lock-screen.name	Sari peste ecranul de blocare
+@long-paths.desc	Elimină limita de 260 de caractere, gata cu problemele node_modules.
+@long-paths.name	Permite căi de fișiere lungi
+@m365-ad.desc	Cardul de abonament de pe pagina de start din Setări dispare.
+@m365-ad.name	Dezactivează reclama Microsoft 365
+@memory-integrity.breaks	Un driver dăunător poate intra mai ușor în Windows, iar unele anti-cheaturi cer această protecție.
+@memory-integrity.desc	Windows nu mai verifică driverele într-o zonă protejată.
+@memory-integrity.name	Dezactivează Integritatea memoriei
+@memory-integrity.use	Verificarea costă câteva procente în jocuri, mai mult pe procesoare mai vechi decât Ryzen 3000 și Intel generația a 7-a.
+@menu-cast.desc	Proiectarea merge în continuare din playerul însuși.
+@menu-cast.name	Elimină Difuzare pe dispozitiv din clic dreapta
+@menu-command.desc	Clic dreapta într-un folder ca să deschizi acolo o fereastră de comenzi. În meniul clasic.
+@menu-command.name	Adaugă Linia de comandă la foldere
+@menu-compatibility.desc	Fila Compatibilitate rămâne în Proprietăți.
+@menu-compatibility.name	Elimină Depanare compatibilitate din clic dreapta
+@menu-control-panel.desc	Clic dreapta pe desktop ca să îl deschizi. În meniul clasic.
+@menu-control-panel.name	Adaugă Panoul de control în meniul desktopului
+@menu-copy-move.desc	Două rânduri în meniul clasic care întreabă unde să ajungă fișierul.
+@menu-copy-move.name	Adaugă Copiere în folder și Mutare în folder
+@menu-delay.desc	Submeniurile se deschid în 100 de milisecunde în loc de 400.
+@menu-delay.name	Scurtează întârzierea meniurilor
+@menu-delay.use	Windows așteaptă 0,4 secunde înainte să deschidă un submeniu, scade la 0,1. O observi mai ales în meniul clasic de la clic dreapta.
+@menu-give-access.desc	Partajarea în rețea merge în continuare din proprietățile folderului.
+@menu-give-access.name	Elimină Acordare acces la din clic dreapta
+@menu-library.desc	Un meniu mai scurt dacă nu folosești biblioteci.
+@menu-library.name	Elimină Includere în bibliotecă din clic dreapta
+@menu-notepad.desc	Notepad rămâne în Deschidere cu.
+@menu-notepad.name	Elimină Editare în Notepad din clic dreapta
+@menu-paint.desc	Paint rămâne în Deschidere cu.
+@menu-paint.name	Elimină Editare cu Paint din clic dreapta
+@menu-photos.desc	Fotografii rămâne în Deschidere cu.
+@menu-photos.name	Elimină Editare cu Fotografii din clic dreapta
+@menu-scan.desc	Protecția rămâne activă, dispare doar rândul din meniu.
+@menu-scan.name	Elimină Scanare cu Microsoft Defender din clic dreapta
+@menu-share.desc	Rândul Partajare din meniul clasic dispare.
+@menu-share.name	Elimină Partajare din clic dreapta
+@menu-store.desc	Rândul care caută o aplicație în Microsoft Store dispare.
+@menu-store.name	Nu sugera Store în Deschidere cu
+@menu-task-manager.desc	Clic dreapta pe desktop ca să îl deschizi. În meniul clasic.
+@menu-task-manager.name	Adaugă Managerul de activități în meniul desktopului
+@menu-terminal.desc	Terminal rămâne în meniul Win+X.
+@menu-terminal.name	Elimină Deschidere în Terminal din clic dreapta
+@menu-versions.desc	Dispare și fila Versiuni anterioare din Proprietăți.
+@menu-versions.name	Elimină Restaurare versiuni anterioare din clic dreapta
+@mobile-suggestions.breaks	Dacă telefonul e deja conectat, accesul dispozitivelor mobile se dezactivează.
+@mobile-suggestions.desc	Se opresc cererile de conectare a telefonului.
+@mobile-suggestions.name	Dezactivează sugestiile despre dispozitive mobile
+@mouse-acceleration.breaks	Mouse-ul se simte ciudat pe desktop în prima zi.
+@mouse-acceleration.desc	Cursorul îți urmează exact mâna, țintirea devine constantă.
+@mouse-acceleration.name	Dezactivează accelerarea mouse-ului
+@mouse-acceleration.use	Când te miști repede, Windows împinge cursorul mai departe. Cu asta dezactivat, aceeași mișcare acoperă mereu aceeași distanță și îți formezi un reflex. Niciun efect asupra cadrelor.
+@mpo.breaks	Nu umbla la el dacă nu ai probleme, poate adăuga întârziere în jocurile în fereastră.
+@mpo.desc	Încearcă dacă ai pâlpâiri sau ecrane negre cu mai multe monitoare.
+@mpo.name	Dezactivează MPO
+@mpo.use	Windows dă unele ferestre plăcii grafice ca straturi separate, ceea ce pâlpâie cu unele drivere. E un remediu pentru asta, nu o setare de viteză.
+@network-throttling.desc	Windows nu frânează traficul de rețea cât timp se redă sunet sau video.
+@network-throttling.name	Dezactivează limitarea rețelei în timpul redării
+@network-throttling.use	Poate conta la descărcări gigabit în timp ce se redă muzică. Pe o conexiune normală nu observi.
+@notepad-ai.desc	Dispar butonul Copilot și rescrierea.
+@notepad-ai.name	Dezactivează IA din Notepad
+@notification-center.breaks	Dispare și panoul calendarului.
+@notification-center.desc	Clicul pe ceas nu deschide nimic.
+@notification-center.name	Elimină centrul de notificări și calendarul
+@notifications-off.breaks	Ratezi alertele de mesaje și calendar.
+@notifications-off.desc	Nicio notificare nu apare pe ecran.
+@notifications-off.name	Dezactivează toate notificările
+@numlock.desc	Tastatura numerică e gata când scrii PIN-ul.
+@numlock.name	Pornește cu NumLock activat
+@nv-aniso-16.desc	Cel mai clar, pe plăcile actuale nu costă aproape nimic.
+@nv-aniso-16.name	Filtrare anizotropică 16x
+@nv-aniso-8.desc	Podelele și pereții îndepărtați rămân clari.
+@nv-aniso-8.name	Filtrare anizotropică 8x
+@nv-aniso-game.desc	Fiecare joc folosește propria setare.
+@nv-aniso-game.name	Lasă jocul să decidă filtrarea anizotropică
+@nv-cache-100.desc	Loc pentru zeci de jocuri, dar cu o limită.
+@nv-cache-100.name	Cache de shadere de 100 GB
+@nv-cache-normal.desc	Driverul limitează singur memoria cache.
+@nv-cache-normal.name	Dimensiune normală a cache-ului de shadere
+@nv-cap-120.desc	Pentru ecrane de 120 Hz sau mai mult.
+@nv-cap-120.name	Limitează cadrele la 120
+@nv-cap-60.desc	O placă mai rece și mai silențioasă, suficient pentru jocuri lente.
+@nv-cap-60.name	Limitează cadrele la 60
+@nv-cap-off.desc	Jocurile desenează cât de multe cadre pot.
+@nv-cap-off.name	Fără limită de cadre
+@nv-frame-cap.breaks	Cadrele nu depășesc rata de reîmprospătare a ecranului.
+@nv-frame-cap.desc	Limita se calculează după ecranul principal.
+@nv-frame-cap.name	Limitează cadrele chiar sub rata de reîmprospătare
+@nv-frame-cap.use	Ține G-SYNC activ, scurtează coada de cadre și face placa mai silențioasă.
+@nv-latency-off.desc	Jocul decide câte cadre sunt pregătite în avans.
+@nv-latency-off.name	Mod de latență redusă dezactivat
+@nv-performance.breaks	Placa se încălzește mai tare și consumă mai mult.
+@nv-performance.desc	Placa grafică nu își scade frecvența în timpul jocului.
+@nv-performance.name	Preferă performanța maximă
+@nv-performance.use	Ajută mai ales în jocurile ușoare, unde placa crede că are puțin de lucru și încetinește.
+@nv-power-normal.desc	Placa încetinește când are puțin de lucru.
+@nv-power-normal.name	Mod de alimentare înapoi la normal
+@nv-prerendered.breaks	Numărul de cadre poate scădea pe un CPU lent.
+@nv-prerendered.desc	Procesorul nu pregătește cadre în avans.
+@nv-prerendered.name	Ține un singur cadru în coadă
+@nv-prerendered.use	Mai puțină întârziere între mouse și ecran când placa grafică e partea lentă. Fără efect în jocurile DirectX 12 și Vulkan.
+@nv-refresh-game.desc	Fiecare joc folosește propria setare.
+@nv-refresh-game.name	Lasă jocul să aleagă rata de reîmprospătare
+@nv-refresh.desc	Jocurile pe tot ecranul nu revin la 60 Hz.
+@nv-refresh.name	Folosește mereu cea mai mare rată de reîmprospătare
+@nv-refresh.use	Util pentru jocuri vechi care nu te lasă să alegi rata de reîmprospătare.
+@nv-shader-cache.breaks	Poate crește la zeci de GB pe unitatea Windows.
+@nv-shader-cache.desc	Shaderele compilate nu sunt aruncate când se umple memoria cache.
+@nv-shader-cache.name	Cache de shadere nelimitat
+@nv-shader-cache.use	Mai puține sacadări în jocurile la care revii, pentru că shaderele nu trebuie compilate din nou.
+@nv-telemetry.desc	Driverul nu trimite date de utilizare la NVIDIA.
+@nv-telemetry.name	Dezactivează telemetria NVIDIA
+@nv-texture-normal.desc	Ce alege NVIDIA pentru fiecare placă.
+@nv-texture-normal.name	Filtrare normală a texturilor
+@nv-texture-sharp.breaks	Costă câteva procente din cadre pe plăcile mai vechi.
+@nv-texture-sharp.desc	Cele mai curate texturi.
+@nv-texture-sharp.name	Filtrează texturile pentru calitate
+@nv-texture.breaks	Solul și pereții din depărtare arată puțin mai rău.
+@nv-texture.desc	Calitatea filtrării texturilor trece la Performanță ridicată.
+@nv-texture.name	Filtrează texturile pentru viteză
+@nv-texture.use	Câteva procente pe plăcile vechi, aproape nimic pe cele noi.
+@nv-threaded.desc	Driverul își împarte munca pe mai multe nuclee.
+@nv-threaded.name	Forțează optimizarea pe fire în OpenGL
+@nv-threaded.use	Contează doar în jocuri OpenGL precum Minecraft Java și emulatoarele vechi.
+@nv-threads-auto.desc	Driverul decide pentru fiecare joc.
+@nv-threads-auto.name	Fire OpenGL automate
+@nv-threads-off.desc	Merită încercat când un joc OpenGL sacadează sau se blochează.
+@nv-threads-off.name	Dezactivează optimizarea pe fire
+@nv-vsync-fast.breaks	Mișcarea poate părea neuniformă la mai puține cadre.
+@nv-vsync-fast.desc	Fără rupere și cu întârziere mică atunci când cadrele vin mult mai repede decât le arată ecranul.
+@nv-vsync-fast.name	Folosește Fast Sync
+@nv-vsync-game.desc	Fiecare joc folosește propria setare.
+@nv-vsync-game.name	Lasă jocul să decidă VSync
+@nv-vsync-off.breaks	Imaginea se poate rupe în scenele rapide.
+@nv-vsync-off.desc	Cadrele ajung pe ecran fără să aștepte.
+@nv-vsync-off.name	Dezactivează VSync
+@nv-vsync-off.use	Cea mai mică întârziere, alegerea obișnuită pentru jocurile de tip shooter.
+@nv-vsync-on.breaks	Mișcarea mouse-ului se simte mai târziu, dacă nu se folosesc împreună cu el G-SYNC și o limită de cadre.
+@nv-vsync-on.desc	Fără ruperea imaginii în niciun joc.
+@nv-vsync-on.name	Activează VSync
+@office-copilot.desc	Dispar butoanele din Word, Excel, PowerPoint și OneNote.
+@office-copilot.name	Dezactivează Copilot în Office
+@office-telemetry.desc	Word, Excel și celelalte nu trimit date de utilizare.
+@office-telemetry.name	Dezactivează telemetria Office
+@online-speech.breaks	Dictarea cu Win+H nu mai funcționează.
+@online-speech.desc	Vocea ta nu ajunge la serverele Microsoft.
+@online-speech.name	Nu mai trimite vocea în cloud
+@paint-ai.breaks	Dispare și butonul de eliminare a fundalului.
+@paint-ai.desc	Dispar Cocreator, umplerea și ștergerea generative.
+@paint-ai.name	Dezactivează IA din Paint
+@password-reveal.desc	Pictograma cu ochi dispare din casetele de parolă Windows.
+@password-reveal.name	Ascunde butonul de afișare a parolei
+@pcie-link.desc	Legătura cu placa grafică și SSD-ul rămâne la viteză maximă.
+@pcie-link.name	Dezactivează economisirea energiei PCI Express
+@pcie-link.use	Elimină scurta întârziere la trezirea legăturii. Pe unele plăci de bază vindecă și blocările întâmplătoare.
+@photo-viewer.desc	Vizualizatorul ușor din Windows 7 apare în Deschidere cu.
+@photo-viewer.name	Adu înapoi Vizualizatorul de fotografii Windows
+@plan-balanced.desc	Setarea implicită Windows, încetinește procesorul când are puțin de lucru.
+@plan-balanced.name	Revino la planul Echilibrat
+@plan-balanced.use	Cea mai silențioasă și mai rece alegere pentru fiecare zi.
+@plan-high.breaks	Consumă mai multă energie, bateria unui laptop se termină mai repede.
+@plan-high.desc	Procesorul rămâne la frecvență mare în loc să încetinească între sarcini.
+@plan-high.name	Folosește planul Performanță ridicată
+@plan-high.use	Planul Echilibrat scade frecvența și o ridică la nevoie. Scurta așteptare dispare. Câștigul e mic pe un desktop nou, mai mare pe PC-uri vechi.
+@plan-ultimate.breaks	Consumă mai mult și se încălzește chiar și în repaus.
+@plan-ultimate.desc	Planul ascuns făcut pentru stații de lucru, componentele nu adorm niciodată.
+@plan-ultimate.name	Folosește planul Performanță supremă
+@plan-ultimate.use	O treaptă peste Performanță ridicată. Diferența dintre ele e de obicei prea mică pentru a fi măsurată în jocuri.
+@pointer-black.desc	Mai ușor de văzut pe pagini albe. Vine cu Windows.
+@pointer-black.name	Indicator de mouse negru
+@pointer-inverted.desc	Negru pe alb, alb pe negru.
+@pointer-inverted.name	Indicator de mouse care inversează culoarea
+@power-throttling.breaks	Autonomie mai mică pe laptopuri.
+@power-throttling.desc	Și programele din fundal rulează la viteză maximă.
+@power-throttling.name	Dezactivează limitarea energiei
+@power-throttling.use	Windows încetinește ferestrele pe care nu le folosești ca să economisească energie. Util dacă în fundal lucrează o randare, un server sau un manager de descărcări.
+@prefer-ipv4.desc	IPv6 rămâne activ, dar se încearcă întâi IPv4.
+@prefer-ipv4.name	Preferă IPv4
+@prefer-ipv4.use	La unii furnizori ruta IPv6 merge prost și site-urile se deschid târziu. Încercarea IPv4 mai întâi elimină așteptarea. Nicio diferență dacă nu ai problema.
+@previous-start.breaks	Experimental. Nu mai funcționează după ce Microsoft elimină aspectul vechi.
+@previous-start.desc	Aspectul vechi înlocuiește noul Start pe o singură pagină.
+@previous-start.name	Revino la aspectul Start anterior
+@print-screen.desc	Tasta nu deschide Instrument de decupare. Win+Shift+S îl deschide în continuare.
+@print-screen.name	Print Screen copiază tot ecranul
+@program-inventory.desc	Lista programelor instalate nu ajunge la Microsoft, Înregistratorul de pași e oprit.
+@program-inventory.name	Dezactivează inventarul de programe
+@recall.desc	Ecranul tău nu este capturat și stocat.
+@recall.name	Dezactivează Recall
+@recent-files.desc	Fișierele și folderele deschise nu apar pe pagina Pornire.
+@recent-files.name	Nu lista fișierele recente în Explorer
+@remote-assistance.desc	Nu trebuie lăsată deschisă dacă nu o folosești. Desktopul la distanță nu e atins.
+@remote-assistance.name	Dezactivează Asistența la distanță
+@remote-desktop.breaks	Dacă te conectezi la acest PC din altă parte cu Desktop la distanță, nu va mai merge.
+@remote-desktop.desc	Nimeni nu se poate conecta la acest PC prin Desktop la distanță.
+@remote-desktop.name	Ține dezactivat Desktopul la distanță
+@reserved-storage.breaks	O actualizare Windows poate eșua când discul e plin.
+@reserved-storage.desc	Eliberează circa 7 GB de spațiu pe disc.
+@reserved-storage.name	Eliberează spațiul de stocare rezervat
+@reserved-storage.use	Windows pune deoparte spațiu pentru actualizări și pare ocupat. Eliberarea ți-l dă ție. Util pe discuri mici, cum sunt cele de 128 GB.
+@rgb-lights.desc	Programul tastaturii sau al mouse-ului tău rămâne la comandă.
+@rgb-lights.name	Nu lăsa Windows să controleze luminile RGB
+@s3-sleep.breaks	Dacă BIOS-ul nu acceptă S3, PC-ul nu se trezește din repaus.
+@s3-sleep.desc	Se folosește repausul clasic în locul Modern Standby.
+@s3-sleep.name	Forțează vechiul repaus S3
+@scroll-bars.desc	Nu se micșorează și nu dispar.
+@scroll-bars.name	Arată mereu barele de defilare
+@search-box-hidden.desc	Căutarea merge în continuare când apeși Win și scrii.
+@search-box-hidden.name	Ascunde caseta de căutare
+@search-box-icon.desc	O lupă mică înlocuiește caseta mare.
+@search-box-icon.name	Arată căutarea doar ca pictogramă
+@search-highlights.desc	Dispar imaginile zilnice și tendințele din caseta de căutare.
+@search-highlights.name	Dezactivează evidențierile din căutare
+@search-webview.breaks	Experimental. Următoarea actualizare Windows poate anula asta sau strica căutarea.
+@search-webview.desc	Un comutator Microsoft ascuns, fără documentație.
+@search-webview.name	Dezactivează WebView2 în căutare
+@settings-home.desc	Setări se deschide direct la pagina Sistem.
+@settings-home.name	Ascunde pagina de pornire din Setări
+@settings-suggestions.desc	Aplicația Setări nu afișează reclame.
+@settings-suggestions.name	Dezactivează sugestiile din Setări
+@settings-sync.breaks	Setările tale nu te urmează pe un PC nou.
+@settings-sync.desc	Tema, limba și parolele nu se încarcă în contul tău.
+@settings-sync.name	Dezactivează sincronizarea setărilor
+@share-suggestions.desc	Aplicațiile neinstalate nu apar în lista de partajare.
+@share-suggestions.name	Dezactivează sugestiile din Partajare
+@shortcut-arrow.desc	Scurtăturile arată ca pictograma programului.
+@shortcut-arrow.name	Elimină săgeata de pe comenzile rapide
+@shortcut-suffix.desc	Scurtăturile noi poartă doar numele programului.
+@shortcut-suffix.name	Nu adăuga Comandă rapidă la nume
+@sign-in-blur.desc	Fundalul e clar pe ecranul cu parola.
+@sign-in-blur.name	Fă clar ecranul de autentificare
+@sign-in-picture.desc	Imaginea dispare, culoarea ta de accent umple ecranul.
+@sign-in-picture.name	Culoare simplă pe ecranul de autentificare
+@silent-app-installs.desc	Aplicațiile sponsorizate, ca Candy Crush, nu mai vin singure.
+@silent-app-installs.name	Blochează instalările silențioase de aplicații
+@sleep-network.breaks	Descărcările și notificările se opresc în repaus.
+@sleep-network.desc	Mai puțină căldură în geantă și mai puțin consum de baterie în Modern Standby.
+@sleep-network.name	Oprește rețeaua în timpul repausului
+@sleep-network.use	În Modern Standby PC-ul rămâne online cât doarme și se trezește din când în când. Tăierea rețelei reduce căldura din geantă și pierderea de baterie peste noapte.
+@sleep-never.breaks	PC-ul rămâne pornit până îl închizi.
+@sleep-never.desc	Descărcările lungi și randările nu se întrerup. Ecranul se stinge în continuare.
+@sleep-never.name	Nu intra niciodată singur în repaus
+@snap-layouts.desc	Casetele de aranjare de sub cursor nu apar.
+@snap-layouts.name	Dezactivează aspectele de la butonul de maximizare
+@snap-suggestions.desc	Fixarea unei ferestre nu întreabă despre celelalte.
+@snap-suggestions.name	Dezactivează sugestiile de fixare a ferestrelor
+@spotlight-icon.desc	Pictograma 'Aflați mai multe despre această imagine' dispare.
+@spotlight-icon.name	Ascunde pictograma Spotlight de pe desktop
+@start-all-grid.desc	Aplicațiile formează o grilă alfabetică.
+@start-all-grid.name	Arată Toate aplicațiile ca grilă
+@start-all-hidden.breaks	Trebuie să cauți ca să deschizi aplicațiile nefixate.
+@start-all-hidden.desc	Start arată doar ce ai fixat tu.
+@start-all-hidden.name	Ascunde secțiunea Toate aplicațiile
+@start-all-list.desc	Aplicațiile formează lista clasică.
+@start-all-list.name	Arată Toate aplicațiile ca listă
+@start-all-pins.desc	Start se deschide cu toate aplicațiile fixate în loc de două rânduri.
+@start-all-pins.name	Arată mereu toate elementele fixate
+@start-folders.desc	Două pictograme mici în partea de jos din Start. Înlocuiesc alte foldere alese acolo.
+@start-folders.name	Setări și Explorer lângă butonul de alimentare
+@start-hibernate.desc	Salvează lucrul deschis pe disc și nu consumă curent. Hibernarea trebuie să fie activată.
+@start-hibernate.name	Arată Hibernare în meniul de alimentare
+@start-more-pins.desc	Partea fixată crește, cea recomandată se micșorează.
+@start-more-pins.name	Arată mai multe aplicații fixate
+@start-most-used.desc	Start nu mai listează ce deschizi cel mai des.
+@start-most-used.name	Ascunde aplicațiile cele mai folosite
+@start-phone-panel.desc	Secțiunea laterală Legătură telefonică nu apare.
+@start-phone-panel.name	Dezactivează panoul telefonului din Start
+@start-recently-added.desc	Instalările noi nu mai apar sus.
+@start-recently-added.name	Ascunde aplicațiile adăugate recent
+@start-recommended.breaks	Ca să meargă pe Pro și Home, Windows află că acesta e un PC de școală.
+@start-recommended.desc	Mai mult loc pentru aplicațiile fixate.
+@start-recommended.name	Ascunde secțiunea Recomandate
+@start-site-suggestions.desc	Nu se sugerează site-uri din istoricul browserului.
+@start-site-suggestions.name	Dezactivează sugestiile de site-uri din Start
+@start-suggestions.desc	Aplicațiile sugerate și sfaturile nu apar.
+@start-suggestions.name	Dezactivează sugestiile din Start
+@start-user-name.desc	Datele contului nu se văd când îți partajezi ecranul.
+@start-user-name.name	Ascunde numele tău din Start
+@startup-delay.desc	Programele tale se deschid imediat ce apare desktopul.
+@startup-delay.name	Elimină întârzierea de la pornire
+@startup-delay.use	Windows reține programele de pornire câteva secunde după ce apare desktopul. Așteptarea dispare. Pe un hard disc (HDD) desktopul poate părea greoi la început.
+@startup-sound.desc	Windows pornește în liniște.
+@startup-sound.name	Dezactivează sunetul de pornire
+@sticky-keys.desc	Scurtătura Taste adezive nu îți întrerupe jocul.
+@sticky-keys.name	Dezactivează întrebarea Taste adezive
+@sticky-keys.use	Apăsarea Shift de cinci ori deschide o întrebare care minimizează jocul. De aceea ajungi pe desktop în jocurile unde Shift înseamnă sprint.
+@storage-sense.desc	Windows nu șterge singur fișierele temporare.
+@storage-sense.name	Dezactivează Senzorul de stocare
+@storage-sense.use	Când se umple discul, Windows poate goli fișierele temporare și Coșul fără să îți spună. Cu asta dezactivat, tu decizi ce pleacă. Nu adaugă viteză.
+@store-search.desc	Aplicațiile neinstalate nu apar în rezultate.
+@store-search.name	Dezactivează sugestiile Store din căutare
+@sudo.desc	Rulează o comandă ca administrator dintr-un terminal normal, într-o fereastră nouă.
+@sudo.name	Activează comanda sudo
+@suggested-notifications.desc	'Activați copierea de rezervă' și notificările similare nu mai vin.
+@suggested-notifications.name	Dezactivează notificările sugerate
+@svc-connection-sharing.breaks	Hotspotul mobil, WSL și rețeaua Hyper-V nu mai merg.
+@svc-connection-sharing.desc	Serviciul SharedAccess nu rulează.
+@svc-connection-sharing.name	Dezactivează partajarea conexiunii
+@svc-error-reporting.desc	WerSvc nu mai pornește.
+@svc-error-reporting.name	Dezactivează serviciul de raportare a erorilor
+@svc-fax.desc	Inutil dacă nu trimiți faxuri.
+@svc-fax.name	Dezactivează serviciul de fax
+@svc-insider.breaks	Fără build-uri noi din canalul Insider.
+@svc-insider.desc	Inutil dacă nu primești versiuni de previzualizare.
+@svc-insider.name	Dezactivează serviciul Insider
+@svc-inventory.desc	InventorySvc nu pornește cu Windows.
+@svc-inventory.name	Pune în așteptare inventarul de compatibilitate
+@svc-inventory.use	Serviciul îți scanează uneori programele și driverele ca să vadă dacă se potrivesc cu următoarea versiune mare. Pus în așteptare, nu mai încurcă pornirea.
+@svc-maps.desc	MapsBroker nu pornește cu Windows.
+@svc-maps.name	Pune în așteptare serviciul de descărcare a hărților
+@svc-maps.use	Dacă nu ai descărcat hărți offline, serviciul nu are ce face. Un serviciu mai puțin la pornire, nu te aștepta la o diferență vizibilă.
+@svc-media-sharing.desc	Biblioteca ta de muzică nu e partajată în rețea.
+@svc-media-sharing.name	Dezactivează partajarea în rețea Media Player
+@svc-offline-files.desc	Folosit doar în rețelele firmelor.
+@svc-offline-files.name	Dezactivează fișierele offline
+@svc-print.breaks	Imprimarea se oprește, și cea în PDF.
+@svc-print.desc	Pentru PC-uri fără imprimantă.
+@svc-print.name	Dezactivează serviciul de imprimare
+@svc-print.use	Eliberează câțiva MB și închide un serviciu care a avut des breșe de securitate.
+@svc-remote-registry.desc	Registry nu poate fi accesat prin rețea.
+@svc-remote-registry.name	Dezactivează registrul la distanță
+@svc-retail-demo.desc	RetailDemo e doar pentru PC-urile expuse în magazine.
+@svc-retail-demo.name	Dezactivează serviciul demo de magazin
+@svc-search.breaks	Căutarea din Start și Explorer devine vizibil mai lentă.
+@svc-search.desc	Discul și procesorul nu scanează fișiere în fundal.
+@svc-search.name	Dezactivează indexul de căutare
+@svc-search.use	Windows tot scanează interiorul fișierelor ca să fie rapidă căutarea. Dezactivarea ușurează discurile lente și procesoarele vechi, în schimb căutarea încetinește.
+@svc-sysmain.breaks	Nicio diferență pe un SSD, programele pot porni mai greu prima dată.
+@svc-sysmain.desc	Poate rezolva utilizarea constantă de 100 la sută pe un hard disc (HDD).
+@svc-sysmain.name	Dezactivează SysMain
+@svc-sysmain.use	SysMain încarcă din timp în RAM programele folosite des. Pe un hard disc citirea îl poate ține ocupat. Pe SSD dezactivarea nu aduce nimic.
+@svc-telemetry.desc	DiagTrack este serviciul care colectează și trimite datele.
+@svc-telemetry.name	Oprește serviciul de telemetrie
+@svc-telemetry.use	Fără serviciu se termină colectarea care folosește uneori discul și internetul. Diferența de viteză e mică zi de zi, câștigul real e confidențialitatea.
+@svc-xbox.breaks	Game Pass, Minecraft și jocurile cu autentificare Xbox nu se deschid.
+@svc-xbox.desc	Patru servicii deodată: conectare, salvări, rețea, accesorii.
+@svc-xbox.name	Dezactivează serviciile Xbox
+@svc-xbox.use	Aceste servicii rulează mai ales când se deschide un joc Xbox. Nu vei observa în RAM, e pentru cine nu vrea servicii nefolosite.
+@svchost-grouping.breaks	Dacă un serviciu se blochează, cad și celelalte din procesul lui.
+@svchost-grouping.desc	Mai puține intrări svchost în Manager de activități, se eliberează puțin RAM.
+@svchost-grouping.name	Grupează serviciile într-un proces
+@svchost-grouping.use	Pe PC-uri cu peste 3,5 GB de RAM, Windows dă fiecărui serviciu propriul proces. Gruparea scurtează lista și eliberează cel mult câteva sute de MB, viteza nu se schimbă.
+@tailored-experiences.desc	Microsoft nu face sfaturi și reclame din datele tale de diagnosticare.
+@tailored-experiences.name	Dezactivează sugestiile personalizate
+@task-ceip.desc	Se opresc activitățile programate care colectează date de utilizare.
+@task-ceip.name	Dezactivează activitățile de experiență a clienților
+@task-compatibility.desc	CompatTelRunner, care încarcă procesorul din când în când, nu rulează.
+@task-compatibility.name	Dezactivează scanarea de compatibilitate
+@task-compatibility.use	O dată pe zi CompatTelRunner îți scanează programele și scrie un raport, iar discul și procesorul sar brusc. Cu activitatea dezactivată, încetinirea bruscă nu mai vine.
+@task-disk-diagnostics.desc	Datele discului nu ajung la Microsoft. Verificarea proprie a discului continuă.
+@task-disk-diagnostics.name	Nu mai trimite diagnosticul discului
+@task-error-reports.desc	Rapoartele adunate nu se trimit mai târziu.
+@task-error-reports.name	Dezactivează rapoartele de erori din coadă
+@task-feedback.desc	Activitățile DmClient nu rulează.
+@task-feedback.name	Dezactivează activitățile de feedback
+@task-maps.desc	Alertele pentru hărți offline nu mai vin.
+@task-maps.name	Dezactivează notificările de hărți
+@task-view.desc	Win+Tab funcționează în continuare.
+@task-view.name	Ascunde butonul Vizualizare activități
+@taskbar-badges.desc	Numărul mesajelor necitite nu mai apare pe bara de activități.
+@taskbar-badges.name	Ascunde numerele de pe pictograme
+@taskbar-combine-full.desc	Ferestrele rămân separate până se umple bara.
+@taskbar-combine-full.name	Combină ferestrele când bara e plină
+@taskbar-corner.desc	Capătul din dreapta al barei ascunde toate ferestrele, ca în Windows 10.
+@taskbar-corner.name	Clic în colț pentru a arăta desktopul
+@taskbar-end-task.desc	Închide un program blocat fără să deschizi Manager de activități.
+@taskbar-end-task.name	Adaugă Terminare activitate la clic dreapta
+@taskbar-flashing.desc	O aplicație care vrea ceva stă liniștită pe bara de activități.
+@taskbar-flashing.name	Nu face pictogramele să clipească
+@taskbar-left.desc	Butonul Start revine la locul vechi.
+@taskbar-left.name	Aliniază pictogramele la stânga
+@taskbar-never-combine.desc	Fiecare fereastră apare separat, cu titlul ei.
+@taskbar-never-combine.name	Nu combina ferestrele
+@taskbar-one-screen.desc	Celelalte monitoare rămân libere.
+@taskbar-one-screen.name	Arată bara de activități doar pe ecranul principal
+@taskbar-other-combine.desc	Și pe celelalte monitoare ferestrele rămân separate, cu titluri.
+@taskbar-other-combine.name	Nu combina ferestrele pe celelalte ecrane
+@taskbar-own-screen.desc	Cu mai multe monitoare, fiecare bară își arată propriile ferestre.
+@taskbar-own-screen.name	Ține pictogramele pe ecranul ferestrei
+@taskbar-pen-keyboard.desc	Ambele funcționează în continuare, dispar doar pictogramele.
+@taskbar-pen-keyboard.name	Ascunde butoanele de stilou și tastatură tactilă
+@taskbar-share.desc	Butonul de partajare de peste previzualizări dispare în timpul apelurilor.
+@taskbar-share.name	Nu partaja ferestre din bara de activități
+@taskbar-small.desc	Încap mai multe pictograme, bara își păstrează înălțimea.
+@taskbar-small.name	Folosește pictograme mai mici în bara de activități
+@taskbar-thin.desc	Butoane mici, mai mult loc pentru ferestre.
+@taskbar-thin.name	Fă bara de activități mai subțire
+@telemetry.breaks	Dacă ești în canalul Insider, nu mai vin build-uri noi de test.
+@telemetry.desc	Pe Home și Pro nu se poate opri de tot, Windows trimite doar datele obligatorii.
+@telemetry.name	Redu telemetria la minimum
+@teredo-off.breaks	Chatul de grup se poate strica în jocurile Xbox vechi.
+@teredo-off.desc	Dezactivează vechiul tunel IPv6.
+@teredo-off.name	Dezactivează Teredo
+@teredo-off.use	Teredo e o punte veche pentru rețele fără IPv6. Dezactivarea nu adaugă viteză, elimină o cale deschisă spre exterior.
+@transparency.desc	Ajută pe plăcile grafice slabe.
+@transparency.name	Dezactivează transparența
+@transparency.use	Placa grafică calculează mereu estomparea din spatele barei și al meniurilor. Ferestrele devin puțin mai fluide pe grafică integrată, nicio diferență pe o placă separată.
+@tray-all.desc	Nimic nu se ascunde în spatele săgeții.
+@tray-all.name	Arată mereu toate pictogramele de lângă ceas
+@typing-data.desc	Ce scrii nu e colectat sau trimis pentru un dicționar personal.
+@typing-data.name	Nu mai aduna ce scrii
+@update-deferral.breaks	Funcțiile noi din Windows vin târziu.
+@update-deferral.desc	O actualizare defectă e reparată înainte să ajungă la tine.
+@update-deferral.name	Amână versiunile mari 1 an, corecțiile 4 zile
+@update-notify.breaks	Și corecțiile de securitate așteaptă până le permiți.
+@update-notify.desc	Windows îți spune că există o actualizare și te așteaptă.
+@update-notify.name	Întreabă înainte de a descărca actualizări
+@update-off.breaks	Fără corecții de securitate, deci PC-ul e tot mai puțin sigur în fiecare lună. Aplicațiile din Store și funcțiile Windows s-ar putea să nu se instaleze. Windows îl poate reactiva, lasă pornită Supravegherea actualizărilor.
+@update-off.desc	Actualizările nu se descarcă și nu se instalează până nu anulezi asta.
+@update-off.name	Dezactivează Windows Update
+@update-sharing.desc	Internetul tău nu e folosit pentru a trimite altora actualizări Windows.
+@update-sharing.name	Dezactivează partajarea actualizărilor
+@update-sharing.use	PC-ul tău trimite și altor PC-uri bucăți din actualizările descărcate. Cu asta dezactivat, viteza de încărcare e a ta, iar lagul brusc din jocuri poate scădea.
+@usb-suspend.desc	Windows nu taie curentul porturilor USB care par inactive.
+@usb-suspend.name	Nu lăsa dispozitivele USB să adoarmă
+@usb-suspend.use	Ajută dacă mouse-ul, tastatura sau căștile dispar pentru o secundă.
+@utc-clock.breaks	Nu umbla la el fără dual boot, ceasul va fi greșit.
+@utc-clock.desc	Pune capăt decalajului de oră la pornirea dublă cu Linux.
+@utc-clock.name	Tratează ceasul hardware ca UTC
+@verbose-startup.desc	Arată pasul curent în loc de 'Așteptați'.
+@verbose-startup.name	Arată ce se întâmplă la pornire
+@visual-studio-telemetry.desc	Iese din programul pentru experiența clienților.
+@visual-studio-telemetry.name	Dezactivează telemetria Visual Studio
+@voice-activation.desc	Aplicațiile nu ascultă un cuvânt cheie în fundal.
+@voice-activation.name	Dezactivează activarea vocală
+@volume-ducking.desc	Volumul jocului și al muzicii rămâne la fel când vorbești pe Discord.
+@volume-ducking.name	Nu reduce celelalte sunete în timpul apelurilor
+@wallpaper-quality.desc	Windows nu comprimă imaginile de fundal JPEG. Setează din nou imaginea după aceea.
+@wallpaper-quality.name	Păstrează tapetul la calitate maximă
+@welcome-screen.desc	Ecranul 'Să terminăm configurarea dispozitivului' nu mai revine.
+@welcome-screen.name	Dezactivează ecranul de bun venit după actualizări
+@widgets.desc	Panoul de știri și vreme dispare, procesele lui WebView2 se închid.
+@widgets.name	Dezactivează widgeturile
+@widgets.use	Chiar și cu panoul închis, câteva procese WebView2 rămân deschise în spate. Dezactivarea le închide și eliberează până la câteva sute de MB de RAM.
+@wifi-auto-connect.desc	Nu se conectează singur la rețele publice sugerate.
+@wifi-auto-connect.name	Nu te conecta automat la Wi-Fi deschis
+@wifi-power.desc	Dezactivează economisirea energiei la adaptorul wireless.
+@wifi-power.name	Rulează Wi-Fi la putere maximă
+@wifi-power.use	Ping mai stabil pe wireless. Pe cablu nu face nimic.
+@window-shake.desc	Ține bara de titlu și scutură. Windows 11 dezactivase asta.
+@window-shake.name	Scutură o fereastră ca să le ascunzi pe celelalte
+@window-snapping.breaks	Nu mai merg nici Win+săgeți.
+@window-snapping.desc	Tragerea spre margine nu redimensionează fereastra.
+@window-snapping.name	Dezactivează complet fixarea ferestrelor
+@windows-tips.desc	Se opresc notificările cu sfaturi din timpul utilizării.
+@windows-tips.name	Dezactivează sfaturile Windows
+@wpbt.breaks	Programele de urmărire a laptopului nu mai funcționează.
+@wpbt.desc	Software-ul producătorului nu se poate reinstala singur după o instalare curată.
+@wpbt.name	Blochează instalările de software din BIOS
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Un Windows curat într-o fereastră, pentru încercat fișiere suspecte. La închidere se șterge tot.
+A few seconds	Câteva secunde
+A larger one means fewer stutters	Unul mai mare înseamnă mai puține sacadări
+A newer version was already installed.	Era deja instalată o versiune mai nouă.
+A pending update will download again.	O actualizare în așteptare se va descărca din nou.
+A rule on this PC blocks it.	O regulă de pe acest PC blochează asta.
+A site or an address	Un site sau o adresă
+A small directory server for testing programs.	Un mic server de directoare pentru testat programe.
+A wrong clock breaks sign-ins and secure sites.	Un ceas greșit strică autentificările și site-urile securizate.
+AI	IA
+AI assistant from OpenAI	Asistent AI de la OpenAI
+AI that codes in the terminal	AI care programează în terminal
+AMD	AMD
+AMD and Intel graphics settings	Setări grafice AMD și Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Partajarea ecranului ASUS
+ASUS second screen	Al doilea ecran ASUS
+About a minute	Aproximativ un minut
+About this app	Despre această aplicație
+Account name	Numele contului
+Accounts, groups and automatic sign-in	Conturi, grupuri și autentificare automată
+Acer registration form	Formular de înregistrare Acer
+Acer support tool	Instrument de asistență Acer
+Active plan	Plan activ
+Adapters, IP addresses and bridges	Adaptoare, adrese IP și punți
+Add	Adaugă
+Add a folder	Adaugă un folder
+Add a game	Adaugă un joc
+Add a program	Adaugă un program
+Add to the right-click menu	Adaugă în meniul clic dreapta
+Added	Adăugat
+Added by you	Adăugat de tine
+Adds web results to Start search	Adaugă rezultate web în căutarea din Start
+Adds your own programs to the menu of files, folders and the desktop	Adaugă programele tale în meniul fișierelor, al folderelor și al desktopului
+Administrator permission wasn't given.	Nu s-a dat permisiunea de administrator.
+Ads and suggestions	Reclame și sugestii
+Advanced startup	Pornire avansată
+After Explorer restarts	După repornirea Explorer
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	După o formatare, deschide lista și recuperează-ți programele dintr-o dată. Păstrează numele și versiunile, nu fișierele sau setările.
+After a restart	După o repornire
+After signing out and in	După deconectare și reconectare
+Alarms, timer and focus	Alarme, cronometru și concentrare
+All	Toate
+All accounts, new ones too.	Toate conturile, și cele noi.
+All of Microsoft's expert tools	Toate instrumentele Microsoft pentru experți
+Allowed programs and rules	Programe și reguli permise
+Always	Întotdeauna
+Amazon cloud from the terminal	Cloudul Amazon din terminal
+Android app development	Dezvoltare de aplicații Android
+Animations	Animații
+Anisotropic filtering	Filtrare anizotropică
+Another DNS address	Altă adresă DNS
+Another install is running. Wait for it to finish.	O altă instalare este în curs. Așteaptă să se termine.
+Another system inside Windows	Un alt sistem în interiorul Windows
+Anthropic's AI assistant	Asistentul AI de la Anthropic
+Anti-cheat. Games that need it won't start without it.	Anti-cheat. Jocurile care au nevoie de el nu pornesc fără el.
+Antivirus	Antivirus
+App	Aplicație
+App Installer {0}	Program de instalare aplicații {0}
+App caches	Cache-uri de aplicații
+App path	Calea aplicației
+Appearance	Aspect
+Applied	Aplicat
+Applied settings	Setări aplicate
+Apply	Aplică
+Apply recommended	Aplică recomandările
+Apply what suits that PC	Aplică ce se potrivește acelui PC
+Apply what this PC has now	Aplică ce are acum acest PC
+Apply {0} change|Apply {0} changes	Aplică {0} modificare|Aplică {0} modificări|Aplică {0} de modificări
+Apply {0} setting|Apply {0} settings	Aplică {0} setare|Aplică {0} setări|Aplică {0} de setări
+Applying	Se aplică
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Aplicațiile se instalează cu WinGet, o parte din Windows care lipsește aici. RustDebloat o poate lua de la Microsoft. Selecția ta rămâne.
+Apps to install	Aplicații de instalat
+Apps to remove	Aplicații de eliminat
+Apps to update	Aplicații de actualizat
+Archive	Arhivă
+Arranging windows	Aranjarea ferestrelor
+Ask every time	Întreabă de fiecare dată
+Asking GitHub	Se întreabă GitHub
+Asking Windows which features are on	Se întreabă Windows ce funcții sunt activate
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Întreabă la fiecare pornire dacă RustDebloat (GitHub) sau aplicațiile tale (WinGet) au o versiune mai nouă. Nu se descarcă nimic până nu spui tu.
+At the first sign-in	La prima autentificare
+Audio	Audio
+Auto	Auto
+Automatic	Automat
+Automatic registry backup	Copie de rezervă automată a registrului
+BIOS	BIOS
+BIOS version	Versiune BIOS
+Background part of Vantage	Partea din fundal a Vantage
+Background services and scheduled tasks	Servicii din fundal și activități programate
+Backs up the whole PC	Face copie de rezervă pentru tot PC-ul
+Balanced	Echilibrat
+Balanced, adjusted to this PC and to what you use on it.	Echilibrat, adaptat la acest PC și la ce folosești pe el.
+Battery	Baterie
+Before and after	Înainte și după
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Înainte și după arată timpul de pornire și spațiul liber. RAM nu mai apare, depindea doar de aplicațiile deschise
+Best picture	Calitate
+Better editing in Command Prompt	Editare mai bună în Linie de comandă
+Better looking folder listing	Listă de foldere mai frumoasă
+Bing Search	Căutare Bing
+Bing Translator	Traducător Bing
+Black	Negru
+Blocked, {0}	Blocat, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Blochează un site pe tot PC-ul fără extensie sau dă un nume unui dispozitiv de acasă.
+Blocks ads and trackers by itself	Blochează singur reclame și trackere
+Blocks ads for the whole network	Blochează reclamele în toată rețeaua
+Blocks ads in every app	Blochează reclamele în orice aplicație
+Blocks sites or sends a name to an address, in every browser and app	Blochează site-uri sau trimite un nume la o adresă, în orice browser și aplicație
+Boost	Boost
+Boot mode	Mod de pornire
+Brightness for every monitor	Luminozitate pentru fiecare monitor
+Brings back the old taskbar and Start	Readuce vechea bară de activități și vechiul Start
+Browser caches	Cache-uri de browser
+Browser driven by the keyboard	Browser condus de la tastatură
+Browser made in Vietnam	Browser făcut în Vietnam
+Browser registration	Înregistrarea browserului
+Browser with a side panel	Browser cu panou lateral
+Browser with an AI assistant	Browser cu asistent AI
+Browser with built-in notes	Browser cu notițe integrate
+Browsers	Browsere
+Browses folders in the terminal	Răsfoiește foldere în terminal
+Build	Build
+Building the ISO	Se creează ISO-ul
+Builds .NET programs	Compilează programe .NET
+Builds C and C++ projects	Compilează proiecte C și C++
+Builds an install ISO with your account, choices and settings in it	Creează un ISO de instalare cu contul, alegerile și setările tale în el
+Builds and runs Java programs	Compilează și rulează programe Java
+Builds websites from text	Construiește site-uri din text
+Burns disc images	Inscripționează imagini de disc
+Business reports	Rapoarte de afaceri
+C and C++ editor	Editor C și C++
+C# and game code editor	Editor pentru C# și cod de jocuri
+CPU	CPU
+Calculator	Calculator
+Calendar	Calendar
+Calendar linked to Notion	Calendar legat de Notion
+Calendars and tasks in one place	Calendare și sarcini într-un singur loc
+Camera	Cameră
+Camera effects	Efecte de cameră
+Can be installed	Se poate instala
+Can be restored from the Recycle Bin.	Se poate restaura din Coșul de reciclare.
+Can block key combinations such as Ctrl+Alt+Del.	Poate bloca combinații de taste precum Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Își poate limita singur consumul de CPU, RAM și rețea
+Can throw away every change on the disk at each restart.	Poate arunca toate modificările de pe disc la fiecare repornire.
+Can't be measured without administrator rights	Nu se poate măsura fără drepturi de administrator
+Can't be removed	Nu se poate elimina
+Cancel	Anulează
+Cancel the restart	Anulează repornirea
+Cancelled	Anulat
+Cancelling	Se anulează
+Card games with ads	Jocuri de cărți cu reclame
+Catppuccin	Catppuccin
+Caution	Atenție
+Changing them	Cum se schimbă
+Channels for work teams	Canale pentru echipe de lucru
+Charts and reports from data	Grafice și rapoarte din date
+Chat	Chat
+Chat and calls	Chat și apeluri
+Chat on the open Matrix network	Chat în rețeaua deschisă Matrix
+Chat that runs over e-mail	Chat care merge prin e-mail
+Chat without any user ID	Chat fără niciun ID de utilizator
+Check RustDebloat now	Verifică RustDebloat acum
+Check for updates	Caută actualizări
+Check the Windows drive	Verifică unitatea Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Elementele bifate se șterg. Folderele merg în Coșul de reciclare, iar intrările din registru se salvează înainte.
+Checking	Se verifică
+Checking system files	Se verifică fișierele de sistem
+Checking the Windows image	Se verifică imaginea Windows
+Checking {0}	Se verifică {0}
+Checks and formats Python code	Verifică și formatează cod Python
+Checks and formats web code	Verifică și formatează cod web
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Verifică imaginea Windows cu DISM, o repară din Windows Update dacă e deteriorată, apoi verifică fiecare fișier de sistem cu SFC. Fișierele și programele tale nu sunt atinse.
+Checks your English writing	Verifică ce scrii în engleză
+Choose	Alege
+Choose your language	Alege limba
+Chromium compiled for speed	Chromium compilat pentru viteză
+Chromium with an ad blocker	Chromium cu blocare de reclame
+Chromium with more tab options	Chromium cu mai multe opțiuni pentru file
+Chromium without Google services	Chromium fără servicii Google
+Chromium-based, with a built-in translator	Bazat pe Chromium, cu traducător integrat
+Clang and other compiler tools	Clang și alte unelte de compilare
+Classic Start menu	Meniu Start clasic
+Classic Windows tools	Instrumente Windows clasice
+Classic browser for older PCs	Browser clasic pentru PC-uri vechi
+Cleaning: {0}	Se curăță: {0}
+Cleans the disk	Curăță discul
+Cleanup	Curățare
+Cleanup finished	Curățare terminată
+Clear	Golește
+Clear history	Golește istoricul
+Clear selection	Golește selecția
+Clear the DNS cache	Golește cache-ul DNS
+Clear the print queue	Golește coada de imprimare
+Clears standby memory	Golește memoria în așteptare
+Click a group to see what's inside and pick items one by one.	Fă clic pe un grup ca să vezi ce conține și să alegi elementele unul câte unul.
+Client for Apple Music	Client pentru Apple Music
+Client for Facebook Messenger	Client pentru Facebook Messenger
+Client for Soulseek	Client pentru Soulseek
+Clipboard history with tabs	Istoric clipboard cu file
+Clock	Ceas
+Clocks, meters and skins on the desktop	Ceasuri, indicatoare și teme pe desktop
+Close	Închide
+Close RustDebloat and try again.	Închide RustDebloat și încearcă din nou.
+Close the apps first. Windows may ask for permission for each one.	Închide mai întâi aplicațiile. Windows poate cere permisiunea pentru fiecare.
+Cloud folder	Folder în cloud
+Cloud folder on your own server	Folder în cloud pe serverul tău
+Cloud storage	Stocare în cloud
+Cloudflare's free tunnel, 1.1.1.1	Tunelul gratuit Cloudflare, 1.1.1.1
+Code editor with AI	Editor de cod cu AI
+Code editor with add-ons	Editor de cod cu extensii
+Codecs and the media base that many programs and games use.	Codecuri și baza media folosită de multe programe și jocuri.
+Collects and sorts design files	Adună și sortează fișiere de design
+Collects sources for papers	Adună surse pentru lucrări
+Colour theme	Temă de culori
+Coloured prompt for every shell	Prompt colorat pentru orice shell
+Colours, animations and visual effects	Culori, animații și efecte vizuale
+Command	Comandă
+Command line	Linie de comandă
+Command line with tabs	Linie de comandă cu file
+Compares files and folders	Compară fișiere și foldere
+Compilers without the editor	Compilatoare fără editor
+Computer Management	Gestionare computer
+Connected adapters	Adaptoare conectate
+Connects to cloud PCs	Se conectează la PC-uri din cloud
+Connects to printers by web address. Some network printers use it.	Se conectează la imprimante prin adresă web. Unele imprimante de rețea o folosesc.
+Connects with .ovpn files	Se conectează cu fișiere .ovpn
+Contact, calendar and file shortcuts	Comenzi rapide pentru contacte, calendar și fișiere
+Containers	Containere
+Containers and Kubernetes on your PC	Containere și Kubernetes pe PC-ul tău
+Containers without Docker	Containere fără Docker
+Containers, needs WSL or Hyper-V	Containere, necesită WSL sau Hyper-V
+Continue in background	Continuă în fundal
+Control Panel	Panou de control
+Control another PC from afar	Controlează alt PC de la distanță
+Controls Kubernetes clusters	Controlează clustere Kubernetes
+Controls lights of many brands	Controlează lumini de la multe mărci
+Controls processor core parking	Controlează parcarea nucleelor procesorului
+Converts and shrinks videos	Convertește și micșorează videoclipuri
+Converts between document formats	Convertește între formate de documente
+Converts many images at once	Convertește multe imagini deodată
+Converts sound and video by command	Convertește sunet și video prin comenzi
+Converts sound files and rips CDs	Convertește fișiere audio și extrage CD-uri
+Converts video, sound and pictures	Convertește video, sunet și imagini
+Copies audio CDs without errors	Copiază CD-uri audio fără erori
+Copies files between clouds	Copiază fișiere între clouduri
+Copies files faster and checks them	Copiază fișiere mai repede și le verifică
+Copies text out of pictures	Copiază text din imagini
+Copilot+ promo app	Aplicație promoțională Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall și butoanele IA adăugate în aplicații
+Couldn't add the game	Jocul nu a putut fi adăugat
+Couldn't build the ISO	ISO-ul nu a putut fi creat
+Couldn't delete	Nu s-a putut șterge
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Nu s-a putut șterge: {0}. Poate fi în uz, repornește și caută din nou din Istoric.
+Couldn't look for leftovers	Nu s-au putut căuta resturile
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Nu s-a putut crea un punct de restaurare, nu s-a schimbat nimic. Windows spune: {0}
+Couldn't open the Store	Magazinul nu a putut fi deschis
+Couldn't open the folder	Folderul nu a putut fi deschis
+Couldn't open the installer	Programul de instalare nu a putut fi deschis
+Couldn't open the page	Pagina nu a putut fi deschisă
+Couldn't open the window	Fereastra nu a putut fi deschisă
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Folderul {0} nu a putut fi pregătit. Dacă nu l-a creat un administrator, uită-te ce conține și șterge-l.
+Couldn't read a value in the undo record: {0}	Nu s-a putut citi o valoare din jurnalul de anulare: {0}
+Couldn't read the file	Fișierul nu a putut fi citit
+Couldn't read the undo record: {0}	Jurnalul de anulare nu a putut fi citit: {0}
+Couldn't save	Nu s-a putut salva
+Couldn't start the game	Jocul nu a putut fi pornit
+Couldn't write the undo record: {0}	Jurnalul de anulare nu a putut fi scris: {0}
+Crash dump	Imagine de blocare
+Crash dumps	Imagini de blocare
+Creates and edits fonts	Creează și editează fonturi
+Creates and fixes subtitles	Creează și repară subtitrări
+Cross Device Experience	Experiență între dispozitive
+Customize	Personalizare
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Pagina Personalizare cu 65 de setări noi: meniul clic dreapta, bara de activități, Start, Explorer și desktopul
+Customizes the right-click menu	Personalizează meniul clic dreapta
+Cuts videos without quality loss	Taie videoclipuri fără pierdere de calitate
+DJ mixing	Mixaj DJ
+DNS servers	Servere DNS
+DNS speed	Viteza DNS
+DNS that blocks ads and trackers	DNS care blochează reclame și trackere
+Data Center Bridging	Data Center Bridging
+Database client	Client de baze de date
+Database server	Server de baze de date
+Date and time	Data și ora
+Date, number and currency formats	Formate pentru dată, numere și monedă
+Dead entry left in the uninstall list: {0}	Intrare moartă rămasă în lista de dezinstalare: {0}
+Debugger for Windows programs	Depanator pentru programe Windows
+Default image viewer	Vizualizator de imagini implicit
+Defender's tray icon. Protection stays on but you won't see its warnings.	Pictograma Defender din zona de notificare. Protecția rămâne activă, dar nu îi mai vezi avertismentele.
+Delete	Șterge
+Delete selected	Șterge selecția
+Delete {0}	Șterge {0}
+Delete {0}?	Ștergi {0}?
+Deletes files beyond recovery	Șterge fișiere fără posibilitate de recuperare
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Șterge pictogramele și miniaturile memorate. Windows le desenează din nou când deschizi foldere.
+Deleting	Se șterge
+Deleting leftovers	Se șterg resturile
+Deleting {0} leftovers	Se șterg resturile {0}
+Delivery Optimization cache	Cache Optimizare livrare
+Dell drivers and support	Drivere și asistență Dell
+Dell software delivery	Livrare de software Dell
+Design	Design
+Designs circuit boards	Proiectează plăci de circuit
+Designs from ready templates	Design din șabloane gata făcute
+Desktop	Desktop
+Desktop shortcut	Comandă rapidă pe desktop
+Detailed task manager	Manager de activități detaliat
+Developer	Dezvoltare
+Develops raw photos	Developează fotografii raw
+Device Manager	Manager dispozitive
+Devices and Printers	Dispozitive și imprimante
+Different DNS servers for apps	Servere DNS diferite pentru aplicații
+Digital painting	Pictură digitală
+DirectPlay	DirectPlay
+Discontinued chat app	Aplicație de chat abandonată
+Disk	Disc
+Disk Management	Gestionare disc
+Disk cleanup can't be undone.	Curățarea discului nu poate fi anulată.
+Disk image	Imagine de disc
+Disk space	Spațiu pe disc
+Disk use as coloured blocks	Folosirea discului în blocuri colorate
+Disks, users, events and tasks in one window	Discuri, utilizatori, evenimente și activități într-o fereastră
+Document	Document
+Documents	Documente
+Documents from text, simpler than LaTeX	Documente din text, mai simplu decât LaTeX
+Documents, tables and slides	Documente, tabele și diapozitive
+Don't have one?	Nu ai unul?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Se descarcă de la editor, se verifică, apoi se instalează peste cea veche. Închide mai întâi aplicația.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Se descarcă de la editor, se verifică, apoi se instalează fără întrebări. Windows poate cere permisiunea.
+Downloaded update files	Fișiere de actualizare descărcate
+Downloading {0}	Se descarcă {0}
+Downloads	Descărcări
+Downloads and chats with local AI models	Descarcă modele AI locale și discută cu ele
+Downloads many files from hosting sites	Descarcă multe fișiere de pe site-uri de găzduire
+Downloads videos from the command line	Descarcă videoclipuri din linia de comandă
+Dracula	Dracula
+Drawing and simple editing	Desen și editare simplă
+Drawing without distractions	Desen fără distrageri
+Draws diagrams offline	Desenează diagrame offline
+Draws graphs from text	Desenează grafuri din text
+Drive health and temperature	Starea și temperatura unităților
+Driver default	Implicit
+Driver for Wacom tablets	Driver pentru tablete Wacom
+Driver for many drawing tablets	Driver pentru multe tablete grafice
+Driver settings for all games, the same ones as in AMD Software	Setări de driver pentru toate jocurile, aceleași ca în AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Setări de driver pentru toate jocurile, aceleași ca în Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Setări de driver pentru toate jocurile, aceleași ca în Panoul de control NVIDIA
+Driver. If you remove it, its hardware may not work properly.	Driver. Dacă îl elimini, componenta lui s-ar putea să nu funcționeze corect.
+Drivers and hardware	Drivere și hardware
+Drivers and runtimes	Drivere și runtime-uri
+During setup	În timpul instalării
+E-book library and converter	Bibliotecă și convertor de cărți electronice
+E-mail for several accounts	E-mail pentru mai multe conturi
+E-mail, calendar and contacts	E-mail, calendar și contacte
+Each one says what it does and asks before it starts	Fiecare spune ce face și întreabă înainte să înceapă
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Versiune timpurie și nesemnată, Windows poate avertiza. Ia locul barei de activități până o închizi.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Versiune timpurie și nesemnată. Dezactivează Windows Search, ascunde bara de activități și poate înlocui Explorer. Fă întâi un punct de restaurare.
+Easier control of the Windows firewall	Control mai ușor al firewallului Windows
+Echo, daytime and similar test services.	Echo, daytime și alte servicii de test asemănătoare.
+Edge isn't installed	Edge nu este instalat
+Edit	Editează
+Editor for R	Editor pentru R
+Editor for the terminal	Editor pentru terminal
+Edits and converts PDFs	Editează și convertește PDF-uri
+Edits images from the command line	Editează imagini din linia de comandă
+Edits the tags of music files	Editează etichetele fișierelor muzicale
+Empty command	Comandă goală
+Encrypted backups to the cloud	Copii de rezervă criptate în cloud
+Encrypted chat and calls	Chat și apeluri criptate
+Encrypted cloud storage	Stocare criptată în cloud
+Encrypted e-mail	E-mail criptat
+Encrypted mail app	Aplicație de e-mail criptat
+Encrypted notes	Notițe criptate
+Encrypted passwords and mail aliases	Parole criptate și aliasuri de e-mail
+Encrypts cloud folders	Criptează foldere din cloud
+Encrypts drives and folders	Criptează unități și foldere
+Encrypts files and e-mail	Criptează fișiere și e-mailuri
+Encrypts single files	Criptează fișiere individuale
+End-to-end encrypted messages and calls	Mesaje și apeluri criptate cap la cap
+Engine for 2D games	Motor pentru jocuri 2D
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Mărește imagini cu AI
+Environments for any language	Medii pentru orice limbaj
+Error and warning records of Windows	Înregistrări de erori și avertismente din Windows
+Errors on {0} were found and fixed	Erorile de pe {0} au fost găsite și reparate
+Event Viewer	Vizualizator evenimente
+Every background service and how it starts	Toate serviciile din fundal și cum pornesc
+Every program in the list is already on this PC.	Toate programele din listă sunt deja pe acest PC.
+Every sensor in the PC	Toți senzorii din PC
+Everyone	Toți
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Tot ce e în Ușor, plus că dispar Copilot, widgeturile și aplicațiile preinstalate.
+Everything in it is already applied or doesn't exist on this PC.	Tot ce conține este deja aplicat sau nu există pe acest PC.
+Everything in this selection is already applied.	Tot ce e în această selecție este deja aplicat.
+Everything that starts with Windows	Tot ce pornește cu Windows
+Everything waiting to be printed is deleted.	Se șterge tot ce așteaptă să fie imprimat.
+Experimental browser engine written in Rust	Motor de browser experimental scris în Rust
+Explorer must restart for the taskbar changes, open folders will close.	Explorer trebuie repornit pentru modificările din bara de activități, folderele deschise se vor închide.
+Explorer restarts and open folders close.	Explorer repornește și folderele deschise se închid.
+Explorer's image previews. Rebuilt when needed.	Previzualizările de imagini din Explorer. Se refac când e nevoie.
+Export	Exportă
+Family	Familie
+Fast	Rapid
+Fast JavaScript runtime	Mediu JavaScript rapid
+Fast VPN tunnel to your own server	Tunel VPN rapid către serverul tău
+Fast code editor written in Rust	Editor de cod rapid scris în Rust
+Fast remote desktop for games	Desktop la distanță rapid pentru jocuri
+Faster downloads	Descărcări mai rapide
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Partajare de fișiere mai rapidă cu plăci de server RDMA. Pe un PC de acasă nu face nimic.
+Features and repair	Funcții și reparare
+Feedback Hub	Hub de feedback
+Fewer frames while nothing moves	Mai puține cadre când nu se mișcă nimic
+File	Fișier
+File Explorer	Explorer
+File list, left pane and what opens first	Lista de fișiere, panoul din stânga și ce se deschide primul
+File manager in the terminal	Manager de fișiere în terminal
+File manager with columns	Manager de fișiere cu coloane
+File manager with four panels	Manager de fișiere cu patru panouri
+File manager with tabs	Manager de fișiere cu file
+File manager with tabs and panes	Manager de fișiere cu file și panouri
+File manager with two panels	Manager de fișiere cu două panouri
+File or link type	Tip de fișier sau de link
+Files	Fișiere
+Files games compile for your graphics card.	Fișiere pe care jocurile le compilează pentru placa ta video.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Fișierele din acest folder nu pot fi modificate: {0} Mută RustDebloat.exe în alt folder și încearcă din nou.
+Files on a server over SFTP	Fișiere de pe un server prin SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Fișiere adunate de Discord, Steam și aplicații asemănătoare. Rămâi conectat.
+Files you deleted that still take up space.	Fișiere pe care le-ai șters, dar care încă ocupă spațiu.
+Files you downloaded. None are selected for you, you tick them one by one.	Fișiere pe care le-ai descărcat. Niciunul nu e selectat în locul tău, le bifezi unul câte unul.
+Films and series gathered in one place	Filme și seriale adunate într-un loc
+Find leftovers	Caută resturi
+Finds Intel driver updates	Găsește actualizări de drivere Intel
+Finds and changes code by structure	Găsește și schimbă cod după structură
+Finds and fixes music tags by itself	Găsește și corectează singur etichetele muzicale
+Finds anything in the terminal	Găsește orice în terminal
+Finds damaged system files and puts healthy copies back.	Găsește fișierele de sistem deteriorate și pune la loc copii bune.
+Finds duplicate files	Găsește fișiere duplicate
+Finds files as you type	Găsește fișiere pe măsură ce scrii
+Finds files with a short command	Găsește fișiere cu o comandă scurtă
+Finds missing drivers	Găsește drivere lipsă
+Finds what makes sound crackle	Găsește ce face sunetul să pocnească
+Finds where a connection slows down	Găsește unde încetinește o conexiune
+Firefox for older Windows versions	Firefox pentru versiuni vechi de Windows
+Firefox with extra tools for web developers	Firefox cu unelte în plus pentru dezvoltatori web
+Firefox with slower, long-term updates	Firefox cu actualizări mai rare, pe termen lung
+Firefox with telemetry removed	Firefox fără telemetrie
+Firefox-based, blocks trackers	Bazat pe Firefox, blochează trackere
+Firefox-based, keeps older add-ons working	Bazat pe Firefox, păstrează extensiile vechi
+Firefox-based, with side panels and workspaces	Bazat pe Firefox, cu panouri laterale și spații de lucru
+Firefox-based, with vertical tabs	Bazat pe Firefox, cu file verticale
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Adresele IP fixe se șterg, iar programele VPN s-ar putea să trebuiască reinstalate.
+Flash cards for memorising	Cartonașe pentru memorat
+Folder	Folder
+Folders	Foldere
+Food	Mâncare
+For Minecraft Java and old emulators	Pentru Minecraft Java și emulatoare vechi
+For Start or Explorer search that misses files.	Pentru căutarea din Start sau Explorer care ratează fișiere.
+For Terraria-era games	Pentru jocuri din epoca Terraria
+For a document that is stuck and blocks the printer.	Pentru un document blocat care ține imprimanta pe loc.
+For a site that moved but still opens the old address.	Pentru un site care s-a mutat, dar încă deschide adresa veche.
+For fullscreen games that can't choose it	Pentru jocuri pe tot ecranul care nu pot alege asta
+For internet that is connected but doesn't work.	Pentru internet care e conectat, dar nu merge.
+For modems and switches, or to test whether a port is open.	Pentru modemuri și switch-uri sau ca să verifici dacă un port e deschis.
+For old web applications that run in IIS.	Pentru aplicații web vechi care rulează în IIS.
+For older programs, no longer updated	Pentru programe vechi, nu mai primește actualizări
+For printers that sit behind a Unix print server.	Pentru imprimante aflate în spatele unui server de imprimare Unix.
+For programs that can't connect because of an old rule.	Pentru programe care nu se pot conecta din cauza unei reguli vechi.
+For programs written with .NET 10	Pentru programe scrise cu .NET 10
+For programs written with .NET 8	Pentru programe scrise cu .NET 8
+For the startup time, restart the PC and press Measure again.	Pentru timpul de pornire, repornește PC-ul și apasă Măsoară din nou.
+For this game only	Doar pentru acest joc
+For updates that are stuck or keep failing.	Pentru actualizări blocate sau care eșuează mereu.
+For wrong, blank or old icons.	Pentru pictograme greșite, goale sau vechi.
+Found on this PC, not in the list	Găsit pe acest PC, nu e în listă
+Frame rate cap	Limită de cadre
+Free Word, Excel and PowerPoint alternative	Alternativă gratuită la Word, Excel și PowerPoint
+Free disk space	Spațiu liber pe disc
+Free music studio	Studio muzical gratuit
+Free video editor	Editor video gratuit
+Full environment for C#, C++ and games	Mediu complet pentru C#, C++ și jocuri
+Full hardware and driver list	Lista completă de hardware și drivere
+Fully gone after a restart.	Dispare complet după o repornire.
+Gain	Câștig
+Game	Joc
+Game Pass and Xbox library	Bibliotecă Game Pass și Xbox
+Games	Jocuri
+Games and other programs rely on this, some may stop opening if you remove it.	Jocurile și alte programe depind de el, unele s-ar putea să nu se mai deschidă dacă îl elimini.
+Games may stutter on first launch, then it settles.	Jocurile pot sacada la prima pornire, apoi se liniștește.
+Gaming	Jocuri
+Get Help	Obține ajutor
+Gets new Discord features early	Primește devreme noutățile Discord
+Gets new Discord features first, may be unstable	Primește primul noutățile Discord, poate fi instabil
+Gets new VS Code features first	Primește primul noutățile VS Code
+Getting it back	Cum îl recuperezi
+Getting ready to restart	Se pregătește repornirea
+Git in the right-click menu	Git în meniul clic dreapta
+Git in the terminal	Git în terminal
+Git with windows and buttons	Git cu ferestre și butoane
+GitHub from the command line	GitHub din linia de comandă
+GitHub's request limit is reached. Try again at {0}.	S-a atins limita de cereri GitHub. Încearcă din nou la {0}.
+Globe with satellite pictures	Glob cu imagini din satelit
+Go editor	Editor Go
+Go language	Limbajul Go
+Goes from Downloads to the Recycle Bin	Merge din Descărcări în Coșul de reciclare
+Google cloud from the terminal	Cloudul Google din terminal
+Google's cloud storage as a drive	Stocarea Google în cloud ca unitate
+Graphics card clock, fan and in-game overlay	Frecvență, ventilator și afișaj în joc pentru placa grafică
+Graphics card details	Detalii despre placa grafică
+Graphics driver	Driver grafic
+Graphite	Grafit
+Groups desktop icons	Grupează pictogramele de pe desktop
+Gruvbox	Gruvbox
+HOSTS file	Fișier HOSTS
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Memento de pauză HP
+HP data permissions	Permisiuni de date HP
+HP device settings	Setări de dispozitiv HP
+HP drivers and support	Drivere și asistență HP
+HP fan and light control	Control ventilatoare și lumini HP
+HP file transfer	Transfer de fișiere HP
+HP hardware test	Test hardware HP
+HP promotion	Promoție HP
+HP registration form	Formular de înregistrare HP
+HP security tool	Instrument de securitate HP
+Hand-drawn 2D animation	Animație 2D desenată de mână
+Handwriting and sketches	Scris de mână și schițe
+Handwriting on PDFs	Scris de mână pe PDF-uri
+Health	Sănătate
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Ajută unele jocuri mai vechi care sacadează pe tot ecranul. Lasă-l dezactivat dacă al tău merge bine.
+Hex editor	Editor hexazecimal
+Hex editor for experts	Editor hexazecimal pentru experți
+Hidden driver settings for each game	Setări ascunse ale driverului pentru fiecare joc
+Hides controllers from games	Ascunde controllerele de jocuri
+Hides who you are and where you connect from	Ascunde cine ești și de unde te conectezi
+High	Ridicat
+High CPU priority	Prioritate CPU ridicată
+High impact	Impact mare
+High performance power plan	Plan de alimentare de înaltă performanță
+Highest	Cel mai ridicat
+History	Istoric
+Home	Acasă
+How fine curved surfaces are in older games	Cât de fine sunt suprafețele curbe în jocurile mai vechi
+How it installs	Cum se instalează
+How it updates	Cum se actualizează
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Cât durează până răspunde fiecare server de pe acest PC, mai puțin e mai bine. Schimbă cât de repede încep să se deschidă site-urile, nu viteza de descărcare.
+How long frames wait before they are drawn	Cât așteaptă cadrele înainte să fie desenate
+How sharp distant floors and walls are	Cât de clare sunt podelele și pereții din depărtare
+How the internet connection is made	Cum se face conexiunea la internet
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL și Windows Sandbox au nevoie de ea (SVM la AMD, VT-x la Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH și componente de server
+ID	ID
+IRC chat client	Client de chat IRC
+ISO file	Fișier ISO
+Icons, shortcuts and wallpaper	Pictograme, comenzi rapide și tapet
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Dacă modulele sunt vândute ca mai rapide, activează profilul de memorie (XMP, EXPO sau DOCP) în BIOS.
+If you're investigating a crash, the evidence goes.	Dacă investighezi o blocare, dovezile dispar.
+Image	Imagine
+Image viewer with quick edits	Vizualizator de imagini cu editări rapide
+Image viewer without buttons	Vizualizator de imagini fără butoane
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Imagini și scripturi salvate de site-uri. Istoricul, parolele și sesiunile deschise rămân.
+In the Recycle Bin	În Coșul de reciclare
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Include 2.0 și 3.0. Multe programe dinainte de 2012 nu pornesc fără el.
+Independent browser with its own engine	Browser independent cu motor propriu
+Indexing takes much more CPU time.	Indexarea consumă mult mai mult timp de CPU.
+Informative prompt for any shell	Prompt informativ pentru orice shell
+Install	Instalează
+Install RustDebloat	Instalează RustDebloat
+Install WinGet	Instalează WinGet
+Install and update	Instalare și actualizare
+Install apps needs WinGet. Use this if it's missing or gives errors.	Instalarea aplicațiilor are nevoie de WinGet. Folosește asta dacă lipsește sau dă erori.
+Install folder	Folder de instalare
+Install on PCs Windows 11 doesn't support	Instalează pe PC-uri neacceptate de Windows 11
+Install {0}	Instalează {0}
+Install {0} app|Install {0} apps	Instalează {0} aplicație|Instalează {0} aplicații|Instalează {0} de aplicații
+Installed	Instalat
+Installed on	Instalat la
+Installed on this PC	Instalat pe acest PC
+Installing apps	Se instalează aplicațiile
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Prin instalare accepți termenii de licență ai fiecărei aplicații. Windows poate cere permisiunea pentru fiecare.
+Installing means you accept its licence terms.	Prin instalare îi accepți termenii de licență.
+Installing {0}	Se instalează {0}
+Installs IntelliJ, PyCharm, Rider and others	Instalează IntelliJ, PyCharm, Rider și altele
+Installs NVIDIA drivers without extras	Instalează drivere NVIDIA fără extra
+Installs Rust and keeps it current	Instalează Rust și îl ține la zi
+Installs apps on Kubernetes	Instalează aplicații pe Kubernetes
+Intel	Intel
+Interface design that works offline	Design de interfețe care merge offline
+Interface design with others	Design de interfețe împreună cu alții
+Internet	Internet
+Internet phone calls	Apeluri telefonice prin internet
+Internet printing	Imprimare prin internet
+Invalid package name	Nume de pachet nevalid
+It can't be installed as administrator.	Nu se poate instala ca administrator.
+It goes back to how it was before RustDebloat.	Revine la cum era înainte de RustDebloat.
+It goes back to the value Windows comes with.	Revine la valoarea cu care vine Windows.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Ajunge în folderul tău de utilizator și în meniul Start. Nu e nevoie de permisiunea de administrator.
+It had no uninstaller, leftovers were searched.	Nu avea program de dezinstalare, i s-au căutat resturile.
+It has no uninstaller, so only leftovers are searched.	Nu are program de dezinstalare, așa că i se caută doar resturile.
+It has to be installed as administrator.	Trebuie instalat ca administrator.
+It is removed for every account on this PC, and their folders can't be checked from here.	Se elimină pentru toate conturile de pe acest PC, iar folderele lor nu pot fi verificate de aici.
+It needs {0} of free space there.	Are nevoie de {0} spațiu liber acolo.
+It was already installed.	Era deja instalat.
+It was already up to date.	Era deja la zi.
+It's no longer in the WinGet catalogue.	Nu mai este în catalogul WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	E în lista ta de protecție, așa că nimic nu îl selectează, elimină sau schimbă.
+It's open, close it first.	E deschis, închide-l mai întâi.
+Items deleted here can't be recovered.	Elementele șterse aici nu pot fi recuperate.
+Its entry in the uninstall list	Intrarea lui din lista de dezinstalare
+Its file is gone, entry does nothing	Fișierul nu mai există, intrarea nu face nimic
+Its installer gave an error. Try the installer from its own site.	Programul lui de instalare a dat o eroare. Încearcă programul de pe site-ul propriu.
+Its installer is open, continue there.	Programul lui de instalare e deschis, continuă acolo.
+Its installer is running	Programul lui de instalare rulează
+Its installer stopped with error {0}.	Programul lui de instalare s-a oprit cu eroarea {0}.
+Its own uninstaller runs without asking anything.	Propriul program de dezinstalare rulează fără să întrebe nimic.
+Its own uninstaller window opens and you confirm there.	Se deschide fereastra propriului program de dezinstalare și confirmi acolo.
+Its project page has no file that can be checked, nothing was downloaded.	Pagina proiectului nu are niciun fișier care să poată fi verificat, nu s-a descărcat nimic.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Programul de dezinstalare a dispărut. Fișierele rămase sunt găsite și ești întrebat despre ele.
+Its updates are no longer offered	Actualizările lui nu mai sunt oferite
+Java and Kotlin editor	Editor Java și Kotlin
+Java and PHP editor	Editor Java și PHP
+Java for programs and Minecraft servers	Java pentru programe și servere Minecraft
+JavaScript editor	Editor JavaScript
+JavaScript outside the browser, long support	JavaScript în afara browserului, suport lung
+JavaScript package manager	Manager de pachete JavaScript
+Joins and splits MKV files	Unește și împarte fișiere MKV
+Joins your devices in one network	Îți unește dispozitivele într-o rețea
+Joins, splits and shrinks PDFs	Unește, împarte și micșorează PDF-uri
+Jumps to folders you use often	Sare la folderele folosite des
+Keep in mind	De reținut
+Keeps accounts	Ține contabilitatea
+Keeps passwords in a local file	Ține parolele într-un fișier local
+Key at power-on	Tasta la pornire
+Keyboard Filter	Filtru de tastatură
+Keyboard lock	Blocare tastatură
+Keyboard-driven text editor	Editor de text condus de la tastatură
+Kiosk and shared PCs	Chioșcuri și PC-uri partajate
+LG monitor installer	Program de instalare monitor LG
+LPD print server	Server de imprimare LPD
+LPR printer port	Port de imprimantă LPR
+LaTeX editor	Editor LaTeX
+LaTeX for Windows	LaTeX pentru Windows
+LaTeX without writing code	LaTeX fără scris de cod
+Language	Limbă
+Language for science and numbers	Limbaj pentru știință și cifre
+Language for statistics	Limbaj pentru statistică
+Language learning	Învățarea limbilor
+Laptop: battery settings are in, the ones that drain it are out	Laptop: setările de baterie sunt incluse, cele care o consumă nu
+Large	Mare
+Largest	Cel mai mare
+Last one: {0}	Ultimul: {0}
+Last: {0}, {1}	Ultima dată: {0}, {1}
+Later	Mai târziu
+Launches apps and finds files	Lansează aplicații și găsește fișiere
+Learning games for children	Jocuri educative pentru copii
+Leave Windows as it is	Lasă Windows așa cum e
+Leave them	Lasă-le
+Leftovers deleted	Resturi șterse
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Resturi de la programe. Fișierele modificate în ultimele 24 de ore nu sunt atinse.
+Legacy components	Componente vechi
+Lenovo Vantage service	Serviciul Lenovo Vantage
+Lenovo drivers and battery settings	Drivere și setări de baterie Lenovo
+Less tearing without the delay of VSync	Mai puțină rupere a imaginii, fără întârzierea VSync
+Lets Moonlight connect to this PC	Permite ca Moonlight să se conecteze la acest PC
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Permite VirtualBox, VMware și QEMU să ruleze cu Hyper-V activat.
+Lets any player open almost every video	Permite oricărui player să deschidă aproape orice video
+Lets only the programs you pick go online	Lasă online doar programele alese de tine
+Lets programs act as a controller	Permite programelor să se poarte ca un controller
+Lets programs add their own drives	Permite programelor să adauge propriile unități
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Îți permite să readuci tot Windowsul la ziua de azi și durează cam un minut. Chiar și fără el, setările pot fi anulate una câte una din Istoric.
+Licence	Licență
+Light	Ușor
+Light Chromium with an ad blocker inside	Chromium ușor cu blocare de reclame integrată
+Light but complete recording studio	Studio de înregistrare ușor, dar complet
+Light code editor	Editor de cod ușor
+Light image viewer	Vizualizator de imagini ușor
+Light music player	Player muzical ușor
+Light music player for your own files	Player muzical ușor pentru fișierele tale
+Light screenshot tool	Instrument ușor de capturi
+Light theme	Temă deschisă
+Light torrent client	Client torrent ușor
+Lighter Discord client	Client Discord mai ușor
+Lighter Discord client with add-ons	Client Discord mai ușor, cu extensii
+Lightweight directory (AD LDS)	Director simplificat (AD LDS)
+Linked notes kept as plain files	Notițe legate, păstrate ca fișiere simple
+Links your phone and PC	Îți leagă telefonul de PC
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) este folosit pe acest PC și are nevoie de asta.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) este folosit: componentele de mașină virtuală rămân
+Linux commands for Windows	Comenzi Linux pentru Windows
+Linux tools and compilers for Windows	Unelte și compilatoare Linux pentru Windows
+Linux tools for Windows	Unelte Linux pentru Windows
+Listed as	Apare ca
+Lists files with colours and icons	Listează fișiere cu culori și pictograme
+Lists the devices on your network	Listează dispozitivele din rețeaua ta
+Lists the parts of your PC	Listează componentele PC-ului
+Live streaming with ready layouts	Transmisii live cu aranjamente gata făcute
+Local web server with PHP	Server web local cu PHP
+Location	Locație
+Lock screen, sign-in picture, sound and messages	Ecran de blocare, imagine de autentificare, sunet și mesaje
+Locks for PCs in shops, schools and internet cafes	Blocări pentru PC-uri din magazine, școli și internet cafe-uri
+Looking for leftovers	Se caută resturi
+Looking for your games	Se caută jocurile tale
+Looking for {0} leftovers	Se caută resturile {0}
+Looks for file system errors while Windows keeps running.	Caută erori în sistemul de fișiere în timp ce Windows continuă să ruleze.
+Low	Scăzut
+Low latency mode	Mod de latență redusă
+Low-poly 3D models	Modele 3D low-poly
+MSI business tools	Instrumente de afaceri MSI
+MSI fan and light control	Control ventilatoare și lumini MSI
+MSN finance news	Știri financiare MSN
+MSN health	MSN Sănătate
+MSN news	Știri MSN
+MSN recipes	Rețete MSN
+MSN sports	MSN Sport
+MSN travel	MSN Călătorii
+MSN weather	MSN Vremea
+Mail and Calendar	E-mail și Calendar
+Mail and calendar in one place	E-mail și calendar într-un singur loc
+Make a restore point first?	Creezi mai întâi un punct de restaurare?
+Makes a Windows installation USB stick	Face un stick USB de instalare Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Creează o copie modificată, ISO-ul tău rămâne cum e. Scrie un nume pentru un cont local fără parolă sau lasă gol și Windows întreabă ca de obicei.
+Makes books from Markdown	Face cărți din Markdown
+Makes games without code	Face jocuri fără cod
+Makes the taskbar transparent	Face transparentă bara de activități
+Making a restore point	Se creează un punct de restaurare
+Manages SQL Server	Administrează SQL Server
+Manages iPhone and iPad	Administrează iPhone și iPad
+Manages sources for papers	Administrează surse pentru lucrări
+Manufacturer software	Software de la producător
+Manufacturer tool, warranty and drivers	Instrument de la producător, garanție și drivere
+Manufacturer wallpaper	Tapet de la producător
+Many AI models in one window	Multe modele AI într-o fereastră
+Many ISO files on one USB stick	Multe fișiere ISO pe un singur stick USB
+Many chat networks in one program	Multe rețele de chat într-un program
+Many chat services in one window	Multe servicii de chat într-o fereastră
+Many remote connections in tabs	Multe conexiuni la distanță în file
+Map editor for 2D games	Editor de hărți pentru jocuri 2D
+Maps	Hărți
+Maps and geographic data	Hărți și date geografice
+Markdown editor	Editor Markdown
+Maths and geometry	Matematică și geometrie
+Matrix chat client	Client de chat Matrix
+Maximum	Maxim
+May contain your personal data: {0}	Poate conține datele tale personale: {0}
+Measure	Măsoară
+Measure again	Măsoară din nou
+Measured	Măsurat
+Measures DNS servers from this PC and switches to the one you pick	Măsoară serverele DNS de pe acest PC și trece la cel ales de tine
+Measures drive speed	Măsoară viteza unităților
+Measures internet speed	Măsoară viteza internetului
+Measures processor and graphics speed	Măsoară viteza procesorului și a graficii
+Measures processor speed	Măsoară viteza procesorului
+Measures the speed of the whole PC	Măsoară viteza întregului PC
+Measuring	Se măsoară
+Measuring leftover files	Se măsoară fișierele rămase
+Media	Media
+Media and printing	Media și imprimare
+Media centre for the TV	Centru media pentru televizor
+Media features	Funcții media
+Medium	Mediu
+Meetings and chat for work and school	Întâlniri și chat pentru muncă și școală
+Memory	Memorie
+Memory dumps and error reports from crashed programs.	Imagini de memorie și rapoarte de erori de la programe care s-au blocat.
+Message queue (MSMQ)	Coadă de mesaje (MSMQ)
+Messages and calls with your phone number	Mesaje și apeluri cu numărul tău de telefon
+Messages synced across devices	Mesaje sincronizate între dispozitive
+Messaging	Mesaje
+Messenger that asks for no phone number	Mesagerie care nu cere număr de telefon
+Microsoft 365 companions	Aplicații însoțitoare Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Cloudul Microsoft din terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft nu acceptă asta în afara Europei. Linkurile din căutarea Windows și din widgeturi nu se vor deschide, iar o actualizare poate aduce Edge înapoi. Închide mai întâi ferestrele Edge deschise.
+Microsoft offers it for free on its own site.	Microsoft îl oferă gratuit pe site-ul propriu.
+Microsoft's AI chat	Chatul IA de la Microsoft
+Microsoft's cleanup tool	Instrumentul de curățare de la Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Vechiul rival al PDF-ului de la Microsoft. Aproape nimeni nu are nevoie de el.
+Microsoft's own virtual machines, with the manager window.	Mașinile virtuale de la Microsoft, cu fereastra de administrare.
+Mind maps	Hărți mentale
+Mixed Reality Portal	Portal Mixed Reality
+Mixes microphone, game and music sound	Mixează microfonul, jocul și muzica
+Mixes sound for streams	Mixează sunetul pentru transmisii
+Mixes the sound of apps and microphones	Mixează sunetul aplicațiilor și microfoanelor
+Mobile Plans	Planuri mobile
+Modern terminal	Terminal modern
+Modern, light image viewer	Vizualizator de imagini modern și ușor
+Modified	Modificat
+Money	Bani
+Monitor brightness from the taskbar	Luminozitatea monitorului din bara de activități
+More options for the taskbar	Mai multe opțiuni pentru bara de activități
+Most Windows programs run on it. Leave it on.	Cele mai multe programe Windows rulează pe el. Lasă-l activat.
+Most programs and games need it	Majoritatea programelor și jocurilor au nevoie de el
+Motherboard	Placă de bază
+Mouse and keyboard	Mouse și tastatură
+Moves files to servers and clouds	Mută fișiere pe servere și în clouduri
+Moves windows with the Alt key	Mută ferestre cu tasta Alt
+Movies & TV	Filme și TV
+Moving wallpapers	Imagini de fundal animate
+Music	Muzică
+Music and backups for iPhone	Muzică și copii de rezervă pentru iPhone
+Music player for large collections	Player muzical pentru colecții mari
+Music player with an equaliser	Player muzical cu egalizator
+Music streaming	Muzică în streaming
+MySQL and MariaDB manager	Manager pentru MySQL și MariaDB
+NFS client	Client NFS
+NFS file access	Acces la fișiere NFS
+NFS management tools	Instrumente de administrare NFS
+NFS, old file sharing, Telnet and TFTP	NFS, partajare de fișiere veche, Telnet și TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Placă NVIDIA: setările ei de performanță sunt incluse
+NVIDIA driver	Driver NVIDIA
+Name	Nume
+Name in the menu	Numele din meniu
+Nearly everything. A feature you use may go too.	Aproape tot. Poate dispărea și o funcție pe care o folosești.
+Needed by apps made with .NET 7	Necesar aplicațiilor făcute cu .NET 7
+Needed by apps made with .NET 9	Necesar aplicațiilor făcute cu .NET 9
+Needed by apps made with .NET Core 3.1	Necesar aplicațiilor făcute cu .NET Core 3.1
+Needed by newer Windows apps	Necesar aplicațiilor Windows mai noi
+Needed by older programs and games	Necesar programelor și jocurilor mai vechi
+Needed by some games and emulators	Necesar unor jocuri și emulatoare
+Needed by some web servers	Necesar unor servere web
+Needed for Windows containers in Docker.	Necesar pentru containerele Windows din Docker.
+Needs administrator rights	Necesită drepturi de administrator
+Network	Rețea
+Network Speed Test	Test de viteză a rețelei
+Network adapters	Adaptoare de rețea
+Network backup	Copie de rezervă a rețelei
+Network connections	Conexiuni de rețea
+Network features	Funcții de rețea
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Joc în rețea pentru jocurile din vremea Windows 98 și XP. Age of Empires II și GTA San Andreas îl cer.
+Never	Niciodată
+Never selected, removed or changed	Niciodată selectat, eliminat sau modificat
+Never update	Nu actualiza niciodată
+Never updated from here	Nu se actualizează niciodată de aici
+New Outlook	Outlook nou
+New desktop with a dock and tiling	Desktop nou cu dock și ferestre alăturate
+New or another PC	PC nou sau altul
+New version	Versiune nouă
+Newer PowerShell beside the built-in one	PowerShell mai nou, lângă cel integrat
+News	Știri
+News feed in the widget panel	Fluxul de știri din panoul de widgeturi
+News reader	Cititor de știri
+Next	Următorul
+No	Nu
+No errors on {0}	Nicio eroare pe {0}
+No games found. Add one with its .exe file.	Nu s-au găsit jocuri. Adaugă unul cu fișierul lui .exe.
+No leftovers to delete	Nu sunt resturi de șters
+No other browser is installed. Install one first or you won't be able to go online.	Nu e instalat niciun alt browser. Instalează unul mai întâi, altfel nu vei mai putea intra pe internet.
+No permission needed	Nu e nevoie de permisiune
+No publisher given	Niciun editor indicat
+No recent changes.	Nicio modificare recentă.
+No such address	Nu există o astfel de adresă
+No undo record for this	Nu există jurnal de anulare pentru asta
+None, deleted files can't be recovered.	Niciuna, fișierele șterse nu pot fi recuperate.
+Nord	Nord
+Normal	Normal
+Not applied	Neaplicat
+Not chosen yet	Încă nu s-a ales
+Not from here. It's either how Windows comes or its old value isn't known.	Nu de aici. Fie așa vine Windows, fie valoarea veche nu se știe.
+Not in WinGet, get these from their own site	Nu sunt în WinGet, ia-le de pe site-ul lor
+Not installed	Neinstalat
+Not recognised, you may have installed it.	Nerecunoscut, poate l-ai instalat tu.
+Notepad	Notepad
+Notes and databases on your PC	Notițe și baze de date pe PC-ul tău
+Notes in a tree	Notițe în arbore
+Notes in plain text files	Notițe în fișiere text simple
+Notes linked to each other	Notițe legate între ele
+Notes not saved to your account are deleted	Notele nesalvate în contul tău se șterg
+Notes on all your devices	Notițe pe toate dispozitivele tale
+Notes with a pen	Note cu stiloul
+Notes, tables and plans online	Notițe, tabele și planuri online
+Nothing here. What you change shows up on this page.	Nimic aici. Ce modifici apare pe această pagină.
+Nothing is added yet.	Încă nu s-a adăugat nimic.
+Nothing is missing	Nu lipsește nimic
+Nothing like that on this PC.	Nimic de felul acesta pe acest PC.
+Nothing matches this filter.	Nimic nu se potrivește cu acest filtru.
+Nothing special found, so it follows Balanced	Nu s-a găsit nimic special, așa că urmează Echilibrat
+Nothing to do	Nimic de făcut
+Nothing to save	Nimic de salvat
+Nothing was changed	Nu s-a schimbat nimic
+Off	Dezactivat
+Offered again at the next version	Se oferă din nou la următoarea versiune
+Office	Birou
+Office files with a familiar layout	Fișiere Office cu un aspect familiar
+Office promo shortcut, not Office itself	Comandă rapidă promoțională Office, nu Office în sine
+Old 3D modelling	Modelare 3D veche
+Old DirectX 9 to 11 files for older games	Fișiere vechi DirectX 9-11 pentru jocuri mai vechi
+Old F8 recovery menu	Vechiul meniu de recuperare F8
+Old OneNote version	Versiune OneNote veche
+Old SMS app	Aplicație SMS veche
+Old Windows components	Componente Windows vechi
+Old Xbox app	Aplicație Xbox veche
+Old chat app	Aplicație de chat veche
+Old file sharing (SMB 1.0)	Partajare de fișiere veche (SMB 1.0)
+Old files in C:\Windows\Temp.	Fișiere vechi din C:\Windows\Temp.
+Old media player, PDF and network printers	Player vechi, PDF și imprimante de rețea
+Old part of Game Bar	Parte veche din Game Bar
+Old programs and games	Programe și jocuri vechi
+Old rules: {0}	Reguli vechi: {0}
+Old scripts and some installers still call it.	Scripturile vechi și unele programe de instalare încă o apelează.
+Old settings: {0}	Setări vechi: {0}
+Old speed test	Test de viteză vechi
+Old video player	Player video vechi
+Old windows that Settings no longer shows	Ferestre vechi pe care Setări nu le mai arată
+On	Activat
+On files	Pe fișiere
+On folders	Pe foldere
+On the desktop	Pe desktop
+On this PC	Pe acest PC
+On your protection list	În lista ta de protecție
+One button brings back the Windows 10 look, right-click menu included	Un buton readuce aspectul Windows 10, inclusiv meniul clic dreapta
+One mouse and keyboard for several PCs	Un mouse și o tastatură pentru mai multe PC-uri
+One of its files is in use. Close the program or restart the PC.	Unul dintre fișierele lui e în uz. Închide programul sau repornește PC-ul.
+OneDrive isn't installed	OneDrive nu este instalat
+Only for very old NAS devices, printers and Windows XP.	Doar pentru dispozitive NAS foarte vechi, imprimante și Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Doar pentru tine sau pentru toate conturile, inclusiv cele noi. Alegi înainte să înceapă.
+Only me	Doar eu
+Only the list forgets it.	Doar lista îl uită.
+Only the preset goes. What it changed on this PC stays.	Dispare doar presetarea. Ce a schimbat pe acest PC rămâne.
+Only this file goes to the Recycle Bin: {0}	Doar acest fișier merge în Coșul de reciclare: {0}
+Only when you change something	Doar când schimbi ceva
+Open	Deschide
+Open a backup	Deschide o copie de rezervă
+Open a file	Deschide un fișier
+Open a list	Deschide o listă
+Open folder	Deschide folderul
+Open history folder	Deschide folderul istoricului
+Open in Store	Deschide în Store
+Open it from Network backup when you want these settings back.	Deschide-l din Copie de rezervă a rețelei când vrei aceste setări înapoi.
+Open it from Program list after a format to install what is missing.	Deschide-o din Lista de programe după o formatare ca să instalezi ce lipsește.
+Open page	Deschide pagina
+Open project page	Deschide pagina proiectului
+Open source game engine	Motor de jocuri open source
+Open source notes with sync	Notițe open source cu sincronizare
+Open source video editor	Editor video open source
+Open source virus scanner	Antivirus open source
+Open source voice chat for games	Chat vocal open source pentru jocuri
+OpenGL threads	Fire de execuție OpenGL
+Opens 3D models	Deschide modele 3D
+Opens a door from the network. Use a strong password.	Deschide o ușă dinspre rețea. Folosește o parolă puternică.
+Opens a file or folder in the program you want with two clicks.	Deschide un fișier sau folder în programul dorit din două clicuri.
+Opens a local site to the internet	Deschide un site local către internet
+Opens a single program in place of the desktop.	Deschide un singur program în locul desktopului.
+Opens and creates archives	Deschide și creează arhive
+Opens and edits SQLite files	Deschide și editează fișiere SQLite
+Opens and packs every archive type	Deschide și creează orice tip de arhivă
+Opens old test ports to the network.	Deschide porturi vechi de test către rețea.
+Opens programs and files from a search box	Deschide programe și fișiere dintr-o casetă de căutare
+Opens shared folders on Linux servers and NAS devices.	Deschide foldere partajate de pe servere Linux și dispozitive NAS.
+Options	Opțiuni
+Other accounts keep them.	Celelalte conturi le păstrează.
+Other settings	Alte setări
+Others can open a terminal on this PC with your account.	Alții pot deschide un terminal pe acest PC cu contul tău.
+PC Manager (old)	PC Manager (vechi)
+PC name, performance options and environment variables	Numele PC-ului, opțiuni de performanță și variabile de mediu
+PDF reader with comments	Cititor PDF cu comentarii
+PHP editor	Editor PHP
+PHP language	Limbajul PHP
+Package	Pachet
+Page layout for print	Paginare pentru tipar
+Pages, groups and buttons move softly. Off means everything appears at once.	Paginile, grupurile și butoanele se mișcă lin. Dezactivat înseamnă că totul apare deodată.
+Paid VPN	VPN cu plată
+Paid archiver	Arhivator cu plată
+Paid password manager for families and teams	Manager de parole cu plată pentru familii și echipe
+Parental controls	Control parental
+Partial	Parțial
+Partitions and drive letters	Partiții și litere de unitate
+Password manager	Manager de parole
+Passwords in a file on this PC	Parole într-un fișier pe acest PC
+Passwords on all your devices	Parole pe toate dispozitivele tale
+Pause these apps while you play	Pune aceste aplicații în pauză cât joci
+People	Contacte
+Performance	Performanță
+Perl language with build tools	Limbajul Perl cu unelte de compilare
+Permission	Permisiune
+Phone Link	Legătură telefon
+Phone as camera and file sharing	Telefonul drept cameră și partajare de fișiere
+Photo editor, free Photoshop alternative	Editor foto, alternativă gratuită la Photoshop
+Photo, vector and page design	Design de fotografii, vectori și pagini
+Photos	Fotografii
+Pick a program, a name and a place for it.	Alege un program, un nume și un loc pentru el.
+Pick an area, draw on it, share it	Alege o zonă, desenează pe ea, partajeaz-o
+Pick one and it fills in the rows below.	Alege una și se completează rândurile de mai jos.
+Pick one by one	Alege unul câte unul
+Pick the .exe file that starts the game.	Alege fișierul .exe care pornește jocul.
+Pictures	Imagini
+Ping and packet loss	Ping și pierdere de pachete
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Pingul e cât durează un răspuns, iar jitterul e cât variază. Pachetele pierdute sunt cele pe care le simți ca sacadări în jocuri și apeluri.
+Pins screenshots on the screen	Fixează capturi pe ecran
+Pixel art editor	Editor de pixel art
+Plans projects	Planifică proiecte
+Plans, buttons and Fast Startup	Planuri, butoane și Pornire rapidă
+Play	Joacă
+Playback and recording devices, sample rate, levels	Dispozitive de redare și înregistrare, rată de eșantionare, niveluri
+Plays from your Jellyfin server	Redă de pe serverul tău Jellyfin
+Plays nearly every video and audio file	Redă aproape orice fișier video și audio
+Pointer, text cursor, NumLock and clipboard	Indicator, cursor de text, NumLock și clipboard
+Portable	Portabil
+Portable programs	Programe portabile
+Portable programs are found and can be removed	Programele portabile sunt găsite și pot fi eliminate
+Power	Alimentare
+Power mode	Mod de alimentare
+Power options	Opțiuni de alimentare
+Power plan	Plan de alimentare
+Power plan, sleep and power saving of the parts	Plan de alimentare, repaus și economisirea energiei componentelor
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell s-a oprit prea devreme ({0}): {1}
+Preinstalled PDF tool	Instrument PDF preinstalat
+Preinstalled drawing app	Aplicație de desen preinstalată
+Preinstalled gambling game	Joc de noroc preinstalat
+Preinstalled game	Joc preinstalat
+Preinstalled player	Player preinstalat
+Preinstalled promo	Promoție preinstalată
+Prepares models for 3D printing	Pregătește modele pentru imprimare 3D
+Preparing {0}	Se pregătește {0}
+Presentation tool	Instrument de prezentare
+Preset	Presetare
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Dacă apeși F8 la pornirea PC-ului se deschide din nou modul sigur, ca în Windows 7.
+Prints files in colour	Afișează fișiere în culori în terminal
+Privacy	Confidențialitate
+Processor and memory details	Detalii despre procesor și memorie
+Program	Program
+Program data	Date de program
+Program list	Lista de programe
+Program or installer	Program sau instalator
+Program settings	Setările programului
+Programming and virtual machines	Programare și mașini virtuale
+Programs	Programe
+Programs Arduino boards	Programează plăci Arduino
+Programs and Features	Programe și caracteristici
+Programs go with their own uninstaller, then you're asked about what's left behind.	Programele pleacă cu propriul program de dezinstalare, apoi ești întrebat despre ce a rămas.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Promoții în Start, pe ecranul de blocare, în Setări și Explorer
+Protect	Protejează
+Protected	Protejat
+Protection list	Lista de protecție
+Proxy client	Client proxy
+Publisher	Editor
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Readuce regulile paravanului de protecție Windows la cum erau la instalarea Windows. Regulile actuale se salvează mai întâi într-un fișier.
+Puzzle	Puzzle
+Python editor	Editor Python
+Python environments, small install	Medii Python, instalare mică
+Python language	Limbajul Python
+Python with science packages	Python cu pachete științifice
+Quality or speed of surfaces	Calitatea sau viteza suprafețelor
+Quick Assist	Asistență rapidă
+Quick setup	Configurare rapidă
+Quick video cutting and converting	Tăiere și conversie video rapide
+Quick video editor with ready effects	Editor video rapid cu efecte gata făcute
+RAM	RAM
+RAR and ZIP archives, trial version	Arhive RAR și ZIP, versiune de probă
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Citește impactul la pornire
+Reading how long Windows takes to start	Se citește cât durează pornirea Windows
+Reading startup impact	Se citește impactul la pornire
+Reading the installed programs, it takes a few seconds.	Se citesc programele instalate, durează câteva secunde.
+Reading the settings of this game.	Se citesc setările acestui joc.
+Reading this PC	Se citește acest PC
+Reads JSON in the terminal	Citește JSON în terminal
+Reads PDFs and many other formats	Citește PDF-uri și multe alte formate
+Reads books from Kobo	Citește cărți de la Kobo
+Reads e-books	Citește cărți electronice
+Reads the code of .NET programs	Citește codul programelor .NET
+Reads, fills and signs PDFs	Citește, completează și semnează PDF-uri
+Reassigns keys in layers	Reatribuie taste pe straturi
+Rebuild the icon cache	Reconstruiește cache-ul de pictograme
+Rebuild the search index	Reconstruiește indexul de căutare
+Recommended	Recomandat
+Records and reads network traffic	Înregistrează și citește traficul de rețea
+Records and shares screen videos	Înregistrează și partajează videoclipuri cu ecranul
+Records the screen and games	Înregistrează ecranul și jocurile
+Records the screen as a GIF	Înregistrează ecranul ca GIF
+Recovers deleted files	Recuperează fișiere șterse
+Recovers lost partitions and files	Recuperează partiții și fișiere pierdute
+Recovery and BIOS	Recuperare și BIOS
+Recycle Bin	Coș de reciclare
+Refresh rate	Rată de reîmprospătare
+Region	Regiune
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Înregistrează copia aflată deja pe acest PC. Dacă nu există, descarcă Programul de instalare aplicații de la Microsoft, îi verifică semnătura și îl instalează.
+Registry	Registru
+Registry backup: {0}	Copie de rezervă a registrului: {0}
+Registry entry	Intrare în registru
+Reinstall	Reinstalează
+Reinstall WinGet	Reinstalează WinGet
+Reinstall from the Store.	Reinstalează din Store.
+Reinstall with Microsoft's installer.	Reinstalează cu programul de instalare Microsoft.
+Remembers everything you copied	Ține minte tot ce ai copiat
+Remote Desktop (Store)	Desktop la distanță (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Desktop la distanță
+Remote help, free for personal use	Ajutor la distanță, gratuit pentru uz personal
+Remote support, also used by scammers	Asistență la distanță, folosită și de escroci
+Remove	Elimină
+Remove the apps for	Elimină aplicațiile pentru
+Removed	Eliminat
+Removed from startup	Eliminat de la pornire
+Removes graphics drivers completely	Elimină complet driverele grafice
+Removes many programs at once	Elimină multe programe deodată
+Removes programs and what they leave	Elimină programe și ce lasă în urmă
+Removing {0}	Se elimină {0}
+Removing {0}. If its own window opens, continue there.	Se elimină {0}. Dacă se deschide fereastra lui, continuă acolo.
+Renames many files at once	Redenumește multe fișiere deodată
+Repairing the Windows image	Se repară imaginea Windows
+Repairs	Reparații
+Repairs 3D meshes	Repară rețele 3D de poligoane
+Replace	Înlocuiește
+Replace {0}?	Înlocuiești {0}?
+Replaces	Înlocuiește
+Replaces the Start menu	Înlocuiește meniul Start
+Reports bugs to Microsoft	Raportează erori la Microsoft
+Reset Windows Update	Resetează Windows Update
+Reset the firewall rules	Resetează regulile paravanului de protecție
+Reset the network	Resetează rețeaua
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Resetează Winsock și TCP/IP, elimină proxy-ul sistemului și golește cache-ul DNS. Setările vechi de rețea se salvează mai întâi într-un fișier.
+Resizes and moves partitions	Redimensionează și mută partiții
+Resource Monitor	Monitor resurse
+Responsiveness	Receptivitate
+Restart	Repornește
+Restart Explorer	Repornește Explorer
+Restart into advanced startup?	Repornești în pornirea avansată?
+Restart into the BIOS?	Repornești în BIOS?
+Restart the PC for some of these.	Repornește PC-ul pentru unele dintre acestea.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Repornește în meniul albastru cu mod sigur, repararea pornirii și pornire de pe USB
+Restore	Restaurează
+Restore point	Punct de restaurare
+Restore the network	Restaurează rețeaua
+Restore {0} setting?|Restore {0} settings?	Restaurezi {0} setare?|Restaurezi {0} setări?|Restaurezi {0} de setări?
+Retired 3D drawing app	Aplicație de desen 3D retrasă
+Retired VR platform	Platformă VR retrasă
+Retired contact list	Listă de contacte retrasă
+Retired developer dashboard	Panou pentru dezvoltatori retras
+Retired mail app	Aplicație de e-mail retrasă
+Retired maps app	Aplicație de hărți retrasă
+Retired phone link	Legătură telefon retrasă
+Retired voice assistant	Asistent vocal retras
+Right away	Imediat
+Right now	Chiar acum
+Right-click menu	Meniul clic dreapta
+Right-click menu or open command	Meniul clic dreapta sau comanda de deschidere
+Risk	Risc
+Risky	Riscant
+Ruby language with build tools	Limbajul Ruby cu unelte de compilare
+Rules you or your programs added are removed, programs may ask for permission again.	Regulile adăugate de tine sau de programele tale se elimină, programele pot cere din nou permisiunea.
+Runs AI models on this PC	Rulează modele AI pe acest PC
+Runs AI models on your PC	Rulează modele AI pe PC-ul tău
+Runs Android apps	Rulează aplicații Android
+Runs Java programs	Rulează programe Java
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Rulează instrumente Linux în Windows. WSL 2 are nevoie și de Virtual Machine Platform.
+Runs a command when files change	Rulează o comandă când se schimbă fișierele
+Runs a program shut off from the rest	Rulează un program izolat de rest
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Rulează o scanare chkdsk pe unitatea cu Windows în timp ce e folosită. Dacă ceva se poate repara doar în afara Windows, ți se spune și nu se forțează nimic.
+Runs older Java programs	Rulează programe Java mai vechi
+Runs saved project commands	Rulează comenzi de proiect salvate
+Runs without being installed	Rulează fără să fie instalat
+Runtime for widgets	Runtime pentru widgeturi
+Runtimes	Runtime-uri
+RustDebloat file	Fișier RustDebloat
+RustDebloat hit an unexpected error	RustDebloat a întâlnit o eroare neașteptată
+RustDebloat is installed	RustDebloat este instalat
+RustDebloat is uninstalled	RustDebloat este dezinstalat
+RustDebloat {0} is out, you have {1}.	A apărut RustDebloat {0}, tu ai {1}.
+SMB Direct	SMB Direct
+SSH client	Client SSH
+SSH connection	Conexiune SSH
+SSH on all your devices	SSH pe toate dispozitivele tale
+SSH server	Server SSH
+SSH, files and remote windows	SSH, fișiere și ferestre la distanță
+Safer JavaScript runtime	Mediu JavaScript mai sigur
+Same package for 32-bit programs	Același pachet pentru programe pe 32 de biți
+Samsung assistant	Asistent Samsung
+Samsung drawing community	Comunitate de desen Samsung
+Samsung file transfer	Transfer de fișiere Samsung
+Samsung notes app	Aplicație de note Samsung
+Samsung photos	Fotografii Samsung
+Samsung promotion	Promoție Samsung
+Samsung smart home	Casă inteligentă Samsung
+Save	Salvează
+Save as preset	Salvează ca presetare
+Save it under another name, the original stays as it is.	Salvează-l cu alt nume, originalul rămâne cum e.
+Save to a file	Salvează într-un fișier
+Saved	Salvat
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Salvat la {0}. Adresele, DNS, proxy și fișierul HOSTS revin la asta. Poți anula din Istoric.
+Saves anything you can print as a PDF.	Salvează ca PDF orice poți imprima.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Salvează setările acestui PC, aplicațiile eliminate și cele din listă pe care le are. Deschide fișierul după o instalare nouă de Windows sau pe alt PC, verifică-l și aplică.
+Saves videos from the web	Salvează videoclipuri de pe web
+Saves what is installed, and installs what is missing from a saved list	Salvează ce e instalat și instalează ce lipsește dintr-o listă salvată
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Salvează adresele, DNS, proxy și fișierul HOSTS și le pune la loc
+Scan Windows for corruption	Scanează Windows după deteriorări
+Scan failed	Scanarea a eșuat
+Scanning this PC	Se scanează acest PC
+Scans networks and ports	Scanează rețele și porturi
+Scheduled task	Activitate programată
+Screen recording and live streaming	Înregistrare de ecran și transmisii live
+Screenshots and screen recording	Capturi și înregistrare de ecran
+Screenshots with arrows and notes	Capturi cu săgeți și notițe
+Screenshots, recording and quick sharing	Capturi, înregistrare și partajare rapidă
+Screenshots, ruler and colour picker	Capturi, riglă și selector de culori
+Search	Caută
+Search finds less until the index is ready, which can take hours.	Căutarea găsește mai puțin până e gata indexul, ceea ce poate dura ore.
+Search inside TIFF scans	Caută în scanări TIFF
+Searchable command history	Istoric de comenzi cu căutare
+Searches inside files	Caută în interiorul fișierelor
+Searches inside files very fast	Caută foarte repede în interiorul fișierelor
+Secure Boot	Pornire securizată
+Security	Securitate
+Select all	Selectează tot
+Select leftovers	Selectează resturile
+Select or apply a few things first.	Selectează sau aplică mai întâi câteva lucruri.
+Select recommended	Selectează recomandările
+Selected	Selectat
+Sells mobile data plans	Vinde planuri de date mobile
+Sends and tests web requests	Trimite și testează cereri web
+Sends files to your phone over Wi-Fi	Trimite fișiere pe telefon prin Wi-Fi
+Sends only the changed parts of files to some servers.	Trimite la unele servere doar părțile modificate din fișiere.
+Series and films	Seriale și filme
+Serves websites from this PC.	Găzduiește site-uri web de pe acest PC.
+Service	Serviciu
+Services	Servicii
+Services and tasks	Servicii și activități
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Configurezi o singură dată. Joacă pornește jocul, pune în pauză aplicațiile alese și pune totul la loc când jocul se închide.
+Set up	Configurează
+Sets fan speeds by temperature	Reglează ventilatoarele după temperatură
+Sets processor rules for apps	Stabilește reguli de procesor pentru aplicații
+Sets up Audient sound cards	Configurează plăci de sunet Audient
+Sets up Corsair devices	Configurează dispozitive Corsair
+Sets up Elgato button panels	Configurează panouri de butoane Elgato
+Sets up Elgato cameras	Configurează camere Elgato
+Sets up Focusrite sound cards	Configurează plăci de sunet Focusrite
+Sets up Logitech mice and keyboards	Configurează mouse-uri și tastaturi Logitech
+Sets up NZXT devices	Configurează dispozitive NZXT
+Sets up YubiKeys	Configurează chei YubiKey
+Sets up mechanical keyboards	Configurează tastaturi mecanice
+Sets up servers from files	Configurează servere din fișiere
+Settings	Setări
+Settings for Logitech G devices	Setări pentru dispozitive Logitech G
+Settings for Razer devices	Setări pentru dispozitive Razer
+Settings for SteelSeries devices	Setări pentru dispozitive SteelSeries
+Settings for each game, and background apps pause while you play	Setări pentru fiecare joc, iar aplicațiile din fundal stau în pauză cât joci
+Settings, removed apps and apps from the catalogue	Setări, aplicații eliminate și aplicații din catalog
+Setup packages of updates already installed.	Pachete de instalare ale actualizărilor deja instalate.
+Shader cache	Cache de shadere
+Shared whiteboard	Tablă albă partajată
+Shares a folder as a web page	Partajează un folder ca pagină web
+Sharp	Clar
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell care lucrează cu tabele
+Short examples for commands	Exemple scurte de comenzi
+Shortcuts	Comenzi rapide
+Show in folder	Arată în folder
+Shows Linux windows on Windows	Arată ferestre Linux în Windows
+Shows a summary of a Git project	Arată un rezumat al unui proiect Git
+Shows and blocks each program's connections	Arată și blochează conexiunile fiecărui program
+Shows and controls an Android phone	Arată și controlează un telefon Android
+Shows phone notifications	Arată notificările telefonului
+Shows the codes of a YubiKey	Arată codurile unei chei YubiKey
+Shows the details of media files	Arată detaliile fișierelor media
+Shows the difference between two files	Arată diferența dintre două fișiere
+Shows the night sky	Arată cerul nopții
+Shows the web traffic of apps	Arată traficul web al aplicațiilor
+Shows web pages inside programs	Arată pagini web în programe
+Shows what caused a blue screen	Arată ce a cauzat un ecran albastru
+Shows what fills the disk	Arată ce umple discul
+Shows what fills the disk in seconds	Arată în câteva secunde ce umple discul
+Shows what keeps a file locked	Arată ce ține un fișier blocat
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Arată de unde vine o conexiune lentă sau sacadată. Dacă deja routerul pierde pachete, problema e acasă și nu la furnizor.
+Shows which app uses the network	Arată ce aplicație folosește rețeaua
+Shows which folder is big	Arată ce folder e mare
+Shrinks PNG images	Micșorează imagini PNG
+Shrinks image files	Micșorează fișiere imagine
+Side effect	Efect secundar
+Side panel and built-in ad blocker	Panou lateral și blocare de reclame integrată
+Sign out and back in for some of these.	Deconectează-te și conectează-te din nou pentru unele dintre acestea.
+Sign-in part for old company programs.	Componentă de autentificare pentru programe de firmă vechi.
+Simple TCP/IP services	Servicii TCP/IP simple
+Simple audio recording	Înregistrare audio simplă
+Simple browser that blocks trackers	Browser simplu care blochează trackere
+Simple image editor with layers	Editor de imagini simplu, cu straturi
+Simple notes on all your devices	Notițe simple pe toate dispozitivele tale
+Simple sound editor	Editor de sunet simplu
+Simple video editor	Editor video simplu
+Sites load a little slower the first time.	Site-urile se încarcă puțin mai greu prima dată.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Site-urile încep să se deschidă mai repede cu un server care răspunde rapid. Descărcările și pingul din jocuri rămân la fel.
+Size	Dimensiune
+Skip the privacy questions	Sari peste întrebările despre confidențialitate
+Skip this version	Sari peste această versiune
+Skipped	Omis
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Sare peste verificările de TPM, pornire securizată și memorie. Microsoft nu promite actualizări pentru astfel de PC-uri.
+Small Kubernetes on your PC	Kubernetes mic pe PC-ul tău
+Small and simple browser	Browser mic și simplu
+Small helpers for developers	Mici ajutoare pentru dezvoltatori
+Small mods for Windows itself	Mici modificări pentru Windows însuși
+Small, plain video player	Player video mic și simplu
+Smooth	Fluid
+Snapping, shaking and Alt+Tab	Fixare, scuturare și Alt+Tab
+Snipping Tool	Instrument de decupare
+Some features need a restart, you're told if so.	Unele funcții au nevoie de o repornire, în acest caz ești anunțat.
+Some games with anti-cheat want it on.	Unele jocuri cu anti-cheat îl vor activat.
+Some old company programs need it.	Unele programe de firmă vechi au nevoie de el.
+Something it depends on couldn't be installed.	Ceva de care depinde nu a putut fi instalat.
+Something went wrong	Ceva nu a mers
+Sorts and previews fonts	Sortează și previzualizează fonturi
+Sorts large photo collections	Sortează colecții mari de fotografii
+Sound	Sunet
+Sound Recorder	Înregistrator de sunet
+Sound enhancer with an equaliser	Îmbunătățește sunetul, cu egalizator
+Sound library some games ask for	Bibliotecă de sunet cerută de unele jocuri
+Sound recording and editing	Înregistrare și editare de sunet
+Source	Sursă
+Space bar previews a file	Bara de spațiu previzualizează un fișier
+Speeds up	Accelerează
+Splits and joins PDFs	Împarte și unește PDF-uri
+Splits the terminal into panes	Împarte terminalul în panouri
+Sports	Sport
+Standard and scientific calculator	Calculator standard și științific
+Start	Start
+Start and search	Start și căutare
+Start menu layout and where search looks	Aspectul meniului Start și unde caută căutarea
+Start menu shortcut	Comandă rapidă în meniul Start
+Start over	Ia de la capăt
+Start over?	O iei de la capăt?
+Starting	Se pornește
+Starting {0} {1}	Se pornește {0} {1}
+Starts a service that listens on port 80.	Pornește un serviciu care ascultă pe portul 80.
+Starts the Windows time service and gets the time from its server right away.	Pornește serviciul de oră al Windows și ia imediat ora de la serverul lui.
+Starts the game the same way, without opening RustDebloat.	Pornește jocul la fel, fără să deschidă RustDebloat.
+Starts with Windows	Pornește cu Windows
+Startup	Pornire
+Startup and sign-in	Pornire și autentificare
+Startup entry	Intrare de pornire
+Startup folder	Folder de pornire
+Startup impact	Impact la pornire
+Startup impact is up to date	Impactul la pornire este la zi
+Startup time	Timp de pornire
+Startup, services and permissions	Pornire, servicii și permisiuni
+Startup, sleep, disk and remote access	Pornire, repaus, disc și acces la distanță
+Status	Stare
+Steadies video with gyro data	Stabilizează video cu date de la giroscop
+Steam game	Joc Steam
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Programul de dezinstalare Steam șterge și jocul instalat ({0}). Salvările care nu sunt în cloud dispar cu el.|Programul de dezinstalare Steam șterge și cele {0} jocuri instalate. Salvările care nu sunt în cloud dispar cu ele.|Programul de dezinstalare Steam șterge și cele {0} de jocuri instalate. Salvările care nu sunt în cloud dispar cu ele.
+Sticky Notes	Note adezive
+Stop after this one	Oprește după acesta
+Stop protecting	Nu mai proteja
+Stop waiting	Nu mai aștepta
+Stopping after this one	Se oprește după acesta
+Stops the print service, deletes the waiting documents and starts it again.	Oprește serviciul de imprimare, șterge documentele în așteptare și îl pornește din nou.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Oprește serviciile de actualizare, dă la o parte folderul de descărcări și pe cel de semnături, apoi pornește din nou serviciile. Windows recreează ambele foldere.
+Store	Store
+Store app	Aplicație din Store
+Store apps	Aplicații din Store
+Streams games from another PC	Transmite jocuri de pe alt PC
+Streams music	Redă muzică în streaming
+Streams music from free sources	Muzică în streaming din surse gratuite
+Streams music in high quality	Muzică în streaming la calitate înaltă
+Streams your own films at home	Îți transmite propriile filme prin casă
+Strong	Puternic
+Studio tool for 2D animation	Unealtă de studio pentru animație 2D
+Subversion in the right-click menu	Subversion în meniul clic dreapta
+Suggested for removal	Sugerat pentru eliminare
+Suggested for this PC	Sugestii pentru acest PC
+Suggestions for this PC, picked from its hardware and what you use	Sugestii pentru acest PC, alese după hardware și după ce folosești
+Surface device settings	Setări pentru dispozitive Surface
+Switches between Node.js versions	Comută între versiuni Node.js
+Switches between tool versions	Comută între versiuni de unelte
+Switches light and dark by the hour	Comută luminos și întunecat după oră
+Switches speakers with a shortcut	Schimbă boxele cu o scurtătură
+Synchronise the clock	Sincronizează ceasul
+Syncs files with a company server. No use at home.	Sincronizează fișiere cu un server de firmă. Acasă nu folosește la nimic.
+Syncs folders between devices without a cloud	Sincronizează foldere între dispozitive fără cloud
+Syncs with your own server	Se sincronizează cu serverul tău
+Sysmon	Sysmon
+System	Sistem
+System Information	Informații sistem
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Fișiere de sistem care au fost înlocuite. Folosește DISM, durează 5 până la 20 de minute.
+System monitor in the terminal	Monitor de sistem în terminal
+System properties	Proprietăți sistem
+System registry	Registru de sistem
+System registry, 32-bit	Registru de sistem, 32 de biți
+TFTP client	Client TFTP
+Tabs live in a side bar with spaces	Filele stau într-o bară laterală cu spații
+Tabs, panels and shortcuts are all adjustable	File, panouri și scurtături, toate ajustabile
+Takes	Durează
+Takes about a minute. Last one: {0}	Durează cam un minut. Ultimul: {0}
+Takes about a minute. Settings can be undone without it.	Durează cam un minut. Setările pot fi anulate și fără el.
+Takes effect	Intră în vigoare
+Task Manager with far more detail	Manager de activități cu mult mai multe detalii
+Task automation	Automatizarea activităților
+Taskbar	Bară de activități
+Taskbar buttons, windows and notifications	Butoanele barei de activități, ferestre și notificări
+Taskbar shortcut	Comandă rapidă în bara de activități
+Taskbar, Start and window switcher in Rust	Bară, Start și comutator de ferestre în Rust
+Taskbars and wallpapers for several monitors	Bare de activități și fundaluri pentru mai multe monitoare
+Tasks for teams	Sarcini pentru echipe
+Teaches programming to children	Învață copiii să programeze
+Team chat sorted by topic	Chat de echipă sortat pe subiecte
+Team chat you can host yourself	Chat de echipă pe care îl poți găzdui singur
+Teams (personal)	Teams (personal)
+Technical details	Detalii tehnice
+Telegram client with extra options	Client Telegram cu opțiuni în plus
+Tells you if a Windows update turns something back on.	Te anunță dacă o actualizare Windows reactivează ceva.
+Telnet client	Client Telnet
+Temperatures, fans and voltages	Temperaturi, ventilatoare și tensiuni
+Temperatures, voltages and fans	Temperaturi, tensiuni și ventilatoare
+Temporary files	Fișiere temporare
+Terminal and files over SSH	Terminal și fișiere prin SSH
+Terminal drawn by the graphics card	Terminal desenat de placa grafică
+Terminal editor that works without setup	Editor de terminal care merge fără configurare
+Terminal with AI and blocks	Terminal cu AI și blocuri
+Terminal with add-ons	Terminal cu extensii
+Terminal with tabs	Terminal cu file
+Terminal with tabs and SSH	Terminal cu file și SSH
+Terminal with tabs and splits	Terminal cu file și împărțiri
+Tessellation	Teselare
+Test	Testează
+Test again	Testează din nou
+Tests stability under full load	Testează stabilitatea la sarcină maximă
+Tests the graphics card under full load	Testează placa grafică la sarcină maximă
+Tests web APIs	Testează API-uri web
+Tests web APIs, works offline	Testează API-uri web, merge offline
+Tests your router, the internet and any address you type	Testează routerul, internetul și orice adresă scrii
+Text and interface size	Dimensiunea textului și a interfeței
+Text editor	Editor de text
+Text editor with tabs	Editor de text cu file
+Text editor you can reprogram	Editor de text pe care îl poți reprograma
+Texture filtering	Filtrarea texturilor
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS-ul acestui PC nu poate fi deschis din Windows. Folosește tasta afișată la pornire.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Programul de dezinstalare Edge s-a oprit cu codul {0}, Edge este încă acolo.
+The ISO is ready	ISO-ul este gata
+The NVIDIA driver refused the change (code {0}).	Driverul NVIDIA a refuzat modificarea (cod {0}).
+The NVIDIA driver wants administrator rights for this.	Driverul NVIDIA cere drepturi de administrator pentru asta.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Programul de dezinstalare OneDrive a returnat codul {0}, dar OneDrive este încă instalat.
+The PC has to restart before this can be installed.	PC-ul trebuie repornit înainte ca asta să poată fi instalat.
+The PC restarts 30 seconds after you confirm. Save your work first.	PC-ul repornește la 30 de secunde după confirmare. Salvează-ți mai întâi munca.
+The PC restarts in 30 seconds	PC-ul repornește în 30 de secunde
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	Catalogul WinGet nu poate fi accesat. Dacă se tot întâmplă, folosește Reinstalează WinGet din Funcții și reparare.
+The Windows 10 menu, your own programs and lines you don't need	Meniul Windows 10, programele tale și rândurile de care nu ai nevoie
+The Windows image is healthy.	Imaginea Windows este în regulă.
+The Windows image was repaired.	Imaginea Windows a fost reparată.
+The administrator part stopped early (code {0}).	Partea de administrator s-a oprit prea devreme (cod {0}).
+The app loads a little slower the first time.	Aplicația se încarcă puțin mai greu prima dată.
+The base for WSL 2 and Android emulators.	Baza pentru WSL 2 și emulatoarele Android.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Dispare doar browserul. WebView2 rămâne, iar marcajele și parolele rămân pe disc.
+The browser that comes with Windows	Browserul care vine cu Windows
+The built-in Remote Desktop stays	Desktopul la distanță integrat rămâne
+The classic music player	Playerul muzical clasic
+The commands mount, showmount and nfsadmin.	Comenzile mount, showmount și nfsadmin.
+The disk is full.	Discul este plin.
+The download address answered with error {0}.	Adresa de descărcare a răspuns cu eroarea {0}.
+The download broke off, error {0}. Check the internet connection.	Descărcarea s-a întrerupt, eroarea {0}. Verifică conexiunea la internet.
+The download broke off. Check the internet connection.	Descărcarea s-a întrerupt. Verifică conexiunea la internet.
+The downloaded archive couldn't be opened.	Arhiva descărcată nu a putut fi deschisă.
+The downloaded file didn't pass the security check, so it wasn't opened.	Fișierul descărcat nu a trecut verificarea de securitate, așa că nu a fost deschis.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Fișierul descărcat nu este cel verificat, așa că nu a fost deschis. Poate că editorul tocmai l-a actualizat, încearcă mai târziu.
+The driver goes back to how it was before RustDebloat.	Driverul revine la cum era înainte de RustDebloat.
+The driver is set up for speed.	Driverul e configurat pentru viteză.
+The driver is set up for the best picture.	Driverul e configurat pentru cea mai bună imagine.
+The driver uses its own values.	Driverul își folosește propriile valori.
+The extras in Edge, Chrome, Brave and Firefox	Extrasele din Edge, Chrome, Brave și Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Prima măsurătoare, din {0}, e înlocuită cu starea actuală a PC-ului.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Prima parte funcționează mereu. Restul funcționează când pornești jocul cu Joacă sau cu comanda rapidă și se încheie când se închide.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Folderul {0} nu a fost creat de un administrator. Uită-te ce conține și șterge-l.
+The game goes first when background apps want the processor too.	Jocul are prioritate când și aplicațiile din fundal vor procesorul.
+The graphics driver didn't answer.	Driverul grafic nu a răspuns.
+The graphics driver refused the change (code {0}).	Driverul grafic a refuzat modificarea (cod {0}).
+The group that DirectPlay belongs to.	Grupul din care face parte DirectPlay.
+The history is kept, so you can still undo your settings if you install it again.	Istoricul se păstrează, așa că îți poți anula setările și dacă îl reinstalezi.
+The leftover record is damaged	Jurnalul de resturi este deteriorat
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Lista se golește. Setările rămân cum sunt și le poți anula în continuare din paginile lor.
+The list opens by itself in a few seconds.	Lista se deschide singură în câteva secunde.
+The most customizable file manager	Cel mai personalizabil manager de fișiere
+The most frames a game may draw per second	Câte cadre pe secundă poate desena cel mult un joc
+The most widely used browser	Cel mai folosit browser
+The new ISO file isn't complete.	Noul fișier ISO nu este complet.
+The newest Node.js	Cel mai nou Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Cea mai nouă versiune se descarcă de pe pagina proiectului, se compară cu suma de control de acolo și se pornește.
+The newest versions are installed. Installing means you accept each app's licence terms.	Se instalează cele mai noi versiuni. Prin instalare accepți termenii de licență ai fiecărei aplicații.
+The old F8 menu, registry backup, restart into the BIOS	Vechiul meniu F8, copia registrului, repornirea în BIOS
+The old page for printers and connected devices	Vechea pagină pentru imprimante și dispozitive conectate
+The old player from Windows 7. Some games open their videos with it.	Vechiul player din Windows 7. Unele jocuri își deschid videoclipurile cu el.
+The old script editor. No longer developed.	Vechiul editor de scripturi. Nu mai este dezvoltat.
+The old settings window with every classic page	Vechea fereastră de setări cu toate paginile clasice
+The old uninstall list	Vechea listă de dezinstalare
+The open source base of Chrome	Baza open source a lui Chrome
+The part of the NFS client that connects drives.	Partea din clientul NFS care conectează unități.
+The plan file changed after permission was given, stopped for safety.	Fișierul cu planul s-a schimbat după ce s-a dat permisiunea, oprit din motive de siguranță.
+The program is open. Close it and try again.	Programul este deschis. Închide-l și încearcă din nou.
+The program is open. Close it before removing.	Programul este deschis. Închide-l înainte de eliminare.
+The program is open. It is skipped unless you close it.	Programul este deschis. Se sare peste el dacă nu îl închizi.
+The program no longer appears to be installed.	Programul nu mai pare să fie instalat.
+The program stays, it just won't start with Windows.	Programul rămâne, doar că nu mai pornește cu Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Editorul a retras această versiune, iar WinGet nu o știe încă pe cea nouă. Încearcă peste câteva zile.
+The same as Suggested for this PC on Home	La fel ca Sugestii pentru acest PC din Acasă
+The settings you applied stay as they are. To turn them back, undo them in History first.	Setările aplicate rămân cum sunt. Ca să revii, anulează-le mai întâi din Istoric.
+The ssh and scp commands for connecting to servers.	Comenzile ssh și scp pentru conectarea la servere.
+The sync app goes. Your OneDrive folder and its files stay.	Aplicația de sincronizare dispare. Folderul OneDrive și fișierele lui rămân.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Programul de dezinstalare s-a închis cu codul {0}, dar programul este încă instalat. Dacă nu ai anulat tu, închide programul și încearcă din nou.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Programul de dezinstalare nu a terminat în 10 minute, poate că încă rulează.
+The uninstaller said it was done but Edge is still there.	Programul de dezinstalare a spus că a terminat, dar Edge este încă acolo.
+The update history list in Settings starts empty. Installed updates stay.	Istoricul actualizărilor din Setări pornește gol. Actualizările instalate rămân.
+The whole folder goes to the Recycle Bin: {0}	Tot folderul merge în Coșul de reciclare: {0}
+Then you pick which of its leftovers to delete.	Apoi alegi ce resturi să ștergi.
+There is no NVIDIA driver on this PC.	Nu există driver NVIDIA pe acest PC.
+There is no internet connection.	Nu există conexiune la internet.
+There is no version of it for this PC.	Nu există o versiune pentru acest PC.
+There isn't enough memory.	Nu este destulă memorie.
+They are answered with no.	Se răspunde cu nu la ele.
+Things that interrupt games or affect frame rate	Lucruri care întrerup jocurile sau afectează numărul de cadre
+This PC	Acest PC
+This doesn't bring back removed apps.	Asta nu aduce înapoi aplicațiile eliminate.
+This isn't a RustDebloat file.	Acesta nu este un fișier RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	Acesta nu este un ISO de instalare Windows 10 sau 11.
+This isn't a network backup of RustDebloat.	Aceasta nu este o copie de rețea RustDebloat.
+This isn't a program list of RustDebloat.	Aceasta nu este o listă de programe RustDebloat.
+This name is already in the list.	Numele este deja în listă.
+This program can't be added.	Acest program nu poate fi adăugat.
+This wasn't set with RustDebloat, so it stays.	Asta nu a fost setată cu RustDebloat, așa că rămâne.
+Thumbnail cache	Cache de miniaturi
+Thunderbird with extra fixes	Thunderbird cu remedieri în plus
+Tiles windows by itself	Așază singur ferestrele una lângă alta
+Tiling window manager by shortcut	Așază ferestrele cu scurtături
+Time zone and internet time	Fus orar și ora de pe internet
+Timed out	Timpul a expirat
+Tiny and quick PDF reader	Cititor PDF minuscul și rapid
+Tips	Sfaturi
+To be deleted from disk	De șters de pe disc
+To-do list	Listă de sarcini
+To-do list on all your devices	Listă de sarcini pe toate dispozitivele tale
+To-do list with time tracking	Listă de sarcini cu măsurarea timpului
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Chrome de mâine, poate fi instabil
+Tools	Instrumente
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Instrumente: viteza DNS, ping, fișierul HOSTS, copie de rezervă a rețelei, lista de programe și ISO Windows
+Tor Browser's protection without the Tor network	Protecția Tor Browser fără rețeaua Tor
+Torrent client with add-ons	Client torrent cu extensii
+Torrent client without ads	Client torrent fără reclame
+Traffic priorities for server network cards.	Priorități de trafic pentru plăci de rețea de server.
+Translates selected text and screenshots	Traduce text selectat și capturi
+Translates text	Traduce text
+Translator	Traducător
+Travel	Călătorii
+Try again	Încearcă din nou
+Tunes laptop processors	Reglează procesoare de laptop
+Turn off	Dezactivează
+Turn off again	Dezactivează din nou
+Turn off full screen optimisations	Dezactivează optimizările pe tot ecranul
+Turn off {0}	Dezactivează {0}
+Turn off {0} feature|Turn off {0} features	Dezactivează {0} funcție|Dezactivează {0} funcții|Dezactivează {0} de funcții
+Turn off {0} program|Turn off {0} programs	Dezactivează {0} program|Dezactivează {0} programe|Dezactivează {0} de programe
+Turn on	Activează
+Turn on {0}	Activează {0}
+Turn on {0} feature|Turn on {0} features	Activează {0} funcție|Activează {0} funcții|Activează {0} de funcții
+Turn on {0} program|Turn on {0} programs	Activează {0} program|Activează {0} programe|Activează {0} de programe
+Turned back on: {0}	Reactivat: {0}
+Turning off	Se dezactivează
+Turning on	Se activează
+Turning the watch off	Se oprește supravegherea
+Turning the watch on	Se pornește supravegherea
+Turns in-game chat into text	Transformă chatul din jocuri în text
+Turns off ads and telemetry, nothing you use daily goes missing.	Dezactivează reclamele și telemetria, nu dispare nimic din ce folosești zilnic.
+Turns off interruptions, recording and background work during games.	Dezactivează întreruperile, înregistrarea și munca din fundal în timpul jocurilor.
+Turns speech into text on your PC	Transformă vorbirea în text pe PC-ul tău
+Twitch chat client	Client de chat Twitch
+Two-step codes with a backup	Coduri în doi pași cu copie de rezervă
+Type	Tip
+Type a site name, or an address and a name.	Scrie numele unui site sau o adresă și un nume.
+Type the address in numbers, for example 9.9.9.9.	Scrie adresa în cifre, de exemplu 9.9.9.9.
+Types long text from a short word	Scrie texte lungi dintr-un cuvânt scurt
+Types saved texts for you	Scrie în locul tău texte salvate
+Types what you say	Scrie ce spui
+Undo	Anulează
+Undo all	Anulează tot
+Undo {0} setting|Undo {0} settings	Anulează {0} setare|Anulează {0} setări|Anulează {0} de setări
+Undo: {0}	Anulează: {0}
+Undoing	Se anulează
+Undone	Anulat
+Unexpected location	Locație neașteptată
+Unexpected location, left alone: {0}	Locație neașteptată, lăsată neatinsă: {0}
+Unexpected uninstall command: {0}	Comandă de dezinstalare neașteptată: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Dezinstalează
+Uninstall RustDebloat	Dezinstalează RustDebloat
+Uninstall apps	Dezinstalează aplicații
+Uninstall {0}	Dezinstalează {0}
+Uninstall {0} app|Uninstall {0} apps	Dezinstalează {0} aplicație|Dezinstalează {0} aplicații|Dezinstalează {0} de aplicații
+Uninstaller	Program de dezinstalare
+Uninstaller is outside Program Files: {0}	Programul de dezinstalare e în afara Program Files: {0}
+Uninstaller isn't where expected: {0}	Programul de dezinstalare nu e unde trebuia: {0}
+Uninstalling	Se dezinstalează
+Unity game engine versions	Versiuni ale motorului de jocuri Unity
+Unix and Linux computers print through this PC.	Computerele Unix și Linux imprimă prin acest PC.
+Unknown	Necunoscut
+Unknown cleanup	Curățare necunoscută
+Unknown program: {0}	Program necunoscut: {0}
+Unlimited	Nelimitat
+Unselect all	Deselectează tot
+Unselect leftovers	Deselectează resturile
+Update	Actualizează
+Update RustDebloat to {0}	Actualizează RustDebloat la {0}
+Update available	Actualizare disponibilă
+Update to {0}	Actualizează la {0}
+Update watch	Supravegherea actualizărilor
+Update {0}	Actualizează {0}
+Update {0} app|Update {0} apps	Actualizează {0} aplicație|Actualizează {0} aplicații|Actualizează {0} de aplicații
+Updates	Actualizări
+Updates drivers on Dell PCs	Actualizează drivere pe PC-uri Dell
+Updates drivers on Lenovo PCs	Actualizează drivere pe PC-uri Lenovo
+Updates kept to send to other PCs.	Actualizări păstrate pentru a fi trimise altor PC-uri.
+Updating RustDebloat	Se actualizează RustDebloat
+Updating apps	Se actualizează aplicațiile
+Updating {0}	Se actualizează {0}
+Use the fast graphics card	Folosește placa video rapidă
+Use the same switch, or Undo in History.	Folosește același comutator sau Anulează din Istoric.
+Use this DNS	Folosește acest DNS
+Used by Git for very large repositories.	Folosit de Git pentru depozite foarte mari.
+Used to load firmware onto routers.	Folosit pentru încărcarea firmware-ului pe routere.
+User accounts	Conturi de utilizator
+User registry	Registru de utilizator
+VPN	VPN
+VPN client of AirVPN	Client VPN de la AirVPN
+VPN on your own server	VPN pe serverul tău
+VPN with a free plan	VPN cu plan gratuit
+VPN without an account	VPN fără cont
+VPN without an e-mail address	VPN fără adresă de e-mail
+VS Code without Microsoft telemetry	VS Code fără telemetria Microsoft
+VS Code-based editor with AI	Editor cu AI bazat pe VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Anti-cheatul din Valorant. Jocul poate refuza să pornească dacă e dezactivat.
+Values it changes	Valorile pe care le schimbă
+Values restored by undo	Valorile readuse la anulare
+Values that will change	Valorile care se vor schimba
+Vector animation	Animație vectorială
+Vector drawing	Desen vectorial
+Version	Versiune
+Version control	Control de versiuni
+Version control that works with Git	Control de versiuni care merge cu Git
+Version {0}	Versiunea {0}
+Version {0}, you have {1}	Versiunea {0}, tu ai {1}
+Very fast Python package manager	Manager de pachete Python foarte rapid
+Very fast image viewer	Vizualizator de imagini foarte rapid
+Very fast text editor	Editor de text foarte rapid
+Very large	Foarte mare
+Video	Video
+Video editor	Editor video
+Video meetings	Întâlniri video
+Video meetings without an account	Întâlniri video fără cont
+Video player	Player video
+Video player driven by the keyboard	Player video condus de la tastatură
+Video player that remembers every setting	Player video care ține minte fiecare setare
+Video player with many settings	Player video cu multe setări
+Videos	Videoclipuri
+Views and edits databases	Arată și editează baze de date
+Views and sorts almost every image format	Arată și sortează aproape orice format de imagine
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Mașini virtuale din fișiere
+Virtual machines from the command line	Mașini virtuale din linia de comandă
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox și VMware merg mai încet, iar unele anti-cheaturi protestează.
+VirtualBox and VMware get slower while it's on.	VirtualBox și VMware merg mai încet cât e activat.
+Virtualization	Virtualizare
+Voice servers with low delay	Servere de voce cu întârziere mică
+Voice, text and screen sharing with friends	Voce, text și partajare de ecran cu prietenii
+Voicemeeter with the most channels	Voicemeeter cu cele mai multe canale
+Volume for each program from the tray	Volumul fiecărui program din zona de notificare
+WMIC command	Comanda WMIC
+Waiting	Se așteaptă
+Waiting for the Windows permission prompt	Se așteaptă cererea de permisiune Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry s-a răspândit prin asta. Dezactivează-l după ce termini.
+Warmer screen colours at night	Culori mai calde ale ecranului noaptea
+Watch films in sync with friends	Uită-te la filme sincron cu prietenii
+Watch is off	Supravegherea este oprită
+Watch is on	Supravegherea este pornită
+Watches the health of drives	Supraveghează starea unităților
+Weather	Vremea
+Web server (IIS)	Server web (IIS)
+Web-based mail with ads	E-mail web cu reclame
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Se pare că și WebView2 a dispărut. Dacă unele aplicații nu se deschid, reinstalează-l de pe microsoft.com.
+Webcam app	Aplicație pentru camera web
+What Windows and Microsoft apps collect about you	Ce adună despre tine Windows și aplicațiile Microsoft
+What it does	Ce face
+What it's for	La ce folosește
+What this PC's BIOS is set to, and a restart straight into it	Cum e setat BIOS-ul acestui PC și o repornire direct în el
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Ce alegi merge în Coșul de reciclare, spațiul se eliberează când îl golești.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Ce e aici nu este niciodată selectat, eliminat sau modificat, iar curățarea nu atinge aceste foldere. Activează Protejează în detaliile unei aplicații sau setări ca să o adaugi. Programul propriu de dezinstalare al unui program nu cunoaște această listă.
+What's new	Noutăți
+When GitHub is busy, you see when to try again and new versions are still found	Când GitHub e ocupat, vezi când să încerci din nou, iar versiunile noi sunt găsite oricum
+When and how updates arrive	Când și cum vin actualizările
+When removed	Când e eliminat
+When turned off	Când e dezactivat
+When turned on	Când e activat
+Whether frames wait for the screen	Dacă cadrele așteaptă ecranul
+Whether the card may slow down during a game	Dacă placa poate încetini în timpul unui joc
+Which program uses the CPU, disk and network	Ce program folosește CPU, discul și rețeaua
+While you play	Cât joci
+Whiteboard for teaching	Tablă pentru predare
+Whole Windows shell in Rust: taskbar, files, search	Shell Windows complet în Rust: bară, fișiere, căutare
+Widget content	Conținut de widgeturi
+Widget panel	Panou de widgeturi
+Widget platform	Platformă de widgeturi
+Widgets	Widgeturi
+Wikipedia without internet	Wikipedia fără internet
+Will be applied	Se va aplica
+Will be cleaned	Se va curăța
+Will be installed	Se va instala
+Will be removed	Se va elimina
+Will be removed from startup	Se va elimina de la pornire
+Will be turned off	Se va dezactiva
+Will be turned on	Se va activa
+Will be undone	Se va anula
+Will be updated	Se va actualiza
+Win+G panel and clip recording	Panoul Win+G și înregistrarea de clipuri
+Win+Shift+S relies on it	Win+Shift+S depinde de el
+WinGet isn't on this PC	WinGet nu este pe acest PC
+WinGet isn't on this PC.	WinGet nu este pe acest PC.
+WinGet stopped with error {0}.	WinGet s-a oprit cu eroarea {0}.
+WinGet, Microsoft's app catalogue	WinGet, catalogul de aplicații Microsoft
+Window for Git	Fereastră pentru Git
+Window for Kubernetes	Fereastră pentru Kubernetes
+Window for MongoDB	Fereastră pentru MongoDB
+Window for MySQL	Fereastră pentru MySQL
+Window for Neovim with smooth scrolling	Fereastră pentru Neovim cu derulare lină
+Window for PostgreSQL	Fereastră pentru PostgreSQL
+Window for Syncthing	Fereastră pentru Syncthing
+Window for WinGet and other package managers	Fereastră pentru WinGet și alți manageri de pachete
+Window for yt-dlp	Fereastră pentru yt-dlp
+Window layouts, colour picker, key remapping	Aranjări de ferestre, selector de culori, reatribuire de taste
+Windows 10 look	Aspect Windows 10
+Windows 10 or 11 ISO	ISO Windows 10 sau 11
+Windows Firewall	Paravan de protecție Windows
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	ISO Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player vechi
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Subsistemul Windows pentru Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows nu a putut descărca fișierele de care are nevoie. Verifică conexiunea la internet și că Windows Update nu e dezactivat.
+Windows couldn't open this ISO file.	Windows nu a putut deschide acest fișier ISO.
+Windows default: {0}	Implicit Windows: {0}
+Windows didn't accept the change	Windows nu a acceptat modificarea
+Windows didn't list its features.	Windows nu și-a listat funcțiile.
+Windows didn't remove it	Windows nu l-a eliminat
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows nu a spus unde sunt folderele tale personale, așa că nu s-a șters nimic.
+Windows doesn't allow this account name.	Windows nu permite acest nume de cont.
+Windows doesn't start the game on the power saving one.	Windows nu pornește jocul pe placa economică.
+Windows feature	Funcție Windows
+Windows forgets the site addresses it remembered and asks for them again.	Windows uită adresele de site-uri memorate și le cere din nou.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows nu a măsurat încă nicio autentificare. Repornește PC-ul și încearcă din nou.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows se instalează cu mai puține întrebări și e deja configurat la prima autentificare.
+Windows introduction	Prezentare Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows păstrează din nou o copie a registrului în System32\config\RegBack. Dezactivat implicit din 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows se uită aici înainte să întrebe DNS-ul. Scrie un site ca să îl blochezi sau o adresă și un nume.
+Windows may ask for permission again for some of them.	Windows poate cere din nou permisiunea pentru unele dintre ele.
+Windows may download the files it needs from Windows Update.	Windows poate descărca fișierele necesare din Windows Update.
+Windows music and video player	Playerul de muzică și video Windows
+Windows search reads the text in scanned fax and TIFF files.	Căutarea Windows citește textul din faxuri scanate și fișiere TIFF.
+Windows settings	Setări Windows
+Windows startup	Pornirea Windows
+Windows temp folder	Folderul temp Windows
+Windows throws the index away and builds it again in the background.	Windows aruncă indexul și îl construiește din nou în fundal.
+Windows troubleshooters use it	Depanatoarele Windows îl folosesc
+Windows turned these back on: {0}.	Windows a reactivat următoarele: {0}.
+Windows will ask for permission once.	Windows va cere permisiunea o singură dată.
+With side effects	Cu efecte secundare
+Without it Minecraft and Game Pass games won't open	Fără el nu se deschid Minecraft și jocurile Game Pass
+Without it games with Xbox sign-in can't open invites	Fără el jocurile cu autentificare Xbox nu pot deschide invitații
+Won't work without it: {0}.	Nu va funcționa fără el: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, necesită licență
+Work Folders	Foldere de lucru
+Work and personal meetings	Întâlniri de serviciu și personale
+Works on several Git branches at once	Lucrează pe mai multe ramuri Git deodată
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Merită făcut înainte de o formatare sau de a încerca setări de rețea, ca să nu le scrii din nou.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Scrie-l pe un stick USB și pornește PC-ul de pe el. Instalarea șterge doar discul ales acolo.
+Writes change lists from Git	Scrie liste de modificări din Git
+Writes every program start and connection to the event log.	Scrie în jurnalul de evenimente fiecare pornire de program și fiecare conexiune.
+Writes images to USB and SD cards	Scrie imagini pe stickuri USB și carduri SD
+Writes sheet music	Scrie partituri
+Writes systems for Raspberry Pi	Scrie sisteme pentru Raspberry Pi
+Writing for studies and research	Scriere pentru studii și cercetare
+Written in Rust	Scrise în Rust
+XMPP chat client	Client de chat XMPP
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Sunt instalate jocuri Xbox: aplicațiile și serviciile Xbox rămân
+Xbox in-game overlay	Suprapunere Xbox în joc
+Xbox in-game windows	Ferestre Xbox în joc
+Xbox sign-in	Autentificare Xbox
+Xbox speech to text	Voce în text Xbox
+Yes	Da
+You added this game	Ai adăugat acest joc
+You already have a preset with this name.	Ai deja o presetare cu acest nume.
+You can change it later in Options.	Poți schimba mai târziu în Opțiuni.
+You can find it in the Start menu. It tells you when a new version is out.	Îl găsești în meniul Start. Te anunță când apare o versiune nouă.
+You cancelled it, or permission wasn't given.	Ai anulat sau nu s-a dat permisiunea.
+You cancelled, the program is still installed.	Ai anulat, programul este încă instalat.
+You have Xbox games installed, they need this.	Ai jocuri Xbox instalate, au nevoie de asta.
+You have a printer set up, it would stop printing.	Ai o imprimantă configurată, nu ar mai imprima.
+You have the newest version.	Ai cea mai nouă versiune.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Ai {0}. Cea nouă se descarcă de pe GitHub, se compară cu suma de control de acolo și se deschide în locul acesteia.
+You play games: the gaming settings are in	Joci jocuri: setările de gaming sunt incluse
+You stopped it. The rest wasn't installed.	Ai oprit. Restul nu s-a instalat.
+You stopped waiting, the uninstaller may still be running.	Nu ai mai așteptat, programul de dezinstalare poate că încă rulează.
+YouTube Music in its own window	YouTube Music în propria fereastră
+YouTube without ads or an account	YouTube fără reclame și fără cont
+Your DNS	DNS-ul tău
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Fișierul tău HOSTS e o listă foarte lungă. Editează-l mai bine în Notepad.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Adresele, DNS, proxy și fișierul HOSTS intră într-un singur fișier. Deschide-l aici mai târziu ca să le recuperezi.
+Your devices in one private network	Dispozitivele tale într-o rețea privată
+Your files are no longer backed up to the cloud.	Fișierele tale nu se mai salvează în cloud.
+Your files are still there: {0}	Fișierele tale sunt încă acolo: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Producătorul nu descrie nicio cale de a face asta din Windows. Forțarea poate lăsa un PC care nu mai pornește, așa că RustDebloat doar citește.
+Your own	Ale tale
+Your own film library on every device	Colecția ta de filme pe orice dispozitiv
+Your own plan comes back when the game closes.	Planul tău revine când se închide jocul.
+Your own programs in the menu	Programele tale în meniu
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Programele tale în meniul clic dreapta. În Windows 11 sunt la Afișați mai multe opțiuni, dacă nu folosești meniul clasic.
+Your own shortcuts and small scripts	Propriile scurtături și mici scripturi
+Your preset, {0}	Presetarea ta, {0}
+Your router	Routerul tău
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Folderul {0} este în OneDrive. Oprește mai întâi copia de rezervă din setările OneDrive, ca fișierele să se întoarcă la locul lor.
+Zig language	Limbajul Zig
+Zooms and draws during presentations	Mărește și desenează în timpul prezentărilor
+adb and fastboot for Android	adb și fastboot pentru Android
+already {0}	deja {0}
+and {0} more	și încă {0}
+automatic	automat
+checking	se verifică
+delayed	întârziat
+disk cleanup	curățarea discului
+driver default	implicit din driver
+empty	gol
+example.com, or 192.168.1.5 nas	example.com sau 192.168.1.5 nas
+high	ridicat
+jitter {0}	jitter {0}
+low	scăzut
+manual	manual
+measuring	se măsoară
+medium	mediu
+no answer	niciun răspuns
+none	niciunul
+not noticeable	nu se observă
+not on this PC	nu e pe acest PC
+not open	nu e deschis
+not with this tool	nu cu acest instrument
+off	dezactivat
+on	activat
+pauses {0} app|pauses {0} apps	pune {0} aplicație în pauză|pune {0} aplicații în pauză|pune {0} de aplicații în pauză
+since {0}	din {0}
+system	sistem
+the name doesn't match the program, look inside first	numele nu se potrivește cu programul, uită-te mai întâi ce conține
+this may be the only copy of your data	asta poate fi singura copie a datelor tale
+unreadable	ilizibil
+was {0}	era {0}
+your game saves may be here	aici pot fi salvările tale din joc
+{0} (file missing)	{0} (fișier lipsă)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} modul la {2} MT/s|{0} GB, {1} module la {2} MT/s|{0} GB, {1} de module la {2} MT/s
+{0} Windows feature|{0} Windows features	{0} funcție Windows|{0} funcții Windows|{0} de funcții Windows
+{0} and {1} more	{0} și încă {1}
+{0} app installed|{0} apps installed	{0} aplicație instalată|{0} aplicații instalate|{0} de aplicații instalate
+{0} app to install|{0} apps to install	{0} aplicație de instalat|{0} aplicații de instalat|{0} de aplicații de instalat
+{0} app to remove|{0} apps to remove	{0} aplicație de eliminat|{0} aplicații de eliminat|{0} de aplicații de eliminat
+{0} app to update|{0} apps to update	{0} aplicație de actualizat|{0} aplicații de actualizat|{0} de aplicații de actualizat
+{0} app uninstalled|{0} apps uninstalled	{0} aplicație dezinstalată|{0} aplicații dezinstalate|{0} de aplicații dezinstalate
+{0} app updated|{0} apps updated	{0} aplicație actualizată|{0} aplicații actualizate|{0} de aplicații actualizate
+{0} applied	{0} aplicate
+{0} apps, {1} on this PC	Aplicații: {0}, pe acest PC: {1}
+{0} app|{0} apps	{0} aplicație|{0} aplicații|{0} de aplicații
+{0} can be freed: {1}	{0} se pot elibera: {1}
+{0} can't be removed right now	{0} nu se poate elimina acum
+{0} change made|{0} changes made	{0} modificare făcută|{0} modificări făcute|{0} de modificări făcute
+{0} change|{0} changes	{0} modificare|{0} modificări|{0} de modificări
+{0} cleanup	Curățare {0}
+{0} document deleted|{0} documents deleted	{0} document șters|{0} documente șterse|{0} de documente șterse
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} descrie o cale de a le schimba pe PC-urile sale de firmă, dar diferă după model, așa că RustDebloat doar citește.
+{0} done, the rest stopped	{0} gata, restul s-au oprit
+{0} done, {1} failed	{0} gata, {1} eșuate
+{0} entry|{0} entries	{0} intrare|{0} intrări|{0} de intrări
+{0} features on	Funcții activate: {0}
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fișier nu a putut fi șters, poate îl folosește alt program.|{0} fișiere nu au putut fi șterse, poate le folosește alt program.|{0} de fișiere nu au putut fi șterse, poate le folosește alt program.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fișier este doar în cloud și nu se va deschide pe acest PC. Mai întâi fă clic dreapta pe folder și alege 'Păstrați întotdeauna pe acest dispozitiv' sau descarcă-l de pe onedrive.com.|{0} fișiere sunt doar în cloud și nu se vor deschide pe acest PC. Mai întâi fă clic dreapta pe folder și alege 'Păstrați întotdeauna pe acest dispozitiv' sau descarcă-le de pe onedrive.com.|{0} de fișiere sunt doar în cloud și nu se vor deschide pe acest PC. Mai întâi fă clic dreapta pe folder și alege 'Păstrați întotdeauna pe acest dispozitiv' sau descarcă-le de pe onedrive.com.
+{0} file type entry|{0} file type entries	{0} intrare de tip de fișier|{0} intrări de tip de fișier|{0} de intrări de tip de fișier
+{0} file|{0} files	{0} fișier|{0} fișiere|{0} de fișiere
+{0} firewall rule|{0} firewall rules	{0} regulă de paravan|{0} reguli de paravan|{0} de reguli de paravan
+{0} free	{0} liberi
+{0} free of {1}	{0} liberi din {1}
+{0} freed	{0} eliberați
+{0} freed, {1} files in use were left	{0} eliberați, fișiere în uz lăsate: {1}
+{0} game|{0} games	{0} joc|{0} jocuri|{0} de jocuri
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} are erori care cer o repornire pentru reparare. Rulează chkdsk {0} /spotfix ca administrator.
+{0} installed	{0} instalate
+{0} is a link, not safe.	{0} este un link, nu e sigur.
+{0} is on your protection list, left alone	{0} e în lista ta de protecție, lăsat neatins
+{0} is protected	{0} este protejat
+{0} is set up: printing stays on	{0} este configurată: imprimarea rămâne activă
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} element șters, {1} sunt în Coșul de reciclare.|{0} elemente șterse, {1} sunt în Coșul de reciclare.|{0} de elemente șterse, {1} sunt în Coșul de reciclare.
+{0} item deleted.|{0} items deleted.	{0} element șters.|{0} elemente șterse.|{0} de elemente șterse.
+{0} item selected, {1}|{0} items selected, {1}	{0} element selectat, {1}|{0} elemente selectate, {1}|{0} de elemente selectate, {1}
+{0} item selected|{0} items selected	{0} element selectat|{0} elemente selectate|{0} de elemente selectate
+{0} item under 1 MB|{0} items under 1 MB	{0} element sub 1 MB|{0} elemente sub 1 MB|{0} de elemente sub 1 MB
+{0} item|{0} items	{0} element|{0} elemente|{0} de elemente
+{0} left	Au rămas {0}
+{0} left nothing behind	{0} nu a lăsat nimic în urmă
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} rest de la programele eliminate|{0} resturi de la programele eliminate|{0} de resturi de la programele eliminate
+{0} leftovers	Resturi {0}
+{0} leftovers: {1}	Resturi {0}: {1}
+{0} line|{0} lines	{0} linie|{0} linii|{0} de linii
+{0} may use it too	Poate îl folosește și {0}
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} mutați în Coșul de reciclare
+{0} ms	{0} ms
+{0} of {1}	{0} din {1}
+{0} of {1} changed	{0} din {1} modificate
+{0} older lines aren't shown, they stay in the file.	Linii mai vechi neafișate: {0}, rămân în fișier.
+{0} on	{0} activate
+{0} on, {1} off	{0} activate, {1} dezactivate
+{0} paused	{0} în pauză
+{0} program is missing|{0} programs are missing	Lipsește {0} program|Lipsesc {0} programe|Lipsesc {0} de programe
+{0} program turned off|{0} programs turned off	{0} program dezactivat|{0} programe dezactivate|{0} de programe dezactivate
+{0} program turned on|{0} programs turned on	{0} program activat|{0} programe activate|{0} de programe activate
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	Programe instalate: {0}, WinGet poate aduce înapoi {1} dintre ele. Salvează lista, apoi deschide-o după o formatare ca să instalezi ce lipsește.
+{0} programs, was {1}	Programe: {0}, înainte {1}
+{0} program|{0} programs	{0} program|{0} programe|{0} de programe
+{0} removed	{0} eliminate
+{0} result|{0} results	{0} rezultat|{0} rezultate|{0} de rezultate
+{0} s	{0} s
+{0} selected	{0} selectate
+{0} setting applied|{0} settings applied	{0} setare aplicată|{0} setări aplicate|{0} de setări aplicate
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} setare poate fi configurată pentru viteză|{0} setări pot fi configurate pentru viteză|{0} de setări pot fi configurate pentru viteză
+{0} setting on|{0} settings on	{0} setare activată|{0} setări activate|{0} de setări activate
+{0} setting undone|{0} settings undone	{0} setare anulată|{0} setări anulate|{0} de setări anulate
+{0} settings, {1} applied	Setări: {0}, aplicate: {1}
+{0} setting|{0} settings	{0} setare|{0} setări|{0} de setări
+{0} startup program|{0} startup programs	{0} program de pornire|{0} programe de pornire|{0} de programe de pornire
+{0} value changed|{0} values changed	{0} valoare schimbată|{0} valori schimbate|{0} de valori schimbate
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} valoare aleasă, încă neaplicată|{0} valori alese, încă neaplicate|{0} de valori alese, încă neaplicate
+{0} was skipped because it is open.	{0} a fost omis pentru că e deschis.
+{0}% lost	{0}% pierdute
+{0}, in use	{0}, în uz
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s de timp CPU și {2} de utilizare a discului la ultima autentificare
+{0}. It goes to Home, next to the ready ones.	{0}. Merge în Acasă, lângă cele gata făcute.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Deschide fișierul după o instalare nouă de Windows sau pe alt PC. Vezi tot ce conține înainte să se aplice.
+{0}. Windows has no measurement for it.	{0}. Windows nu are o măsurătoare pentru el.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows arată asta doar administratorilor, apasă Citește impactul la pornire.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: nu s-a putut salva o copie, lăsat neatins. {1}
+{0}: done	{0}: gata
+725 apps to install, up from 209, with tabs for design and system tools	725 de aplicații de instalat în loc de 209, cu file pentru design și instrumente de sistem
+32 languages, and the setup asks which one you want	32 de limbi, iar instalarea întreabă pe care o vrei
+A drive that stops answering no longer keeps the window from opening	O unitate care nu mai răspunde nu mai împiedică deschiderea ferestrei

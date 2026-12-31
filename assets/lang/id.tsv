@@ -1,0 +1,2775 @@
+(Default)	(Default)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay, dan bagian yang diminta program lama
+1 to 10 minutes	1 sampai 10 menit
+10 to 40 minutes	10 sampai 40 menit
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Gambar teknik 2D
+30 seconds after you confirm. Save your work first.	30 detik setelah kamu mengonfirmasi. Simpan pekerjaanmu dulu.
+3D Viewer	Penampil 3D
+3D design for parts and machines	Desain 3D untuk komponen dan mesin
+3D modelling and animation	Pemodelan dan animasi 3D
+3D models for buildings	Model 3D bangunan
+3D models written as code	Model 3D yang ditulis dengan kode
+3D printing	Pencetakan 3D
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip di menu klik kanan Windows 11
+8x	8x
+@accent-taskbar.desc	Memakai warna yang kamu pilih di Windows. Berfungsi dengan taskbar gelap.
+@accent-taskbar.name	Warna aksen di Start dan taskbar
+@accent-titles.desc	Kamu langsung melihat jendela mana yang di depan.
+@accent-titles.name	Warna aksen di bilah judul
+@accent-wallpaper.desc	Windows memilih yang baru saat gambar berganti.
+@accent-wallpaper.name	Ambil warna aksen dari wallpaper
+@account-reminders.desc	Pemberitahuan akun Microsoft di Start dan Pengaturan hilang.
+@account-reminders.name	Matikan pengingat akun
+@activity-history.desc	File dan situs yang kamu buka tidak dikirim ke akunmu.
+@activity-history.name	Matikan riwayat aktivitas
+@advertising-id.desc	Aplikasi tidak melihat nomor bersama yang dipakai iklan untuk mengenalimu.
+@advertising-id.name	Matikan ID iklan
+@ai-service.desc	WSAIFabricSvc hanya berjalan saat dibutuhkan, bukan sejak Windows dinyalakan.
+@ai-service.name	Layanan AI jangan mulai sendiri
+@ai-service.use	Layanan komponen AI tinggal di memori sejak Windows dinyalakan. Jika hanya berjalan saat diminta program, RAM itu tetap bebas.
+@ai-settings-page.desc	Halaman komponen AI tidak ditampilkan.
+@ai-settings-page.name	Sembunyikan halaman AI di Pengaturan
+@alt-tab-old.desc	Ikon kecil tanpa pratinjau, seperti di Windows XP. Langsung terbuka.
+@alt-tab-old.name	Pakai daftar Alt+Tab lama
+@alt-tab-tabs.desc	Daftarnya hanya berisi jendela.
+@alt-tab-tabs.name	Jangan tampilkan tab di Alt+Tab
+@amd-aniso-16.desc	Paling tajam, nyaris tanpa beban di kartu modern.
+@amd-aniso-16.name	Pemfilteran anisotropik 16x
+@amd-aniso-8.desc	Lantai dan dinding di kejauhan tetap tajam.
+@amd-aniso-8.name	Pemfilteran anisotropik 8x
+@amd-aniso-game.desc	Setiap game memakai pengaturannya sendiri.
+@amd-aniso-game.name	Biarkan game menentukan pemfilteran anisotropik
+@amd-chill-off.desc	Game menggambar frame sebanyak yang ia bisa.
+@amd-chill-off.name	Radeon Chill mati
+@amd-chill-on.breaks	Tidak bisa aktif bersama Radeon Anti-Lag, dan game tembak-menembak terasa lebih lambat.
+@amd-chill-on.desc	Frame turun selama kamu tidak bergerak.
+@amd-chill-on.name	Aktifkan Radeon Chill
+@amd-chill-on.use	Kartu lebih dingin dan senyap di game yang lebih lambat.
+@amd-lag-off.desc	Game sendiri yang menentukan berapa frame disiapkan lebih dulu.
+@amd-lag-off.name	Radeon Anti-Lag mati
+@amd-lag-on.breaks	Tidak bisa aktif bersama Radeon Chill.
+@amd-lag-on.desc	Prosesor tidak menyiapkan frame lebih dulu.
+@amd-lag-on.name	Aktifkan Radeon Anti-Lag
+@amd-lag-on.use	Jeda dari mouse ke layar lebih kecil saat kartu grafis menjadi bagian paling lambat.
+@amd-sync-off.desc	Hanya VSync yang menentukan soal gambar robek.
+@amd-sync-off.name	Enhanced Sync mati
+@amd-sync-on.breaks	Gerakan bisa tampak tidak rata di frame rate rendah.
+@amd-sync-on.desc	Tanpa gambar robek dan jeda kecil saat frame jauh lebih banyak dari yang ditampilkan layar.
+@amd-sync-on.name	Aktifkan Enhanced Sync
+@amd-tess-8.breaks	Tepi melengkung tampak sedikit lebih kasar.
+@amd-tess-8.desc	Permukaan melengkung mendapat lebih sedikit segitiga.
+@amd-tess-8.name	Batasi tesselasi ke 8x
+@amd-tess-8.use	Membantu di beberapa game lama yang memakainya berlebihan. Di game lain nyaris tidak ada beda.
+@amd-tess-auto.desc	Driver punya nilai untuk setiap game.
+@amd-tess-auto.name	Biarkan AMD menentukan tesselasi
+@amd-tess-game.desc	Setiap game memakai pengaturannya sendiri.
+@amd-tess-game.name	Biarkan game menentukan tesselasi
+@amd-vsync-game.desc	Setiap game memakai pengaturannya sendiri.
+@amd-vsync-game.name	Biarkan game menentukan VSync
+@amd-vsync-off.breaks	Gambar bisa robek di adegan cepat.
+@amd-vsync-off.desc	Frame langsung ke layar tanpa menunggu.
+@amd-vsync-off.name	Matikan VSync
+@amd-vsync-off.use	Jeda input terkecil, pilihan umum untuk game tembak-menembak.
+@amd-vsync-on.breaks	Gerakan mouse terasa terlambat, kecuali dipakai bersama FreeSync dan batas frame.
+@amd-vsync-on.desc	Tidak ada gambar robek di game mana pun.
+@amd-vsync-on.name	Aktifkan VSync
+@animations.desc	Jendela langsung terbuka, sistem terasa lebih cepat.
+@animations.name	Matikan animasi
+@animations.use	Kamu tidak menunggu transisi saat jendela dibuka dan ditutup. PC tidak jadi lebih cepat, tetapi jeda kecil di setiap klik hilang.
+@app-archiving.desc	Aplikasi Store yang jarang dibuka tidak diciutkan menjadi tautan unduhan.
+@app-archiving.name	Jangan arsipkan aplikasi yang tidak dipakai
+@app-camera-mic.breaks	Audio dan video berhenti di WhatsApp, Kamera, dan Teams yang dipasang dari Store.
+@app-camera-mic.desc	Diatur lewat kebijakan, satu aplikasi saja tidak bisa diizinkan.
+@app-camera-mic.name	Tanpa kamera atau mikrofon untuk aplikasi Store
+@app-diagnostics.desc	Aplikasi Store tidak melihat apa lagi yang berjalan.
+@app-diagnostics.name	Sembunyikan info diagnostik dari aplikasi
+@app-launch-tracking.breaks	Daftar paling sering dipakai di Start tetap kosong.
+@app-launch-tracking.desc	Windows tidak mencatat aplikasi apa yang kamu buka dan seberapa sering.
+@app-launch-tracking.name	Matikan pelacakan aplikasi
+@app-personal-data.breaks	Kalender dan Phone Link tidak bisa menampilkan data ini.
+@app-personal-data.desc	Aplikasi Store tidak bisa membaca kontak, kalender, email, dan riwayat panggilan.
+@app-personal-data.name	Blokir akses ke kontak, kalender, dan pesan
+@auto-encryption.breaks	Jika laptop dicuri, isi disknya bisa dibaca.
+@auto-encryption.desc	Tidak membuka enkripsi yang sudah ada, hanya mencegah enkripsi menyala sendiri.
+@auto-encryption.name	Blokir enkripsi otomatis
+@auto-restart.desc	Windows tidak akan menutup sesimu demi pembaruan.
+@auto-restart.name	Jangan mulai ulang selama kamu masuk
+@autoplay.desc	Tidak ada yang terbuka sendiri saat kamu memasang USB.
+@autoplay.name	Matikan AutoPlay
+@background-apps.breaks	Aplikasi Store seperti WhatsApp tidak memberi notifikasi saat ditutup.
+@background-apps.desc	Aplikasi yang ditutup tidak memakai RAM dan baterai.
+@background-apps.name	Jangan jalankan aplikasi Store di latar belakang
+@background-apps.use	Aplikasi Store bangun untuk notifikasi dan sinkronisasi walau ditutup. Memblokirnya menghemat RAM, baterai, dan data. Program biasa tidak terpengaruh.
+@battery-percent.desc	Di laptop, persentasenya terlihat di samping ikon baterai.
+@battery-percent.name	Tampilkan persentase baterai
+@bell-hidden.desc	Notifikasi tetap datang, Win+N membukanya.
+@bell-hidden.name	Sembunyikan lonceng notifikasi
+@bing-search.desc	Pencarian Start hanya menampilkan isi PC dan berjalan lebih cepat.
+@bing-search.name	Hapus Bing dari pencarian
+@bing-search.use	Setiap huruf yang diketik di Start dikirim ke internet dan hasilnya menunggu jawaban. Tanpa itu daftarnya hanya dari PC. Di koneksi lambat bedanya terasa.
+@bluetooth-ads.desc	PC tidak mengumumkan diri ke perangkat sekitar demi iklan.
+@bluetooth-ads.name	Matikan iklan lewat Bluetooth
+@brave-extras.breaks	Jika kamu memakai dompet Brave, kamu kehilangan akses ke sana. Pengaturan menampilkan “dikelola oleh organisasi Anda”.
+@brave-extras.desc	Hadiah, dompet, VPN, berita, Talk, Leo, dan statistik dimatikan.
+@brave-extras.name	Matikan fitur tambahan Brave
+@bsod-details.desc	Kode kesalahan dan parameter sebagai ganti wajah sedih.
+@bsod-details.name	Tampilkan detail di layar biru
+@caret-wide.desc	Garis berkedip di dalam teks lebih mudah ditemukan.
+@caret-wide.name	Kursor teks lebih tebal
+@chat-button.desc	Pintasan Teams hilang dari taskbar.
+@chat-button.name	Sembunyikan tombol Obrolan
+@chrome-ai.breaks	Pengaturan Chrome menampilkan “dikelola oleh organisasi Anda”.
+@chrome-ai.desc	Model lokalnya juga tidak diunduh, jadi hemat beberapa GB.
+@chrome-ai.name	Matikan AI di Chrome
+@chrome-ai.use	Chrome mengunduh model AI beberapa GB tanpa bertanya. Jika kebijakan melarangnya, model itu dihapus dan tidak kembali.
+@chrome-background.desc	Setelah ditutup, tidak tinggal di dekat jam.
+@chrome-background.name	Jangan jalankan Chrome di latar belakang
+@chrome-background.use	Walau ditutup, Chrome bisa tetap di memori karena ekstensi. Tanpa ini Chrome benar-benar tertutup dan membebaskan RAM.
+@classic-context-menu.desc	Seluruh menu langsung terbuka, tanpa langkah “Tampilkan opsi lainnya”.
+@classic-context-menu.name	Pakai menu klik kanan Windows 10
+@click-to-do.desc	Menu AI lewat Win+klik tidak berfungsi.
+@click-to-do.name	Matikan Click to Do
+@clipboard-history.desc	Win+V menampilkan yang terakhir kamu salin. Semuanya tetap di PC ini.
+@clipboard-history.name	Aktifkan riwayat clipboard
+@clock-big.desc	Klik tanggalnya untuk melihatnya, lengkap dengan detik.
+@clock-big.name	Tampilkan jam besar di atas kalender
+@clock-hidden.desc	Jam dan tanggal hilang dari taskbar.
+@clock-hidden.name	Sembunyikan jam
+@clock-seconds.desc	Jam di taskbar menampilkan detik.
+@clock-seconds.name	Tampilkan detik di jam
+@cloud-clipboard.desc	Yang kamu salin tidak disinkronkan ke perangkat lain. Win+V tetap berfungsi.
+@cloud-clipboard.name	Jauhkan clipboard dari cloud
+@cloud-search.desc	Pencarian tidak melihat isi OneDrive dan Outlook.
+@cloud-search.name	Matikan pencarian cloud
+@compact-view.desc	Jarak antarbaris lebih rapat, seperti di Windows 10.
+@compact-view.name	Daftar file ringkas
+@copilot.desc	Tombol taskbar, entri klik kanan, dan iklannya hilang.
+@copilot.name	Matikan Copilot
+@cortana.desc	Asisten suara lama dimatikan lewat kebijakan.
+@cortana.name	Matikan Cortana
+@cpu-parking.breaks	Sedikit lebih panas dan boros daya.
+@cpu-parking.desc	Windows tidak memarkir core yang menganggur.
+@cpu-parking.name	Semua inti CPU tetap terjaga
+@cpu-parking.use	Core yang diparkir butuh sesaat untuk bangun, yang di game bisa terlihat sebagai sendatan singkat.
+@dark-bar-light-apps.desc	Start dan taskbar menjadi gelap, jendela tetap putih.
+@dark-bar-light-apps.name	Taskbar gelap, aplikasi terang
+@dark-theme.desc	Windows dan aplikasi menjadi gelap.
+@dark-theme.name	Beralih ke tema gelap
+@desktop-control-panel.desc	Pengaturan klasik cukup satu klik ganda.
+@desktop-control-panel.name	Tampilkan Control Panel di desktop
+@desktop-icons-hidden.desc	File tetap di folder Desktop, kamu hanya melihat wallpaper.
+@desktop-icons-hidden.name	Sembunyikan semua ikon desktop
+@desktop-recycle-bin.desc	File yang dihapus tetap masuk ke sana, hanya ikonnya yang disembunyikan.
+@desktop-recycle-bin.name	Sembunyikan Recycle Bin
+@desktop-spotlight.desc	Latar belakang tidak berganti setiap hari menjadi gambar Microsoft.
+@desktop-spotlight.name	Matikan Spotlight di desktop
+@desktop-this-pc.desc	Ikon yang ada di versi Windows lama.
+@desktop-this-pc.name	Tampilkan PC Ini di desktop
+@desktop-user-files.desc	Folder berisi dokumen, gambar, dan unduhanmu.
+@desktop-user-files.name	Tampilkan folder penggunamu di desktop
+@desktop-version.desc	Edisi dan nomor build di kanan bawah.
+@desktop-version.name	Tulis versi Windows di desktop
+@developer-mode.breaks	Paket aplikasi tanpa tanda tangan tepercaya juga bisa dipasang.
+@developer-mode.desc	Kamu bisa memasang aplikasi buatan sendiri tanpa tanda tangan dan membuat tautan simbolis.
+@developer-mode.name	Aktifkan mode pengembang
+@developer-telemetry.desc	Alat baris perintah tidak melaporkan cara kamu memakainya.
+@developer-telemetry.name	Matikan telemetri PowerShell dan .NET
+@device-apps.desc	Saat kamu memasang mouse atau printer, program pabrikannya tidak diunduh.
+@device-apps.name	Jangan unduh aplikasi saat perangkat dicolokkan
+@device-resume.desc	Tidak ada tawaran untuk melanjutkan di PC apa yang terbuka di ponsel.
+@device-resume.name	Matikan Lanjutkan dari ponselmu
+@diagnostic-logs.desc	Dump memori dan log terperinci tidak dikirim.
+@diagnostic-logs.name	Batasi log diagnostik
+@disk-sleep.desc	Hard disk tetap berputar walau tidak ada yang membaca.
+@disk-sleep.name	Jangan matikan disk
+@disk-sleep.use	Folder di hard disk kedua terbuka tanpa menunggu beberapa detik. Di SSD tidak ada beda.
+@dns-adguard.breaks	Beberapa situs yang bergantung pada server iklan mungkin tidak terbuka dengan benar.
+@dns-adguard.desc	94.140.14.14, memblokir sebagian besar iklan dan pelacak di semua program.
+@dns-adguard.name	Pakai DNS AdGuard
+@dns-adguard.use	Lebih sedikit iklan tanpa ekstensi. Iklan YouTube tetap ada.
+@dns-cloudflare.breaks	Perangkat bernama di jaringan perusahaan mungkin tidak ditemukan.
+@dns-cloudflare.desc	1.1.1.1, biasanya paling cepat dan tidak menyimpan catatan alamatmu.
+@dns-cloudflare.name	Pakai DNS Cloudflare
+@dns-cloudflare.use	Situs ditemukan lebih cepat daripada lewat DNS penyedia yang lambat. Kecepatan unduh dan ping game tidak berubah.
+@dns-google.breaks	Google melihat situs mana yang kamu cari.
+@dns-google.desc	8.8.8.8, berfungsi hampir di mana saja.
+@dns-google.name	Pakai DNS Google
+@dns-google.use	Pilihan andal jika DNS penyediamu sering gagal.
+@dns-quad9.breaks	Perangkat bernama di jaringan perusahaan mungkin tidak ditemukan.
+@dns-quad9.desc	9.9.9.9, tidak membuka situs berbahaya yang sudah dikenal.
+@dns-quad9.name	Pakai DNS Quad9
+@dns-quad9.use	Lebih soal keamanan daripada kecepatan. Dijalankan organisasi nirlaba dari Swiss.
+@drive-letter-first.desc	“(C:) Disk Lokal” alih-alih “Disk Lokal (C:)”.
+@drive-letter-first.name	Tampilkan huruf drive di depan
+@driver-coinstallers.breaks	Beberapa perangkat perlu fitur tambahannya dipasang manual.
+@driver-coinstallers.desc	Penginstal seperti Razer Synapse tidak terbuka saat kamu memasang mouse.
+@driver-coinstallers.name	Blokir pop-up penginstal driver
+@driver-updates.breaks	Kamu memasang sendiri driver untuk perangkat keras baru.
+@driver-updates.desc	Versi lama tidak menggantikan driver grafismu.
+@driver-updates.name	Pisahkan driver dari pembaruan
+@early-features.desc	Perbaikan keamanan tetap datang sama cepatnya.
+@early-features.name	Jangan dapatkan fitur baru lebih awal
+@edge-ads.breaks	Pengaturan Edge menampilkan “dikelola oleh organisasi Anda”.
+@edge-ads.desc	Umpan berita, belanja, hadiah, dan jendela langganan hilang.
+@edge-ads.name	Matikan iklan Edge
+@edge-ai.desc	Bilah samping, pembaca halaman, dan bantuan menulis dimatikan.
+@edge-ai.name	Matikan AI di Edge
+@edge-background.desc	Benar-benar tertutup dan tidak dimuat lebih dulu saat Windows dinyalakan.
+@edge-background.name	Jangan jalankan Edge di latar belakang
+@edge-background.use	Edge dimuat bersama Windows agar cepat terbuka dan tetap tinggal setelah ditutup. Mematikannya membebaskan RAM, pembukaan Edge pertama jadi sedikit lebih lama.
+@edge-shortcut.desc	Pintasan yang muncul setelah pembaruan tidak datang.
+@edge-shortcut.name	Cegah Edge menambah pintasan desktop
+@edge-telemetry.desc	Data penjelajahan tidak dikirim untuk iklan dan diagnostik.
+@edge-telemetry.name	Matikan telemetri Edge
+@error-reporting.desc	Laporan tentang program yang macet tidak dikirim ke Microsoft.
+@error-reporting.name	Matikan laporan kesalahan
+@explorer-ads.desc	Iklan OneDrive dan Microsoft 365 tidak ditampilkan di Explorer.
+@explorer-ads.name	Matikan iklan di Explorer
+@explorer-colour-files.desc	Namanya menjadi biru atau hijau.
+@explorer-colour-files.name	Warnai file terkompresi dan terenkripsi
+@explorer-copy-details.desc	Jendela salin terbuka dengan grafik, bukan bilah polos.
+@explorer-copy-details.name	Tampilkan kecepatan dan detail saat menyalin
+@explorer-delete-ask.desc	Pertanyaan lama kembali, tombol yang tertekan tak sengaja tidak mengirim file ke Recycle Bin.
+@explorer-delete-ask.name	Tanya sebelum menghapus file
+@explorer-downloads.desc	Folder Unduhan yang terbuka lebih dulu.
+@explorer-downloads.name	Buka Explorer ke Unduhan
+@explorer-empty-drives.desc	Pembaca kartu dan drive disk terlihat walau kosong.
+@explorer-empty-drives.name	Tampilkan drive kosong
+@explorer-gallery.desc	Folder Gambar tetap di tempatnya.
+@explorer-gallery.name	Hapus Galeri dari menu
+@explorer-home.desc	Halaman file terbaru tidak ditampilkan di panel kiri.
+@explorer-home.name	Hapus Beranda dari menu
+@explorer-icons-only.desc	Folder dengan banyak foto dan video terbuka lebih cepat, terutama di hard disk.
+@explorer-icons-only.name	Tampilkan ikon, bukan pratinjau
+@explorer-merge.desc	Saat sudah ada folder dengan nama itu.
+@explorer-merge.name	Peringatkan sebelum menggabungkan folder
+@explorer-network.desc	Folder bersama tetap terbuka lewat alamatnya.
+@explorer-network.name	Hapus Jaringan dari panel kiri
+@explorer-number-sort.desc	10 muncul sebelum 2, seperti di program lama dan Linux.
+@explorer-number-sort.name	Urutkan angka sebagai teks
+@explorer-onedrive.desc	Hanya menyembunyikan tautannya, file dan sinkronisasi tidak disentuh.
+@explorer-onedrive.name	Hapus OneDrive dari menu
+@explorer-online-files.desc	File dari akun Microsoft dan Office tidak lagi terlihat di sana.
+@explorer-online-files.name	Sembunyikan file online di beranda Explorer
+@explorer-own-process.desc	Jika satu jendela folder macet, taskbar dan desktop tetap berjalan. Memakai sedikit lebih banyak RAM.
+@explorer-own-process.name	Buka folder di prosesnya sendiri
+@explorer-pane-all.desc	Panel Kontrol, Recycle Bin, dan foldermu muncul di pohon folder.
+@explorer-pane-all.name	Tampilkan semua folder di panel kiri
+@explorer-pane-follow.desc	Pohon folder terbuka sampai folder tempat kamu berada.
+@explorer-pane-follow.name	Panel kiri mengikuti folder yang terbuka
+@explorer-preload.breaks	Jendela pertama terbuka sedikit lebih lambat.
+@explorer-preload.desc	Membebaskan RAM milik Explorer yang menunggu di latar belakang.
+@explorer-preload.name	Matikan pramuat Explorer
+@explorer-preload.use	Windows 11 menyimpan satu jendela Explorer tersembunyi agar yang pertama cepat terbuka. Dengan RAM 8 GB atau kurang, memori itu layak diambil kembali, selain itu tidak perlu.
+@explorer-reopen.desc	Folder yang terbuka kembali setelah masuk.
+@explorer-reopen.name	Buka lagi folder setelah masuk
+@explorer-status-bar.desc	Muat satu baris file lagi. Jumlah item hilang.
+@explorer-status-bar.name	Sembunyikan bilah di bawah
+@explorer-this-pc.desc	Yang terlihat adalah drive, bukan halaman Beranda.
+@explorer-this-pc.name	Buka Explorer ke PC Ini
+@explorer-tips.desc	Tidak ada balon berisi ukuran dan tanggal saat mouse berhenti di file.
+@explorer-tips.name	Matikan pop-up tips file
+@explorer-typing.desc	Huruf masuk ke kotak pencarian, bukan melompat ke sebuah file.
+@explorer-typing.name	Mengetik memulai pencarian
+@fast-startup.breaks	Startup beberapa detik lebih lama di SSD.
+@fast-startup.desc	Matikan benar-benar mematikan PC, masalah driver berkurang.
+@fast-startup.name	Matikan Startup Cepat
+@fast-startup.use	Saat dimatikan, Windows menyimpan kernel ke disk lalu melanjutkannya nanti. Karena itu mematikan dan menyalakan tidak menghapus kesalahan driver. Ini soal kestabilan, bukan kecepatan.
+@feedback-requests.desc	Windows tidak lagi menanyakan pendapatmu.
+@feedback-requests.name	Matikan permintaan umpan balik
+@file-extensions.desc	Kamu akan melihat jebakan seperti invoice.pdf.exe.
+@file-extensions.name	Tampilkan ekstensi file
+@find-my-device.breaks	Jika laptop dicuri, kamu tidak bisa menemukannya di peta.
+@find-my-device.desc	Lokasi PC tidak dikirim rutin ke Microsoft.
+@find-my-device.name	Matikan Temukan perangkat saya
+@firefox-telemetry.desc	Data pemakaian dan eksperimen dimatikan.
+@firefox-telemetry.name	Matikan telemetri Firefox
+@folder-type-discovery.desc	Folder besar terbuka tanpa memeriksa isinya, Unduhan jadi lebih cepat.
+@folder-type-discovery.name	Matikan tebakan jenis folder
+@folder-type-discovery.use	Saat kamu membuka folder, Explorer memeriksa apakah ada gambar atau musik di dalamnya. Dari sanalah jeda di folder berisi ribuan file. Di folder kecil tidak ada beda.
+@full-path-title.desc	Kamu melihat jendela atau tab itu milik folder mana.
+@full-path-title.name	Tampilkan jalur lengkap di judul
+@fullscreen-optimisations.breaks	Keluar dari game dengan Alt+Tab jadi lebih lambat.
+@fullscreen-optimisations.desc	Game lama kembali mendapat layar penuh sungguhan.
+@fullscreen-optimisations.name	Matikan optimasi layar penuh
+@fullscreen-optimisations.use	Coba jika game lama DirectX 9 atau 11 tersendat. Game baru tidak terpengaruh.
+@game-bar.breaks	Win+G berhenti berfungsi.
+@game-bar.desc	Tombol kontroler tidak membukanya, dan peringatan setelah Game Bar dihapus juga hilang.
+@game-bar.name	Game Bar jangan terbuka sendiri
+@game-bar.use	Tombol tengah kontroler membuka Game Bar di atas game. Jika Steam yang mengatur kontroler, keduanya terbuka, dan ini mencegahnya.
+@game-dvr.breaks	Kamu tidak bisa merekam klip dengan Xbox Game Bar.
+@game-dvr.desc	Menghentikan Game DVR, yang merekam layar saat kamu bermain.
+@game-dvr.name	Matikan perekaman game di latar belakang
+@game-dvr.use	Dengan rekaman latar belakang, kartu grafis terus mengompres video di samping game, dan mematikannya menghilangkan beban itu. Jika rekaman sudah mati, frame tidak berubah.
+@game-mode.desc	Pembaruan dan pekerjaan latar belakang menunggu selama kamu bermain.
+@game-mode.name	Aktifkan Mode Game
+@game-mode.use	Selama game di depan, pembaruan dan driver menunggu dan prosesor melayani game lebih dulu. Di PC kuat manfaatnya kecil, di prosesor lemah lebih besar.
+@game-priority.desc	Lebih sedikit waktu prosesor untuk pekerjaan latar belakang.
+@game-priority.name	Beri game prioritas CPU lebih
+@game-priority.use	Hanya game yang mendaftar ke penjadwal multimedia Windows yang diuntungkan, dan manfaatnya kecil.
+@gpu-scheduling.breaks	Bisa menyebabkan tersendat dengan driver grafis lama.
+@gpu-scheduling.desc	Pembuatan frame (DLSS 3 dan yang lebih baru) membutuhkannya.
+@gpu-scheduling.name	Aktifkan penjadwalan GPU
+@gpu-scheduling.use	Kartu grafis mengatur antreannya sendiri, bukan prosesor. Di kebanyakan game hanya beberapa persen, alasan utamanya adalah pembuatan frame tidak berfungsi tanpanya.
+@hibernation.breaks	Di laptop, pekerjaan yang terbuka hilang saat baterai habis.
+@hibernation.desc	Membebaskan ruang disk sekitar 40 persen dari ukuran RAM.
+@hibernation.name	Matikan hibernasi
+@hibernation.use	Menghapus file hiberfil.sys tempat PC menulis RAM. Ukurannya sekitar 6 GB dengan RAM 16 GB. Mulai cepat ikut dimatikan.
+@hidden-files.desc	Folder seperti AppData terlihat pudar.
+@hidden-files.name	Tampilkan file tersembunyi
+@icon-spacing.desc	Lebih banyak ikon muat di layar.
+@icon-spacing.name	Rapatkan ikon desktop
+@in-aniso-16.desc	Paling tajam, nyaris tanpa beban di kartu modern.
+@in-aniso-16.name	Pemfilteran anisotropik 16x
+@in-aniso-8.desc	Lantai dan dinding di kejauhan tetap tajam.
+@in-aniso-8.name	Pemfilteran anisotropik 8x
+@in-aniso-game.desc	Setiap game memakai pengaturannya sendiri.
+@in-aniso-game.name	Biarkan game menentukan pemfilteran anisotropik
+@in-latency-boost.breaks	Kartu lebih panas dan memakai lebih banyak daya.
+@in-latency-boost.desc	Kartu juga menjaga clock-nya tetap tinggi.
+@in-latency-boost.name	Mode latensi rendah dengan boost
+@in-latency-boost.use	Sedikit lebih mulus daripada mode latensi rendah biasa di game ringan.
+@in-latency-off.desc	Game sendiri yang menentukan berapa frame disiapkan lebih dulu.
+@in-latency-off.name	Mode latensi rendah mati
+@in-latency-on.desc	Prosesor tidak menyiapkan frame lebih dulu.
+@in-latency-on.name	Aktifkan mode latensi rendah
+@in-latency-on.use	Jeda dari mouse ke layar lebih kecil saat kartu grafis menjadi bagian paling lambat.
+@in-texture-fast.breaks	Tanah dan dinding di kejauhan tampak sedikit lebih buruk.
+@in-texture-fast.desc	Kualitas pemfilteran tekstur menjadi Performa.
+@in-texture-fast.name	Filter tekstur untuk kecepatan
+@in-texture-fast.use	Beberapa persen di kartu lama, nyaris nol di kartu baru.
+@in-texture-normal.desc	Apa yang dipilih Intel untuk setiap kartu.
+@in-texture-normal.name	Pemfilteran tekstur normal
+@in-texture-sharp.breaks	Memakan beberapa persen frame rate di kartu lama.
+@in-texture-sharp.desc	Tekstur paling bersih.
+@in-texture-sharp.name	Filter tekstur untuk kualitas
+@in-vsync-game.desc	Setiap game memakai pengaturannya sendiri.
+@in-vsync-game.name	Biarkan game menentukan VSync
+@in-vsync-off.breaks	Gambar bisa robek di adegan cepat.
+@in-vsync-off.desc	Frame langsung ke layar tanpa menunggu.
+@in-vsync-off.name	Matikan VSync
+@in-vsync-off.use	Jeda input terkecil, pilihan umum untuk game tembak-menembak.
+@in-vsync-on.breaks	Gerakan mouse terasa terlambat.
+@in-vsync-on.desc	Tidak ada gambar robek di game mana pun.
+@in-vsync-on.name	Aktifkan VSync
+@in-vsync-smooth.desc	Tepi robekan diburamkan, tanpa jeda tambahan.
+@in-vsync-smooth.name	Pakai Smooth Sync
+@ipv6-off.breaks	Di beberapa penyedia, koneksi putus sama sekali.
+@ipv6-off.desc	Microsoft tidak menyarankannya, hanya untuk mengatasi masalah tertentu.
+@ipv6-off.name	Matikan IPv6 sepenuhnya
+@item-checkboxes.desc	Tidak ada kotak centang di samping file di bawah penunjuk.
+@item-checkboxes.name	Sembunyikan kotak centang file
+@language-list.desc	Daftar ini dipakai untuk mengenali browsermu.
+@language-list.name	Sembunyikan daftar bahasamu dari situs
+@last-access.desc	Membuka file tidak lagi memicu tulisan kecil ke disk.
+@last-access.name	Jangan catat kapan file terakhir dibaca
+@last-access.use	Sedikit meringankan hard disk yang berisi banyak file kecil.
+@last-active-click.desc	Jika ada beberapa jendela, yang terakhir terbuka, bukan pratinjaunya.
+@last-active-click.name	Klik membuka jendela terakhir
+@licence-telemetry.desc	Status aktivasi tidak dikirim sebagai data tambahan. Lisensimu tidak terpengaruh.
+@licence-telemetry.name	Matikan telemetri lisensi
+@location.breaks	Cuaca, peta, dan zona waktu otomatis tidak bisa menemukan lokasimu.
+@location.desc	Tidak ada aplikasi yang melihat di mana kamu berada.
+@location.name	Matikan lokasi
+@lock-screen-camera.desc	Kamera tidak bisa dipakai sebelum masuk.
+@lock-screen-camera.name	Matikan kamera di layar kunci
+@lock-screen-tips.desc	Fakta menarik dan iklan tidak ditampilkan di layar kunci.
+@lock-screen-tips.name	Matikan iklan layar kunci
+@lock-screen.desc	Layar kata sandi langsung muncul, kata sandinya tetap ada.
+@lock-screen.name	Lewati layar kunci
+@long-paths.desc	Mencabut batas 260 karakter, tidak ada lagi masalah dengan node_modules.
+@long-paths.name	Izinkan jalur file panjang
+@m365-ad.desc	Kartu langganan di beranda Pengaturan hilang.
+@m365-ad.name	Matikan iklan Microsoft 365
+@memory-integrity.breaks	Driver berbahaya lebih mudah masuk ke Windows, dan beberapa anti-cheat mewajibkan perlindungan ini.
+@memory-integrity.desc	Windows berhenti memeriksa driver di area terlindungi.
+@memory-integrity.name	Matikan Integritas memori
+@memory-integrity.use	Pemeriksaan ini memakan beberapa persen di game, lebih banyak di prosesor yang lebih tua dari Ryzen 3000 dan Intel generasi ke-7.
+@menu-cast.desc	Transmisi ke perangkat tetap berfungsi dari pemutarnya sendiri.
+@menu-cast.name	Hapus Transmisikan ke Perangkat dari klik kanan
+@menu-command.desc	Klik kanan di folder membuka jendela perintah di sana. Di menu klasik.
+@menu-command.name	Tambah Command Prompt ke folder
+@menu-compatibility.desc	Tab Kompatibilitas tetap ada di Properti.
+@menu-compatibility.name	Hapus Pecahkan masalah kompatibilitas dari klik kanan
+@menu-control-panel.desc	Terbuka lewat klik kanan di desktop. Di menu klasik.
+@menu-control-panel.name	Tambah Control Panel ke menu desktop
+@menu-copy-move.desc	Dua entri di menu klasik yang menanyakan ke mana filenya pergi.
+@menu-copy-move.name	Tambah Salin ke folder dan Pindahkan ke folder
+@menu-delay.desc	Submenu terbuka dalam 100 milidetik, bukan 400.
+@menu-delay.name	Persingkat jeda menu
+@menu-delay.use	Windows menunggu 0,4 detik sebelum membuka submenu, setelah perubahan 0,1. Paling terasa di menu klik kanan klasik.
+@menu-give-access.desc	Berbagi lewat jaringan tetap berfungsi dari properti folder.
+@menu-give-access.name	Hapus Beri akses ke dari klik kanan
+@menu-library.desc	Menu lebih pendek jika kamu tidak memakai pustaka.
+@menu-library.name	Hapus Sertakan dalam pustaka dari klik kanan
+@menu-notepad.desc	Notepad tetap ada di Buka dengan.
+@menu-notepad.name	Hapus Edit di Notepad dari klik kanan
+@menu-paint.desc	Paint tetap ada di Buka dengan.
+@menu-paint.name	Hapus Edit dengan Paint dari klik kanan
+@menu-photos.desc	Foto tetap ada di Buka dengan.
+@menu-photos.name	Hapus Edit dengan Foto dari klik kanan
+@menu-scan.desc	Perlindungan tetap aktif, hanya entri menunya yang hilang.
+@menu-scan.name	Hapus Pindai dengan Microsoft Defender dari klik kanan
+@menu-share.desc	Entri Bagikan di menu klasik hilang.
+@menu-share.name	Hapus Bagikan dari klik kanan
+@menu-store.desc	Entri yang mencari aplikasi di Microsoft Store hilang.
+@menu-store.name	Jangan sarankan Store di Buka dengan
+@menu-task-manager.desc	Terbuka lewat klik kanan di desktop. Di menu klasik.
+@menu-task-manager.name	Tambah Task Manager ke menu desktop
+@menu-terminal.desc	Terminal tetap ada di menu Win+X.
+@menu-terminal.name	Hapus Buka di Terminal dari klik kanan
+@menu-versions.desc	Tab Versi Sebelumnya di Properti juga hilang.
+@menu-versions.name	Hapus Pulihkan versi sebelumnya dari klik kanan
+@mobile-suggestions.breaks	Jika ponselmu sudah tertaut, akses perangkat seluler mati.
+@mobile-suggestions.desc	Saran menghubungkan ponsel berhenti.
+@mobile-suggestions.name	Matikan saran perangkat seluler
+@mouse-acceleration.breaks	Mouse terasa aneh di desktop pada hari pertama.
+@mouse-acceleration.desc	Penunjuk mengikuti tanganmu dengan tepat, bidikan jadi stabil.
+@mouse-acceleration.name	Matikan akselerasi mouse
+@mouse-acceleration.use	Pada gerakan cepat, Windows mendorong penunjuk lebih jauh. Tanpa ini, gerakan tangan yang sama selalu menempuh jarak yang sama dan kamu terbiasa. Tidak berpengaruh pada frame.
+@mpo.breaks	Biarkan saja jika tidak ada masalah, ini bisa menambah lag di game berjendela.
+@mpo.desc	Coba jika layar berkedip atau menghitam dengan beberapa monitor.
+@mpo.name	Matikan MPO
+@mpo.use	Windows menyerahkan sebagian jendela ke kartu grafis sebagai lapisan terpisah, dan pada beberapa driver itu berkedip. Ini perbaikan, bukan percepatan.
+@network-throttling.desc	Windows tidak menahan lalu lintas jaringan saat suara atau video diputar.
+@network-throttling.name	Matikan pembatasan jaringan saat memutar media
+@network-throttling.use	Bisa berarti saat mengunduh dengan gigabit sambil memutar musik. Di koneksi biasa kamu tidak akan menyadarinya.
+@notepad-ai.desc	Tombol Copilot dan penulisan ulang hilang.
+@notepad-ai.name	Matikan AI di Notepad
+@notification-center.breaks	Panel kalender juga hilang.
+@notification-center.desc	Mengklik jam tidak membuka apa pun.
+@notification-center.name	Hapus pusat notifikasi dan kalender
+@notifications-off.breaks	Kamu melewatkan pemberitahuan pesan dan kalender.
+@notifications-off.desc	Notifikasi tidak muncul tiba-tiba di layar.
+@notifications-off.name	Matikan semua notifikasi
+@numlock.desc	Tombol angka siap saat kamu mengetik PIN.
+@numlock.name	Mulai dengan NumLock aktif
+@nv-aniso-16.desc	Paling tajam, nyaris tanpa beban di kartu modern.
+@nv-aniso-16.name	Pemfilteran anisotropik 16x
+@nv-aniso-8.desc	Lantai dan dinding di kejauhan tetap tajam.
+@nv-aniso-8.name	Pemfilteran anisotropik 8x
+@nv-aniso-game.desc	Setiap game memakai pengaturannya sendiri.
+@nv-aniso-game.name	Biarkan game menentukan pemfilteran anisotropik
+@nv-cache-100.desc	Ruang untuk puluhan game, tetapi ada batasnya.
+@nv-cache-100.name	Cache shader 100 GB
+@nv-cache-normal.desc	Driver sendiri yang membatasi cache.
+@nv-cache-normal.name	Ukuran cache shader normal
+@nv-cap-120.desc	Untuk layar 120 Hz ke atas.
+@nv-cap-120.name	Batasi frame di 120
+@nv-cap-60.desc	Kartu lebih dingin dan senyap, cukup untuk game yang lebih lambat.
+@nv-cap-60.name	Batasi frame di 60
+@nv-cap-off.desc	Game menggambar frame sebanyak yang ia bisa.
+@nv-cap-off.name	Tanpa batas frame rate
+@nv-frame-cap.breaks	Frame rate tidak melebihi refresh rate layarmu.
+@nv-frame-cap.desc	Batasnya dihitung dari layar utamamu.
+@nv-frame-cap.name	Batasi frame tepat di bawah refresh rate
+@nv-frame-cap.use	Menjaga G-SYNC tetap aktif, memendekkan antrean frame, dan membuat kartu lebih senyap.
+@nv-latency-off.desc	Game sendiri yang menentukan berapa frame disiapkan lebih dulu.
+@nv-latency-off.name	Mode latensi rendah mati
+@nv-performance.breaks	Kartu lebih panas dan memakai lebih banyak daya.
+@nv-performance.desc	Kartu grafis tidak menurunkan clock di tengah game.
+@nv-performance.name	Utamakan performa maksimum
+@nv-performance.use	Paling membantu di game ringan, saat kartu mengira pekerjaannya sedikit lalu melambat.
+@nv-power-normal.desc	Kartu melambat saat pekerjaannya sedikit.
+@nv-power-normal.name	Mode daya kembali normal
+@nv-prerendered.breaks	Frame rate bisa turun di CPU yang lambat.
+@nv-prerendered.desc	Prosesor tidak menyiapkan frame lebih dulu.
+@nv-prerendered.name	Simpan satu frame di antrean
+@nv-prerendered.use	Jeda dari mouse ke layar lebih kecil saat kartu grafis menjadi bagian paling lambat. Di game DirectX 12 dan Vulkan tidak berpengaruh.
+@nv-refresh-game.desc	Setiap game memakai pengaturannya sendiri.
+@nv-refresh-game.name	Biarkan game memilih refresh rate
+@nv-refresh.desc	Game layar penuh tidak turun ke 60 Hz.
+@nv-refresh.name	Selalu pakai refresh rate tertinggi
+@nv-refresh.use	Berguna untuk game lama yang tidak punya pilihan refresh rate.
+@nv-shader-cache.breaks	Bisa membesar sampai puluhan GB di drive Windows.
+@nv-shader-cache.desc	Shader yang sudah jadi tidak dibuang saat cache penuh.
+@nv-shader-cache.name	Cache shader tak terbatas
+@nv-shader-cache.use	Lebih sedikit sendatan di game yang kamu mainkan lagi, karena shader tidak perlu dibuat ulang.
+@nv-telemetry.desc	Driver tidak mengirim data pemakaian ke NVIDIA.
+@nv-telemetry.name	Matikan telemetri NVIDIA
+@nv-texture-normal.desc	Apa yang dipilih NVIDIA untuk setiap kartu.
+@nv-texture-normal.name	Pemfilteran tekstur normal
+@nv-texture-sharp.breaks	Memakan beberapa persen frame rate di kartu lama.
+@nv-texture-sharp.desc	Tekstur paling bersih.
+@nv-texture-sharp.name	Filter tekstur untuk kualitas
+@nv-texture.breaks	Tanah dan dinding di kejauhan tampak sedikit lebih buruk.
+@nv-texture.desc	Kualitas pemfilteran tekstur menjadi Performa tinggi.
+@nv-texture.name	Filter tekstur untuk kecepatan
+@nv-texture.use	Beberapa persen di kartu lama, nyaris nol di kartu baru.
+@nv-threaded.desc	Driver membagi pekerjaan ke beberapa core.
+@nv-threaded.name	Paksa optimasi thread di OpenGL
+@nv-threaded.use	Hanya berarti di game OpenGL seperti Minecraft Java dan di emulator lama.
+@nv-threads-auto.desc	Driver menentukan untuk tiap game.
+@nv-threads-auto.name	Thread OpenGL otomatis
+@nv-threads-off.desc	Layak dicoba jika game OpenGL tersendat atau macet.
+@nv-threads-off.name	Matikan optimasi thread
+@nv-vsync-fast.breaks	Gerakan bisa tampak tidak rata di frame rate rendah.
+@nv-vsync-fast.desc	Tanpa gambar robek dan jeda kecil saat frame jauh lebih banyak dari yang ditampilkan layar.
+@nv-vsync-fast.name	Pakai Fast Sync
+@nv-vsync-game.desc	Setiap game memakai pengaturannya sendiri.
+@nv-vsync-game.name	Biarkan game menentukan VSync
+@nv-vsync-off.breaks	Gambar bisa robek di adegan cepat.
+@nv-vsync-off.desc	Frame langsung ke layar tanpa menunggu.
+@nv-vsync-off.name	Matikan VSync
+@nv-vsync-off.use	Jeda input terkecil, pilihan umum untuk game tembak-menembak.
+@nv-vsync-on.breaks	Gerakan mouse terasa terlambat, kecuali dipakai bersama G-SYNC dan batas frame.
+@nv-vsync-on.desc	Tidak ada gambar robek di game mana pun.
+@nv-vsync-on.name	Aktifkan VSync
+@office-copilot.desc	Tombol di Word, Excel, PowerPoint, dan OneNote hilang.
+@office-copilot.name	Matikan Copilot di Office
+@office-telemetry.desc	Word, Excel, dan lainnya tidak mengirim data pemakaian.
+@office-telemetry.name	Matikan telemetri Office
+@online-speech.breaks	Mengetik dengan suara lewat Win+H berhenti berfungsi.
+@online-speech.desc	Suaramu tidak dikirim ke server Microsoft.
+@online-speech.name	Berhenti mengirim suara ke cloud
+@paint-ai.breaks	Tombol penghapus latar belakang juga hilang.
+@paint-ai.desc	Cocreator, isian generatif, dan penghapusan objek hilang.
+@paint-ai.name	Matikan AI di Paint
+@password-reveal.desc	Ikon mata hilang dari kotak kata sandi Windows.
+@password-reveal.name	Sembunyikan tombol tampilkan kata sandi
+@pcie-link.desc	Koneksi ke kartu grafis dan SSD tetap berkecepatan penuh.
+@pcie-link.name	Matikan penghematan daya PCI Express
+@pcie-link.use	Menghilangkan jeda singkat saat koneksi bangun. Di beberapa motherboard juga mengatasi macet acak.
+@photo-viewer.desc	Penampil ringan dari Windows 7 muncul di Buka dengan.
+@photo-viewer.name	Kembalikan Windows Photo Viewer
+@plan-balanced.desc	Bawaan Windows, memperlambat prosesor saat pekerjaannya sedikit.
+@plan-balanced.name	Kembali ke paket daya Seimbang
+@plan-balanced.use	Pilihan paling senyap dan dingin untuk sehari-hari.
+@plan-high.breaks	Memakai lebih banyak daya, baterai laptop lebih cepat habis.
+@plan-high.desc	Prosesor menjaga clock-nya tetap tinggi dan tidak melambat di sela tugas.
+@plan-high.name	Pakai paket daya Performa tinggi
+@plan-high.use	Rencana seimbang menurunkan clock dan menaikkannya saat perlu. Jeda singkat itu hilang. Di PC baru manfaatnya kecil, di PC lama lebih besar.
+@plan-ultimate.breaks	Memakai lebih banyak daya dan panas bahkan saat menganggur.
+@plan-ultimate.desc	Rencana tersembunyi untuk workstation, komponennya tidak pernah tidur.
+@plan-ultimate.name	Pakai paket daya Performa terbaik
+@plan-ultimate.use	Satu tingkat di atas performa tinggi. Beda keduanya biasanya terlalu kecil untuk diukur di game.
+@pointer-black.desc	Lebih mudah dilihat di halaman putih. Sudah ada di Windows.
+@pointer-black.name	Penunjuk mouse hitam
+@pointer-inverted.desc	Hitam di atas putih, putih di atas hitam.
+@pointer-inverted.name	Penunjuk mouse yang membalik warna
+@power-throttling.breaks	Baterai laptop lebih cepat habis.
+@power-throttling.desc	Program di latar belakang juga bekerja dengan kecepatan penuh.
+@power-throttling.name	Matikan pembatasan daya
+@power-throttling.use	Windows memperlambat jendela yang tidak kamu pakai demi hemat daya. Berguna jika ada render, server, atau pengelola unduhan di latar belakang.
+@prefer-ipv4.desc	IPv6 tetap aktif, tetapi IPv4 dicoba lebih dulu.
+@prefer-ipv4.name	Utamakan IPv4
+@prefer-ipv4.use	Pada beberapa penyedia, IPv6 berjalan buruk dan situs terlambat terbuka. Jika IPv4 dicoba lebih dulu, jeda itu hilang. Tanpa masalah ini tidak ada beda.
+@previous-start.breaks	Eksperimental. Berhenti berfungsi begitu Microsoft menghapus tata letak lama.
+@previous-start.desc	Tampilan lama menggantikan Start baru yang satu halaman.
+@previous-start.name	Kembali ke tata letak Start sebelumnya
+@print-screen.desc	Tombolnya tidak membuka Snipping Tool. Win+Shift+S tetap membukanya.
+@print-screen.name	Print Screen menyalin seluruh layar
+@program-inventory.desc	Daftar program terpasang tidak dikirim ke Microsoft, perekam langkah dimatikan.
+@program-inventory.name	Matikan inventaris program
+@recall.desc	Layarmu tidak difoto dan tidak disimpan.
+@recall.name	Matikan Recall
+@recent-files.desc	File dan folder yang kamu buka tidak terlihat di halaman Beranda.
+@recent-files.name	Jangan tampilkan file terbaru di Explorer
+@remote-assistance.desc	Tidak perlu terbuka jika kamu tidak memakainya. Desktop Jarak Jauh tidak terpengaruh.
+@remote-assistance.name	Matikan Bantuan Jarak Jauh
+@remote-desktop.breaks	Jika kamu terhubung ke PC ini dari tempat lain dengan Remote Desktop, itu berhenti.
+@remote-desktop.desc	Tidak ada yang bisa terhubung ke PC ini lewat Desktop Jarak Jauh.
+@remote-desktop.name	Biarkan Remote Desktop mati
+@reserved-storage.breaks	Pembaruan Windows bisa gagal dipasang saat disk penuh.
+@reserved-storage.desc	Membebaskan sekitar 7 GB di disk.
+@reserved-storage.name	Lepaskan penyimpanan cadangan
+@reserved-storage.use	Windows menyisihkan ruang untuk pembaruan dan ruang itu terlihat terpakai. Membebaskannya mengembalikannya. Berguna di drive kecil seperti 128 GB.
+@rgb-lights.desc	Program bawaan keyboard atau mouse tetap memegang kendali.
+@rgb-lights.name	Jangan biarkan Windows mengatur lampu RGB
+@s3-sleep.breaks	Jika BIOS-mu tidak mendukung S3, PC tidak akan bangun dari tidur.
+@s3-sleep.desc	Tidur biasa dipakai sebagai ganti Modern Standby.
+@s3-sleep.name	Paksa tidur S3 lama
+@scroll-bars.desc	Tidak mengecil dan tidak menghilang.
+@scroll-bars.name	Selalu tampilkan bilah gulir
+@search-box-hidden.desc	Pencarian tetap berfungsi saat kamu menekan Win dan mengetik.
+@search-box-hidden.name	Sembunyikan kotak pencarian
+@search-box-icon.desc	Kaca pembesar kecil menggantikan kotak yang besar.
+@search-box-icon.name	Tampilkan pencarian sebagai ikon saja
+@search-highlights.desc	Gambar harian dan tren di kotak pencarian hilang.
+@search-highlights.name	Matikan sorotan pencarian
+@search-webview.breaks	Eksperimental. Pembaruan Windows berikutnya bisa mengurungkannya atau merusak pencarian.
+@search-webview.desc	Sakelar fitur Microsoft yang tersembunyi, tanpa dokumentasi.
+@search-webview.name	Matikan WebView2 di pencarian
+@settings-home.desc	Pengaturan langsung terbuka di halaman Sistem.
+@settings-home.name	Sembunyikan beranda Pengaturan
+@settings-suggestions.desc	Aplikasi Pengaturan tidak menampilkan iklan.
+@settings-suggestions.name	Matikan saran di Pengaturan
+@settings-sync.breaks	Pengaturanmu tidak ikut ke PC baru.
+@settings-sync.desc	Tema, bahasa, dan kata sandi tidak dikirim ke akunmu.
+@settings-sync.name	Matikan sinkronisasi pengaturan
+@share-suggestions.desc	Aplikasi yang tidak terpasang tidak terlihat di daftar Bagikan.
+@share-suggestions.name	Matikan saran Bagikan
+@shortcut-arrow.desc	Pintasan terlihat seperti ikon programnya sendiri.
+@shortcut-arrow.name	Hapus panah dari pintasan
+@shortcut-suffix.desc	Pintasan baru hanya memakai nama programnya.
+@shortcut-suffix.name	Jangan tambahkan kata Pintasan ke nama
+@sign-in-blur.desc	Latar layar kata sandi terlihat tajam.
+@sign-in-blur.name	Pertajam layar masuk
+@sign-in-picture.desc	Gambarnya hilang, warna aksenmu memenuhi layar.
+@sign-in-picture.name	Warna polos di layar masuk
+@silent-app-installs.desc	Aplikasi iklan seperti Candy Crush tidak muncul sendiri.
+@silent-app-installs.name	Blokir instalasi aplikasi diam-diam
+@sleep-network.breaks	Unduhan dan notifikasi berhenti selama tidur.
+@sleep-network.desc	Lebih sedikit panas di tas dan pemakaian baterai di Modern Standby.
+@sleep-network.name	Putuskan jaringan selama tidur
+@sleep-network.use	Di Modern Standby, PC tidur dengan jaringan menyala dan sesekali bangun. Tanpa jaringan, tas tidak sepanas itu dan baterai lebih awet semalaman.
+@sleep-never.breaks	PC tetap menyala sampai kamu mematikannya.
+@sleep-never.desc	Unduhan dan render yang lama tidak terputus. Layar tetap padam.
+@sleep-never.name	Jangan pernah tidur sendiri
+@snap-layouts.desc	Gambar tata letak tidak muncul di bawah penunjuk.
+@snap-layouts.name	Matikan tata letak tombol maksimalkan
+@snap-suggestions.desc	Saat kamu menempelkan jendela, tidak ditanya soal jendela lain.
+@snap-suggestions.name	Matikan saran snap
+@spotlight-icon.desc	Ikon “Pelajari selengkapnya tentang gambar ini” hilang.
+@spotlight-icon.name	Sembunyikan ikon Spotlight di desktop
+@start-all-grid.desc	Aplikasi tersusun dalam kisi menurut abjad.
+@start-all-grid.name	Tampilkan Semua aplikasi sebagai kisi
+@start-all-hidden.breaks	Kamu harus mencari untuk membuka aplikasi yang tidak disematkan.
+@start-all-hidden.desc	Hanya yang kamu sematkan yang ada di Start.
+@start-all-hidden.name	Sembunyikan bagian Semua aplikasi
+@start-all-list.desc	Aplikasi tersusun dalam daftar klasik.
+@start-all-list.name	Tampilkan Semua aplikasi sebagai daftar
+@start-all-pins.desc	Start terbuka dengan semua aplikasi yang disematkan, bukan dua baris.
+@start-all-pins.name	Selalu tampilkan semua yang disematkan
+@start-folders.desc	Dua ikon kecil di bawah Start. Menggantikan folder lain yang kamu pilih di sana.
+@start-folders.name	Pengaturan dan Explorer di sebelah tombol daya
+@start-hibernate.desc	Menyimpan pekerjaanmu ke disk dan tidak memakai daya. Hibernasi harus aktif.
+@start-hibernate.name	Tampilkan Hibernasi di menu daya
+@start-more-pins.desc	Bagian yang disematkan membesar, yang disarankan mengecil.
+@start-more-pins.name	Tampilkan lebih banyak aplikasi tersemat
+@start-most-used.desc	Start tidak lagi menampilkan yang paling sering kamu buka.
+@start-most-used.name	Sembunyikan aplikasi paling sering dipakai
+@start-phone-panel.desc	Bagian Hubungkan ke Ponsel di samping tidak ditampilkan.
+@start-phone-panel.name	Matikan panel ponsel di Start
+@start-recently-added.desc	Instalasi baru tidak lagi terlihat di atas.
+@start-recently-added.name	Sembunyikan aplikasi yang baru ditambahkan
+@start-recommended.breaks	Supaya bekerja di Pro dan Home, Windows diberi tahu bahwa ini PC sekolah.
+@start-recommended.desc	Lebih banyak ruang untuk aplikasi yang disematkan.
+@start-recommended.name	Sembunyikan bagian Direkomendasikan
+@start-site-suggestions.desc	Situs dari riwayat browser tidak disarankan.
+@start-site-suggestions.name	Matikan saran situs di Start
+@start-suggestions.desc	Aplikasi yang disarankan dan tips tidak muncul.
+@start-suggestions.name	Matikan saran Start
+@start-user-name.desc	Detail akunmu tidak terlihat saat kamu menampilkan layar.
+@start-user-name.name	Sembunyikan namamu di Start
+@startup-delay.desc	Program terbuka begitu desktop muncul.
+@startup-delay.name	Hapus jeda startup
+@startup-delay.use	Windows menahan program startup beberapa detik setelah desktop muncul. Jeda itu hilang. Di hard disk (HDD), desktop bisa terasa berat pada awalnya.
+@startup-sound.desc	Windows menyala tanpa suara.
+@startup-sound.name	Matikan suara startup
+@sticky-keys.desc	Pintasan tombol lekat tidak mengganggu game.
+@sticky-keys.name	Matikan pertanyaan Tombol Melekat
+@sticky-keys.use	Menekan Shift lima kali memunculkan pertanyaan yang mengecilkan game. Itu sebabnya kamu terlempar ke desktop di game yang memakai Shift untuk lari.
+@storage-sense.desc	Windows tidak menghapus file sementara dengan sendirinya.
+@storage-sense.name	Matikan Sensor Penyimpanan
+@storage-sense.use	Saat disk penuh, Windows bisa diam-diam mengosongkan file sementara dan Recycle Bin. Tanpa ini kamu yang menentukan apa yang dihapus. Tidak menambah kecepatan.
+@store-search.desc	Aplikasi yang tidak terpasang tidak terlihat di hasil pencarian.
+@store-search.name	Matikan saran Store di pencarian
+@sudo.desc	Menjalankan satu perintah sebagai administrator dari terminal biasa, di jendela baru.
+@sudo.name	Aktifkan perintah sudo
+@suggested-notifications.desc	Notifikasi seperti “Aktifkan pencadangan” tidak datang.
+@suggested-notifications.name	Matikan notifikasi yang disarankan
+@svc-connection-sharing.breaks	Hotspot seluler, WSL, dan jaringan Hyper-V rusak.
+@svc-connection-sharing.desc	Layanan SharedAccess tidak berjalan.
+@svc-connection-sharing.name	Matikan berbagi koneksi
+@svc-error-reporting.desc	WerSvc tidak akan berjalan lagi.
+@svc-error-reporting.name	Matikan layanan laporan kesalahan
+@svc-fax.desc	Tidak perlu jika kamu tidak mengirim faks.
+@svc-fax.name	Matikan layanan faks
+@svc-insider.breaks	Tidak ada build baru dari saluran Insider.
+@svc-insider.desc	Tidak perlu jika kamu tidak menerima versi pratinjau.
+@svc-insider.name	Matikan layanan Insider
+@svc-inventory.desc	InventorySvc tidak berjalan bersama Windows.
+@svc-inventory.name	Tahan inventaris kompatibilitas
+@svc-inventory.use	Layanan ini sesekali memeriksa apakah program dan drivermu cocok untuk versi besar berikutnya. Saat dijeda, pemeriksaan itu tidak dilakukan ketika Windows dinyalakan.
+@svc-maps.desc	MapsBroker tidak berjalan bersama Windows.
+@svc-maps.name	Tahan layanan unduhan peta
+@svc-maps.use	Jika kamu tidak mengunduh peta offline, layanan ini tidak punya pekerjaan. Satu layanan berkurang saat Windows dinyalakan, jangan harap beda yang terasa.
+@svc-media-sharing.desc	Musikmu tidak dibagikan di jaringan.
+@svc-media-sharing.name	Matikan berbagi jaringan Media Player
+@svc-offline-files.desc	Hanya dipakai di jaringan perusahaan.
+@svc-offline-files.name	Matikan file offline
+@svc-print.breaks	Pencetakan berhenti, juga ke PDF.
+@svc-print.desc	Untuk PC tanpa printer.
+@svc-print.name	Matikan layanan cetak
+@svc-print.use	Membebaskan beberapa MB dan menutup layanan yang sering ditemukan celahnya.
+@svc-remote-registry.desc	Registri tidak bisa diakses lewat jaringan.
+@svc-remote-registry.name	Matikan registri jarak jauh
+@svc-retail-demo.desc	RetailDemo hanya untuk PC pajangan di toko.
+@svc-retail-demo.name	Matikan layanan demo toko
+@svc-search.breaks	Pencarian di Start dan Explorer jadi jelas lebih lambat.
+@svc-search.desc	Disk dan prosesor tidak memindai file di latar belakang.
+@svc-search.name	Matikan indeks pencarian
+@svc-search.use	Windows terus memindai isi file agar pencarian cepat. Mematikannya meringankan disk lambat dan prosesor lama, tetapi pencarian jadi lebih lambat.
+@svc-sysmain.breaks	Tidak ada bedanya di SSD, program mungkin lebih lambat saat pertama dibuka.
+@svc-sysmain.desc	Bisa menghilangkan pemakaian hard disk (HDD) yang terus 100 persen.
+@svc-sysmain.name	Matikan SysMain
+@svc-sysmain.use	SysMain memuat program yang sering kamu pakai ke RAM lebih dulu. Di hard disk, pembacaan ini bisa menyita seluruh disk. Di SSD, mematikannya tidak ada manfaatnya.
+@svc-telemetry.desc	DiagTrack adalah layanan yang mengumpulkan dan mengirim data.
+@svc-telemetry.name	Hentikan layanan telemetri
+@svc-telemetry.use	Tanpa layanan ini, pengumpulan yang kadang menyibukkan disk dan internet berakhir. Beda kecepatannya kecil, manfaat sebenarnya adalah privasi.
+@svc-xbox.breaks	Game Pass, Minecraft, dan game dengan login Xbox tidak bisa dibuka.
+@svc-xbox.desc	Empat layanan sekaligus: masuk, simpanan game, jaringan, aksesori.
+@svc-xbox.name	Matikan layanan Xbox
+@svc-xbox.use	Layanan ini biasanya hanya berjalan saat game Xbox terbuka. Di RAM tidak akan terasa, ini untuk orang yang tidak mau layanan berlebih.
+@svchost-grouping.breaks	Jika satu layanan crash, layanan lain di prosesnya ikut crash.
+@svchost-grouping.desc	Lebih sedikit baris svchost di Task Manager, sedikit RAM bebas.
+@svchost-grouping.name	Gabungkan layanan ke satu proses
+@svchost-grouping.use	Di PC dengan RAM lebih dari 3,5 GB, Windows memberi setiap layanan prosesnya sendiri. Pengelompokan memendekkan daftar dan membebaskan paling banyak beberapa ratus MB, kecepatan tidak berubah.
+@tailored-experiences.desc	Microsoft tidak membuat tips dan iklan dari data diagnostik.
+@tailored-experiences.name	Matikan saran yang disesuaikan
+@task-ceip.desc	Tugas terjadwal yang mengumpulkan data berhenti.
+@task-ceip.name	Matikan tugas pengalaman pelanggan
+@task-compatibility.desc	CompatTelRunner, yang kadang membebani prosesor, tidak berjalan.
+@task-compatibility.name	Matikan pemindaian kompatibilitas
+@task-compatibility.use	Sekali sehari CompatTelRunner memindai programmu dan menulis laporan, lalu pemakaian disk dan prosesor melonjak. Tanpa tugas ini tidak ada perlambatan mendadak.
+@task-disk-diagnostics.desc	Data disk tidak dikirim ke Microsoft. Pemeriksaan disk sendiri tetap berjalan.
+@task-disk-diagnostics.name	Berhenti mengirim diagnostik disk
+@task-error-reports.desc	Laporan yang tertunda tidak dikirim belakangan.
+@task-error-reports.name	Matikan laporan kesalahan dalam antrean
+@task-feedback.desc	Tugas DmClient tidak berjalan.
+@task-feedback.name	Matikan tugas umpan balik
+@task-maps.desc	Pengingat peta offline tidak datang.
+@task-maps.name	Matikan notifikasi peta
+@task-view.desc	Win+Tab tetap berfungsi.
+@task-view.name	Sembunyikan tombol Tampilan tugas
+@taskbar-badges.desc	Jumlah yang belum dibaca tidak lagi terlihat di taskbar.
+@taskbar-badges.name	Sembunyikan angka di ikon
+@taskbar-combine-full.desc	Jendela tetap terpisah sampai taskbar penuh.
+@taskbar-combine-full.name	Gabungkan jendela saat taskbar penuh
+@taskbar-corner.desc	Ujung kanan taskbar menyembunyikan semua jendela, seperti di Windows 10.
+@taskbar-corner.name	Klik pojok untuk menampilkan desktop
+@taskbar-end-task.desc	Menutup program yang macet tanpa Task Manager.
+@taskbar-end-task.name	Tambah Akhiri tugas ke klik kanan
+@taskbar-flashing.desc	Aplikasi yang meminta sesuatu tidak berkedip di taskbar.
+@taskbar-flashing.name	Ikon jangan berkedip meminta perhatian
+@taskbar-left.desc	Tombol Start kembali ke tempat lamanya.
+@taskbar-left.name	Ratakan ikon ke kiri
+@taskbar-never-combine.desc	Setiap jendela terlihat terpisah, lengkap dengan judul.
+@taskbar-never-combine.name	Jangan gabungkan jendela
+@taskbar-one-screen.desc	Monitor lain tidak menampilkannya.
+@taskbar-one-screen.name	Tampilkan taskbar hanya di layar utama
+@taskbar-other-combine.desc	Jendela terpisah dan berjudul juga di monitor lain.
+@taskbar-other-combine.name	Jangan gabungkan jendela di layar lain
+@taskbar-own-screen.desc	Dengan beberapa monitor, setiap taskbar menampilkan jendelanya sendiri.
+@taskbar-own-screen.name	Ikon tetap di layar jendelanya
+@taskbar-pen-keyboard.desc	Kedua fitur tetap berfungsi, hanya ikonnya yang hilang.
+@taskbar-pen-keyboard.name	Sembunyikan tombol pena dan keyboard sentuh
+@taskbar-share.desc	Tombol berbagi di atas pratinjau hilang saat panggilan.
+@taskbar-share.name	Jangan bagikan jendela dari taskbar
+@taskbar-small.desc	Lebih banyak ikon muat, tinggi taskbar tidak berubah.
+@taskbar-small.name	Pakai ikon taskbar lebih kecil
+@taskbar-thin.desc	Tombol kecil, lebih banyak ruang untuk jendela.
+@taskbar-thin.name	Buat taskbar lebih tipis
+@telemetry.breaks	Jika kamu di saluran Insider, build pratinjau baru berhenti datang.
+@telemetry.desc	Di Home dan Pro tidak bisa dimatikan sepenuhnya, Windows hanya mengirim data wajib.
+@telemetry.name	Kurangi telemetri ke minimum
+@teredo-off.breaks	Obrolan grup bisa rusak di game Xbox lama.
+@teredo-off.desc	Mematikan terowongan IPv6 lama.
+@teredo-off.name	Matikan Teredo
+@teredo-off.use	Teredo adalah jembatan lama untuk jaringan tanpa IPv6. Mematikannya tidak menambah kecepatan, tetapi menutup satu jalan keluar.
+@transparency.desc	Membantu di kartu grafis yang lemah.
+@transparency.name	Matikan transparansi
+@transparency.use	Kartu grafis terus menghitung efek buram di belakang taskbar dan menu. Di grafis terintegrasi jendela jadi sedikit lebih mulus, di kartu terpisah tidak ada beda.
+@tray-all.desc	Tidak ada yang tersembunyi di balik panah.
+@tray-all.name	Selalu tampilkan semua ikon di dekat jam
+@typing-data.desc	Teks yang diketik tidak dikumpulkan dan tidak dikirim untuk kamus pribadi.
+@typing-data.name	Berhenti mengumpulkan yang kamu ketik
+@update-deferral.breaks	Fitur Windows baru datang terlambat.
+@update-deferral.desc	Pembaruan yang bermasalah diperbaiki sebelum sampai ke kamu.
+@update-deferral.name	Tunda rilis besar 1 tahun, patch 4 hari
+@update-notify.breaks	Patch keamanan juga menunggu sampai kamu mengizinkannya.
+@update-notify.desc	Windows memberi tahu soal pembaruan dan menunggumu.
+@update-notify.name	Tanya sebelum mengunduh pembaruan
+@update-off.breaks	Tidak ada patch keamanan, jadi PC makin tidak aman tiap bulan. Aplikasi Store dan fitur Windows mungkin tidak bisa dipasang. Windows bisa mengaktifkannya lagi, biarkan Pantau pembaruan aktif.
+@update-off.desc	Pembaruan tidak diunduh atau dipasang sampai kamu mengurungkannya.
+@update-off.name	Matikan Windows Update
+@update-sharing.desc	Koneksimu tidak membagikan pembaruan Windows ke orang lain.
+@update-sharing.name	Matikan berbagi pembaruan
+@update-sharing.use	PC-mu mengirim potongan pembaruan yang sudah diunduh ke PC lain. Tanpa ini kecepatan unggah tetap milikmu dan lag mendadak di game bisa berkurang.
+@usb-suspend.desc	Windows tidak memutus daya port USB yang terlihat menganggur.
+@usb-suspend.name	Jangan biarkan perangkat USB tidur
+@usb-suspend.use	Membantu saat mouse, keyboard, atau headset hilang sedetik.
+@utc-clock.breaks	Jangan disentuh tanpa dual boot, jam di PC-mu akan salah.
+@utc-clock.desc	Jam tidak lagi salah saat dual boot dengan Linux.
+@utc-clock.name	Anggap jam perangkat keras sebagai UTC
+@verbose-startup.desc	Menampilkan langkah saat ini, bukan “Harap tunggu”.
+@verbose-startup.name	Tampilkan yang terjadi selama startup
+@visual-studio-telemetry.desc	Kamu keluar dari program peningkatan.
+@visual-studio-telemetry.name	Matikan telemetri Visual Studio
+@voice-activation.desc	Aplikasi tidak mendengarkan kata pemicu di latar belakang.
+@voice-activation.name	Matikan aktivasi suara
+@volume-ducking.desc	Volume game dan musik tidak berubah saat kamu bicara di Discord.
+@volume-ducking.name	Jangan kecilkan suara lain saat panggilan
+@wallpaper-quality.desc	Windows tidak mengompres wallpaper JPEG. Pilih ulang gambarnya setelah ini.
+@wallpaper-quality.name	Wallpaper tetap kualitas penuh
+@welcome-screen.desc	Layar “Mari selesaikan penyiapan perangkat” tidak kembali.
+@welcome-screen.name	Matikan layar sambutan setelah pembaruan
+@widgets.desc	Panel berita dan cuaca hilang, proses WebView2-nya ditutup.
+@widgets.name	Matikan widget
+@widgets.use	Walau panelnya tertutup, beberapa proses WebView2 tetap tinggal di belakangnya. Mematikannya menutup proses itu dan membebaskan hingga beberapa ratus MB RAM.
+@wifi-auto-connect.desc	Tidak terhubung sendiri ke jaringan publik yang disarankan.
+@wifi-auto-connect.name	Jangan otomatis bergabung ke Wi-Fi terbuka
+@wifi-power.desc	Mematikan penghematan daya adaptor nirkabel.
+@wifi-power.name	Jalankan Wi-Fi dengan daya penuh
+@wifi-power.use	Ping lebih stabil di jaringan nirkabel. Dengan kabel tidak ada manfaatnya.
+@window-shake.desc	Pegang judul jendela lalu goyangkan. Di Windows 11 ini dimatikan.
+@window-shake.name	Goyangkan jendela untuk menyembunyikan yang lain
+@window-snapping.breaks	Tombol Win+panah juga berhenti berfungsi.
+@window-snapping.desc	Menyeret ke tepi tidak mengubah ukuran jendela.
+@window-snapping.name	Matikan snap jendela sepenuhnya
+@windows-tips.desc	Notifikasi tips saat bekerja berhenti.
+@windows-tips.name	Matikan tips Windows
+@wpbt.breaks	Perangkat lunak pelacak laptop berhenti berfungsi.
+@wpbt.desc	Program pabrikan tidak kembali setelah instalasi bersih.
+@wpbt.name	Blokir instalasi perangkat lunak dari BIOS
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Windows bersih di dalam jendela untuk mencoba file mencurigakan. Saat ditutup, semuanya terhapus.
+A few seconds	Beberapa detik
+A larger one means fewer stutters	Makin besar, makin jarang tersendat
+A newer version was already installed.	Versi yang lebih baru sudah terpasang.
+A pending update will download again.	Pembaruan yang tertunda akan diunduh lagi.
+A rule on this PC blocks it.	Aturan di PC ini memblokirnya.
+A site or an address	Situs atau alamat
+A small directory server for testing programs.	Server direktori kecil untuk menguji program.
+A wrong clock breaks sign-ins and secure sites.	Jam yang salah membuat login dan situs aman bermasalah.
+AI	AI
+AI assistant from OpenAI	Asisten AI dari OpenAI
+AI that codes in the terminal	AI yang menulis kode di terminal
+AMD	AMD
+AMD and Intel graphics settings	Pengaturan grafis AMD dan Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	Berbagi layar ASUS
+ASUS second screen	Layar kedua ASUS
+About a minute	Sekitar satu menit
+About this app	Tentang aplikasi ini
+Account name	Nama akun
+Accounts, groups and automatic sign-in	Akun, grup, dan masuk otomatis
+Acer registration form	Formulir pendaftaran Acer
+Acer support tool	Alat dukungan Acer
+Active plan	Paket daya aktif
+Adapters, IP addresses and bridges	Adaptor, alamat IP, dan jembatan
+Add	Tambah
+Add a folder	Tambah folder
+Add a game	Tambah game
+Add a program	Tambah program
+Add to the right-click menu	Tambah ke menu klik kanan
+Added	Ditambahkan
+Added by you	Ditambahkan olehmu
+Adds web results to Start search	Menambahkan hasil web ke pencarian Start
+Adds your own programs to the menu of files, folders and the desktop	Menambahkan programmu sendiri ke menu file, folder, dan desktop
+Administrator permission wasn't given.	Izin administrator tidak diberikan.
+Ads and suggestions	Iklan dan saran
+Advanced startup	Startup lanjutan
+After Explorer restarts	Setelah Explorer dimulai ulang
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Setelah format, buka daftarnya dan dapatkan kembali programmu sekaligus. Yang disimpan nama dan versi, bukan file atau pengaturanmu.
+After a restart	Setelah mulai ulang
+After signing out and in	Setelah keluar lalu masuk lagi
+Alarms, timer and focus	Alarm, timer, dan fokus
+All	Semua
+All accounts, new ones too.	Semua akun, termasuk yang baru.
+All of Microsoft's expert tools	Semua alat Microsoft untuk ahli
+Allowed programs and rules	Program dan aturan yang diizinkan
+Always	Selalu
+Amazon cloud from the terminal	Cloud Amazon dari terminal
+Android app development	Pengembangan aplikasi Android
+Animations	Animasi
+Anisotropic filtering	Pemfilteran anisotropik
+Another DNS address	Alamat DNS lain
+Another install is running. Wait for it to finish.	Instalasi lain sedang berjalan. Tunggu sampai selesai.
+Another system inside Windows	Sistem lain di dalam Windows
+Anthropic's AI assistant	Asisten AI dari Anthropic
+Anti-cheat. Games that need it won't start without it.	Anti-cheat. Game yang membutuhkannya tidak mau jalan tanpanya.
+Antivirus	Antivirus
+App	Aplikasi
+App Installer {0}	Penginstal Aplikasi {0}
+App caches	Cache aplikasi
+App path	Lokasi aplikasi
+Appearance	Tampilan
+Applied	Diterapkan
+Applied settings	Pengaturan yang diterapkan
+Apply	Terapkan
+Apply recommended	Terapkan yang disarankan
+Apply what suits that PC	Terapkan yang cocok untuk PC itu
+Apply what this PC has now	Terapkan yang dimiliki PC ini sekarang
+Apply {0} change|Apply {0} changes	Terapkan {0} perubahan
+Apply {0} setting|Apply {0} settings	Terapkan {0} pengaturan
+Applying	Menerapkan
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Aplikasi dipasang dengan WinGet, bagian Windows yang tidak ada di sini. RustDebloat bisa mengambilnya dari Microsoft. Pilihanmu tetap tersimpan.
+Apps to install	Aplikasi untuk dipasang
+Apps to remove	Aplikasi untuk dihapus
+Apps to update	Aplikasi untuk diperbarui
+Archive	Arsip
+Arranging windows	Mengatur jendela
+Ask every time	Tanya setiap kali
+Asking GitHub	Bertanya ke GitHub
+Asking Windows which features are on	Bertanya ke Windows fitur mana yang aktif
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Setiap kali dibuka, menanyakan apakah RustDebloat (GitHub) atau aplikasimu (WinGet) punya versi lebih baru. Tidak ada yang diunduh sebelum kamu minta.
+At the first sign-in	Saat pertama masuk
+Audio	Audio
+Auto	Otomatis
+Automatic	Otomatis
+Automatic registry backup	Cadangan registri otomatis
+BIOS	BIOS
+BIOS version	Versi BIOS
+Background part of Vantage	Bagian latar belakang Vantage
+Background services and scheduled tasks	Layanan latar belakang dan tugas terjadwal
+Backs up the whole PC	Mencadangkan seluruh PC
+Balanced	Seimbang
+Balanced, adjusted to this PC and to what you use on it.	Seimbang, disesuaikan dengan PC ini dan yang kamu pakai di sini.
+Battery	Baterai
+Before and after	Sebelum dan sesudah
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Sebelum dan sesudah menampilkan waktu startup dan ruang kosong. RAM dihapus karena hanya mengikuti aplikasi yang sedang terbuka
+Best picture	Gambar terbaik
+Better editing in Command Prompt	Pengetikan lebih baik di baris perintah
+Better looking folder listing	Daftar folder yang lebih cantik
+Bing Search	Pencarian Bing
+Bing Translator	Penerjemah Bing
+Black	Hitam
+Blocked, {0}	Diblokir, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Memblokir situs untuk seluruh PC tanpa ekstensi, atau memberi nama pada perangkat di rumah.
+Blocks ads and trackers by itself	Memblokir iklan dan pelacak dengan sendirinya
+Blocks ads for the whole network	Memblokir iklan di seluruh jaringan
+Blocks ads in every app	Memblokir iklan di semua aplikasi
+Blocks sites or sends a name to an address, in every browser and app	Memblokir situs atau mengarahkan nama ke alamat, di semua browser dan aplikasi
+Boost	Boost
+Boot mode	Mode boot
+Brightness for every monitor	Kecerahan setiap monitor
+Brings back the old taskbar and Start	Mengembalikan taskbar dan Start lama
+Browser caches	Cache browser
+Browser driven by the keyboard	Browser yang dikendalikan dengan keyboard
+Browser made in Vietnam	Browser dari Vietnam
+Browser registration	Pendaftaran browser
+Browser with a side panel	Browser dengan bilah samping
+Browser with an AI assistant	Browser dengan asisten AI
+Browser with built-in notes	Browser dengan catatan bawaan
+Browsers	Browser
+Browses folders in the terminal	Menjelajahi folder di terminal
+Build	Build
+Building the ISO	Membuat ISO
+Builds .NET programs	Membangun aplikasi .NET
+Builds C and C++ projects	Membangun proyek C dan C++
+Builds an install ISO with your account, choices and settings in it	Membuat ISO instalasi berisi akun, pilihan, dan pengaturanmu
+Builds and runs Java programs	Membangun dan menjalankan program Java
+Builds websites from text	Membuat situs web dari teks
+Burns disc images	Membakar citra disk
+Business reports	Laporan bisnis
+C and C++ editor	Editor untuk C dan C++
+C# and game code editor	Editor untuk C# dan kode game
+CPU	CPU
+Calculator	Kalkulator
+Calendar	Kalender
+Calendar linked to Notion	Kalender yang terhubung dengan Notion
+Calendars and tasks in one place	Kalender dan tugas di satu tempat
+Camera	Kamera
+Camera effects	Efek kamera
+Can be installed	Bisa dipasang
+Can be restored from the Recycle Bin.	Bisa dipulihkan dari Recycle Bin.
+Can block key combinations such as Ctrl+Alt+Del.	Bisa memblokir kombinasi tombol seperti Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Bisa membatasi prosesor, RAM, dan jaringannya sendiri
+Can throw away every change on the disk at each restart.	Bisa membuang semua perubahan di disk setiap mulai ulang.
+Can't be measured without administrator rights	Tidak bisa diukur tanpa hak administrator
+Can't be removed	Tidak bisa dihapus
+Cancel	Batal
+Cancel the restart	Batalkan mulai ulang
+Cancelled	Dibatalkan
+Cancelling	Membatalkan
+Card games with ads	Game kartu dengan iklan
+Catppuccin	Catppuccin
+Caution	Hati-hati
+Changing them	Cara mengubahnya
+Channels for work teams	Kanal untuk tim kerja
+Charts and reports from data	Grafik dan laporan dari data
+Chat	Obrolan
+Chat and calls	Obrolan dan panggilan
+Chat on the open Matrix network	Obrolan di jaringan terbuka Matrix
+Chat that runs over e-mail	Obrolan yang berjalan lewat email
+Chat without any user ID	Obrolan tanpa identitas apa pun
+Check RustDebloat now	Periksa RustDebloat sekarang
+Check for updates	Periksa pembaruan
+Check the Windows drive	Periksa drive Windows
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Item yang dicentang akan dihapus. Folder masuk ke Recycle Bin, dan entri registri dicadangkan dulu.
+Checking	Memeriksa
+Checking system files	Memeriksa file sistem
+Checking the Windows image	Memeriksa image Windows
+Checking {0}	Memeriksa {0}
+Checks and formats Python code	Memeriksa dan merapikan kode Python
+Checks and formats web code	Memeriksa dan merapikan kode web
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Memeriksa image Windows dengan DISM, memperbaikinya dari Windows Update jika rusak, lalu memeriksa setiap file sistem dengan SFC. File dan programmu sendiri tidak disentuh.
+Checks your English writing	Memeriksa tulisan bahasa Inggrismu
+Choose	Pilih
+Choose your language	Pilih bahasamu
+Chromium compiled for speed	Chromium yang dibuat untuk kecepatan
+Chromium with an ad blocker	Chromium dengan pemblokir iklan
+Chromium with more tab options	Chromium dengan pengaturan tab tambahan
+Chromium without Google services	Chromium tanpa layanan Google
+Chromium-based, with a built-in translator	Berbasis Chromium, dengan penerjemah bawaan
+Clang and other compiler tools	Clang dan alat kompilator lain
+Classic Start menu	Menu Start klasik
+Classic Windows tools	Alat klasik Windows
+Classic browser for older PCs	Browser klasik untuk PC lama
+Cleaning: {0}	Membersihkan: {0}
+Cleans the disk	Membersihkan disk
+Cleanup	Pembersihan
+Cleanup finished	Pembersihan selesai
+Clear	Hapus
+Clear history	Hapus riwayat
+Clear selection	Hapus pilihan
+Clear the DNS cache	Kosongkan cache DNS
+Clear the print queue	Kosongkan antrean cetak
+Clears standby memory	Mengosongkan memori siaga
+Click a group to see what's inside and pick items one by one.	Klik sebuah grup untuk melihat isinya dan memilih item satu per satu.
+Client for Apple Music	Klien untuk Apple Music
+Client for Facebook Messenger	Klien untuk Facebook Messenger
+Client for Soulseek	Klien untuk Soulseek
+Clipboard history with tabs	Riwayat papan klip dengan tab
+Clock	Jam
+Clocks, meters and skins on the desktop	Jam, pengukur, dan tema di desktop
+Close	Tutup
+Close RustDebloat and try again.	Tutup RustDebloat lalu coba lagi.
+Close the apps first. Windows may ask for permission for each one.	Tutup dulu aplikasinya. Windows mungkin meminta izin untuk masing-masing.
+Cloud folder	Folder cloud
+Cloud folder on your own server	Folder cloud di servermu sendiri
+Cloud storage	Penyimpanan cloud
+Cloudflare's free tunnel, 1.1.1.1	Terowongan gratis Cloudflare, 1.1.1.1
+Code editor with AI	Editor kode dengan AI
+Code editor with add-ons	Editor kode dengan ekstensi
+Codecs and the media base that many programs and games use.	Codec dan dasar media yang dipakai banyak program dan game.
+Collects and sorts design files	Mengumpulkan dan menata file desain
+Collects sources for papers	Mengumpulkan sumber untuk artikel
+Colour theme	Tema warna
+Coloured prompt for every shell	Prompt berwarna untuk shell apa pun
+Colours, animations and visual effects	Warna, animasi, dan efek visual
+Command	Perintah
+Command line	Baris perintah
+Command line with tabs	Baris perintah dengan tab
+Compares files and folders	Membandingkan file dan folder
+Compilers without the editor	Kompilator tanpa editor
+Computer Management	Manajemen Komputer
+Connected adapters	Adaptor yang terhubung
+Connects to cloud PCs	Terhubung ke PC cloud
+Connects to printers by web address. Some network printers use it.	Terhubung ke printer lewat alamat web. Beberapa printer jaringan memakainya.
+Connects with .ovpn files	Terhubung dengan file .ovpn
+Contact, calendar and file shortcuts	Pintasan kontak, kalender, dan file
+Containers	Kontainer
+Containers and Kubernetes on your PC	Kontainer dan Kubernetes di PC-mu
+Containers without Docker	Kontainer tanpa Docker
+Containers, needs WSL or Hyper-V	Kontainer, perlu WSL atau Hyper-V
+Continue in background	Lanjutkan di latar belakang
+Control Panel	Control Panel
+Control another PC from afar	Mengendalikan PC lain dari jauh
+Controls Kubernetes clusters	Mengendalikan klaster Kubernetes
+Controls lights of many brands	Mengendalikan lampu dari banyak merek
+Controls processor core parking	Mengendalikan pemarkiran core prosesor
+Converts and shrinks videos	Mengonversi dan mengecilkan video
+Converts between document formats	Mengonversi format dokumen
+Converts many images at once	Mengonversi banyak gambar sekaligus
+Converts sound and video by command	Mengonversi suara dan video dengan perintah
+Converts sound files and rips CDs	Mengonversi suara dan menyalin CD
+Converts video, sound and pictures	Mengonversi video, suara, dan gambar
+Copies audio CDs without errors	Menyalin CD audio tanpa kesalahan
+Copies files between clouds	Menyalin file antarcloud
+Copies files faster and checks them	Menyalin file lebih cepat dan memeriksanya
+Copies text out of pictures	Menyalin teks dari gambar
+Copilot+ promo app	Aplikasi promosi Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall, dan tombol AI yang ditambahkan ke aplikasi
+Couldn't add the game	Game tidak bisa ditambahkan
+Couldn't build the ISO	ISO tidak bisa dibuat
+Couldn't delete	Tidak bisa dihapus
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Tidak bisa dihapus: {0}. Mungkin sedang dipakai, mulai ulang lalu cari lagi dari Riwayat.
+Couldn't look for leftovers	Sisa program tidak bisa dicari
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Titik pemulihan tidak bisa dibuat, tidak ada yang diubah. Kata Windows: {0}
+Couldn't open the Store	Store tidak bisa dibuka
+Couldn't open the folder	Folder tidak bisa dibuka
+Couldn't open the installer	Penginstal tidak bisa dibuka
+Couldn't open the page	Halaman tidak bisa dibuka
+Couldn't open the window	Jendela tidak bisa dibuka
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Folder {0} tidak bisa disiapkan. Jika bukan administrator yang membuatnya, periksa isinya lalu hapus.
+Couldn't read a value in the undo record: {0}	Nilai di catatan urungkan tidak bisa dibaca: {0}
+Couldn't read the file	File tidak bisa dibaca
+Couldn't read the undo record: {0}	Catatan urungkan tidak bisa dibaca: {0}
+Couldn't save	Tidak bisa disimpan
+Couldn't start the game	Game tidak bisa dijalankan
+Couldn't write the undo record: {0}	Catatan urungkan tidak bisa ditulis: {0}
+Crash dump	Dump crash
+Crash dumps	Dump crash
+Creates and edits fonts	Membuat dan mengedit font
+Creates and fixes subtitles	Membuat dan memperbaiki subtitle
+Cross Device Experience	Pengalaman Lintas Perangkat
+Customize	Sesuaikan
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Halaman Sesuaikan dengan 65 pengaturan baru: menu klik kanan, taskbar, Start, Explorer, dan desktop
+Customizes the right-click menu	Menyesuaikan menu klik kanan
+Cuts videos without quality loss	Memotong video tanpa kehilangan kualitas
+DJ mixing	Mixing untuk DJ
+DNS servers	Server DNS
+DNS speed	Kecepatan DNS
+DNS that blocks ads and trackers	DNS yang memblokir iklan dan pelacak
+Data Center Bridging	Data Center Bridging
+Database client	Klien basis data
+Database server	Server basis data
+Date and time	Tanggal dan waktu
+Date, number and currency formats	Format tanggal, angka, dan mata uang
+Dead entry left in the uninstall list: {0}	Entri mati yang tertinggal di daftar hapus instalan: {0}
+Debugger for Windows programs	Debugger untuk program Windows
+Default image viewer	Penampil gambar default
+Defender's tray icon. Protection stays on but you won't see its warnings.	Ikon Defender di dekat jam. Perlindungan tetap aktif, tetapi kamu tidak akan melihat peringatannya.
+Delete	Hapus
+Delete selected	Hapus yang dipilih
+Delete {0}	Hapus {0}
+Delete {0}?	Hapus {0}?
+Deletes files beyond recovery	Menghapus file sampai tidak bisa dipulihkan
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Menghapus ikon dan gambar mini yang tersimpan. Windows menggambarnya lagi saat kamu membuka folder.
+Deleting	Menghapus
+Deleting leftovers	Menghapus sisa program
+Deleting {0} leftovers	Menghapus sisa {0}
+Delivery Optimization cache	Cache Optimasi Pengiriman
+Dell drivers and support	Driver dan dukungan Dell
+Dell software delivery	Pengiriman perangkat lunak Dell
+Design	Desain
+Designs circuit boards	Mendesain papan sirkuit
+Designs from ready templates	Desain dari templat siap pakai
+Desktop	Desktop
+Desktop shortcut	Pintasan desktop
+Detailed task manager	Pengelola tugas terperinci
+Developer	Pengembangan
+Develops raw photos	Mengolah foto RAW
+Device Manager	Device Manager
+Devices and Printers	Perangkat dan Printer
+Different DNS servers for apps	Server DNS berbeda untuk tiap aplikasi
+Digital painting	Lukisan digital
+DirectPlay	DirectPlay
+Discontinued chat app	Aplikasi obrolan yang dihentikan
+Disk	Disk
+Disk Management	Manajemen Disk
+Disk cleanup can't be undone.	Pembersihan disk tidak bisa diurungkan.
+Disk image	Image disk
+Disk space	Ruang disk
+Disk use as coloured blocks	Pemakaian disk sebagai blok warna
+Disks, users, events and tasks in one window	Disk, pengguna, peristiwa, dan tugas dalam satu jendela
+Document	Dokumen
+Documents	Dokumen
+Documents from text, simpler than LaTeX	Dokumen dari teks, lebih mudah dari LaTeX
+Documents, tables and slides	Dokumen, lembar kerja, dan slide
+Don't have one?	Belum punya?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Diunduh dari penerbitnya, diperiksa, lalu dipasang menimpa yang lama. Tutup dulu aplikasinya.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Diunduh dari penerbitnya, diperiksa, lalu dipasang tanpa pertanyaan. Windows mungkin meminta izin.
+Downloaded update files	File pembaruan yang sudah diunduh
+Downloading {0}	Mengunduh {0}
+Downloads	Unduhan
+Downloads and chats with local AI models	Mengunduh model AI lokal dan mengobrol dengannya
+Downloads many files from hosting sites	Mengunduh banyak file dari situs berbagi
+Downloads videos from the command line	Mengunduh video dari baris perintah
+Dracula	Dracula
+Drawing and simple editing	Menggambar dan penyuntingan sederhana
+Drawing without distractions	Menggambar tanpa gangguan
+Draws diagrams offline	Menggambar diagram tanpa internet
+Draws graphs from text	Menggambar graf dari teks
+Drive health and temperature	Kesehatan dan suhu drive
+Driver default	Default
+Driver for Wacom tablets	Driver untuk tablet Wacom
+Driver for many drawing tablets	Driver untuk banyak tablet gambar
+Driver settings for all games, the same ones as in AMD Software	Pengaturan driver untuk semua game, sama dengan yang ada di AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Pengaturan driver untuk semua game, sama dengan yang ada di Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Pengaturan driver untuk semua game, sama dengan yang ada di NVIDIA Control Panel
+Driver. If you remove it, its hardware may not work properly.	Driver. Jika dihapus, perangkat kerasnya mungkin tidak berfungsi dengan baik.
+Drivers and hardware	Driver dan perangkat keras
+Drivers and runtimes	Driver dan runtime
+During setup	Saat instalasi
+E-book library and converter	Pustaka dan pengonversi e-book
+E-mail for several accounts	Email untuk beberapa akun
+E-mail, calendar and contacts	Email, kalender, dan kontak
+Each one says what it does and asks before it starts	Masing-masing menjelaskan fungsinya dan bertanya sebelum mulai
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Versi awal tanpa tanda tangan, Windows mungkin memperingatkan. Menggantikan taskbar sampai kamu keluar.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Versi awal tanpa tanda tangan. Mematikan Windows Search, menyembunyikan taskbar, dan bisa menggantikan Explorer. Buat titik pemulihan dulu.
+Easier control of the Windows firewall	Pengaturan firewall Windows yang lebih mudah
+Echo, daytime and similar test services.	Echo, daytime, dan layanan uji serupa.
+Edge isn't installed	Edge tidak terpasang
+Edit	Edit
+Editor for R	Editor untuk R
+Editor for the terminal	Editor untuk terminal
+Edits and converts PDFs	Mengedit dan mengonversi PDF
+Edits images from the command line	Mengedit gambar dari baris perintah
+Edits the tags of music files	Mengedit tag file musik
+Empty command	Perintah kosong
+Encrypted backups to the cloud	Cadangan terenkripsi ke cloud
+Encrypted chat and calls	Obrolan dan panggilan terenkripsi
+Encrypted cloud storage	Penyimpanan cloud terenkripsi
+Encrypted e-mail	Email terenkripsi
+Encrypted mail app	Aplikasi email terenkripsi
+Encrypted notes	Catatan terenkripsi
+Encrypted passwords and mail aliases	Kata sandi dan alias email terenkripsi
+Encrypts cloud folders	Mengenkripsi folder cloud
+Encrypts drives and folders	Mengenkripsi disk dan folder
+Encrypts files and e-mail	Mengenkripsi file dan email
+Encrypts single files	Mengenkripsi file satu per satu
+End-to-end encrypted messages and calls	Pesan dan panggilan terenkripsi ujung ke ujung
+Engine for 2D games	Mesin untuk game 2D
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Memperbesar gambar dengan AI
+Environments for any language	Lingkungan untuk setiap bahasa
+Error and warning records of Windows	Catatan kesalahan dan peringatan Windows
+Errors on {0} were found and fixed	Kesalahan di {0} ditemukan dan diperbaiki
+Event Viewer	Event Viewer
+Every background service and how it starts	Semua layanan latar belakang dan cara mulainya
+Every program in the list is already on this PC.	Semua program di daftar sudah ada di PC ini.
+Every sensor in the PC	Semua sensor di PC
+Everyone	Semua orang
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Semua dari Ringan, ditambah Copilot, widget, dan aplikasi bawaan ikut dihapus.
+Everything in it is already applied or doesn't exist on this PC.	Semua isinya sudah diterapkan atau tidak ada di PC ini.
+Everything in this selection is already applied.	Semua di pilihan ini sudah diterapkan.
+Everything that starts with Windows	Semua yang berjalan bersama Windows
+Everything waiting to be printed is deleted.	Semua yang menunggu dicetak akan dihapus.
+Experimental browser engine written in Rust	Mesin browser eksperimental dengan Rust
+Explorer must restart for the taskbar changes, open folders will close.	Explorer harus dimulai ulang untuk perubahan taskbar, folder yang terbuka akan ditutup.
+Explorer restarts and open folders close.	Explorer dimulai ulang dan folder yang terbuka ditutup.
+Explorer's image previews. Rebuilt when needed.	Pratinjau gambar Explorer. Dibuat lagi saat diperlukan.
+Export	Ekspor
+Family	Keluarga
+Fast	Cepat
+Fast JavaScript runtime	Lingkungan JavaScript yang cepat
+Fast VPN tunnel to your own server	Terowongan VPN cepat ke servermu
+Fast code editor written in Rust	Editor kode cepat dengan Rust
+Fast remote desktop for games	Desktop jarak jauh cepat untuk game
+Faster downloads	Unduhan lebih cepat
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Berbagi file lebih cepat dengan kartu server RDMA. Tidak ada gunanya di PC rumahan.
+Features and repair	Fitur dan perbaikan
+Feedback Hub	Hub Umpan Balik
+Fewer frames while nothing moves	Lebih sedikit frame saat tidak ada yang bergerak
+File	File
+File Explorer	File Explorer
+File list, left pane and what opens first	Daftar file, panel kiri, dan yang dibuka pertama
+File manager in the terminal	Pengelola file di terminal
+File manager with columns	Pengelola file dengan kolom
+File manager with four panels	Pengelola file dengan empat panel
+File manager with tabs	Pengelola file dengan tab
+File manager with tabs and panes	Pengelola file dengan tab dan panel
+File manager with two panels	Pengelola file dengan dua panel
+File or link type	Jenis file atau tautan
+Files	File
+Files games compile for your graphics card.	File yang dikompilasi game untuk kartu grafismu.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	File di folder ini tidak bisa diubah: {0} Pindahkan RustDebloat.exe ke folder lain lalu coba lagi.
+Files on a server over SFTP	File di server lewat SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	File yang menumpuk dari Discord, Steam, dan aplikasi serupa. Kamu tetap masuk.
+Files you deleted that still take up space.	File yang sudah kamu hapus tetapi masih memakan ruang.
+Files you downloaded. None are selected for you, you tick them one by one.	File yang kamu unduh. Tidak ada yang dipilihkan, kamu centang satu per satu.
+Films and series gathered in one place	Film dan serial di satu tempat
+Find leftovers	Cari sisa program
+Finds Intel driver updates	Menemukan pembaruan driver Intel
+Finds and changes code by structure	Menemukan dan mengubah kode menurut strukturnya
+Finds and fixes music tags by itself	Menemukan dan memperbaiki tag musik sendiri
+Finds anything in the terminal	Menemukan apa pun di terminal
+Finds damaged system files and puts healthy copies back.	Mencari file sistem yang rusak dan mengembalikan salinan yang sehat.
+Finds duplicate files	Menemukan file ganda
+Finds files as you type	Menemukan file saat kamu mengetik
+Finds files with a short command	Menemukan file dengan perintah singkat
+Finds missing drivers	Menemukan driver yang kurang
+Finds what makes sound crackle	Menemukan penyebab suara berderak
+Finds where a connection slows down	Menemukan di mana koneksi melambat
+Firefox for older Windows versions	Firefox untuk versi Windows lama
+Firefox with extra tools for web developers	Firefox dengan alat untuk pengembang web
+Firefox with slower, long-term updates	Firefox dengan pembaruan jarang dan jangka panjang
+Firefox with telemetry removed	Firefox tanpa telemetri
+Firefox-based, blocks trackers	Berbasis Firefox, memblokir pelacak
+Firefox-based, keeps older add-ons working	Berbasis Firefox, mendukung add-on lama
+Firefox-based, with side panels and workspaces	Berbasis Firefox, dengan panel samping dan ruang
+Firefox-based, with vertical tabs	Berbasis Firefox, dengan tab vertikal
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Alamat IP tetap dihapus dan program VPN mungkin harus dipasang ulang.
+Flash cards for memorising	Kartu hafalan
+Folder	Folder
+Folders	Folder
+Food	Makanan
+For Minecraft Java and old emulators	Untuk Minecraft Java dan emulator lama
+For Start or Explorer search that misses files.	Untuk pencarian Start atau Explorer yang melewatkan file.
+For Terraria-era games	Untuk game seangkatan Terraria
+For a document that is stuck and blocks the printer.	Untuk dokumen macet yang menghalangi printer.
+For a site that moved but still opens the old address.	Untuk situs yang sudah pindah tetapi masih membuka alamat lama.
+For fullscreen games that can't choose it	Untuk game layar penuh yang tidak bisa memilihnya
+For internet that is connected but doesn't work.	Untuk internet yang terhubung tetapi tidak jalan.
+For modems and switches, or to test whether a port is open.	Untuk modem dan switch, atau untuk menguji apakah sebuah port terbuka.
+For old web applications that run in IIS.	Untuk aplikasi web lama yang berjalan di IIS.
+For older programs, no longer updated	Untuk aplikasi lama, tidak diperbarui lagi
+For printers that sit behind a Unix print server.	Untuk printer di balik server cetak Unix.
+For programs that can't connect because of an old rule.	Untuk program yang tidak bisa terhubung karena aturan lama.
+For programs written with .NET 10	Untuk aplikasi .NET 10
+For programs written with .NET 8	Untuk aplikasi .NET 8
+For the startup time, restart the PC and press Measure again.	Untuk waktu startup, mulai ulang PC lalu tekan Ukur lagi.
+For this game only	Hanya untuk game ini
+For updates that are stuck or keep failing.	Untuk pembaruan yang macet atau terus gagal.
+For wrong, blank or old icons.	Untuk ikon yang salah, kosong, atau lama.
+Found on this PC, not in the list	Ditemukan di PC ini, tidak ada di daftar
+Frame rate cap	Batas frame rate
+Free Word, Excel and PowerPoint alternative	Pengganti gratis untuk Word, Excel, dan PowerPoint
+Free disk space	Ruang disk kosong
+Free music studio	Studio musik gratis
+Free video editor	Editor video gratis
+Full environment for C#, C++ and games	Lingkungan lengkap untuk C#, C++, dan game
+Full hardware and driver list	Daftar lengkap perangkat keras dan driver
+Fully gone after a restart.	Benar-benar hilang setelah mulai ulang.
+Gain	Manfaat
+Game	Game
+Game Pass and Xbox library	Pustaka Game Pass dan Xbox
+Games	Game
+Games and other programs rely on this, some may stop opening if you remove it.	Game dan program lain bergantung padanya, sebagian mungkin tidak bisa dibuka jika dihapus.
+Games may stutter on first launch, then it settles.	Game bisa tersendat saat pertama dibuka, lalu lancar.
+Gaming	Gaming
+Get Help	Dapatkan Bantuan
+Gets new Discord features early	Mendapat hal baru Discord lebih awal
+Gets new Discord features first, may be unstable	Paling dulu mendapat hal baru Discord, bisa tidak stabil
+Gets new VS Code features first	Paling dulu mendapat hal baru VS Code
+Getting it back	Cara mengembalikannya
+Getting ready to restart	Bersiap untuk mulai ulang
+Git in the right-click menu	Git di menu klik kanan
+Git in the terminal	Git di terminal
+Git with windows and buttons	Git dengan jendela dan tombol
+GitHub from the command line	GitHub dari baris perintah
+GitHub's request limit is reached. Try again at {0}.	Batas permintaan GitHub tercapai. Coba lagi pukul {0}.
+Globe with satellite pictures	Bola dunia dengan foto satelit
+Go editor	Editor untuk Go
+Go language	Bahasa Go
+Goes from Downloads to the Recycle Bin	Dari Unduhan ke Recycle Bin
+Google cloud from the terminal	Cloud Google dari terminal
+Google's cloud storage as a drive	Penyimpanan Google sebagai drive
+Graphics card clock, fan and in-game overlay	Clock dan kipas kartu grafis, data di atas game
+Graphics card details	Rincian kartu grafis
+Graphics driver	Driver grafis
+Graphite	Grafit
+Groups desktop icons	Mengelompokkan ikon desktop
+Gruvbox	Gruvbox
+HOSTS file	File HOSTS
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	Pengingat istirahat HP
+HP data permissions	Izin data HP
+HP device settings	Pengaturan perangkat HP
+HP drivers and support	Driver dan dukungan HP
+HP fan and light control	Kontrol kipas dan lampu HP
+HP file transfer	Transfer file HP
+HP hardware test	Uji perangkat keras HP
+HP promotion	Promosi HP
+HP registration form	Formulir pendaftaran HP
+HP security tool	Alat keamanan HP
+Hand-drawn 2D animation	Animasi 2D gambar tangan
+Handwriting and sketches	Tulisan tangan dan sketsa
+Handwriting on PDFs	Catatan tulisan tangan di PDF
+Health	Kesehatan
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Membantu beberapa game lama yang tersendat di layar penuh. Biarkan mati jika game-mu lancar.
+Hex editor	Editor heksadesimal
+Hex editor for experts	Editor heksadesimal untuk ahli
+Hidden driver settings for each game	Pengaturan driver tersembunyi per game
+Hides controllers from games	Menyembunyikan kontroler dari game
+Hides who you are and where you connect from	Menyembunyikan siapa kamu dan dari mana kamu terhubung
+High	Tinggi
+High CPU priority	Prioritas CPU tinggi
+High impact	Dampak tinggi
+High performance power plan	Paket daya performa tinggi
+Highest	Tertinggi
+History	Riwayat
+Home	Beranda
+How fine curved surfaces are in older games	Seberapa halus permukaan lengkung di game lama
+How it installs	Cara memasangnya
+How it updates	Cara memperbaruinya
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Berapa lama tiap server menjawab dari PC ini, makin kecil makin baik. Yang berubah adalah seberapa cepat situs mulai terbuka, bukan kecepatan unduh.
+How long frames wait before they are drawn	Berapa lama frame menunggu sebelum digambar
+How sharp distant floors and walls are	Seberapa tajam lantai dan dinding di kejauhan
+How the internet connection is made	Cara koneksi internet dibuat
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL, dan Windows Sandbox membutuhkannya (SVM di AMD, VT-x di Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH, dan bagian server
+ID	ID
+IRC chat client	Klien obrolan IRC
+ISO file	File ISO
+Icons, shortcuts and wallpaper	Ikon, pintasan, dan wallpaper
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Jika keping RAM dijual dengan kecepatan lebih tinggi, aktifkan profil memori (XMP, EXPO, atau DOCP) di BIOS.
+If you're investigating a crash, the evidence goes.	Jika kamu sedang menyelidiki crash, buktinya ikut hilang.
+Image	Gambar
+Image viewer with quick edits	Penampil gambar dengan edit cepat
+Image viewer without buttons	Penampil gambar tanpa tombol
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Gambar dan skrip yang disimpan situs. Riwayat, kata sandi, dan sesi yang terbuka tetap ada.
+In the Recycle Bin	Di Recycle Bin
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Termasuk 2.0 dan 3.0. Banyak program sebelum 2012 tidak mau jalan tanpanya.
+Independent browser with its own engine	Browser mandiri dengan mesinnya sendiri
+Indexing takes much more CPU time.	Pengindeksan memakan waktu CPU jauh lebih banyak.
+Informative prompt for any shell	Prompt informatif untuk shell apa pun
+Install	Pasang
+Install RustDebloat	Pasang RustDebloat
+Install WinGet	Pasang WinGet
+Install and update	Pasang dan perbarui
+Install apps needs WinGet. Use this if it's missing or gives errors.	Memasang aplikasi memerlukan WinGet. Pakai ini jika tidak ada atau muncul kesalahan.
+Install folder	Folder instalasi
+Install on PCs Windows 11 doesn't support	Pasang di PC yang tidak didukung Windows 11
+Install {0}	Pasang {0}
+Install {0} app|Install {0} apps	Pasang {0} aplikasi
+Installed	Terpasang
+Installed on	Dipasang pada
+Installed on this PC	Terpasang di PC ini
+Installing apps	Memasang aplikasi
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Dengan memasang, kamu menerima ketentuan lisensi tiap aplikasi. Windows mungkin meminta izin untuk masing-masing.
+Installing means you accept its licence terms.	Dengan memasang, kamu menerima ketentuan lisensinya.
+Installing {0}	Memasang {0}
+Installs IntelliJ, PyCharm, Rider and others	Memasang IntelliJ, PyCharm, Rider, dan lainnya
+Installs NVIDIA drivers without extras	Memasang driver NVIDIA tanpa tambahan
+Installs Rust and keeps it current	Memasang Rust dan menjaganya tetap baru
+Installs apps on Kubernetes	Memasang aplikasi di Kubernetes
+Intel	Intel
+Interface design that works offline	Desain antarmuka tanpa internet
+Interface design with others	Desain antarmuka bersama orang lain
+Internet	Internet
+Internet phone calls	Panggilan telepon lewat internet
+Internet printing	Pencetakan internet
+Invalid package name	Nama paket tidak valid
+It can't be installed as administrator.	Tidak bisa dipasang sebagai administrator.
+It goes back to how it was before RustDebloat.	Kembali seperti sebelum RustDebloat.
+It goes back to the value Windows comes with.	Kembali ke nilai bawaan Windows.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Masuk ke folder penggunamu dan menu Start. Tidak perlu izin administrator.
+It had no uninstaller, leftovers were searched.	Tidak punya program penghapus, sisa programnya sudah dicari.
+It has no uninstaller, so only leftovers are searched.	Tidak punya program penghapus, jadi hanya sisa programnya yang dicari.
+It has to be installed as administrator.	Harus dipasang sebagai administrator.
+It is removed for every account on this PC, and their folders can't be checked from here.	Dihapus untuk semua akun di PC ini, dan folder mereka tidak bisa diperiksa dari sini.
+It needs {0} of free space there.	Perlu {0} ruang kosong di sana.
+It was already installed.	Sudah terpasang.
+It was already up to date.	Sudah versi terbaru.
+It's no longer in the WinGet catalogue.	Sudah tidak ada di katalog WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	Ada di daftar perlindunganmu, jadi tidak ada yang memilih, menghapus, atau mengubahnya.
+It's open, close it first.	Sedang terbuka, tutup dulu.
+Items deleted here can't be recovered.	Item yang dihapus di sini tidak bisa dipulihkan.
+Its entry in the uninstall list	Entrinya di daftar hapus instalan
+Its file is gone, entry does nothing	Filenya sudah hilang, entri ini tidak melakukan apa-apa
+Its installer gave an error. Try the installer from its own site.	Penginstalnya memberi kesalahan. Coba penginstal dari situsnya sendiri.
+Its installer is open, continue there.	Penginstalnya terbuka, lanjutkan di sana.
+Its installer is running	Penginstalnya sedang berjalan
+Its installer stopped with error {0}.	Penginstalnya berhenti dengan kesalahan {0}.
+Its own uninstaller runs without asking anything.	Program penghapusnya berjalan tanpa bertanya apa pun.
+Its own uninstaller window opens and you confirm there.	Jendela program penghapusnya terbuka dan kamu mengonfirmasi di sana.
+Its project page has no file that can be checked, nothing was downloaded.	Halaman proyeknya tidak punya file yang bisa diperiksa, tidak ada yang diunduh.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Program penghapusnya sudah hilang. File yang tertinggal dicari dan kamu ditanya soal itu.
+Its updates are no longer offered	Pembaruannya tidak ditawarkan lagi
+Java and Kotlin editor	Editor untuk Java dan Kotlin
+Java and PHP editor	Editor untuk Java dan PHP
+Java for programs and Minecraft servers	Java untuk program dan server Minecraft
+JavaScript editor	Editor untuk JavaScript
+JavaScript outside the browser, long support	JavaScript di luar browser, dukungan panjang
+JavaScript package manager	Pengelola paket JavaScript
+Joins and splits MKV files	Menggabungkan dan membagi file MKV
+Joins your devices in one network	Menyatukan perangkatmu dalam satu jaringan
+Joins, splits and shrinks PDFs	Menggabungkan, membagi, dan mengecilkan PDF
+Jumps to folders you use often	Melompat ke folder yang sering dipakai
+Keep in mind	Perlu diingat
+Keeps accounts	Mengurus pembukuan
+Keeps passwords in a local file	Menyimpan kata sandi di file lokal
+Key at power-on	Tombol saat menyala
+Keyboard Filter	Filter Keyboard
+Keyboard lock	Kunci keyboard
+Keyboard-driven text editor	Editor teks yang dikendalikan dengan keyboard
+Kiosk and shared PCs	Kios dan PC bersama
+LG monitor installer	Penginstal monitor LG
+LPD print server	Server cetak LPD
+LPR printer port	Port printer LPR
+LaTeX editor	Editor LaTeX
+LaTeX for Windows	LaTeX untuk Windows
+LaTeX without writing code	LaTeX tanpa menulis kode
+Language	Bahasa
+Language for science and numbers	Bahasa untuk sains dan perhitungan
+Language for statistics	Bahasa untuk statistik
+Language learning	Belajar bahasa
+Laptop: battery settings are in, the ones that drain it are out	Laptop: pengaturan baterai disertakan, yang boros baterai tidak
+Large	Besar
+Largest	Terbesar
+Last one: {0}	Terakhir: {0}
+Last: {0}, {1}	Terakhir: {0}, {1}
+Later	Nanti
+Launches apps and finds files	Membuka aplikasi dan menemukan file
+Learning games for children	Permainan belajar untuk anak
+Leave Windows as it is	Biarkan Windows apa adanya
+Leave them	Biarkan
+Leftovers deleted	Sisa program dihapus
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Sisa dari program. File yang berubah dalam 24 jam terakhir dibiarkan.
+Legacy components	Komponen lama
+Lenovo Vantage service	Layanan Lenovo Vantage
+Lenovo drivers and battery settings	Driver dan pengaturan baterai Lenovo
+Less tearing without the delay of VSync	Gambar lebih jarang robek tanpa jeda VSync
+Lets Moonlight connect to this PC	Membuat Moonlight bisa terhubung ke PC ini
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Memungkinkan VirtualBox, VMware, dan QEMU berjalan saat Hyper-V aktif.
+Lets any player open almost every video	Membuat pemutar apa pun membuka hampir semua video
+Lets only the programs you pick go online	Hanya mengizinkan program pilihan ke jaringan
+Lets programs act as a controller	Membuat program bisa bertindak sebagai kontroler
+Lets programs add their own drives	Membuat program bisa menambah drive sendiri
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Memungkinkan seluruh Windows dikembalikan ke hari ini, pembuatannya sekitar satu menit. Tanpa ini pun pengaturan bisa diurungkan satu per satu di Riwayat.
+Licence	Lisensi
+Light	Ringan
+Light Chromium with an ad blocker inside	Chromium ringan dengan pemblokir bawaan
+Light but complete recording studio	Studio rekaman ringan tetapi lengkap
+Light code editor	Editor kode ringan
+Light image viewer	Penampil gambar ringan
+Light music player	Pemutar musik ringan
+Light music player for your own files	Pemutar ringan untuk musikmu sendiri
+Light screenshot tool	Tangkapan layar ringan
+Light theme	Tema terang
+Light torrent client	Klien torrent ringan
+Lighter Discord client	Klien Discord yang lebih ringan
+Lighter Discord client with add-ons	Klien Discord yang lebih ringan dengan add-on
+Lightweight directory (AD LDS)	Direktori ringan (AD LDS)
+Linked notes kept as plain files	Catatan bertaut dalam file biasa
+Links your phone and PC	Menghubungkan ponsel dan PC
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) dipakai di PC ini dan memerlukan ini.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) dipakai: bagian mesin virtual tetap ada
+Linux commands for Windows	Perintah Linux untuk Windows
+Linux tools and compilers for Windows	Alat dan kompilator Linux untuk Windows
+Linux tools for Windows	Alat Linux untuk Windows
+Listed as	Tercatat sebagai
+Lists files with colours and icons	Menampilkan daftar file dengan warna dan ikon
+Lists the devices on your network	Menampilkan perangkat di jaringanmu
+Lists the parts of your PC	Menampilkan komponen PC
+Live streaming with ready layouts	Siaran langsung dengan tata letak siap pakai
+Local web server with PHP	Server web lokal dengan PHP
+Location	Lokasi
+Lock screen, sign-in picture, sound and messages	Layar kunci, gambar masuk, suara, dan pesan
+Locks for PCs in shops, schools and internet cafes	Kunci untuk PC di toko, sekolah, dan warnet
+Looking for leftovers	Mencari sisa program
+Looking for your games	Mencari game-mu
+Looking for {0} leftovers	Mencari sisa {0}
+Looks for file system errors while Windows keeps running.	Mencari kesalahan sistem file selagi Windows tetap berjalan.
+Low	Rendah
+Low latency mode	Mode latensi rendah
+Low-poly 3D models	Model 3D low poly
+MSI business tools	Alat bisnis MSI
+MSI fan and light control	Kontrol kipas dan lampu MSI
+MSN finance news	Berita keuangan MSN
+MSN health	Kesehatan MSN
+MSN news	Berita MSN
+MSN recipes	Resep MSN
+MSN sports	Olahraga MSN
+MSN travel	Perjalanan MSN
+MSN weather	Cuaca MSN
+Mail and Calendar	Mail dan Kalender
+Mail and calendar in one place	Email dan kalender di satu tempat
+Make a restore point first?	Buat titik pemulihan dulu?
+Makes a Windows installation USB stick	Membuat USB instalasi Windows
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Membuat salinan yang diubah, ISO-mu sendiri tetap seperti semula. Ketik nama untuk mendapat akun lokal tanpa kata sandi, atau biarkan kosong dan Windows bertanya seperti biasa.
+Makes books from Markdown	Membuat buku dari Markdown
+Makes games without code	Membuat game tanpa kode
+Makes the taskbar transparent	Membuat taskbar transparan
+Making a restore point	Membuat titik pemulihan
+Manages SQL Server	Mengelola SQL Server
+Manages iPhone and iPad	Mengelola iPhone dan iPad
+Manages sources for papers	Mengelola sumber untuk artikel
+Manufacturer software	Perangkat lunak pabrikan
+Manufacturer tool, warranty and drivers	Alat pabrikan, garansi, dan driver
+Manufacturer wallpaper	Wallpaper pabrikan
+Many AI models in one window	Banyak model AI di satu jendela
+Many ISO files on one USB stick	Banyak file ISO di satu USB
+Many chat networks in one program	Banyak jaringan obrolan di satu program
+Many chat services in one window	Banyak layanan obrolan di satu jendela
+Many remote connections in tabs	Banyak koneksi jarak jauh dalam tab
+Map editor for 2D games	Editor peta untuk game 2D
+Maps	Peta
+Maps and geographic data	Peta dan data geografis
+Markdown editor	Editor Markdown
+Maths and geometry	Matematika dan geometri
+Matrix chat client	Klien obrolan Matrix
+Maximum	Maksimum
+May contain your personal data: {0}	Mungkin berisi data pribadimu: {0}
+Measure	Ukur
+Measure again	Ukur lagi
+Measured	Diukur
+Measures DNS servers from this PC and switches to the one you pick	Mengukur server DNS dari PC ini dan beralih ke yang kamu pilih
+Measures drive speed	Mengukur kecepatan drive
+Measures internet speed	Mengukur kecepatan internet
+Measures processor and graphics speed	Mengukur kecepatan prosesor dan grafis
+Measures processor speed	Mengukur kecepatan prosesor
+Measures the speed of the whole PC	Mengukur kecepatan seluruh PC
+Measuring	Mengukur
+Measuring leftover files	Mengukur file sisa
+Media	Media
+Media and printing	Media dan pencetakan
+Media centre for the TV	Pusat media untuk TV
+Media features	Fitur media
+Medium	Sedang
+Meetings and chat for work and school	Rapat dan obrolan untuk kerja dan sekolah
+Memory	Memori
+Memory dumps and error reports from crashed programs.	Dump memori dan laporan kesalahan dari program yang crash.
+Message queue (MSMQ)	Antrean pesan (MSMQ)
+Messages and calls with your phone number	Pesan dan panggilan dengan nomor teleponmu
+Messages synced across devices	Pesan di semua perangkat
+Messaging	Perpesanan
+Messenger that asks for no phone number	Aplikasi pesan tanpa nomor telepon
+Microsoft 365 companions	Pendamping Microsoft 365
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Cloud Microsoft dari terminal
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft tidak mendukung ini di luar Eropa. Tautan di pencarian Windows dan widget tidak akan terbuka, dan pembaruan bisa mengembalikan Edge. Tutup dulu jendela Edge yang terbuka.
+Microsoft offers it for free on its own site.	Microsoft menawarkannya gratis di situsnya sendiri.
+Microsoft's AI chat	Obrolan AI Microsoft
+Microsoft's cleanup tool	Alat pembersih Microsoft
+Microsoft's old rival to PDF. Hardly anyone needs it.	Saingan lama PDF dari Microsoft. Hampir tidak ada yang membutuhkannya.
+Microsoft's own virtual machines, with the manager window.	Mesin virtual buatan Microsoft, dengan jendela pengelolanya.
+Mind maps	Peta pikiran
+Mixed Reality Portal	Mixed Reality Portal
+Mixes microphone, game and music sound	Mencampur suara mikrofon, game, dan musik
+Mixes sound for streams	Mencampur suara untuk siaran
+Mixes the sound of apps and microphones	Mencampur suara aplikasi dan mikrofon
+Mobile Plans	Paket Seluler
+Modern terminal	Terminal modern
+Modern, light image viewer	Penampil gambar modern dan ringan
+Modified	Diubah
+Money	Uang
+Monitor brightness from the taskbar	Kecerahan monitor dari taskbar
+More options for the taskbar	Lebih banyak pengaturan taskbar
+Most Windows programs run on it. Leave it on.	Kebanyakan program Windows berjalan di atasnya. Biarkan aktif.
+Most programs and games need it	Dibutuhkan sebagian besar aplikasi dan game
+Motherboard	Motherboard
+Mouse and keyboard	Mouse dan keyboard
+Moves files to servers and clouds	Memindahkan file ke server dan cloud
+Moves windows with the Alt key	Memindahkan jendela dengan tombol Alt
+Movies & TV	Film & TV
+Moving wallpapers	Wallpaper bergerak
+Music	Musik
+Music and backups for iPhone	Musik dan cadangan untuk iPhone
+Music player for large collections	Pemutar untuk koleksi musik besar
+Music player with an equaliser	Pemutar musik dengan ekualiser
+Music streaming	Musik dari internet
+MySQL and MariaDB manager	Pengelolaan MySQL dan MariaDB
+NFS client	Klien NFS
+NFS file access	Akses file NFS
+NFS management tools	Alat pengelola NFS
+NFS, old file sharing, Telnet and TFTP	NFS, berbagi file lama, Telnet, dan TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	Kartu NVIDIA: pengaturan performanya disertakan
+NVIDIA driver	Driver NVIDIA
+Name	Nama
+Name in the menu	Nama di menu
+Nearly everything. A feature you use may go too.	Hampir semuanya. Fitur yang kamu pakai mungkin ikut hilang.
+Needed by apps made with .NET 7	Dibutuhkan aplikasi .NET 7
+Needed by apps made with .NET 9	Dibutuhkan aplikasi .NET 9
+Needed by apps made with .NET Core 3.1	Dibutuhkan aplikasi .NET Core 3.1
+Needed by newer Windows apps	Dibutuhkan aplikasi Windows yang lebih baru
+Needed by older programs and games	Dibutuhkan aplikasi dan game lama
+Needed by some games and emulators	Dibutuhkan beberapa game dan emulator
+Needed by some web servers	Dibutuhkan beberapa server web
+Needed for Windows containers in Docker.	Diperlukan untuk kontainer Windows di Docker.
+Needs administrator rights	Memerlukan hak administrator
+Network	Jaringan
+Network Speed Test	Uji Kecepatan Jaringan
+Network adapters	Adaptor jaringan
+Network backup	Cadangan jaringan
+Network connections	Koneksi jaringan
+Network features	Fitur jaringan
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Main lewat jaringan di game zaman Windows 98 dan XP. Age of Empires II dan GTA San Andreas memintanya.
+Never	Jangan pernah
+Never selected, removed or changed	Tidak pernah dipilih, dihapus, atau diubah
+Never update	Jangan pernah perbarui
+Never updated from here	Tidak pernah diperbarui dari sini
+New Outlook	Outlook Baru
+New desktop with a dock and tiling	Desktop baru dengan dock dan jendela berdampingan
+New or another PC	PC baru atau lain
+New version	Versi baru
+Newer PowerShell beside the built-in one	PowerShell lebih baru di samping yang bawaan
+News	Berita
+News feed in the widget panel	Umpan berita di panel widget
+News reader	Pembaca berita
+Next	Lanjut
+No	Tidak
+No errors on {0}	Tidak ada kesalahan di {0}
+No games found. Add one with its .exe file.	Tidak ada game yang ditemukan. Tambahkan lewat file .exe-nya.
+No leftovers to delete	Tidak ada sisa program untuk dihapus
+No other browser is installed. Install one first or you won't be able to go online.	Tidak ada browser lain yang terpasang. Pasang dulu satu, kalau tidak kamu tidak bisa berinternet.
+No permission needed	Tidak perlu izin
+No publisher given	Penerbit tidak disebutkan
+No recent changes.	Tidak ada perubahan terbaru.
+No such address	Alamat tidak ada
+No undo record for this	Tidak ada catatan urungkan untuk ini
+None, deleted files can't be recovered.	Tidak ada, file yang dihapus tidak bisa dipulihkan.
+Nord	Nord
+Normal	Normal
+Not applied	Tidak diterapkan
+Not chosen yet	Belum dipilih
+Not from here. It's either how Windows comes or its old value isn't known.	Tidak dari sini. Entah memang begitu bawaan Windows atau nilai lamanya tidak diketahui.
+Not in WinGet, get these from their own site	Tidak ada di WinGet, ambil dari situsnya sendiri
+Not installed	Tidak terpasang
+Not recognised, you may have installed it.	Tidak dikenali, mungkin kamu yang memasangnya.
+Notepad	Notepad
+Notes and databases on your PC	Catatan dan basis data di PC-mu
+Notes in a tree	Catatan berbentuk pohon
+Notes in plain text files	Catatan dalam file teks biasa
+Notes linked to each other	Catatan yang saling bertaut
+Notes not saved to your account are deleted	Catatan yang tidak tersimpan di akunmu akan dihapus
+Notes on all your devices	Catatan di semua perangkat
+Notes with a pen	Catatan dengan pena
+Notes, tables and plans online	Catatan, tabel, dan rencana online
+Nothing here. What you change shows up on this page.	Belum ada apa-apa. Yang kamu ubah muncul di halaman ini.
+Nothing is added yet.	Belum ada yang ditambahkan.
+Nothing is missing	Tidak ada yang kurang
+Nothing like that on this PC.	Tidak ada yang seperti itu di PC ini.
+Nothing matches this filter.	Tidak ada yang cocok dengan filter ini.
+Nothing special found, so it follows Balanced	Tidak ada yang khusus, jadi mengikuti Seimbang
+Nothing to do	Tidak ada yang perlu dilakukan
+Nothing to save	Tidak ada yang perlu disimpan
+Nothing was changed	Tidak ada yang diubah
+Off	Mati
+Offered again at the next version	Ditawarkan lagi di versi berikutnya
+Office	Kantor
+Office files with a familiar layout	File Office dalam tampilan yang akrab
+Office promo shortcut, not Office itself	Pintasan promosi Office, bukan Office itu sendiri
+Old 3D modelling	Pemodelan 3D lama
+Old DirectX 9 to 11 files for older games	File lama DirectX 9 sampai 11 untuk game lama
+Old F8 recovery menu	Menu pemulihan F8 lama
+Old OneNote version	Versi lama OneNote
+Old SMS app	Aplikasi SMS lama
+Old Windows components	Komponen Windows lama
+Old Xbox app	Aplikasi Xbox lama
+Old chat app	Aplikasi obrolan lama
+Old file sharing (SMB 1.0)	Berbagi file lama (SMB 1.0)
+Old files in C:\Windows\Temp.	File lama di C:\Windows\Temp.
+Old media player, PDF and network printers	Pemutar media lama, PDF, dan printer jaringan
+Old part of Game Bar	Bagian lama Game Bar
+Old programs and games	Program dan game lama
+Old rules: {0}	Aturan lama: {0}
+Old scripts and some installers still call it.	Skrip lama dan beberapa penginstal masih memanggilnya.
+Old settings: {0}	Pengaturan lama: {0}
+Old speed test	Uji kecepatan lama
+Old video player	Pemutar video lama
+Old windows that Settings no longer shows	Jendela lama yang tidak lagi ditampilkan Pengaturan
+On	Aktif
+On files	Pada file
+On folders	Pada folder
+On the desktop	Di desktop
+On this PC	Di PC ini
+On your protection list	Di daftar perlindunganmu
+One button brings back the Windows 10 look, right-click menu included	Satu tombol mengembalikan tampilan Windows 10, termasuk menu klik kanan
+One mouse and keyboard for several PCs	Satu mouse dan keyboard untuk beberapa PC
+One of its files is in use. Close the program or restart the PC.	Salah satu filenya sedang dipakai. Tutup programnya atau mulai ulang PC.
+OneDrive isn't installed	OneDrive tidak terpasang
+Only for very old NAS devices, printers and Windows XP.	Hanya untuk perangkat NAS dan printer yang sangat lama serta Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Hanya untukmu, atau untuk semua akun termasuk yang baru. Kamu memilih sebelum mulai.
+Only me	Hanya saya
+Only the list forgets it.	Hanya dilupakan oleh daftar.
+Only the preset goes. What it changed on this PC stays.	Hanya presetnya yang hilang. Yang sudah diubahnya di PC ini tetap ada.
+Only this file goes to the Recycle Bin: {0}	Hanya file ini yang masuk ke Recycle Bin: {0}
+Only when you change something	Hanya saat kamu mengubah sesuatu
+Open	Buka
+Open a backup	Buka cadangan
+Open a file	Buka file
+Open a list	Buka daftar
+Open folder	Buka folder
+Open history folder	Buka folder riwayat
+Open in Store	Buka di Store
+Open it from Network backup when you want these settings back.	Buka dari Cadangan jaringan saat kamu ingin pengaturan ini kembali.
+Open it from Program list after a format to install what is missing.	Buka dari Daftar program setelah format untuk memasang yang kurang.
+Open page	Buka halaman
+Open project page	Buka halaman proyek
+Open source game engine	Mesin game sumber terbuka
+Open source notes with sync	Catatan sumber terbuka dengan sinkronisasi
+Open source video editor	Editor video sumber terbuka
+Open source virus scanner	Pemindai virus sumber terbuka
+Open source voice chat for games	Obrolan suara sumber terbuka untuk game
+OpenGL threads	Thread OpenGL
+Opens 3D models	Membuka model 3D
+Opens a door from the network. Use a strong password.	Membuka pintu dari jaringan. Pakai kata sandi yang kuat.
+Opens a file or folder in the program you want with two clicks.	Membuka file atau folder di program yang kamu mau dengan dua klik.
+Opens a local site to the internet	Membuka situs lokal ke internet
+Opens a single program in place of the desktop.	Membuka satu program saja sebagai ganti desktop.
+Opens and creates archives	Membuka dan membuat arsip
+Opens and edits SQLite files	Membuka dan mengedit file SQLite
+Opens and packs every archive type	Membuka dan mengemas segala jenis arsip
+Opens old test ports to the network.	Membuka port uji lama ke jaringan.
+Opens programs and files from a search box	Membuka program dan file dari kotak pencarian
+Opens shared folders on Linux servers and NAS devices.	Membuka folder bersama di server Linux dan perangkat NAS.
+Options	Opsi
+Other accounts keep them.	Akun lain tetap memilikinya.
+Other settings	Pengaturan lain
+Others can open a terminal on this PC with your account.	Orang lain bisa membuka terminal di PC ini dengan akunmu.
+PC Manager (old)	PC Manager (lama)
+PC name, performance options and environment variables	Nama PC, opsi performa, dan variabel lingkungan
+PDF reader with comments	Pembaca PDF dengan komentar
+PHP editor	Editor untuk PHP
+PHP language	Bahasa PHP
+Package	Paket
+Page layout for print	Tata letak halaman untuk cetak
+Pages, groups and buttons move softly. Off means everything appears at once.	Halaman, grup, dan tombol bergerak halus. Mati berarti semuanya langsung muncul.
+Paid VPN	VPN berbayar
+Paid archiver	Pengarsip berbayar
+Paid password manager for families and teams	Pengelola kata sandi berbayar untuk keluarga dan tim
+Parental controls	Kontrol orang tua
+Partial	Sebagian
+Partitions and drive letters	Partisi dan huruf drive
+Password manager	Pengelola kata sandi
+Passwords in a file on this PC	Kata sandi dalam file di PC ini
+Passwords on all your devices	Kata sandi di semua perangkat
+Pause these apps while you play	Jeda aplikasi ini selama kamu bermain
+People	Orang
+Performance	Performa
+Perl language with build tools	Bahasa Perl dengan alat kompilasi
+Permission	Izin
+Phone Link	Phone Link
+Phone as camera and file sharing	Ponsel sebagai kamera dan berbagi file
+Photo editor, free Photoshop alternative	Editor foto, pengganti gratis untuk Photoshop
+Photo, vector and page design	Desain foto, vektor, dan halaman
+Photos	Foto
+Pick a program, a name and a place for it.	Pilih program, nama, dan tempatnya.
+Pick an area, draw on it, share it	Pilih area, gambari, bagikan
+Pick one and it fills in the rows below.	Pilih satu, lalu baris di bawah terisi.
+Pick one by one	Pilih satu per satu
+Pick the .exe file that starts the game.	Pilih file .exe yang menjalankan game.
+Pictures	Gambar
+Ping and packet loss	Ping dan kehilangan paket
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping adalah lama sebuah jawaban, dan jitter seberapa banyak itu berubah. Paket yang hilang terasa sebagai tersendat di game dan panggilan.
+Pins screenshots on the screen	Menyematkan tangkapan ke layar
+Pixel art editor	Editor pixel art
+Plans projects	Merencanakan proyek
+Plans, buttons and Fast Startup	Paket daya, tombol, dan Startup Cepat
+Play	Main
+Playback and recording devices, sample rate, levels	Perangkat putar dan rekam, sample rate, level
+Plays from your Jellyfin server	Memutar dari server Jellyfin-mu
+Plays nearly every video and audio file	Memutar hampir semua video dan suara
+Pointer, text cursor, NumLock and clipboard	Penunjuk, kursor teks, NumLock, dan clipboard
+Portable	Portabel
+Portable programs	Program portabel
+Portable programs are found and can be removed	Program portabel ditemukan dan bisa dihapus
+Power	Daya
+Power mode	Mode daya
+Power options	Opsi daya
+Power plan	Paket daya
+Power plan, sleep and power saving of the parts	Paket daya, tidur, dan penghematan daya komponen
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell berhenti lebih awal ({0}): {1}
+Preinstalled PDF tool	Alat PDF bawaan
+Preinstalled drawing app	Aplikasi menggambar bawaan
+Preinstalled gambling game	Game judi bawaan
+Preinstalled game	Game bawaan
+Preinstalled player	Pemutar bawaan
+Preinstalled promo	Promosi bawaan
+Prepares models for 3D printing	Menyiapkan model untuk cetak 3D
+Preparing {0}	Menyiapkan {0}
+Presentation tool	Alat presentasi
+Preset	Preset
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Menekan F8 saat PC menyala membuka safe mode lagi, seperti di Windows 7.
+Prints files in colour	Menampilkan file di terminal dengan warna
+Privacy	Privasi
+Processor and memory details	Rincian prosesor dan memori
+Program	Program
+Program data	Data program
+Program list	Daftar program
+Program or installer	Program atau penginstal
+Program settings	Pengaturan program
+Programming and virtual machines	Pemrograman dan mesin virtual
+Programs	Program
+Programs Arduino boards	Memprogram papan Arduino
+Programs and Features	Program dan Fitur
+Programs go with their own uninstaller, then you're asked about what's left behind.	Program dihapus dengan program penghapusnya sendiri, lalu kamu ditanya soal yang tertinggal.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Promosi di Start, layar kunci, Pengaturan, dan Explorer
+Protect	Lindungi
+Protected	Dilindungi
+Protection list	Daftar perlindungan
+Proxy client	Klien proksi
+Publisher	Penerbit
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Mengembalikan aturan firewall Windows seperti saat Windows dipasang. Aturan sekarang disimpan ke file dulu.
+Puzzle	Teka-teki
+Python editor	Editor untuk Python
+Python environments, small install	Lingkungan Python, instalasi kecil
+Python language	Bahasa Python
+Python with science packages	Python dengan paket sains
+Quality or speed of surfaces	Kualitas atau kecepatan permukaan
+Quick Assist	Quick Assist
+Quick setup	Penyiapan cepat
+Quick video cutting and converting	Potong dan konversi video dengan cepat
+Quick video editor with ready effects	Editor video cepat dengan efek siap pakai
+RAM	RAM
+RAR and ZIP archives, trial version	Arsip RAR dan ZIP, versi uji coba
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Baca dampak startup
+Reading how long Windows takes to start	Membaca berapa lama Windows mulai
+Reading startup impact	Membaca dampak startup
+Reading the installed programs, it takes a few seconds.	Membaca program yang terpasang, butuh beberapa detik.
+Reading the settings of this game.	Membaca pengaturan game ini.
+Reading this PC	Membaca PC ini
+Reads JSON in the terminal	Membaca JSON di terminal
+Reads PDFs and many other formats	Membaca PDF dan banyak format lain
+Reads books from Kobo	Membaca buku Kobo
+Reads e-books	Membaca e-book
+Reads the code of .NET programs	Membaca kode program .NET
+Reads, fills and signs PDFs	Membaca, mengisi, dan menandatangani PDF
+Reassigns keys in layers	Memetakan ulang tombol dalam lapisan
+Rebuild the icon cache	Buat ulang cache ikon
+Rebuild the search index	Buat ulang indeks pencarian
+Recommended	Disarankan
+Records and reads network traffic	Merekam dan membaca lalu lintas jaringan
+Records and shares screen videos	Merekam video layar dan membagikannya
+Records the screen and games	Merekam layar dan game
+Records the screen as a GIF	Merekam layar menjadi GIF
+Recovers deleted files	Memulihkan file yang terhapus
+Recovers lost partitions and files	Memulihkan partisi dan file yang hilang
+Recovery and BIOS	Pemulihan dan BIOS
+Recycle Bin	Recycle Bin
+Refresh rate	Refresh rate
+Region	Wilayah
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Mendaftarkan salinan yang sudah ada di PC ini. Jika tidak ada, mengunduh Penginstal Aplikasi dari Microsoft, memeriksa tanda tangannya, lalu memasangnya.
+Registry	Registri
+Registry backup: {0}	Cadangan registri: {0}
+Registry entry	Entri registri
+Reinstall	Pasang ulang
+Reinstall WinGet	Pasang ulang WinGet
+Reinstall from the Store.	Pasang ulang dari Store.
+Reinstall with Microsoft's installer.	Pasang ulang dengan penginstal Microsoft.
+Remembers everything you copied	Mengingat semua yang kamu salin
+Remote Desktop (Store)	Remote Desktop (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Desktop jarak jauh
+Remote help, free for personal use	Bantuan jarak jauh, gratis untuk pribadi
+Remote support, also used by scammers	Dukungan jarak jauh, juga dipakai penipu
+Remove	Hapus
+Remove the apps for	Hapus aplikasi untuk
+Removed	Dihapus
+Removed from startup	Dihapus dari startup
+Removes graphics drivers completely	Menghapus driver grafis sampai tuntas
+Removes many programs at once	Menghapus banyak aplikasi sekaligus
+Removes programs and what they leave	Menghapus program beserta sisanya
+Removing {0}	Menghapus {0}
+Removing {0}. If its own window opens, continue there.	Menghapus {0}. Jika jendelanya sendiri terbuka, lanjutkan di sana.
+Renames many files at once	Mengganti nama banyak file sekaligus
+Repairing the Windows image	Memperbaiki image Windows
+Repairs	Perbaikan
+Repairs 3D meshes	Memperbaiki mesh 3D
+Replace	Ganti
+Replace {0}?	Ganti {0}?
+Replaces	Menggantikan
+Replaces the Start menu	Menggantikan menu Start
+Reports bugs to Microsoft	Melaporkan bug ke Microsoft
+Reset Windows Update	Reset Windows Update
+Reset the firewall rules	Reset aturan firewall
+Reset the network	Reset jaringan
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Mereset Winsock dan TCP/IP, menghapus proxy sistem, dan mengosongkan cache DNS. Pengaturan jaringan lama disimpan ke file dulu.
+Resizes and moves partitions	Mengubah ukuran dan memindahkan partisi
+Resource Monitor	Resource Monitor
+Responsiveness	Responsivitas
+Restart	Mulai ulang
+Restart Explorer	Mulai ulang Explorer
+Restart into advanced startup?	Mulai ulang ke startup lanjutan?
+Restart into the BIOS?	Mulai ulang ke BIOS?
+Restart the PC for some of these.	Mulai ulang PC untuk sebagian dari ini.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Mulai ulang ke menu biru dengan safe mode, perbaikan startup, dan boot USB
+Restore	Pulihkan
+Restore point	Titik pemulihan
+Restore the network	Pulihkan jaringan
+Restore {0} setting?|Restore {0} settings?	Pulihkan {0} pengaturan?
+Retired 3D drawing app	Aplikasi gambar 3D yang dipensiunkan
+Retired VR platform	Platform VR yang dipensiunkan
+Retired contact list	Daftar kontak yang dipensiunkan
+Retired developer dashboard	Dasbor pengembang yang dipensiunkan
+Retired mail app	Aplikasi email yang dipensiunkan
+Retired maps app	Aplikasi peta yang dipensiunkan
+Retired phone link	Tautan ponsel yang dipensiunkan
+Retired voice assistant	Asisten suara yang dipensiunkan
+Right away	Langsung
+Right now	Saat ini
+Right-click menu	Menu klik kanan
+Right-click menu or open command	Menu klik kanan atau perintah buka
+Risk	Risiko
+Risky	Berisiko
+Ruby language with build tools	Bahasa Ruby dengan alat kompilasi
+Rules you or your programs added are removed, programs may ask for permission again.	Aturan yang ditambahkan olehmu atau programmu dihapus, program mungkin meminta izin lagi.
+Runs AI models on this PC	Menjalankan model AI di PC ini
+Runs AI models on your PC	Menjalankan model AI di PC-mu
+Runs Android apps	Menjalankan aplikasi Android
+Runs Java programs	Menjalankan program Java
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Menjalankan alat Linux di dalam Windows. WSL 2 juga memerlukan Virtual Machine Platform.
+Runs a command when files change	Menjalankan perintah saat file berubah
+Runs a program shut off from the rest	Menjalankan program terpisah dari yang lain
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Menjalankan pemindaian chkdsk pada drive Windows selagi drive itu dipakai. Jika sesuatu hanya bisa diperbaiki di luar Windows, kamu diberi tahu dan tidak ada yang dipaksakan.
+Runs older Java programs	Menjalankan program Java lama
+Runs saved project commands	Menjalankan perintah tersimpan dari proyek
+Runs without being installed	Berjalan tanpa dipasang
+Runtime for widgets	Runtime untuk widget
+Runtimes	Runtime
+RustDebloat file	File RustDebloat
+RustDebloat hit an unexpected error	RustDebloat mengalami kesalahan tak terduga
+RustDebloat is installed	RustDebloat sudah terpasang
+RustDebloat is uninstalled	RustDebloat sudah dihapus
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} sudah keluar, versimu {1}.
+SMB Direct	SMB Direct
+SSH client	Klien SSH
+SSH connection	Koneksi SSH
+SSH on all your devices	SSH di semua perangkat
+SSH server	Server SSH
+SSH, files and remote windows	SSH, file, dan jendela jarak jauh
+Safer JavaScript runtime	Lingkungan JavaScript yang lebih aman
+Same package for 32-bit programs	Paket yang sama untuk program 32-bit
+Samsung assistant	Asisten Samsung
+Samsung drawing community	Komunitas menggambar Samsung
+Samsung file transfer	Transfer file Samsung
+Samsung notes app	Aplikasi catatan Samsung
+Samsung photos	Foto Samsung
+Samsung promotion	Promosi Samsung
+Samsung smart home	Rumah pintar Samsung
+Save	Simpan
+Save as preset	Simpan sebagai preset
+Save it under another name, the original stays as it is.	Simpan dengan nama lain, yang asli tetap seperti semula.
+Save to a file	Simpan ke file
+Saved	Disimpan
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Disimpan pada {0}. Alamat, DNS, proxy, dan file HOSTS kembali ke ini. Kamu bisa mengurungkannya dari Riwayat.
+Saves anything you can print as a PDF.	Menyimpan apa pun yang bisa dicetak sebagai PDF.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Menyimpan pengaturan PC ini, aplikasi yang kamu hapus, dan aplikasi dari daftar yang dimilikinya. Buka file ini setelah memasang Windows baru atau di PC lain, lihat isinya, lalu terapkan.
+Saves videos from the web	Menyimpan video dari web
+Saves what is installed, and installs what is missing from a saved list	Menyimpan yang terpasang, dan memasang yang kurang dari daftar tersimpan
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Menyimpan alamat, DNS, proxy, dan file HOSTS, lalu mengembalikannya
+Scan Windows for corruption	Pindai kerusakan Windows
+Scan failed	Pemindaian gagal
+Scanning this PC	Memindai PC ini
+Scans networks and ports	Memindai jaringan dan port
+Scheduled task	Tugas terjadwal
+Screen recording and live streaming	Rekaman layar dan siaran langsung
+Screenshots and screen recording	Tangkapan dan rekaman layar
+Screenshots with arrows and notes	Tangkapan layar dengan panah dan catatan
+Screenshots, recording and quick sharing	Tangkapan layar, rekaman, dan unggah cepat
+Screenshots, ruler and colour picker	Tangkapan layar, penggaris, dan pemilih warna
+Search	Pencarian
+Search finds less until the index is ready, which can take hours.	Pencarian menemukan lebih sedikit sampai indeks siap, yang bisa memakan waktu berjam-jam.
+Search inside TIFF scans	Cari di dalam pindaian TIFF
+Searchable command history	Riwayat perintah yang bisa dicari
+Searches inside files	Mencari di dalam file
+Searches inside files very fast	Mencari di dalam file dengan sangat cepat
+Secure Boot	Secure Boot
+Security	Keamanan
+Select all	Pilih semua
+Select leftovers	Pilih sisa program
+Select or apply a few things first.	Pilih atau terapkan sesuatu dulu.
+Select recommended	Pilih yang disarankan
+Selected	Dipilih
+Sells mobile data plans	Menjual paket data seluler
+Sends and tests web requests	Mengirim dan menguji permintaan web
+Sends files to your phone over Wi-Fi	Mengirim file ke ponsel lewat Wi-Fi
+Sends only the changed parts of files to some servers.	Hanya mengirim bagian file yang berubah ke beberapa server.
+Series and films	Serial dan film
+Serves websites from this PC.	Menyajikan situs web dari PC ini.
+Service	Layanan
+Services	Layanan
+Services and tasks	Layanan dan tugas
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Atur sekali saja. Main menjalankan game, menjeda aplikasi yang kamu pilih, dan mengembalikan semuanya saat game ditutup.
+Set up	Siapkan
+Sets fan speeds by temperature	Mengatur kipas menurut suhu
+Sets processor rules for apps	Mengatur aturan prosesor untuk aplikasi
+Sets up Audient sound cards	Mengatur kartu suara Audient
+Sets up Corsair devices	Mengatur perangkat Corsair
+Sets up Elgato button panels	Mengatur panel tombol Elgato
+Sets up Elgato cameras	Mengatur kamera Elgato
+Sets up Focusrite sound cards	Mengatur kartu suara Focusrite
+Sets up Logitech mice and keyboards	Mengatur mouse dan keyboard Logitech
+Sets up NZXT devices	Mengatur perangkat NZXT
+Sets up YubiKeys	Mengatur kunci YubiKey
+Sets up mechanical keyboards	Mengatur keyboard mekanis
+Sets up servers from files	Menyiapkan server dari file
+Settings	Pengaturan
+Settings for Logitech G devices	Pengaturan perangkat Logitech G
+Settings for Razer devices	Pengaturan perangkat Razer
+Settings for SteelSeries devices	Pengaturan perangkat SteelSeries
+Settings for each game, and background apps pause while you play	Pengaturan untuk tiap game, dan aplikasi latar belakang dijeda selama kamu bermain
+Settings, removed apps and apps from the catalogue	Pengaturan, aplikasi yang dihapus, dan aplikasi dari katalog
+Setup packages of updates already installed.	Paket instalasi pembaruan yang sudah terpasang.
+Shader cache	Cache shader
+Shared whiteboard	Papan tulis bersama
+Shares a folder as a web page	Menampilkan folder sebagai halaman web
+Sharp	Tajam
+Shell Launcher	Shell Launcher
+Shell that works with tables	Shell yang bekerja dengan tabel
+Short examples for commands	Contoh perintah singkat
+Shortcuts	Pintasan
+Show in folder	Tampilkan di folder
+Shows Linux windows on Windows	Menampilkan jendela Linux di Windows
+Shows a summary of a Git project	Menampilkan ringkasan proyek Git
+Shows and blocks each program's connections	Menampilkan dan memblokir koneksi tiap program
+Shows and controls an Android phone	Menampilkan dan mengendalikan ponsel Android
+Shows phone notifications	Menampilkan notifikasi ponsel
+Shows the codes of a YubiKey	Menampilkan kode dari YubiKey
+Shows the details of media files	Menampilkan rincian file media
+Shows the difference between two files	Menampilkan perbedaan dua file
+Shows the night sky	Menampilkan langit malam
+Shows the web traffic of apps	Menampilkan lalu lintas web aplikasi
+Shows web pages inside programs	Menampilkan halaman web di dalam aplikasi
+Shows what caused a blue screen	Menampilkan penyebab layar biru
+Shows what fills the disk	Menampilkan apa yang memenuhi disk
+Shows what fills the disk in seconds	Menampilkan apa yang memenuhi disk dalam hitungan detik
+Shows what keeps a file locked	Menampilkan apa yang menahan sebuah file
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Menunjukkan asal koneksi yang lambat atau tersendat. Jika routermu sudah kehilangan paket, masalahnya di rumah, bukan di penyedia internetmu.
+Shows which app uses the network	Menampilkan aplikasi mana yang memakai jaringan
+Shows which folder is big	Menampilkan folder mana yang besar
+Shrinks PNG images	Mengecilkan gambar PNG
+Shrinks image files	Mengecilkan file gambar
+Side effect	Efek samping
+Side panel and built-in ad blocker	Bilah samping dan pemblokir iklan bawaan
+Sign out and back in for some of these.	Keluar lalu masuk lagi untuk sebagian dari ini.
+Sign-in part for old company programs.	Bagian masuk untuk program perusahaan lama.
+Simple TCP/IP services	Layanan TCP/IP sederhana
+Simple audio recording	Perekaman audio sederhana
+Simple browser that blocks trackers	Browser sederhana yang memblokir pelacak
+Simple image editor with layers	Editor gambar sederhana dengan lapisan
+Simple notes on all your devices	Catatan sederhana di semua perangkat
+Simple sound editor	Editor suara sederhana
+Simple video editor	Editor video sederhana
+Sites load a little slower the first time.	Situs dimuat sedikit lebih lambat saat pertama.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Situs mulai terbuka lebih cepat dengan server yang cepat menjawab. Unduhan dan ping di game tetap sama.
+Size	Ukuran
+Skip the privacy questions	Lewati pertanyaan privasi
+Skip this version	Lewati versi ini
+Skipped	Dilewati
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Melewati pemeriksaan TPM, Secure Boot, dan memori. Microsoft tidak menjanjikan pembaruan untuk PC seperti itu.
+Small Kubernetes on your PC	Kubernetes kecil di PC-mu
+Small and simple browser	Browser kecil dan sederhana
+Small helpers for developers	Pembantu kecil untuk pengembang
+Small mods for Windows itself	Ubahan kecil pada Windows itu sendiri
+Small, plain video player	Pemutar video kecil dan sederhana
+Smooth	Halus
+Snapping, shaking and Alt+Tab	Snap, goyang, dan Alt+Tab
+Snipping Tool	Snipping Tool
+Some features need a restart, you're told if so.	Beberapa fitur perlu mulai ulang, kamu akan diberi tahu.
+Some games with anti-cheat want it on.	Beberapa game dengan anti-cheat meminta ini aktif.
+Some old company programs need it.	Beberapa program perusahaan lama membutuhkannya.
+Something it depends on couldn't be installed.	Sesuatu yang dibutuhkannya tidak bisa dipasang.
+Something went wrong	Ada yang salah
+Sorts and previews fonts	Menata dan menampilkan font
+Sorts large photo collections	Menata koleksi foto besar
+Sound	Suara
+Sound Recorder	Perekam Suara
+Sound enhancer with an equaliser	Mempertajam suara, dengan ekualiser
+Sound library some games ask for	Pustaka suara yang diminta beberapa game
+Sound recording and editing	Rekaman dan pengeditan suara
+Source	Sumber
+Space bar previews a file	Spasi menampilkan pratinjau file
+Speeds up	Mempercepat
+Splits and joins PDFs	Membagi dan menggabungkan PDF
+Splits the terminal into panes	Membagi terminal menjadi panel
+Sports	Olahraga
+Standard and scientific calculator	Kalkulator standar dan ilmiah
+Start	Start
+Start and search	Start dan pencarian
+Start menu layout and where search looks	Tata letak menu Start dan tempat pencarian mencari
+Start menu shortcut	Pintasan menu Start
+Start over	Mulai dari awal
+Start over?	Mulai dari awal?
+Starting	Memulai
+Starting {0} {1}	Memulai {0} {1}
+Starts a service that listens on port 80.	Menjalankan layanan yang mendengarkan di port 80.
+Starts the Windows time service and gets the time from its server right away.	Menjalankan layanan waktu Windows dan langsung mengambil waktu dari servernya.
+Starts the game the same way, without opening RustDebloat.	Menjalankan game dengan cara yang sama, tanpa membuka RustDebloat.
+Starts with Windows	Mulai bersama Windows
+Startup	Startup
+Startup and sign-in	Startup dan masuk
+Startup entry	Entri startup
+Startup folder	Folder startup
+Startup impact	Dampak startup
+Startup impact is up to date	Dampak startup sudah yang terbaru
+Startup time	Waktu startup
+Startup, services and permissions	Startup, layanan, dan izin
+Startup, sleep, disk and remote access	Startup, tidur, disk, dan akses jarak jauh
+Status	Status
+Steadies video with gyro data	Menstabilkan video dengan data giroskop
+Steam game	Game Steam
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Program penghapus Steam juga menghapus {0} game yang terpasang. Simpanan yang tidak ada di cloud ikut hilang.
+Sticky Notes	Sticky Notes
+Stop after this one	Berhenti setelah yang ini
+Stop protecting	Berhenti melindungi
+Stop waiting	Berhenti menunggu
+Stopping after this one	Berhenti setelah yang ini
+Stops the print service, deletes the waiting documents and starts it again.	Menghentikan layanan cetak, menghapus dokumen yang menunggu, lalu menjalankannya lagi.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Menghentikan layanan pembaruan, menyingkirkan folder unduhan dan folder tanda tangan, lalu menjalankan layanannya lagi. Windows membuat kedua folder itu dari awal.
+Store	Store
+Store app	Aplikasi Store
+Store apps	Aplikasi Store
+Streams games from another PC	Mengalirkan game dari PC lain
+Streams music	Musik online
+Streams music from free sources	Musik dari sumber gratis
+Streams music in high quality	Musik online berkualitas tinggi
+Streams your own films at home	Filmmu di setiap layar di rumah
+Strong	Kuat
+Studio tool for 2D animation	Alat studio untuk animasi 2D
+Subversion in the right-click menu	Subversion di menu klik kanan
+Suggested for removal	Disarankan untuk dihapus
+Suggested for this PC	Disarankan untuk PC ini
+Suggestions for this PC, picked from its hardware and what you use	Saran untuk PC ini, dipilih dari perangkat keras dan yang kamu pakai
+Surface device settings	Pengaturan perangkat Surface
+Switches between Node.js versions	Mengganti versi Node.js
+Switches between tool versions	Mengganti versi alat
+Switches light and dark by the hour	Mengganti tema terang dan gelap menurut jam
+Switches speakers with a shortcut	Mengganti speaker dengan pintasan keyboard
+Synchronise the clock	Sinkronkan jam
+Syncs files with a company server. No use at home.	Menyinkronkan file dengan server perusahaan. Tidak berguna di rumah.
+Syncs folders between devices without a cloud	Menyinkronkan folder antarperangkat tanpa cloud
+Syncs with your own server	Menyinkronkan dengan servermu
+Sysmon	Sysmon
+System	Sistem
+System Information	Informasi Sistem
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	File sistem yang sudah diganti. Memakai DISM, butuh 5 sampai 20 menit.
+System monitor in the terminal	Pemantau sistem di terminal
+System properties	Properti sistem
+System registry	Registri sistem
+System registry, 32-bit	Registri sistem, 32-bit
+TFTP client	Klien TFTP
+Tabs live in a side bar with spaces	Tab di samping, dengan ruang
+Tabs, panels and shortcuts are all adjustable	Tab, panel, dan tombol yang bebas diatur
+Takes	Lama
+Takes about a minute. Last one: {0}	Sekitar satu menit. Terakhir: {0}
+Takes about a minute. Settings can be undone without it.	Sekitar satu menit. Pengaturan bisa diurungkan tanpa ini.
+Takes effect	Mulai berlaku
+Task Manager with far more detail	Pengelola tugas dengan jauh lebih banyak rincian
+Task automation	Otomatisasi tugas
+Taskbar	Taskbar
+Taskbar buttons, windows and notifications	Tombol taskbar, jendela, dan notifikasi
+Taskbar shortcut	Pintasan taskbar
+Taskbar, Start and window switcher in Rust	Taskbar, Start, dan pengalih jendela dengan Rust
+Taskbars and wallpapers for several monitors	Taskbar dan wallpaper untuk beberapa monitor
+Tasks for teams	Tugas untuk tim
+Teaches programming to children	Mengajari anak memprogram
+Team chat sorted by topic	Obrolan tim menurut topik
+Team chat you can host yourself	Obrolan tim di servermu sendiri
+Teams (personal)	Teams (pribadi)
+Technical details	Detail teknis
+Telegram client with extra options	Klien Telegram dengan pengaturan tambahan
+Tells you if a Windows update turns something back on.	Memberi tahu jika pembaruan Windows mengaktifkan sesuatu lagi.
+Telnet client	Klien Telnet
+Temperatures, fans and voltages	Suhu, kipas, dan tegangan
+Temperatures, voltages and fans	Suhu, tegangan, dan kipas
+Temporary files	File sementara
+Terminal and files over SSH	Terminal dan file lewat SSH
+Terminal drawn by the graphics card	Terminal yang digambar kartu grafis
+Terminal editor that works without setup	Editor terminal, berjalan tanpa pengaturan
+Terminal with AI and blocks	Terminal dengan AI dan blok
+Terminal with add-ons	Terminal dengan ekstensi
+Terminal with tabs	Terminal dengan tab
+Terminal with tabs and SSH	Terminal dengan tab dan SSH
+Terminal with tabs and splits	Terminal dengan tab dan panel
+Tessellation	Tesselasi
+Test	Uji
+Test again	Uji lagi
+Tests stability under full load	Menguji kestabilan pada beban penuh
+Tests the graphics card under full load	Menguji kartu grafis pada beban penuh
+Tests web APIs	Menguji API web
+Tests web APIs, works offline	Menguji API web, berjalan tanpa internet
+Tests your router, the internet and any address you type	Menguji router, internet, dan alamat apa pun yang kamu ketik
+Text and interface size	Ukuran teks dan antarmuka
+Text editor	Editor teks
+Text editor with tabs	Editor teks dengan tab
+Text editor you can reprogram	Editor teks yang bisa kamu program ulang
+Texture filtering	Pemfilteran tekstur
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS PC ini tidak bisa dibuka dari Windows. Pakai tombol yang muncul saat PC menyala.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Program penghapus Edge berhenti dengan kode {0}, Edge masih ada.
+The ISO is ready	ISO sudah siap
+The NVIDIA driver refused the change (code {0}).	Driver NVIDIA menolak perubahan (kode {0}).
+The NVIDIA driver wants administrator rights for this.	Driver NVIDIA meminta hak administrator untuk ini.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	Program penghapus OneDrive memberi kode {0}, tetapi OneDrive masih terpasang.
+The PC has to restart before this can be installed.	PC harus dimulai ulang sebelum ini bisa dipasang.
+The PC restarts 30 seconds after you confirm. Save your work first.	PC dimulai ulang 30 detik setelah kamu mengonfirmasi. Simpan pekerjaanmu dulu.
+The PC restarts in 30 seconds	PC dimulai ulang dalam 30 detik
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	Katalog WinGet tidak bisa dijangkau. Jika terus terjadi, pakai Pasang ulang WinGet di Fitur dan perbaikan.
+The Windows 10 menu, your own programs and lines you don't need	Menu Windows 10, programmu sendiri, dan baris yang tidak kamu perlukan
+The Windows image is healthy.	Image Windows sehat.
+The Windows image was repaired.	Image Windows sudah diperbaiki.
+The administrator part stopped early (code {0}).	Bagian administrator berhenti lebih awal (kode {0}).
+The app loads a little slower the first time.	Aplikasi dimuat sedikit lebih lambat saat pertama.
+The base for WSL 2 and Android emulators.	Dasar untuk WSL 2 dan emulator Android.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Browsernya sendiri yang hilang. WebView2 tetap ada, bookmark dan kata sandimu tetap di disk.
+The browser that comes with Windows	Browser bawaan Windows
+The built-in Remote Desktop stays	Remote Desktop bawaan tetap ada
+The classic music player	Pemutar musik klasik
+The commands mount, showmount and nfsadmin.	Perintah mount, showmount, dan nfsadmin.
+The disk is full.	Disk penuh.
+The download address answered with error {0}.	Alamat unduhan menjawab dengan kesalahan {0}.
+The download broke off, error {0}. Check the internet connection.	Unduhan terputus, kesalahan {0}. Periksa koneksi internet.
+The download broke off. Check the internet connection.	Unduhan terputus. Periksa koneksi internet.
+The downloaded archive couldn't be opened.	Arsip yang diunduh tidak bisa dibuka.
+The downloaded file didn't pass the security check, so it wasn't opened.	File yang diunduh tidak lolos pemeriksaan keamanan, jadi tidak dibuka.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	File yang diunduh bukan yang sudah diperiksa, jadi tidak dibuka. Mungkin penerbitnya baru memperbaruinya, coba lagi nanti.
+The driver goes back to how it was before RustDebloat.	Driver kembali seperti sebelum RustDebloat.
+The driver is set up for speed.	Driver diatur untuk kecepatan.
+The driver is set up for the best picture.	Driver diatur untuk gambar terbaik.
+The driver uses its own values.	Driver memakai nilainya sendiri.
+The extras in Edge, Chrome, Brave and Firefox	Fitur tambahan di Edge, Chrome, Brave, dan Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Pengukuran pertama, dari {0}, diganti dengan keadaan PC sekarang.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Bagian pertama selalu bekerja. Sisanya bekerja saat kamu menjalankan game dengan Main atau pintasannya, dan berakhir saat game ditutup.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Folder {0} bukan dibuat oleh administrator. Periksa isinya lalu hapus.
+The game goes first when background apps want the processor too.	Game didahulukan saat aplikasi latar belakang juga meminta prosesor.
+The graphics driver didn't answer.	Driver grafis tidak menjawab.
+The graphics driver refused the change (code {0}).	Driver grafis menolak perubahan (kode {0}).
+The group that DirectPlay belongs to.	Grup tempat DirectPlay berada.
+The history is kept, so you can still undo your settings if you install it again.	Riwayat disimpan, jadi kamu masih bisa mengurungkan pengaturan jika memasangnya lagi.
+The leftover record is damaged	Catatan sisa program rusak
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Daftarnya dikosongkan. Pengaturanmu tetap seperti semula, dan masih bisa diurungkan di halamannya masing-masing.
+The list opens by itself in a few seconds.	Daftarnya terbuka sendiri dalam beberapa detik.
+The most customizable file manager	Pengelola file dengan pengaturan terbanyak
+The most frames a game may draw per second	Jumlah frame paling banyak yang boleh digambar game per detik
+The most widely used browser	Browser yang paling banyak dipakai
+The new ISO file isn't complete.	File ISO baru tidak lengkap.
+The newest Node.js	Node.js terbaru
+The newest release is downloaded from its project page, compared with the checksum there and started.	Rilis terbaru diunduh dari halaman proyeknya, dibandingkan dengan checksum di sana, lalu dijalankan.
+The newest versions are installed. Installing means you accept each app's licence terms.	Versi terbaru dipasang. Dengan memasang, kamu menerima ketentuan lisensi tiap aplikasi.
+The old F8 menu, registry backup, restart into the BIOS	Menu F8 lama, cadangan registri, mulai ulang ke BIOS
+The old page for printers and connected devices	Halaman lama untuk printer dan perangkat terhubung
+The old player from Windows 7. Some games open their videos with it.	Pemutar lama dari Windows 7. Beberapa game membuka videonya dengan ini.
+The old script editor. No longer developed.	Editor skrip lama. Tidak dikembangkan lagi.
+The old settings window with every classic page	Jendela pengaturan lama dengan semua halaman klasik
+The old uninstall list	Daftar hapus instalan lama
+The open source base of Chrome	Dasar terbuka dari Chrome
+The part of the NFS client that connects drives.	Bagian klien NFS yang menghubungkan drive.
+The plan file changed after permission was given, stopped for safety.	File rencana berubah setelah izin diberikan, dihentikan demi keamanan.
+The program is open. Close it and try again.	Programnya terbuka. Tutup lalu coba lagi.
+The program is open. Close it before removing.	Programnya terbuka. Tutup sebelum menghapus.
+The program is open. It is skipped unless you close it.	Programnya terbuka. Akan dilewati kecuali kamu menutupnya.
+The program no longer appears to be installed.	Programnya tampaknya sudah tidak terpasang.
+The program stays, it just won't start with Windows.	Programnya tetap ada, hanya tidak mulai bersama Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Penerbitnya menarik versi ini dan WinGet belum mengenal yang baru. Coba lagi beberapa hari lagi.
+The same as Suggested for this PC on Home	Sama dengan Disarankan untuk PC ini di Beranda
+The settings you applied stay as they are. To turn them back, undo them in History first.	Pengaturan yang kamu terapkan tetap seperti semula. Untuk mengembalikannya, urungkan dulu di Riwayat.
+The ssh and scp commands for connecting to servers.	Perintah ssh dan scp untuk terhubung ke server.
+The sync app goes. Your OneDrive folder and its files stay.	Aplikasi sinkronisasinya yang hilang. Folder OneDrive dan isinya tetap ada.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Program penghapus ditutup dengan kode {0}, tetapi programnya masih terpasang. Jika bukan kamu yang membatalkan, tutup programnya lalu coba lagi.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Program penghapus tidak selesai dalam 10 menit, mungkin masih berjalan.
+The uninstaller said it was done but Edge is still there.	Program penghapus bilang sudah selesai, tetapi Edge masih ada.
+The update history list in Settings starts empty. Installed updates stay.	Riwayat pembaruan di Pengaturan mulai dari kosong. Pembaruan yang terpasang tetap ada.
+The whole folder goes to the Recycle Bin: {0}	Seluruh folder masuk ke Recycle Bin: {0}
+Then you pick which of its leftovers to delete.	Lalu kamu memilih sisa mana yang dihapus.
+There is no NVIDIA driver on this PC.	Tidak ada driver NVIDIA di PC ini.
+There is no internet connection.	Tidak ada koneksi internet.
+There is no version of it for this PC.	Tidak ada versinya untuk PC ini.
+There isn't enough memory.	Memori tidak cukup.
+They are answered with no.	Semuanya dijawab tidak.
+Things that interrupt games or affect frame rate	Hal yang mengganggu game atau memengaruhi frame rate
+This PC	PC Ini
+This doesn't bring back removed apps.	Ini tidak mengembalikan aplikasi yang dihapus.
+This isn't a RustDebloat file.	Ini bukan file RustDebloat.
+This isn't a Windows 10 or 11 install ISO.	Ini bukan ISO instalasi Windows 10 atau 11.
+This isn't a network backup of RustDebloat.	Ini bukan cadangan jaringan RustDebloat.
+This isn't a program list of RustDebloat.	Ini bukan daftar program RustDebloat.
+This name is already in the list.	Nama ini sudah ada di daftar.
+This program can't be added.	Program ini tidak bisa ditambahkan.
+This wasn't set with RustDebloat, so it stays.	Ini tidak diatur dengan RustDebloat, jadi tetap ada.
+Thumbnail cache	Cache gambar mini
+Thunderbird with extra fixes	Thunderbird dengan perbaikan tambahan
+Tiles windows by itself	Menata jendela berdampingan sendiri
+Tiling window manager by shortcut	Menata jendela dengan pintasan keyboard
+Time zone and internet time	Zona waktu dan waktu internet
+Timed out	Waktu habis
+Tiny and quick PDF reader	Pembaca PDF mungil dan cepat
+Tips	Tips
+To be deleted from disk	Akan dihapus dari disk
+To-do list	Daftar tugas
+To-do list on all your devices	Daftar tugas di semua perangkat
+To-do list with time tracking	Daftar tugas dengan pelacak waktu
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Chrome masa depan, bisa tidak stabil
+Tools	Alat
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Alat: kecepatan DNS, ping, file HOSTS, cadangan jaringan, daftar program, dan ISO Windows
+Tor Browser's protection without the Tor network	Perlindungan Tor Browser tanpa jaringan Tor
+Torrent client with add-ons	Klien torrent dengan ekstensi
+Torrent client without ads	Klien torrent tanpa iklan
+Traffic priorities for server network cards.	Prioritas lalu lintas untuk kartu jaringan server.
+Translates selected text and screenshots	Menerjemahkan teks pilihan dan tangkapan layar
+Translates text	Menerjemahkan teks
+Translator	Penerjemah
+Travel	Perjalanan
+Try again	Coba lagi
+Tunes laptop processors	Menyetel prosesor laptop
+Turn off	Matikan
+Turn off again	Matikan lagi
+Turn off full screen optimisations	Matikan optimasi layar penuh
+Turn off {0}	Matikan {0}
+Turn off {0} feature|Turn off {0} features	Matikan {0} fitur
+Turn off {0} program|Turn off {0} programs	Matikan {0} program
+Turn on	Aktifkan
+Turn on {0}	Aktifkan {0}
+Turn on {0} feature|Turn on {0} features	Aktifkan {0} fitur
+Turn on {0} program|Turn on {0} programs	Aktifkan {0} program
+Turned back on: {0}	Diaktifkan lagi: {0}
+Turning off	Mematikan
+Turning on	Mengaktifkan
+Turning the watch off	Mematikan pemantauan
+Turning the watch on	Mengaktifkan pemantauan
+Turns in-game chat into text	Mengubah obrolan suara di game menjadi teks
+Turns off ads and telemetry, nothing you use daily goes missing.	Mematikan iklan dan telemetri, yang kamu pakai sehari-hari tidak ada yang hilang.
+Turns off interruptions, recording and background work during games.	Mematikan gangguan, perekaman, dan pekerjaan latar belakang selama bermain.
+Turns speech into text on your PC	Mengubah ucapan menjadi teks di PC-mu
+Twitch chat client	Klien obrolan Twitch
+Two-step codes with a backup	Kode masuk dua langkah dengan cadangan
+Type	Jenis
+Type a site name, or an address and a name.	Ketik nama situs, atau alamat dan nama.
+Type the address in numbers, for example 9.9.9.9.	Ketik alamat dalam angka, misalnya 9.9.9.9.
+Types long text from a short word	Mengetik teks panjang dari kata singkat
+Types saved texts for you	Mengetik teks tersimpan untukmu
+Types what you say	Mengetik yang kamu ucapkan
+Undo	Urungkan
+Undo all	Urungkan semua
+Undo {0} setting|Undo {0} settings	Urungkan {0} pengaturan
+Undo: {0}	Urungkan: {0}
+Undoing	Mengurungkan
+Undone	Diurungkan
+Unexpected location	Lokasi tak terduga
+Unexpected location, left alone: {0}	Lokasi tak terduga, dibiarkan: {0}
+Unexpected uninstall command: {0}	Perintah hapus instalan tak terduga: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Hapus instalan
+Uninstall RustDebloat	Hapus instalan RustDebloat
+Uninstall apps	Hapus instalan aplikasi
+Uninstall {0}	Hapus instalan {0}
+Uninstall {0} app|Uninstall {0} apps	Hapus instalan {0} aplikasi
+Uninstaller	Program penghapus
+Uninstaller is outside Program Files: {0}	Program penghapus ada di luar Program Files: {0}
+Uninstaller isn't where expected: {0}	Program penghapus tidak ada di tempat yang diharapkan: {0}
+Uninstalling	Menghapus instalan
+Unity game engine versions	Versi mesin game Unity
+Unix and Linux computers print through this PC.	Komputer Unix dan Linux mencetak lewat PC ini.
+Unknown	Tidak dikenal
+Unknown cleanup	Pembersihan tidak dikenal
+Unknown program: {0}	Program tidak dikenal: {0}
+Unlimited	Tak terbatas
+Unselect all	Batalkan semua pilihan
+Unselect leftovers	Batalkan pilihan sisa program
+Update	Perbarui
+Update RustDebloat to {0}	Perbarui RustDebloat ke {0}
+Update available	Pembaruan tersedia
+Update to {0}	Perbarui ke {0}
+Update watch	Pantau pembaruan
+Update {0}	Perbarui {0}
+Update {0} app|Update {0} apps	Perbarui {0} aplikasi
+Updates	Pembaruan
+Updates drivers on Dell PCs	Memperbarui driver di PC Dell
+Updates drivers on Lenovo PCs	Memperbarui driver di PC Lenovo
+Updates kept to send to other PCs.	Pembaruan yang disimpan untuk dikirim ke PC lain.
+Updating RustDebloat	Memperbarui RustDebloat
+Updating apps	Memperbarui aplikasi
+Updating {0}	Memperbarui {0}
+Use the fast graphics card	Pakai kartu grafis yang cepat
+Use the same switch, or Undo in History.	Pakai sakelar yang sama, atau Urungkan di Riwayat.
+Use this DNS	Pakai DNS ini
+Used by Git for very large repositories.	Dipakai Git untuk repositori yang sangat besar.
+Used to load firmware onto routers.	Dipakai untuk memuat firmware ke router.
+User accounts	Akun pengguna
+User registry	Registri pengguna
+VPN	VPN
+VPN client of AirVPN	Klien VPN untuk AirVPN
+VPN on your own server	VPN di servermu sendiri
+VPN with a free plan	VPN dengan paket gratis
+VPN without an account	VPN tanpa akun
+VPN without an e-mail address	VPN tanpa alamat email
+VS Code without Microsoft telemetry	VS Code tanpa telemetri Microsoft
+VS Code-based editor with AI	Editor dengan AI berbasis VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Anti-cheat Valorant. Game mungkin menolak jalan jika ini mati.
+Values it changes	Nilai yang diubahnya
+Values restored by undo	Nilai yang dikembalikan saat diurungkan
+Values that will change	Nilai yang akan berubah
+Vector animation	Animasi vektor
+Vector drawing	Gambar vektor
+Version	Versi
+Version control	Kontrol versi
+Version control that works with Git	Kontrol versi yang bekerja dengan Git
+Version {0}	Versi {0}
+Version {0}, you have {1}	Versi {0}, versimu {1}
+Very fast Python package manager	Pengelola paket Python yang sangat cepat
+Very fast image viewer	Penampil gambar yang sangat cepat
+Very fast text editor	Editor teks yang sangat cepat
+Very large	Sangat besar
+Video	Video
+Video editor	Editor video
+Video meetings	Rapat video
+Video meetings without an account	Rapat video tanpa akun
+Video player	Pemutar video
+Video player driven by the keyboard	Pemutar video yang dikendalikan dengan keyboard
+Video player that remembers every setting	Pemutar video yang mengingat setiap pengaturan
+Video player with many settings	Pemutar video dengan banyak pengaturan
+Videos	Video
+Views and edits databases	Melihat dan mengedit basis data
+Views and sorts almost every image format	Melihat dan menata hampir semua gambar
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Mesin virtual dari file
+Virtual machines from the command line	Mesin virtual dari baris perintah
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox dan VMware jadi lebih lambat dan beberapa anti-cheat mengeluh.
+VirtualBox and VMware get slower while it's on.	VirtualBox dan VMware lebih lambat selama ini aktif.
+Virtualization	Virtualisasi
+Voice servers with low delay	Server suara dengan jeda kecil
+Voice, text and screen sharing with friends	Suara, teks, dan berbagi layar bersama teman
+Voicemeeter with the most channels	Voicemeeter dengan kanal terbanyak
+Volume for each program from the tray	Volume tiap program di dekat jam
+WMIC command	Perintah WMIC
+Waiting	Menunggu
+Waiting for the Windows permission prompt	Menunggu permintaan izin Windows
+WannaCry spread through this. Turn it off again once you're done.	WannaCry menyebar lewat ini. Matikan lagi setelah selesai.
+Warmer screen colours at night	Warna layar lebih hangat di malam hari
+Watch films in sync with friends	Menonton film bersama teman pada saat yang sama
+Watch is off	Pemantauan mati
+Watch is on	Pemantauan aktif
+Watches the health of drives	Memantau kesehatan drive
+Weather	Cuaca
+Web server (IIS)	Server web (IIS)
+Web-based mail with ads	Email web dengan iklan
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 tampaknya juga hilang. Jika beberapa aplikasi tidak bisa dibuka, pasang ulang dari microsoft.com.
+Webcam app	Aplikasi webcam
+What Windows and Microsoft apps collect about you	Yang dikumpulkan Windows dan aplikasi Microsoft tentangmu
+What it does	Fungsinya
+What it's for	Kegunaannya
+What this PC's BIOS is set to, and a restart straight into it	Bagaimana BIOS PC ini diatur, dan mulai ulang langsung ke sana
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Yang kamu pilih masuk ke Recycle Bin, ruangnya kosong setelah kamu mengosongkannya.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Yang ada di sini tidak pernah dipilih, dihapus, atau diubah, dan pembersihan tidak menyentuh folder ini. Aktifkan Lindungi di detail aplikasi atau pengaturan untuk menambahkannya. Program penghapus milik sebuah program tidak mengenal daftar ini.
+What's new	Yang baru
+When GitHub is busy, you see when to try again and new versions are still found	Saat GitHub sibuk, kamu melihat kapan harus mencoba lagi dan versi baru tetap ditemukan
+When and how updates arrive	Kapan dan bagaimana pembaruan datang
+When removed	Saat dihapus
+When turned off	Saat dimatikan
+When turned on	Saat diaktifkan
+Whether frames wait for the screen	Apakah frame menunggu layar
+Whether the card may slow down during a game	Apakah kartu boleh melambat selama game
+Which program uses the CPU, disk and network	Program mana yang memakai CPU, disk, dan jaringan
+While you play	Selama kamu bermain
+Whiteboard for teaching	Papan tulis untuk pelajaran
+Whole Windows shell in Rust: taskbar, files, search	Seluruh shell Windows dengan Rust: taskbar, file, pencarian
+Widget content	Konten widget
+Widget panel	Panel widget
+Widget platform	Platform widget
+Widgets	Widget
+Wikipedia without internet	Wikipedia tanpa internet
+Will be applied	Akan diterapkan
+Will be cleaned	Akan dibersihkan
+Will be installed	Akan dipasang
+Will be removed	Akan dihapus
+Will be removed from startup	Akan dihapus dari startup
+Will be turned off	Akan dimatikan
+Will be turned on	Akan diaktifkan
+Will be undone	Akan diurungkan
+Will be updated	Akan diperbarui
+Win+G panel and clip recording	Panel Win+G dan perekaman klip
+Win+Shift+S relies on it	Win+Shift+S bergantung padanya
+WinGet isn't on this PC	WinGet tidak ada di PC ini
+WinGet isn't on this PC.	WinGet tidak ada di PC ini.
+WinGet stopped with error {0}.	WinGet berhenti dengan kesalahan {0}.
+WinGet, Microsoft's app catalogue	WinGet, katalog aplikasi Microsoft
+Window for Git	Jendela untuk Git
+Window for Kubernetes	Jendela untuk Kubernetes
+Window for MongoDB	Jendela untuk MongoDB
+Window for MySQL	Jendela untuk MySQL
+Window for Neovim with smooth scrolling	Jendela untuk Neovim dengan gulir mulus
+Window for PostgreSQL	Jendela untuk PostgreSQL
+Window for Syncthing	Jendela untuk Syncthing
+Window for WinGet and other package managers	Jendela untuk WinGet dan pengelola paket lain
+Window for yt-dlp	Jendela untuk yt-dlp
+Window layouts, colour picker, key remapping	Tata letak jendela, pemilih warna, pemetaan tombol
+Windows 10 look	Tampilan Windows 10
+Windows 10 or 11 ISO	ISO Windows 10 atau 11
+Windows Firewall	Windows Firewall
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	ISO Windows
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player Lama
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows Subsystem for Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows tidak bisa mengunduh file yang diperlukannya. Periksa koneksi internet dan pastikan Windows Update tidak dimatikan.
+Windows couldn't open this ISO file.	Windows tidak bisa membuka file ISO ini.
+Windows default: {0}	Default Windows: {0}
+Windows didn't accept the change	Windows tidak menerima perubahan
+Windows didn't list its features.	Windows tidak menampilkan daftar fiturnya.
+Windows didn't remove it	Windows tidak menghapusnya
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows tidak memberi tahu letak folder pribadimu, jadi tidak ada yang dihapus.
+Windows doesn't allow this account name.	Windows tidak mengizinkan nama akun ini.
+Windows doesn't start the game on the power saving one.	Windows tidak menjalankan game di kartu yang hemat daya.
+Windows feature	Fitur Windows
+Windows forgets the site addresses it remembered and asks for them again.	Windows melupakan alamat situs yang diingatnya dan menanyakannya lagi.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows belum mengukur proses masuk. Mulai ulang PC lalu coba lagi.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows dipasang dengan lebih sedikit pertanyaan dan sudah diatur saat pertama masuk.
+Windows introduction	Pengenalan Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows kembali menyimpan salinan registri di System32\config\RegBack. Mati secara default sejak 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows melihat ke sini sebelum bertanya ke DNS. Ketik situs untuk memblokirnya, atau alamat dan nama.
+Windows may ask for permission again for some of them.	Windows mungkin meminta izin lagi untuk sebagian darinya.
+Windows may download the files it needs from Windows Update.	Windows mungkin mengunduh file yang diperlukannya dari Windows Update.
+Windows music and video player	Pemutar musik dan video Windows
+Windows search reads the text in scanned fax and TIFF files.	Pencarian Windows membaca teks di faks yang dipindai dan file TIFF.
+Windows settings	Pengaturan Windows
+Windows startup	Startup Windows
+Windows temp folder	Folder temp Windows
+Windows throws the index away and builds it again in the background.	Windows membuang indeks dan membuatnya lagi di latar belakang.
+Windows troubleshooters use it	Dipakai pemecah masalah Windows
+Windows turned these back on: {0}.	Windows mengaktifkan ini lagi: {0}.
+Windows will ask for permission once.	Windows akan meminta izin satu kali.
+With side effects	Dengan efek samping
+Without it Minecraft and Game Pass games won't open	Tanpanya Minecraft dan game Game Pass tidak bisa dibuka
+Without it games with Xbox sign-in can't open invites	Tanpanya game dengan login Xbox tidak bisa membuka undangan
+Won't work without it: {0}.	Tidak akan bekerja tanpanya: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, perlu lisensi
+Work Folders	Folder Kerja
+Work and personal meetings	Rapat kerja dan pribadi
+Works on several Git branches at once	Bekerja di beberapa cabang Git sekaligus
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Layak dilakukan sebelum format atau sebelum mencoba pengaturan jaringan, supaya tidak perlu mengetiknya lagi.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Tulis ke drive USB lalu nyalakan PC dari drive itu. Instalasi hanya menghapus disk yang kamu pilih di sana.
+Writes change lists from Git	Menulis daftar perubahan dari Git
+Writes every program start and connection to the event log.	Menulis setiap program yang dijalankan dan setiap koneksi ke log peristiwa.
+Writes images to USB and SD cards	Menulis citra ke USB dan kartu SD
+Writes sheet music	Menulis partitur musik
+Writes systems for Raspberry Pi	Menulis sistem untuk Raspberry Pi
+Writing for studies and research	Menulis untuk sekolah dan penelitian
+Written in Rust	Ditulis dengan Rust
+XMPP chat client	Klien obrolan XMPP
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Game Xbox terpasang: aplikasi dan layanan Xbox tetap ada
+Xbox in-game overlay	Overlay Xbox di dalam game
+Xbox in-game windows	Jendela Xbox di dalam game
+Xbox sign-in	Login Xbox
+Xbox speech to text	Ucapan ke teks Xbox
+Yes	Ya
+You added this game	Kamu menambahkan game ini
+You already have a preset with this name.	Kamu sudah punya preset dengan nama ini.
+You can change it later in Options.	Kamu bisa mengubahnya nanti di Opsi.
+You can find it in the Start menu. It tells you when a new version is out.	Kamu bisa menemukannya di menu Start. Kamu diberi tahu saat versi baru keluar.
+You cancelled it, or permission wasn't given.	Kamu membatalkannya, atau izin tidak diberikan.
+You cancelled, the program is still installed.	Kamu membatalkan, programnya masih terpasang.
+You have Xbox games installed, they need this.	Kamu punya game Xbox yang terpasang, mereka memerlukan ini.
+You have a printer set up, it would stop printing.	Kamu punya printer yang sudah diatur, nanti tidak bisa mencetak.
+You have the newest version.	Kamu punya versi terbaru.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Versimu {0}. Yang baru diunduh dari GitHub, dibandingkan dengan checksum di sana, lalu dibuka menggantikan yang ini.
+You play games: the gaming settings are in	Kamu bermain game: pengaturan gaming disertakan
+You stopped it. The rest wasn't installed.	Kamu menghentikannya. Sisanya tidak dipasang.
+You stopped waiting, the uninstaller may still be running.	Kamu berhenti menunggu, program penghapusnya mungkin masih berjalan.
+YouTube Music in its own window	YouTube Music di jendelanya sendiri
+YouTube without ads or an account	YouTube tanpa iklan dan akun
+Your DNS	DNS-mu
+Your HOSTS file is a very long list. Edit it in Notepad instead.	File HOSTS-mu adalah daftar yang sangat panjang. Edit saja di Notepad.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Alamat, DNS, proxy, dan file HOSTS-mu masuk ke satu file. Buka di sini nanti untuk mengembalikannya.
+Your devices in one private network	Perangkatmu dalam satu jaringan pribadi
+Your files are no longer backed up to the cloud.	File-mu tidak lagi dicadangkan ke cloud.
+Your files are still there: {0}	File-mu masih ada: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Pabrikan PC-mu tidak mendokumentasikan cara melakukannya dari Windows. Memaksanya bisa membuat PC tidak mau menyala, jadi RustDebloat hanya membaca.
+Your own	Milikmu
+Your own film library on every device	Filmmu di perangkat apa pun
+Your own plan comes back when the game closes.	Paket dayamu kembali saat game ditutup.
+Your own programs in the menu	Programmu sendiri di menu
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Programmu sendiri di menu klik kanan. Di Windows 11 adanya di Tampilkan opsi lainnya, kecuali kamu memakai menu klasik.
+Your own shortcuts and small scripts	Pintasan keyboard buatan sendiri dan skrip kecil
+Your preset, {0}	Presetmu, {0}
+Your router	Routermu
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Folder {0} milikmu ada di dalam OneDrive. Hentikan dulu pencadangan di pengaturan OneDrive supaya file-mu kembali ke tempatnya.
+Zig language	Bahasa Zig
+Zooms and draws during presentations	Memperbesar dan menggambar saat presentasi
+adb and fastboot for Android	adb dan fastboot untuk Android
+already {0}	sudah {0}
+and {0} more	dan {0} lagi
+automatic	otomatis
+checking	memeriksa
+delayed	ditunda
+disk cleanup	pembersihan disk
+driver default	default driver
+empty	kosong
+example.com, or 192.168.1.5 nas	example.com, atau 192.168.1.5 nas
+high	tinggi
+jitter {0}	jitter {0}
+low	rendah
+manual	manual
+measuring	mengukur
+medium	sedang
+no answer	tidak ada jawaban
+none	tidak ada
+not noticeable	tidak terasa
+not on this PC	tidak ada di PC ini
+not open	tidak terbuka
+not with this tool	tidak dengan alat ini
+off	mati
+on	aktif
+pauses {0} app|pauses {0} apps	menjeda {0} aplikasi
+since {0}	sejak {0}
+system	sistem
+the name doesn't match the program, look inside first	namanya tidak cocok dengan programnya, lihat dulu isinya
+this may be the only copy of your data	ini mungkin satu-satunya salinan datamu
+unreadable	tidak terbaca
+was {0}	sebelumnya {0}
+your game saves may be here	simpanan game-mu mungkin ada di sini
+{0} (file missing)	{0} (file hilang)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} keping di {2} MT/s
+{0} Windows feature|{0} Windows features	{0} fitur Windows
+{0} and {1} more	{0} dan {1} lagi
+{0} app installed|{0} apps installed	{0} aplikasi terpasang
+{0} app to install|{0} apps to install	{0} aplikasi untuk dipasang
+{0} app to remove|{0} apps to remove	{0} aplikasi untuk dihapus
+{0} app to update|{0} apps to update	{0} aplikasi untuk diperbarui
+{0} app uninstalled|{0} apps uninstalled	{0} aplikasi dihapus
+{0} app updated|{0} apps updated	{0} aplikasi diperbarui
+{0} applied	{0} diterapkan
+{0} apps, {1} on this PC	{0} aplikasi, {1} di PC ini
+{0} app|{0} apps	{0} aplikasi
+{0} can be freed: {1}	{0} bisa dikosongkan: {1}
+{0} can't be removed right now	{0} tidak bisa dihapus saat ini
+{0} change made|{0} changes made	{0} perubahan dibuat
+{0} change|{0} changes	{0} perubahan
+{0} cleanup	Pembersihan {0}
+{0} document deleted|{0} documents deleted	{0} dokumen dihapus
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} mendokumentasikan cara mengubahnya di PC bisnisnya, tetapi berbeda tiap model, jadi RustDebloat hanya membaca.
+{0} done, the rest stopped	{0} selesai, sisanya dihentikan
+{0} done, {1} failed	{0} selesai, {1} gagal
+{0} entry|{0} entries	{0} entri
+{0} features on	{0} fitur aktif
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} file tidak bisa dihapus, mungkin sedang dipakai program lain.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} file hanya ada di cloud dan tidak bisa dibuka di PC ini. Klik kanan dulu foldernya dan pilih “Selalu simpan di perangkat ini”, atau unduh dari onedrive.com.
+{0} file type entry|{0} file type entries	{0} entri jenis file
+{0} file|{0} files	{0} file
+{0} firewall rule|{0} firewall rules	{0} aturan firewall
+{0} free	{0} kosong
+{0} free of {1}	{0} kosong dari {1}
+{0} freed	{0} dikosongkan
+{0} freed, {1} files in use were left	{0} dikosongkan, {1} file yang sedang dipakai dibiarkan
+{0} game|{0} games	{0} game
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} punya kesalahan yang perlu mulai ulang untuk diperbaiki. Jalankan chkdsk {0} /spotfix sebagai administrator.
+{0} installed	{0} terpasang
+{0} is a link, not safe.	{0} adalah tautan, tidak aman.
+{0} is on your protection list, left alone	{0} ada di daftar perlindunganmu, dibiarkan
+{0} is protected	{0} dilindungi
+{0} is set up: printing stays on	{0} sudah diatur: pencetakan tetap aktif
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} item dihapus, {1} ada di Recycle Bin.
+{0} item deleted.|{0} items deleted.	{0} item dihapus.
+{0} item selected, {1}|{0} items selected, {1}	{0} item dipilih, {1}
+{0} item selected|{0} items selected	{0} item dipilih
+{0} item under 1 MB|{0} items under 1 MB	{0} item di bawah 1 MB
+{0} item|{0} items	{0} item
+{0} left	Sisa {0}
+{0} left nothing behind	{0} tidak meninggalkan apa pun
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} sisa dari program yang dihapus
+{0} leftovers	Sisa {0}
+{0} leftovers: {1}	Sisa {0}: {1}
+{0} line|{0} lines	{0} baris
+{0} may use it too	{0} mungkin juga memakainya
+{0} min {1} s	{0} mnt {1} dtk
+{0} moved to the Recycle Bin	{0} dipindahkan ke Recycle Bin
+{0} ms	{0} ms
+{0} of {1}	{0} dari {1}
+{0} of {1} changed	{0} dari {1} diubah
+{0} older lines aren't shown, they stay in the file.	{0} baris lama tidak ditampilkan, tetap ada di file.
+{0} on	{0} aktif
+{0} on, {1} off	{0} aktif, {1} mati
+{0} paused	{0} dijeda
+{0} program is missing|{0} programs are missing	{0} program tidak ada
+{0} program turned off|{0} programs turned off	{0} program dimatikan
+{0} program turned on|{0} programs turned on	{0} program diaktifkan
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} program terpasang, WinGet bisa mengembalikan {1} di antaranya. Simpan daftarnya, lalu buka setelah format untuk memasang yang kurang.
+{0} programs, was {1}	{0} program, sebelumnya {1}
+{0} program|{0} programs	{0} program
+{0} removed	{0} dihapus
+{0} result|{0} results	{0} hasil
+{0} s	{0} dtk
+{0} selected	{0} dipilih
+{0} setting applied|{0} settings applied	{0} pengaturan diterapkan
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} pengaturan bisa diatur untuk kecepatan
+{0} setting on|{0} settings on	{0} pengaturan aktif
+{0} setting undone|{0} settings undone	{0} pengaturan diurungkan
+{0} settings, {1} applied	{0} pengaturan, {1} diterapkan
+{0} setting|{0} settings	{0} pengaturan
+{0} startup program|{0} startup programs	{0} program startup
+{0} value changed|{0} values changed	{0} nilai diubah
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} nilai dipilih, belum diterapkan
+{0} was skipped because it is open.	{0} dilewati karena sedang terbuka.
+{0}% lost	{0}% hilang
+{0}, in use	{0}, sedang dipakai
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} dtk waktu CPU dan {2} pemakaian disk saat terakhir masuk
+{0}. It goes to Home, next to the ready ones.	{0}. Masuk ke Beranda, di sebelah yang sudah tersedia.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Buka file ini setelah memasang Windows baru atau di PC lain. Kamu melihat semua isinya sebelum diterapkan.
+{0}. Windows has no measurement for it.	{0}. Windows tidak punya pengukurannya.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows hanya menampilkannya untuk administrator, tekan Baca dampak startup.
+{0}/s	{0}/dtk
+{0}: couldn't be backed up, left alone. {1}	{0}: tidak bisa dicadangkan, dibiarkan. {1}
+{0}: done	{0}: selesai
+725 apps to install, up from 209, with tabs for design and system tools	725 aplikasi untuk dipasang, naik dari 209, dengan tab untuk desain dan alat sistem
+32 languages, and the setup asks which one you want	32 bahasa, dan penginstal menanyakan mana yang kamu mau
+A drive that stops answering no longer keeps the window from opening	Drive yang berhenti merespons tidak lagi menghalangi jendela terbuka

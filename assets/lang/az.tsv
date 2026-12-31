@@ -1,0 +1,2775 @@
+(Default)	(Standart)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay və köhnə proqramların istədiyi hissələr
+1 to 10 minutes	1-10 dəqiqə
+10 to 40 minutes	10-40 dəqiqə
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	2D çertyoj
+30 seconds after you confirm. Save your work first.	Təsdiqdən 30 saniyə sonra. Əvvəlcə işini yadda saxla.
+3D Viewer	3D baxış proqramı
+3D design for parts and machines	Hissələrin və maşınların 3D dizaynı
+3D modelling and animation	3D modelləşdirmə və animasiya
+3D models for buildings	Binaların 3D modelləri
+3D models written as code	Kodla yazılan 3D modellər
+3D printing	3D çap
+60	60
+7-Zip in the Windows 11 right-click menu	Windows 11 sağ klik menyusunda 7-Zip
+8x	8x
+@accent-taskbar.desc	Windows-da seçdiyin rəngi alırlar. Tünd tapşırıq paneli ilə işləyir.
+@accent-taskbar.name	Start və tapşırıq panelində vurğu rəngi
+@accent-titles.desc	Hansı pəncərənin öndə olduğu dərhal görünür.
+@accent-titles.name	Başlıq sətirlərində vurğu rəngi
+@accent-wallpaper.desc	Şəkil dəyişəndə Windows yenisini seçir.
+@accent-wallpaper.name	Vurğu rəngini divar kağızından götür
+@account-reminders.desc	Start və Parametrlərdə Microsoft hesabı bildirişləri yox olur.
+@account-reminders.name	Hesab xatırlatmalarını bağla
+@activity-history.desc	Açdığın fayllar və saytlar hesabına göndərilmir.
+@activity-history.name	Fəaliyyət tarixçəsini bağla
+@advertising-id.desc	Proqramlar reklamların səni tanıdığı ortaq nömrəni görmür.
+@advertising-id.name	Reklam ID-sini bağla
+@ai-service.desc	WSAIFabricSvc açılışdan yox, yalnız lazım olanda işləyir.
+@ai-service.name	Süni intellekt xidməti özü başlamasın
+@ai-service.use	Süni intellekt komponentləri xidməti açılışdan yaddaşda oturur. Yalnız proqram istəyəndə başlasa, bu RAM boş qalır.
+@ai-settings-page.desc	Süni intellekt komponentləri səhifəsi göstərilmir.
+@ai-settings-page.name	Parametrlərdə süni intellekt səhifəsini gizlət
+@alt-tab-old.desc	Windows XP-dəki kimi, önbaxışsız kiçik ikonlar. Dərhal açılır.
+@alt-tab-old.name	Köhnə Alt+Tab siyahısından istifadə et
+@alt-tab-tabs.desc	Siyahıda yalnız pəncərələr var.
+@alt-tab-tabs.name	Alt+Tab-da vərəqləri göstərmə
+@amd-aniso-16.desc	Ən kəskini, müasir kartlarda demək olar heç nəyə başa gəlmir.
+@amd-aniso-16.name	Anizotrop filtrləmə 16x
+@amd-aniso-8.desc	Uzaqdakı döşəmələr və divarlar kəskin qalır.
+@amd-aniso-8.name	Anizotrop filtrləmə 8x
+@amd-aniso-game.desc	Hər oyun öz parametrindən istifadə edir.
+@amd-aniso-game.name	Anizotrop filtrləməyə oyun qərar versin
+@amd-chill-off.desc	Oyunlar bacardığı qədər kadr çəkir.
+@amd-chill-off.name	Radeon Chill bağlı
+@amd-chill-on.breaks	Radeon Anti-Lag ilə birlikdə açıq ola bilməz və atıcı oyunlar daha yavaş hiss olunur.
+@amd-chill-on.desc	Hərəkət etmədiyin müddətdə kadrlar azalır.
+@amd-chill-on.name	Radeon Chill-i aç
+@amd-chill-on.use	Yavaş oyunlarda kart daha sərin və səssiz olur.
+@amd-lag-off.desc	Neçə kadrın əvvəlcədən hazırlanacağına oyun özü qərar verir.
+@amd-lag-off.name	Radeon Anti-Lag bağlı
+@amd-lag-on.breaks	Radeon Chill ilə birlikdə açıq ola bilməz.
+@amd-lag-on.desc	Prosessor əvvəlcədən kadr hazırlamır.
+@amd-lag-on.name	Radeon Anti-Lag-ı aç
+@amd-lag-on.use	Qrafik kartı ən yavaş hissə olanda siçanla ekran arasında gecikmə azalır.
+@amd-sync-off.desc	Şəklin cırılmasına yalnız VSync qərar verir.
+@amd-sync-off.name	Enhanced Sync bağlı
+@amd-sync-on.breaks	Aşağı kadr sayında hərəkət qeyri-bərabər görünə bilər.
+@amd-sync-on.desc	Kadrlar ekranın göstərdiyindən çox olanda cırılma olmur və gecikmə az olur.
+@amd-sync-on.name	Enhanced Sync-i aç
+@amd-tess-8.breaks	Yuvarlaq kənarlar bir az daha kobud görünür.
+@amd-tess-8.desc	Əyri səthlər daha az üçbucaq alır.
+@amd-tess-8.name	Tesselyasiyanı 8x ilə məhdudlaşdır
+@amd-tess-8.use	Ondan həddən çox istifadə edən bir neçə köhnə oyunda kömək edir. Qalanlarında demək olar fərq yoxdur.
+@amd-tess-auto.desc	Drayverin hər oyun üçün öz qiyməti var.
+@amd-tess-auto.name	Tesselyasiyaya AMD qərar versin
+@amd-tess-game.desc	Hər oyun öz parametrindən istifadə edir.
+@amd-tess-game.name	Tesselyasiyaya oyun qərar versin
+@amd-vsync-game.desc	Hər oyun öz parametrindən istifadə edir.
+@amd-vsync-game.name	VSync-ə oyun qərar versin
+@amd-vsync-off.breaks	Sürətli səhnələrdə görüntü yırtıla bilər.
+@amd-vsync-off.desc	Kadrlar gözləmədən ekrana gedir.
+@amd-vsync-off.name	VSync-i bağla
+@amd-vsync-off.use	Ən az giriş gecikməsi, atıcı oyunları üçün adi seçim.
+@amd-vsync-on.breaks	FreeSync və kadr həddi ilə birlikdə istifadə edilməsə, siçan hərəkəti gec hiss olunur.
+@amd-vsync-on.desc	Heç bir oyunda şəkil cırılmır.
+@amd-vsync-on.name	VSync-i aç
+@animations.desc	Pəncərələr dərhal açılır, sistem daha cəld hiss olunur.
+@animations.name	Animasiyaları bağla
+@animations.use	Pəncərələr açılıb bağlananda keçidləri gözləmirsən. Kompüter sürətlənmir, amma hər klikdəki kiçik gözləmə yox olur.
+@app-archiving.desc	Nadir açılan Store proqramları endirmə keçidinə çevrilmir.
+@app-archiving.name	İstifadə olunmayan proqramları arxivləmə
+@app-camera-mic.breaks	Store-dan quraşdırılmış WhatsApp, Kamera və Teams-də səs və video dayanır.
+@app-camera-mic.desc	Siyasətlə qurulur, tək bir proqrama icazə vermək olmur.
+@app-camera-mic.name	Store proqramlarına kamera və mikrofon yoxdur
+@app-diagnostics.desc	Store proqramları başqa nəyin işlədiyini görmür.
+@app-diagnostics.name	Diaqnostika məlumatını proqramlardan gizlət
+@app-launch-tracking.breaks	Start-dakı ən çox istifadə olunanlar siyahısı boş qalır.
+@app-launch-tracking.desc	Windows hansı proqramları nə qədər tez-tez açdığını yazmır.
+@app-launch-tracking.name	Proqram izləməsini bağla
+@app-personal-data.breaks	Təqvim və Telefon Bağlantısı bu məlumatları göstərə bilmir.
+@app-personal-data.desc	Store proqramları kontaktları, təqvimi, poçtu və zəng tarixçəsini oxuya bilmir.
+@app-personal-data.name	Əlaqələrə, təqvimə və mesajlara girişi blokla
+@auto-encryption.breaks	Noutbuk oğurlansa, diski oxuna bilər.
+@auto-encryption.desc	Artıq şifrələnmiş olanı açmır, yalnız şifrələmənin öz-özünə işə düşməsinə mane olur.
+@auto-encryption.name	Avtomatik şifrələməni blokla
+@auto-restart.desc	Windows yeniləmə üçün sessiyanı bağlamayacaq.
+@auto-restart.name	Sən hesabdasansa yenidən başlatma
+@autoplay.desc	USB taxanda heç nə öz-özünə açılmır.
+@autoplay.name	Avtomatik səsləndirməni bağla
+@background-apps.breaks	WhatsApp kimi Store proqramları bağlı olanda sənə bildiriş vermir.
+@background-apps.desc	Bağlı proqramlar RAM və batareya işlətmir.
+@background-apps.name	Store proqramları arxa planda işləməsin
+@background-apps.use	Store proqramları bağlı olanda da bildiriş və sinxronizasiya üçün oyanır. Onları bloklamaq RAM, batareya və trafikə qənaət edir. Adi proqramlara təsir etmir.
+@battery-percent.desc	Noutbuklarda faiz batareya ikonunun yanında görünür.
+@battery-percent.name	Batareya faizini göstər
+@bell-hidden.desc	Bildirişlər yenə gəlir, onları Win+N açır.
+@bell-hidden.name	Bildiriş zəngini gizlət
+@bing-search.desc	Start axtarışı yalnız kompüterdə olanı göstərir və daha sürətli işləyir.
+@bing-search.name	Bing-i axtarışdan çıxar
+@bing-search.use	Start-da yazılan hər hərf internetə gedir və nəticələr cavabı gözləyir. Onsuz siyahı yalnız kompüterdən gəlir. Yavaş internetdə fərq hiss olunur.
+@bluetooth-ads.desc	Kompüter reklam üçün yaxındakı cihazlara özünü tanıtmır.
+@bluetooth-ads.name	Bluetooth reklamını bağla
+@brave-extras.breaks	Brave pul kisəsindən istifadə edirsənsə, ona girişi itirirsən. Parametrlərdə “təşkilatınız tərəfindən idarə olunur” yazılır.
+@brave-extras.desc	Mükafatlar, pul kisəsi, VPN, xəbərlər, Talk, Leo və statistika bağlanır.
+@brave-extras.name	Brave əlavələrini bağla
+@bsod-details.desc	Kədərli üz əvəzinə xəta kodu və parametrlər.
+@bsod-details.name	Mavi ekranda təfərrüatları göstər
+@caret-wide.desc	Mətndə yanıb-sönən xətti tapmaq asanlaşır.
+@caret-wide.name	Daha qalın mətn kursoru
+@chat-button.desc	Teams qısayolu tapşırıq panelindən yox olur.
+@chat-button.name	Söhbət düyməsini gizlət
+@chrome-ai.breaks	Chrome parametrlərində “təşkilatınız tərəfindən idarə olunur” yazılır.
+@chrome-ai.desc	Yerli model də endirilmir, bu bir neçə GB qənaət edir.
+@chrome-ai.name	Chrome-da süni intellekti bağla
+@chrome-ai.use	Chrome soruşmadan bir neçə GB-lıq süni intellekt modeli endirir. Siyasət qadağan edəndə model silinir və qayıtmır.
+@chrome-background.desc	Bağlayandan sonra saatın yanında qalmır.
+@chrome-background.name	Chrome arxa planda işləməsin
+@chrome-background.use	Chrome bağlı olanda da uzantılara görə yaddaşda qala bilər. Bunsuz həqiqətən bağlanır və RAM-ı boşaldır.
+@classic-context-menu.desc	Bütün menyu “Daha çox seçim göstər” addımı olmadan dərhal açılır.
+@classic-context-menu.name	Windows 10 sağ klik menyusundan istifadə et
+@click-to-do.desc	Win+klik süni intellekt menyusu işləmir.
+@click-to-do.name	Click to Do-nu bağla
+@clipboard-history.desc	Win+V son kopyaladıqlarını göstərir. Hamısı bu kompüterdə qalır.
+@clipboard-history.name	Mübadilə buferi tarixçəsini aç
+@clock-big.desc	Onu saniyələrlə birlikdə görmək üçün tarixə kliklə.
+@clock-big.name	Təqvimin üstündə böyük saat göstər
+@clock-hidden.desc	Saat və tarix tapşırıq panelindən yox olur.
+@clock-hidden.name	Saatı gizlət
+@clock-seconds.desc	Tapşırıq panelindəki saat saniyələri göstərir.
+@clock-seconds.name	Saatda saniyələri göstər
+@cloud-clipboard.desc	Kopyaladıqların başqa cihazlarla sinxronlaşmır. Win+V işləməyə davam edir.
+@cloud-clipboard.name	Mübadilə buferi buluda getməsin
+@cloud-search.desc	Axtarış OneDrive və Outlook-un içinə baxmır.
+@cloud-search.name	Bulud axtarışını bağla
+@compact-view.desc	Windows 10-dakı kimi sətirlər arasında daha az boşluq.
+@compact-view.name	Yığcam fayl siyahısı
+@copilot.desc	Tapşırıq paneli düyməsi, sağ klik seçimi və reklamları yox olur.
+@copilot.name	Copilot-u bağla
+@cortana.desc	Köhnə səsli köməkçi siyasətlə bağlanır.
+@cortana.name	Cortana-nı bağla
+@cpu-parking.breaks	Bir az daha çox istilik və enerji sərfi.
+@cpu-parking.desc	Windows boş nüvələri park etmir.
+@cpu-parking.name	Bütün CPU nüvələrini oyaq saxla
+@cpu-parking.use	Park edilmiş nüvənin oyanması bir an çəkir, bu da oyunda qısa ilişmə kimi görünə bilər.
+@dark-bar-light-apps.desc	Start və tapşırıq paneli tündləşir, pəncərələr ağ qalır.
+@dark-bar-light-apps.name	Tünd tapşırıq paneli, açıq proqramlar
+@dark-theme.desc	Windows və proqramlar tündləşir.
+@dark-theme.name	Tünd mövzuya keç
+@desktop-control-panel.desc	Klassik parametrlər bir ikiqat klik uzaqdadır.
+@desktop-control-panel.name	İş masasında İdarəetmə Panelini göstər
+@desktop-icons-hidden.desc	Fayllar İş masası qovluğunda qalır, sən yalnız divar kağızını görürsən.
+@desktop-icons-hidden.name	Bütün iş masası ikonlarını gizlət
+@desktop-recycle-bin.desc	Silinən fayllar yenə ora gedir, yalnız ikon gizlədilir.
+@desktop-recycle-bin.name	Zibil qutusunu gizlət
+@desktop-spotlight.desc	Fon hər gün Microsoft şəkli ilə dəyişmir.
+@desktop-spotlight.name	İş masası Spotlight-ını bağla
+@desktop-this-pc.desc	Köhnə Windows versiyalarında olan ikon.
+@desktop-this-pc.name	İş masasında Bu Kompüteri göstər
+@desktop-user-files.desc	Sənədlərin, şəkillərin və endirmələrin olduğu qovluq.
+@desktop-user-files.name	İş masasında istifadəçi qovluğunu göstər
+@desktop-version.desc	Sağ aşağıda nəşr və yığma nömrəsi.
+@desktop-version.name	Windows versiyasını iş masasına yaz
+@developer-mode.breaks	Etibarlı imzası olmayan proqram paketləri də quraşdırıla bilir.
+@developer-mode.desc	Öz imzasız proqramlarını quraşdırmağa və simvolik keçidlər yaratmağa imkan verir.
+@developer-mode.name	Tərtibatçı rejimini aç
+@developer-telemetry.desc	Komanda sətri alətləri onlardan necə istifadə etdiyini bildirmir.
+@developer-telemetry.name	PowerShell və .NET telemetriyasını bağla
+@device-apps.desc	Siçan və ya printer taxanda istehsalçının proqramı endirilmir.
+@device-apps.name	Cihaz qoşulanda proqram endirmə
+@device-resume.desc	Telefonda açıq olanı kompüterdə davam etdirmək təklifi gəlmir.
+@device-resume.name	Telefondan davam et funksiyasını bağla
+@diagnostic-logs.desc	Yaddaş dökümləri və ətraflı jurnallar göndərilmir.
+@diagnostic-logs.name	Diaqnostika jurnallarını məhdudlaşdır
+@disk-sleep.desc	Heç nə oxunmayanda da sərt disklər fırlanır.
+@disk-sleep.name	Diski söndürmə
+@disk-sleep.use	İkinci sərt diskdəki qovluq bir neçə saniyə gözləmədən açılır. SSD-də fərq yoxdur.
+@dns-adguard.breaks	Reklam serverlərindən asılı olan bir neçə sayt düzgün açılmaya bilər.
+@dns-adguard.desc	94.140.14.14, bütün proqramlarda reklamların və izləyicilərin çoxunu bloklayır.
+@dns-adguard.name	AdGuard DNS-dən istifadə et
+@dns-adguard.use	Uzantı olmadan daha az reklam. YouTube reklamları qalır.
+@dns-cloudflare.breaks	Şirkət şəbəkəsində adı olan cihazlar tapılmaya bilər.
+@dns-cloudflare.desc	1.1.1.1, adətən ən sürətlisidir və ünvanınla jurnal saxlamır.
+@dns-cloudflare.name	Cloudflare DNS-dən istifadə et
+@dns-cloudflare.use	Saytlar yavaş provayderin DNS-indən daha tez tapılır. Endirmə sürəti və oyun pingi dəyişmir.
+@dns-google.breaks	Google hansı saytları axtardığını görür.
+@dns-google.desc	8.8.8.8, demək olar hər yerdə işləyir.
+@dns-google.name	Google DNS-dən istifadə et
+@dns-google.use	Provayderinin DNS-i tez-tez ilişirsə, etibarlı seçim.
+@dns-quad9.breaks	Şirkət şəbəkəsində adı olan cihazlar tapılmaya bilər.
+@dns-quad9.desc	9.9.9.9, məlum zərərli saytları açmır.
+@dns-quad9.name	Quad9 DNS-dən istifadə et
+@dns-quad9.use	Sürətdən çox təhlükəsizlik üçündür. Onu İsveçrənin qeyri-kommersiya təşkilatı idarə edir.
+@drive-letter-first.desc	“Yerli disk (C:)” əvəzinə “(C:) Yerli disk”.
+@drive-letter-first.name	Əvvəlcə disk hərfini göstər
+@driver-coinstallers.breaks	Bəzi cihazların əlavə funksiyalarını əl ilə quraşdırmaq lazım gəlir.
+@driver-coinstallers.desc	Siçan taxanda Razer Synapse kimi quraşdırıcılar açılmır.
+@driver-coinstallers.name	Drayver quraşdırıcı pəncərələrini blokla
+@driver-updates.breaks	Yeni avadanlığın drayverlərini özün quraşdırırsan.
+@driver-updates.desc	Daha köhnə versiya qrafik drayverini əvəz etmir.
+@driver-updates.name	Drayverləri yeniləmələrdən kənarda saxla
+@early-features.desc	Təhlükəsizlik düzəlişləri yenə eyni sürətlə gəlir.
+@early-features.name	Yeni funksiyaları erkən alma
+@edge-ads.breaks	Edge parametrlərində “təşkilatınız tərəfindən idarə olunur” yazılır.
+@edge-ads.desc	Xəbər lenti, alış-veriş, mükafatlar və abunə pəncərələri yox olur.
+@edge-ads.name	Edge reklamlarını bağla
+@edge-ai.desc	Yan panel, səhifə oxuma və yazı köməyi bağlanır.
+@edge-ai.name	Edge-də süni intellekti bağla
+@edge-background.desc	Həqiqətən bağlanır və açılışda əvvəlcədən yüklənmir.
+@edge-background.name	Edge arxa planda işləməsin
+@edge-background.use	Edge tez açılsın deyə Windows ilə yüklənir və bağlayandan sonra da qalır. Bağlamaq RAM boşaldır, Edge-in ilk açılışı bir az uzun çəkir.
+@edge-shortcut.desc	Yeniləmələrdən sonra çıxan qısayol gəlmir.
+@edge-shortcut.name	Edge iş masasına qısayol əlavə etməsin
+@edge-telemetry.desc	Baxış məlumatları reklam və diaqnostika üçün göndərilmir.
+@edge-telemetry.name	Edge telemetriyasını bağla
+@error-reporting.desc	Çökən proqramlar haqqında hesabatlar Microsoft-a getmir.
+@error-reporting.name	Xəta hesabatlarını bağla
+@explorer-ads.desc	OneDrive və Microsoft 365 reklamları Explorer-də göstərilmir.
+@explorer-ads.name	Explorer-də reklamları bağla
+@explorer-colour-files.desc	Adları mavi və ya yaşıl olur.
+@explorer-colour-files.name	Sıxılmış və şifrələnmiş faylları rənglə
+@explorer-copy-details.desc	Kopyalama pəncərəsi sadə zolaq əvəzinə qrafiklə açılır.
+@explorer-copy-details.name	Köçürərkən sürəti və təfərrüatları göstər
+@explorer-delete-ask.desc	Köhnə sual qayıdır, təsadüfi düymə faylları Zibil qutusuna göndərmir.
+@explorer-delete-ask.name	Fayl silməzdən əvvəl soruş
+@explorer-downloads.desc	Əvvəlcə Endirmələr qovluğu açılır.
+@explorer-downloads.name	Explorer Endirmələrdə açılsın
+@explorer-empty-drives.desc	Kart oxuyucular və disk sürücüləri boş olanda da görünür.
+@explorer-empty-drives.name	Boş diskləri göstər
+@explorer-gallery.desc	Şəkillər qovluğu yerində qalır.
+@explorer-gallery.name	Qalereyanı menyudan çıxar
+@explorer-home.desc	Son fayllar səhifəsi sol paneldə göstərilmir.
+@explorer-home.name	Ana səhifəni menyudan çıxar
+@explorer-icons-only.desc	Çoxlu foto və video olan qovluqlar daha tez açılır, xüsusən sərt diskdə.
+@explorer-icons-only.name	Önbaxış əvəzinə ikonları göstər
+@explorer-merge.desc	Bu adda qovluq artıq olanda.
+@explorer-merge.name	Qovluqları birləşdirməzdən əvvəl xəbərdar et
+@explorer-network.desc	Ortaq qovluqlar ünvanla yenə açılır.
+@explorer-network.name	Şəbəkəni sol paneldən çıxar
+@explorer-number-sort.desc	Köhnə proqramlarda və Linux-da olduğu kimi 10, 2-dən əvvəl gəlir.
+@explorer-number-sort.name	Rəqəmləri mətn kimi sırala
+@explorer-onedrive.desc	Yalnız keçidi gizlədir, fayllara və sinxronizasiyaya toxunmur.
+@explorer-onedrive.name	OneDrive-ı menyudan çıxar
+@explorer-online-files.desc	Microsoft hesabından və Office-dən gələn fayllar artıq orada görünmür.
+@explorer-online-files.name	Explorer ana səhifəsində onlayn faylları gizlət
+@explorer-own-process.desc	Bir qovluq pəncərəsi donsa, tapşırıq paneli və iş masası işləməyə davam edir. Bir az çox RAM işlədir.
+@explorer-own-process.name	Qovluqları öz prosesində aç
+@explorer-pane-all.desc	İdarəetmə paneli, Zibil qutusu və sənin qovluğun ağacda görünür.
+@explorer-pane-all.name	Sol paneldə bütün qovluqları göstər
+@explorer-pane-follow.desc	Ağac olduğun qovluğa qədər açılır.
+@explorer-pane-follow.name	Sol panel açıq qovluğu izləsin
+@explorer-preload.breaks	İlk pəncərə bir az gec açılır.
+@explorer-preload.desc	Arxa planda gözləyən Explorer-in RAM-ını boşaldır.
+@explorer-preload.name	Explorer-in öncədən yüklənməsini bağla
+@explorer-preload.use	Windows 11 ilk pəncərə tez açılsın deyə bir Explorer pəncərəsini gizli saxlayır. 8 GB və daha az RAM-da bu yaddaşı geri almağa dəyər, əks halda lazım deyil.
+@explorer-reopen.desc	Açıq qovluqlar girişdən sonra qayıdır.
+@explorer-reopen.name	Girişdən sonra qovluqları yenidən aç
+@explorer-status-bar.desc	Bir sıra artıq fayl yerləşir. Element sayı yox olur.
+@explorer-status-bar.name	Aşağıdakı zolağı gizlət
+@explorer-this-pc.desc	Əsas səhifə əvəzinə disklər görünür.
+@explorer-this-pc.name	Explorer Bu Kompüterdə açılsın
+@explorer-tips.desc	Siçan faylın üstündə dayananda ölçü və tarix balonu çıxmır.
+@explorer-tips.name	Açılan fayl ipuclarını bağla
+@explorer-typing.desc	Hərflər fayla tullanmaq əvəzinə axtarış sahəsinə gedir.
+@explorer-typing.name	Yazmaq axtarışa başlayır
+@fast-startup.breaks	SSD-də başlanğıc bir neçə saniyə uzun çəkir.
+@fast-startup.desc	Söndürmə kompüteri həqiqətən söndürür, drayver problemləri azalır.
+@fast-startup.name	Sürətli başlanğıcı bağla
+@fast-startup.use	Söndürəndə Windows nüvəni diskə saxlayır və sonra oradan davam edir. Buna görə söndürüb-yandırmaq drayver xətalarını silmir. Söhbət sürətdən yox, sabitlikdən gedir.
+@feedback-requests.desc	Windows artıq fikrini soruşmur.
+@feedback-requests.name	Rəy sorğularını bağla
+@file-extensions.desc	invoice.pdf.exe kimi tələləri görəcəksən.
+@file-extensions.name	Fayl uzantılarını göstər
+@find-my-device.breaks	Noutbuk oğurlansa, onu xəritədə tapa bilmirsən.
+@find-my-device.desc	Kompüterin yeri mütəmadi olaraq Microsoft-a göndərilmir.
+@find-my-device.name	Cihazımı tap funksiyasını bağla
+@firefox-telemetry.desc	İstifadə məlumatları və sınaqlar bağlanır.
+@firefox-telemetry.name	Firefox telemetriyasını bağla
+@folder-type-discovery.desc	Böyük qovluqlar içinə baxılmadan açılır, Endirmələr sürətlənir.
+@folder-type-discovery.name	Qovluq növü təxminini bağla
+@folder-type-discovery.use	Qovluq açanda Explorer içində şəkil və ya musiqi olub-olmadığına baxır. Minlərlə fayl olan qovluqlarda gözləmə buradan gəlir. Kiçiklərdə fərq yoxdur.
+@full-path-title.desc	Pəncərənin və ya vərəqin hansı qovluğa aid olduğu görünür.
+@full-path-title.name	Başlıqda tam yolu göstər
+@fullscreen-optimisations.breaks	Oyundan Alt+Tab ilə çıxmaq yavaşlayır.
+@fullscreen-optimisations.desc	Köhnə oyunlar yenə həqiqi tam ekran alır.
+@fullscreen-optimisations.name	Tam ekran optimallaşdırmalarını bağla
+@fullscreen-optimisations.use	Köhnə DirectX 9 və ya 11 oyunu ilişirsə, sına. Yeni oyunlara təsir etmir.
+@game-bar.breaks	Win+G işləmir.
+@game-bar.desc	Kontroller düyməsi onu açmır, Game Bar silinəndən sonrakı xəbərdarlıq da yox olur.
+@game-bar.name	Game Bar özü açılmasın
+@game-bar.use	Kontrollerin orta düyməsi oyunun üstündə Game Bar-ı açır. Kontrolleri Steam idarə edirsə, ikisi də açılır, bu isə onun qarşısını alır.
+@game-dvr.breaks	Xbox Game Bar ilə klip yaza bilmirsən.
+@game-dvr.desc	Sən oynayanda ekranı yazan Game DVR-i dayandırır.
+@game-dvr.name	Arxa planda oyun yazmanı bağla
+@game-dvr.use	Arxa planda yazanda qrafik kartı oyunla yanaşı daim video sıxır və bağlamaq bu yükü götürür. Yazma onsuz da bağlı idisə, kadrlar dəyişmir.
+@game-mode.desc	Sən oynayanda yeniləmələr və arxa plan işləri gözləyir.
+@game-mode.name	Oyun rejimini aç
+@game-mode.use	Oyun öndə olanda yeniləmələr və drayverlər gözləyir, prosessor əvvəlcə oyuna xidmət edir. Güclü kompüterdə xeyri azdır, zəif prosessorda daha çoxdur.
+@game-priority.desc	Arxa plan işlərinə daha az prosessor vaxtı gedir.
+@game-priority.name	Oyunlara daha çox CPU prioriteti ver
+@game-priority.use	Yalnız Windows-un multimedia planlayıcısına yazılan oyunlar qazanır və xeyir azdır.
+@gpu-scheduling.breaks	Köhnə qrafika drayverləri ilə ilişmə yarada bilər.
+@gpu-scheduling.desc	Kadr yaratma (DLSS 3 və daha yeni) bunu tələb edir.
+@gpu-scheduling.name	GPU planlaşdırmasını aç
+@gpu-scheduling.use	Qrafik kartı növbəsini prosessorun yerinə özü idarə edir. Oyunların çoxunda bu bir neçə faizdir, əsas səbəb onsuz kadr yaratmanın işləməməsidir.
+@hibernation.breaks	Noutbukda batareya bitəndə açıq iş itir.
+@hibernation.desc	Diskdə RAM-ın təxminən 40 faizi qədər yer boşaldır.
+@hibernation.name	Hibernasiyanı bağla
+@hibernation.use	Kompüterin RAM-ı yazdığı hiberfil.sys faylını silir. 16 GB RAM ilə bu təxminən 6 GB-dır. Onunla birgə sürətli başlanğıc da bağlanır.
+@hidden-files.desc	AppData kimi qovluqlar solğun görünür.
+@hidden-files.name	Gizli faylları göstər
+@icon-spacing.desc	Ekrana daha çox ikon yerləşir.
+@icon-spacing.name	İş masası ikonlarını bir-birinə yaxınlaşdır
+@in-aniso-16.desc	Ən kəskini, müasir kartlarda demək olar heç nəyə başa gəlmir.
+@in-aniso-16.name	Anizotrop filtrləmə 16x
+@in-aniso-8.desc	Uzaqdakı döşəmələr və divarlar kəskin qalır.
+@in-aniso-8.name	Anizotrop filtrləmə 8x
+@in-aniso-game.desc	Hər oyun öz parametrindən istifadə edir.
+@in-aniso-game.name	Anizotrop filtrləməyə oyun qərar versin
+@in-latency-boost.breaks	Kart daha çox qızır və daha çox enerji çəkir.
+@in-latency-boost.desc	Kart da takt tezliyini yüksək saxlayır.
+@in-latency-boost.name	Boost ilə aşağı gecikmə rejimi
+@in-latency-boost.use	Yüngül oyunlarda adi az gecikmə rejimindən bir az axıcıdır.
+@in-latency-off.desc	Neçə kadrın əvvəlcədən hazırlanacağına oyun özü qərar verir.
+@in-latency-off.name	Aşağı gecikmə rejimi bağlı
+@in-latency-on.desc	Prosessor əvvəlcədən kadr hazırlamır.
+@in-latency-on.name	Aşağı gecikmə rejimini aç
+@in-latency-on.use	Qrafik kartı ən yavaş hissə olanda siçanla ekran arasında gecikmə azalır.
+@in-texture-fast.breaks	Uzaqdakı yer və divarlar bir az pis görünür.
+@in-texture-fast.desc	Tekstura filtrləmə keyfiyyəti Performansa keçir.
+@in-texture-fast.name	Teksturaları sürət üçün filtrlə
+@in-texture-fast.use	Köhnə kartlarda bir neçə faiz, yenilərdə demək olar heç nə.
+@in-texture-normal.desc	Intel-in hər kart üçün seçdiyi.
+@in-texture-normal.name	Normal tekstura filtrləməsi
+@in-texture-sharp.breaks	Köhnə kartlarda kadr sayının bir neçə faizini aparır.
+@in-texture-sharp.desc	Ən təmiz teksturalar.
+@in-texture-sharp.name	Teksturaları keyfiyyət üçün filtrlə
+@in-vsync-game.desc	Hər oyun öz parametrindən istifadə edir.
+@in-vsync-game.name	VSync-ə oyun qərar versin
+@in-vsync-off.breaks	Sürətli səhnələrdə görüntü yırtıla bilər.
+@in-vsync-off.desc	Kadrlar gözləmədən ekrana gedir.
+@in-vsync-off.name	VSync-i bağla
+@in-vsync-off.use	Ən az giriş gecikməsi, atıcı oyunları üçün adi seçim.
+@in-vsync-on.breaks	Siçan hərəkəti gec hiss olunur.
+@in-vsync-on.desc	Heç bir oyunda şəkil cırılmır.
+@in-vsync-on.name	VSync-i aç
+@in-vsync-smooth.desc	Cırılmanın kənarı əlavə gecikmə olmadan bulanıqlaşdırılır.
+@in-vsync-smooth.name	Smooth Sync istifadə et
+@ipv6-off.breaks	Bəzi provayderlərdə bağlantı tamamilə kəsilir.
+@ipv6-off.desc	Microsoft bunu məsləhət görmür, yalnız konkret problemi həll etmək üçündür.
+@ipv6-off.name	IPv6-nı tamamilə bağla
+@item-checkboxes.desc	Göstəricinin altındakı faylın yanında işarə qutusu çıxmır.
+@item-checkboxes.name	Fayl işarə qutularını gizlət
+@language-list.desc	Bu siyahı brauzerini tanımaq üçün istifadə olunur.
+@language-list.name	Dil siyahını saytlardan gizlət
+@last-access.desc	Fayl açmaq artıq diskə kiçik yazıya səbəb olmur.
+@last-access.name	Faylların son oxunma vaxtını yazma
+@last-access.use	Çoxlu kiçik fayl olan sərt disklərin işini bir az yüngülləşdirir.
+@last-active-click.desc	Bir neçə pəncərə olanda kiçik şəkillər yox, sonuncu pəncərə açılır.
+@last-active-click.name	Klik son pəncərəni açsın
+@licence-telemetry.desc	Aktivləşdirmə vəziyyəti əlavə məlumat kimi göndərilmir. Lisenziyana təsir etmir.
+@licence-telemetry.name	Lisenziya telemetriyasını bağla
+@location.breaks	Hava, xəritələr və avtomatik saat qurşağı məkanını tapa bilmir.
+@location.desc	Heç bir proqram harada olduğunu görmür.
+@location.name	Məkanı bağla
+@lock-screen-camera.desc	Girişdən əvvəl kameradan istifadə etmək olmur.
+@lock-screen-camera.name	Kilid ekranında kameranı bağla
+@lock-screen-tips.desc	Maraqlı faktlar və reklamlar kilid ekranında göstərilmir.
+@lock-screen-tips.name	Kilid ekranı reklamlarını bağla
+@lock-screen.desc	Parol ekranı dərhal gəlir, parol qalır.
+@lock-screen.name	Kilid ekranını keç
+@long-paths.desc	260 simvol həddini götürür, node_modules ilə bağlı problemlər bitir.
+@long-paths.name	Uzun fayl yollarına icazə ver
+@m365-ad.desc	Parametrlərin ana səhifəsindəki abunə kartı yox olur.
+@m365-ad.name	Microsoft 365 reklamını bağla
+@memory-integrity.breaks	Zərərli drayver Windows-a daha asan girə bilər və bəzi hiylə əleyhinə sistemlər bu qorumanı tələb edir.
+@memory-integrity.desc	Windows drayverləri qorunan sahədə yoxlamağı dayandırır.
+@memory-integrity.name	Yaddaş bütövlüyünü bağla
+@memory-integrity.use	Yoxlama oyunlarda bir neçə faizə başa gəlir, Ryzen 3000-dən və 7-ci nəsil Intel-dən köhnə prosessorlarda daha çox.
+@menu-cast.desc	Cihaza ötürmə pleyerin özündən yenə işləyir.
+@menu-cast.name	Cihaza yayımla seçimini sağ klikdən çıxar
+@menu-command.desc	Qovluqda sağ klik orada komanda pəncərəsi açır. Klassik menyuda.
+@menu-command.name	Qovluqlara Əmr Sətri əlavə et
+@menu-compatibility.desc	Uyğunluq vərəqi Xüsusiyyətlərdə qalır.
+@menu-compatibility.name	Uyğunluq problemlərini həll et seçimini sağ klikdən çıxar
+@menu-control-panel.desc	İş masasında sağ kliklə açılır. Klassik menyuda.
+@menu-control-panel.name	İdarəetmə Panelini iş masası menyusuna əlavə et
+@menu-copy-move.desc	Klassik menyuda faylın hara gedəcəyini soruşan iki seçim.
+@menu-copy-move.name	Qovluğa köçür və Qovluğa daşı əlavə et
+@menu-delay.desc	Alt menyular 400 yox, 100 millisaniyədə açılır.
+@menu-delay.name	Menyu gecikməsini qısalt
+@menu-delay.use	Windows alt menyunu açmazdan əvvəl 0,4 saniyə gözləyir, dəyişiklikdən sonra 0,1. Ən çox klassik sağ klik menyusunda hiss olunur.
+@menu-give-access.desc	Şəbəkədə paylaşma qovluğun xüsusiyyətlərindən yenə işləyir.
+@menu-give-access.name	Giriş ver seçimini sağ klikdən çıxar
+@menu-library.desc	Kitabxanalardan istifadə etmirsənsə, menyu qısalır.
+@menu-library.name	Kitabxanaya daxil et seçimini sağ klikdən çıxar
+@menu-notepad.desc	Notepad “Bununla aç” siyahısında qalır.
+@menu-notepad.name	Notepad-də redaktə et seçimini sağ klikdən çıxar
+@menu-paint.desc	Paint “Bununla aç” siyahısında qalır.
+@menu-paint.name	Paint ilə redaktə et seçimini sağ klikdən çıxar
+@menu-photos.desc	Fotolar “Bununla aç” siyahısında qalır.
+@menu-photos.name	Şəkillər ilə redaktə et seçimini sağ klikdən çıxar
+@menu-scan.desc	Qoruma açıq qalır, yalnız menyu seçimi yox olur.
+@menu-scan.name	Microsoft Defender ilə yoxla seçimini sağ klikdən çıxar
+@menu-share.desc	Klassik menyudakı Paylaş seçimi yox olur.
+@menu-share.name	Paylaş seçimini sağ klikdən çıxar
+@menu-store.desc	Microsoft Store-da proqram axtaran seçim yox olur.
+@menu-store.name	Bununla aç siyahısında Store təklif etmə
+@menu-task-manager.desc	İş masasında sağ kliklə açılır. Klassik menyuda.
+@menu-task-manager.name	Tapşırıq menecerini iş masası menyusuna əlavə et
+@menu-terminal.desc	Terminal Win+X menyusunda qalır.
+@menu-terminal.name	Terminalda aç seçimini sağ klikdən çıxar
+@menu-versions.desc	Xüsusiyyətlərdəki Əvvəlki versiyalar vərəqi də yox olur.
+@menu-versions.name	Əvvəlki versiyaları bərpa et seçimini sağ klikdən çıxar
+@mobile-suggestions.breaks	Telefonun artıq bağlıdırsa, mobil cihaz girişi bağlanır.
+@mobile-suggestions.desc	Telefon qoşmaq təklifləri dayanır.
+@mobile-suggestions.name	Mobil cihaz təkliflərini bağla
+@mouse-acceleration.breaks	İlk gün siçan iş masasında qəribə hiss olunur.
+@mouse-acceleration.desc	Göstərici əlini dəqiq izləyir, nişan almaq sabitləşir.
+@mouse-acceleration.name	Siçan sürətləndirməsini bağla
+@mouse-acceleration.use	Sürətli hərəkətdə Windows göstəricini daha uzağa itələyir. Bunsuz eyni əl hərəkəti həmişə eyni məsafəni gedir və öyrəşirsən. Kadrlara təsiri yoxdur.
+@mpo.breaks	Problemin yoxdursa toxunma, pəncərəli oyunlarda gecikmə yarada bilər.
+@mpo.desc	Bir neçə monitorla ekran titrəyir və ya qaralırsa, sına.
+@mpo.name	MPO-nu bağla
+@mpo.use	Windows bəzi pəncərələri qrafik kartına ayrı qat kimi verir və bəzi drayverlərdə bu titrəyir. Bu sürətləndirmə yox, düzəlişdir.
+@network-throttling.desc	Səs və ya video oxunanda Windows şəbəkə trafikini yavaşlatmır.
+@network-throttling.name	Media zamanı şəbəkə məhdudlaşdırmasını bağla
+@network-throttling.use	Musiqi dinləyərkən gigabit endirmədə fərq edə bilər. Adi bağlantıda hiss etməzsən.
+@notepad-ai.desc	Copilot düyməsi və yenidən yazma yox olur.
+@notepad-ai.name	Notepad-də süni intellekti bağla
+@notification-center.breaks	Təqvim paneli də gedir.
+@notification-center.desc	Saata klikləmək heç nə açmır.
+@notification-center.name	Bildiriş mərkəzini və təqvimi çıxar
+@notifications-off.breaks	Mesaj və təqvim xəbərdarlıqlarını qaçırırsan.
+@notifications-off.desc	Bildirişlər ekrana çıxmır.
+@notifications-off.name	Bütün bildirişləri bağla
+@numlock.desc	PIN yazanda rəqəm klaviaturası hazırdır.
+@numlock.name	NumLock açıq başlasın
+@nv-aniso-16.desc	Ən kəskini, müasir kartlarda demək olar heç nəyə başa gəlmir.
+@nv-aniso-16.name	Anizotrop filtrləmə 16x
+@nv-aniso-8.desc	Uzaqdakı döşəmələr və divarlar kəskin qalır.
+@nv-aniso-8.name	Anizotrop filtrləmə 8x
+@nv-aniso-game.desc	Hər oyun öz parametrindən istifadə edir.
+@nv-aniso-game.name	Anizotrop filtrləməyə oyun qərar versin
+@nv-cache-100.desc	Onlarla oyuna yer var, amma hədd ilə.
+@nv-cache-100.name	100 GB şeyder keşi
+@nv-cache-normal.desc	Drayver keşi özü məhdudlaşdırır.
+@nv-cache-normal.name	Normal şeyder keşi ölçüsü
+@nv-cap-120.desc	120 Hz və daha sürətli ekranlar üçün.
+@nv-cap-120.name	Kadrları 120-də məhdudlaşdır
+@nv-cap-60.desc	Kart daha sərin və səssiz olur, yavaş oyunlar üçün bu yetər.
+@nv-cap-60.name	Kadrları 60-da məhdudlaşdır
+@nv-cap-off.desc	Oyunlar bacardığı qədər kadr çəkir.
+@nv-cap-off.name	Kadr həddi yoxdur
+@nv-frame-cap.breaks	Kadr sayı ekranının yenilənmə tezliyini keçmir.
+@nv-frame-cap.desc	Hədd əsas ekranına görə hesablanır.
+@nv-frame-cap.name	Kadrları yenilənmə tezliyinin bir az altında saxla
+@nv-frame-cap.use	G-SYNC-i açıq saxlayır, kadr növbəsini qısaldır və kartı səssizləşdirir.
+@nv-latency-off.desc	Neçə kadrın əvvəlcədən hazırlanacağına oyun özü qərar verir.
+@nv-latency-off.name	Aşağı gecikmə rejimi bağlı
+@nv-performance.breaks	Kart daha çox qızır və daha çox enerji çəkir.
+@nv-performance.desc	Qrafik kartı oyunun ortasında takt tezliyini salmır.
+@nv-performance.name	Maksimum performansa üstünlük ver
+@nv-performance.use	Ən çox kartın işi az sanıb yavaşladığı yüngül oyunlarda kömək edir.
+@nv-power-normal.desc	İş az olanda kart yavaşlayır.
+@nv-power-normal.name	Enerji rejimini normala qaytar
+@nv-prerendered.breaks	Yavaş CPU-da kadr sayı düşə bilər.
+@nv-prerendered.desc	Prosessor əvvəlcədən kadr hazırlamır.
+@nv-prerendered.name	Növbədə bir kadr saxla
+@nv-prerendered.use	Qrafik kartı ən yavaş hissə olanda siçanla ekran arasında gecikmə azalır. DirectX 12 və Vulkan oyunlarında təsiri yoxdur.
+@nv-refresh-game.desc	Hər oyun öz parametrindən istifadə edir.
+@nv-refresh-game.name	Yenilənmə tezliyini oyun seçsin
+@nv-refresh.desc	Tam ekran oyunlar 60 Hz-ə düşmür.
+@nv-refresh.name	Həmişə ən yüksək yenilənmə tezliyi
+@nv-refresh.use	Yenilənmə tezliyi seçilməyən köhnə oyunlar üçün faydalıdır.
+@nv-shader-cache.breaks	Windows diskində onlarla GB-a qədər böyüyə bilər.
+@nv-shader-cache.desc	Keş dolanda hazır şeyderlər atılmır.
+@nv-shader-cache.name	Limitsiz şeyder keşi
+@nv-shader-cache.use	Qayıtdığın oyunlarda daha az ilişmə, çünki şeyderlər yenidən hazırlanmır.
+@nv-telemetry.desc	Drayver NVIDIA-ya istifadə məlumatı göndərmir.
+@nv-telemetry.name	NVIDIA telemetriyasını bağla
+@nv-texture-normal.desc	NVIDIA-nın hər kart üçün seçdiyi.
+@nv-texture-normal.name	Normal tekstura filtrləməsi
+@nv-texture-sharp.breaks	Köhnə kartlarda kadr sayının bir neçə faizini aparır.
+@nv-texture-sharp.desc	Ən təmiz teksturalar.
+@nv-texture-sharp.name	Teksturaları keyfiyyət üçün filtrlə
+@nv-texture.breaks	Uzaqdakı yer və divarlar bir az pis görünür.
+@nv-texture.desc	Tekstura filtrləmə keyfiyyəti Yüksək performansa keçir.
+@nv-texture.name	Teksturaları sürət üçün filtrlə
+@nv-texture.use	Köhnə kartlarda bir neçə faiz, yenilərdə demək olar heç nə.
+@nv-threaded.desc	Drayver işi bir neçə nüvəyə bölür.
+@nv-threaded.name	OpenGL-də çoxaxınlı optimallaşdırmanı məcbur et
+@nv-threaded.use	Yalnız Minecraft Java kimi OpenGL oyunlarında və köhnə emulyatorlarda əhəmiyyəti var.
+@nv-threads-auto.desc	Drayver oyuna görə qərar verir.
+@nv-threads-auto.name	Avtomatik OpenGL axınları
+@nv-threads-off.desc	OpenGL oyunu ilişir və ya çökürsə, sınamağa dəyər.
+@nv-threads-off.name	Çoxaxınlı optimallaşdırmanı bağla
+@nv-vsync-fast.breaks	Aşağı kadr sayında hərəkət qeyri-bərabər görünə bilər.
+@nv-vsync-fast.desc	Kadrlar ekranın göstərdiyindən çox olanda cırılma olmur və gecikmə az olur.
+@nv-vsync-fast.name	Fast Sync istifadə et
+@nv-vsync-game.desc	Hər oyun öz parametrindən istifadə edir.
+@nv-vsync-game.name	VSync-ə oyun qərar versin
+@nv-vsync-off.breaks	Sürətli səhnələrdə görüntü yırtıla bilər.
+@nv-vsync-off.desc	Kadrlar gözləmədən ekrana gedir.
+@nv-vsync-off.name	VSync-i bağla
+@nv-vsync-off.use	Ən az giriş gecikməsi, atıcı oyunları üçün adi seçim.
+@nv-vsync-on.breaks	G-SYNC və kadr həddi ilə birlikdə istifadə edilməsə, siçan hərəkəti gec hiss olunur.
+@nv-vsync-on.desc	Heç bir oyunda şəkil cırılmır.
+@nv-vsync-on.name	VSync-i aç
+@office-copilot.desc	Word, Excel, PowerPoint və OneNote-dakı düymələr yox olur.
+@office-copilot.name	Office-də Copilot-u bağla
+@office-telemetry.desc	Word, Excel və digərləri istifadə məlumatı göndərmir.
+@office-telemetry.name	Office telemetriyasını bağla
+@online-speech.breaks	Win+H ilə səslə yazma işləmir.
+@online-speech.desc	Səsin Microsoft serverlərinə getmir.
+@online-speech.name	Səsi buluda göndərməyi dayandır
+@paint-ai.breaks	Arxa planı silmə düyməsi də gedir.
+@paint-ai.desc	Cocreator, generativ doldurma və silmə yox olur.
+@paint-ai.name	Paint-də süni intellekti bağla
+@password-reveal.desc	Göz ikonu Windows-un parol sahələrindən yox olur.
+@password-reveal.name	Parolu göstər düyməsini gizlət
+@pcie-link.desc	Qrafik kartı və SSD ilə bağlantı tam sürətdə qalır.
+@pcie-link.name	PCI Express enerji qənaətini bağla
+@pcie-link.use	Bağlantı oyananda olan qısa gecikməni götürür. Bəzi ana platalarda təsadüfi donmaları da həll edir.
+@photo-viewer.desc	Windows 7-nin yüngül şəkil baxıcısı “Bununla aç” siyahısına gəlir.
+@photo-viewer.name	Windows Photo Viewer-i geri gətir
+@plan-balanced.desc	Windows-un standartı, iş az olanda prosessoru yavaşladır.
+@plan-balanced.name	Balanslı plana qayıt
+@plan-balanced.use	Hər gün üçün ən səssiz və sərin seçim.
+@plan-high.breaks	Daha çox enerji işlədir, noutbukun batareyası daha tez bitir.
+@plan-high.desc	Prosessor takt tezliyini yüksək saxlayır və işlər arasında yavaşlamır.
+@plan-high.name	Yüksək performans planından istifadə et
+@plan-high.use	Balanslı plan takt tezliyini salır və lazım olanda qaldırır. Bu qısa gözləmə yox olur. Yeni kompüterdə xeyri azdır, köhnələrdə daha çoxdur.
+@plan-ultimate.breaks	Boş dayananda belə daha çox enerji çəkir və qızır.
+@plan-ultimate.desc	İş stansiyaları üçün gizli plan, hissələr heç vaxt yatmır.
+@plan-ultimate.name	Son dərəcə performans planından istifadə et
+@plan-ultimate.use	Yüksək performansdan bir pillə yuxarı. İkisinin fərqi adətən oyunda ölçülməyəcək qədər azdır.
+@pointer-black.desc	Ağ səhifələrdə daha asan görünür. Windows ilə gəlir.
+@pointer-black.name	Qara siçan göstəricisi
+@pointer-inverted.desc	Ağın üstündə qara, qaranın üstündə ağ.
+@pointer-inverted.name	Rəngi tərsinə çevirən siçan göstəricisi
+@power-throttling.breaks	Noutbuklarda batareya daha az gedir.
+@power-throttling.desc	Arxa plandakı proqramlar da tam sürətlə işləyir.
+@power-throttling.name	Enerji məhdudlaşdırmasını bağla
+@power-throttling.use	Windows qənaət üçün istifadə etmədiyin pəncərələri yavaşladır. Arxa planda render, server və ya endirmə meneceri işləyirsə, faydalıdır.
+@prefer-ipv4.desc	IPv6 açıq qalır, amma əvvəlcə IPv4 sınanır.
+@prefer-ipv4.name	IPv4-ə üstünlük ver
+@prefer-ipv4.use	Bəzi provayderlərdə IPv6 pis işləyir və saytlar gec açılır. Əvvəlcə IPv4 sınananda gözləmə yox olur. Bu problem yoxdursa, fərq də yoxdur.
+@previous-start.breaks	Təcrübi. Microsoft köhnə düzülüşü silən kimi işləmir.
+@previous-start.desc	Tək səhifəlik yeni Start-ı köhnə görünüş əvəz edir.
+@previous-start.name	Əvvəlki Start düzülüşünə qayıt
+@print-screen.desc	Düymə Ekran kəsmə alətini açmır. Win+Shift+S açır.
+@print-screen.name	Print Screen bütün ekranı köçürsün
+@program-inventory.desc	Quraşdırılmış proqramların siyahısı Microsoft-a getmir, addım yazma bağlıdır.
+@program-inventory.name	Proqram inventarını bağla
+@recall.desc	Ekranının şəkli çəkilmir və saxlanmır.
+@recall.name	Recall-ı bağla
+@recent-files.desc	Açdığın fayllar və qovluqlar Əsas səhifədə görünmür.
+@recent-files.name	Explorer-də son faylları sıralama
+@remote-assistance.desc	İstifadə etmirsənsə, açıq qalmasına ehtiyac yoxdur. Uzaq iş masasına təsir etmir.
+@remote-assistance.name	Uzaqdan Yardımı bağla
+@remote-desktop.breaks	Bu kompüterə başqa yerdən Uzaq Masaüstü ilə qoşulursansa, bu dayanır.
+@remote-desktop.desc	Heç kim Uzaq iş masası ilə bu kompüterə qoşula bilmir.
+@remote-desktop.name	Uzaq Masaüstünü bağlı saxla
+@reserved-storage.breaks	Disk dolu olanda Windows yeniləməsi quraşdırıla bilməyə bilər.
+@reserved-storage.desc	Diskdə təxminən 7 GB boşaldır.
+@reserved-storage.name	Ayrılmış yaddaşı boşalt
+@reserved-storage.use	Windows yeniləmələr üçün yer ayırır və o, dolu görünür. Boşaltmaq onu sənə qaytarır. 128 GB kimi kiçik disklərdə faydalıdır.
+@rgb-lights.desc	İdarəetmə yenə klaviaturanın və ya siçanın öz proqramındadır.
+@rgb-lights.name	RGB işıqlarını Windows idarə etməsin
+@s3-sleep.breaks	BIOS-un S3-ü dəstəkləmirsə, kompüter yuxudan oyanmayacaq.
+@s3-sleep.desc	Modern Standby əvəzinə adi yuxu rejimi işləyir.
+@s3-sleep.name	Köhnə S3 yuxusunu məcbur et
+@scroll-bars.desc	Kiçilib yox olmurlar.
+@scroll-bars.name	Sürüşdürmə zolaqlarını həmişə göstər
+@search-box-hidden.desc	Win düyməsini basıb yazanda axtarış yenə işləyir.
+@search-box-hidden.name	Axtarış qutusunu gizlət
+@search-box-icon.desc	Böyük sahəni kiçik böyüdücü əvəz edir.
+@search-box-icon.name	Axtarışı yalnız ikon kimi göstər
+@search-highlights.desc	Axtarış sahəsindəki günün şəkilləri və trendlər yox olur.
+@search-highlights.name	Axtarış vurğularını bağla
+@search-webview.breaks	Təcrübi. Növbəti Windows yeniləməsi bunu geri ala və ya axtarışı poza bilər.
+@search-webview.desc	Microsoft-un gizli funksiya açarı, sənədləşdirilməyib.
+@search-webview.name	Axtarışda WebView2-ni bağla
+@settings-home.desc	Parametrlər birbaşa Sistem səhifəsində açılır.
+@settings-home.name	Parametrlərin ana səhifəsini gizlət
+@settings-suggestions.desc	Parametrlər proqramı reklam göstərmir.
+@settings-suggestions.name	Parametrlərdə təklifləri bağla
+@settings-sync.breaks	Parametrlərin yeni kompüterə səninlə getmir.
+@settings-sync.desc	Mövzu, dil və parollar hesabına göndərilmir.
+@settings-sync.name	Parametr sinxronlaşdırmasını bağla
+@share-suggestions.desc	Quraşdırılmamış proqramlar Paylaş siyahısında görünmür.
+@share-suggestions.name	Paylaşma təkliflərini bağla
+@shortcut-arrow.desc	Qısayollar proqramın öz ikonu kimi görünür.
+@shortcut-arrow.name	Qısayollardan oxu çıxar
+@shortcut-suffix.desc	Yeni qısayollar yalnız proqramın adını alır.
+@shortcut-suffix.name	Adlara Qısayol sözü əlavə etmə
+@sign-in-blur.desc	Parol ekranında fon aydın görünür.
+@sign-in-blur.name	Giriş ekranını aydınlaşdır
+@sign-in-picture.desc	Şəkil yox olur, ekranı vurğu rəngin doldurur.
+@sign-in-picture.name	Giriş ekranında düz rəng
+@silent-app-installs.desc	Candy Crush kimi reklam proqramları öz-özünə çıxmır.
+@silent-app-installs.name	Səssiz proqram quraşdırmalarını blokla
+@sleep-network.breaks	Yuxu zamanı endirmələr və bildirişlər dayanır.
+@sleep-network.desc	Modern Standby-da çantada daha az istilik və batareya sərfi.
+@sleep-network.name	Yuxu zamanı şəbəkəni kəs
+@sleep-network.use	Modern Standby-da kompüter şəbəkə açıq yatır və hərdən oyanır. Şəbəkəsiz çantada istilik, gecə isə batareya sərfi azalır.
+@sleep-never.breaks	Kompüter söndürənə qədər açıq qalır.
+@sleep-never.desc	Uzun endirmələr və renderlər kəsilmir. Ekran yenə sönür.
+@sleep-never.name	Heç vaxt özü yuxuya getməsin
+@snap-layouts.desc	Göstəricinin altında düzülüş sxemləri çıxmır.
+@snap-layouts.name	Böyütmə düyməsi düzülüşlərini bağla
+@snap-suggestions.desc	Pəncərəni kənara yapışdıranda qalanlarını soruşmur.
+@snap-suggestions.name	Yapışdırma təkliflərini bağla
+@spotlight-icon.desc	“Bu şəkil haqqında ətraflı” ikonu yox olur.
+@spotlight-icon.name	Spotlight iş masası ikonunu gizlət
+@start-all-grid.desc	Proqramlar əlifba sırası ilə torda düzülür.
+@start-all-grid.name	Bütün proqramları şəbəkə kimi göstər
+@start-all-hidden.breaks	Sancaqlamadığın proqramları açmaq üçün axtarmalısan.
+@start-all-hidden.desc	Start-da yalnız sancdıqların olur.
+@start-all-hidden.name	Bütün proqramlar bölməsini gizlət
+@start-all-list.desc	Proqramlar klassik siyahıdadır.
+@start-all-list.name	Bütün proqramları siyahı kimi göstər
+@start-all-pins.desc	Start iki sıra yox, bütün sancılmış proqramlarla açılır.
+@start-all-pins.name	Bütün sancaqlananları həmişə göstər
+@start-folders.desc	Start-ın altında iki kiçik ikon. Orada seçdiyin digər qovluqları əvəz edir.
+@start-folders.name	Enerji düyməsinin yanında Parametrlər və Explorer
+@start-hibernate.desc	Açıq işini diskə saxlayır və elektrik işlətmir. Hibernasiya açıq olmalıdır.
+@start-hibernate.name	Enerji menyusunda Hibernasiyanı göstər
+@start-more-pins.desc	Sancılmış hissə böyüyür, tövsiyə olunan kiçilir.
+@start-more-pins.name	Daha çox sancaqlanmış proqram göstər
+@start-most-used.desc	Start artıq ən çox nəyi açdığını göstərmir.
+@start-most-used.name	Ən çox istifadə olunan proqramları gizlət
+@start-phone-panel.desc	Yandakı Telefon bağlantısı hissəsi göstərilmir.
+@start-phone-panel.name	Start-da telefon panelini bağla
+@start-recently-added.desc	Yeni quraşdırılanlar artıq yuxarıda görünmür.
+@start-recently-added.name	Yeni əlavə olunan proqramları gizlət
+@start-recommended.breaks	Pro və Home-da işləməsi üçün Windows-a bunun məktəb kompüteri olduğu deyilir.
+@start-recommended.desc	Sancılmış proqramlara daha çox yer.
+@start-recommended.name	Tövsiyə olunan bölməsini gizlət
+@start-site-suggestions.desc	Brauzer tarixçəndəki saytlar təklif olunmur.
+@start-site-suggestions.name	Start-da sayt təkliflərini bağla
+@start-suggestions.desc	Təklif olunan proqramlar və məsləhətlər çıxmır.
+@start-suggestions.name	Start təkliflərini bağla
+@start-user-name.desc	Ekranını göstərəndə hesab məlumatların görünmür.
+@start-user-name.name	Start-da adını gizlət
+@startup-delay.desc	İş masası görünən kimi proqramlar açılır.
+@startup-delay.name	Başlanğıc gecikməsini çıxar
+@startup-delay.use	İş masası görünəndən sonra Windows başlanğıc proqramlarını bir neçə saniyə saxlayır. Bu gözləmə yox olur. Sərt diskdə (HDD) iş masası əvvəlcə ağır ola bilər.
+@startup-sound.desc	Windows səssiz açılır.
+@startup-sound.name	Başlanğıc səsini bağla
+@sticky-keys.desc	Yapışqan düymələrin qısayolu oyunu kəsmir.
+@sticky-keys.name	Yapışqan düymələr sualını bağla
+@sticky-keys.use	Shift-i beş dəfə basmaq oyunu kiçildən sual çıxarır. Shift ilə qaçılan oyunlarda iş masasına buna görə düşürsən.
+@storage-sense.desc	Windows müvəqqəti faylları özü silmir.
+@storage-sense.name	Yaddaş nəzarətini bağla
+@storage-sense.use	Disk dolanda Windows müvəqqəti faylları və Zibil qutusunu səssizcə boşalda bilər. Bunsuz nəyin silinəcəyinə sən qərar verirsən. Sürət əlavə etmir.
+@store-search.desc	Quraşdırılmamış proqramlar nəticələrdə görünmür.
+@store-search.name	Axtarışda Store təkliflərini bağla
+@sudo.desc	Adi terminaldan bir komandanı yeni pəncərədə administrator kimi işlədir.
+@sudo.name	sudo əmrini aç
+@suggested-notifications.desc	“Ehtiyat nüsxəni aç” kimi bildirişlər gəlmir.
+@suggested-notifications.name	Təklif olunan bildirişləri bağla
+@svc-connection-sharing.breaks	Mobil hotspot, WSL və Hyper-V şəbəkəsi pozulur.
+@svc-connection-sharing.desc	SharedAccess xidməti işləmir.
+@svc-connection-sharing.name	Bağlantı paylaşımını bağla
+@svc-error-reporting.desc	WerSvc artıq başlamayacaq.
+@svc-error-reporting.name	Xəta hesabatı xidmətini bağla
+@svc-fax.desc	Faks göndərmirsənsə, lazım deyil.
+@svc-fax.name	Faks xidmətini bağla
+@svc-insider.breaks	Insider kanalından yeni yığım gəlmir.
+@svc-insider.desc	Sınaq versiyaları almırsansa, lazım deyil.
+@svc-insider.name	Insider xidmətini bağla
+@svc-inventory.desc	InventorySvc Windows ilə başlamır.
+@svc-inventory.name	Uyğunluq inventarını saxla
+@svc-inventory.use	Xidmət hərdən proqramlarının və drayverlərinin növbəti böyük versiyaya uyğun olub-olmadığını yoxlayır. Dayandırılanda açılışda bu yoxlamanı etmir.
+@svc-maps.desc	MapsBroker Windows ilə başlamır.
+@svc-maps.name	Xəritə endirmə xidmətini saxla
+@svc-maps.use	Oflayn xəritə endirməmisənsə, bu xidmətin işi yoxdur. Açılışda bir xidmət az olur, görünən fərq gözləmə.
+@svc-media-sharing.desc	Musiqin şəbəkədə paylaşılmır.
+@svc-media-sharing.name	Media Player şəbəkə paylaşımını bağla
+@svc-offline-files.desc	Yalnız şirkət şəbəkələrində istifadə olunur.
+@svc-offline-files.name	Oflayn faylları bağla
+@svc-print.breaks	Çap dayanır, PDF-ə də.
+@svc-print.desc	Printeri olmayan kompüterlər üçün.
+@svc-print.name	Çap xidmətini bağla
+@svc-print.use	Bir neçə MB boşaldır və tez-tez boşluq tapılan xidməti bağlayır.
+@svc-remote-registry.desc	Reyestrə şəbəkədən qoşulmaq olmur.
+@svc-remote-registry.name	Uzaq reyestri bağla
+@svc-retail-demo.desc	RetailDemo yalnız mağazalardakı nümayiş kompüterləri üçündür.
+@svc-retail-demo.name	Mağaza nümayişi xidmətini bağla
+@svc-search.breaks	Start və Explorer-də axtarış nəzərə çarpacaq dərəcədə yavaşlayır.
+@svc-search.desc	Disk və prosessor arxa planda faylları gəzmir.
+@svc-search.name	Axtarış indeksini bağla
+@svc-search.use	Windows sürətli axtarış üçün faylların içini daim gəzir. Bağlamaq yavaş diskləri və köhnə prosessorları yüngülləşdirir, amma axtarış yavaşlayır.
+@svc-sysmain.breaks	SSD-də fərq yoxdur, proqramlar ilk dəfə yavaş başlaya bilər.
+@svc-sysmain.desc	Sərt diskin (HDD) daimi yüz faiz yüklənməsini aradan qaldıra bilər.
+@svc-sysmain.name	SysMain-i bağla
+@svc-sysmain.use	SysMain tez-tez istifadə etdiyin proqramları əvvəlcədən RAM-a yükləyir. Sərt diskdə bu oxuma bütün diski tuta bilər. SSD-də bağlamağın xeyri yoxdur.
+@svc-telemetry.desc	DiagTrack məlumat toplayan və göndərən xidmətdir.
+@svc-telemetry.name	Telemetriya xidmətini dayandır
+@svc-telemetry.use	Bu xidmət olmadan bəzən diski və interneti məşğul edən toplama bitir. Sürət fərqi azdır, əsl qazanc məxfilikdir.
+@svc-xbox.breaks	Game Pass, Minecraft və Xbox girişli oyunlar açılmır.
+@svc-xbox.desc	Birdən dörd xidmət: giriş, yadda saxlamalar, şəbəkə, aksesuarlar.
+@svc-xbox.name	Xbox xidmətlərini bağla
+@svc-xbox.use	Bu xidmətlər adətən yalnız Xbox oyunu açıq olanda işləyir. RAM-da hiss etməzsən, artıq xidmət istəməyənlər üçündür.
+@svchost-grouping.breaks	Bir xidmət çöksə, onun prosesindəki digərləri də çökür.
+@svchost-grouping.desc	Tapşırıq menecerində daha az svchost sətri, bir az RAM boşalır.
+@svchost-grouping.name	Xidmətləri bir prosesdə qruplaşdır
+@svchost-grouping.use	3,5 GB-dan çox RAM olan kompüterlərdə Windows hər xidmətə ayrı proses verir. Qruplaşdırma siyahını qısaldır və ən çoxu bir neçə yüz MB boşaldır, sürət dəyişmir.
+@tailored-experiences.desc	Microsoft diaqnostika məlumatlarından məsləhət və reklam hazırlamır.
+@tailored-experiences.name	Fərdi təklifləri bağla
+@task-ceip.desc	Məlumat toplayan planlı tapşırıqlar dayanır.
+@task-ceip.name	Müştəri təcrübəsi tapşırıqlarını bağla
+@task-compatibility.desc	Bəzən prosessoru yükləyən CompatTelRunner işləmir.
+@task-compatibility.name	Uyğunluq yoxlamasını bağla
+@task-compatibility.use	CompatTelRunner gündə bir dəfə proqramlarını gəzib hesabat yazır, disk və prosessor yükü sıçrayır. Bu tapşırıq olmasa, qəfil yavaşlama olmur.
+@task-disk-diagnostics.desc	Disk məlumatları Microsoft-a getmir. Diskin öz yoxlaması davam edir.
+@task-disk-diagnostics.name	Disk diaqnostikası göndərməyi dayandır
+@task-error-reports.desc	Gözləyən hesabatlar sonra göndərilmir.
+@task-error-reports.name	Növbədəki xəta hesabatlarını bağla
+@task-feedback.desc	DmClient tapşırıqları işləmir.
+@task-feedback.name	Rəy tapşırıqlarını bağla
+@task-maps.desc	Oflayn xəritə xatırlatmaları gəlmir.
+@task-maps.name	Xəritə bildirişlərini bağla
+@task-view.desc	Win+Tab işləməyə davam edir.
+@task-view.name	Tapşırıq görünüşü düyməsini gizlət
+@taskbar-badges.desc	Oxunmamışların sayı artıq tapşırıq panelində görünmür.
+@taskbar-badges.name	İkonlardakı rəqəm nişanlarını gizlət
+@taskbar-combine-full.desc	Panel dolana qədər pəncərələr ayrı qalır.
+@taskbar-combine-full.name	Tapşırıq paneli dolanda pəncərələri birləşdir
+@taskbar-corner.desc	Windows 10-dakı kimi, tapşırıq panelinin sağ ucu bütün pəncərələri gizlədir.
+@taskbar-corner.name	Küncə klik iş masasını göstərsin
+@taskbar-end-task.desc	Donmuş proqramı Tapşırıq meneceri olmadan bağlayır.
+@taskbar-end-task.name	Sağ klikə Tapşırığı bitir əlavə et
+@taskbar-flashing.desc	Nəsə istəyən proqram tapşırıq panelində yanıb-sönmür.
+@taskbar-flashing.name	İkonlar diqqət üçün yanıb-sönməsin
+@taskbar-left.desc	Start düyməsi köhnə yerinə qayıdır.
+@taskbar-left.name	İkonları sola düz
+@taskbar-never-combine.desc	Hər pəncərə ayrıca, başlığı ilə görünür.
+@taskbar-never-combine.name	Pəncərələri birləşdirmə
+@taskbar-one-screen.desc	Digər monitorlarda olmur.
+@taskbar-one-screen.name	Tapşırıq panelini yalnız əsas ekranda göstər
+@taskbar-other-combine.desc	Digər monitorlarda da pəncərələr ayrı və başlıqlıdır.
+@taskbar-other-combine.name	Digər ekranlarda pəncərələri birləşdirmə
+@taskbar-own-screen.desc	Bir neçə monitorda hər panel öz pəncərələrini göstərir.
+@taskbar-own-screen.name	İkonları pəncərənin öz ekranında saxla
+@taskbar-pen-keyboard.desc	Hər iki funksiya işləməyə davam edir, yalnız ikonlar yox olur.
+@taskbar-pen-keyboard.name	Qələm və toxunma klaviaturası düymələrini gizlət
+@taskbar-share.desc	Zəng zamanı kiçik şəkillərin üstündəki paylaşma düyməsi yox olur.
+@taskbar-share.name	Tapşırıq panelindən pəncərə paylaşma
+@taskbar-small.desc	Daha çox ikon yerləşir, panelin hündürlüyü dəyişmir.
+@taskbar-small.name	Daha kiçik tapşırıq paneli ikonları
+@taskbar-thin.desc	Kiçik düymələr, pəncərələrə daha çox yer.
+@taskbar-thin.name	Tapşırıq panelini nazikləşdir
+@telemetry.breaks	Insider kanalındasansa, yeni sınaq yığımları gəlmir.
+@telemetry.desc	Home və Pro-da tam bağlanmır, Windows yalnız məcburi məlumatları göndərir.
+@telemetry.name	Telemetriyanı minimuma endir
+@teredo-off.breaks	Köhnə Xbox oyunlarında qrup söhbəti pozula bilər.
+@teredo-off.desc	Köhnə IPv6 tunelini bağlayır.
+@teredo-off.name	Teredo-nu bağla
+@teredo-off.use	Teredo IPv6-sız şəbəkələr üçün köhnə körpüdür. Bağlamaq sürət vermir, amma xaricə gedən bir yolu bağlayır.
+@transparency.desc	Zəif qrafik kartlarında kömək edir.
+@transparency.name	Şəffaflığı bağla
+@transparency.use	Qrafik kartı tapşırıq panelinin və menyuların arxasındakı bulanıqlığı daim hesablayır. Daxili qrafikada pəncərələr bir az axıcı olur, ayrı kartda fərq yoxdur.
+@tray-all.desc	Oxun arxasında heç nə gizlənmir.
+@tray-all.name	Saatın yanındakı bütün ikonları həmişə göstər
+@typing-data.desc	Yazdığın mətn şəxsi lüğət üçün toplanmır və göndərilmir.
+@typing-data.name	Yazdıqlarını toplamağı dayandır
+@update-deferral.breaks	Yeni Windows funksiyaları gec gəlir.
+@update-deferral.desc	Xətalı yeniləmə sənə çatmadan düzəldilir.
+@update-deferral.name	Böyük buraxılışları 1 il, düzəlişləri 4 gün gecikdir
+@update-notify.breaks	Təhlükəsizlik düzəlişləri də sən icazə verənə qədər gözləyir.
+@update-notify.desc	Windows yeniləməni sənə deyir və səni gözləyir.
+@update-notify.name	Yeniləmələri endirməzdən əvvəl soruş
+@update-off.breaks	Təhlükəsizlik düzəlişləri yoxdur, ona görə kompüter hər ay daha az təhlükəsiz olur. Store proqramları və Windows funksiyaları quraşdırılmaya bilər. Windows onu yenidən aça bilər, Yeniləmə izləməsini açıq saxla.
+@update-off.desc	Geri qaytarana qədər yeniləmələr endirilmir və quraşdırılmır.
+@update-off.name	Windows Update-i bağla
+@update-sharing.desc	Bağlantın Windows yeniləmələrini başqalarına paylamır.
+@update-sharing.name	Yeniləmə paylaşımını bağla
+@update-sharing.use	Kompüterin endirdiyi yeniləmələrin hissələrini başqalarına göndərir. Bunsuz yükləmə sürəti sənə qalır və oyunlardakı qəfil laqlar azala bilər.
+@usb-suspend.desc	Windows boş görünən USB portlarının elektrikini kəsmir.
+@usb-suspend.name	USB cihazları yuxuya getməsin
+@usb-suspend.use	Siçan, klaviatura və ya qulaqlıq bir saniyəlik itəndə kömək edir.
+@utc-clock.breaks	İkili yükləmə yoxdursa toxunma, saatın səhv olacaq.
+@utc-clock.desc	Linux ilə ikili açılışda saatın səhv getməsi bitir.
+@utc-clock.name	Avadanlıq saatını UTC say
+@verbose-startup.desc	“Gözləyin” əvəzinə cari addımı göstərir.
+@verbose-startup.name	Başlanğıcda nə baş verdiyini göstər
+@visual-studio-telemetry.desc	Təkmilləşdirmə proqramından çıxırsan.
+@visual-studio-telemetry.name	Visual Studio telemetriyasını bağla
+@voice-activation.desc	Proqramlar arxa planda açar söz gözləmir.
+@voice-activation.name	Səslə aktivləşdirməni bağla
+@volume-ducking.desc	Discord-da danışanda oyunun və musiqinin səsi dəyişmir.
+@volume-ducking.name	Zənglərdə digər səsləri azaltma
+@wallpaper-quality.desc	Windows JPEG divar kağızlarını sıxmır. Bundan sonra şəkli yenidən seç.
+@wallpaper-quality.name	Divar kağızını tam keyfiyyətdə saxla
+@welcome-screen.desc	“Cihazınızı quraşdırmağı bitirək” ekranı qayıtmır.
+@welcome-screen.name	Yeniləmələrdən sonrakı salamlama ekranını bağla
+@widgets.desc	Xəbər və hava paneli yox olur, WebView2 prosesləri bağlanır.
+@widgets.name	Vidcetləri bağla
+@widgets.use	Panel bağlı olanda da arxasında bir neçə WebView2 prosesi qalır. Bağlamaq onları bağlayır və bir neçə yüz MB-a qədər RAM boşaldır.
+@wifi-auto-connect.desc	Təklif olunan açıq şəbəkələrə öz-özünə qoşulmur.
+@wifi-auto-connect.name	Açıq Wi-Fi-a avtomatik qoşulma
+@wifi-power.desc	Simsiz adapterin enerji qənaətini bağlayır.
+@wifi-power.name	Wi-Fi-ı tam gücdə işlət
+@wifi-power.use	Simsiz şəbəkədə daha sabit ping. Kabeldə xeyri yoxdur.
+@window-shake.desc	Pəncərənin başlığından tutub silkələ. Windows 11-də bu bağlı idi.
+@window-shake.name	Digərlərini gizlətmək üçün pəncərəni silkələ
+@window-snapping.breaks	Win+ox düymələri də işləmir.
+@window-snapping.desc	Kənara sürükləmək pəncərənin ölçüsünü dəyişmir.
+@window-snapping.name	Pəncərə yapışdırmasını tamamilə bağla
+@windows-tips.desc	İş zamanı məsləhət bildirişləri dayanır.
+@windows-tips.name	Windows məsləhətlərini bağla
+@wpbt.breaks	Noutbuk izləmə proqramı işləmir.
+@wpbt.desc	Təmiz quraşdırmadan sonra istehsalçının proqramları qayıtmır.
+@wpbt.name	BIOS-dan proqram quraşdırmalarını blokla
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Şübhəli faylları sınamaq üçün pəncərədə təmiz Windows. Bağlayanda hər şey silinir.
+A few seconds	Bir neçə saniyə
+A larger one means fewer stutters	Böyük olması daha az ilişmə deməkdir
+A newer version was already installed.	Daha yeni versiya artıq quraşdırılıb.
+A pending update will download again.	Gözləyən yeniləmə yenidən endiriləcək.
+A rule on this PC blocks it.	Bu kompüterdəki bir qayda onu bloklayır.
+A site or an address	Sayt və ya ünvan
+A small directory server for testing programs.	Proqramları sınamaq üçün kiçik kataloq serveri.
+A wrong clock breaks sign-ins and secure sites.	Səhv saat girişləri və təhlükəsiz saytları pozur.
+AI	Süni intellekt
+AI assistant from OpenAI	OpenAI-ın süni intellekt köməkçisi
+AI that codes in the terminal	Terminalda kod yazan süni intellekt
+AMD	AMD
+AMD and Intel graphics settings	AMD və Intel qrafika parametrləri
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS ekran paylaşımı
+ASUS second screen	ASUS ikinci ekran
+About a minute	Təxminən bir dəqiqə
+About this app	Proqram haqqında
+Account name	Hesab adı
+Accounts, groups and automatic sign-in	Hesablar, qruplar və avtomatik giriş
+Acer registration form	Acer qeydiyyat forması
+Acer support tool	Acer dəstək aləti
+Active plan	Aktiv plan
+Adapters, IP addresses and bridges	Adapterlər, IP ünvanları və körpülər
+Add	Əlavə et
+Add a folder	Qovluq əlavə et
+Add a game	Oyun əlavə et
+Add a program	Proqram əlavə et
+Add to the right-click menu	Sağ klik menyusuna əlavə et
+Added	Əlavə edildi
+Added by you	Sən əlavə etmisən
+Adds web results to Start search	Start axtarışına veb nəticələri əlavə edir
+Adds your own programs to the menu of files, folders and the desktop	Öz proqramlarını fayl, qovluq və iş masası menyusuna əlavə edir
+Administrator permission wasn't given.	Administrator icazəsi verilmədi.
+Ads and suggestions	Reklamlar və təkliflər
+Advanced startup	Qabaqcıl başlanğıc
+After Explorer restarts	Explorer yenidən başlayandan sonra
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Formatdan sonra siyahını aç və proqramlarını birdəfəyə geri qaytar. O, adları və versiyaları saxlayır, faylları və ya parametrləri yox.
+After a restart	Yenidən başladandan sonra
+After signing out and in	Çıxıb yenidən girəndən sonra
+Alarms, timer and focus	Zəngli saatlar, taymer və fokus
+All	Hamısı
+All accounts, new ones too.	Bütün hesablar, yeniləri də.
+All of Microsoft's expert tools	Mütəxəssislər üçün Microsoft-un bütün alətləri
+Allowed programs and rules	İcazə verilən proqramlar və qaydalar
+Always	Həmişə
+Amazon cloud from the terminal	Terminaldan Amazon buludu
+Android app development	Android proqramları hazırlamaq
+Animations	Animasiyalar
+Anisotropic filtering	Anizotrop filtrləmə
+Another DNS address	Başqa DNS ünvanı
+Another install is running. Wait for it to finish.	Başqa quraşdırma gedir. Bitməsini gözlə.
+Another system inside Windows	Windows içində başqa sistem
+Anthropic's AI assistant	Anthropic-in süni intellekt köməkçisi
+Anti-cheat. Games that need it won't start without it.	Hiylə əleyhinə sistem. Onu istəyən oyunlar onsuz başlamır.
+Antivirus	Antivirus
+App	Proqram
+App Installer {0}	Proqram Quraşdırıcısı {0}
+App caches	Proqram keşləri
+App path	Proqramın yolu
+Appearance	Görünüş
+Applied	Tətbiq edilib
+Applied settings	Tətbiq edilmiş parametrlər
+Apply	Tətbiq et
+Apply recommended	Tövsiyə olunanları tətbiq et
+Apply what suits that PC	O kompüterə uyğun olanları tətbiq et
+Apply what this PC has now	Bu kompüterdə hazırda olanları tətbiq et
+Apply {0} change|Apply {0} changes	{0} dəyişikliyi tətbiq et
+Apply {0} setting|Apply {0} settings	{0} parametri tətbiq et
+Applying	Tətbiq edilir
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Proqramlar WinGet ilə quraşdırılır, bu, Windows-un burada olmayan hissəsidir. RustDebloat onu Microsoft-dan ala bilər. Seçimin qalır.
+Apps to install	Quraşdırılacaq proqramlar
+Apps to remove	Silinəcək proqramlar
+Apps to update	Yenilənəcək proqramlar
+Archive	Arxiv
+Arranging windows	Pəncərələrin düzülüşü
+Ask every time	Hər dəfə soruş
+Asking GitHub	GitHub-dan soruşulur
+Asking Windows which features are on	Hansı funksiyaların açıq olduğu Windows-dan soruşulur
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Hər açılışda RustDebloat-ın (GitHub) və ya proqramlarının (WinGet) yeni versiyası olub-olmadığını soruşur. Sən demədən heç nə endirilmir.
+At the first sign-in	İlk girişdə
+Audio	Audio
+Auto	Avtomatik
+Automatic	Avtomatik
+Automatic registry backup	Avtomatik reyestr ehtiyat nüsxəsi
+BIOS	BIOS
+BIOS version	BIOS versiyası
+Background part of Vantage	Vantage-in arxa plan hissəsi
+Background services and scheduled tasks	Arxa plan xidmətləri və planlaşdırılmış tapşırıqlar
+Backs up the whole PC	Bütün kompüterin ehtiyat nüsxəsi
+Balanced	Balanslı
+Balanced, adjusted to this PC and to what you use on it.	Balanslı, bu kompüterə və orada istifadə etdiklərinə uyğunlaşdırılıb.
+Battery	Batareya
+Before and after	Əvvəl və sonra
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Əvvəl və sonra başlama vaxtını və boş yeri göstərir. RAM çıxarıldı, o yalnız açıq proqramları izləyirdi
+Best picture	Ən yaxşı görüntü
+Better editing in Command Prompt	Komanda sətrində daha rahat yazmaq
+Better looking folder listing	Daha gözəl qovluq siyahıları
+Bing Search	Bing axtarışı
+Bing Translator	Bing tərcüməçisi
+Black	Qara
+Blocked, {0}	Bloklanıb, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Saytı əlavəsiz bütün kompüter üçün bloklayır və ya evdəki cihaza ad verir.
+Blocks ads and trackers by itself	Reklamları və izləyiciləri özü bloklayır
+Blocks ads for the whole network	Bütün şəbəkədə reklamları bloklayır
+Blocks ads in every app	Bütün proqramlarda reklamları bloklayır
+Blocks sites or sends a name to an address, in every browser and app	Hər brauzerdə və proqramda saytları bloklayır və ya adı ünvana yönləndirir
+Boost	Boost
+Boot mode	Yükləmə rejimi
+Brightness for every monitor	Hər monitorun parlaqlığı
+Brings back the old taskbar and Start	Köhnə tapşırıq panelini və Start-ı qaytarır
+Browser caches	Brauzer keşləri
+Browser driven by the keyboard	Klaviatura ilə idarə olunan brauzer
+Browser made in Vietnam	Vyetnamdan brauzer
+Browser registration	Brauzer qeydiyyatı
+Browser with a side panel	Yan panelli brauzer
+Browser with an AI assistant	Süni intellekt köməkçili brauzer
+Browser with built-in notes	Daxili qeydləri olan brauzer
+Browsers	Brauzerlər
+Browses folders in the terminal	Terminalda qovluqları gəzmək
+Build	Yığım
+Building the ISO	ISO yaradılır
+Builds .NET programs	.NET proqramlarını yığır
+Builds C and C++ projects	C və C++ layihələrini yığır
+Builds an install ISO with your account, choices and settings in it	İçində hesabın, seçimlərin və parametrlərin olan quraşdırma ISO-su yaradır
+Builds and runs Java programs	Java proqramlarını yığır və işlədir
+Builds websites from text	Mətndən sayt düzəldir
+Burns disc images	Disk surətlərini yazır
+Business reports	Biznes hesabatları
+C and C++ editor	C və C++ üçün redaktor
+C# and game code editor	C# və oyun kodu üçün redaktor
+CPU	CPU
+Calculator	Kalkulyator
+Calendar	Təqvim
+Calendar linked to Notion	Notion-a bağlı təqvim
+Calendars and tasks in one place	Təqvimlər və tapşırıqlar bir yerdə
+Camera	Kamera
+Camera effects	Kamera effektləri
+Can be installed	Quraşdırıla bilər
+Can be restored from the Recycle Bin.	Zibil qutusundan bərpa edilə bilər.
+Can block key combinations such as Ctrl+Alt+Del.	Ctrl+Alt+Del kimi düymə birləşmələrini bloklaya bilər.
+Can limit its own CPU, RAM and network use	Öz prosessorunu, RAM-ını və şəbəkəsini məhdudlaşdıra bilir
+Can throw away every change on the disk at each restart.	Hər yenidən başlatmada diskdəki bütün dəyişiklikləri ata bilər.
+Can't be measured without administrator rights	Administrator hüququ olmadan ölçülə bilmir
+Can't be removed	Silinə bilmir
+Cancel	Ləğv et
+Cancel the restart	Yenidən başlatmanı ləğv et
+Cancelled	Ləğv edildi
+Cancelling	Ləğv edilir
+Card games with ads	Reklamlı kart oyunları
+Catppuccin	Catppuccin
+Caution	Diqqət
+Changing them	Onları dəyişmək
+Channels for work teams	İş komandaları üçün kanallar
+Charts and reports from data	Məlumatlardan qrafiklər və hesabatlar
+Chat	Söhbət
+Chat and calls	Söhbət və zənglər
+Chat on the open Matrix network	Açıq Matrix şəbəkəsində söhbət
+Chat that runs over e-mail	E-poçtla işləyən söhbət
+Chat without any user ID	Heç bir identifikatorsuz söhbət
+Check RustDebloat now	RustDebloat-ı indi yoxla
+Check for updates	Yeniləmələri yoxla
+Check the Windows drive	Windows diskini yoxla
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	İşarələnənlər silinir. Qovluqlar Zibil qutusuna gedir, reyestr qeydlərinin isə əvvəlcə ehtiyat nüsxəsi alınır.
+Checking	Yoxlanılır
+Checking system files	Sistem faylları yoxlanılır
+Checking the Windows image	Windows surəti yoxlanılır
+Checking {0}	{0} yoxlanılır
+Checks and formats Python code	Python kodunu yoxlayır və formatlayır
+Checks and formats web code	Veb kodunu yoxlayır və formatlayır
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Windows surətini DISM ilə yoxlayır, zədəlidirsə Windows Update-dən təmir edir, sonra hər sistem faylını SFC ilə yoxlayır. Öz fayllarına və proqramlarına toxunulmur.
+Checks your English writing	İngiliscə yazılarını yoxlayır
+Choose	Seç
+Choose your language	Dilini seç
+Chromium compiled for speed	Sürət üçün yığılmış Chromium
+Chromium with an ad blocker	Reklam bloklayan Chromium
+Chromium with more tab options	Əlavə vərəq parametrləri olan Chromium
+Chromium without Google services	Google xidmətləri olmayan Chromium
+Chromium-based, with a built-in translator	Chromium əsaslı, daxili tərcüməçili
+Clang and other compiler tools	Clang və digər kompilyator alətləri
+Classic Start menu	Klassik Start menyusu
+Classic Windows tools	Klassik Windows alətləri
+Classic browser for older PCs	Köhnə kompüterlər üçün klassik brauzer
+Cleaning: {0}	Təmizlənir: {0}
+Cleans the disk	Diski təmizləyir
+Cleanup	Təmizləmə
+Cleanup finished	Təmizləmə bitdi
+Clear	Təmizlə
+Clear history	Tarixçəni təmizlə
+Clear selection	Seçimi təmizlə
+Clear the DNS cache	DNS keşini təmizlə
+Clear the print queue	Çap növbəsini təmizlə
+Clears standby memory	Gözləmə yaddaşını təmizləyir
+Click a group to see what's inside and pick items one by one.	İçində nə olduğunu görmək və tək-tək seçmək üçün qrupa klikla.
+Client for Apple Music	Apple Music üçün proqram
+Client for Facebook Messenger	Facebook Messenger üçün proqram
+Client for Soulseek	Soulseek üçün proqram
+Clipboard history with tabs	Vərəqli mübadilə buferi tarixçəsi
+Clock	Saat
+Clocks, meters and skins on the desktop	İş masasında saatlar, göstəricilər və görünüşlər
+Close	Bağla
+Close RustDebloat and try again.	RustDebloat-ı bağla və yenidən cəhd et.
+Close the apps first. Windows may ask for permission for each one.	Əvvəlcə proqramları bağla. Windows hər biri üçün icazə istəyə bilər.
+Cloud folder	Bulud qovluğu
+Cloud folder on your own server	Öz serverində bulud qovluğu
+Cloud storage	Bulud yaddaşı
+Cloudflare's free tunnel, 1.1.1.1	Cloudflare-in pulsuz tuneli, 1.1.1.1
+Code editor with AI	Süni intellektli kod redaktoru
+Code editor with add-ons	Uzantılı kod redaktoru
+Codecs and the media base that many programs and games use.	Çoxlu proqram və oyunun istifadə etdiyi kodeklər və media bazası.
+Collects and sorts design files	Dizayn fayllarını yığır və sıralayır
+Collects sources for papers	Məqalələr üçün mənbə yığır
+Colour theme	Rəng mövzusu
+Coloured prompt for every shell	Hər örtük üçün rəngli sətir
+Colours, animations and visual effects	Rənglər, animasiyalar və vizual effektlər
+Command	Əmr
+Command line	Əmr sətri
+Command line with tabs	Vərəqli komanda sətri
+Compares files and folders	Faylları və qovluqları müqayisə edir
+Compilers without the editor	Redaktorsuz kompilyatorlar
+Computer Management	Kompüterin idarə edilməsi
+Connected adapters	Qoşulu adapterlər
+Connects to cloud PCs	Bulud kompüterlərinə qoşulur
+Connects to printers by web address. Some network printers use it.	Printerlərə veb ünvanla qoşulur. Bəzi şəbəkə printerləri istifadə edir.
+Connects with .ovpn files	.ovpn faylları ilə qoşulur
+Contact, calendar and file shortcuts	Əlaqə, təqvim və fayl qısayolları
+Containers	Konteynerlər
+Containers and Kubernetes on your PC	Kompüterində konteynerlər və Kubernetes
+Containers without Docker	Docker-siz konteynerlər
+Containers, needs WSL or Hyper-V	Konteynerlər, WSL və ya Hyper-V lazımdır
+Continue in background	Arxa planda davam et
+Control Panel	İdarəetmə Paneli
+Control another PC from afar	Başqa kompüteri uzaqdan idarə etmək
+Controls Kubernetes clusters	Kubernetes klasterlərini idarə edir
+Controls lights of many brands	Bir çox markanın işıqlarını idarə edir
+Controls processor core parking	Prosessor nüvələrinin park edilməsini idarə edir
+Converts and shrinks videos	Videoları çevirir və kiçildir
+Converts between document formats	Sənəd formatlarını çevirir
+Converts many images at once	Bir çox şəkli birdən çevirir
+Converts sound and video by command	Səs və videonu komandalarla çevirir
+Converts sound files and rips CDs	Səsi çevirir və CD kopyalayır
+Converts video, sound and pictures	Video, səs və şəkilləri çevirir
+Copies audio CDs without errors	Audio CD-ləri xətasız kopyalayır
+Copies files between clouds	Buludlar arasında fayl kopyalayır
+Copies files faster and checks them	Faylları daha tez kopyalayır və yoxlayır
+Copies text out of pictures	Şəkillərdən mətn kopyalayır
+Copilot+ promo app	Copilot+ reklam proqramı
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall və proqramlara əlavə edilmiş süni intellekt düymələri
+Couldn't add the game	Oyun əlavə edilə bilmədi
+Couldn't build the ISO	ISO yaradıla bilmədi
+Couldn't delete	Silinə bilmədi
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Silinə bilmədi: {0}. İstifadədə ola bilər, yenidən başlat və Tarixçədən yenə axtar.
+Couldn't look for leftovers	Qalıqlar axtarıla bilmədi
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Bərpa nöqtəsi yaradıla bilmədi, heç nə dəyişdirilmədi. Windows deyir: {0}
+Couldn't open the Store	Store açıla bilmədi
+Couldn't open the folder	Qovluq açıla bilmədi
+Couldn't open the installer	Quraşdırıcı açıla bilmədi
+Couldn't open the page	Səhifə açıla bilmədi
+Couldn't open the window	Pəncərə açıla bilmədi
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	{0} qovluğu hazırlana bilmədi. Onu administrator yaratmayıbsa, içinə bax və sil.
+Couldn't read a value in the undo record: {0}	Geri alma qeydindəki dəyər oxuna bilmədi: {0}
+Couldn't read the file	Fayl oxuna bilmədi
+Couldn't read the undo record: {0}	Geri alma qeydi oxuna bilmədi: {0}
+Couldn't save	Saxlanıla bilmədi
+Couldn't start the game	Oyun başladıla bilmədi
+Couldn't write the undo record: {0}	Geri alma qeydi yazıla bilmədi: {0}
+Crash dump	Çökmə dökümü
+Crash dumps	Çökmə dökümləri
+Creates and edits fonts	Şrift yaradır və redaktə edir
+Creates and fixes subtitles	Altyazı yaradır və düzəldir
+Cross Device Experience	Cihazlararası təcrübə
+Customize	Fərdiləşdir
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	65 yeni parametrli Fərdiləşdir səhifəsi: sağ klik menyusu, tapşırıq paneli, Start, Explorer və iş masası
+Customizes the right-click menu	Sağ klik menyusunu fərdiləşdirir
+Cuts videos without quality loss	Keyfiyyət itirmədən video kəsir
+DJ mixing	DJ miksi
+DNS servers	DNS serverləri
+DNS speed	DNS sürəti
+DNS that blocks ads and trackers	Reklamları və izləyiciləri bloklayan DNS
+Data Center Bridging	Data Center Bridging
+Database client	Verilənlər bazası proqramı
+Database server	Verilənlər bazası serveri
+Date and time	Tarix və saat
+Date, number and currency formats	Tarix, rəqəm və valyuta formatları
+Dead entry left in the uninstall list: {0}	Silmə siyahısında qalan ölü qeyd: {0}
+Debugger for Windows programs	Windows proqramları üçün sazlayıcı
+Default image viewer	Standart şəkil göstəricisi
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defender-in saatın yanındakı ikonu. Qoruma açıq qalır, amma xəbərdarlıqlarını görməyəcəksən.
+Delete	Sil
+Delete selected	Seçilənləri sil
+Delete {0}	{0} sil
+Delete {0}?	{0} silinsin?
+Deletes files beyond recovery	Faylları geri qaytarılmaz şəkildə silir
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Saxlanmış ikonları və kiçik şəkilləri silir. Qovluqları açdıqca Windows onları yenidən çəkir.
+Deleting	Silinir
+Deleting leftovers	Qalıqlar silinir
+Deleting {0} leftovers	{0} qalıqları silinir
+Delivery Optimization cache	Çatdırılma optimallaşdırması keşi
+Dell drivers and support	Dell drayverləri və dəstəyi
+Dell software delivery	Dell proqram çatdırılması
+Design	Dizayn
+Designs circuit boards	Elektron platalar layihələndirir
+Designs from ready templates	Hazır şablonlardan dizayn
+Desktop	İş masası
+Desktop shortcut	İş masası qısayolu
+Detailed task manager	Ətraflı tapşırıq meneceri
+Developer	Proqramlaşdırma
+Develops raw photos	RAW fotoları işləyir
+Device Manager	Cihaz meneceri
+Devices and Printers	Cihazlar və printerlər
+Different DNS servers for apps	Proqramlar üçün fərqli DNS serverləri
+Digital painting	Rəqəmsal rəsm
+DirectPlay	DirectPlay
+Discontinued chat app	Dayandırılmış söhbət proqramı
+Disk	Disk
+Disk Management	Disklərin idarə edilməsi
+Disk cleanup can't be undone.	Disk təmizləməsi geri alına bilmir.
+Disk image	Disk surəti
+Disk space	Disk yeri
+Disk use as coloured blocks	Disk tutumu rəngli bloklarla
+Disks, users, events and tasks in one window	Disklər, istifadəçilər, hadisələr və tapşırıqlar bir pəncərədə
+Document	Sənəd
+Documents	Sənədlər
+Documents from text, simpler than LaTeX	Mətndən sənədlər, LaTeX-dən asan
+Documents, tables and slides	Sənədlər, cədvəllər və slaydlar
+Don't have one?	Səndə yoxdur?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Naşirindən endirilir, yoxlanılır, sonra köhnənin üstünə quraşdırılır. Əvvəlcə proqramı bağla.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Naşirindən endirilir, yoxlanılır, sonra sualsız quraşdırılır. Windows icazə istəyə bilər.
+Downloaded update files	Endirilmiş yeniləmə faylları
+Downloading {0}	{0} endirilir
+Downloads	Endirmələr
+Downloads and chats with local AI models	Yerli süni intellekt modellərini endirir və onlarla söhbət edir
+Downloads many files from hosting sites	Fayl saytlarından çoxlu fayl endirir
+Downloads videos from the command line	Komanda sətrindən video endirir
+Dracula	Dracula
+Drawing and simple editing	Çəkmək və sadə redaktə
+Drawing without distractions	Diqqəti dağıtmadan çəkmək
+Draws diagrams offline	İnternetsiz diaqram çəkir
+Draws graphs from text	Mətndən qraf çəkir
+Drive health and temperature	Disklərin vəziyyəti və temperaturu
+Driver default	Standart
+Driver for Wacom tablets	Wacom planşetləri üçün drayver
+Driver for many drawing tablets	Bir çox qrafik planşet üçün drayver
+Driver settings for all games, the same ones as in AMD Software	Bütün oyunlar üçün drayver parametrləri, AMD Software-dəkilərlə eynidir
+Driver settings for all games, the same ones as in Intel Graphics Software	Bütün oyunlar üçün drayver parametrləri, Intel Graphics Software-dəkilərlə eynidir
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Bütün oyunlar üçün drayver parametrləri, NVIDIA idarəetmə panelindəkilərlə eynidir
+Driver. If you remove it, its hardware may not work properly.	Drayver. Silsən, avadanlığı düzgün işləməyə bilər.
+Drivers and hardware	Drayverlər və avadanlıq
+Drivers and runtimes	Drayverlər və icra mühitləri
+During setup	Quraşdırma zamanı
+E-book library and converter	E-kitab kitabxanası və çeviricisi
+E-mail for several accounts	Bir neçə hesab üçün e-poçt
+E-mail, calendar and contacts	E-poçt, təqvim və kontaktlar
+Each one says what it does and asks before it starts	Hər biri nə etdiyini deyir və başlamazdan əvvəl soruşur
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	İmzasız ilkin versiya, Windows xəbərdarlıq edə bilər. Çıxana qədər tapşırıq panelinin yerini tutur.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	İmzasız ilkin versiya. Windows Search-ü bağlayır, tapşırıq panelini gizlədir və Explorer-i əvəz edə bilər. Əvvəlcə bərpa nöqtəsi yarat.
+Easier control of the Windows firewall	Windows təhlükəsizlik divarını asan idarə etmək
+Echo, daytime and similar test services.	Echo, daytime və oxşar sınaq xidmətləri.
+Edge isn't installed	Edge quraşdırılmayıb
+Edit	Redaktə et
+Editor for R	R üçün redaktor
+Editor for the terminal	Terminal üçün redaktor
+Edits and converts PDFs	PDF redaktə edir və çevirir
+Edits images from the command line	Komanda sətrindən şəkil redaktə edir
+Edits the tags of music files	Musiqi fayllarının etiketlərini redaktə edir
+Empty command	Boş əmr
+Encrypted backups to the cloud	Buluda şifrəli ehtiyat nüsxələr
+Encrypted chat and calls	Şifrəli söhbət və zənglər
+Encrypted cloud storage	Şifrəli bulud yaddaşı
+Encrypted e-mail	Şifrəli e-poçt
+Encrypted mail app	Şifrəli e-poçt proqramı
+Encrypted notes	Şifrəli qeydlər
+Encrypted passwords and mail aliases	Şifrəli parollar və e-poçt ləqəbləri
+Encrypts cloud folders	Bulud qovluqlarını şifrələyir
+Encrypts drives and folders	Diskləri və qovluqları şifrələyir
+Encrypts files and e-mail	Faylları və e-poçtu şifrələyir
+Encrypts single files	Tək-tək faylları şifrələyir
+End-to-end encrypted messages and calls	Uçdan-uca şifrəli mesajlar və zənglər
+Engine for 2D games	2D oyunlar üçün mühərrik
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Şəkilləri süni intellektlə böyüdür
+Environments for any language	Hər dil üçün mühitlər
+Error and warning records of Windows	Windows-un xəta və xəbərdarlıq qeydləri
+Errors on {0} were found and fixed	{0} üzərindəki xətalar tapıldı və düzəldildi
+Event Viewer	Hadisə göstəricisi
+Every background service and how it starts	Hər arxa plan xidməti və necə başladığı
+Every program in the list is already on this PC.	Siyahıdakı hər proqram artıq bu kompüterdədir.
+Every sensor in the PC	Kompüterdəki hər sensor
+Everyone	Hamı
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Yüngüldəki hər şey, üstəlik Copilot, vidcetlər və əvvəlcədən quraşdırılmış proqramlar gedir.
+Everything in it is already applied or doesn't exist on this PC.	İçindəki hər şey artıq tətbiq edilib və ya bu kompüterdə yoxdur.
+Everything in this selection is already applied.	Bu seçimdəki hər şey artıq tətbiq edilib.
+Everything that starts with Windows	Windows ilə başlayan hər şey
+Everything waiting to be printed is deleted.	Çap gözləyən hər şey silinir.
+Experimental browser engine written in Rust	Rust-da sınaq brauzer mühərriki
+Explorer must restart for the taskbar changes, open folders will close.	Tapşırıq paneli dəyişiklikləri üçün Explorer yenidən başlamalıdır, açıq qovluqlar bağlanacaq.
+Explorer restarts and open folders close.	Explorer yenidən başlayır və açıq qovluqlar bağlanır.
+Explorer's image previews. Rebuilt when needed.	Explorer-in şəkil önbaxışları. Lazım olanda yenidən yaradılır.
+Export	İxrac et
+Family	Ailə
+Fast	Sürətli
+Fast JavaScript runtime	Sürətli JavaScript mühiti
+Fast VPN tunnel to your own server	Serverinə sürətli VPN tuneli
+Fast code editor written in Rust	Rust-da sürətli kod redaktoru
+Fast remote desktop for games	Oyunlar üçün sürətli uzaq iş masası
+Faster downloads	Daha sürətli endirmələr
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	RDMA server kartları ilə daha sürətli fayl paylaşımı. Ev kompüterində heç nə etmir.
+Features and repair	Funksiyalar və təmir
+Feedback Hub	Rəy mərkəzi
+Fewer frames while nothing moves	Heç nə tərpənməyəndə daha az kadr
+File	Fayl
+File Explorer	Fayl bələdçisi
+File list, left pane and what opens first	Fayl siyahısı, sol panel və ilk nəyin açıldığı
+File manager in the terminal	Terminalda fayl meneceri
+File manager with columns	Sütunlu fayl meneceri
+File manager with four panels	Dörd panelli fayl meneceri
+File manager with tabs	Vərəqli fayl meneceri
+File manager with tabs and panes	Vərəqli və panelli fayl meneceri
+File manager with two panels	İki panelli fayl meneceri
+File or link type	Fayl və ya keçid növü
+Files	Fayllar
+Files games compile for your graphics card.	Oyunların qrafik kartın üçün kompilyasiya etdiyi fayllar.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Bu qovluqdakı fayllar dəyişdirilə bilmir: {0} RustDebloat.exe faylını başqa qovluğa köçür və yenidən cəhd et.
+Files on a server over SFTP	SFTP ilə serverdəki fayllar
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Discord, Steam və oxşar proqramların yığdığı fayllar. Hesabından çıxmırsan.
+Files you deleted that still take up space.	Sildiyin, amma hələ də yer tutan fayllar.
+Files you downloaded. None are selected for you, you tick them one by one.	Endirdiyin fayllar. Heç biri sənin əvəzinə seçilməyib, tək-tək işarələyirsən.
+Films and series gathered in one place	Filmlər və seriallar bir yerdə
+Find leftovers	Qalıqları tap
+Finds Intel driver updates	Intel drayverləri üçün yeniləmə tapır
+Finds and changes code by structure	Kodu quruluşuna görə tapır və dəyişir
+Finds and fixes music tags by itself	Musiqi etiketlərini özü tapır və düzəldir
+Finds anything in the terminal	Terminalda istənilən şeyi tapır
+Finds damaged system files and puts healthy copies back.	Zədəli sistem fayllarını tapır və sağlam nüsxələri geri qoyur.
+Finds duplicate files	Təkrarlanan faylları tapır
+Finds files as you type	Sən yazdıqca faylları tapır
+Finds files with a short command	Qısa komanda ilə fayl tapır
+Finds missing drivers	Çatışmayan drayverləri tapır
+Finds what makes sound crackle	Səsdəki xırıltının səbəbini tapır
+Finds where a connection slows down	Bağlantının harada yavaşladığını tapır
+Firefox for older Windows versions	Köhnə Windows-lar üçün Firefox
+Firefox with extra tools for web developers	Veb proqramçıları üçün alətləri olan Firefox
+Firefox with slower, long-term updates	Nadir, uzunmüddətli yeniləmələri olan Firefox
+Firefox with telemetry removed	Telemetriyasız Firefox
+Firefox-based, blocks trackers	Firefox əsaslı, izləyiciləri bloklayır
+Firefox-based, keeps older add-ons working	Firefox əsaslı, köhnə əlavələri işlədir
+Firefox-based, with side panels and workspaces	Firefox əsaslı, yan panelləri və sahələri var
+Firefox-based, with vertical tabs	Firefox əsaslı, şaquli vərəqli
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Sabit IP ünvanları təmizlənir və VPN proqramlarını yenidən quraşdırmaq lazım gələ bilər.
+Flash cards for memorising	Əzbər kartları
+Folder	Qovluq
+Folders	Qovluqlar
+Food	Yemək
+For Minecraft Java and old emulators	Minecraft Java və köhnə emulyatorlar üçün
+For Start or Explorer search that misses files.	Start və ya Explorer axtarışı faylları tapmayanda.
+For Terraria-era games	Terraria dövrünün oyunları üçün
+For a document that is stuck and blocks the printer.	İlişib qalan və printeri bloklayan sənəd üçün.
+For a site that moved but still opens the old address.	Köçmüş, amma hələ də köhnə ünvanda açılan sayt üçün.
+For fullscreen games that can't choose it	Bunu özü seçə bilməyən tam ekran oyunlar üçün
+For internet that is connected but doesn't work.	Qoşulu olan, amma işləməyən internet üçün.
+For modems and switches, or to test whether a port is open.	Modemlər və svitçlər üçün, ya da portun açıq olduğunu yoxlamaq üçün.
+For old web applications that run in IIS.	IIS-də işləyən köhnə veb tətbiqləri üçün.
+For older programs, no longer updated	Köhnə proqramlar üçün, artıq yenilənmir
+For printers that sit behind a Unix print server.	Unix çap serverinin arxasındakı printerlər üçün.
+For programs that can't connect because of an old rule.	Köhnə qaydaya görə qoşula bilməyən proqramlar üçün.
+For programs written with .NET 10	.NET 10 proqramları üçün
+For programs written with .NET 8	.NET 8 proqramları üçün
+For the startup time, restart the PC and press Measure again.	Başlama vaxtı üçün kompüteri yenidən başlat və Yenidən ölç düyməsini bas.
+For this game only	Yalnız bu oyun üçün
+For updates that are stuck or keep failing.	İlişib qalan və ya davamlı alınmayan yeniləmələr üçün.
+For wrong, blank or old icons.	Səhv, boş və ya köhnə ikonlar üçün.
+Found on this PC, not in the list	Bu kompüterdə tapıldı, siyahıda yoxdur
+Frame rate cap	Kadr həddi
+Free Word, Excel and PowerPoint alternative	Word, Excel və PowerPoint-in pulsuz əvəzi
+Free disk space	Boş disk yeri
+Free music studio	Pulsuz musiqi studiyası
+Free video editor	Pulsuz video redaktoru
+Full environment for C#, C++ and games	C#, C++ və oyunlar üçün tam mühit
+Full hardware and driver list	Tam avadanlıq və drayver siyahısı
+Fully gone after a restart.	Yenidən başladandan sonra tamamilə gedir.
+Gain	Qazanc
+Game	Oyun
+Game Pass and Xbox library	Game Pass və Xbox kitabxanası
+Games	Oyunlar
+Games and other programs rely on this, some may stop opening if you remove it.	Oyunlar və başqa proqramlar buna söykənir, silsən bəziləri açılmaya bilər.
+Games may stutter on first launch, then it settles.	Oyunlar ilk açılışda ilişə bilər, sonra düzəlir.
+Gaming	Oyun
+Get Help	Yardım al
+Gets new Discord features early	Discord yeniliklərini erkən alır
+Gets new Discord features first, may be unstable	Discord yeniliklərini ilk alır, qeyri-sabit ola bilər
+Gets new VS Code features first	VS Code yeniliklərini ilk alır
+Getting it back	Geri qaytarmaq
+Getting ready to restart	Yenidən başlatmağa hazırlaşır
+Git in the right-click menu	Sağ klik menyusunda Git
+Git in the terminal	Terminalda Git
+Git with windows and buttons	Pəncərə və düymələrlə Git
+GitHub from the command line	Komanda sətrindən GitHub
+GitHub's request limit is reached. Try again at {0}.	GitHub-ın sorğu limiti dolub. Saat {0} olanda yenidən cəhd et.
+Globe with satellite pictures	Peyk şəkilləri ilə yer kürəsi
+Go editor	Go üçün redaktor
+Go language	Go dili
+Goes from Downloads to the Recycle Bin	Endirmələrdən Zibil qutusuna gedir
+Google cloud from the terminal	Terminaldan Google buludu
+Google's cloud storage as a drive	Google yaddaşı disk kimi
+Graphics card clock, fan and in-game overlay	Qrafik kartının taktı və ventilyatoru, oyunun üstündə göstəricilər
+Graphics card details	Qrafik kartının təfərrüatları
+Graphics driver	Qrafika drayveri
+Graphite	Qrafit
+Groups desktop icons	İş masası ikonlarını qruplaşdırır
+Gruvbox	Gruvbox
+HOSTS file	HOSTS faylı
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP fasilə xatırlatması
+HP data permissions	HP məlumat icazələri
+HP device settings	HP cihaz parametrləri
+HP drivers and support	HP drayverləri və dəstəyi
+HP fan and light control	HP ventilyator və işıq idarəsi
+HP file transfer	HP fayl ötürməsi
+HP hardware test	HP avadanlıq sınağı
+HP promotion	HP reklamı
+HP registration form	HP qeydiyyat forması
+HP security tool	HP təhlükəsizlik aləti
+Hand-drawn 2D animation	Əllə çəkilən 2D animasiya
+Handwriting and sketches	Əl yazısı və eskizlər
+Handwriting on PDFs	PDF üzərində əl yazısı qeydlər
+Health	Sağlamlıq
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Tam ekranda ilişən bəzi köhnə oyunlara kömək edir. Səninki yaxşı işləyirsə, bağlı saxla.
+Hex editor	Onaltılıq redaktor
+Hex editor for experts	Mütəxəssislər üçün onaltılıq redaktor
+Hidden driver settings for each game	Oyuna görə gizli drayver parametrləri
+Hides controllers from games	Kontrollerləri oyunlardan gizlədir
+Hides who you are and where you connect from	Kim olduğunu və haradan qoşulduğunu gizlədir
+High	Yüksək
+High CPU priority	Yüksək CPU prioriteti
+High impact	Yüksək təsir
+High performance power plan	Yüksək performanslı enerji planı
+Highest	Ən yüksək
+History	Tarixçə
+Home	Ana səhifə
+How fine curved surfaces are in older games	Köhnə oyunlarda əyri səthlərin nə qədər incə olması
+How it installs	Necə quraşdırılır
+How it updates	Necə yenilənir
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Hər serverin bu kompüterə nə qədər vaxta cavab verdiyi, az olan yaxşıdır. Saytların nə qədər tez açılmağa başladığını dəyişir, endirmə sürətini yox.
+How long frames wait before they are drawn	Kadrların çəkilməzdən əvvəl nə qədər gözlədiyi
+How sharp distant floors and walls are	Uzaqdakı döşəmə və divarların nə qədər aydın olması
+How the internet connection is made	İnternet bağlantısının necə qurulduğu
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL və Windows Sandbox onu istəyir (AMD-də SVM, Intel-də VT-x).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH və server hissələri
+ID	Kimlik
+IRC chat client	IRC söhbət proqramı
+ISO file	ISO faylı
+Icons, shortcuts and wallpaper	İkonlar, qısayollar və divar kağızı
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Yaddaş çubuqları daha sürətli kimi satılırsa, BIOS-da yaddaş profilini (XMP, EXPO və ya DOCP) aç.
+If you're investigating a crash, the evidence goes.	Çökməni araşdırırsansa, sübut itir.
+Image	Şəkil
+Image viewer with quick edits	Tez redaktəli şəkil baxıcısı
+Image viewer without buttons	Düyməsiz şəkil baxıcısı
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Saytların saxladığı şəkillər və skriptlər. Tarixçən, parolların və açıq sessiyaların qalır.
+In the Recycle Bin	Zibil qutusunda
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	2.0 və 3.0 daxildir. 2012-dən əvvəlki çoxlu proqram onsuz başlamır.
+Independent browser with its own engine	Öz mühərriki olan müstəqil brauzer
+Indexing takes much more CPU time.	İndeksləmə xeyli çox CPU vaxtı aparır.
+Informative prompt for any shell	Hər örtük üçün məlumatlı sətir
+Install	Quraşdır
+Install RustDebloat	RustDebloat-ı quraşdır
+Install WinGet	WinGet-i quraşdır
+Install and update	Quraşdır və yenilə
+Install apps needs WinGet. Use this if it's missing or gives errors.	Proqram quraşdırmaq üçün WinGet lazımdır. Yoxdursa və ya xəta verirsə, bundan istifadə et.
+Install folder	Quraşdırma qovluğu
+Install on PCs Windows 11 doesn't support	Windows 11-in dəstəkləmədiyi kompüterlərdə quraşdır
+Install {0}	{0} quraşdır
+Install {0} app|Install {0} apps	{0} proqram quraşdır
+Installed	Quraşdırılıb
+Installed on	Quraşdırma tarixi
+Installed on this PC	Bu kompüterdə quraşdırılıb
+Installing apps	Proqramlar quraşdırılır
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Quraşdırmaqla hər proqramın lisenziya şərtlərini qəbul edirsən. Windows hər biri üçün icazə istəyə bilər.
+Installing means you accept its licence terms.	Quraşdırmaqla onun lisenziya şərtlərini qəbul edirsən.
+Installing {0}	{0} quraşdırılır
+Installs IntelliJ, PyCharm, Rider and others	IntelliJ, PyCharm, Rider və başqalarını quraşdırır
+Installs NVIDIA drivers without extras	NVIDIA drayverlərini əlavələrsiz quraşdırır
+Installs Rust and keeps it current	Rust-u quraşdırır və yeni saxlayır
+Installs apps on Kubernetes	Kubernetes-də proqram quraşdırır
+Intel	Intel
+Interface design that works offline	İnternetsiz interfeys dizaynı
+Interface design with others	Başqaları ilə interfeys dizaynı
+Internet	İnternet
+Internet phone calls	İnternet üzərindən telefon zəngləri
+Internet printing	İnternetlə çap
+Invalid package name	Yanlış paket adı
+It can't be installed as administrator.	Administrator kimi quraşdırıla bilmir.
+It goes back to how it was before RustDebloat.	RustDebloat-dan əvvəlki halına qayıdır.
+It goes back to the value Windows comes with.	Windows-un gəldiyi dəyərə qayıdır.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Öz istifadəçi qovluğuna və Start menyusuna düşür. Administrator icazəsi lazım deyil.
+It had no uninstaller, leftovers were searched.	Silmə proqramı yox idi, qalıqları axtarıldı.
+It has no uninstaller, so only leftovers are searched.	Silmə proqramı yoxdur, ona görə yalnız qalıqlar axtarılır.
+It has to be installed as administrator.	Administrator kimi quraşdırılmalıdır.
+It is removed for every account on this PC, and their folders can't be checked from here.	Bu kompüterdəki bütün hesablar üçün silinir və onların qovluqları buradan yoxlanıla bilmir.
+It needs {0} of free space there.	Orada {0} boş yer lazımdır.
+It was already installed.	Artıq quraşdırılmışdı.
+It was already up to date.	Artıq ən yeni versiya idi.
+It's no longer in the WinGet catalogue.	Artıq WinGet kataloqunda yoxdur.
+It's on your protection list, so nothing selects, removes or changes it.	Qoruma siyahındadır, ona görə heç nə onu seçmir, silmir və ya dəyişmir.
+It's open, close it first.	Açıqdır, əvvəlcə onu bağla.
+Items deleted here can't be recovered.	Burada silinənlər geri qaytarıla bilmir.
+Its entry in the uninstall list	Silmə siyahısındakı qeydi
+Its file is gone, entry does nothing	Faylı yoxdur, qeyd heç nə etmir
+Its installer gave an error. Try the installer from its own site.	Quraşdırıcısı xəta verdi. Öz saytındakı quraşdırıcını sına.
+Its installer is open, continue there.	Quraşdırıcısı açıqdır, orada davam et.
+Its installer is running	Quraşdırıcısı işləyir
+Its installer stopped with error {0}.	Quraşdırıcısı {0} xətası ilə dayandı.
+Its own uninstaller runs without asking anything.	Öz silmə proqramı heç nə soruşmadan işləyir.
+Its own uninstaller window opens and you confirm there.	Öz silmə proqramının pəncərəsi açılır və orada təsdiqləyirsən.
+Its project page has no file that can be checked, nothing was downloaded.	Layihə səhifəsində yoxlanıla bilən fayl yoxdur, heç nə endirilmədi.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Silmə proqramı yoxdur. Geridə qalan fayllar tapılır və onlar barədə səndən soruşulur.
+Its updates are no longer offered	Yeniləmələri artıq təklif edilmir
+Java and Kotlin editor	Java və Kotlin üçün redaktor
+Java and PHP editor	Java və PHP üçün redaktor
+Java for programs and Minecraft servers	Proqramlar və Minecraft serverləri üçün Java
+JavaScript editor	JavaScript üçün redaktor
+JavaScript outside the browser, long support	Brauzerdən kənar JavaScript, uzun dəstək
+JavaScript package manager	JavaScript paket meneceri
+Joins and splits MKV files	MKV fayllarını birləşdirir və bölür
+Joins your devices in one network	Cihazlarını bir şəbəkədə birləşdirir
+Joins, splits and shrinks PDFs	PDF birləşdirir, bölür və kiçildir
+Jumps to folders you use often	Tez-tez istifadə etdiyin qovluqlara keçir
+Keep in mind	Yadda saxla
+Keeps accounts	Mühasibat aparır
+Keeps passwords in a local file	Parolları yerli faylda saxlayır
+Key at power-on	Açılışda basılan düymə
+Keyboard Filter	Klaviatura filtri
+Keyboard lock	Klaviatura kilidi
+Keyboard-driven text editor	Klaviatura ilə idarə olunan mətn redaktoru
+Kiosk and shared PCs	Kiosk və ortaq kompüterlər
+LG monitor installer	LG monitor quraşdırıcısı
+LPD print server	LPD çap serveri
+LPR printer port	LPR printer portu
+LaTeX editor	LaTeX redaktoru
+LaTeX for Windows	Windows üçün LaTeX
+LaTeX without writing code	Kod yazmadan LaTeX
+Language	Dil
+Language for science and numbers	Elm və hesablama dili
+Language for statistics	Statistika dili
+Language learning	Dil öyrənmə
+Laptop: battery settings are in, the ones that drain it are out	Noutbuk: batareya parametrləri daxildir, onu yeyənlər yox
+Large	Böyük
+Largest	Ən böyük
+Last one: {0}	Sonuncu: {0}
+Last: {0}, {1}	Sonuncu: {0}, {1}
+Later	Sonra
+Launches apps and finds files	Proqram açır və fayl tapır
+Learning games for children	Uşaqlar üçün öyrədici oyunlar
+Leave Windows as it is	Windows-u olduğu kimi saxla
+Leave them	Qalsınlar
+Leftovers deleted	Qalıqlar silindi
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Proqramların qalıqları. Son 24 saatda dəyişən fayllara toxunulmur.
+Legacy components	Köhnəlmiş hissələr
+Lenovo Vantage service	Lenovo Vantage xidməti
+Lenovo drivers and battery settings	Lenovo drayverləri və batareya parametrləri
+Less tearing without the delay of VSync	VSync gecikməsi olmadan daha az görüntü yırtılması
+Lets Moonlight connect to this PC	Moonlight-ın bu kompüterə qoşulmasına imkan verir
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Hyper-V açıq olanda VirtualBox, VMware və QEMU-nun işləməsinə imkan verir.
+Lets any player open almost every video	Hər pleyerə demək olar istənilən videonu açdırır
+Lets only the programs you pick go online	Şəbəkəyə yalnız seçilmiş proqramları buraxır
+Lets programs act as a controller	Proqramlara kontroller kimi davranmağa imkan verir
+Lets programs add their own drives	Proqramlara öz disklərini əlavə etməyə imkan verir
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Bütün Windows-u bu günə qaytarmağa imkan verir, yaradılması təxminən bir dəqiqə çəkir. Onsuz da parametrlər Tarixçədə tək-tək geri alına bilər.
+Licence	Lisenziya
+Light	Yüngül
+Light Chromium with an ad blocker inside	Daxili bloklayıcısı olan yüngül Chromium
+Light but complete recording studio	Yüngül, amma tam səsyazma studiyası
+Light code editor	Yüngül kod redaktoru
+Light image viewer	Yüngül şəkil baxıcısı
+Light music player	Yüngül musiqi pleyeri
+Light music player for your own files	Öz musiqin üçün yüngül pleyer
+Light screenshot tool	Yüngül ekran görüntüləri
+Light theme	Açıq mövzu
+Light torrent client	Yüngül torrent proqramı
+Lighter Discord client	Daha yüngül Discord proqramı
+Lighter Discord client with add-ons	Əlavələri olan daha yüngül Discord proqramı
+Lightweight directory (AD LDS)	Yüngül kataloq (AD LDS)
+Linked notes kept as plain files	Adi fayllarda bağlı qeydlər
+Links your phone and PC	Telefonla kompüteri bağlayır
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) bu kompüterdə istifadə olunur və buna ehtiyacı var.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) istifadə olunur: virtual maşın hissələri qalır
+Linux commands for Windows	Windows üçün Linux komandaları
+Linux tools and compilers for Windows	Windows üçün Linux alətləri və kompilyatorları
+Linux tools for Windows	Windows üçün Linux alətləri
+Listed as	Siyahıdakı adı
+Lists files with colours and icons	Faylları rəng və ikonlarla sadalayır
+Lists the devices on your network	Şəbəkəndəki cihazları sadalayır
+Lists the parts of your PC	Kompüterin hissələrini sadalayır
+Live streaming with ready layouts	Hazır düzülüşlərlə canlı yayım
+Local web server with PHP	PHP ilə yerli veb server
+Location	Məkan
+Lock screen, sign-in picture, sound and messages	Kilid ekranı, giriş şəkli, səs və mesajlar
+Locks for PCs in shops, schools and internet cafes	Mağaza, məktəb və internet klub kompüterləri üçün kilidlər
+Looking for leftovers	Qalıqlar axtarılır
+Looking for your games	Oyunların axtarılır
+Looking for {0} leftovers	{0} qalıqları axtarılır
+Looks for file system errors while Windows keeps running.	Windows işləyərkən fayl sistemi xətalarını axtarır.
+Low	Aşağı
+Low latency mode	Aşağı gecikmə rejimi
+Low-poly 3D models	Low poly 3D modellər
+MSI business tools	MSI biznes alətləri
+MSI fan and light control	MSI ventilyator və işıq idarəsi
+MSN finance news	MSN Maliyyə
+MSN health	MSN Sağlamlıq
+MSN news	MSN Xəbərlər
+MSN recipes	MSN Reseptlər
+MSN sports	MSN İdman
+MSN travel	MSN Səyahət
+MSN weather	MSN Hava
+Mail and Calendar	Poçt və Təqvim
+Mail and calendar in one place	E-poçt və təqvim bir yerdə
+Make a restore point first?	Əvvəlcə bərpa nöqtəsi yaradılsın?
+Makes a Windows installation USB stick	Windows quraşdırma USB-si hazırlayır
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Dəyişdirilmiş nüsxə yaradır, öz ISO-n olduğu kimi qalır. Parolsuz yerli hesab üçün ad yaz və ya boş burax, Windows həmişəki kimi soruşar.
+Makes books from Markdown	Markdown-dan kitab hazırlayır
+Makes games without code	Kodsuz oyun hazırlayır
+Makes the taskbar transparent	Tapşırıq panelini şəffaf edir
+Making a restore point	Bərpa nöqtəsi yaradılır
+Manages SQL Server	SQL Server-i idarə edir
+Manages iPhone and iPad	iPhone və iPad-ləri idarə edir
+Manages sources for papers	Məqalə mənbələrini idarə edir
+Manufacturer software	İstehsalçı proqramı
+Manufacturer tool, warranty and drivers	İstehsalçı aləti, zəmanət və drayverlər
+Manufacturer wallpaper	İstehsalçı divar kağızı
+Many AI models in one window	Bir pəncərədə çoxlu süni intellekt modeli
+Many ISO files on one USB stick	Bir USB-də çoxlu ISO faylı
+Many chat networks in one program	Bir proqramda çoxlu söhbət şəbəkəsi
+Many chat services in one window	Bir pəncərədə çoxlu söhbət xidməti
+Many remote connections in tabs	Vərəqlərdə çoxlu uzaq bağlantı
+Map editor for 2D games	2D oyunlar üçün xəritə redaktoru
+Maps	Xəritələr
+Maps and geographic data	Xəritələr və coğrafi məlumatlar
+Markdown editor	Markdown redaktoru
+Maths and geometry	Riyaziyyat və həndəsə
+Matrix chat client	Matrix söhbət proqramı
+Maximum	Maksimum
+May contain your personal data: {0}	Şəxsi məlumatların ola bilər: {0}
+Measure	Ölç
+Measure again	Yenidən ölç
+Measured	Ölçüldü
+Measures DNS servers from this PC and switches to the one you pick	DNS serverlərini bu kompüterdən ölçür və seçdiyinə keçir
+Measures drive speed	Disk sürətini ölçür
+Measures internet speed	İnternet sürətini ölçür
+Measures processor and graphics speed	Prosessor və qrafika sürətini ölçür
+Measures processor speed	Prosessor sürətini ölçür
+Measures the speed of the whole PC	Bütün kompüterin sürətini ölçür
+Measuring	Ölçülür
+Measuring leftover files	Qalıq faylları ölçülür
+Media	Media
+Media and printing	Media və çap
+Media centre for the TV	Televizor üçün media mərkəzi
+Media features	Media funksiyaları
+Medium	Orta
+Meetings and chat for work and school	İş və məktəb üçün görüşlər və söhbət
+Memory	Yaddaş
+Memory dumps and error reports from crashed programs.	Çökmüş proqramların yaddaş dökümləri və xəta hesabatları.
+Message queue (MSMQ)	Mesaj növbəsi (MSMQ)
+Messages and calls with your phone number	Telefon nömrənlə mesajlar və zənglər
+Messages synced across devices	Bütün cihazlarda mesajlar
+Messaging	Mesajlaşma
+Messenger that asks for no phone number	Telefon nömrəsi istəməyən mesaj proqramı
+Microsoft 365 companions	Microsoft 365 köməkçi proqramları
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Terminaldan Microsoft buludu
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft bunu Avropadan kənarda dəstəkləmir. Windows axtarışındakı və vidcetlərdəki keçidlər açılmayacaq, yeniləmə isə Edge-i geri gətirə bilər. Əvvəlcə açıq Edge pəncərələrini bağla.
+Microsoft offers it for free on its own site.	Microsoft onu öz saytında pulsuz təqdim edir.
+Microsoft's AI chat	Microsoft-un süni intellekt söhbəti
+Microsoft's cleanup tool	Microsoft-un təmizləmə aləti
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsoft-un PDF-ə köhnə rəqibi. Demək olar ki, heç kimə lazım deyil.
+Microsoft's own virtual machines, with the manager window.	Microsoft-un öz virtual maşınları, idarə pəncərəsi ilə.
+Mind maps	Fikir xəritələri
+Mixed Reality Portal	Qarışıq Reallıq Portalı
+Mixes microphone, game and music sound	Mikrofon, oyun və musiqi səsini qarışdırır
+Mixes sound for streams	Yayım üçün səs qarışdırır
+Mixes the sound of apps and microphones	Proqram və mikrofon səslərini qarışdırır
+Mobile Plans	Mobil Planlar
+Modern terminal	Müasir terminal
+Modern, light image viewer	Müasir, yüngül şəkil baxıcısı
+Modified	Dəyişdirilib
+Money	Pul
+Monitor brightness from the taskbar	Tapşırıq panelindən monitor parlaqlığı
+More options for the taskbar	Tapşırıq paneli üçün əlavə parametrlər
+Most Windows programs run on it. Leave it on.	Windows proqramlarının çoxu onun üzərində işləyir. Açıq saxla.
+Most programs and games need it	Proqram və oyunların çoxuna lazımdır
+Motherboard	Ana plata
+Mouse and keyboard	Siçan və klaviatura
+Moves files to servers and clouds	Faylları serverlərə və buludlara daşıyır
+Moves windows with the Alt key	Alt düyməsi ilə pəncərə daşıyır
+Movies & TV	Filmlər və TV
+Moving wallpapers	Hərəkətli divar kağızları
+Music	Musiqi
+Music and backups for iPhone	iPhone üçün musiqi və ehtiyat nüsxələr
+Music player for large collections	Böyük musiqi kolleksiyaları üçün pleyer
+Music player with an equaliser	Ekvalayzerli musiqi pleyeri
+Music streaming	İnternetdən musiqi
+MySQL and MariaDB manager	MySQL və MariaDB idarəsi
+NFS client	NFS müştərisi
+NFS file access	NFS fayl girişi
+NFS management tools	NFS idarə alətləri
+NFS, old file sharing, Telnet and TFTP	NFS, köhnə fayl paylaşımı, Telnet və TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA kartı: performans parametrləri daxildir
+NVIDIA driver	NVIDIA drayveri
+Name	Ad
+Name in the menu	Menyudakı ad
+Nearly everything. A feature you use may go too.	Demək olar ki, hər şey. İstifadə etdiyin funksiya da gedə bilər.
+Needed by apps made with .NET 7	.NET 7 proqramlarına lazımdır
+Needed by apps made with .NET 9	.NET 9 proqramlarına lazımdır
+Needed by apps made with .NET Core 3.1	.NET Core 3.1 proqramlarına lazımdır
+Needed by newer Windows apps	Yeni Windows proqramlarına lazımdır
+Needed by older programs and games	Köhnə proqram və oyunlara lazımdır
+Needed by some games and emulators	Bəzi oyun və emulyatorlara lazımdır
+Needed by some web servers	Bəzi veb serverlərə lazımdır
+Needed for Windows containers in Docker.	Docker-də Windows konteynerləri üçün lazımdır.
+Needs administrator rights	Administrator hüququ istəyir
+Network	Şəbəkə
+Network Speed Test	Şəbəkə sürəti sınağı
+Network adapters	Şəbəkə adapterləri
+Network backup	Şəbəkə ehtiyat nüsxəsi
+Network connections	Şəbəkə bağlantıları
+Network features	Şəbəkə funksiyaları
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Windows 98 və XP dövrünün oyunlarında şəbəkə oyunu. Age of Empires II və GTA San Andreas bunu istəyir.
+Never	Heç vaxt
+Never selected, removed or changed	Heç vaxt seçilmir, silinmir və ya dəyişdirilmir
+Never update	Heç vaxt yeniləmə
+Never updated from here	Buradan heç vaxt yenilənmir
+New Outlook	Yeni Outlook
+New desktop with a dock and tiling	Dok və pəncərə düzməsi olan yeni iş masası
+New or another PC	Yeni və ya başqa kompüter
+New version	Yeni versiya
+Newer PowerShell beside the built-in one	Daxili olanın yanında daha yeni PowerShell
+News	Xəbərlər
+News feed in the widget panel	Vidcet panelindəki xəbər lenti
+News reader	Xəbər oxuyucu
+Next	Növbəti
+No	Xeyr
+No errors on {0}	{0} üzərində xəta yoxdur
+No games found. Add one with its .exe file.	Oyun tapılmadı. .exe faylı ilə birini əlavə et.
+No leftovers to delete	Silinəcək qalıq yoxdur
+No other browser is installed. Install one first or you won't be able to go online.	Başqa brauzer quraşdırılmayıb. Əvvəlcə birini quraşdır, yoxsa internetə girə bilməyəcəksən.
+No permission needed	İcazə lazım deyil
+No publisher given	Naşir göstərilməyib
+No recent changes.	Son dəyişiklik yoxdur.
+No such address	Belə ünvan yoxdur
+No undo record for this	Bunun üçün geri alma qeydi yoxdur
+None, deleted files can't be recovered.	Yoxdur, silinmiş fayllar geri qaytarıla bilmir.
+Nord	Nord
+Normal	Normal
+Not applied	Tətbiq edilməyib
+Not chosen yet	Hələ seçilməyib
+Not from here. It's either how Windows comes or its old value isn't known.	Buradan yox. Ya Windows belə gəlir, ya da köhnə dəyəri bilinmir.
+Not in WinGet, get these from their own site	WinGet-də yoxdur, bunları öz saytından al
+Not installed	Quraşdırılmayıb
+Not recognised, you may have installed it.	Tanınmadı, sən quraşdırmış ola bilərsən.
+Notepad	Notepad
+Notes and databases on your PC	Kompüterində qeydlər və verilənlər bazaları
+Notes in a tree	Ağac şəklində qeydlər
+Notes in plain text files	Adi mətn fayllarında qeydlər
+Notes linked to each other	Bir-birinə bağlanan qeydlər
+Notes not saved to your account are deleted	Hesabında saxlanmamış qeydlər silinir
+Notes on all your devices	Bütün cihazlarda qeydlər
+Notes with a pen	Qələmlə qeydlər
+Notes, tables and plans online	Onlayn qeydlər, cədvəllər və planlar
+Nothing here. What you change shows up on this page.	Burada heç nə yoxdur. Dəyişdiklərin bu səhifədə görünür.
+Nothing is added yet.	Hələ heç nə əlavə edilməyib.
+Nothing is missing	Çatışmayan yoxdur
+Nothing like that on this PC.	Bu kompüterdə belə bir şey yoxdur.
+Nothing matches this filter.	Bu filtrə heç nə uyğun gəlmir.
+Nothing special found, so it follows Balanced	Xüsusi bir şey tapılmadı, ona görə Balanslını izləyir
+Nothing to do	Ediləcək iş yoxdur
+Nothing to save	Saxlanılacaq bir şey yoxdur
+Nothing was changed	Heç nə dəyişdirilmədi
+Off	Bağlı
+Offered again at the next version	Növbəti versiyada yenidən təklif edilir
+Office	Ofis
+Office files with a familiar layout	Tanış görünüşdə Office faylları
+Office promo shortcut, not Office itself	Office reklam qısayolu, Office-in özü deyil
+Old 3D modelling	Köhnə 3D modelləşdirmə
+Old DirectX 9 to 11 files for older games	Köhnə oyunlar üçün köhnə DirectX 9-11 faylları
+Old F8 recovery menu	Köhnə F8 bərpa menyusu
+Old OneNote version	Köhnə OneNote versiyası
+Old SMS app	Köhnə SMS proqramı
+Old Windows components	Köhnə Windows hissələri
+Old Xbox app	Köhnə Xbox proqramı
+Old chat app	Köhnə söhbət proqramı
+Old file sharing (SMB 1.0)	Köhnə fayl paylaşımı (SMB 1.0)
+Old files in C:\Windows\Temp.	C:\Windows\Temp içindəki köhnə fayllar.
+Old media player, PDF and network printers	Köhnə media pleyer, PDF və şəbəkə printerləri
+Old part of Game Bar	Game Bar-ın köhnə hissəsi
+Old programs and games	Köhnə proqramlar və oyunlar
+Old rules: {0}	Köhnə qaydalar: {0}
+Old scripts and some installers still call it.	Köhnə skriptlər və bəzi quraşdırıcılar hələ də onu çağırır.
+Old settings: {0}	Köhnə parametrlər: {0}
+Old speed test	Köhnə sürət sınağı
+Old video player	Köhnə video pleyer
+Old windows that Settings no longer shows	Parametrlərin artıq göstərmədiyi köhnə pəncərələr
+On	Açıq
+On files	Fayllarda
+On folders	Qovluqlarda
+On the desktop	İş masasında
+On this PC	Bu kompüterdə
+On your protection list	Qoruma siyahında
+One button brings back the Windows 10 look, right-click menu included	Bir düymə sağ klik menyusu daxil olmaqla Windows 10 görünüşünü qaytarır
+One mouse and keyboard for several PCs	Bir neçə kompüter üçün bir siçan və klaviatura
+One of its files is in use. Close the program or restart the PC.	Fayllarından biri istifadədədir. Proqramı bağla və ya kompüteri yenidən başlat.
+OneDrive isn't installed	OneDrive quraşdırılmayıb
+Only for very old NAS devices, printers and Windows XP.	Yalnız çox köhnə NAS cihazları, printerlər və Windows XP üçün.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Yalnız sənin üçün və ya bütün hesablar, yeniləri də daxil. Başlamazdan əvvəl seçirsən.
+Only me	Yalnız mən
+Only the list forgets it.	Yalnız siyahı onu unudur.
+Only the preset goes. What it changed on this PC stays.	Yalnız hazır dəst gedir. Bu kompüterdə dəyişdikləri qalır.
+Only this file goes to the Recycle Bin: {0}	Zibil qutusuna yalnız bu fayl gedir: {0}
+Only when you change something	Yalnız bir şey dəyişəndə
+Open	Aç
+Open a backup	Ehtiyat nüsxəsini aç
+Open a file	Fayl aç
+Open a list	Siyahı aç
+Open folder	Qovluğu aç
+Open history folder	Tarixçə qovluğunu aç
+Open in Store	Store-da aç
+Open it from Network backup when you want these settings back.	Bu parametrləri geri istəyəndə onu Şəbəkə ehtiyat nüsxəsindən aç.
+Open it from Program list after a format to install what is missing.	Çatışmayanları quraşdırmaq üçün formatdan sonra onu Proqram siyahısından aç.
+Open page	Səhifəni aç
+Open project page	Layihə səhifəsini aç
+Open source game engine	Açıq mənbəli oyun mühərriki
+Open source notes with sync	Sinxronlaşan açıq mənbəli qeydlər
+Open source video editor	Açıq mənbəli video redaktoru
+Open source virus scanner	Açıq mənbəli virus skaneri
+Open source voice chat for games	Oyunlar üçün açıq mənbəli səsli söhbət
+OpenGL threads	OpenGL axınları
+Opens 3D models	3D modelləri açır
+Opens a door from the network. Use a strong password.	Şəbəkədən qapı açır. Güclü parol istifadə et.
+Opens a file or folder in the program you want with two clicks.	Fayl və ya qovluğu istədiyin proqramda iki kliklə açır.
+Opens a local site to the internet	Yerli saytı internetə açır
+Opens a single program in place of the desktop.	İş masası əvəzinə tək bir proqram açır.
+Opens and creates archives	Arxiv açır və yaradır
+Opens and edits SQLite files	SQLite fayllarını açır və redaktə edir
+Opens and packs every archive type	Hər növ arxivi açır və sıxır
+Opens old test ports to the network.	Köhnə sınaq portlarını şəbəkəyə açır.
+Opens programs and files from a search box	Axtarış sahəsindən proqram və fayl açır
+Opens shared folders on Linux servers and NAS devices.	Linux serverlərindəki və NAS cihazlarındakı ortaq qovluqları açır.
+Options	Seçimlər
+Other accounts keep them.	Digər hesablar onları saxlayır.
+Other settings	Digər parametrlər
+Others can open a terminal on this PC with your account.	Başqaları sənin hesabınla bu kompüterdə terminal aça bilər.
+PC Manager (old)	PC Manager (köhnə)
+PC name, performance options and environment variables	Kompüter adı, performans seçimləri və mühit dəyişənləri
+PDF reader with comments	Şərhli PDF oxuyucusu
+PHP editor	PHP üçün redaktor
+PHP language	PHP dili
+Package	Paket
+Page layout for print	Çap üçün səhifə düzümü
+Pages, groups and buttons move softly. Off means everything appears at once.	Səhifələr, qruplar və düymələr yumşaq hərəkət edir. Bağlı olanda hər şey dərhal görünür.
+Paid VPN	Pullu VPN
+Paid archiver	Ödənişli arxivləyici
+Paid password manager for families and teams	Ailə və komandalar üçün pullu parol meneceri
+Parental controls	Valideyn nəzarəti
+Partial	Qismən
+Partitions and drive letters	Bölmələr və disk hərfləri
+Password manager	Parol meneceri
+Passwords in a file on this PC	Bu kompüterdəki faylda parollar
+Passwords on all your devices	Bütün cihazlarda parollar
+Pause these apps while you play	Oynadığın müddətdə bu proqramları dayandır
+People	İnsanlar
+Performance	Performans
+Perl language with build tools	Yığma alətləri ilə Perl dili
+Permission	İcazə
+Phone Link	Telefon Bağlantısı
+Phone as camera and file sharing	Telefon kamera kimi və fayl paylaşımı
+Photo editor, free Photoshop alternative	Foto redaktoru, Photoshop-un pulsuz əvəzi
+Photo, vector and page design	Foto, vektor və səhifə dizaynı
+Photos	Şəkillər
+Pick a program, a name and a place for it.	Proqram, ad və onun üçün yer seç.
+Pick an area, draw on it, share it	Sahə seç, üstündə çək, paylaş
+Pick one and it fills in the rows below.	Birini seç, aşağıdakı sətirləri doldursun.
+Pick one by one	Tək-tək seç
+Pick the .exe file that starts the game.	Oyunu başladan .exe faylını seç.
+Pictures	Şəkillər
+Ping and packet loss	Ping və paket itkisi
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping cavabın nə qədər çəkdiyi, jitter isə bunun nə qədər dəyişdiyidir. İtən paketləri oyunlarda və zənglərdə ilişmə kimi hiss edirsən.
+Pins screenshots on the screen	Ekran görüntülərini ekrana sancır
+Pixel art editor	Piksel sənəti redaktoru
+Plans projects	Layihə planlayır
+Plans, buttons and Fast Startup	Planlar, düymələr və Sürətli başlanğıc
+Play	Oyna
+Playback and recording devices, sample rate, levels	Səsləndirmə və yazma cihazları, nümunə tezliyi, səviyyələr
+Plays from your Jellyfin server	Jellyfin serverindən oxudur
+Plays nearly every video and audio file	Demək olar hər video və səsi oxudur
+Pointer, text cursor, NumLock and clipboard	Göstərici, mətn kursoru, NumLock və mübadilə buferi
+Portable	Portativ
+Portable programs	Portativ proqramlar
+Portable programs are found and can be removed	Portativ proqramlar tapılır və silinə bilir
+Power	Enerji
+Power mode	Enerji rejimi
+Power options	Enerji seçimləri
+Power plan	Enerji planı
+Power plan, sleep and power saving of the parts	Enerji planı, yuxu və hissələrin enerjiyə qənaəti
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell erkən dayandı ({0}): {1}
+Preinstalled PDF tool	Əvvəlcədən quraşdırılmış PDF aləti
+Preinstalled drawing app	Əvvəlcədən quraşdırılmış rəsm proqramı
+Preinstalled gambling game	Əvvəlcədən quraşdırılmış qumar oyunu
+Preinstalled game	Əvvəlcədən quraşdırılmış oyun
+Preinstalled player	Əvvəlcədən quraşdırılmış pleyer
+Preinstalled promo	Əvvəlcədən quraşdırılmış reklam
+Prepares models for 3D printing	Modelləri 3D çapa hazırlayır
+Preparing {0}	{0} hazırlanır
+Presentation tool	Təqdimat aləti
+Preset	Hazır dəst
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Kompüter açılarkən F8 basmaq Windows 7-dəki kimi yenidən təhlükəsiz rejimi açır.
+Prints files in colour	Faylları terminalda rəngli göstərir
+Privacy	Məxfilik
+Processor and memory details	Prosessor və yaddaş təfərrüatları
+Program	Proqram
+Program data	Proqram məlumatları
+Program list	Proqram siyahısı
+Program or installer	Proqram və ya quraşdırıcı
+Program settings	Proqramın parametrləri
+Programming and virtual machines	Proqramlaşdırma və virtual maşınlar
+Programs	Proqramlar
+Programs Arduino boards	Arduino platalarını proqramlaşdırır
+Programs and Features	Proqramlar və Komponentlər
+Programs go with their own uninstaller, then you're asked about what's left behind.	Proqramlar öz silmə proqramı ilə gedir, sonra geridə qalanlar barədə səndən soruşulur.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Start-da, kilid ekranında, Parametrlərdə və Explorer-də reklamlar
+Protect	Qoru
+Protected	Qorunur
+Protection list	Qoruma siyahısı
+Proxy client	Proksi proqramı
+Publisher	Naşir
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Windows firewall qaydalarını Windows quraşdırılan vaxtdakı halına qaytarır. Hazırkı qaydalar əvvəlcə fayla saxlanılır.
+Puzzle	Tapmaca
+Python editor	Python üçün redaktor
+Python environments, small install	Python mühitləri, kiçik quraşdırma
+Python language	Python dili
+Python with science packages	Elmi paketlərlə Python
+Quality or speed of surfaces	Səthlərin keyfiyyəti və ya sürəti
+Quick Assist	Sürətli Yardım
+Quick setup	Sürətli quraşdırma
+Quick video cutting and converting	Sürətli video kəsmə və çevirmə
+Quick video editor with ready effects	Hazır effektlərlə sürətli video redaktoru
+RAM	RAM
+RAR and ZIP archives, trial version	RAR və ZIP arxivləri, sınaq versiyası
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Başlanğıc təsirini oxu
+Reading how long Windows takes to start	Windows-un nə qədər vaxta başladığı oxunur
+Reading startup impact	Başlanğıc təsiri oxunur
+Reading the installed programs, it takes a few seconds.	Quraşdırılmış proqramlar oxunur, bir neçə saniyə çəkir.
+Reading the settings of this game.	Bu oyunun parametrləri oxunur.
+Reading this PC	Bu kompüter oxunur
+Reads JSON in the terminal	Terminalda JSON oxuyur
+Reads PDFs and many other formats	PDF və bir çox başqa format oxuyur
+Reads books from Kobo	Kobo kitablarını oxuyur
+Reads e-books	E-kitab oxuyur
+Reads the code of .NET programs	.NET proqramlarının kodunu oxuyur
+Reads, fills and signs PDFs	PDF oxuyur, doldurur və imzalayır
+Reassigns keys in layers	Düymələri qatlarla dəyişir
+Rebuild the icon cache	İkon keşini yenidən yarat
+Rebuild the search index	Axtarış indeksini yenidən yarat
+Recommended	Tövsiyə olunan
+Records and reads network traffic	Şəbəkə trafikini yazır və oxuyur
+Records and shares screen videos	Ekran videosu yazır və paylaşır
+Records the screen and games	Ekranı və oyunları yazır
+Records the screen as a GIF	Ekranı GIF kimi yazır
+Recovers deleted files	Silinmiş faylları qaytarır
+Recovers lost partitions and files	İtmiş bölmələri və faylları qaytarır
+Recovery and BIOS	Bərpa və BIOS
+Recycle Bin	Zibil qutusu
+Refresh rate	Yenilənmə tezliyi
+Region	Region
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Bu kompüterdə artıq olan nüsxəni qeydiyyata alır. Yoxdursa, Proqram Quraşdırıcısını Microsoft-dan endirir, imzasını yoxlayır və quraşdırır.
+Registry	Reyestr
+Registry backup: {0}	Reyestr ehtiyat nüsxəsi: {0}
+Registry entry	Reyestr qeydi
+Reinstall	Yenidən quraşdır
+Reinstall WinGet	WinGet-i yenidən quraşdır
+Reinstall from the Store.	Store-dan yenidən quraşdır.
+Reinstall with Microsoft's installer.	Microsoft-un quraşdırıcısı ilə yenidən quraşdır.
+Remembers everything you copied	Kopyaladığın hər şeyi yadda saxlayır
+Remote Desktop (Store)	Uzaq Masaüstü (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Uzaq iş masası
+Remote help, free for personal use	Uzaqdan kömək, şəxsi istifadə üçün pulsuz
+Remote support, also used by scammers	Uzaqdan dəstək, fırıldaqçılar da istifadə edir
+Remove	Sil
+Remove the apps for	Proqramları kimin üçün silmək
+Removed	Silindi
+Removed from startup	Başlanğıcdan çıxarıldı
+Removes graphics drivers completely	Qrafik drayverlərini tam silir
+Removes many programs at once	Bir çox proqramı birdən silir
+Removes programs and what they leave	Proqramları və qalıqlarını silir
+Removing {0}	{0} silinir
+Removing {0}. If its own window opens, continue there.	{0} silinir. Öz pəncərəsi açılsa, orada davam et.
+Renames many files at once	Bir çox faylın adını birdən dəyişir
+Repairing the Windows image	Windows surəti təmir edilir
+Repairs	Təmirlər
+Repairs 3D meshes	3D torları təmir edir
+Replace	Əvəz et
+Replace {0}?	{0} əvəz edilsin?
+Replaces	Əvəz edir
+Replaces the Start menu	Start menyusunu əvəz edir
+Reports bugs to Microsoft	Xətaları Microsoft-a bildirir
+Reset Windows Update	Windows Update-i sıfırla
+Reset the firewall rules	Firewall qaydalarını sıfırla
+Reset the network	Şəbəkəni sıfırla
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Winsock və TCP/IP-ni sıfırlayır, sistem proksisini silir və DNS keşini təmizləyir. Köhnə şəbəkə parametrləri əvvəlcə fayla saxlanılır.
+Resizes and moves partitions	Bölmələrin ölçüsünü və yerini dəyişir
+Resource Monitor	Resurs monitoru
+Responsiveness	Cavabdehlik
+Restart	Yenidən başlat
+Restart Explorer	Explorer-i yenidən başlat
+Restart into advanced startup?	Qabaqcıl başlanğıca yenidən başladılsın?
+Restart into the BIOS?	BIOS-a yenidən başladılsın?
+Restart the PC for some of these.	Bunların bəziləri üçün kompüteri yenidən başlat.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Təhlükəsiz rejim, başlanğıc təmiri və USB yükləməsi olan mavi menyuya yenidən başladır
+Restore	Bərpa et
+Restore point	Bərpa nöqtəsi
+Restore the network	Şəbəkəni bərpa et
+Restore {0} setting?|Restore {0} settings?	{0} parametr bərpa edilsin?
+Retired 3D drawing app	İstifadədən çıxmış 3D rəsm proqramı
+Retired VR platform	İstifadədən çıxmış VR platforması
+Retired contact list	İstifadədən çıxmış əlaqə siyahısı
+Retired developer dashboard	İstifadədən çıxmış tərtibatçı paneli
+Retired mail app	İstifadədən çıxmış poçt proqramı
+Retired maps app	İstifadədən çıxmış xəritə proqramı
+Retired phone link	İstifadədən çıxmış telefon bağlantısı
+Retired voice assistant	İstifadədən çıxmış səsli köməkçi
+Right away	Dərhal
+Right now	Hazırda
+Right-click menu	Sağ klik menyusu
+Right-click menu or open command	Sağ klik menyusu və ya açma əmri
+Risk	Risk
+Risky	Riskli
+Ruby language with build tools	Yığma alətləri ilə Ruby dili
+Rules you or your programs added are removed, programs may ask for permission again.	Sənin və ya proqramlarının əlavə etdiyi qaydalar silinir, proqramlar yenidən icazə istəyə bilər.
+Runs AI models on this PC	Bu kompüterdə süni intellekt modeli işlədir
+Runs AI models on your PC	Kompüterində süni intellekt modeli işlədir
+Runs Android apps	Android proqramları işlədir
+Runs Java programs	Java proqramları işlədir
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Linux alətlərini Windows içində işlədir. WSL 2 üçün Virtual Machine Platform da lazımdır.
+Runs a command when files change	Fayllar dəyişəndə komanda işlədir
+Runs a program shut off from the rest	Proqramı qalanlarından ayrı işlədir
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Windows diskində disk istifadədə ikən chkdsk yoxlaması aparır. Bir şey yalnız Windows-dan kənarda düzələ bilirsə, bunu deyirik və heç nə məcbur edilmir.
+Runs older Java programs	Köhnə Java proqramları işlədir
+Runs saved project commands	Layihənin saxlanmış komandalarını işlədir
+Runs without being installed	Quraşdırılmadan işləyir
+Runtime for widgets	Vidcetlər üçün icra mühiti
+Runtimes	İcra mühitləri
+RustDebloat file	RustDebloat faylı
+RustDebloat hit an unexpected error	RustDebloat gözlənilməz xəta ilə üzləşdi
+RustDebloat is installed	RustDebloat quraşdırıldı
+RustDebloat is uninstalled	RustDebloat silindi
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} çıxıb, səndə {1} var.
+SMB Direct	SMB Direct
+SSH client	SSH müştərisi
+SSH connection	SSH bağlantısı
+SSH on all your devices	Bütün cihazlarda SSH
+SSH server	SSH serveri
+SSH, files and remote windows	SSH, fayllar və uzaq pəncərələr
+Safer JavaScript runtime	Daha təhlükəsiz JavaScript mühiti
+Same package for 32-bit programs	32 bitlik proqramlar üçün eyni paket
+Samsung assistant	Samsung köməkçisi
+Samsung drawing community	Samsung rəsm icması
+Samsung file transfer	Samsung fayl ötürməsi
+Samsung notes app	Samsung qeyd proqramı
+Samsung photos	Samsung şəkilləri
+Samsung promotion	Samsung reklamı
+Samsung smart home	Samsung ağıllı ev
+Save	Saxla
+Save as preset	Hazır dəst kimi saxla
+Save it under another name, the original stays as it is.	Onu başqa adla saxla, orijinal olduğu kimi qalır.
+Save to a file	Fayla saxla
+Saved	Saxlanıldı
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	{0} tarixində saxlanılıb. Ünvanlar, DNS, proksi və HOSTS faylı buna qayıdır. Bunu Tarixçədən geri ala bilərsən.
+Saves anything you can print as a PDF.	Çap edə bildiyin hər şeyi PDF kimi saxlayır.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Bu kompüterin parametrlərini, sildiyin proqramları və siyahıdan onda olanları saxlayır. Faylı təmiz Windows quraşdırmasından sonra və ya başqa kompüterdə aç, bax və tətbiq et.
+Saves videos from the web	Vebdən video saxlayır
+Saves what is installed, and installs what is missing from a saved list	Quraşdırılanları saxlayır və saxlanmış siyahıdan çatışmayanları quraşdırır
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Ünvanlarını, DNS-i, proksini və HOSTS faylını saxlayır və geri qaytarır
+Scan Windows for corruption	Windows-da zədə axtar
+Scan failed	Yoxlama alınmadı
+Scanning this PC	Bu kompüter yoxlanılır
+Scans networks and ports	Şəbəkə və portları skan edir
+Scheduled task	Planlaşdırılmış tapşırıq
+Screen recording and live streaming	Ekran yazma və canlı yayım
+Screenshots and screen recording	Ekran görüntüsü və ekran yazma
+Screenshots with arrows and notes	Ox və qeydlərlə ekran görüntüləri
+Screenshots, recording and quick sharing	Ekran görüntüsü, yazma və tez yükləmə
+Screenshots, ruler and colour picker	Ekran görüntüsü, xətkeş və rəng seçici
+Search	Axtarış
+Search finds less until the index is ready, which can take hours.	İndeks hazır olana qədər axtarış daha az tapır, bu, saatlarla çəkə bilər.
+Search inside TIFF scans	TIFF skanlarının içində axtar
+Searchable command history	Axtarışlı komanda tarixçəsi
+Searches inside files	Faylların içində axtarır
+Searches inside files very fast	Faylların içində çox sürətli axtarır
+Secure Boot	Təhlükəsiz yükləmə
+Security	Təhlükəsizlik
+Select all	Hamısını seç
+Select leftovers	Qalıqları seç
+Select or apply a few things first.	Əvvəlcə bir neçəsini seç və ya tətbiq et.
+Select recommended	Tövsiyə olunanları seç
+Selected	Seçildi
+Sells mobile data plans	Mobil internet paketləri satır
+Sends and tests web requests	Veb sorğuları göndərir və sınayır
+Sends files to your phone over Wi-Fi	Wi-Fi ilə telefona fayl göndərir
+Sends only the changed parts of files to some servers.	Bəzi serverlərə faylların yalnız dəyişən hissələrini göndərir.
+Series and films	Seriallar və filmlər
+Serves websites from this PC.	Bu kompüterdən saytlar yayımlayır.
+Service	Xidmət
+Services	Xidmətlər
+Services and tasks	Xidmətlər və tapşırıqlar
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Bir dəfə qur. Oyna düyməsi oyunu başladır, seçdiyin proqramları dayandırır və oyun bağlananda hər şeyi yerinə qaytarır.
+Set up	Qur
+Sets fan speeds by temperature	Ventilyatorları temperatura görə tənzimləyir
+Sets processor rules for apps	Proqramlara prosessor qaydaları qoyur
+Sets up Audient sound cards	Audient səs kartlarını tənzimləyir
+Sets up Corsair devices	Corsair cihazlarını tənzimləyir
+Sets up Elgato button panels	Elgato düymə panellərini tənzimləyir
+Sets up Elgato cameras	Elgato kameralarını tənzimləyir
+Sets up Focusrite sound cards	Focusrite səs kartlarını tənzimləyir
+Sets up Logitech mice and keyboards	Logitech siçan və klaviaturalarını tənzimləyir
+Sets up NZXT devices	NZXT cihazlarını tənzimləyir
+Sets up YubiKeys	YubiKey açarlarını tənzimləyir
+Sets up mechanical keyboards	Mexaniki klaviaturaları tənzimləyir
+Sets up servers from files	Serverləri fayllardan qurur
+Settings	Parametrlər
+Settings for Logitech G devices	Logitech G cihazları üçün parametrlər
+Settings for Razer devices	Razer cihazları üçün parametrlər
+Settings for SteelSeries devices	SteelSeries cihazları üçün parametrlər
+Settings for each game, and background apps pause while you play	Hər oyun üçün parametrlər, oynadığın müddətdə isə arxa plan proqramları dayanır
+Settings, removed apps and apps from the catalogue	Parametrlər, silinmiş proqramlar və kataloqdakı proqramlar
+Setup packages of updates already installed.	Artıq quraşdırılmış yeniləmələrin quraşdırma paketləri.
+Shader cache	Şeyder keşi
+Shared whiteboard	Ortaq lövhə
+Shares a folder as a web page	Qovluğu veb səhifə kimi göstərir
+Sharp	Kəskin
+Shell Launcher	Shell Launcher
+Shell that works with tables	Cədvəllərlə işləyən örtük
+Short examples for commands	Qısa komanda nümunələri
+Shortcuts	Qısayollar
+Show in folder	Qovluqda göstər
+Shows Linux windows on Windows	Linux pəncərələrini Windows-da göstərir
+Shows a summary of a Git project	Git layihəsinin xülasəsini göstərir
+Shows and blocks each program's connections	Hər proqramın bağlantılarını göstərir və bloklayır
+Shows and controls an Android phone	Android telefonu göstərir və idarə edir
+Shows phone notifications	Telefon bildirişlərini göstərir
+Shows the codes of a YubiKey	YubiKey kodlarını göstərir
+Shows the details of media files	Media fayllarının təfərrüatlarını göstərir
+Shows the difference between two files	İki faylın fərqini göstərir
+Shows the night sky	Gecə səmasını göstərir
+Shows the web traffic of apps	Proqramların veb trafikini göstərir
+Shows web pages inside programs	Proqramların içində veb səhifə göstərir
+Shows what caused a blue screen	Mavi ekranın səbəbini göstərir
+Shows what fills the disk	Diski nəyin doldurduğunu göstərir
+Shows what fills the disk in seconds	Diski nəyin doldurduğunu saniyələrlə göstərir
+Shows what keeps a file locked	Faylı nəyin məşğul etdiyini göstərir
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Yavaş və ya ilişən bağlantının haradan gəldiyini göstərir. Routerin artıq paket itirirsə, problem evdədir, provayderdə yox.
+Shows which app uses the network	Hansı proqramın şəbəkədən istifadə etdiyini göstərir
+Shows which folder is big	Hansı qovluğun böyük olduğunu göstərir
+Shrinks PNG images	PNG şəkillərini kiçildir
+Shrinks image files	Şəkil fayllarını kiçildir
+Side effect	Yan təsir
+Side panel and built-in ad blocker	Yan panel və daxili reklam bloklama
+Sign out and back in for some of these.	Bunların bəziləri üçün çıxıb yenidən gir.
+Sign-in part for old company programs.	Köhnə şirkət proqramları üçün giriş hissəsi.
+Simple TCP/IP services	Sadə TCP/IP xidmətləri
+Simple audio recording	Sadə səs yazma
+Simple browser that blocks trackers	İzləyiciləri bloklayan sadə brauzer
+Simple image editor with layers	Qatları olan sadə şəkil redaktoru
+Simple notes on all your devices	Bütün cihazlarda sadə qeydlər
+Simple sound editor	Sadə səs redaktoru
+Simple video editor	Sadə video redaktoru
+Sites load a little slower the first time.	Saytlar ilk dəfə bir az yavaş yüklənir.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Tez cavab verən serverlə saytlar daha tez açılmağa başlayır. Endirmələr və oyunlardakı ping eyni qalır.
+Size	Ölçü
+Skip the privacy questions	Məxfilik suallarını keç
+Skip this version	Bu versiyanı keç
+Skipped	Keçildi
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	TPM, təhlükəsiz yükləmə və yaddaş yoxlamalarını keçir. Microsoft belə kompüterlərə yeniləmə vəd etmir.
+Small Kubernetes on your PC	Kompüterində kiçik Kubernetes
+Small and simple browser	Kiçik və sadə brauzer
+Small helpers for developers	Proqramçılar üçün kiçik köməkçilər
+Small mods for Windows itself	Windows-un özündə kiçik dəyişikliklər
+Small, plain video player	Kiçik, sadə video pleyeri
+Smooth	Hamar
+Snapping, shaking and Alt+Tab	Yapışdırma, silkələmə və Alt+Tab
+Snipping Tool	Ekran kəsmə aləti
+Some features need a restart, you're told if so.	Bəzi funksiyalar yenidən başlatma istəyir, belə olsa deyəcəyik.
+Some games with anti-cheat want it on.	Hiylə əleyhinə sistemi olan bəzi oyunlar onun açıq olmasını istəyir.
+Some old company programs need it.	Bəzi köhnə şirkət proqramlarına lazımdır.
+Something it depends on couldn't be installed.	Asılı olduğu bir şey quraşdırıla bilmədi.
+Something went wrong	Nəsə səhv getdi
+Sorts and previews fonts	Şriftləri sıralayır və göstərir
+Sorts large photo collections	Böyük foto kolleksiyalarını sıralayır
+Sound	Səs
+Sound Recorder	Səs yazıcısı
+Sound enhancer with an equaliser	Ekvalayzerlə səsi yaxşılaşdırır
+Sound library some games ask for	Bəzi oyunların istədiyi səs kitabxanası
+Sound recording and editing	Səs yazma və redaktə
+Source	Mənbə
+Space bar previews a file	Boşluq düyməsi faylı göstərir
+Speeds up	Sürətləndirir
+Splits and joins PDFs	PDF bölür və birləşdirir
+Splits the terminal into panes	Terminalı panellərə bölür
+Sports	İdman
+Standard and scientific calculator	Adi və elmi kalkulyator
+Start	Start
+Start and search	Start və axtarış
+Start menu layout and where search looks	Start menyusunun düzülüşü və axtarışın hara baxdığı
+Start menu shortcut	Start menyusu qısayolu
+Start over	Yenidən başla
+Start over?	Yenidən başlansın?
+Starting	Başlayır
+Starting {0} {1}	{0} {1} başladılır
+Starts a service that listens on port 80.	80 portunu dinləyən xidmət başladır.
+Starts the Windows time service and gets the time from its server right away.	Windows vaxt xidmətini başladır və saatı dərhal onun serverindən alır.
+Starts the game the same way, without opening RustDebloat.	Oyunu RustDebloat-ı açmadan eyni şəkildə başladır.
+Starts with Windows	Windows ilə başlayır
+Startup	Başlanğıc
+Startup and sign-in	Başlanğıc və giriş
+Startup entry	Başlanğıc qeydi
+Startup folder	Başlanğıc qovluğu
+Startup impact	Başlanğıc təsiri
+Startup impact is up to date	Başlanğıc təsiri yenilənib
+Startup time	Başlama vaxtı
+Startup, services and permissions	Başlanğıc, xidmətlər və icazələr
+Startup, sleep, disk and remote access	Başlanğıc, yuxu, disk və uzaqdan giriş
+Status	Vəziyyət
+Steadies video with gyro data	Giroskop məlumatı ilə videonu sabitləşdirir
+Steam game	Steam oyunu
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam-in silmə proqramı quraşdırılmış {0} oyunu da silir. Buludda olmayan yaddaşlar da onlarla gedir.
+Sticky Notes	Yapışqan qeydlər
+Stop after this one	Bundan sonra dayan
+Stop protecting	Qorumanı dayandır
+Stop waiting	Gözləməyi dayandır
+Stopping after this one	Bundan sonra dayanır
+Stops the print service, deletes the waiting documents and starts it again.	Çap xidmətini dayandırır, gözləyən sənədləri silir və yenidən başladır.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Yeniləmə xidmətlərini dayandırır, endirmə və imza qovluqlarını kənara qoyur, sonra xidmətləri yenidən başladır. Windows hər iki qovluğu yenidən yaradır.
+Store	Store
+Store app	Store proqramı
+Store apps	Store proqramları
+Streams games from another PC	Başqa kompüterdən oyun yayımlayır
+Streams music	Onlayn musiqi
+Streams music from free sources	Pulsuz mənbələrdən musiqi
+Streams music in high quality	Yüksək keyfiyyətli onlayn musiqi
+Streams your own films at home	Filmlərin evdəki hər ekranda
+Strong	Güclü
+Studio tool for 2D animation	2D animasiya üçün studiya aləti
+Subversion in the right-click menu	Sağ klik menyusunda Subversion
+Suggested for removal	Silmək üçün təklif olunur
+Suggested for this PC	Bu kompüter üçün təkliflər
+Suggestions for this PC, picked from its hardware and what you use	Avadanlığına və istifadə etdiklərinə görə seçilmiş, bu kompüter üçün təkliflər
+Surface device settings	Surface cihaz parametrləri
+Switches between Node.js versions	Node.js versiyalarını dəyişir
+Switches between tool versions	Alət versiyalarını dəyişir
+Switches light and dark by the hour	Açıq və tünd mövzunu saata görə dəyişir
+Switches speakers with a shortcut	Dinamikləri klaviatura qısayolu ilə dəyişir
+Synchronise the clock	Saatı sinxronlaşdır
+Syncs files with a company server. No use at home.	Faylları şirkət serveri ilə sinxronlaşdırır. Evdə lazım deyil.
+Syncs folders between devices without a cloud	Qovluqları buludsuz cihazlar arasında sinxronlaşdırır
+Syncs with your own server	Öz serverinlə sinxronlaşdırır
+Sysmon	Sysmon
+System	Sistem
+System Information	Sistem məlumatı
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Əvəz edilmiş sistem faylları. DISM istifadə edir, 5-20 dəqiqə çəkir.
+System monitor in the terminal	Terminalda sistem nəzarəti
+System properties	Sistem xüsusiyyətləri
+System registry	Sistem reyestri
+System registry, 32-bit	Sistem reyestri, 32 bit
+TFTP client	TFTP müştərisi
+Tabs live in a side bar with spaces	Yanda vərəqlər, sahələrlə
+Tabs, panels and shortcuts are all adjustable	Tam öz zövqünə uyğun vərəq, panel və düymələr
+Takes	Müddət
+Takes about a minute. Last one: {0}	Təxminən bir dəqiqə çəkir. Sonuncu: {0}
+Takes about a minute. Settings can be undone without it.	Təxminən bir dəqiqə çəkir. Parametrlər onsuz da geri alına bilər.
+Takes effect	Qüvvəyə minir
+Task Manager with far more detail	Daha çox təfərrüatlı tapşırıq meneceri
+Task automation	Tapşırıqların avtomatlaşdırılması
+Taskbar	Tapşırıq paneli
+Taskbar buttons, windows and notifications	Tapşırıq paneli düymələri, pəncərələr və bildirişlər
+Taskbar shortcut	Tapşırıq paneli qısayolu
+Taskbar, Start and window switcher in Rust	Rust-da tapşırıq paneli, Start və pəncərə dəyişdirici
+Taskbars and wallpapers for several monitors	Bir neçə monitor üçün tapşırıq panelləri və divar kağızları
+Tasks for teams	Komandalar üçün tapşırıqlar
+Teaches programming to children	Uşaqlara proqramlaşdırma öyrədir
+Team chat sorted by topic	Mövzular üzrə komanda söhbəti
+Team chat you can host yourself	Öz serverində komanda söhbəti
+Teams (personal)	Teams (şəxsi)
+Technical details	Texniki təfərrüatlar
+Telegram client with extra options	Əlavə parametrləri olan Telegram proqramı
+Tells you if a Windows update turns something back on.	Windows yeniləməsi bir şeyi yenidən açsa, sənə deyir.
+Telnet client	Telnet müştərisi
+Temperatures, fans and voltages	Temperatur, ventilyator və gərginlik
+Temperatures, voltages and fans	Temperatur, gərginlik və ventilyator
+Temporary files	Müvəqqəti fayllar
+Terminal and files over SSH	SSH ilə terminal və fayllar
+Terminal drawn by the graphics card	Qrafik kartının çəkdiyi terminal
+Terminal editor that works without setup	Terminal redaktoru, qurmadan işləyir
+Terminal with AI and blocks	Süni intellekt və blokları olan terminal
+Terminal with add-ons	Uzantılı terminal
+Terminal with tabs	Vərəqli terminal
+Terminal with tabs and SSH	Vərəqli və SSH-li terminal
+Terminal with tabs and splits	Vərəqli və panelli terminal
+Tessellation	Tesselyasiya
+Test	Sına
+Test again	Yenidən sına
+Tests stability under full load	Tam yükdə sabitliyi sınayır
+Tests the graphics card under full load	Qrafik kartını tam yükdə sınayır
+Tests web APIs	Veb API-ləri sınayır
+Tests web APIs, works offline	Veb API-ləri sınayır, internetsiz işləyir
+Tests your router, the internet and any address you type	Routerini, interneti və yazdığın istənilən ünvanı sınayır
+Text and interface size	Mətn və interfeys ölçüsü
+Text editor	Mətn redaktoru
+Text editor with tabs	Vərəqli mətn redaktoru
+Text editor you can reprogram	Yenidən proqramlaşdıra bildiyin mətn redaktoru
+Texture filtering	Tekstura filtrləməsi
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	Bu kompüterin BIOS-u Windows-dan açıla bilmir. Açılışda göstərilən düymədən istifadə et.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Edge-in silmə proqramı {0} kodu ilə dayandı, Edge hələ də oradadır.
+The ISO is ready	ISO hazırdır
+The NVIDIA driver refused the change (code {0}).	NVIDIA drayveri dəyişikliyi qəbul etmədi (kod {0}).
+The NVIDIA driver wants administrator rights for this.	NVIDIA drayveri bunun üçün administrator hüququ istəyir.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	OneDrive-ın silmə proqramı {0} kodu qaytardı, amma OneDrive hələ də quraşdırılıb.
+The PC has to restart before this can be installed.	Bunu quraşdırmazdan əvvəl kompüter yenidən başlamalıdır.
+The PC restarts 30 seconds after you confirm. Save your work first.	Təsdiqdən 30 saniyə sonra kompüter yenidən başlayır. Əvvəlcə işini yadda saxla.
+The PC restarts in 30 seconds	Kompüter 30 saniyəyə yenidən başlayır
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGet kataloquna çatmaq olmur. Davam edərsə, Funksiyalar və təmir bölməsindəki WinGet-i yenidən quraşdır düyməsindən istifadə et.
+The Windows 10 menu, your own programs and lines you don't need	Windows 10 menyusu, öz proqramların və lazım olmayan sətirlər
+The Windows image is healthy.	Windows surəti sağlamdır.
+The Windows image was repaired.	Windows surəti təmir edildi.
+The administrator part stopped early (code {0}).	Administrator hissəsi erkən dayandı (kod {0}).
+The app loads a little slower the first time.	Proqram ilk dəfə bir az yavaş yüklənir.
+The base for WSL 2 and Android emulators.	WSL 2 və Android emulyatorları üçün baza.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Brauzerin özü gedir. WebView2 qalır, əlfəcinlərin və parolların diskdə qalır.
+The browser that comes with Windows	Windows ilə gələn brauzer
+The built-in Remote Desktop stays	Daxili Uzaq Masaüstü qalır
+The classic music player	Klassik musiqi pleyeri
+The commands mount, showmount and nfsadmin.	mount, showmount və nfsadmin əmrləri.
+The disk is full.	Disk doludur.
+The download address answered with error {0}.	Endirmə ünvanı {0} xətası ilə cavab verdi.
+The download broke off, error {0}. Check the internet connection.	Endirmə kəsildi, xəta {0}. İnternet bağlantısını yoxla.
+The download broke off. Check the internet connection.	Endirmə kəsildi. İnternet bağlantısını yoxla.
+The downloaded archive couldn't be opened.	Endirilmiş arxiv açıla bilmədi.
+The downloaded file didn't pass the security check, so it wasn't opened.	Endirilmiş fayl təhlükəsizlik yoxlamasından keçmədi, ona görə açılmadı.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Endirilmiş fayl yoxlanılan fayl deyil, ona görə açılmadı. Naşir onu elə indi yeniləmiş ola bilər, sonra yenidən cəhd et.
+The driver goes back to how it was before RustDebloat.	Drayver RustDebloat-dan əvvəlki halına qayıdır.
+The driver is set up for speed.	Drayver sürət üçün qurulub.
+The driver is set up for the best picture.	Drayver ən yaxşı görüntü üçün qurulub.
+The driver uses its own values.	Drayver öz dəyərlərini istifadə edir.
+The extras in Edge, Chrome, Brave and Firefox	Edge, Chrome, Brave və Firefox-dakı əlavələr
+The first measurement, from {0}, is replaced by how the PC is now.	{0} tarixli ilk ölçmə kompüterin indiki vəziyyəti ilə əvəz edilir.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Birinci hissə həmişə işləyir. Qalanı oyunu Oyna və ya qısayolla başladanda işləyir və oyun bağlananda bitir.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	{0} qovluğunu administrator yaratmayıb. İçinə bax və sil.
+The game goes first when background apps want the processor too.	Arxa plan proqramları da prosessoru istəyəndə oyun önə keçir.
+The graphics driver didn't answer.	Qrafika drayveri cavab vermədi.
+The graphics driver refused the change (code {0}).	Qrafika drayveri dəyişikliyi qəbul etmədi (kod {0}).
+The group that DirectPlay belongs to.	DirectPlay-in aid olduğu qrup.
+The history is kept, so you can still undo your settings if you install it again.	Tarixçə saxlanılır, ona görə yenidən quraşdırsan, parametrlərini yenə geri ala bilərsən.
+The leftover record is damaged	Qalıq qeydi zədəlidir
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Siyahı boşaldılır. Parametrlərin olduğu kimi qalır və onları öz səhifələrində yenə geri ala bilərsən.
+The list opens by itself in a few seconds.	Siyahı bir neçə saniyəyə özü açılır.
+The most customizable file manager	Ən çox parametri olan fayl meneceri
+The most frames a game may draw per second	Oyunun saniyədə çəkə biləcəyi ən çox kadr
+The most widely used browser	Ən çox istifadə olunan brauzer
+The new ISO file isn't complete.	Yeni ISO faylı tam deyil.
+The newest Node.js	Ən yeni Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Ən yeni buraxılış layihə səhifəsindən endirilir, oradakı yoxlama cəmi ilə müqayisə edilir və başladılır.
+The newest versions are installed. Installing means you accept each app's licence terms.	Ən yeni versiyalar quraşdırılır. Quraşdırmaqla hər proqramın lisenziya şərtlərini qəbul edirsən.
+The old F8 menu, registry backup, restart into the BIOS	Köhnə F8 menyusu, reyestr ehtiyat nüsxəsi, BIOS-a yenidən başlatma
+The old page for printers and connected devices	Printerlər və qoşulu cihazlar üçün köhnə səhifə
+The old player from Windows 7. Some games open their videos with it.	Windows 7-nin köhnə pleyeri. Bəzi oyunlar videolarını onunla açır.
+The old script editor. No longer developed.	Köhnə skript redaktoru. Artıq inkişaf etdirilmir.
+The old settings window with every classic page	Bütün klassik səhifələri olan köhnə parametrlər pəncərəsi
+The old uninstall list	Köhnə silmə siyahısı
+The open source base of Chrome	Chrome-un açıq əsası
+The part of the NFS client that connects drives.	NFS müştərisinin diskləri qoşan hissəsi.
+The plan file changed after permission was given, stopped for safety.	İcazə veriləndən sonra plan faylı dəyişdi, təhlükəsizlik üçün dayandırıldı.
+The program is open. Close it and try again.	Proqram açıqdır. Bağla və yenidən cəhd et.
+The program is open. Close it before removing.	Proqram açıqdır. Silməzdən əvvəl bağla.
+The program is open. It is skipped unless you close it.	Proqram açıqdır. Bağlamasan, keçiləcək.
+The program no longer appears to be installed.	Proqram artıq quraşdırılmış görünmür.
+The program stays, it just won't start with Windows.	Proqram qalır, sadəcə Windows ilə başlamır.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Naşir bu versiyanı çıxarıb, WinGet isə yenisini hələ tanımır. Bir neçə gündən sonra yenidən cəhd et.
+The same as Suggested for this PC on Home	Ana səhifədəki Bu kompüter üçün təkliflər ilə eynidir
+The settings you applied stay as they are. To turn them back, undo them in History first.	Tətbiq etdiyin parametrlər olduğu kimi qalır. Geri qaytarmaq üçün əvvəlcə onları Tarixçədə geri al.
+The ssh and scp commands for connecting to servers.	Serverlərə qoşulmaq üçün ssh və scp əmrləri.
+The sync app goes. Your OneDrive folder and its files stay.	Sinxronlaşdırma proqramı gedir. OneDrive qovluğun və faylları qalır.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Silmə proqramı {0} kodu ilə bağlandı, amma proqram hələ də quraşdırılıb. Sən ləğv etməmisənsə, proqramı bağla və yenidən cəhd et.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Silmə proqramı 10 dəqiqəyə bitmədi, hələ də işləyə bilər.
+The uninstaller said it was done but Edge is still there.	Silmə proqramı bitdiyini dedi, amma Edge hələ də oradadır.
+The update history list in Settings starts empty. Installed updates stay.	Parametrlərdəki yeniləmə tarixçəsi boş başlayır. Quraşdırılmış yeniləmələr qalır.
+The whole folder goes to the Recycle Bin: {0}	Bütün qovluq Zibil qutusuna gedir: {0}
+Then you pick which of its leftovers to delete.	Sonra hansı qalıqlarının silinəcəyini seçirsən.
+There is no NVIDIA driver on this PC.	Bu kompüterdə NVIDIA drayveri yoxdur.
+There is no internet connection.	İnternet bağlantısı yoxdur.
+There is no version of it for this PC.	Bu kompüter üçün versiyası yoxdur.
+There isn't enough memory.	Yaddaş çatmır.
+They are answered with no.	Onlara xeyr cavabı verilir.
+Things that interrupt games or affect frame rate	Oyunları kəsən və ya kadr sayına təsir edən şeylər
+This PC	Bu Kompüter
+This doesn't bring back removed apps.	Bu, silinmiş proqramları geri qaytarmır.
+This isn't a RustDebloat file.	Bu, RustDebloat faylı deyil.
+This isn't a Windows 10 or 11 install ISO.	Bu, Windows 10 və ya 11 quraşdırma ISO-su deyil.
+This isn't a network backup of RustDebloat.	Bu, RustDebloat şəbəkə ehtiyat nüsxəsi deyil.
+This isn't a program list of RustDebloat.	Bu, RustDebloat proqram siyahısı deyil.
+This name is already in the list.	Bu ad artıq siyahıdadır.
+This program can't be added.	Bu proqram əlavə edilə bilmir.
+This wasn't set with RustDebloat, so it stays.	Bu, RustDebloat ilə qurulmayıb, ona görə qalır.
+Thumbnail cache	Kiçik şəkil keşi
+Thunderbird with extra fixes	Əlavə düzəlişləri olan Thunderbird
+Tiles windows by itself	Pəncərələri özü yan-yana düzür
+Tiling window manager by shortcut	Pəncərələri klaviatura qısayolları ilə düzür
+Time zone and internet time	Saat qurşağı və internet vaxtı
+Timed out	Vaxt bitdi
+Tiny and quick PDF reader	Balaca və sürətli PDF oxuyucusu
+Tips	Məsləhətlər
+To be deleted from disk	Diskdən silinəcək
+To-do list	Görüləcək işlər siyahısı
+To-do list on all your devices	Bütün cihazlarda görüləcək işlər siyahısı
+To-do list with time tracking	Vaxt ölçən görüləcək işlər siyahısı
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Sabahkı Chrome, qeyri-sabit ola bilər
+Tools	Alətlər
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Alətlər: DNS sürəti, ping, HOSTS faylı, şəbəkə ehtiyat nüsxəsi, proqram siyahısı və Windows ISO
+Tor Browser's protection without the Tor network	Tor şəbəkəsi olmadan Tor Browser qoruması
+Torrent client with add-ons	Uzantılı torrent proqramı
+Torrent client without ads	Reklamsız torrent proqramı
+Traffic priorities for server network cards.	Server şəbəkə kartları üçün trafik prioritetləri.
+Translates selected text and screenshots	Seçilmiş mətni və ekran görüntülərini tərcümə edir
+Translates text	Mətn tərcümə edir
+Translator	Tərcüməçi
+Travel	Səyahət
+Try again	Yenidən cəhd et
+Tunes laptop processors	Noutbuk prosessorlarını tənzimləyir
+Turn off	Bağla
+Turn off again	Yenidən bağla
+Turn off full screen optimisations	Tam ekran optimallaşdırmalarını bağla
+Turn off {0}	{0} bağla
+Turn off {0} feature|Turn off {0} features	{0} funksiyanı bağla
+Turn off {0} program|Turn off {0} programs	{0} proqramı bağla
+Turn on	Aç
+Turn on {0}	{0} aç
+Turn on {0} feature|Turn on {0} features	{0} funksiyanı aç
+Turn on {0} program|Turn on {0} programs	{0} proqramı aç
+Turned back on: {0}	Yenidən açıldı: {0}
+Turning off	Bağlanır
+Turning on	Açılır
+Turning the watch off	İzləmə bağlanır
+Turning the watch on	İzləmə açılır
+Turns in-game chat into text	Oyun içi söhbəti mətnə çevirir
+Turns off ads and telemetry, nothing you use daily goes missing.	Reklamları və telemetriyanı bağlayır, hər gün istifadə etdiyin heç nə itmir.
+Turns off interruptions, recording and background work during games.	Oyun zamanı kəsintiləri, yazmanı və arxa plan işini bağlayır.
+Turns speech into text on your PC	Danışığı kompüterində mətnə çevirir
+Twitch chat client	Twitch söhbət proqramı
+Two-step codes with a backup	Ehtiyat nüsxəli iki addımlı giriş kodları
+Type	Növ
+Type a site name, or an address and a name.	Sayt adı və ya ünvan və ad yaz.
+Type the address in numbers, for example 9.9.9.9.	Ünvanı rəqəmlə yaz, məsələn 9.9.9.9.
+Types long text from a short word	Qısa sözdən uzun mətn yazır
+Types saved texts for you	Saxlanmış mətnləri sənin yerinə yazır
+Types what you say	Dediyini yazır
+Undo	Geri al
+Undo all	Hamısını geri al
+Undo {0} setting|Undo {0} settings	{0} parametri geri al
+Undo: {0}	Geri al: {0}
+Undoing	Geri alınır
+Undone	Geri alındı
+Unexpected location	Gözlənilməz yer
+Unexpected location, left alone: {0}	Gözlənilməz yer, toxunulmadı: {0}
+Unexpected uninstall command: {0}	Gözlənilməz silmə əmri: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Sil
+Uninstall RustDebloat	RustDebloat-ı sil
+Uninstall apps	Proqramları sil
+Uninstall {0}	{0} sil
+Uninstall {0} app|Uninstall {0} apps	{0} proqramı sil
+Uninstaller	Silmə proqramı
+Uninstaller is outside Program Files: {0}	Silmə proqramı Program Files-dan kənardadır: {0}
+Uninstaller isn't where expected: {0}	Silmə proqramı gözlənilən yerdə deyil: {0}
+Uninstalling	Silinir
+Unity game engine versions	Unity oyun mühərrikinin versiyaları
+Unix and Linux computers print through this PC.	Unix və Linux kompüterləri bu kompüter vasitəsilə çap edir.
+Unknown	Naməlum
+Unknown cleanup	Naməlum təmizləmə
+Unknown program: {0}	Naməlum proqram: {0}
+Unlimited	Limitsiz
+Unselect all	Bütün seçimi ləğv et
+Unselect leftovers	Qalıqların seçimini ləğv et
+Update	Yenilə
+Update RustDebloat to {0}	RustDebloat-ı {0} versiyasına yenilə
+Update available	Yeniləmə var
+Update to {0}	{0} versiyasına yenilə
+Update watch	Yeniləmə izləməsi
+Update {0}	{0} yenilə
+Update {0} app|Update {0} apps	{0} proqramı yenilə
+Updates	Yeniləmələr
+Updates drivers on Dell PCs	Dell kompüterlərində drayverləri yeniləyir
+Updates drivers on Lenovo PCs	Lenovo kompüterlərində drayverləri yeniləyir
+Updates kept to send to other PCs.	Başqa kompüterlərə göndərmək üçün saxlanan yeniləmələr.
+Updating RustDebloat	RustDebloat yenilənir
+Updating apps	Proqramlar yenilənir
+Updating {0}	{0} yenilənir
+Use the fast graphics card	Sürətli qrafik kartından istifadə et
+Use the same switch, or Undo in History.	Eyni açardan və ya Tarixçədəki Geri al düyməsindən istifadə et.
+Use this DNS	Bu DNS-dən istifadə et
+Used by Git for very large repositories.	Git çox böyük depolar üçün istifadə edir.
+Used to load firmware onto routers.	Routerlərə proqram təminatı yükləmək üçün istifadə olunur.
+User accounts	İstifadəçi hesabları
+User registry	İstifadəçi reyestri
+VPN	VPN
+VPN client of AirVPN	AirVPN üçün VPN proqramı
+VPN on your own server	Öz serverində VPN
+VPN with a free plan	Pulsuz planı olan VPN
+VPN without an account	Hesabsız VPN
+VPN without an e-mail address	E-poçt ünvanı istəməyən VPN
+VS Code without Microsoft telemetry	Microsoft telemetriyası olmayan VS Code
+VS Code-based editor with AI	VS Code əsaslı süni intellektli redaktor
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorant-ın hiylə əleyhinə sistemi. Bu bağlı olsa, oyun başlamaya bilər.
+Values it changes	Dəyişdiyi dəyərlər
+Values restored by undo	Geri alma ilə qaytarılan dəyərlər
+Values that will change	Dəyişəcək dəyərlər
+Vector animation	Vektor animasiyası
+Vector drawing	Vektor rəsmi
+Version	Versiya
+Version control	Versiya nəzarəti
+Version control that works with Git	Git ilə işləyən versiya nəzarəti
+Version {0}	Versiya {0}
+Version {0}, you have {1}	Versiya {0}, səndə {1} var
+Very fast Python package manager	Çox sürətli Python paket meneceri
+Very fast image viewer	Çox sürətli şəkil baxıcısı
+Very fast text editor	Çox sürətli mətn redaktoru
+Very large	Çox böyük
+Video	Video
+Video editor	Video redaktoru
+Video meetings	Video görüşlər
+Video meetings without an account	Hesabsız video görüşlər
+Video player	Video pleyer
+Video player driven by the keyboard	Klaviatura ilə idarə olunan video pleyer
+Video player that remembers every setting	Hər parametri yadda saxlayan video pleyer
+Video player with many settings	Çoxlu parametri olan video pleyer
+Videos	Videolar
+Views and edits databases	Verilənlər bazalarına baxmaq və redaktə etmək
+Views and sorts almost every image format	Demək olar hər şəkli göstərir və sıralayır
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Fayllardan virtual maşınlar
+Virtual machines from the command line	Komanda sətrindən virtual maşınlar
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox və VMware yavaşlayır və bəzi hiylə əleyhinə sistemlər şikayət edir.
+VirtualBox and VMware get slower while it's on.	Açıq olanda VirtualBox və VMware yavaşlayır.
+Virtualization	Virtuallaşdırma
+Voice servers with low delay	Az gecikməli səs serverləri
+Voice, text and screen sharing with friends	Dostlarla səs, mətn və ekran paylaşma
+Voicemeeter with the most channels	Ən çox kanalı olan Voicemeeter
+Volume for each program from the tray	Saatın yanından hər proqramın səsi
+WMIC command	WMIC əmri
+Waiting	Gözlənilir
+Waiting for the Windows permission prompt	Windows-un icazə sorğusu gözlənilir
+WannaCry spread through this. Turn it off again once you're done.	WannaCry bunun vasitəsilə yayılmışdı. İşin bitəndə yenidən bağla.
+Warmer screen colours at night	Gecə daha isti ekran rəngləri
+Watch films in sync with friends	Dostlarla eyni anda filmlər
+Watch is off	İzləmə bağlıdır
+Watch is on	İzləmə açıqdır
+Watches the health of drives	Disklərin sağlamlığını izləyir
+Weather	Hava
+Web server (IIS)	Veb server (IIS)
+Web-based mail with ads	Reklamlı veb poçt
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	Deyəsən WebView2 də yoxdur. Bəzi proqramlar açılmasa, onu microsoft.com-dan yenidən quraşdır.
+Webcam app	Veb kamera proqramı
+What Windows and Microsoft apps collect about you	Windows və Microsoft proqramlarının sənin haqqında topladıqları
+What it does	Nə edir
+What it's for	Nə üçündür
+What this PC's BIOS is set to, and a restart straight into it	Bu kompüterin BIOS-u necə qurulub və birbaşa ona yenidən başlatma
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Seçdiyin Zibil qutusuna gedir, onu boşaldanda yer açılır.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Burada olanlar heç vaxt seçilmir, silinmir və ya dəyişdirilmir, təmizləmə də bu qovluqlara toxunmur. Əlavə etmək üçün proqramın və ya parametrin təfərrüatında Qoru düyməsini aç. Proqramların öz silmə proqramı bu siyahını tanımır.
+What's new	Yeniliklər
+When GitHub is busy, you see when to try again and new versions are still found	GitHub məşğul olanda nə vaxt yenidən cəhd edəcəyini görürsən və yeni versiyalar yenə tapılır
+When and how updates arrive	Yeniləmələrin nə vaxt və necə gəldiyi
+When removed	Silinəndə
+When turned off	Bağlananda
+When turned on	Açılanda
+Whether frames wait for the screen	Kadrların ekranı gözləyib-gözləmədiyi
+Whether the card may slow down during a game	Oyun zamanı kartın yavaşlaya bilib-bilmədiyi
+Which program uses the CPU, disk and network	Hansı proqramın CPU, disk və şəbəkəni istifadə etdiyi
+While you play	Oynadığın müddətdə
+Whiteboard for teaching	Dərslər üçün lövhə
+Whole Windows shell in Rust: taskbar, files, search	Rust-da bütün Windows örtüyü: tapşırıq paneli, fayllar, axtarış
+Widget content	Vidcet məzmunu
+Widget panel	Vidcet paneli
+Widget platform	Vidcet platforması
+Widgets	Vidcetlər
+Wikipedia without internet	İnternetsiz Vikipediya
+Will be applied	Tətbiq ediləcək
+Will be cleaned	Təmizlənəcək
+Will be installed	Quraşdırılacaq
+Will be removed	Silinəcək
+Will be removed from startup	Başlanğıcdan çıxarılacaq
+Will be turned off	Bağlanacaq
+Will be turned on	Açılacaq
+Will be undone	Geri alınacaq
+Will be updated	Yenilənəcək
+Win+G panel and clip recording	Win+G paneli və klip yazma
+Win+Shift+S relies on it	Win+Shift+S buna söykənir
+WinGet isn't on this PC	WinGet bu kompüterdə yoxdur
+WinGet isn't on this PC.	WinGet bu kompüterdə yoxdur.
+WinGet stopped with error {0}.	WinGet {0} xətası ilə dayandı.
+WinGet, Microsoft's app catalogue	WinGet, Microsoft-un proqram kataloqu
+Window for Git	Git üçün pəncərə
+Window for Kubernetes	Kubernetes üçün pəncərə
+Window for MongoDB	MongoDB üçün pəncərə
+Window for MySQL	MySQL üçün pəncərə
+Window for Neovim with smooth scrolling	Axıcı sürüşdürməli Neovim pəncərəsi
+Window for PostgreSQL	PostgreSQL üçün pəncərə
+Window for Syncthing	Syncthing üçün pəncərə
+Window for WinGet and other package managers	WinGet və digər paket menecerləri üçün pəncərə
+Window for yt-dlp	yt-dlp üçün pəncərə
+Window layouts, colour picker, key remapping	Pəncərə düzülüşləri, rəng seçici, düymə dəyişmə
+Windows 10 look	Windows 10 görünüşü
+Windows 10 or 11 ISO	Windows 10 və ya 11 ISO
+Windows Firewall	Windows Firewall
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Köhnə Windows Media Player
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Linux üçün Windows alt sistemi (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows ona lazım olan faylları endirə bilmədi. İnternet bağlantısını və Windows Update-in bağlı olmadığını yoxla.
+Windows couldn't open this ISO file.	Windows bu ISO faylını aça bilmədi.
+Windows default: {0}	Windows standartı: {0}
+Windows didn't accept the change	Windows dəyişikliyi qəbul etmədi
+Windows didn't list its features.	Windows funksiyalarının siyahısını vermədi.
+Windows didn't remove it	Windows onu silmədi
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows şəxsi qovluqlarının harada olduğunu demədi, ona görə heç nə silinmədi.
+Windows doesn't allow this account name.	Windows bu hesab adına icazə vermir.
+Windows doesn't start the game on the power saving one.	Windows oyunu qənaətcil kartda başlatmır.
+Windows feature	Windows funksiyası
+Windows forgets the site addresses it remembered and asks for them again.	Windows yadda saxladığı sayt ünvanlarını unudur və yenidən soruşur.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows hələ giriş ölçməyib. Kompüteri yenidən başlat və yenə cəhd et.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows daha az sualla quraşdırılır və ilk girişdə artıq hazır olur.
+Windows introduction	Windows tanıtımı
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows reyestrin nüsxəsini yenidən System32\config\RegBack qovluğunda saxlayır. 2018-dən bəri standart olaraq bağlıdır.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows DNS-dən soruşmazdan əvvəl bura baxır. Bloklamaq üçün sayt və ya ünvan və ad yaz.
+Windows may ask for permission again for some of them.	Windows onların bəziləri üçün yenidən icazə istəyə bilər.
+Windows may download the files it needs from Windows Update.	Windows lazım olan faylları Windows Update-dən endirə bilər.
+Windows music and video player	Windows musiqi və video pleyeri
+Windows search reads the text in scanned fax and TIFF files.	Windows axtarışı skan edilmiş faks və TIFF fayllarındakı mətni oxuyur.
+Windows settings	Windows parametrləri
+Windows startup	Windows başlanğıcı
+Windows temp folder	Windows temp qovluğu
+Windows throws the index away and builds it again in the background.	Windows indeksi atır və arxa planda yenidən qurur.
+Windows troubleshooters use it	Windows problem həllediciləri istifadə edir
+Windows turned these back on: {0}.	Windows bunları yenidən açıb: {0}.
+Windows will ask for permission once.	Windows bir dəfə icazə istəyəcək.
+With side effects	Yan təsirli
+Without it Minecraft and Game Pass games won't open	Onsuz Minecraft və Game Pass oyunları açılmır
+Without it games with Xbox sign-in can't open invites	Onsuz Xbox girişli oyunlar dəvətləri aça bilmir
+Won't work without it: {0}.	Bunsuz işləməyəcək: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, lisenziya lazımdır
+Work Folders	İş Qovluqları
+Work and personal meetings	İş və şəxsi görüşlər
+Works on several Git branches at once	Eyni anda bir neçə Git budağında işləyir
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Formatdan və ya şəbəkə parametrlərini sınamazdan əvvəl etməyə dəyər ki, onları yenidən yazmayasan.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Onu USB diskə yaz və kompüteri həmin diskdən başlat. Quraşdırma yalnız orada seçdiyin diski silir.
+Writes change lists from Git	Git-dən dəyişiklik siyahısı yazır
+Writes every program start and connection to the event log.	Hər proqram başlanğıcını və bağlantını hadisə jurnalına yazır.
+Writes images to USB and SD cards	Disk surətlərini USB və SD kartlara yazır
+Writes sheet music	Not yazır
+Writes systems for Raspberry Pi	Raspberry Pi üçün sistem yazır
+Writing for studies and research	Məktəb və tədqiqat üçün yazı
+Written in Rust	Rust ilə yazılıb
+XMPP chat client	XMPP söhbət proqramı
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox oyunları quraşdırılıb: Xbox proqramları və xidmətləri qalır
+Xbox in-game overlay	Xbox oyun içi qatı
+Xbox in-game windows	Xbox oyun içi pəncərələri
+Xbox sign-in	Xbox girişi
+Xbox speech to text	Xbox nitqi mətnə çevirmə
+Yes	Bəli
+You added this game	Bu oyunu sən əlavə etmisən
+You already have a preset with this name.	Bu adda hazır dəstin artıq var.
+You can change it later in Options.	Bunu sonra Seçimlərdə dəyişə bilərsən.
+You can find it in the Start menu. It tells you when a new version is out.	Onu Start menyusunda tapa bilərsən. Yeni versiya çıxanda sənə deyir.
+You cancelled it, or permission wasn't given.	Ləğv etdin və ya icazə verilmədi.
+You cancelled, the program is still installed.	Ləğv etdin, proqram hələ də quraşdırılıb.
+You have Xbox games installed, they need this.	Quraşdırılmış Xbox oyunların var, onlara bu lazımdır.
+You have a printer set up, it would stop printing.	Qurulmuş printerin var, o, çapı dayandırardı.
+You have the newest version.	Ən yeni versiya səndədir.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Səndə {0} var. Yenisi GitHub-dan endirilir, oradakı yoxlama cəmi ilə müqayisə edilir və bunun yerinə açılır.
+You play games: the gaming settings are in	Oyun oynayırsan: oyun parametrləri daxildir
+You stopped it. The rest wasn't installed.	Sən dayandırdın. Qalanı quraşdırılmadı.
+You stopped waiting, the uninstaller may still be running.	Gözləməyi dayandırdın, silmə proqramı hələ də işləyə bilər.
+YouTube Music in its own window	Öz pəncərəsində YouTube Music
+YouTube without ads or an account	Reklamsız və hesabsız YouTube
+Your DNS	Sənin DNS-in
+Your HOSTS file is a very long list. Edit it in Notepad instead.	HOSTS faylın çox uzun siyahıdır. Onu Notepad-də redaktə et.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Ünvanların, DNS, proksi və HOSTS faylı bir fayla yazılır. Onları geri qaytarmaq üçün sonra burada aç.
+Your devices in one private network	Cihazların bir şəxsi şəbəkədə
+Your files are no longer backed up to the cloud.	Faylların artıq buluda ehtiyat nüsxələnmir.
+Your files are still there: {0}	Faylların hələ də oradadır: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	İstehsalçın bunu Windows-dan etməyin yolunu sənədləşdirmir. Məcbur etmək açılmayan kompüter qoya bilər, ona görə RustDebloat yalnız oxuyur.
+Your own	Səninkilər
+Your own film library on every device	Filmlərin istənilən cihazda
+Your own plan comes back when the game closes.	Oyun bağlananda öz planın qayıdır.
+Your own programs in the menu	Menyuda öz proqramların
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Sağ klik menyusunda öz proqramların. Windows 11-də klassik menyunu istifadə etmirsənsə, onlar Daha çox seçim göstər altındadır.
+Your own shortcuts and small scripts	Öz klaviatura qısayolların və kiçik skriptlər
+Your preset, {0}	Hazır dəstin, {0}
+Your router	Routerin
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	{0} qovluğun OneDrive içindədir. Faylların yerinə qayıtması üçün əvvəlcə OneDrive parametrlərində ehtiyat nüsxələməni dayandır.
+Zig language	Zig dili
+Zooms and draws during presentations	Təqdimat zamanı böyüdür və çəkir
+adb and fastboot for Android	Android üçün adb və fastboot
+already {0}	artıq {0}
+and {0} more	və daha {0}
+automatic	avtomatik
+checking	yoxlanılır
+delayed	gecikdirilib
+disk cleanup	disk təmizləməsi
+driver default	drayver standartı
+empty	boş
+example.com, or 192.168.1.5 nas	example.com, və ya 192.168.1.5 nas
+high	yüksək
+jitter {0}	jitter {0}
+low	aşağı
+manual	əl ilə
+measuring	ölçülür
+medium	orta
+no answer	cavab yoxdur
+none	yoxdur
+not noticeable	hiss olunmur
+not on this PC	bu kompüterdə yoxdur
+not open	açıq deyil
+not with this tool	bu alətlə yox
+off	bağlı
+on	açıq
+pauses {0} app|pauses {0} apps	{0} proqramı dayandırır
+since {0}	{0} tarixindən
+system	sistem
+the name doesn't match the program, look inside first	ad proqrama uyğun gəlmir, əvvəlcə içinə bax
+this may be the only copy of your data	bu, məlumatlarının tək nüsxəsi ola bilər
+unreadable	oxunmur
+was {0}	{0} idi
+your game saves may be here	oyun yaddaşların burada ola bilər
+{0} (file missing)	{0} (fayl yoxdur)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {2} MT/s sürətində {1} çubuq
+{0} Windows feature|{0} Windows features	{0} Windows funksiyası
+{0} and {1} more	{0} və daha {1}
+{0} app installed|{0} apps installed	{0} proqram quraşdırıldı
+{0} app to install|{0} apps to install	quraşdırılacaq {0} proqram
+{0} app to remove|{0} apps to remove	silinəcək {0} proqram
+{0} app to update|{0} apps to update	yenilənəcək {0} proqram
+{0} app uninstalled|{0} apps uninstalled	{0} proqram silindi
+{0} app updated|{0} apps updated	{0} proqram yeniləndi
+{0} applied	{0} tətbiq edilib
+{0} apps, {1} on this PC	{0} proqram, {1} bu kompüterdə
+{0} app|{0} apps	{0} proqram
+{0} can be freed: {1}	{0} boşaldıla bilər: {1}
+{0} can't be removed right now	{0} hazırda silinə bilmir
+{0} change made|{0} changes made	{0} dəyişiklik edildi
+{0} change|{0} changes	{0} dəyişiklik
+{0} cleanup	{0} təmizləməsi
+{0} document deleted|{0} documents deleted	{0} sənəd silindi
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} onları biznes kompüterlərində dəyişməyin yolunu sənədləşdirir, amma bu, modelə görə fərqlənir, ona görə RustDebloat yalnız oxuyur.
+{0} done, the rest stopped	{0} hazırdır, qalanı dayandırıldı
+{0} done, {1} failed	{0} hazırdır, {1} alınmadı
+{0} entry|{0} entries	{0} qeyd
+{0} features on	{0} funksiya açıqdır
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fayl silinə bilmədi, başqa proqram istifadə edə bilər.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fayl yalnız buluddadır və bu kompüterdə açılmayacaq. Əvvəlcə qovluğa sağ klikla və “Həmişə bu cihazda saxla” seç və ya onedrive.com-dan endir.
+{0} file type entry|{0} file type entries	{0} fayl növü qeydi
+{0} file|{0} files	{0} fayl
+{0} firewall rule|{0} firewall rules	{0} firewall qaydası
+{0} free	{0} boşdur
+{0} free of {1}	{1} yerdən {0} boşdur
+{0} freed	{0} boşaldıldı
+{0} freed, {1} files in use were left	{0} boşaldıldı, istifadədə olan {1} fayl saxlanıldı
+{0} game|{0} games	{0} oyun
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} üzərində düzəltmək üçün yenidən başlatma istəyən xətalar var. chkdsk {0} /spotfix əmrini administrator kimi işlət.
+{0} installed	{0} quraşdırılıb
+{0} is a link, not safe.	{0} keçiddir, təhlükəsiz deyil.
+{0} is on your protection list, left alone	{0} qoruma siyahındadır, toxunulmadı
+{0} is protected	{0} qorunur
+{0} is set up: printing stays on	{0} qurulub: çap açıq qalır
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} element silindi, {1} Zibil qutusundadır.
+{0} item deleted.|{0} items deleted.	{0} element silindi.
+{0} item selected, {1}|{0} items selected, {1}	{0} element seçildi, {1}
+{0} item selected|{0} items selected	{0} element seçildi
+{0} item under 1 MB|{0} items under 1 MB	1 MB-dan kiçik {0} element
+{0} item|{0} items	{0} element
+{0} left	{0} qalıb
+{0} left nothing behind	{0} geridə heç nə qoymadı
+{0} leftover from the removed programs|{0} leftovers from the removed programs	silinmiş proqramlardan {0} qalıq
+{0} leftovers	{0} qalıqları
+{0} leftovers: {1}	{0} qalıqları: {1}
+{0} line|{0} lines	{0} sətir
+{0} may use it too	{0} da istifadə edə bilər
+{0} min {1} s	{0} dəq {1} san
+{0} moved to the Recycle Bin	{0} Zibil qutusuna köçürüldü
+{0} ms	{0} ms
+{0} of {1}	{0} / {1}
+{0} of {1} changed	{0} / {1} dəyişdirilib
+{0} older lines aren't shown, they stay in the file.	{0} köhnə sətir göstərilmir, onlar faylda qalır.
+{0} on	{0} açıqdır
+{0} on, {1} off	{0} açıq, {1} bağlı
+{0} paused	{0} dayandırılıb
+{0} program is missing|{0} programs are missing	{0} proqram çatışmır
+{0} program turned off|{0} programs turned off	{0} proqram bağlandı
+{0} program turned on|{0} programs turned on	{0} proqram açıldı
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} proqram quraşdırılıb, WinGet onlardan {1} ədədini geri qaytara bilər. Siyahını saxla, formatdan sonra çatışmayanları quraşdırmaq üçün aç.
+{0} programs, was {1}	{0} proqram, {1} idi
+{0} program|{0} programs	{0} proqram
+{0} removed	{0} silindi
+{0} result|{0} results	{0} nəticə
+{0} s	{0} san
+{0} selected	{0} seçildi
+{0} setting applied|{0} settings applied	{0} parametr tətbiq edildi
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} parametr sürət üçün qurula bilər
+{0} setting on|{0} settings on	{0} parametr açıqdır
+{0} setting undone|{0} settings undone	{0} parametr geri alındı
+{0} settings, {1} applied	{0} parametr, {1} tətbiq edilib
+{0} setting|{0} settings	{0} parametr
+{0} startup program|{0} startup programs	{0} başlanğıc proqramı
+{0} value changed|{0} values changed	{0} dəyər dəyişdirildi
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} dəyər seçildi, hələ tətbiq edilməyib
+{0} was skipped because it is open.	{0} açıq olduğu üçün keçildi.
+{0}% lost	{0}% itki
+{0}, in use	{0}, istifadədə
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, son girişdə {1} san CPU vaxtı və {2} disk istifadəsi
+{0}. It goes to Home, next to the ready ones.	{0}. Ana səhifəyə, hazırların yanına düşür.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Faylı təmiz Windows quraşdırmasından sonra və ya başqa kompüterdə aç. Tətbiq edilməzdən əvvəl içindəki hər şeyi görürsən.
+{0}. Windows has no measurement for it.	{0}. Windows-da onun ölçməsi yoxdur.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows bunu yalnız administratorlara göstərir, Başlanğıc təsirini oxu düyməsini bas.
+{0}/s	{0}/san
+{0}: couldn't be backed up, left alone. {1}	{0}: ehtiyat nüsxəsi alına bilmədi, toxunulmadı. {1}
+{0}: done	{0}: hazırdır
+725 apps to install, up from 209, with tabs for design and system tools	Quraşdırıla bilən tətbiqlər 209-dan 725-ə çatdı, dizayn və sistem alətlərinin öz vərəqi var
+32 languages, and the setup asks which one you want	32 dil var və quraşdırma hansını istədiyini soruşur
+A drive that stops answering no longer keeps the window from opening	Cavab verməyən disk artıq pəncərənin açılmasına mane olmur

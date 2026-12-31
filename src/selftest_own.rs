@@ -386,10 +386,10 @@ fn in_every_language(r: &mut Report, s: &mut Stage) {
         s.go(&page);
         s.a.set_focus(Action::Card(Spot::Original(i)));
         s.draw();
-        let room = s.a.frame.regions.iter().find(|b| b.e == Action::Protect).map_or(0.0, |b| b.k.w - 98.0);
-        let texts = ["On your protection list", "Never selected, removed or changed"].map(lang::text);
-        let cut: Vec<&String> = texts.iter().filter(|m| s.a.frame.c.width(m, crate::screens::MEDIUM) > room).collect();
-        r.check(cut.is_empty(), format!("{}: the Protect switch isn't cut off {cut:?}", d.0));
+        let k = s.a.frame.regions.iter().find(|b| b.e == Action::Protect).map(|b| b.k).unwrap_or_default();
+        let m = lang::text("Never selected, removed or changed");
+        let tall = s.a.frame.c.wrapped_height(&m, crate::screens::MEDIUM, k.w - 98.0);
+        r.check(tall + 22.0 <= k.h && tall < 60.0, format!("{}: the Protect switch isn't cut off", d.0));
         s.click(Action::Protect);
         s.shoot(&format!("d-{}-protected", d.0));
         s.a.set_focus(Action::Card(Spot::Original(i)));

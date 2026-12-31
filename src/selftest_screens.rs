@@ -134,6 +134,12 @@ fn choices_fit(r: &mut Report, s: &mut Stage, name: &str) {
     s.draw();
     let place = |s: &Stage, e: Action| s.a.frame.regions.iter().find(|b| b.e == e).map(|b| b.k);
     let mut cut = vec![];
+    for (i, m) in crate::choices::MODES.iter().map(|m| lang::translate(m.1)).enumerate() {
+        let part = place(s, Action::Mode(i)).map_or(0.0, |k| k.w);
+        if s.a.frame.c.width(m, crate::frame::HALF) + 6.0 > part {
+            cut.push(m.into());
+        }
+    }
     for i in 0..s.a.sections.len() {
         let Some(row) = place(s, Action::Card(Spot::Section(i))) else { continue };
         let b = &s.a.sections[i];
@@ -145,10 +151,12 @@ fn choices_fit(r: &mut Report, s: &mut Stage, name: &str) {
                 cut.push(m);
             }
         }
-        for (m, style) in [(id, crate::frame::NAME), (desc, crate::screens::MEDIUM)] {
-            if s.a.frame.c.width(&m, style) > first.x - row.x - 40.0 {
-                cut.push(m);
-            }
+        let room = first.x - row.x - 40.0;
+        if s.a.frame.c.width(&id, crate::frame::NAME) > room {
+            cut.push(id);
+        }
+        if s.a.frame.c.wrapped_height(&desc, crate::screens::MEDIUM, room) + 22.0 > row.h {
+            cut.push(desc);
         }
     }
     r.check(cut.is_empty(), format!("{name} NVIDIA: nothing is cut off {cut:?}"));
@@ -649,8 +657,42 @@ fn langs(r: &mut Report, s: &mut Stage) {
     let id = s.a.item(y).unwrap().id.clone();
     let with_icon = s.a.items.iter().filter(|k| k.image.is_some()).count();
     let count = s.a.items.len();
+    s.go("options");
+    let l = lang::listed();
+    let names: Vec<&str> = l.iter().map(|n| lang::LANGS[*n].1).collect();
+    r.check(names[0].starts_with("Az") && names[22].starts_with("Tü"), format!("the languages are in order {names:?}"));
+    let opened = s.click(Action::Langs) && s.a.all_langs;
+    s.shoot("5-languages");
+    let shown = |s: &Stage, n: usize| s.a.frame.regions.iter().any(|b| b.e == Action::Lang(n));
+    r.check(opened && shown(s, 0) && !shown(s, l[31]), "the list opens at the language in use");
+    s.a.mouse(Some((s.a.frame.regions.iter().find(|b| b.e == Action::Langs).unwrap().k.x + 20.0, 300.0)));
+    s.a.wheel(5000.0);
+    s.draw();
+    r.check(shown(s, l[31]) && s.a.scroll_overview.pos == 0.0, "the wheel moves the list and not the page");
+    s.a.key_down(36, false, false);
+    s.draw();
+    r.check(s.a.frame.focus == Some(Action::Lang(l[0])) && shown(s, l[0]), "Home goes to the first language");
+    s.a.key_down(27, false, false);
+    s.draw();
+    r.check(!s.a.all_langs && s.a.frame.focus == Some(Action::Langs), "Esc closes the list");
+    for key in [13, 40, 13] {
+        s.a.key_down(key, false, false);
+        s.draw();
+    }
+    let after = l[l.iter().position(|n| *n == 0).unwrap() + 1];
+    r.check(!s.a.all_langs && lang::selected() == after, "Enter, down and Enter pick the next language");
+    s.a.perform(Action::Lang(0));
+    s.a.perform(Action::Langs);
+    s.draw();
+    let title = s.a.frame.regions.iter().rfind(|b| b.e == Action::Langs).unwrap().k;
+    s.a.press(title.right() - 40.0, title.bottom() - 10.0);
+    s.a.release(title.right() - 40.0, title.bottom() - 10.0);
+    r.check(!s.a.all_langs && lang::selected() == 0, "a click next to the list closes it");
     for (n, d) in lang::LANGS.iter().enumerate().skip(1) {
         s.go("options");
+        if !s.a.all_langs {
+            r.check(s.click(Action::Langs) && s.a.all_langs, "the languages open");
+        }
         s.a.set_focus(Action::Lang(n));
         r.check(s.click(Action::Lang(n)) && lang::selected() == n, format!("{} gets selected", d.0));
         r.check(
@@ -730,7 +772,7 @@ fn langs(r: &mut Report, s: &mut Stage) {
                 })
                 .flat_map(|k| [k.name.clone(), k.desc.clone(), k.breaks.clone()])
                 .collect();
-        if d.0 == "tr" {
+        if matches!(d.0, "tr" | "az") {
             continue;
         }
         let remaining: Vec<String> = crate::render::WRITTEN.with(|y| {

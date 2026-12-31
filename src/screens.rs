@@ -70,6 +70,13 @@ fn draw_title(fr: &mut Frame, name: &str, sub: &str, x: f32, w: f32) {
 }
 
 pub fn two_lines(fr: &mut Frame, k: Rect, x: f32, w: f32, name: &str, sub: &str) {
+    let tall = if fr.c.width(sub, MEDIUM) > w { fr.c.wrapped_height(sub, MEDIUM, w) } else { 0.0 };
+    if tall > 0.0 && 22.0 + tall <= k.h {
+        let head = k.y + (k.h - 22.0 - tall) / 2.0;
+        fr.c.write(name, NAME, TEXT, rect(x, head, w, 22.0), Align::Leading);
+        fr.c.write_wrapped(sub, MEDIUM, MUTED, x, head + 22.0, w, Align::Leading);
+        return;
+    }
     let head = k.y + (k.h - 42.0) / 2.0;
     fr.c.write(name, NAME, TEXT, rect(x, head, w, 22.0), Align::Leading);
     fr.c.write(sub, MEDIUM, MUTED, rect(x, head + 23.0, w, 19.0), Align::Leading);
@@ -571,6 +578,7 @@ impl Ui {
         let t = self.prefs.clone();
         let watch = self.last.as_ref().is_some_and(|s| s.watch_on);
         let lively = self.smooth;
+        let all_langs = self.all_langs;
         let release = self.release_text();
         let kept = self.protected_rows();
         let fr = &mut self.frame;
@@ -600,9 +608,13 @@ impl Ui {
         };
 
         let (dy, h) = begin(fr, y, c!("Language"), "");
-        let langs: Vec<(&str, Action)> = lang::LANGS.iter().enumerate().map(|(i, d)| (d.1, Action::Lang(i))).collect();
-        let dh = fr.segments(dx, dy, dw, lang::selected(), &langs);
-        finish_up(fr, &mut y, dy + dh, h);
+        let (lw, below) = (dw.min(280.0), (dx, dy + 42.0));
+        let style = if all_langs { ButtonStyle::Selected } else { ButtonStyle::Plain };
+        fr.button(rect(dx, dy, lw, 36.0), "", style, Action::Langs);
+        let name = lang::LANGS[lang::selected()].1;
+        fr.c.write(name, NORMAL, TEXT, rect(dx + 16.0, dy - 0.5, lw - 52.0, 36.0), Align::Leading);
+        fr.c.glyph(if all_langs { '\u{E70E}' } else { '\u{E70D}' }, 1000, MUTED, rect(dx + lw - 34.0, dy, 20.0, 36.0));
+        finish_up(fr, &mut y, dy + 36.0, h);
 
         let (dy, h) = begin(fr, y, c!("Colour theme"), "");
         let number = ((dw + 10.0) / 170.0).floor().clamp(2.0, 4.0);
@@ -709,6 +721,14 @@ impl Ui {
         self.scroll_overview.measure(y - head + 24.0, g.h);
         fr.bar(Area::Overview, &mut self.scroll_overview, rect(q.right() - 12.0, g.y, 12.0, g.h));
         fr.clipping();
+        if all_langs {
+            fr.region(g, Action::Langs, true);
+            let rows = ((g.bottom() - below.1 - 20.0) / ENTRY).floor().clamp(3.0, 10.0);
+            let l: Vec<(&str, Action)> =
+                lang::listed().into_iter().map(|i| (lang::LANGS[i].1, Action::Lang(i))).collect();
+            let k = rect(below.0, below.1, lw, rows * ENTRY + 8.0);
+            fr.choices(k, Area::Langs, &mut self.scroll_langs, Action::Lang(lang::selected()), &l);
+        }
     }
 
     fn draw_list(&mut self, q: Rect, narrow: bool) {
@@ -1003,8 +1023,7 @@ impl Ui {
         draw_info(fr, &mut y, x, w, &self.details.info);
         if k.can_protect() {
             y += 4.0;
-            draw_protect(fr, rect(x - 8.0, y, w + 16.0, 50.0), k.kept.is_some());
-            y += 54.0;
+            y += draw_protect(fr, x - 8.0, y, w + 16.0, k.kept.is_some()) + 4.0;
         }
         if matches!(k.kind, "update" | "held") {
             y += 4.0;
@@ -1012,8 +1031,7 @@ impl Ui {
                 (c!("Skip this version"), c!("Offered again at the next version"), Action::SkipVersion, k.held == 1),
                 (c!("Never update"), c!("Its updates are no longer offered"), Action::NeverUpdate, k.held == 2),
             ] {
-                draw_switch(fr, rect(x - 8.0, y, w + 16.0, 50.0), '\u{E769}', name, sub, e, on);
-                y += 54.0;
+                y += draw_switch(fr, x - 8.0, y, w + 16.0, '\u{E769}', name, sub, e, on) + 4.0;
             }
         }
 
@@ -1436,19 +1454,23 @@ impl Ui {
     }
 }
 
-fn draw_protect(fr: &mut Frame, k: Rect, on: bool) {
+fn draw_protect(fr: &mut Frame, x: f32, y: f32, w: f32, on: bool) -> f32 {
     let sub = if on { c!("On your protection list") } else { c!("Never selected, removed or changed") };
-    draw_switch(fr, k, '\u{EA18}', c!("Protect"), sub, Action::Protect, on);
+    draw_switch(fr, x, y, w, '\u{EA18}', c!("Protect"), sub, Action::Protect, on)
 }
 
-fn draw_switch(fr: &mut Frame, k: Rect, glyph: char, name: &str, sub: &str, e: Action, on: bool) {
+fn draw_switch(fr: &mut Frame, x: f32, y: f32, w: f32, glyph: char, name: &str, sub: &str, e: Action, on: bool) -> f32 {
+    let room = w - 38.0 - 60.0;
+    let tall = if fr.c.width(sub, MEDIUM) > room { fr.c.wrapped_height(sub, MEDIUM, room) } else { 0.0 };
+    let k = rect(x, y, w, (tall + 34.0).ceil().max(50.0));
     let hovered = fr.region(k, e, true);
     let glow = fr.glow(e, hovered);
     fr.c.filled_opaque(k, ROUND, SURFACE, glow);
     fr.c.glyph(glyph, 1500, if on { GREEN } else { MUTED }, rect(k.x + 8.0, k.y, 18.0, k.h));
-    two_lines(fr, k, k.x + 38.0, k.w - 38.0 - 60.0, name, sub);
+    two_lines(fr, k, k.x + 38.0, room, name, sub);
     fr.key(rect(k.right() - 48.0, k.y + (k.h - 20.0) / 2.0, 40.0, 20.0), e, on, hovered);
     fr.draw_focus(k, e);
+    k.h
 }
 
 fn draw_control(fr: &mut Frame, k: &Item, q: Rect, right: f32, hovered: bool, ed: Action) -> f32 {

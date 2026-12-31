@@ -168,7 +168,18 @@ pub fn sort_by_name(a: &str, b: &str) -> std::cmp::Ordering {
     r.0.cmp(&2)
 }
 
+fn split_accents(s: &str) -> Option<String> {
+    let from: Vec<u16> = s.encode_utf16().collect();
+    let mut out = vec![0u16; from.len() * 4 + 4];
+    let n = unsafe { FoldStringW(MAP_COMPOSITE, &from, Some(&mut out)) };
+    (n > 0).then(|| String::from_utf16_lossy(&out[..n as usize]))
+}
+
 pub fn fold(s: &str) -> String {
+    if s.is_ascii() {
+        return s.to_ascii_lowercase();
+    }
+    let s = split_accents(s).unwrap_or(s.into());
     let mut out = String::with_capacity(s.len());
     for c in s.chars().flat_map(char::to_lowercase) {
         match c {

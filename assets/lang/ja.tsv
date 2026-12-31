@@ -1,0 +1,2775 @@
+(Default)	（既定）
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework、DirectPlay、古いソフトが必要とする部品
+1 to 10 minutes	1～10 分
+10 to 40 minutes	10～40 分
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	2D の製図
+30 seconds after you confirm. Save your work first.	確認の 30 秒後。先に作業を保存してください。
+3D Viewer	3D ビューアー
+3D design for parts and machines	部品や機械の 3D 設計
+3D modelling and animation	3D モデリングとアニメーション
+3D models for buildings	建物の 3D モデル
+3D models written as code	コードで書く 3D モデル
+3D printing	3D プリント
+60	60
+7-Zip in the Windows 11 right-click menu	Windows 11 の右クリックメニューに 7-Zip を出します
+8x	8x
+@accent-taskbar.desc	Windows で選んだ色になります。暗いタスクバーで働きます。
+@accent-taskbar.name	スタートとタスクバーにアクセントカラーを付ける
+@accent-titles.desc	どのウィンドウが手前にあるか、すぐ分かります。
+@accent-titles.name	タイトルバーにアクセントカラーを付ける
+@accent-wallpaper.desc	画像が変わると Windows が選び直します。
+@accent-wallpaper.name	アクセントカラーを壁紙から取る
+@account-reminders.desc	スタートと「設定」の Microsoft アカウントの通知が消えます。
+@account-reminders.name	アカウントの通知をオフにする
+@activity-history.desc	開いたファイルやサイトがアカウントに送られません。
+@activity-history.name	アクティビティの履歴をオフにする
+@advertising-id.desc	広告があなたを見分けるための共通番号を、アプリが見られなくなります。
+@advertising-id.name	広告 ID をオフにする
+@ai-service.desc	WSAIFabricSvc は起動時からではなく、必要なときだけ動きます。
+@ai-service.name	AI サービスを自動で起動しない
+@ai-service.use	AI コンポーネントのサービスは起動時からメモリにいます。プログラムが求めたときだけ動けば、そのメモリが空いたままになります。
+@ai-settings-page.desc	AI コンポーネントのページは表示されません。
+@ai-settings-page.name	「設定」の AI ページを隠す
+@alt-tab-old.desc	Windows XP のような、プレビューなしの小さなアイコン。すぐ開きます。
+@alt-tab-old.name	古い Alt+Tab 一覧を使う
+@alt-tab-tabs.desc	一覧にはウィンドウだけが並びます。
+@alt-tab-tabs.name	Alt+Tab にタブを表示しない
+@amd-aniso-16.desc	最も鮮明で、最近のカードならほぼ負担がありません。
+@amd-aniso-16.name	異方性フィルタリング 16x
+@amd-aniso-8.desc	遠くの床や壁も鮮明なままです。
+@amd-aniso-8.name	異方性フィルタリング 8x
+@amd-aniso-game.desc	ゲームごとの設定が使われます。
+@amd-aniso-game.name	異方性フィルタリングをゲームに任せる
+@amd-chill-off.desc	ゲームは描けるだけのフレームを描きます。
+@amd-chill-off.name	Radeon Chill オフ
+@amd-chill-on.breaks	Radeon Anti-Lag と同時に使えず、シューティングでは反応が遅く感じます。
+@amd-chill-on.desc	動いていない間はフレームレートが下がります。
+@amd-chill-on.name	Radeon Chill をオンにする
+@amd-chill-on.use	ゆっくりしたゲームで、カードが冷えて静かになります。
+@amd-lag-off.desc	何フレーム先に用意するかはゲームが決めます。
+@amd-lag-off.name	Radeon Anti-Lag オフ
+@amd-lag-on.breaks	Radeon Chill と同時に使えません。
+@amd-lag-on.desc	プロセッサはフレームを先に用意しません。
+@amd-lag-on.name	Radeon Anti-Lag をオンにする
+@amd-lag-on.use	グラフィックカードが最も遅い部分のとき、マウスから画面までの遅延が減ります。
+@amd-sync-off.desc	画面のちらつき割れは VSync だけが決めます。
+@amd-sync-off.name	Enhanced Sync オフ
+@amd-sync-on.breaks	フレームレートが低いと動きがなめらかでないことがあります。
+@amd-sync-on.desc	フレームが画面の表示より十分多ければ、割れがなく遅延も小さくなります。
+@amd-sync-on.name	Enhanced Sync をオンにする
+@amd-tess-8.breaks	丸い縁が少し粗く見えます。
+@amd-tess-8.desc	曲面に使う三角形が減ります。
+@amd-tess-8.name	テッセレーションを 8x に制限する
+@amd-tess-8.use	使いすぎる一部の古いゲームで役立ちます。ほかではほぼ差がありません。
+@amd-tess-auto.desc	ドライバーがゲームごとに値を持っています。
+@amd-tess-auto.name	テッセレーションを AMD に任せる
+@amd-tess-game.desc	ゲームごとの設定が使われます。
+@amd-tess-game.name	テッセレーションをゲームに任せる
+@amd-vsync-game.desc	ゲームごとの設定が使われます。
+@amd-vsync-game.name	VSync をゲームに任せる
+@amd-vsync-off.breaks	速い場面で画面がずれることがあります。
+@amd-vsync-off.desc	フレームが待たずに画面へ送られます。
+@amd-vsync-off.name	VSync をオフにする
+@amd-vsync-off.use	入力遅延が最も小さく、シューティングゲームでの定番です。
+@amd-vsync-on.breaks	FreeSync とフレーム上限を併用しないと、マウスの反応が遅く感じます。
+@amd-vsync-on.desc	どのゲームでも画面が割れません。
+@amd-vsync-on.name	VSync をオンにする
+@animations.desc	ウィンドウがすぐ開き、動作が軽く感じられます。
+@animations.name	アニメーションをオフにする
+@animations.use	ウィンドウの開閉で効果を待たなくなります。PC は速くなりませんが、クリックのたびの小さな待ちが消えます。
+@app-archiving.desc	あまり開かない Store アプリが、ダウンロード用のリンクに縮められません。
+@app-archiving.name	使わないアプリをアーカイブしない
+@app-camera-mic.breaks	Store から入れた WhatsApp、カメラ、Teams で音声と映像が使えなくなります。
+@app-camera-mic.desc	ポリシーで設定するため、アプリを一つだけ許可することはできません。
+@app-camera-mic.name	Store アプリにカメラとマイクを使わせない
+@app-diagnostics.desc	ほかに何が動いているか、Store アプリから見えません。
+@app-diagnostics.name	診断情報をアプリに見せない
+@app-launch-tracking.breaks	スタートの「よく使うアプリ」は空のままになります。
+@app-launch-tracking.desc	どのアプリをどのくらい開くか、Windows は記録しません。
+@app-launch-tracking.name	アプリの追跡をオフにする
+@app-personal-data.breaks	カレンダーとスマートフォン連携でこのデータを表示できません。
+@app-personal-data.desc	Store アプリは連絡先、カレンダー、メール、通話履歴を読めません。
+@app-personal-data.name	連絡先、カレンダー、メッセージへのアクセスをブロックする
+@auto-encryption.breaks	ノート PC が盗まれるとディスクを読まれます。
+@auto-encryption.desc	すでに暗号化されたものは解除せず、勝手に暗号化が始まるのを防ぐだけです。
+@auto-encryption.name	自動の暗号化をブロックする
+@auto-restart.desc	更新のために Windows がセッションを閉じることはありません。
+@auto-restart.name	サインイン中は再起動しない
+@autoplay.desc	USB メモリを差しても、勝手に開くものはありません。
+@autoplay.name	自動再生をオフにする
+@background-apps.breaks	WhatsApp などの Store アプリは閉じている間は通知しません。
+@background-apps.desc	閉じたアプリはメモリもバッテリーも使いません。
+@background-apps.name	Store アプリをバックグラウンドで動かさない
+@background-apps.use	Store アプリは閉じていても、通知と同期のために起きます。止めるとメモリ、バッテリー、通信量を節約できます。普通のプログラムには影響しません。
+@battery-percent.desc	ノート PC では、バッテリーのアイコンの横に残量が出ます。
+@battery-percent.name	バッテリー残量を % で表示する
+@bell-hidden.desc	通知は届き続け、Win+N で開けます。
+@bell-hidden.name	通知のベルを隠す
+@bing-search.desc	スタートの検索は PC の中だけを表示し、速くなります。
+@bing-search.name	検索から Bing を外す
+@bing-search.use	スタートで打つ一文字ごとにインターネットへ送られ、結果は返事を待ちます。止めれば一覧は PC の中だけになります。遅い回線では差を感じます。
+@bluetooth-ads.desc	広告のために近くの機器へ PC の存在を知らせません。
+@bluetooth-ads.name	Bluetooth の広告をオフにする
+@brave-extras.breaks	Brave のウォレットを使っている場合は使えなくなります。設定に「組織によって管理されています」と出ます。
+@brave-extras.desc	リワード、ウォレット、VPN、ニュース、Talk、Leo、統計がオフになります。
+@brave-extras.name	Brave の余分な機能をオフにする
+@bsod-details.desc	悲しい顔の代わりに、エラーコードとパラメーターを表示します。
+@bsod-details.name	ブルースクリーンに詳細を表示する
+@caret-wide.desc	文字の中で点滅する線が見つけやすくなります。
+@caret-wide.name	文字カーソルを太くする
+@chat-button.desc	Teams のショートカットがタスクバーから消えます。
+@chat-button.name	チャットボタンを隠す
+@chrome-ai.breaks	Chrome の設定に「組織によって管理されています」と出ます。
+@chrome-ai.desc	ローカルのモデルもダウンロードされず、数 GB 節約できます。
+@chrome-ai.name	Chrome の AI をオフにする
+@chrome-ai.use	Chrome は聞かずに数 GB の AI モデルをダウンロードします。ポリシーで禁じると、モデルは削除され、戻りません。
+@chrome-background.desc	閉じた後、トレイに残りません。
+@chrome-background.name	Chrome をバックグラウンドで動かさない
+@chrome-background.use	閉じた Chrome も、拡張機能のためにメモリに残ることがあります。止めれば本当に終了し、メモリが空きます。
+@classic-context-menu.desc	「その他のオプションを確認」を押さなくても、全部のメニューがすぐ開きます。
+@classic-context-menu.name	Windows 10 の右クリックメニューを使う
+@click-to-do.desc	Win+クリックの AI メニューは働きません。
+@click-to-do.name	Click to Do をオフにする
+@clipboard-history.desc	Win+V で最近コピーしたものを表示します。すべてこの PC に残ります。
+@clipboard-history.name	クリップボードの履歴をオンにする
+@clock-big.desc	日付をクリックすると、秒まで見られます。
+@clock-big.name	カレンダーの上に大きな時計を表示する
+@clock-hidden.desc	時刻と日付がタスクバーから消えます。
+@clock-hidden.name	時計を隠す
+@clock-seconds.desc	タスクバーの時計が秒を表示します。
+@clock-seconds.name	時計に秒を表示する
+@cloud-clipboard.desc	コピーしたものはほかの機器に同期されません。Win+V は使えます。
+@cloud-clipboard.name	クリップボードをクラウドに送らない
+@cloud-search.desc	検索は OneDrive と Outlook の中を見ません。
+@cloud-search.name	クラウド検索をオフにする
+@compact-view.desc	Windows 10 のように行の間が狭くなります。
+@compact-view.name	ファイル一覧を詰めて表示する
+@copilot.desc	タスクバーのボタン、右クリックの項目、広告が消えます。
+@copilot.name	Copilot をオフにする
+@cortana.desc	古い音声アシスタントをポリシーでオフにします。
+@cortana.name	Cortana をオフにする
+@cpu-parking.breaks	発熱と消費電力が少し増えます。
+@cpu-parking.desc	空いているコアを Windows が休ませません。
+@cpu-parking.name	CPU の全コアを起こしておく
+@cpu-parking.use	休んでいるコアが起きるには一瞬かかり、ゲームでは短いカクつきに見えることがあります。
+@dark-bar-light-apps.desc	スタートとタスクバーは暗くなり、ウィンドウは白いままです。
+@dark-bar-light-apps.name	タスクバーは暗く、アプリは明るく
+@dark-theme.desc	Windows とアプリが暗くなります。
+@dark-theme.name	ダークテーマにする
+@desktop-control-panel.desc	昔ながらの設定をダブルクリック一つで開けます。
+@desktop-control-panel.name	デスクトップにコントロール パネルを表示する
+@desktop-icons-hidden.desc	ファイルはデスクトップのフォルダーに残り、見えるのは壁紙だけになります。
+@desktop-icons-hidden.name	デスクトップのアイコンをすべて隠す
+@desktop-recycle-bin.desc	削除したファイルは今までどおり入り、アイコンだけが隠れます。
+@desktop-recycle-bin.name	ごみ箱を隠す
+@desktop-spotlight.desc	背景が毎日 Microsoft の画像に変わることはありません。
+@desktop-spotlight.name	デスクトップの Windows スポットライトをオフにする
+@desktop-this-pc.desc	昔の Windows にあったアイコンです。
+@desktop-this-pc.name	デスクトップに PC を表示する
+@desktop-user-files.desc	ドキュメント、画像、ダウンロードが入ったフォルダーです。
+@desktop-user-files.name	デスクトップにユーザーフォルダーを表示する
+@desktop-version.desc	エディションとビルド番号を右下に表示します。
+@desktop-version.name	デスクトップに Windows のバージョンを表示する
+@developer-mode.breaks	信頼できる署名のないアプリパッケージも入れられます。
+@developer-mode.desc	署名のない自作アプリを入れたり、シンボリックリンクを作ったりできます。
+@developer-mode.name	開発者モードをオンにする
+@developer-telemetry.desc	コマンドラインのツールは使い方を報告しません。
+@developer-telemetry.name	PowerShell と .NET のテレメトリをオフにする
+@device-apps.desc	マウスやプリンターをつないでも、メーカーのソフトはダウンロードされません。
+@device-apps.name	機器の接続時にアプリをダウンロードしない
+@device-resume.desc	スマホで開いているものを PC で続ける提案が出ません。
+@device-resume.name	スマホからの再開をオフにする
+@diagnostic-logs.desc	メモリダンプと詳しいログは送られません。
+@diagnostic-logs.name	診断ログを制限する
+@disk-sleep.desc	何も読んでいないときもハードディスクが回り続けます。
+@disk-sleep.name	ディスクの電源を切らない
+@disk-sleep.use	二台目のハードディスクのフォルダーが、数秒待たずに開きます。SSD では差がありません。
+@dns-adguard.breaks	広告サーバーに依存する一部のサイトが正しく開かないことがあります。
+@dns-adguard.desc	94.140.14.14。すべてのプログラムで、ほとんどの広告と追跡をブロックします。
+@dns-adguard.name	AdGuard DNS を使う
+@dns-adguard.use	拡張機能なしで広告が減ります。YouTube の広告は残ります。
+@dns-cloudflare.breaks	社内ネットワークで名前の付いた機器が見つからないことがあります。
+@dns-cloudflare.desc	1.1.1.1。たいてい最速で、あなたのアドレスの記録を残しません。
+@dns-cloudflare.name	Cloudflare DNS を使う
+@dns-cloudflare.use	遅いプロバイダーの DNS より速くサイトが見つかります。ダウンロード速度とゲームの ping は変わりません。
+@dns-google.breaks	調べたサイトが Google に見えます。
+@dns-google.desc	8.8.8.8。ほぼどこでも使えます。
+@dns-google.name	Google DNS を使う
+@dns-google.use	プロバイダーの DNS がよく止まるなら、頼れる選択です。
+@dns-quad9.breaks	社内ネットワークで名前の付いた機器が見つからないことがあります。
+@dns-quad9.desc	9.9.9.9。既知の有害サイトを開きません。
+@dns-quad9.name	Quad9 DNS を使う
+@dns-quad9.use	速さより安全のためのものです。スイスの非営利団体が運営しています。
+@drive-letter-first.desc	「ローカル ディスク (C:)」ではなく「(C:) ローカル ディスク」と表示します。
+@drive-letter-first.name	ドライブ文字を先に表示する
+@driver-coinstallers.breaks	一部の機器は追加機能を手動で入れる必要があります。
+@driver-coinstallers.desc	マウスをつないでも、Razer Synapse などのインストーラーが開きません。
+@driver-coinstallers.name	ドライバーのインストーラーの表示をブロックする
+@driver-updates.breaks	新しいハードウェアのドライバーは自分で入れます。
+@driver-updates.desc	グラフィックドライバーが古い版に置き換えられません。
+@driver-updates.name	更新にドライバーを含めない
+@early-features.desc	セキュリティの修正は同じ速さで届きます。
+@early-features.name	新機能を先行して受け取らない
+@edge-ads.breaks	Edge の設定に「組織によって管理されています」と出ます。
+@edge-ads.desc	ニュース、ショッピング、リワード、購読の案内が消えます。
+@edge-ads.name	Edge の広告をオフにする
+@edge-ai.desc	サイドバー、ページの読み上げ、文章作成の補助がオフになります。
+@edge-ai.name	Edge の AI をオフにする
+@edge-background.desc	本当に終了し、起動時に先に読み込まれません。
+@edge-background.name	Edge をバックグラウンドで動かさない
+@edge-background.use	Edge は速く開くために Windows と一緒に読み込まれ、閉じても残ります。オフにするとメモリが空き、最初の一回だけ少し時間がかかります。
+@edge-shortcut.desc	更新の後に現れるショートカットが来ません。
+@edge-shortcut.name	Edge がデスクトップにショートカットを作らないようにする
+@edge-telemetry.desc	閲覧データは広告や診断に送られません。
+@edge-telemetry.name	Edge のテレメトリをオフにする
+@error-reporting.desc	プログラムが落ちたときの報告は Microsoft に送られません。
+@error-reporting.name	エラー報告をオフにする
+@explorer-ads.desc	OneDrive と Microsoft 365 の広告がエクスプローラーに出ません。
+@explorer-ads.name	エクスプローラーの広告をオフにする
+@explorer-colour-files.desc	名前が青や緑になります。
+@explorer-colour-files.name	圧縮・暗号化ファイルを色分けする
+@explorer-copy-details.desc	コピーのウィンドウが、単純なバーではなくグラフ付きで開きます。
+@explorer-copy-details.name	コピー中に速度と詳細を表示する
+@explorer-delete-ask.desc	以前の確認が戻り、うっかりキーを押してもごみ箱へ送られません。
+@explorer-delete-ask.name	ファイルの削除前に確認する
+@explorer-downloads.desc	最初にダウンロードのフォルダーが開きます。
+@explorer-downloads.name	エクスプローラーをダウンロードで開く
+@explorer-empty-drives.desc	カードリーダーやディスクドライブが、空でも表示されます。
+@explorer-empty-drives.name	空のドライブを表示する
+@explorer-gallery.desc	ピクチャ フォルダーは元の場所に残ります。
+@explorer-gallery.name	メニューからギャラリーを外す
+@explorer-home.desc	最近使ったファイルのページが左側に出ません。
+@explorer-home.name	メニューからホームを外す
+@explorer-icons-only.desc	写真や動画の多いフォルダーが速く開き、特にハードディスクで効きます。
+@explorer-icons-only.name	プレビューの代わりにアイコンを表示する
+@explorer-merge.desc	同じ名前のフォルダーがすでにある場合です。
+@explorer-merge.name	フォルダーの統合前に警告する
+@explorer-network.desc	共有フォルダーはアドレスで今までどおり開けます。
+@explorer-network.name	左側のペインからネットワークを外す
+@explorer-number-sort.desc	古いプログラムや Linux のように、10 が 2 より前に来ます。
+@explorer-number-sort.name	数字を文字として並べる
+@explorer-onedrive.desc	リンクを隠すだけで、ファイルや同期には触れません。
+@explorer-onedrive.name	メニューから OneDrive を外す
+@explorer-online-files.desc	Microsoft アカウントや Office のファイルがそこに出なくなります。
+@explorer-online-files.name	エクスプローラーのホームでオンラインファイルを隠す
+@explorer-own-process.desc	フォルダーのウィンドウが固まっても、タスクバーとデスクトップは動き続けます。メモリを少し多く使います。
+@explorer-own-process.name	フォルダーを別プロセスで開く
+@explorer-pane-all.desc	コントロール パネル、ごみ箱、自分のフォルダーがツリーに出ます。
+@explorer-pane-all.name	左側のペインに全フォルダーを表示する
+@explorer-pane-follow.desc	今いるフォルダーまでツリーが開きます。
+@explorer-pane-follow.name	左側のペインを開いたフォルダーに合わせる
+@explorer-preload.breaks	最初のウィンドウが開くのが少し遅くなります。
+@explorer-preload.desc	裏で待機しているエクスプローラーのメモリを空けます。
+@explorer-preload.name	エクスプローラーの事前読み込みをオフにする
+@explorer-preload.use	Windows 11 は最初の一枚を速く開くため、エクスプローラーのウィンドウを隠して待機させます。メモリが 8 GB 以下なら取り戻す価値があり、それ以外は不要です。
+@explorer-reopen.desc	開いていたフォルダーがサインイン後に戻ります。
+@explorer-reopen.name	サインイン後にフォルダーを開き直す
+@explorer-status-bar.desc	ファイルがもう一行入ります。項目数は消えます。
+@explorer-status-bar.name	下のステータスバーを隠す
+@explorer-this-pc.desc	ホームの代わりにドライブが見えます。
+@explorer-this-pc.name	エクスプローラーを PC で開く
+@explorer-tips.desc	ファイルにマウスを置いても、サイズと日付の吹き出しが出ません。
+@explorer-tips.name	ファイルのポップアップ説明をオフにする
+@explorer-typing.desc	文字はファイルへ飛ばず、検索欄に入ります。
+@explorer-typing.name	文字を打つと検索を始める
+@fast-startup.breaks	SSD では起動が数秒長くなります。
+@fast-startup.desc	シャットダウンで PC が本当に切れ、ドライバーの不具合が減ります。
+@fast-startup.name	高速スタートアップをオフにする
+@fast-startup.use	シャットダウン時、Windows はカーネルをディスクに保存し、次はそこから続けます。そのため、切って入れ直してもドライバーの不具合が残ります。速さではなく安定の話です。
+@feedback-requests.desc	Windows が感想を聞いてこなくなります。
+@feedback-requests.name	フィードバックの依頼をオフにする
+@file-extensions.desc	invoice.pdf.exe のようなわなに気づけます。
+@file-extensions.name	ファイルの拡張子を表示する
+@find-my-device.breaks	ノート PC が盗まれても地図で探せません。
+@find-my-device.desc	PC の位置情報が定期的に Microsoft へ送られません。
+@find-my-device.name	「デバイスの検索」をオフにする
+@firefox-telemetry.desc	使用データと実験がオフになります。
+@firefox-telemetry.name	Firefox のテレメトリをオフにする
+@folder-type-discovery.desc	大きなフォルダーが中身を調べずに開き、ダウンロードが速くなります。
+@folder-type-discovery.name	フォルダーの種類の推測をオフにする
+@folder-type-discovery.use	フォルダーを開くと、エクスプローラーは中に画像や音楽があるか調べます。数千のファイルがあるフォルダーで待つのはこのためです。小さなフォルダーでは差がありません。
+@full-path-title.desc	ウィンドウやタブがどのフォルダーのものか分かります。
+@full-path-title.name	タイトルに完全なパスを表示する
+@fullscreen-optimisations.breaks	ゲームから Alt+Tab で抜けるのが遅くなります。
+@fullscreen-optimisations.desc	古いゲームが本当の全画面に戻ります。
+@fullscreen-optimisations.name	全画面表示の最適化をオフにする
+@fullscreen-optimisations.use	DirectX 9 や 11 の古いゲームがカクつくなら、試してください。新しいゲームには影響しません。
+@game-bar.breaks	Win+G が使えなくなります。
+@game-bar.desc	コントローラーのボタンで開かず、Game Bar を消した後の警告も消えます。
+@game-bar.name	Game Bar を勝手に開かせない
+@game-bar.use	コントローラーの中央のボタンは、ゲームの上に Game Bar を開きます。Steam がコントローラーを扱っていると両方が開きますが、これで防げます。
+@game-dvr.breaks	Xbox Game Bar でクリップを録画できません。
+@game-dvr.desc	プレイ中に画面を録画する Game DVR を止めます。
+@game-dvr.name	ゲームのバックグラウンド録画をオフにする
+@game-dvr.use	裏の録画があると、グラフィックカードはゲームの横で動画を圧縮し続け、オフにするとその負担がなくなります。録画がもともとオフなら、フレームは変わりません。
+@game-mode.desc	プレイ中は更新と裏の作業が待ちます。
+@game-mode.name	ゲームモードをオンにする
+@game-mode.use	ゲームが手前にある間、更新とドライバーは待ち、プロセッサは先にゲームを処理します。強い PC では効果が小さく、弱いプロセッサでは大きくなります。
+@game-priority.desc	裏の作業に使うプロセッサ時間が減ります。
+@game-priority.name	ゲームの CPU 優先度を上げる
+@game-priority.use	効くのは Windows のマルチメディアスケジューラーに登録するゲームだけで、効果は小さめです。
+@gpu-scheduling.breaks	古いグラフィックドライバーではカクつくことがあります。
+@gpu-scheduling.desc	フレーム生成（DLSS 3 以降）に必要です。
+@gpu-scheduling.name	GPU スケジューリングをオンにする
+@gpu-scheduling.use	プロセッサの代わりにグラフィックカードが自分の待ち行列を扱います。多くのゲームで数 % ですが、これがないとフレーム生成が働かないことが主な理由です。
+@hibernation.breaks	ノート PC では、電池が切れると開いている作業が失われます。
+@hibernation.desc	メモリのおよそ 40% にあたるディスク容量を空けます。
+@hibernation.name	休止状態をオフにする
+@hibernation.use	PC がメモリの中身を書き込む hiberfil.sys を削除します。メモリ 16 GB でおよそ 6 GB です。高速スタートアップも一緒にオフになります。
+@hidden-files.desc	AppData などのフォルダーが薄い色で見えます。
+@hidden-files.name	隠しファイルを表示する
+@icon-spacing.desc	画面にアイコンがより多く入ります。
+@icon-spacing.name	デスクトップアイコンの間隔を詰める
+@in-aniso-16.desc	最も鮮明で、最近のカードならほぼ負担がありません。
+@in-aniso-16.name	異方性フィルタリング 16x
+@in-aniso-8.desc	遠くの床や壁も鮮明なままです。
+@in-aniso-8.name	異方性フィルタリング 8x
+@in-aniso-game.desc	ゲームごとの設定が使われます。
+@in-aniso-game.name	異方性フィルタリングをゲームに任せる
+@in-latency-boost.breaks	カードの温度と消費電力が上がります。
+@in-latency-boost.desc	カードもクロックを高く保ちます。
+@in-latency-boost.name	低遅延モード + ブースト
+@in-latency-boost.use	軽いゲームで、通常の低遅延モードより少し滑らかになります。
+@in-latency-off.desc	何フレーム先に用意するかはゲームが決めます。
+@in-latency-off.name	低遅延モード オフ
+@in-latency-on.desc	プロセッサはフレームを先に用意しません。
+@in-latency-on.name	低遅延モードをオンにする
+@in-latency-on.use	グラフィックカードが最も遅い部分のとき、マウスから画面までの遅延が減ります。
+@in-texture-fast.breaks	遠くの地面や壁が少し粗く見えます。
+@in-texture-fast.desc	テクスチャフィルタリングの品質が「パフォーマンス」になります。
+@in-texture-fast.name	テクスチャフィルタリングを速度重視にする
+@in-texture-fast.use	古いカードで数 %、新しいカードではほぼゼロです。
+@in-texture-normal.desc	カードごとに Intel が選んだ値です。
+@in-texture-normal.name	標準のテクスチャフィルタリング
+@in-texture-sharp.breaks	古いカードではフレームレートが数 % 下がります。
+@in-texture-sharp.desc	最もきれいなテクスチャです。
+@in-texture-sharp.name	テクスチャフィルタリングを品質重視にする
+@in-vsync-game.desc	ゲームごとの設定が使われます。
+@in-vsync-game.name	VSync をゲームに任せる
+@in-vsync-off.breaks	速い場面で画面がずれることがあります。
+@in-vsync-off.desc	フレームが待たずに画面へ送られます。
+@in-vsync-off.name	VSync をオフにする
+@in-vsync-off.use	入力遅延が最も小さく、シューティングゲームでの定番です。
+@in-vsync-on.breaks	マウスの反応が遅く感じます。
+@in-vsync-on.desc	どのゲームでも画面が割れません。
+@in-vsync-on.name	VSync をオンにする
+@in-vsync-smooth.desc	割れ目の端がぼかされ、遅延は増えません。
+@in-vsync-smooth.name	Smooth Sync を使う
+@ipv6-off.breaks	一部のプロバイダーでは接続が完全に切れます。
+@ipv6-off.desc	Microsoft は推奨しておらず、特定の不具合を直すためだけのものです。
+@ipv6-off.name	IPv6 を完全にオフにする
+@item-checkboxes.desc	ポインターの下のファイルにチェックボックスが出ません。
+@item-checkboxes.name	ファイルのチェックボックスを隠す
+@language-list.desc	この一覧はブラウザーを見分けるために使われます。
+@language-list.name	サイトに言語リストを見せない
+@last-access.desc	ファイルを開いても、ディスクへの小さな書き込みが起きません。
+@last-access.name	ファイルの最終読み取り日時を記録しない
+@last-access.use	小さなファイルの多いハードディスクの負担が少し減ります。
+@last-active-click.desc	ウィンドウが複数あるとき、サムネイルではなく最後に使ったものが開きます。
+@last-active-click.name	クリックで最後のウィンドウを開く
+@licence-telemetry.desc	ライセンス認証の状態は追加データとして送られません。ライセンスには影響しません。
+@licence-telemetry.name	ライセンスのテレメトリをオフにする
+@location.breaks	天気、マップ、自動タイムゾーンが現在地を使えません。
+@location.desc	どのアプリからもあなたの居場所が見えません。
+@location.name	位置情報をオフにする
+@lock-screen-camera.desc	サインインする前はカメラを使えません。
+@lock-screen-camera.name	ロック画面のカメラをオフにする
+@lock-screen-tips.desc	豆知識や広告がロック画面に出ません。
+@lock-screen-tips.name	ロック画面の広告をオフにする
+@lock-screen.desc	パスワードの画面がすぐ出ます。パスワードはそのままです。
+@lock-screen.name	ロック画面を省く
+@long-paths.desc	260 文字の制限がなくなり、node_modules で困りません。
+@long-paths.name	長いファイルパスを許可する
+@m365-ad.desc	「設定」のホームにある購読のカードが消えます。
+@m365-ad.name	Microsoft 365 の広告をオフにする
+@memory-integrity.breaks	有害なドライバーが入り込みやすくなります。この保護を必要とするアンチチートもあります。
+@memory-integrity.desc	Windows が保護された領域でドライバーを確認しなくなります。
+@memory-integrity.name	メモリ整合性をオフにする
+@memory-integrity.use	この確認はゲームで数 % かかり、Ryzen 3000 や第 7 世代 Intel より古いプロセッサではさらに増えます。
+@menu-cast.desc	キャストはプレーヤー自体から今までどおり使えます。
+@menu-cast.name	右クリックから「デバイスにキャスト」を外す
+@menu-command.desc	フォルダーの右クリックから、その場所でコマンド画面を開けます。従来のメニューに出ます。
+@menu-command.name	フォルダーにコマンド プロンプトを加える
+@menu-compatibility.desc	「互換性」タブはプロパティに残ります。
+@menu-compatibility.name	右クリックから「互換性のトラブルシューティング」を外す
+@menu-control-panel.desc	デスクトップの右クリックで開きます。従来のメニューに出ます。
+@menu-control-panel.name	デスクトップのメニューにコントロール パネルを加える
+@menu-copy-move.desc	ファイルの行き先をたずねる二つの項目が、従来のメニューに加わります。
+@menu-copy-move.name	「フォルダーにコピー」と「フォルダーに移動」を加える
+@menu-delay.desc	サブメニューが 400 ではなく 100 ミリ秒で開きます。
+@menu-delay.name	メニューの待ち時間を短くする
+@menu-delay.use	Windows はサブメニューを開く前に 0.4 秒待ち、変更後は 0.1 秒になります。従来の右クリックメニューで最も感じます。
+@menu-give-access.desc	ネットワーク共有はフォルダーのプロパティから今までどおり使えます。
+@menu-give-access.name	右クリックから「アクセスを許可する」を外す
+@menu-library.desc	ライブラリを使わないなら、メニューが短くなります。
+@menu-library.name	右クリックから「ライブラリに追加」を外す
+@menu-notepad.desc	メモ帳は「プログラムから開く」に残ります。
+@menu-notepad.name	右クリックから「メモ帳で編集」を外す
+@menu-paint.desc	ペイントは「プログラムから開く」に残ります。
+@menu-paint.name	右クリックから「ペイントで編集する」を外す
+@menu-photos.desc	フォトは「プログラムから開く」に残ります。
+@menu-photos.name	右クリックから「フォトで編集する」を外す
+@menu-scan.desc	保護は有効なままで、メニューの項目だけが消えます。
+@menu-scan.name	右クリックから「Microsoft Defender でスキャンする」を外す
+@menu-share.desc	従来のメニューの「共有」が消えます。
+@menu-share.name	右クリックから「共有」を外す
+@menu-store.desc	Microsoft Store でアプリを探す項目が消えます。
+@menu-store.name	「プログラムから開く」で Store をすすめない
+@menu-task-manager.desc	デスクトップの右クリックで開きます。従来のメニューに出ます。
+@menu-task-manager.name	デスクトップのメニューにタスク マネージャーを加える
+@menu-terminal.desc	ターミナルは Win+X メニューに残ります。
+@menu-terminal.name	右クリックから「ターミナルで開く」を外す
+@menu-versions.desc	プロパティの「以前のバージョン」タブも消えます。
+@menu-versions.name	右クリックから「以前のバージョンの復元」を外す
+@mobile-suggestions.breaks	スマホが接続済みの場合、モバイルデバイスのアクセスがオフになります。
+@mobile-suggestions.desc	スマホをつなぐ提案が止まります。
+@mobile-suggestions.name	モバイルデバイスのおすすめをオフにする
+@mouse-acceleration.breaks	初日はデスクトップでのマウス操作に違和感があります。
+@mouse-acceleration.desc	ポインターが手の動きに正確に従い、狙いが安定します。
+@mouse-acceleration.name	マウスの加速をオフにする
+@mouse-acceleration.use	速く動かすと、Windows はポインターをさらに先へ進めます。止めると同じ手の動きが常に同じ距離になり、体が覚えます。フレームには影響しません。
+@mpo.breaks	問題がなければ触らないでください。ウィンドウ表示のゲームで遅延が増えることがあります。
+@mpo.desc	複数のモニターで画面がちらついたり暗くなったりするなら、試してください。
+@mpo.name	MPO をオフにする
+@mpo.use	Windows は一部のウィンドウを別の層としてグラフィックカードに渡し、ドライバーによってはちらつきます。速くするものではなく、修正です。
+@network-throttling.desc	音や動画の再生中に、Windows が通信を抑えません。
+@network-throttling.name	メディア再生中のネットワーク制限をオフにする
+@network-throttling.use	音楽を聴きながらのギガビットのダウンロードでは差が出ることがあります。普通の回線では気づきません。
+@notepad-ai.desc	Copilot のボタンと書き換えが消えます。
+@notepad-ai.name	メモ帳の AI をオフにする
+@notification-center.breaks	カレンダーのパネルも消えます。
+@notification-center.desc	時計をクリックしても何も開きません。
+@notification-center.name	通知センターとカレンダーを外す
+@notifications-off.breaks	メッセージや予定の通知を見逃します。
+@notifications-off.desc	通知が画面に飛び出しません。
+@notifications-off.name	すべての通知をオフにする
+@numlock.desc	PIN を打つとき、テンキーがすぐ使えます。
+@numlock.name	NumLock をオンで起動する
+@nv-aniso-16.desc	最も鮮明で、最近のカードならほぼ負担がありません。
+@nv-aniso-16.name	異方性フィルタリング 16x
+@nv-aniso-8.desc	遠くの床や壁も鮮明なままです。
+@nv-aniso-8.name	異方性フィルタリング 8x
+@nv-aniso-game.desc	ゲームごとの設定が使われます。
+@nv-aniso-game.name	異方性フィルタリングをゲームに任せる
+@nv-cache-100.desc	何十本ものゲームが入りますが、上限はあります。
+@nv-cache-100.name	シェーダーキャッシュ 100 GB
+@nv-cache-normal.desc	キャッシュの上限はドライバーが決めます。
+@nv-cache-normal.name	標準のシェーダーキャッシュ
+@nv-cap-120.desc	120 Hz 以上の画面向けです。
+@nv-cap-120.name	フレームレート上限 120
+@nv-cap-60.desc	カードが冷えて静かになり、ゆっくりしたゲームなら十分です。
+@nv-cap-60.name	フレームレート上限 60
+@nv-cap-off.desc	ゲームは描けるだけのフレームを描きます。
+@nv-cap-off.name	フレームレート上限なし
+@nv-frame-cap.breaks	フレームレートは画面のリフレッシュレートを超えません。
+@nv-frame-cap.desc	メインの画面から計算した上限です。
+@nv-frame-cap.name	上限をリフレッシュレートの少し下にする
+@nv-frame-cap.use	G-SYNC を働かせ続け、フレームの待ち行列を短くし、カードを静かにします。
+@nv-latency-off.desc	何フレーム先に用意するかはゲームが決めます。
+@nv-latency-off.name	低遅延モード オフ
+@nv-performance.breaks	カードの温度と消費電力が上がります。
+@nv-performance.desc	ゲームの途中でグラフィックカードがクロックを下げません。
+@nv-performance.name	パフォーマンスを最優先にする
+@nv-performance.use	仕事が少ないとカードが判断して遅くなる、軽いゲームで最も役立ちます。
+@nv-power-normal.desc	仕事が少ないとき、カードが遅くなります。
+@nv-power-normal.name	電源モードを標準に戻す
+@nv-prerendered.breaks	遅い CPU ではフレームレートが下がることがあります。
+@nv-prerendered.desc	プロセッサはフレームを先に用意しません。
+@nv-prerendered.name	待ち行列を 1 フレームにする
+@nv-prerendered.use	グラフィックカードが最も遅い部分のとき、マウスから画面までの遅延が減ります。DirectX 12 と Vulkan のゲームでは効きません。
+@nv-refresh-game.desc	ゲームごとの設定が使われます。
+@nv-refresh-game.name	リフレッシュレートをゲームに任せる
+@nv-refresh.desc	全画面のゲームが 60 Hz に落ちません。
+@nv-refresh.name	常に最高のリフレッシュレートを使う
+@nv-refresh.use	リフレッシュレートを選べない古いゲームで役立ちます。
+@nv-shader-cache.breaks	Windows のドライブで数十 GB まで増えることがあります。
+@nv-shader-cache.desc	キャッシュがいっぱいでも、作成済みのシェーダーが捨てられません。
+@nv-shader-cache.name	シェーダーキャッシュを無制限にする
+@nv-shader-cache.use	シェーダーを作り直さずに済むので、久しぶりのゲームでカクつきが減ります。
+@nv-telemetry.desc	ドライバーは NVIDIA に使用データを送りません。
+@nv-telemetry.name	NVIDIA のテレメトリをオフにする
+@nv-texture-normal.desc	カードごとに NVIDIA が選んだ値です。
+@nv-texture-normal.name	標準のテクスチャフィルタリング
+@nv-texture-sharp.breaks	古いカードではフレームレートが数 % 下がります。
+@nv-texture-sharp.desc	最もきれいなテクスチャです。
+@nv-texture-sharp.name	テクスチャフィルタリングを品質重視にする
+@nv-texture.breaks	遠くの地面や壁が少し粗く見えます。
+@nv-texture.desc	テクスチャフィルタリングの品質が「ハイパフォーマンス」になります。
+@nv-texture.name	テクスチャフィルタリングを速度重視にする
+@nv-texture.use	古いカードで数 %、新しいカードではほぼゼロです。
+@nv-threaded.desc	ドライバーが仕事を複数のコアに分けます。
+@nv-threaded.name	OpenGL のスレッド最適化を強制する
+@nv-threaded.use	Minecraft Java などの OpenGL ゲームと、古いエミュレーターでだけ意味があります。
+@nv-threads-auto.desc	ゲームごとにドライバーが決めます。
+@nv-threads-auto.name	OpenGL スレッドを自動にする
+@nv-threads-off.desc	OpenGL のゲームがカクついたり落ちたりするなら、試す価値があります。
+@nv-threads-off.name	スレッド最適化をオフにする
+@nv-vsync-fast.breaks	フレームレートが低いと動きがなめらかでないことがあります。
+@nv-vsync-fast.desc	フレームが画面の表示より十分多ければ、割れがなく遅延も小さくなります。
+@nv-vsync-fast.name	Fast Sync を使う
+@nv-vsync-game.desc	ゲームごとの設定が使われます。
+@nv-vsync-game.name	VSync をゲームに任せる
+@nv-vsync-off.breaks	速い場面で画面がずれることがあります。
+@nv-vsync-off.desc	フレームが待たずに画面へ送られます。
+@nv-vsync-off.name	VSync をオフにする
+@nv-vsync-off.use	入力遅延が最も小さく、シューティングゲームでの定番です。
+@nv-vsync-on.breaks	G-SYNC とフレーム上限を併用しないと、マウスの反応が遅く感じます。
+@nv-vsync-on.desc	どのゲームでも画面が割れません。
+@nv-vsync-on.name	VSync をオンにする
+@office-copilot.desc	Word、Excel、PowerPoint、OneNote のボタンが消えます。
+@office-copilot.name	Office の Copilot をオフにする
+@office-telemetry.desc	Word や Excel などは使用データを送りません。
+@office-telemetry.name	Office のテレメトリをオフにする
+@online-speech.breaks	Win+H の音声入力が使えなくなります。
+@online-speech.desc	あなたの声は Microsoft のサーバーに送られません。
+@online-speech.name	音声をクラウドに送らない
+@paint-ai.breaks	背景の削除ボタンも消えます。
+@paint-ai.desc	Cocreator、生成塗りつぶし、消去が消えます。
+@paint-ai.name	ペイントの AI をオフにする
+@password-reveal.desc	Windows のパスワード欄から目のアイコンが消えます。
+@password-reveal.name	パスワード表示ボタンを隠す
+@pcie-link.desc	グラフィックカードや SSD との接続が常に全速になります。
+@pcie-link.name	PCI Express の省電力をオフにする
+@pcie-link.use	接続が起きるときの短い遅れをなくします。一部のマザーボードでは、突然固まる問題も直ります。
+@photo-viewer.desc	Windows 7 の軽いビューアーが「プログラムから開く」に出ます。
+@photo-viewer.name	Windows フォト ビューアーを戻す
+@plan-balanced.desc	Windows の標準で、仕事が少ないときはプロセッサを遅くします。
+@plan-balanced.name	バランスのプランに戻す
+@plan-balanced.use	普段使いで最も静かで冷える選択です。
+@plan-high.breaks	消費電力が増え、ノート PC の電池が早く減ります。
+@plan-high.desc	プロセッサがクロックを高く保ち、作業の合間も遅くなりません。
+@plan-high.name	高パフォーマンスのプランを使う
+@plan-high.use	バランスのプランはクロックを下げ、必要なときに上げます。その短い待ちがなくなります。新しい PC では効果が小さく、古い PC では大きくなります。
+@plan-ultimate.breaks	何もしていなくても消費電力と発熱が増えます。
+@plan-ultimate.desc	ワークステーション向けの隠しプランで、部品は眠りません。
+@plan-ultimate.name	究極のパフォーマンスのプランを使う
+@plan-ultimate.use	高パフォーマンスの一段上です。二つの差は、ゲームではたいてい測れないほど小さいものです。
+@pointer-black.desc	白いページで見やすくなります。Windows に付いてきます。
+@pointer-black.name	黒いマウスポインター
+@pointer-inverted.desc	白の上では黒、黒の上では白になります。
+@pointer-inverted.name	色が反転するマウスポインター
+@power-throttling.breaks	ノート PC の電池の持ちが短くなります。
+@power-throttling.desc	裏で動くプログラムも全速で働きます。
+@power-throttling.name	電力調整をオフにする
+@power-throttling.use	Windows は節約のため、使っていないウィンドウを遅くします。レンダリング、サーバー、ダウンロードが裏で動くなら役立ちます。
+@prefer-ipv4.desc	IPv6 は有効なままで、先に IPv4 を試します。
+@prefer-ipv4.name	IPv4 を優先する
+@prefer-ipv4.use	一部のプロバイダーでは IPv6 の調子が悪く、サイトが開くのが遅れます。先に IPv4 を試すと待ちが消えます。この問題がなければ差はありません。
+@previous-start.breaks	実験的です。Microsoft が古い配置をなくすと使えなくなります。
+@previous-start.desc	一ページの新しいスタートが、以前の見た目に戻ります。
+@previous-start.name	以前のスタートの配置に戻す
+@print-screen.desc	このキーで Snipping Tool は開きません。Win+Shift+S では開きます。
+@print-screen.name	Print Screen で画面全体をコピーする
+@program-inventory.desc	インストール済みプログラムの一覧は Microsoft に送られず、ステップの記録もオフになります。
+@program-inventory.name	プログラムの一覧収集をオフにする
+@recall.desc	画面が撮影も保存もされません。
+@recall.name	Recall をオフにする
+@recent-files.desc	開いたファイルとフォルダーがホームに出ません。
+@recent-files.name	エクスプローラーに最近のファイルを出さない
+@remote-assistance.desc	使わないなら開けておく必要はありません。リモート デスクトップには影響しません。
+@remote-assistance.name	リモート アシスタンスをオフにする
+@remote-desktop.breaks	ほかの場所からリモート デスクトップで接続している場合、使えなくなります。
+@remote-desktop.desc	リモート デスクトップでこの PC に接続できなくなります。
+@remote-desktop.name	リモート デスクトップをオフのままにする
+@reserved-storage.breaks	ディスクが一杯だと Windows の更新に失敗することがあります。
+@reserved-storage.desc	ディスクをおよそ 7 GB 空けます。
+@reserved-storage.name	予約済みの記憶域を解放する
+@reserved-storage.use	Windows は更新のために容量を確保し、使用中のように見えます。解放すると自分で使えます。128 GB などの小さなドライブで役立ちます。
+@rgb-lights.desc	キーボードやマウス専用のソフトが引き続き制御します。
+@rgb-lights.name	Windows に RGB ライトを制御させない
+@s3-sleep.breaks	BIOS が S3 に対応していないと、PC がスリープから復帰しません。
+@s3-sleep.desc	Modern Standby の代わりに通常のスリープが働きます。
+@s3-sleep.name	古い S3 スリープを強制する
+@scroll-bars.desc	縮んだり消えたりしません。
+@scroll-bars.name	スクロールバーを常に表示する
+@search-box-hidden.desc	Win キーを押して入力すれば、今までどおり検索できます。
+@search-box-hidden.name	検索ボックスを隠す
+@search-box-icon.desc	大きな欄が小さな虫めがねになります。
+@search-box-icon.name	検索をアイコンだけにする
+@search-highlights.desc	検索欄の日替わり画像と話題が消えます。
+@search-highlights.name	検索のハイライトをオフにする
+@search-webview.breaks	実験的です。次の Windows の更新で元に戻るか、検索が壊れることがあります。
+@search-webview.desc	Microsoft の隠し機能スイッチで、公式の説明はありません。
+@search-webview.name	検索の WebView2 をオフにする
+@settings-home.desc	「設定」がすぐシステムのページで開きます。
+@settings-home.name	「設定」のホームを隠す
+@settings-suggestions.desc	「設定」アプリに広告が出ません。
+@settings-suggestions.name	「設定」のおすすめをオフにする
+@settings-sync.breaks	設定が新しい PC に引き継がれません。
+@settings-sync.desc	テーマ、言語、パスワードはアカウントに送られません。
+@settings-sync.name	設定の同期をオフにする
+@share-suggestions.desc	入れていないアプリが共有の一覧に出ません。
+@share-suggestions.name	共有のおすすめをオフにする
+@shortcut-arrow.desc	ショートカットがプログラム本来のアイコンに見えます。
+@shortcut-arrow.name	ショートカットの矢印を外す
+@shortcut-suffix.desc	新しいショートカットにはプログラム名だけが付きます。
+@shortcut-suffix.name	名前に「ショートカット」を付けない
+@sign-in-blur.desc	パスワード画面の背景がはっきり見えます。
+@sign-in-blur.name	サインイン画面をくっきりさせる
+@sign-in-picture.desc	画像が消え、画面がアクセントカラーで埋まります。
+@sign-in-picture.name	サインイン画面を単色にする
+@silent-app-installs.desc	Candy Crush のような宣伝アプリが勝手に現れません。
+@silent-app-installs.name	アプリの無断インストールをブロックする
+@sleep-network.breaks	スリープ中はダウンロードと通知が止まります。
+@sleep-network.desc	Modern Standby 中、かばんの中の熱とバッテリーの消費が減ります。
+@sleep-network.name	スリープ中はネットワークを切る
+@sleep-network.use	Modern Standby では、ネットワークをつないだまま眠り、ときどき起きます。切っておけば、かばんの中の熱と夜の消費が減ります。
+@sleep-never.breaks	電源を切るまで PC は動き続けます。
+@sleep-never.desc	長いダウンロードやレンダリングが中断されません。画面は消えます。
+@sleep-never.name	自動でスリープしない
+@snap-layouts.desc	レイアウトの図がポインターの下に出ません。
+@snap-layouts.name	最大化ボタンのレイアウトをオフにする
+@snap-suggestions.desc	ウィンドウを端に寄せても、ほかのウィンドウを聞かれません。
+@snap-suggestions.name	スナップの提案をオフにする
+@spotlight-icon.desc	「この画像の詳細」のアイコンが消えます。
+@spotlight-icon.name	デスクトップのスポットライトアイコンを隠す
+@start-all-grid.desc	アプリが五十音順のグリッドに並びます。
+@start-all-grid.name	「すべてのアプリ」をグリッドで表示する
+@start-all-hidden.breaks	ピン留めしていないアプリは検索して開きます。
+@start-all-hidden.desc	スタートにはピン留めしたものだけが並びます。
+@start-all-hidden.name	「すべてのアプリ」を隠す
+@start-all-list.desc	アプリが昔ながらの一覧に並びます。
+@start-all-list.name	「すべてのアプリ」を一覧で表示する
+@start-all-pins.desc	二行ではなく、ピン留めしたアプリ全部でスタートが開きます。
+@start-all-pins.name	ピン留めを常にすべて表示する
+@start-folders.desc	スタートの下に小さなアイコンが二つ付きます。そこで選んだほかのフォルダーと入れ替わります。
+@start-folders.name	電源ボタンの横に設定とエクスプローラーを置く
+@start-hibernate.desc	作業中の内容をディスクに保存し、電気を使いません。休止状態がオンである必要があります。
+@start-hibernate.name	電源メニューに休止状態を表示する
+@start-more-pins.desc	ピン留めの部分が広がり、おすすめが縮みます。
+@start-more-pins.name	ピン留めアプリを増やす
+@start-most-used.desc	よく開くものがスタートに出なくなります。
+@start-most-used.name	よく使うアプリを隠す
+@start-phone-panel.desc	横のスマートフォン連携の部分が表示されません。
+@start-phone-panel.name	スタートのスマホパネルをオフにする
+@start-recently-added.desc	新しく入れたものが上に出なくなります。
+@start-recently-added.name	最近追加したアプリを隠す
+@start-recommended.breaks	Pro と Home で働かせるため、学校の PC だと Windows に伝えます。
+@start-recommended.desc	ピン留めしたアプリの場所が広がります。
+@start-recommended.name	「おすすめ」欄を隠す
+@start-site-suggestions.desc	閲覧履歴のサイトがすすめられません。
+@start-site-suggestions.name	スタートのサイト提案をオフにする
+@start-suggestions.desc	おすすめのアプリやヒントが出ません。
+@start-suggestions.name	スタートのおすすめをオフにする
+@start-user-name.desc	画面を見せるとき、アカウントの情報が見えません。
+@start-user-name.name	スタートで名前を隠す
+@startup-delay.desc	デスクトップが出るとすぐプログラムが開きます。
+@startup-delay.name	スタートアップの遅延をなくす
+@startup-delay.use	デスクトップが出た後、Windows はスタートアップのプログラムを数秒待たせます。この待ちが消えます。ハードディスク（HDD）では、最初デスクトップが重くなることがあります。
+@startup-sound.desc	Windows が音を鳴らさず起動します。
+@startup-sound.name	起動音をオフにする
+@sticky-keys.desc	固定キーの操作がゲームを中断しません。
+@sticky-keys.name	固定キーの確認をオフにする
+@sticky-keys.use	Shift を 5 回押すと、ゲームを最小化する確認が出ます。Shift で走るゲームで急にデスクトップへ戻るのはこのためです。
+@storage-sense.desc	Windows が一時ファイルを勝手に消しません。
+@storage-sense.name	ストレージ センサーをオフにする
+@storage-sense.use	ディスクがいっぱいに近づくと、Windows は一時ファイルとごみ箱を黙って空にすることがあります。止めれば、消すものは自分で決められます。速くはなりません。
+@store-search.desc	入れていないアプリが結果に出ません。
+@store-search.name	検索の Store 提案をオフにする
+@sudo.desc	普通のターミナルから、一つのコマンドを管理者として新しいウィンドウで実行します。
+@sudo.name	sudo コマンドをオンにする
+@suggested-notifications.desc	「バックアップを有効にする」のような通知が来ません。
+@suggested-notifications.name	おすすめの通知をオフにする
+@svc-connection-sharing.breaks	モバイル ホットスポット、WSL、Hyper-V のネットワークが使えなくなります。
+@svc-connection-sharing.desc	SharedAccess サービスは動きません。
+@svc-connection-sharing.name	接続の共有をオフにする
+@svc-error-reporting.desc	WerSvc は起動しなくなります。
+@svc-error-reporting.name	エラー報告サービスをオフにする
+@svc-fax.desc	ファックスを送らないなら不要です。
+@svc-fax.name	FAX サービスをオフにする
+@svc-insider.breaks	Insider チャネルの新しいビルドが届きません。
+@svc-insider.desc	プレビュー版を受け取らないなら不要です。
+@svc-insider.name	Insider サービスをオフにする
+@svc-inventory.desc	InventorySvc は Windows と一緒に起動しません。
+@svc-inventory.name	互換性の一覧収集を保留する
+@svc-inventory.use	このサービスは、プログラムとドライバーが次の大型バージョンに合うかをときどき調べます。止めておくと、起動時にこの確認をしません。
+@svc-maps.desc	MapsBroker は Windows と一緒に起動しません。
+@svc-maps.name	地図のダウンロードサービスを保留する
+@svc-maps.use	オフラインマップを入れていなければ、このサービスに仕事はありません。起動時のサービスが一つ減りますが、目に見える差は期待しないでください。
+@svc-media-sharing.desc	音楽はネットワークで共有されません。
+@svc-media-sharing.name	Media Player のネットワーク共有をオフにする
+@svc-offline-files.desc	会社のネットワークだけで使われます。
+@svc-offline-files.name	オフライン ファイルをオフにする
+@svc-print.breaks	PDF への出力も含め、印刷できなくなります。
+@svc-print.desc	プリンターのない PC 向けです。
+@svc-print.name	印刷サービスをオフにする
+@svc-print.use	メモリを数 MB 空け、よく穴が見つかるサービスを閉じます。
+@svc-remote-registry.desc	レジストリにネットワークから接続できません。
+@svc-remote-registry.name	リモート レジストリをオフにする
+@svc-retail-demo.desc	RetailDemo は店頭の展示用 PC だけのものです。
+@svc-retail-demo.name	店頭デモサービスをオフにする
+@svc-search.breaks	スタートとエクスプローラーの検索が明らかに遅くなります。
+@svc-search.desc	ディスクとプロセッサが裏でファイルを調べません。
+@svc-search.name	検索インデックスをオフにする
+@svc-search.use	Windows は検索を速くするため、ファイルの中身を調べ続けます。オフにすると遅いディスクと古いプロセッサは楽になりますが、検索は遅くなります。
+@svc-sysmain.breaks	SSD では差がなく、プログラムの初回起動が遅くなることがあります。
+@svc-sysmain.desc	ハードディスク（HDD）の使用率が 100% のままになる問題を解消できます。
+@svc-sysmain.name	SysMain をオフにする
+@svc-sysmain.use	SysMain はよく使うプログラムを先にメモリへ読み込みます。ハードディスクでは、この読み込みがディスク全体を占めることがあります。SSD ではオフにしても得はありません。
+@svc-telemetry.desc	DiagTrack はデータを集めて送るサービスです。
+@svc-telemetry.name	テレメトリサービスを止める
+@svc-telemetry.use	このサービスがなければ、ディスクと回線をときどき占める収集が終わります。速さの差は小さく、本当の利点はプライバシーです。
+@svc-xbox.breaks	Game Pass、Minecraft、Xbox サインインのあるゲームが開きません。
+@svc-xbox.desc	サインイン、セーブ、ネットワーク、周辺機器の四つをまとめて扱います。
+@svc-xbox.name	Xbox サービスをオフにする
+@svc-xbox.use	これらのサービスは、たいてい Xbox のゲームを開いたときだけ動きます。メモリでは感じません。余分なサービスが嫌な人向けです。
+@svchost-grouping.breaks	1 つのサービスが落ちると、同じプロセスのほかのサービスも落ちます。
+@svchost-grouping.desc	タスク マネージャーの svchost の行が減り、メモリが少し空きます。
+@svchost-grouping.name	サービスを 1 つのプロセスにまとめる
+@svchost-grouping.use	メモリが 3.5 GB を超える PC では、Windows はサービスごとに別のプロセスを使います。まとめると一覧が短くなり、最大で数百 MB 空きますが、速さは変わりません。
+@tailored-experiences.desc	Microsoft は診断データからヒントや広告を作りません。
+@tailored-experiences.name	個人向けのおすすめをオフにする
+@task-ceip.desc	データを集めるスケジュールタスクが止まります。
+@task-ceip.name	カスタマー エクスペリエンスのタスクをオフにする
+@task-compatibility.desc	ときどきプロセッサに負担をかける CompatTelRunner は動きません。
+@task-compatibility.name	互換性スキャンをオフにする
+@task-compatibility.use	CompatTelRunner は一日に一度プログラムを調べて報告を書き、ディスクとプロセッサの使用が跳ね上がります。このタスクがなければ、急に遅くなりません。
+@task-disk-diagnostics.desc	ディスクのデータは Microsoft に送られません。ディスク自身の検査は続きます。
+@task-disk-diagnostics.name	ディスクの診断を送らない
+@task-error-reports.desc	待機中の報告は後からも送られません。
+@task-error-reports.name	待機中のエラー報告をオフにする
+@task-feedback.desc	DmClient のタスクは動きません。
+@task-feedback.name	フィードバックのタスクをオフにする
+@task-maps.desc	オフラインマップのお知らせが来ません。
+@task-maps.name	地図の通知をオフにする
+@task-view.desc	Win+Tab は今までどおり使えます。
+@task-view.name	タスクビューのボタンを隠す
+@taskbar-badges.desc	未読の数がタスクバーに出なくなります。
+@taskbar-badges.name	アイコンの数字バッジを隠す
+@taskbar-combine-full.desc	バーがいっぱいになるまで、ウィンドウは分かれたままです。
+@taskbar-combine-full.name	タスクバーが一杯ならウィンドウをまとめる
+@taskbar-corner.desc	Windows 10 のように、タスクバーの右端ですべてのウィンドウを隠せます。
+@taskbar-corner.name	隅をクリックしてデスクトップを表示する
+@taskbar-end-task.desc	タスク マネージャーなしで、固まったプログラムを閉じられます。
+@taskbar-end-task.name	右クリックに「タスクを終了する」を加える
+@taskbar-flashing.desc	用があるアプリがタスクバーで点滅しません。
+@taskbar-flashing.name	アイコンを点滅させない
+@taskbar-left.desc	スタートボタンが元の場所に戻ります。
+@taskbar-left.name	アイコンを左にそろえる
+@taskbar-never-combine.desc	ウィンドウが一つずつ、タイトル付きで見えます。
+@taskbar-never-combine.name	ウィンドウをまとめない
+@taskbar-one-screen.desc	ほかのモニターには出ません。
+@taskbar-one-screen.name	タスクバーをメイン画面だけに出す
+@taskbar-other-combine.desc	ほかのモニターでも、ウィンドウが分かれてタイトルが付きます。
+@taskbar-other-combine.name	ほかの画面でウィンドウをまとめない
+@taskbar-own-screen.desc	複数のモニターでは、それぞれのバーが自分のウィンドウを表示します。
+@taskbar-own-screen.name	アイコンをウィンドウのある画面に置く
+@taskbar-pen-keyboard.desc	どちらの機能も使え、アイコンだけが消えます。
+@taskbar-pen-keyboard.name	ペンとタッチキーボードのボタンを隠す
+@taskbar-share.desc	通話中、サムネイルの上の共有ボタンが消えます。
+@taskbar-share.name	タスクバーからウィンドウを共有しない
+@taskbar-small.desc	アイコンがより多く入り、バーの高さは変わりません。
+@taskbar-small.name	小さいタスクバーアイコンを使う
+@taskbar-thin.desc	ボタンが小さくなり、ウィンドウの場所が広がります。
+@taskbar-thin.name	タスクバーを細くする
+@telemetry.breaks	Insider チャネルの場合、新しいプレビュービルドが届かなくなります。
+@telemetry.desc	Home と Pro では完全にオフにできず、Windows は必須のデータだけを送ります。
+@telemetry.name	テレメトリを最小限にする
+@teredo-off.breaks	古い Xbox ゲームのパーティーチャットが使えないことがあります。
+@teredo-off.desc	古い IPv6 トンネルをオフにします。
+@teredo-off.name	Teredo をオフにする
+@teredo-off.use	Teredo は IPv6 のないネットワーク用の古い橋渡しです。オフにしても速くはなりませんが、外への道が一つ閉じます。
+@transparency.desc	性能の低いグラフィックカードで役立ちます。
+@transparency.name	透明効果をオフにする
+@transparency.use	グラフィックカードはタスクバーやメニューの裏のぼかしを計算し続けます。内蔵グラフィックではウィンドウが少し滑らかになり、専用カードでは差がありません。
+@tray-all.desc	矢印の裏に何も隠れません。
+@tray-all.name	トレイのアイコンを常にすべて表示する
+@typing-data.desc	入力した文字は、個人用辞書のために集められたり送られたりしません。
+@typing-data.name	入力内容の収集を止める
+@update-deferral.breaks	Windows の新機能が遅れて届きます。
+@update-deferral.desc	不具合のある更新は、届く前に直されます。
+@update-deferral.name	大型更新を 1 年、修正を 4 日遅らせる
+@update-notify.breaks	セキュリティ修正も許可するまで待ちます。
+@update-notify.desc	更新があると Windows が知らせ、あなたを待ちます。
+@update-notify.name	更新のダウンロード前に確認する
+@update-off.breaks	セキュリティ修正が届かず、PC は月ごとに危険になります。Store アプリや Windows の機能が入らないことがあります。Windows がオンに戻すことがあるので、「更新の監視」はオンのままにしてください。
+@update-off.desc	元に戻すまで、更新はダウンロードもインストールもされません。
+@update-off.name	Windows Update をオフにする
+@update-sharing.desc	あなたの回線で Windows の更新をほかの人に配りません。
+@update-sharing.name	更新の共有をオフにする
+@update-sharing.use	PC はダウンロードした更新の一部をほかの人に送ります。止めるとアップロードの速さが自分のものになり、ゲームの急なラグが減ることがあります。
+@usb-suspend.desc	使っていないように見える USB ポートの電源を Windows が切りません。
+@usb-suspend.name	USB 機器をスリープさせない
+@usb-suspend.use	マウス、キーボード、ヘッドセットが一瞬消えるときに役立ちます。
+@utc-clock.breaks	デュアルブートでなければ触らないでください。時計がずれます。
+@utc-clock.desc	Linux とのデュアルブートで時計がずれなくなります。
+@utc-clock.name	ハードウェアの時計を UTC として扱う
+@verbose-startup.desc	「お待ちください」の代わりに今の手順を表示します。
+@verbose-startup.name	起動中の処理内容を表示する
+@visual-studio-telemetry.desc	改善プログラムから抜けます。
+@visual-studio-telemetry.name	Visual Studio のテレメトリをオフにする
+@voice-activation.desc	アプリが裏で呼びかけの言葉を聞きません。
+@voice-activation.name	音声による起動をオフにする
+@volume-ducking.desc	Discord で話しているとき、ゲームと音楽の音量が変わりません。
+@volume-ducking.name	通話中にほかの音を下げない
+@wallpaper-quality.desc	Windows が JPEG の壁紙を圧縮しません。この後、画像を選び直してください。
+@wallpaper-quality.name	壁紙を元の画質で保つ
+@welcome-screen.desc	「デバイスのセットアップを完了しましょう」の画面が戻りません。
+@welcome-screen.name	更新後のようこそ画面をオフにする
+@widgets.desc	ニュースと天気のパネルが消え、その WebView2 プロセスも終わります。
+@widgets.name	ウィジェットをオフにする
+@widgets.use	パネルを閉じていても、裏に WebView2 のプロセスがいくつか残ります。オフにすると終了し、メモリが最大で数百 MB 空きます。
+@wifi-auto-connect.desc	おすすめの公衆ネットワークに勝手に接続しません。
+@wifi-auto-connect.name	開放された Wi-Fi に自動でつながない
+@wifi-power.desc	無線アダプターの省電力をオフにします。
+@wifi-power.name	Wi-Fi をフルパワーで動かす
+@wifi-power.use	無線ネットワークで ping が安定します。有線では得がありません。
+@window-shake.desc	ウィンドウのタイトルをつかんで振ってください。Windows 11 ではオフになっていました。
+@window-shake.name	ウィンドウを振ってほかを隠す
+@window-snapping.breaks	Win+矢印キーも使えなくなります。
+@window-snapping.desc	端へ引っ張っても、ウィンドウの大きさは変わりません。
+@window-snapping.name	ウィンドウのスナップを完全にオフにする
+@windows-tips.desc	作業中のヒントの通知が止まります。
+@windows-tips.name	Windows のヒントをオフにする
+@wpbt.breaks	ノート PC の追跡ソフトが使えなくなります。
+@wpbt.desc	クリーンインストールの後、メーカーのソフトが戻りません。
+@wpbt.name	BIOS からのソフトのインストールをブロックする
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	怪しいファイルを試すための、ウィンドウで動くまっさらな Windows。閉じるとすべて消えます。
+A few seconds	数秒
+A larger one means fewer stutters	大きいほどカクつきが減ります
+A newer version was already installed.	より新しいバージョンがすでに入っていました。
+A pending update will download again.	保留中の更新はもう一度ダウンロードされます。
+A rule on this PC blocks it.	この PC の規則でブロックされています。
+A site or an address	サイトまたはアドレス
+A small directory server for testing programs.	プログラムのテスト用の小さなディレクトリサーバー。
+A wrong clock breaks sign-ins and secure sites.	時計がずれているとサインインや安全なサイトが使えません。
+AI	AI
+AI assistant from OpenAI	OpenAI の AI アシスタント
+AI that codes in the terminal	ターミナルでコードを書く AI
+AMD	AMD
+AMD and Intel graphics settings	AMD と Intel のグラフィック設定
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS 画面共有
+ASUS second screen	ASUS セカンド画面
+About a minute	約 1 分
+About this app	このアプリについて
+Account name	アカウント名
+Accounts, groups and automatic sign-in	アカウント、グループ、自動サインイン
+Acer registration form	Acer 登録フォーム
+Acer support tool	Acer サポートツール
+Active plan	使用中のプラン
+Adapters, IP addresses and bridges	アダプター、IP アドレス、ブリッジ
+Add	追加
+Add a folder	フォルダーを追加
+Add a game	ゲームを追加
+Add a program	プログラムを追加
+Add to the right-click menu	右クリックメニューに追加
+Added	追加日
+Added by you	自分で追加
+Adds web results to Start search	スタートの検索に Web の結果を加えます
+Adds your own programs to the menu of files, folders and the desktop	自分のプログラムをファイル、フォルダー、デスクトップのメニューに加えます
+Administrator permission wasn't given.	管理者の許可が得られませんでした。
+Ads and suggestions	広告とおすすめ
+Advanced startup	スタートアップの詳細設定
+After Explorer restarts	エクスプローラーの再起動後
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	初期化後にリストを開けば、プログラムを一度に戻せます。名前とバージョンを保存し、ファイルや設定は保存しません。
+After a restart	再起動後
+After signing out and in	サインアウトして入り直した後
+Alarms, timer and focus	アラーム、タイマー、集中
+All	すべて
+All accounts, new ones too.	すべてのアカウント（新しいものも含む）。
+All of Microsoft's expert tools	Microsoft の上級者向けツール一式
+Allowed programs and rules	許可されたプログラムと規則
+Always	常に
+Amazon cloud from the terminal	ターミナルから使う Amazon のクラウド
+Android app development	Android アプリの開発
+Animations	アニメーション
+Anisotropic filtering	異方性フィルタリング
+Another DNS address	別の DNS アドレス
+Another install is running. Wait for it to finish.	別のインストールが実行中です。終わるまでお待ちください。
+Another system inside Windows	Windows の中で動く別のシステム
+Anthropic's AI assistant	Anthropic の AI アシスタント
+Anti-cheat. Games that need it won't start without it.	アンチチート。必要とするゲームはこれがないと起動しません。
+Antivirus	ウイルス対策
+App	アプリ
+App Installer {0}	アプリ インストーラー {0}
+App caches	アプリのキャッシュ
+App path	アプリの場所
+Appearance	外観
+Applied	適用済み
+Applied settings	適用した設定
+Apply	適用
+Apply recommended	おすすめを適用
+Apply what suits that PC	その PC に合うものを適用
+Apply what this PC has now	この PC の今の状態を適用
+Apply {0} change|Apply {0} changes	{0} 件の変更を適用
+Apply {0} setting|Apply {0} settings	{0} 件の設定を適用
+Applying	適用中
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	アプリは Windows の一部である WinGet で入れますが、ここにはありません。RustDebloat が Microsoft から取得できます。選択はそのまま残ります。
+Apps to install	インストールするアプリ
+Apps to remove	削除するアプリ
+Apps to update	更新するアプリ
+Archive	アーカイブ
+Arranging windows	ウィンドウの配置
+Ask every time	毎回確認する
+Asking GitHub	GitHub に確認中
+Asking Windows which features are on	有効な機能を Windows に確認中
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	起動のたびに、RustDebloat（GitHub）やアプリ（WinGet）に新しいバージョンがあるか確認します。許可するまで何もダウンロードしません。
+At the first sign-in	最初のサインイン時
+Audio	オーディオ
+Auto	自動
+Automatic	自動
+Automatic registry backup	レジストリの自動バックアップ
+BIOS	BIOS
+BIOS version	BIOS のバージョン
+Background part of Vantage	Vantage の常駐部分
+Background services and scheduled tasks	バックグラウンドのサービスと予定されたタスク
+Backs up the whole PC	PC 全体をバックアップ
+Balanced	バランス
+Balanced, adjusted to this PC and to what you use on it.	この PC と使い方に合わせて調整したバランス。
+Battery	バッテリー
+Before and after	変化の記録
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	変化の記録は起動時間と空き容量を表示します。RAM は開いているアプリに左右されるだけなので外しました
+Best picture	最高の画質
+Better editing in Command Prompt	コマンドラインの入力を快適に
+Better looking folder listing	見やすいフォルダー一覧
+Bing Search	Bing 検索
+Bing Translator	Bing 翻訳
+Black	ブラック
+Blocked, {0}	ブロック中、{0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	拡張機能なしで PC 全体のサイトをブロックしたり、家の機器に名前を付けたりします。
+Blocks ads and trackers by itself	広告と追跡を自動でブロック
+Blocks ads for the whole network	ネットワーク全体の広告をブロック
+Blocks ads in every app	すべてのアプリの広告をブロック
+Blocks sites or sends a name to an address, in every browser and app	すべてのブラウザーとアプリで、サイトをブロックしたり名前をアドレスに結び付けたりします
+Boost	ブースト
+Boot mode	ブートモード
+Brightness for every monitor	モニターごとの明るさ
+Brings back the old taskbar and Start	以前のタスクバーとスタートを取り戻す
+Browser caches	ブラウザーのキャッシュ
+Browser driven by the keyboard	キーボードで操作するブラウザー
+Browser made in Vietnam	ベトナム生まれのブラウザー
+Browser registration	ブラウザーの登録
+Browser with a side panel	サイドバー付きのブラウザー
+Browser with an AI assistant	AI アシスタント付きのブラウザー
+Browser with built-in notes	ノートを内蔵したブラウザー
+Browsers	ブラウザー
+Browses folders in the terminal	ターミナルでフォルダーを見て回る
+Build	ビルド
+Building the ISO	ISO を作成中
+Builds .NET programs	.NET アプリをビルド
+Builds C and C++ projects	C と C++ のプロジェクトをビルド
+Builds an install ISO with your account, choices and settings in it	アカウント、選択、設定を入れたインストール用 ISO を作ります
+Builds and runs Java programs	Java プログラムをビルドして実行
+Builds websites from text	テキストから Web サイトを作成
+Burns disc images	ディスクイメージを書き込む
+Business reports	ビジネスレポート
+C and C++ editor	C と C++ のエディター
+C# and game code editor	C# とゲーム用コードのエディター
+CPU	CPU
+Calculator	電卓
+Calendar	カレンダー
+Calendar linked to Notion	Notion とつながるカレンダー
+Calendars and tasks in one place	カレンダーとタスクを一か所に
+Camera	カメラ
+Camera effects	カメラ効果
+Can be installed	インストールできます
+Can be restored from the Recycle Bin.	ごみ箱から戻せます。
+Can block key combinations such as Ctrl+Alt+Del.	Ctrl+Alt+Del などのキー操作をブロックできます。
+Can limit its own CPU, RAM and network use	自分のプロセッサ、メモリ、通信を制限できる
+Can throw away every change on the disk at each restart.	再起動のたびにディスクへの変更をすべて捨てられます。
+Can't be measured without administrator rights	管理者権限がないと測定できません
+Can't be removed	削除できません
+Cancel	キャンセル
+Cancel the restart	再起動をキャンセル
+Cancelled	キャンセルしました
+Cancelling	キャンセル中
+Card games with ads	広告付きのカードゲーム
+Catppuccin	Catppuccin
+Caution	注意
+Changing them	変更方法
+Channels for work teams	仕事のチーム向けチャンネル
+Charts and reports from data	データからグラフとレポートを作成
+Chat	チャット
+Chat and calls	チャットと通話
+Chat on the open Matrix network	開かれた Matrix ネットワークでのチャット
+Chat that runs over e-mail	メールで動くチャット
+Chat without any user ID	識別情報のいらないチャット
+Check RustDebloat now	今すぐ RustDebloat を確認
+Check for updates	更新を確認
+Check the Windows drive	Windows ドライブを検査
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	チェックした項目を削除します。フォルダーはごみ箱へ移り、レジストリ項目は先にバックアップされます。
+Checking	確認中
+Checking system files	システムファイルを検査中
+Checking the Windows image	Windows イメージを検査中
+Checking {0}	{0} を検査中
+Checks and formats Python code	Python のコードを点検して整形
+Checks and formats web code	Web のコードを点検して整形
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	DISM で Windows イメージを調べ、壊れていれば Windows Update から修復し、続けて SFC で全システムファイルを検査します。自分のファイルやプログラムには触れません。
+Checks your English writing	英語の文章を点検
+Choose	選ぶ
+Choose your language	言語を選んでください
+Chromium compiled for speed	速さのためにビルドした Chromium
+Chromium with an ad blocker	広告ブロック付きの Chromium
+Chromium with more tab options	タブの設定を増やした Chromium
+Chromium without Google services	Google のサービスを除いた Chromium
+Chromium-based, with a built-in translator	Chromium ベース、翻訳を内蔵
+Clang and other compiler tools	Clang とその他のコンパイラーツール
+Classic Start menu	昔ながらのスタートメニュー
+Classic Windows tools	従来の Windows ツール
+Classic browser for older PCs	古い PC 向けの昔ながらのブラウザー
+Cleaning: {0}	クリーンアップ中: {0}
+Cleans the disk	ディスクを掃除
+Cleanup	クリーンアップ
+Cleanup finished	クリーンアップ完了
+Clear	消去
+Clear history	履歴を消去
+Clear selection	選択を解除
+Clear the DNS cache	DNS キャッシュを消去
+Clear the print queue	印刷待ちを消去
+Clears standby memory	スタンバイメモリを空ける
+Click a group to see what's inside and pick items one by one.	グループをクリックすると中身が見え、項目を 1 つずつ選べます。
+Client for Apple Music	Apple Music のクライアント
+Client for Facebook Messenger	Facebook Messenger のクライアント
+Client for Soulseek	Soulseek のクライアント
+Clipboard history with tabs	タブ付きのクリップボード履歴
+Clock	時計
+Clocks, meters and skins on the desktop	デスクトップの時計、メーター、スキン
+Close	閉じる
+Close RustDebloat and try again.	RustDebloat を閉じてもう一度お試しください。
+Close the apps first. Windows may ask for permission for each one.	先にアプリを閉じてください。アプリごとに Windows が許可を求めることがあります。
+Cloud folder	クラウドフォルダー
+Cloud folder on your own server	自分のサーバーに置くクラウドフォルダー
+Cloud storage	クラウドストレージ
+Cloudflare's free tunnel, 1.1.1.1	Cloudflare の無料トンネル、1.1.1.1
+Code editor with AI	AI 付きのコードエディター
+Code editor with add-ons	拡張機能を使えるコードエディター
+Codecs and the media base that many programs and games use.	多くのプログラムやゲームが使うコーデックとメディアの土台。
+Collects and sorts design files	デザイン素材を集めて整理
+Collects sources for papers	論文の資料を集める
+Colour theme	カラーテーマ
+Coloured prompt for every shell	どのシェルでも使える色付きプロンプト
+Colours, animations and visual effects	色、アニメーション、視覚効果
+Command	コマンド
+Command line	コマンドライン
+Command line with tabs	タブ付きのコマンドライン
+Compares files and folders	ファイルとフォルダーを比較
+Compilers without the editor	エディターなしのコンパイラー
+Computer Management	コンピューターの管理
+Connected adapters	接続中のアダプター
+Connects to cloud PCs	クラウド PC に接続します
+Connects to printers by web address. Some network printers use it.	Web アドレスでプリンターに接続します。一部のネットワークプリンターが使います。
+Connects with .ovpn files	.ovpn ファイルで接続
+Contact, calendar and file shortcuts	連絡先、カレンダー、ファイルのショートカット
+Containers	コンテナー
+Containers and Kubernetes on your PC	自分の PC でコンテナーと Kubernetes
+Containers without Docker	Docker なしのコンテナー
+Containers, needs WSL or Hyper-V	コンテナー。WSL か Hyper-V が必要
+Continue in background	バックグラウンドで続ける
+Control Panel	コントロール パネル
+Control another PC from afar	別の PC を遠隔操作
+Controls Kubernetes clusters	Kubernetes クラスターを操作
+Controls lights of many brands	多くのメーカーの照明を操作
+Controls processor core parking	プロセッサのコアの休止を調整
+Converts and shrinks videos	動画を変換して小さく
+Converts between document formats	文書の形式を変換
+Converts many images at once	多くの画像をまとめて変換
+Converts sound and video by command	コマンドで音声と動画を変換
+Converts sound files and rips CDs	音声を変換し、CD をコピー
+Converts video, sound and pictures	動画、音声、画像を変換
+Copies audio CDs without errors	音楽 CD を誤りなくコピー
+Copies files between clouds	クラウドの間でファイルをコピー
+Copies files faster and checks them	ファイルを速くコピーして確認
+Copies text out of pictures	画像から文字をコピー
+Copilot+ promo app	Copilot+ の宣伝アプリ
+Copilot, Recall and the AI buttons added to apps	Copilot、Recall、アプリに追加された AI ボタン
+Couldn't add the game	ゲームを追加できませんでした
+Couldn't build the ISO	ISO を作成できませんでした
+Couldn't delete	削除できませんでした
+Couldn't delete: {0}. It may be in use, restart and search again from History.	削除できませんでした: {0}。使用中かもしれません。再起動して履歴からもう一度検索してください。
+Couldn't look for leftovers	残りを検索できませんでした
+Couldn't make a restore point, nothing was changed. Windows says: {0}	復元ポイントを作成できず、何も変更していません。Windows の応答: {0}
+Couldn't open the Store	Store を開けませんでした
+Couldn't open the folder	フォルダーを開けませんでした
+Couldn't open the installer	インストーラーを開けませんでした
+Couldn't open the page	ページを開けませんでした
+Couldn't open the window	ウィンドウを開けませんでした
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	フォルダー {0} を準備できませんでした。管理者が作ったものでなければ、中を確認して削除してください。
+Couldn't read a value in the undo record: {0}	取り消し記録の値を読み取れませんでした: {0}
+Couldn't read the file	ファイルを読み取れませんでした
+Couldn't read the undo record: {0}	取り消し記録を読み取れませんでした: {0}
+Couldn't save	保存できませんでした
+Couldn't start the game	ゲームを起動できませんでした
+Couldn't write the undo record: {0}	取り消し記録を書き込めませんでした: {0}
+Crash dump	クラッシュダンプ
+Crash dumps	クラッシュダンプ
+Creates and edits fonts	フォントを作成、編集
+Creates and fixes subtitles	字幕を作成、修正
+Cross Device Experience	クロスデバイス エクスペリエンス
+Customize	カスタマイズ
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	65 個の新しい設定があるカスタマイズページ: 右クリックメニュー、タスクバー、スタート、エクスプローラー、デスクトップ
+Customizes the right-click menu	右クリックメニューを調整
+Cuts videos without quality loss	画質を落とさず動画を切り出す
+DJ mixing	DJ ミックス
+DNS servers	DNS サーバー
+DNS speed	DNS の速さ
+DNS that blocks ads and trackers	広告と追跡をブロックする DNS
+Data Center Bridging	データ センター ブリッジング
+Database client	データベースのクライアント
+Database server	データベースサーバー
+Date and time	日付と時刻
+Date, number and currency formats	日付、数字、通貨の形式
+Dead entry left in the uninstall list: {0}	アンインストール一覧に残った無効な項目: {0}
+Debugger for Windows programs	Windows プログラムのデバッガー
+Default image viewer	既定の画像ビューアー
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defender のトレイアイコン。保護は有効なままですが、警告は表示されません。
+Delete	削除
+Delete selected	選択項目を削除
+Delete {0}	{0} を削除
+Delete {0}?	{0} を削除しますか？
+Deletes files beyond recovery	ファイルを復元できない形で削除
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	保存されたアイコンと縮小表示を削除します。フォルダーを開くと Windows が作り直します。
+Deleting	削除中
+Deleting leftovers	残りを削除中
+Deleting {0} leftovers	{0} の残りを削除中
+Delivery Optimization cache	配信の最適化のキャッシュ
+Dell drivers and support	Dell のドライバーとサポート
+Dell software delivery	Dell のソフト配信
+Design	デザイン
+Designs circuit boards	電子基板を設計
+Designs from ready templates	テンプレートからデザイン
+Desktop	デスクトップ
+Desktop shortcut	デスクトップのショートカット
+Detailed task manager	詳しいタスク マネージャー
+Developer	開発
+Develops raw photos	RAW 写真を現像
+Device Manager	デバイス マネージャー
+Devices and Printers	デバイスとプリンター
+Different DNS servers for apps	アプリごとに別の DNS サーバー
+Digital painting	デジタルペイント
+DirectPlay	DirectPlay
+Discontinued chat app	終了したチャットアプリ
+Disk	ディスク
+Disk Management	ディスクの管理
+Disk cleanup can't be undone.	ディスクのクリーンアップは取り消せません。
+Disk image	ディスクイメージ
+Disk space	ディスク容量
+Disk use as coloured blocks	ディスクの使用量を色付きの箱で表示
+Disks, users, events and tasks in one window	ディスク、ユーザー、イベント、タスクを 1 つの画面で
+Document	ドキュメント
+Documents	ドキュメント
+Documents from text, simpler than LaTeX	テキストから文書を作成、LaTeX より簡単
+Documents, tables and slides	文書、表計算、スライド
+Don't have one?	お持ちではありませんか？
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	発行元からダウンロードして確認し、古い版に上書きします。先にアプリを閉じてください。
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	発行元からダウンロードして確認し、質問なしで入れます。Windows が許可を求めることがあります。
+Downloaded update files	ダウンロード済みの更新ファイル
+Downloading {0}	{0} をダウンロード中
+Downloads	ダウンロード
+Downloads and chats with local AI models	ローカルの AI モデルをダウンロードして会話
+Downloads many files from hosting sites	ファイル共有サイトからまとめてダウンロード
+Downloads videos from the command line	コマンドラインから動画をダウンロード
+Dracula	Dracula
+Drawing and simple editing	描画と簡単な編集
+Drawing without distractions	気を散らさずに描く
+Draws diagrams offline	オフラインで図を描く
+Draws graphs from text	テキストからグラフ図を描く
+Drive health and temperature	ドライブの状態と温度
+Driver default	既定
+Driver for Wacom tablets	Wacom タブレットのドライバー
+Driver for many drawing tablets	多くのペンタブレットに使えるドライバー
+Driver settings for all games, the same ones as in AMD Software	全ゲーム共通のドライバー設定（AMD Software と同じもの）
+Driver settings for all games, the same ones as in Intel Graphics Software	全ゲーム共通のドライバー設定（Intel Graphics Software と同じもの）
+Driver settings for all games, the same ones as in NVIDIA Control Panel	全ゲーム共通のドライバー設定（NVIDIA コントロール パネルと同じもの）
+Driver. If you remove it, its hardware may not work properly.	ドライバーです。削除すると機器が正しく動かないことがあります。
+Drivers and hardware	ドライバーとハードウェア
+Drivers and runtimes	ドライバーとランタイム
+During setup	セットアップ中
+E-book library and converter	電子書籍のライブラリと変換
+E-mail for several accounts	複数アカウントのメール
+E-mail, calendar and contacts	メール、カレンダー、連絡先
+Each one says what it does and asks before it starts	それぞれ何をするかを示し、始める前に確認します
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	署名のない初期の版で、Windows が警告することがあります。終了するまでタスクバーの代わりになります。
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	署名のない初期の版です。Windows Search をオフにし、タスクバーを隠し、エクスプローラーを置き換えることもできます。先に復元ポイントを作ってください。
+Easier control of the Windows firewall	Windows ファイアウォールを簡単に管理
+Echo, daytime and similar test services.	Echo、daytime などのテスト用サービス。
+Edge isn't installed	Edge はインストールされていません
+Edit	編集
+Editor for R	R のエディター
+Editor for the terminal	ターミナル用エディター
+Edits and converts PDFs	PDF を編集、変換
+Edits images from the command line	コマンドラインから画像を編集
+Edits the tags of music files	音楽ファイルのタグを編集
+Empty command	空のコマンド
+Encrypted backups to the cloud	暗号化したバックアップをクラウドへ
+Encrypted chat and calls	暗号化されたチャットと通話
+Encrypted cloud storage	暗号化されたクラウドストレージ
+Encrypted e-mail	暗号化されたメール
+Encrypted mail app	暗号化メールのアプリ
+Encrypted notes	暗号化されたノート
+Encrypted passwords and mail aliases	暗号化されたパスワードとメールの別名
+Encrypts cloud folders	クラウドフォルダーを暗号化
+Encrypts drives and folders	ディスクとフォルダーを暗号化
+Encrypts files and e-mail	ファイルとメールを暗号化
+Encrypts single files	ファイルを一つずつ暗号化
+End-to-end encrypted messages and calls	端末間で暗号化されたメッセージと通話
+Engine for 2D games	2D ゲーム用エンジン
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	AI で画像を拡大
+Environments for any language	どの言語にも使える環境
+Error and warning records of Windows	Windows のエラーと警告の記録
+Errors on {0} were found and fixed	{0} のエラーを見つけて修復しました
+Event Viewer	イベント ビューアー
+Every background service and how it starts	すべてのバックグラウンドサービスと開始方法
+Every program in the list is already on this PC.	リストのプログラムはすべてこの PC にあります。
+Every sensor in the PC	PC のすべてのセンサー
+Everyone	全員
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	ライトの内容すべてに加え、Copilot、ウィジェット、プリインストールアプリも削除します。
+Everything in it is already applied or doesn't exist on this PC.	中身はすべて適用済みか、この PC にはありません。
+Everything in this selection is already applied.	この選択の内容はすべて適用済みです。
+Everything that starts with Windows	Windows と一緒に起動するすべて
+Everything waiting to be printed is deleted.	印刷待ちのものはすべて削除されます。
+Experimental browser engine written in Rust	Rust 製の実験的なブラウザーエンジン
+Explorer must restart for the taskbar changes, open folders will close.	タスクバーの変更にはエクスプローラーの再起動が必要です。開いているフォルダーは閉じます。
+Explorer restarts and open folders close.	エクスプローラーが再起動し、開いているフォルダーが閉じます。
+Explorer's image previews. Rebuilt when needed.	エクスプローラーの画像プレビュー。必要なときに作り直されます。
+Export	書き出し
+Family	ファミリー
+Fast	高速
+Fast JavaScript runtime	高速な JavaScript 環境
+Fast VPN tunnel to your own server	自分のサーバーへの高速 VPN トンネル
+Fast code editor written in Rust	Rust 製の高速コードエディター
+Fast remote desktop for games	ゲーム向けの高速リモートデスクトップ
+Faster downloads	より速いダウンロード
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	RDMA 対応サーバーカードでファイル共有を高速化します。家庭の PC では意味がありません。
+Features and repair	機能と修復
+Feedback Hub	フィードバック Hub
+Fewer frames while nothing moves	動きがない間はフレームを減らします
+File	ファイル
+File Explorer	エクスプローラー
+File list, left pane and what opens first	ファイル一覧、左側のペイン、最初に開く場所
+File manager in the terminal	ターミナルのファイルマネージャー
+File manager with columns	列で表示するファイルマネージャー
+File manager with four panels	四画面のファイルマネージャー
+File manager with tabs	タブ付きのファイルマネージャー
+File manager with tabs and panes	タブと分割のファイルマネージャー
+File manager with two panels	二画面のファイルマネージャー
+File or link type	ファイルまたはリンクの種類
+Files	ファイル
+Files games compile for your graphics card.	ゲームがグラフィックカード用にコンパイルしたファイル。
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	このフォルダーのファイルは変更できません: {0} RustDebloat.exe を別のフォルダーに移してもう一度お試しください。
+Files on a server over SFTP	SFTP でサーバーのファイルを扱う
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Discord や Steam などがためたファイル。サインインは維持されます。
+Files you deleted that still take up space.	削除したのにまだ容量を使っているファイル。
+Files you downloaded. None are selected for you, you tick them one by one.	自分でダウンロードしたファイル。最初は何も選ばれておらず、1 つずつ選びます。
+Films and series gathered in one place	映画と番組を一か所に
+Find leftovers	残りを探す
+Finds Intel driver updates	Intel ドライバーの更新を探す
+Finds and changes code by structure	構造をもとにコードを探して変更
+Finds and fixes music tags by itself	音楽のタグを自動で探して修正
+Finds anything in the terminal	ターミナルで何でも探す
+Finds damaged system files and puts healthy copies back.	壊れたシステムファイルを見つけ、正常なものに戻します。
+Finds duplicate files	重複ファイルを探す
+Finds files as you type	入力しながらファイルを探す
+Finds files with a short command	短いコマンドでファイルを探す
+Finds missing drivers	足りないドライバーを探す
+Finds what makes sound crackle	音のプチプチの原因を探す
+Finds where a connection slows down	接続がどこで遅くなるかを探す
+Firefox for older Windows versions	古い Windows 向けの Firefox
+Firefox with extra tools for web developers	Web 開発者向けツール付きの Firefox
+Firefox with slower, long-term updates	更新が少なく長く使える Firefox
+Firefox with telemetry removed	テレメトリのない Firefox
+Firefox-based, blocks trackers	Firefox ベース、追跡をブロック
+Firefox-based, keeps older add-ons working	Firefox ベース、古いアドオンも使える
+Firefox-based, with side panels and workspaces	Firefox ベース、サイドパネルとワークスペース付き
+Firefox-based, with vertical tabs	Firefox ベース、縦型タブ
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	固定 IP アドレスは消え、VPN ソフトは入れ直しが必要なことがあります。
+Flash cards for memorising	暗記カード
+Folder	フォルダー
+Folders	フォルダー
+Food	グルメ
+For Minecraft Java and old emulators	Minecraft Java 版と古いエミュレーター向け
+For Start or Explorer search that misses files.	スタートやエクスプローラーの検索でファイルが見つからないとき。
+For Terraria-era games	Terraria の頃のゲーム用
+For a document that is stuck and blocks the printer.	詰まった文書がプリンターを止めているとき。
+For a site that moved but still opens the old address.	移転したサイトが古いアドレスのまま開くとき。
+For fullscreen games that can't choose it	自分で選べない全画面ゲーム向け
+For internet that is connected but doesn't work.	接続しているのにインターネットが使えないとき。
+For modems and switches, or to test whether a port is open.	モデムやスイッチ用、またはポートが開いているかの確認用。
+For old web applications that run in IIS.	IIS で動く古い Web アプリ用。
+For older programs, no longer updated	古いアプリ用、更新は終了
+For printers that sit behind a Unix print server.	Unix プリントサーバーの先にあるプリンター用。
+For programs that can't connect because of an old rule.	古い規則のせいで接続できないプログラム向け。
+For programs written with .NET 10	.NET 10 アプリ用
+For programs written with .NET 8	.NET 8 アプリ用
+For the startup time, restart the PC and press Measure again.	起動時間を測るには、PC を再起動して「もう一度測定」を押してください。
+For this game only	このゲームだけ
+For updates that are stuck or keep failing.	更新が止まる、または失敗し続けるとき。
+For wrong, blank or old icons.	アイコンが違う、白い、古いとき。
+Found on this PC, not in the list	この PC にあり、リストにないもの
+Frame rate cap	フレームレートの上限
+Free Word, Excel and PowerPoint alternative	Word、Excel、PowerPoint の無料の代わり
+Free disk space	ディスクの空き容量
+Free music studio	無料の音楽スタジオ
+Free video editor	無料の動画編集ソフト
+Full environment for C#, C++ and games	C#、C++、ゲーム向けの本格環境
+Full hardware and driver list	ハードウェアとドライバーの全一覧
+Fully gone after a restart.	再起動後に完全に消えます。
+Gain	効果
+Game	ゲーム
+Game Pass and Xbox library	Game Pass と Xbox のライブラリ
+Games	ゲーム
+Games and other programs rely on this, some may stop opening if you remove it.	ゲームなどのプログラムが使っています。削除すると開かなくなるものがあります。
+Games may stutter on first launch, then it settles.	初回起動時にカクつくことがありますが、その後落ち着きます。
+Gaming	ゲーム
+Get Help	問い合わせ
+Gets new Discord features early	Discord の新機能を早めに入手
+Gets new Discord features first, may be unstable	Discord の新機能を最初に入手、不安定なことも
+Gets new VS Code features first	VS Code の新機能を最初に入手
+Getting it back	元に戻すには
+Getting ready to restart	再起動の準備中
+Git in the right-click menu	右クリックメニューの Git
+Git in the terminal	ターミナルの Git
+Git with windows and buttons	ウィンドウとボタンで使う Git
+GitHub from the command line	コマンドラインから GitHub
+GitHub's request limit is reached. Try again at {0}.	GitHub の要求上限に達しました。{0} にもう一度お試しください。
+Globe with satellite pictures	衛星写真の地球儀
+Go editor	Go のエディター
+Go language	Go 言語
+Goes from Downloads to the Recycle Bin	ダウンロードからごみ箱へ移ります
+Google cloud from the terminal	ターミナルから使う Google のクラウド
+Google's cloud storage as a drive	Google のストレージをドライブとして使う
+Graphics card clock, fan and in-game overlay	グラフィックカードのクロックとファン、ゲーム上の表示
+Graphics card details	グラフィックカードの詳細
+Graphics driver	グラフィックドライバー
+Graphite	グラファイト
+Groups desktop icons	デスクトップのアイコンをまとめる
+Gruvbox	Gruvbox
+HOSTS file	HOSTS ファイル
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP 休憩リマインダー
+HP data permissions	HP データの許可
+HP device settings	HP デバイス設定
+HP drivers and support	HP のドライバーとサポート
+HP fan and light control	HP のファンとライト制御
+HP file transfer	HP ファイル転送
+HP hardware test	HP ハードウェアテスト
+HP promotion	HP の宣伝
+HP registration form	HP 登録フォーム
+HP security tool	HP セキュリティツール
+Hand-drawn 2D animation	手描きの 2D アニメーション
+Handwriting and sketches	手書きとスケッチ
+Handwriting on PDFs	PDF への手書きメモ
+Health	健康
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	全画面でカクつく一部の古いゲームに効きます。問題なく動くならオフのままで。
+Hex editor	16 進エディター
+Hex editor for experts	上級者向けの 16 進エディター
+Hidden driver settings for each game	ゲームごとの隠れたドライバー設定
+Hides controllers from games	コントローラーをゲームから隠す
+Hides who you are and where you connect from	誰がどこから接続しているかを隠す
+High	高
+High CPU priority	CPU 優先度を高く
+High impact	影響大
+High performance power plan	高パフォーマンスの電源プラン
+Highest	最高
+History	履歴
+Home	ホーム
+How fine curved surfaces are in older games	古いゲームの曲面の細かさ
+How it installs	インストール方法
+How it updates	更新方法
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	この PC への各サーバーの応答時間です。短いほど良好です。変わるのはサイトが開き始める速さで、ダウンロード速度ではありません。
+How long frames wait before they are drawn	描画前にフレームが待つ長さ
+How sharp distant floors and walls are	遠くの床や壁の鮮明さ
+How the internet connection is made	インターネット接続のしくみ
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V、WSL、Windows サンドボックスに必要です（AMD は SVM、Intel は VT-x）。
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V、WSL、サンドボックス、SSH、サーバー部品
+ID	ID
+IRC chat client	IRC チャットのクライアント
+ISO file	ISO ファイル
+Icons, shortcuts and wallpaper	アイコン、ショートカット、壁紙
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	より高速なメモリとして売られているなら、BIOS でメモリプロファイル（XMP、EXPO、DOCP）を有効にしてください。
+If you're investigating a crash, the evidence goes.	クラッシュを調査中の場合、手がかりが消えます。
+Image	画像
+Image viewer with quick edits	手早く編集できる画像ビューアー
+Image viewer without buttons	ボタンのない画像ビューアー
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	サイトが保存した画像とスクリプト。履歴、パスワード、開いているセッションは残ります。
+In the Recycle Bin	ごみ箱の中
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	2.0 と 3.0 を含みます。2012 年より前の多くのプログラムはこれがないと起動しません。
+Independent browser with its own engine	独自エンジンの独立したブラウザー
+Indexing takes much more CPU time.	索引の作成で CPU をかなり多く使います。
+Informative prompt for any shell	どのシェルでも使える情報付きプロンプト
+Install	インストール
+Install RustDebloat	RustDebloat をインストール
+Install WinGet	WinGet をインストール
+Install and update	インストールと更新
+Install apps needs WinGet. Use this if it's missing or gives errors.	アプリのインストールには WinGet が必要です。ないときやエラーが出るときに使います。
+Install folder	インストール先フォルダー
+Install on PCs Windows 11 doesn't support	Windows 11 非対応の PC にインストール
+Install {0}	{0} をインストール
+Install {0} app|Install {0} apps	{0} 個のアプリをインストール
+Installed	インストール済み
+Installed on	インストール日
+Installed on this PC	この PC にインストール済み
+Installing apps	アプリをインストール中
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	インストールすると各アプリのライセンス条項に同意したことになります。アプリごとに Windows が許可を求めることがあります。
+Installing means you accept its licence terms.	インストールするとライセンス条項に同意したことになります。
+Installing {0}	{0} をインストール中
+Installs IntelliJ, PyCharm, Rider and others	IntelliJ、PyCharm、Rider などをインストール
+Installs NVIDIA drivers without extras	余分なものなしで NVIDIA ドライバーをインストール
+Installs Rust and keeps it current	Rust を入れて最新に保つ
+Installs apps on Kubernetes	Kubernetes にアプリを入れる
+Intel	Intel
+Interface design that works offline	オフラインで画面をデザイン
+Interface design with others	ほかの人と一緒に画面をデザイン
+Internet	インターネット
+Internet phone calls	インターネット経由の電話
+Internet printing	インターネット印刷
+Invalid package name	パッケージ名が無効です
+It can't be installed as administrator.	管理者としてはインストールできません。
+It goes back to how it was before RustDebloat.	RustDebloat を使う前の状態に戻ります。
+It goes back to the value Windows comes with.	Windows の初期値に戻ります。
+It goes into your own user folder and the Start menu. No administrator permission is needed.	自分のユーザーフォルダーとスタートメニューに入ります。管理者の許可は不要です。
+It had no uninstaller, leftovers were searched.	アンインストーラーがなく、残りを検索しました。
+It has no uninstaller, so only leftovers are searched.	アンインストーラーがないため、残りだけを検索します。
+It has to be installed as administrator.	管理者としてインストールする必要があります。
+It is removed for every account on this PC, and their folders can't be checked from here.	この PC の全アカウントから削除されますが、それらのフォルダーはここから確認できません。
+It needs {0} of free space there.	そこに {0} の空き容量が必要です。
+It was already installed.	すでにインストールされていました。
+It was already up to date.	すでに最新でした。
+It's no longer in the WinGet catalogue.	WinGet カタログにはもうありません。
+It's on your protection list, so nothing selects, removes or changes it.	保護リストにあるため、選択、削除、変更されません。
+It's open, close it first.	開いています。先に閉じてください。
+Items deleted here can't be recovered.	ここで削除した項目は元に戻せません。
+Its entry in the uninstall list	アンインストール一覧の項目
+Its file is gone, entry does nothing	ファイルがなく、項目は何もしません
+Its installer gave an error. Try the installer from its own site.	インストーラーがエラーになりました。公式サイトのインストーラーをお試しください。
+Its installer is open, continue there.	インストーラーが開いています。そちらで続けてください。
+Its installer is running	インストーラーを実行中
+Its installer stopped with error {0}.	インストーラーがエラー {0} で止まりました。
+Its own uninstaller runs without asking anything.	付属のアンインストーラーが何も聞かずに実行されます。
+Its own uninstaller window opens and you confirm there.	付属のアンインストーラーの画面が開くので、そこで確認します。
+Its project page has no file that can be checked, nothing was downloaded.	プロジェクトのページに確認できるファイルがなく、何もダウンロードしていません。
+Its uninstaller is gone. The files left behind are found and you're asked about them.	アンインストーラーがありません。残ったファイルを探し、どうするかを確認します。
+Its updates are no longer offered	更新は表示されなくなります
+Java and Kotlin editor	Java と Kotlin のエディター
+Java and PHP editor	Java と PHP のエディター
+Java for programs and Minecraft servers	プログラムと Minecraft サーバー用の Java
+JavaScript editor	JavaScript のエディター
+JavaScript outside the browser, long support	ブラウザーの外で動く JavaScript、長期サポート
+JavaScript package manager	JavaScript のパッケージ管理
+Joins and splits MKV files	MKV ファイルを結合、分割
+Joins your devices in one network	自分の機器を一つのネットワークに
+Joins, splits and shrinks PDFs	PDF を結合、分割、縮小
+Jumps to folders you use often	よく使うフォルダーへ移動
+Keep in mind	ご注意
+Keeps accounts	帳簿をつける
+Keeps passwords in a local file	パスワードを PC のファイルに保管
+Key at power-on	電源投入時のキー
+Keyboard Filter	キーボード フィルター
+Keyboard lock	キーボードロック
+Keyboard-driven text editor	キーボードで操作するテキストエディター
+Kiosk and shared PCs	キオスクと共用 PC
+LG monitor installer	LG モニターのインストーラー
+LPD print server	LPD プリント サーバー
+LPR printer port	LPR プリンター ポート
+LaTeX editor	LaTeX エディター
+LaTeX for Windows	Windows 用の LaTeX
+LaTeX without writing code	コードを書かない LaTeX
+Language	言語
+Language for science and numbers	科学と計算のための言語
+Language for statistics	統計のための言語
+Language learning	語学
+Laptop: battery settings are in, the ones that drain it are out	ノート PC: 電池の設定は含み、電池を消費する設定は外します
+Large	大
+Largest	最大
+Last one: {0}	前回: {0}
+Last: {0}, {1}	前回: {0}、{1}
+Later	あとで
+Launches apps and finds files	アプリの起動とファイル探し
+Learning games for children	子ども向けの学習ゲーム
+Leave Windows as it is	Windows をそのままにする
+Leave them	残す
+Leftovers deleted	残りを削除しました
+Leftovers from programs. Files changed in the last 24 hours are left alone.	プログラムの残り。過去 24 時間に変更されたファイルはそのままにします。
+Legacy components	レガシ コンポーネント
+Lenovo Vantage service	Lenovo Vantage サービス
+Lenovo drivers and battery settings	Lenovo のドライバーとバッテリー設定
+Less tearing without the delay of VSync	VSync の遅延なしでティアリングを減らします
+Lets Moonlight connect to this PC	Moonlight からこの PC に接続できる
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Hyper-V が有効でも VirtualBox、VMware、QEMU を動かせます。
+Lets any player open almost every video	どのプレーヤーでもほぼすべての動画を開ける
+Lets only the programs you pick go online	選んだプログラムだけを通信させる
+Lets programs act as a controller	プログラムがコントローラーの役をできる
+Lets programs add their own drives	プログラムが独自のドライブを追加できる
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Windows 全体を今日の状態に戻せます。作成には約 1 分かかります。なくても、設定は履歴から 1 つずつ取り消せます。
+Licence	ライセンス
+Light	ライト
+Light Chromium with an ad blocker inside	ブロック機能を内蔵した軽い Chromium
+Light but complete recording studio	軽くても本格的な録音スタジオ
+Light code editor	軽いコードエディター
+Light image viewer	軽い画像ビューアー
+Light music player	軽い音楽プレーヤー
+Light music player for your own files	自分の音楽のための軽いプレーヤー
+Light screenshot tool	軽いスクリーンショット
+Light theme	ライトテーマ
+Light torrent client	軽い torrent クライアント
+Lighter Discord client	より軽い Discord クライアント
+Lighter Discord client with add-ons	プラグインが使える、より軽い Discord クライアント
+Lightweight directory (AD LDS)	軽量ディレクトリ（AD LDS）
+Linked notes kept as plain files	普通のファイルでつながるノート
+Links your phone and PC	スマホと PC をつなぐ
+Linux (WSL) is in use on this PC and needs this.	この PC では Linux（WSL）を使用中で、これが必要です。
+Linux (WSL) is in use: the virtual machine parts stay	Linux（WSL）を使用中: 仮想マシンの部品は残ります
+Linux commands for Windows	Windows 用の Linux コマンド
+Linux tools and compilers for Windows	Windows 用の Linux ツールとコンパイラー
+Linux tools for Windows	Windows 用の Linux ツール
+Listed as	一覧での名前
+Lists files with colours and icons	色とアイコンでファイルを一覧表示
+Lists the devices on your network	ネットワークの機器を一覧表示
+Lists the parts of your PC	PC の部品を一覧表示
+Live streaming with ready layouts	レイアウトがそろったライブ配信
+Local web server with PHP	PHP 付きのローカル Web サーバー
+Location	場所
+Lock screen, sign-in picture, sound and messages	ロック画面、サインイン画像、音、メッセージ
+Locks for PCs in shops, schools and internet cafes	店舗、学校、ネットカフェの PC 用の制限
+Looking for leftovers	残りを検索中
+Looking for your games	ゲームを検索中
+Looking for {0} leftovers	{0} の残りを検索中
+Looks for file system errors while Windows keeps running.	Windows を動かしたままファイルシステムのエラーを探します。
+Low	低
+Low latency mode	低遅延モード
+Low-poly 3D models	ローポリの 3D モデル
+MSI business tools	MSI ビジネスツール
+MSI fan and light control	MSI のファンとライト制御
+MSN finance news	MSN マネーニュース
+MSN health	MSN ヘルス
+MSN news	MSN ニュース
+MSN recipes	MSN レシピ
+MSN sports	MSN スポーツ
+MSN travel	MSN 旅行
+MSN weather	MSN 天気
+Mail and Calendar	メールとカレンダー
+Mail and calendar in one place	メールとカレンダーを一か所に
+Make a restore point first?	先に復元ポイントを作りますか？
+Makes a Windows installation USB stick	Windows のインストール用 USB を作成
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	変更したコピーを作り、元の ISO はそのまま残ります。名前を入力するとパスワードなしのローカルアカウントになり、空のままなら Windows がいつもどおり尋ねます。
+Makes books from Markdown	Markdown から本を作成
+Makes games without code	コードなしでゲームを作成
+Makes the taskbar transparent	タスクバーを透明に
+Making a restore point	復元ポイントを作成中
+Manages SQL Server	SQL Server を管理
+Manages iPhone and iPad	iPhone と iPad を管理
+Manages sources for papers	記事の資料を管理
+Manufacturer software	メーカーのソフト
+Manufacturer tool, warranty and drivers	メーカーのツール、保証、ドライバー
+Manufacturer wallpaper	メーカーの壁紙
+Many AI models in one window	多くの AI モデルを一つの画面で
+Many ISO files on one USB stick	多くの ISO ファイルを一本の USB に
+Many chat networks in one program	多くのチャット網を一つのプログラムで
+Many chat services in one window	多くのチャットサービスを一つの画面で
+Many remote connections in tabs	多くのリモート接続をタブで
+Map editor for 2D games	2D ゲーム用のマップエディター
+Maps	マップ
+Maps and geographic data	地図と地理データ
+Markdown editor	Markdown エディター
+Maths and geometry	数学と幾何
+Matrix chat client	Matrix チャットのクライアント
+Maximum	最大
+May contain your personal data: {0}	個人データが含まれるかもしれません: {0}
+Measure	測定
+Measure again	もう一度測定
+Measured	測定日
+Measures DNS servers from this PC and switches to the one you pick	この PC から DNS サーバーを測定し、選んだものに切り替えます
+Measures drive speed	ドライブの速さを測る
+Measures internet speed	回線の速さを測る
+Measures processor and graphics speed	プロセッサとグラフィックの速さを測る
+Measures processor speed	プロセッサの速さを測る
+Measures the speed of the whole PC	PC 全体の速さを測る
+Measuring	測定中
+Measuring leftover files	残ったファイルを測定中
+Media	メディア
+Media and printing	メディアと印刷
+Media centre for the TV	テレビ向けメディアセンター
+Media features	メディア機能
+Medium	中
+Meetings and chat for work and school	仕事と学校の会議とチャット
+Memory	メモリ
+Memory dumps and error reports from crashed programs.	クラッシュしたプログラムのメモリダンプとエラー報告。
+Message queue (MSMQ)	メッセージ キュー（MSMQ）
+Messages and calls with your phone number	自分の電話番号でメッセージと通話
+Messages synced across devices	すべての機器でメッセージ
+Messaging	メッセージ
+Messenger that asks for no phone number	電話番号のいらないメッセージアプリ
+Microsoft 365 companions	Microsoft 365 コンパニオン
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	ターミナルから使う Microsoft のクラウド
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft はヨーロッパ以外ではこれをサポートしていません。Windows の検索やウィジェットのリンクは開かず、更新で Edge が戻ることがあります。先に Edge のウィンドウを閉じてください。
+Microsoft offers it for free on its own site.	Microsoft が公式サイトで無料配布しています。
+Microsoft's AI chat	Microsoft の AI チャット
+Microsoft's cleanup tool	Microsoft のクリーンアップツール
+Microsoft's old rival to PDF. Hardly anyone needs it.	PDF に対抗した Microsoft の古い形式。必要な人はほとんどいません。
+Microsoft's own virtual machines, with the manager window.	Microsoft 独自の仮想マシンと管理画面。
+Mind maps	マインドマップ
+Mixed Reality Portal	Mixed Reality ポータル
+Mixes microphone, game and music sound	マイク、ゲーム、音楽の音をミックス
+Mixes sound for streams	配信用に音をミックス
+Mixes the sound of apps and microphones	アプリとマイクの音をミックス
+Mobile Plans	モバイル通信プラン
+Modern terminal	今どきのターミナル
+Modern, light image viewer	今どきの軽い画像ビューアー
+Modified	変更日
+Money	マネー
+Monitor brightness from the taskbar	タスクバーからモニターの明るさを調整
+More options for the taskbar	タスクバーの設定を増やす
+Most Windows programs run on it. Leave it on.	ほとんどの Windows プログラムが使っています。オンのままにしてください。
+Most programs and games need it	ほとんどのアプリとゲームに必要
+Motherboard	マザーボード
+Mouse and keyboard	マウスとキーボード
+Moves files to servers and clouds	サーバーやクラウドへファイルを転送
+Moves windows with the Alt key	Alt キーでウィンドウを移動
+Movies & TV	映画 & テレビ
+Moving wallpapers	動く壁紙
+Music	音楽
+Music and backups for iPhone	iPhone の音楽とバックアップ
+Music player for large collections	大きな音楽コレクション向けプレーヤー
+Music player with an equaliser	イコライザー付きの音楽プレーヤー
+Music streaming	インターネットの音楽
+MySQL and MariaDB manager	MySQL と MariaDB の管理
+NFS client	NFS クライアント
+NFS file access	NFS ファイルアクセス
+NFS management tools	NFS 管理ツール
+NFS, old file sharing, Telnet and TFTP	NFS、古いファイル共有、Telnet、TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA カード: 性能設定を含みます
+NVIDIA driver	NVIDIA ドライバー
+Name	名前
+Name in the menu	メニューでの名前
+Nearly everything. A feature you use may go too.	ほぼすべて。使っている機能も消えることがあります。
+Needed by apps made with .NET 7	.NET 7 アプリに必要
+Needed by apps made with .NET 9	.NET 9 アプリに必要
+Needed by apps made with .NET Core 3.1	.NET Core 3.1 アプリに必要
+Needed by newer Windows apps	新しめの Windows アプリに必要
+Needed by older programs and games	古いアプリとゲームに必要
+Needed by some games and emulators	一部のゲームとエミュレーターに必要
+Needed by some web servers	一部の Web サーバーに必要
+Needed for Windows containers in Docker.	Docker の Windows コンテナーに必要です。
+Needs administrator rights	管理者権限が必要です
+Network	ネットワーク
+Network Speed Test	ネットワーク速度テスト
+Network adapters	ネットワークアダプター
+Network backup	ネットワークのバックアップ
+Network connections	ネットワーク接続
+Network features	ネットワーク機能
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Windows 98 や XP 時代のゲームの通信対戦。Age of Empires II や GTA San Andreas が求めます。
+Never	なし
+Never selected, removed or changed	選択、削除、変更されません
+Never update	更新しない
+Never updated from here	ここからは更新しません
+New Outlook	新しい Outlook
+New desktop with a dock and tiling	ドックとウィンドウ整列のある新しいデスクトップ
+New or another PC	新しい PC・別の PC
+New version	新しいバージョン
+Newer PowerShell beside the built-in one	内蔵版と並べて使う新しい PowerShell
+News	ニュース
+News feed in the widget panel	ウィジェットパネルのニュース
+News reader	ニュースリーダー
+Next	次へ
+No	いいえ
+No errors on {0}	{0} にエラーはありません
+No games found. Add one with its .exe file.	ゲームが見つかりません。.exe ファイルで追加してください。
+No leftovers to delete	削除する残りはありません
+No other browser is installed. Install one first or you won't be able to go online.	ほかのブラウザーがありません。先に入れないとインターネットが使えなくなります。
+No permission needed	許可は不要です
+No publisher given	発行元の記載なし
+No recent changes.	最近の変更はありません。
+No such address	そのアドレスはありません
+No undo record for this	取り消しの記録がありません
+None, deleted files can't be recovered.	できません。削除したファイルは元に戻せません。
+Nord	Nord
+Normal	標準
+Not applied	未適用
+Not chosen yet	未選択
+Not from here. It's either how Windows comes or its old value isn't known.	ここからはできません。Windows の初期状態か、以前の値が不明です。
+Not in WinGet, get these from their own site	WinGet にないので公式サイトから入手
+Not installed	未インストール
+Not recognised, you may have installed it.	不明です。自分で入れたものかもしれません。
+Notepad	メモ帳
+Notes and databases on your PC	自分の PC に置くノートとデータベース
+Notes in a tree	ツリー形式のノート
+Notes in plain text files	普通のテキストファイルのノート
+Notes linked to each other	互いにリンクするノート
+Notes not saved to your account are deleted	アカウントに保存していないメモは削除されます
+Notes on all your devices	すべての機器で使えるノート
+Notes with a pen	ペンで書くノート
+Notes, tables and plans online	オンラインのノート、表、計画
+Nothing here. What you change shows up on this page.	何もありません。変更した内容がこのページに表示されます。
+Nothing is added yet.	まだ何も追加されていません。
+Nothing is missing	足りないものはありません
+Nothing like that on this PC.	この PC にはありません。
+Nothing matches this filter.	このフィルターに合うものはありません。
+Nothing special found, so it follows Balanced	特別な点は見つからないので「バランス」に従います
+Nothing to do	することがありません
+Nothing to save	保存するものがありません
+Nothing was changed	何も変更していません
+Off	オフ
+Offered again at the next version	次のバージョンでまた表示
+Office	オフィス
+Office files with a familiar layout	見慣れた画面で Office ファイル
+Office promo shortcut, not Office itself	Office の宣伝ショートカット（Office 本体ではありません）
+Old 3D modelling	古い 3D モデリング
+Old DirectX 9 to 11 files for older games	古いゲーム用の DirectX 9 から 11 の古いファイル
+Old F8 recovery menu	昔の F8 回復メニュー
+Old OneNote version	OneNote の古い版
+Old SMS app	古い SMS アプリ
+Old Windows components	Windows の古い部品
+Old Xbox app	古い Xbox アプリ
+Old chat app	古いチャットアプリ
+Old file sharing (SMB 1.0)	古いファイル共有（SMB 1.0）
+Old files in C:\Windows\Temp.	C:\Windows\Temp の古いファイル。
+Old media player, PDF and network printers	古いメディアプレーヤー、PDF、ネットワークプリンター
+Old part of Game Bar	Game Bar の古い部分
+Old programs and games	古いプログラムとゲーム
+Old rules: {0}	古い規則: {0}
+Old scripts and some installers still call it.	古いスクリプトや一部のインストーラーが今も使います。
+Old settings: {0}	以前の設定: {0}
+Old speed test	古い速度テスト
+Old video player	古い動画プレーヤー
+Old windows that Settings no longer shows	「設定」に出てこなくなった古い画面
+On	オン
+On files	ファイル
+On folders	フォルダー
+On the desktop	デスクトップ
+On this PC	この PC にあり
+On your protection list	保護リストにあり
+One button brings back the Windows 10 look, right-click menu included	ボタン 1 つで Windows 10 の見た目に戻ります（右クリックメニューも）
+One mouse and keyboard for several PCs	一組のマウスとキーボードで複数の PC
+One of its files is in use. Close the program or restart the PC.	ファイルの 1 つが使用中です。プログラムを閉じるか PC を再起動してください。
+OneDrive isn't installed	OneDrive はインストールされていません
+Only for very old NAS devices, printers and Windows XP.	とても古い NAS、プリンター、Windows XP 専用です。
+Only for you, or for all accounts and new ones too. You pick before it starts.	自分だけ、または新しいものも含む全アカウント。始める前に選べます。
+Only me	自分だけ
+Only the list forgets it.	リストから消えるだけです。
+Only the preset goes. What it changed on this PC stays.	プリセットだけが消えます。この PC への変更は残ります。
+Only this file goes to the Recycle Bin: {0}	このファイルだけがごみ箱へ移ります: {0}
+Only when you change something	変更したときだけ
+Open	開く
+Open a backup	バックアップを開く
+Open a file	ファイルを開く
+Open a list	リストを開く
+Open folder	フォルダーを開く
+Open history folder	履歴フォルダーを開く
+Open in Store	Store で開く
+Open it from Network backup when you want these settings back.	この設定に戻したいときは「ネットワークのバックアップ」から開いてください。
+Open it from Program list after a format to install what is missing.	初期化後に「プログラムリスト」から開くと、足りないものを入れられます。
+Open page	ページを開く
+Open project page	プロジェクトページを開く
+Open source game engine	オープンソースのゲームエンジン
+Open source notes with sync	同期できるオープンソースのノート
+Open source video editor	オープンソースの動画編集ソフト
+Open source virus scanner	オープンソースのウイルススキャナー
+Open source voice chat for games	ゲーム向けオープンソースの音声チャット
+OpenGL threads	OpenGL スレッド
+Opens 3D models	3D モデルを開きます
+Opens a door from the network. Use a strong password.	ネットワークからの入口を開きます。強いパスワードを使ってください。
+Opens a file or folder in the program you want with two clicks.	ファイルやフォルダーを好きなプログラムで 2 クリックで開きます。
+Opens a local site to the internet	ローカルのサイトをインターネットに公開
+Opens a single program in place of the desktop.	デスクトップの代わりに 1 つのプログラムだけを開きます。
+Opens and creates archives	書庫を開く、作る
+Opens and edits SQLite files	SQLite ファイルを開く、編集する
+Opens and packs every archive type	あらゆる書庫を開く、まとめる
+Opens old test ports to the network.	古いテスト用ポートをネットワークに開きます。
+Opens programs and files from a search box	検索欄からプログラムとファイルを開く
+Opens shared folders on Linux servers and NAS devices.	Linux サーバーや NAS の共有フォルダーを開きます。
+Options	オプション
+Other accounts keep them.	ほかのアカウントには残ります。
+Other settings	その他の設定
+Others can open a terminal on this PC with your account.	ほかの人があなたのアカウントでこの PC のターミナルを開けます。
+PC Manager (old)	PC Manager（旧版）
+PC name, performance options and environment variables	PC 名、パフォーマンス、環境変数
+PDF reader with comments	注釈を付けられる PDF リーダー
+PHP editor	PHP のエディター
+PHP language	PHP 言語
+Package	パッケージ
+Page layout for print	印刷向けのページレイアウト
+Pages, groups and buttons move softly. Off means everything appears at once.	ページ、グループ、ボタンがなめらかに動きます。オフにするとすべてすぐに表示されます。
+Paid VPN	有料の VPN
+Paid archiver	有料の圧縮ソフト
+Paid password manager for families and teams	家族とチーム向けの有料パスワード管理
+Parental controls	保護者による制限
+Partial	一部
+Partitions and drive letters	パーティションとドライブ文字
+Password manager	パスワード管理
+Passwords in a file on this PC	この PC のファイルに置くパスワード
+Passwords on all your devices	すべての機器で使えるパスワード
+Pause these apps while you play	プレイ中はこれらのアプリを一時停止
+People	People
+Performance	パフォーマンス
+Perl language with build tools	Perl 言語とビルドツール
+Permission	許可
+Phone Link	スマートフォン連携
+Phone as camera and file sharing	スマホをカメラに、ファイル共有も
+Photo editor, free Photoshop alternative	写真編集、Photoshop の無料の代わり
+Photo, vector and page design	写真、ベクター、ページのデザイン
+Photos	フォト
+Pick a program, a name and a place for it.	プログラム、名前、場所を選んでください。
+Pick an area, draw on it, share it	範囲を選び、書き込み、共有
+Pick one and it fills in the rows below.	1 つ選ぶと下の欄が埋まります。
+Pick one by one	1 つずつ選ぶ
+Pick the .exe file that starts the game.	ゲームを起動する .exe ファイルを選んでください。
+Pictures	写真
+Ping and packet loss	Ping とパケットロス
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping は応答までの時間、ジッターはその変動です。失われたパケットは、ゲームや通話のカクつきとして現れます。
+Pins screenshots on the screen	スクリーンショットを画面に貼り付ける
+Pixel art editor	ドット絵エディター
+Plans projects	プロジェクトを計画
+Plans, buttons and Fast Startup	プラン、ボタン、高速スタートアップ
+Play	プレイ
+Playback and recording devices, sample rate, levels	再生と録音のデバイス、サンプルレート、音量
+Plays from your Jellyfin server	自分の Jellyfin サーバーから再生
+Plays nearly every video and audio file	ほぼすべての動画と音声を再生
+Pointer, text cursor, NumLock and clipboard	ポインター、文字カーソル、NumLock、クリップボード
+Portable	ポータブル
+Portable programs	ポータブルソフト
+Portable programs are found and can be removed	ポータブルソフトを見つけて削除できます
+Power	電源
+Power mode	電源モード
+Power options	電源オプション
+Power plan	電源プラン
+Power plan, sleep and power saving of the parts	電源プラン、スリープ、部品の省電力
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell が途中で止まりました（{0}）: {1}
+Preinstalled PDF tool	プリインストールの PDF ツール
+Preinstalled drawing app	プリインストールの描画アプリ
+Preinstalled gambling game	プリインストールのカジノゲーム
+Preinstalled game	プリインストールのゲーム
+Preinstalled player	プリインストールのプレーヤー
+Preinstalled promo	プリインストールの宣伝
+Prepares models for 3D printing	3D プリント用にモデルを準備
+Preparing {0}	{0} を準備中
+Presentation tool	プレゼンツール
+Preset	プリセット
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	PC の起動中に F8 を押すと、Windows 7 のようにセーフモードを開けます。
+Prints files in colour	ターミナルでファイルを色付きで表示
+Privacy	プライバシー
+Processor and memory details	プロセッサとメモリの詳細
+Program	プログラム
+Program data	プログラムデータ
+Program list	プログラムリスト
+Program or installer	プログラムまたはインストーラー
+Program settings	プログラムの設定
+Programming and virtual machines	プログラミングと仮想マシン
+Programs	プログラム
+Programs Arduino boards	Arduino ボードにプログラムを書く
+Programs and Features	プログラムと機能
+Programs go with their own uninstaller, then you're asked about what's left behind.	プログラムは付属のアンインストーラーで削除し、その後残りについて確認します。
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	スタート、ロック画面、設定、エクスプローラーの宣伝
+Protect	保護
+Protected	保護中
+Protection list	保護リスト
+Proxy client	プロキシのクライアント
+Publisher	発行元
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Windows ファイアウォールの規則をインストール時の状態に戻します。今の規則は先にファイルに保存されます。
+Puzzle	パズル
+Python editor	Python のエディター
+Python environments, small install	Python 環境、小さなインストール
+Python language	Python 言語
+Python with science packages	科学計算パッケージ付きの Python
+Quality or speed of surfaces	表面の品質または速度
+Quick Assist	クイック アシスト
+Quick setup	かんたん設定
+Quick video cutting and converting	動画を手早く切り出して変換
+Quick video editor with ready effects	効果がそろった手早い動画編集ソフト
+RAM	メモリ
+RAR and ZIP archives, trial version	RAR と ZIP の書庫、試用版
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	ラジオ
+Read startup impact	起動への影響を読み取る
+Reading how long Windows takes to start	Windows の起動時間を読み取り中
+Reading startup impact	起動への影響を読み取り中
+Reading the installed programs, it takes a few seconds.	インストール済みのプログラムを読み取り中です。数秒かかります。
+Reading the settings of this game.	このゲームの設定を読み取り中です。
+Reading this PC	この PC を読み取り中
+Reads JSON in the terminal	ターミナルで JSON を読む
+Reads PDFs and many other formats	PDF と多くの形式を読む
+Reads books from Kobo	Kobo の本を読む
+Reads e-books	電子書籍を読む
+Reads the code of .NET programs	.NET プログラムのコードを読む
+Reads, fills and signs PDFs	PDF を読む、記入する、署名する
+Reassigns keys in layers	キーをレイヤーで割り当て直す
+Rebuild the icon cache	アイコンキャッシュを作り直す
+Rebuild the search index	検索インデックスを作り直す
+Recommended	おすすめ
+Records and reads network traffic	通信を記録して読む
+Records and shares screen videos	画面の動画を録画して共有
+Records the screen and games	画面とゲームを録画
+Records the screen as a GIF	画面を GIF に録画
+Recovers deleted files	削除したファイルを取り戻す
+Recovers lost partitions and files	失われたパーティションとファイルを取り戻す
+Recovery and BIOS	回復と BIOS
+Recycle Bin	ごみ箱
+Refresh rate	リフレッシュレート
+Region	地域
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	この PC にあるものを登録します。なければ Microsoft からアプリ インストーラーをダウンロードし、署名を確認して入れます。
+Registry	レジストリ
+Registry backup: {0}	レジストリのバックアップ: {0}
+Registry entry	レジストリ項目
+Reinstall	再インストール
+Reinstall WinGet	WinGet を再インストール
+Reinstall from the Store.	Store から入れ直します。
+Reinstall with Microsoft's installer.	Microsoft のインストーラーで入れ直します。
+Remembers everything you copied	コピーしたものをすべて覚える
+Remote Desktop (Store)	リモート デスクトップ（Store）
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	リモート デスクトップ
+Remote help, free for personal use	遠隔サポート、個人利用は無料
+Remote support, also used by scammers	リモートサポート（詐欺にも悪用されます）
+Remove	削除
+Remove the apps for	アプリを削除する範囲
+Removed	削除済み
+Removed from startup	スタートアップから削除済み
+Removes graphics drivers completely	グラフィックドライバーを完全に削除
+Removes many programs at once	多くのアプリをまとめて削除
+Removes programs and what they leave	プログラムと残ったものを削除
+Removing {0}	{0} を削除中
+Removing {0}. If its own window opens, continue there.	{0} を削除中です。専用の画面が開いたら、そちらで続けてください。
+Renames many files at once	多くのファイル名をまとめて変更
+Repairing the Windows image	Windows イメージを修復中
+Repairs	修復
+Repairs 3D meshes	3D メッシュを修復
+Replace	置き換える
+Replace {0}?	{0} を置き換えますか？
+Replaces	置き換え対象
+Replaces the Start menu	スタートメニューを置き換える
+Reports bugs to Microsoft	Microsoft に不具合を報告します
+Reset Windows Update	Windows Update をリセット
+Reset the firewall rules	ファイアウォールの規則をリセット
+Reset the network	ネットワークをリセット
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Winsock と TCP/IP をリセットし、システムのプロキシを外して DNS キャッシュを消します。以前のネットワーク設定は先にファイルに保存されます。
+Resizes and moves partitions	パーティションの大きさと場所を変更
+Resource Monitor	リソース モニター
+Responsiveness	反応の速さ
+Restart	再起動
+Restart Explorer	エクスプローラーを再起動
+Restart into advanced startup?	スタートアップの詳細設定で再起動しますか？
+Restart into the BIOS?	BIOS で再起動しますか？
+Restart the PC for some of these.	一部は PC の再起動が必要です。
+Restarts into the blue menu with safe mode, startup repair and USB boot	セーフモード、スタートアップ修復、USB 起動のある青いメニューで再起動します
+Restore	復元
+Restore point	復元ポイント
+Restore the network	ネットワークを復元
+Restore {0} setting?|Restore {0} settings?	{0} 件の設定を復元しますか？
+Retired 3D drawing app	終了した 3D 描画アプリ
+Retired VR platform	終了した VR プラットフォーム
+Retired contact list	終了した連絡先リスト
+Retired developer dashboard	終了した開発者ダッシュボード
+Retired mail app	終了したメールアプリ
+Retired maps app	終了した地図アプリ
+Retired phone link	終了したスマホ連携
+Retired voice assistant	終了した音声アシスタント
+Right away	すぐに
+Right now	今すぐ
+Right-click menu	右クリックメニュー
+Right-click menu or open command	右クリックメニューまたは開くコマンド
+Risk	リスク
+Risky	危険あり
+Ruby language with build tools	Ruby 言語とビルドツール
+Rules you or your programs added are removed, programs may ask for permission again.	自分やプログラムが加えた規則は消え、プログラムが再び許可を求めることがあります。
+Runs AI models on this PC	この PC で AI モデルを動かす
+Runs AI models on your PC	自分の PC で AI モデルを動かす
+Runs Android apps	Android アプリを動かす
+Runs Java programs	Java プログラムを動かす
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Windows の中で Linux ツールを動かします。WSL 2 には仮想マシン プラットフォームも必要です。
+Runs a command when files change	ファイルが変わるとコマンドを実行
+Runs a program shut off from the rest	プログラムをほかから切り離して動かす
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Windows のドライブでオンラインの chkdsk スキャンを行います。オフラインでしか直せないものは知らせるだけで、強制はしません。
+Runs older Java programs	古い Java プログラムを動かす
+Runs saved project commands	プロジェクトに保存したコマンドを実行
+Runs without being installed	インストールせずに動きます
+Runtime for widgets	ウィジェットのランタイム
+Runtimes	ランタイム
+RustDebloat file	RustDebloat ファイル
+RustDebloat hit an unexpected error	RustDebloat で予期しないエラーが発生しました
+RustDebloat is installed	RustDebloat をインストールしました
+RustDebloat is uninstalled	RustDebloat をアンインストールしました
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} が出ました。お使いのものは {1} です。
+SMB Direct	SMB Direct
+SSH client	SSH クライアント
+SSH connection	SSH 接続
+SSH on all your devices	すべての機器で SSH
+SSH server	SSH サーバー
+SSH, files and remote windows	SSH、ファイル、リモートのウィンドウ
+Safer JavaScript runtime	より安全な JavaScript 環境
+Same package for 32-bit programs	32 ビットのプログラム用の同じパッケージ
+Samsung assistant	Samsung アシスタント
+Samsung drawing community	Samsung お絵かきコミュニティ
+Samsung file transfer	Samsung ファイル転送
+Samsung notes app	Samsung ノートアプリ
+Samsung photos	Samsung の写真
+Samsung promotion	Samsung の宣伝
+Samsung smart home	Samsung スマートホーム
+Save	保存
+Save as preset	プリセットとして保存
+Save it under another name, the original stays as it is.	別の名前で保存してください。元のファイルはそのままです。
+Save to a file	ファイルに保存
+Saved	保存日
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	{0} に保存。アドレス、DNS、プロキシ、HOSTS ファイルがこの状態に戻ります。履歴から取り消せます。
+Saves anything you can print as a PDF.	印刷できるものを PDF として保存します。
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	この PC の設定、削除したアプリ、リストのうちこの PC にあるアプリを保存します。Windows の新規インストール後や別の PC でファイルを開き、確認して適用してください。
+Saves videos from the web	Web の動画を保存
+Saves what is installed, and installs what is missing from a saved list	入っているものを保存し、リストから足りないものを入れます
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	アドレス、DNS、プロキシ、HOSTS ファイルを保存し、元に戻します
+Scan Windows for corruption	Windows の破損を調べる
+Scan failed	スキャンに失敗しました
+Scanning this PC	この PC をスキャン中
+Scans networks and ports	ネットワークとポートを調べる
+Scheduled task	予定されたタスク
+Screen recording and live streaming	画面録画とライブ配信
+Screenshots and screen recording	スクリーンショットと画面録画
+Screenshots with arrows and notes	矢印とメモ付きのスクリーンショット
+Screenshots, recording and quick sharing	スクリーンショット、録画、手早いアップロード
+Screenshots, ruler and colour picker	スクリーンショット、定規、スポイト
+Search	検索
+Search finds less until the index is ready, which can take hours.	インデックスができるまで検索結果が少なくなります。数時間かかることがあります。
+Search inside TIFF scans	スキャンした TIFF の中を検索
+Searchable command history	検索できるコマンド履歴
+Searches inside files	ファイルの中を検索
+Searches inside files very fast	ファイルの中を高速に検索
+Secure Boot	セキュア ブート
+Security	セキュリティ
+Select all	すべて選択
+Select leftovers	残りを選択
+Select or apply a few things first.	先に何か選ぶか適用してください。
+Select recommended	おすすめを選択
+Selected	選択中
+Sells mobile data plans	モバイルデータプランを販売します
+Sends and tests web requests	Web リクエストを送って試す
+Sends files to your phone over Wi-Fi	Wi-Fi でスマホにファイルを送る
+Sends only the changed parts of files to some servers.	一部のサーバーへ、ファイルの変わった部分だけを送ります。
+Series and films	ドラマと映画
+Serves websites from this PC.	この PC から Web サイトを公開します。
+Service	サービス
+Services	サービス
+Services and tasks	サービスとタスク
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	設定は一度だけ。「プレイ」でゲームを起動し、選んだアプリを一時停止し、ゲームが閉じるとすべて元に戻します。
+Set up	設定する
+Sets fan speeds by temperature	温度に合わせてファンを調整
+Sets processor rules for apps	アプリにプロセッサのルールを設定
+Sets up Audient sound cards	Audient のオーディオ機器を設定
+Sets up Corsair devices	Corsair の機器を設定
+Sets up Elgato button panels	Elgato のボタンパネルを設定
+Sets up Elgato cameras	Elgato のカメラを設定
+Sets up Focusrite sound cards	Focusrite のオーディオ機器を設定
+Sets up Logitech mice and keyboards	Logitech のマウスとキーボードを設定
+Sets up NZXT devices	NZXT の機器を設定
+Sets up YubiKeys	YubiKey を設定
+Sets up mechanical keyboards	メカニカルキーボードを設定
+Sets up servers from files	ファイルからサーバーを構築
+Settings	設定
+Settings for Logitech G devices	Logitech G 機器の設定
+Settings for Razer devices	Razer 機器の設定
+Settings for SteelSeries devices	SteelSeries 機器の設定
+Settings for each game, and background apps pause while you play	ゲームごとの設定。プレイ中はバックグラウンドのアプリが止まります
+Settings, removed apps and apps from the catalogue	設定、削除したアプリ、カタログのアプリ
+Setup packages of updates already installed.	すでに入った更新のセットアップファイル。
+Shader cache	シェーダーキャッシュ
+Shared whiteboard	共有ホワイトボード
+Shares a folder as a web page	フォルダーを Web ページとして表示
+Sharp	くっきり
+Shell Launcher	Shell Launcher
+Shell that works with tables	表で作業するシェル
+Short examples for commands	コマンドの短い例
+Shortcuts	ショートカット
+Show in folder	フォルダーに表示
+Shows Linux windows on Windows	Linux のウィンドウを Windows に表示
+Shows a summary of a Git project	Git プロジェクトの概要を表示
+Shows and blocks each program's connections	プログラムごとの接続を表示、ブロック
+Shows and controls an Android phone	Android スマホを表示して操作
+Shows phone notifications	スマホの通知を表示します
+Shows the codes of a YubiKey	YubiKey のコードを表示
+Shows the details of media files	メディアファイルの詳細を表示
+Shows the difference between two files	二つのファイルの違いを表示
+Shows the night sky	夜空を表示
+Shows the web traffic of apps	アプリの Web 通信を表示
+Shows web pages inside programs	アプリの中に Web ページを表示
+Shows what caused a blue screen	ブルースクリーンの原因を表示
+Shows what fills the disk	ディスクを占めているものを表示
+Shows what fills the disk in seconds	ディスクを占めているものを数秒で表示
+Shows what keeps a file locked	ファイルをつかんでいるものを表示
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	遅い、途切れる接続の原因がどこにあるかを示します。自宅のルーターでパケットが失われているなら、問題はプロバイダーではなく家の中です。
+Shows which app uses the network	どのアプリが通信しているかを表示
+Shows which folder is big	どのフォルダーが大きいかを表示
+Shrinks PNG images	PNG 画像を小さく
+Shrinks image files	画像ファイルを小さく
+Side effect	副作用
+Side panel and built-in ad blocker	サイドバーと内蔵の広告ブロック
+Sign out and back in for some of these.	一部はサインアウトして入り直す必要があります。
+Sign-in part for old company programs.	古い社内プログラムのサインイン部品。
+Simple TCP/IP services	簡易 TCP/IP サービス
+Simple audio recording	簡単な録音
+Simple browser that blocks trackers	追跡をブロックするシンプルなブラウザー
+Simple image editor with layers	レイヤー付きのシンプルな画像編集
+Simple notes on all your devices	すべての機器で使えるシンプルなノート
+Simple sound editor	シンプルな音声編集
+Simple video editor	シンプルな動画編集
+Sites load a little slower the first time.	サイトは初回だけ読み込みが少し遅くなります。
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	応答の速いサーバーならサイトが早く開き始めます。ダウンロードとゲームの Ping は変わりません。
+Size	サイズ
+Skip the privacy questions	プライバシーの質問を省く
+Skip this version	このバージョンを飛ばす
+Skipped	スキップ
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	TPM、セキュア ブート、メモリの確認を省きます。Microsoft はこうした PC への更新を保証していません。
+Small Kubernetes on your PC	自分の PC で動く小さな Kubernetes
+Small and simple browser	小さくてシンプルなブラウザー
+Small helpers for developers	開発者のための小さな道具
+Small mods for Windows itself	Windows 自体への小さな調整
+Small, plain video player	小さくてシンプルな動画プレーヤー
+Smooth	なめらか
+Snapping, shaking and Alt+Tab	スナップ、シェイク、Alt+Tab
+Snipping Tool	Snipping Tool
+Some features need a restart, you're told if so.	再起動が必要な機能もあり、その場合は知らせます。
+Some games with anti-cheat want it on.	アンチチートのある一部のゲームはオンを求めます。
+Some old company programs need it.	一部の古い社内プログラムに必要です。
+Something it depends on couldn't be installed.	必要とする別の部品をインストールできませんでした。
+Something went wrong	問題が発生しました
+Sorts and previews fonts	フォントを整理して表示
+Sorts large photo collections	大きな写真コレクションを整理
+Sound	サウンド
+Sound Recorder	サウンド レコーダー
+Sound enhancer with an equaliser	イコライザーで音を良くする
+Sound library some games ask for	一部のゲームが求める音声ライブラリ
+Sound recording and editing	録音と音声編集
+Source	入手元
+Space bar previews a file	スペースキーでファイルをプレビュー
+Speeds up	速くする
+Splits and joins PDFs	PDF を分割、結合
+Splits the terminal into panes	ターミナルを分割
+Sports	スポーツ
+Standard and scientific calculator	標準電卓と関数電卓
+Start	スタート
+Start and search	スタートと検索
+Start menu layout and where search looks	スタートメニューの配置と検索の範囲
+Start menu shortcut	スタートメニューのショートカット
+Start over	最初からやり直す
+Start over?	最初からやり直しますか？
+Starting	開始中
+Starting {0} {1}	{0} {1} を開始中
+Starts a service that listens on port 80.	ポート 80 で待ち受けるサービスを起動します。
+Starts the Windows time service and gets the time from its server right away.	Windows Time サービスを起動し、すぐにサーバーから時刻を取得します。
+Starts the game the same way, without opening RustDebloat.	RustDebloat を開かずに同じ方法でゲームを起動します。
+Starts with Windows	Windows と一緒に起動
+Startup	スタートアップ
+Startup and sign-in	起動とサインイン
+Startup entry	スタートアップ項目
+Startup folder	スタートアップ フォルダー
+Startup impact	起動への影響
+Startup impact is up to date	起動への影響は最新です
+Startup time	起動時間
+Startup, services and permissions	スタートアップ、サービス、許可
+Startup, sleep, disk and remote access	スタートアップ、スリープ、ディスク、リモートアクセス
+Status	状態
+Steadies video with gyro data	ジャイロのデータで動画の揺れを補正
+Steam game	Steam ゲーム
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam のアンインストーラーは、入っているゲーム {0} 本も削除します。クラウドにないセーブデータも消えます。
+Sticky Notes	付箋
+Stop after this one	これが終わったら止める
+Stop protecting	保護をやめる
+Stop waiting	待つのをやめる
+Stopping after this one	これが終わったら停止します
+Stops the print service, deletes the waiting documents and starts it again.	印刷サービスを止め、待機中の文書を削除して再開します。
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	更新サービスを止め、ダウンロードと署名のフォルダーを退避してからサービスを再開します。Windows は両方のフォルダーを作り直します。
+Store	Store
+Store app	Store アプリ
+Store apps	Store アプリ
+Streams games from another PC	別の PC からゲームを配信して遊ぶ
+Streams music	オンラインの音楽
+Streams music from free sources	無料の音源からの音楽
+Streams music in high quality	高音質のオンライン音楽
+Streams your own films at home	家中の画面で自分の映画を
+Strong	強力
+Studio tool for 2D animation	2D アニメーションのスタジオツール
+Subversion in the right-click menu	右クリックメニューの Subversion
+Suggested for removal	削除をおすすめ
+Suggested for this PC	この PC へのおすすめ
+Suggestions for this PC, picked from its hardware and what you use	ハードウェアと使い方から選んだ、この PC へのおすすめ
+Surface device settings	Surface デバイスの設定
+Switches between Node.js versions	Node.js のバージョンを切り替え
+Switches between tool versions	ツールのバージョンを切り替え
+Switches light and dark by the hour	時刻で明るいテーマと暗いテーマを切り替え
+Switches speakers with a shortcut	キー操作でスピーカーを切り替え
+Synchronise the clock	時計を同期
+Syncs files with a company server. No use at home.	会社のサーバーとファイルを同期します。家庭では不要です。
+Syncs folders between devices without a cloud	クラウドなしで機器間のフォルダーを同期
+Syncs with your own server	自分のサーバーと同期
+Sysmon	Sysmon
+System	システム
+System Information	システム情報
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	置き換えられたシステムファイル。DISM を使い、5～20 分かかります。
+System monitor in the terminal	ターミナルのシステムモニター
+System properties	システムのプロパティ
+System registry	システムのレジストリ
+System registry, 32-bit	システムのレジストリ（32 ビット）
+TFTP client	TFTP クライアント
+Tabs live in a side bar with spaces	横のタブ、ワークスペース付き
+Tabs, panels and shortcuts are all adjustable	タブ、分割、キーを思いどおりに
+Takes	所要時間
+Takes about a minute. Last one: {0}	約 1 分かかります。前回: {0}
+Takes about a minute. Settings can be undone without it.	約 1 分かかります。なくても設定は取り消せます。
+Takes effect	反映
+Task Manager with far more detail	ずっと詳しいタスク マネージャー
+Task automation	タスクの自動化
+Taskbar	タスクバー
+Taskbar buttons, windows and notifications	タスクバーのボタン、ウィンドウ、通知
+Taskbar shortcut	タスクバーのショートカット
+Taskbar, Start and window switcher in Rust	Rust 製のタスクバー、スタート、ウィンドウ切り替え
+Taskbars and wallpapers for several monitors	複数モニター用のタスクバーと壁紙
+Tasks for teams	チームのタスク
+Teaches programming to children	子どもにプログラミングを教える
+Team chat sorted by topic	話題ごとのチームチャット
+Team chat you can host yourself	自分のサーバーでチームチャット
+Teams (personal)	Teams（個人用）
+Technical details	技術的な詳細
+Telegram client with extra options	設定を増やした Telegram クライアント
+Tells you if a Windows update turns something back on.	Windows の更新で何かがオンに戻ったら知らせます。
+Telnet client	Telnet クライアント
+Temperatures, fans and voltages	温度、ファン、電圧
+Temperatures, voltages and fans	温度、電圧、ファン
+Temporary files	一時ファイル
+Terminal and files over SSH	SSH でターミナルとファイル
+Terminal drawn by the graphics card	グラフィックカードが描くターミナル
+Terminal editor that works without setup	設定なしで使えるターミナルのエディター
+Terminal with AI and blocks	AI とブロック付きのターミナル
+Terminal with add-ons	拡張機能付きのターミナル
+Terminal with tabs	タブ付きのターミナル
+Terminal with tabs and SSH	タブと SSH 付きのターミナル
+Terminal with tabs and splits	タブと分割のターミナル
+Tessellation	テッセレーション
+Test	テスト
+Test again	もう一度テスト
+Tests stability under full load	全負荷で安定性を試す
+Tests the graphics card under full load	全負荷でグラフィックカードを試す
+Tests web APIs	Web API を試す
+Tests web APIs, works offline	Web API を試す、オフラインでも使える
+Tests your router, the internet and any address you type	ルーター、インターネット、入力したアドレスをテストします
+Text and interface size	文字と画面のサイズ
+Text editor	テキストエディター
+Text editor with tabs	タブ付きのテキストエディター
+Text editor you can reprogram	自分で作り変えられるテキストエディター
+Texture filtering	テクスチャフィルタリング
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	この PC の BIOS は Windows から開けません。起動時に表示されるキーを使ってください。
+The Edge uninstaller stopped with code {0}, Edge is still there.	Edge のアンインストーラーがコード {0} で止まりました。Edge は残っています。
+The ISO is ready	ISO ができました
+The NVIDIA driver refused the change (code {0}).	NVIDIA ドライバーが変更を拒否しました（コード {0}）。
+The NVIDIA driver wants administrator rights for this.	NVIDIA ドライバーの操作には管理者権限が必要です。
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	OneDrive のアンインストーラーはコード {0} を返しましたが、OneDrive はまだ残っています。
+The PC has to restart before this can be installed.	インストールの前に PC の再起動が必要です。
+The PC restarts 30 seconds after you confirm. Save your work first.	確認の 30 秒後に PC が再起動します。先に作業を保存してください。
+The PC restarts in 30 seconds	PC は 30 秒後に再起動します
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGet カタログに接続できません。続く場合は「機能と修復」の「WinGet を再インストール」を使ってください。
+The Windows 10 menu, your own programs and lines you don't need	Windows 10 のメニュー、自分のプログラム、不要な項目
+The Windows image is healthy.	Windows イメージは正常です。
+The Windows image was repaired.	Windows イメージを修復しました。
+The administrator part stopped early (code {0}).	管理者の処理が途中で止まりました（コード {0}）。
+The app loads a little slower the first time.	アプリは初回だけ読み込みが少し遅くなります。
+The base for WSL 2 and Android emulators.	WSL 2 と Android エミュレーターの土台。
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	ブラウザー本体が消えます。WebView2 は残り、ブックマークとパスワードもディスクに残ります。
+The browser that comes with Windows	Windows に付いてくるブラウザー
+The built-in Remote Desktop stays	内蔵のリモート デスクトップは残ります
+The classic music player	定番の音楽プレーヤー
+The commands mount, showmount and nfsadmin.	mount、showmount、nfsadmin コマンド。
+The disk is full.	ディスクがいっぱいです。
+The download address answered with error {0}.	ダウンロード先がエラー {0} を返しました。
+The download broke off, error {0}. Check the internet connection.	ダウンロードが途切れました（エラー {0}）。インターネット接続を確認してください。
+The download broke off. Check the internet connection.	ダウンロードが途切れました。インターネット接続を確認してください。
+The downloaded archive couldn't be opened.	ダウンロードしたアーカイブを開けませんでした。
+The downloaded file didn't pass the security check, so it wasn't opened.	ダウンロードしたファイルは安全確認に通らなかったため、開きませんでした。
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	ダウンロードしたファイルは確認済みのものと違うため、開きませんでした。発行元が更新した直後かもしれません。後でもう一度お試しください。
+The driver goes back to how it was before RustDebloat.	ドライバーは RustDebloat を使う前の状態に戻ります。
+The driver is set up for speed.	ドライバーは速度重視に設定されています。
+The driver is set up for the best picture.	ドライバーは最高の画質に設定されています。
+The driver uses its own values.	ドライバーは独自の値を使っています。
+The extras in Edge, Chrome, Brave and Firefox	Edge、Chrome、Brave、Firefox の余分な機能
+The first measurement, from {0}, is replaced by how the PC is now.	{0} の最初の測定を、今の PC の状態で置き換えます。
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	最初の部分は常に働きます。残りは「プレイ」かショートカットで起動したときに働き、ゲームを閉じると終わります。
+The folder {0} wasn't created by an administrator. Check inside and delete it.	フォルダー {0} は管理者が作ったものではありません。中を確認して削除してください。
+The game goes first when background apps want the processor too.	バックグラウンドのアプリも CPU を使いたいとき、ゲームを優先します。
+The graphics driver didn't answer.	グラフィックドライバーが応答しませんでした。
+The graphics driver refused the change (code {0}).	グラフィックドライバーが変更を拒否しました（コード {0}）。
+The group that DirectPlay belongs to.	DirectPlay が属するグループ。
+The history is kept, so you can still undo your settings if you install it again.	履歴は残るので、入れ直せば設定を取り消せます。
+The leftover record is damaged	残りの記録が壊れています
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	リストが空になります。設定はそのままで、各ページから取り消せます。
+The list opens by itself in a few seconds.	リストは数秒後に自動で開きます。
+The most customizable file manager	設定が最も多いファイルマネージャー
+The most frames a game may draw per second	ゲームが 1 秒に描ける最大フレーム数
+The most widely used browser	最も使われているブラウザー
+The new ISO file isn't complete.	新しい ISO ファイルが不完全です。
+The newest Node.js	最新の Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	最新版をプロジェクトのページからダウンロードし、チェックサムと照合して起動します。
+The newest versions are installed. Installing means you accept each app's licence terms.	最新バージョンを入れます。インストールすると各アプリのライセンス条項に同意したことになります。
+The old F8 menu, registry backup, restart into the BIOS	昔の F8 メニュー、レジストリのバックアップ、BIOS での再起動
+The old page for printers and connected devices	プリンターと接続機器の古いページ
+The old player from Windows 7. Some games open their videos with it.	Windows 7 の古いプレーヤー。一部のゲームが動画の再生に使います。
+The old script editor. No longer developed.	古いスクリプトエディター。開発は終わっています。
+The old settings window with every classic page	従来のページがすべてそろった古い設定画面
+The old uninstall list	古いアンインストール一覧
+The open source base of Chrome	Chrome のもとになるオープンなブラウザー
+The part of the NFS client that connects drives.	ドライブを接続する NFS クライアントの部品。
+The plan file changed after permission was given, stopped for safety.	許可の後に計画ファイルが変わったため、安全のため停止しました。
+The program is open. Close it and try again.	プログラムが開いています。閉じてもう一度お試しください。
+The program is open. Close it before removing.	プログラムが開いています。削除する前に閉じてください。
+The program is open. It is skipped unless you close it.	プログラムが開いています。閉じないとスキップされます。
+The program no longer appears to be installed.	プログラムはもう入っていないようです。
+The program stays, it just won't start with Windows.	プログラムは残り、Windows と一緒に起動しなくなるだけです。
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	発行元がこのバージョンを取り下げ、WinGet はまだ新しいものを知りません。数日後にもう一度お試しください。
+The same as Suggested for this PC on Home	ホームの「この PC へのおすすめ」と同じです
+The settings you applied stay as they are. To turn them back, undo them in History first.	適用した設定はそのまま残ります。元に戻すには、先に履歴で取り消してください。
+The ssh and scp commands for connecting to servers.	サーバーに接続する ssh と scp コマンド。
+The sync app goes. Your OneDrive folder and its files stay.	同期アプリが消えます。OneDrive フォルダーとファイルは残ります。
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	アンインストーラーはコード {0} で終了しましたが、プログラムは残っています。キャンセルしていなければ、プログラムを閉じてもう一度お試しください。
+The uninstaller didn't finish in 10 minutes, it may still be running.	アンインストーラーが 10 分以内に終わりませんでした。まだ動いているかもしれません。
+The uninstaller said it was done but Edge is still there.	アンインストーラーは完了と報告しましたが、Edge は残っています。
+The update history list in Settings starts empty. Installed updates stay.	「設定」の更新履歴が空から始まります。入っている更新は残ります。
+The whole folder goes to the Recycle Bin: {0}	フォルダー全体がごみ箱へ移ります: {0}
+Then you pick which of its leftovers to delete.	その後、削除する残りを選びます。
+There is no NVIDIA driver on this PC.	この PC に NVIDIA ドライバーはありません。
+There is no internet connection.	インターネットに接続していません。
+There is no version of it for this PC.	この PC に合うバージョンがありません。
+There isn't enough memory.	メモリが足りません。
+They are answered with no.	すべて「いいえ」で答えます。
+Things that interrupt games or affect frame rate	ゲームを中断したりフレームレートに影響したりするもの
+This PC	この PC
+This doesn't bring back removed apps.	削除したアプリは戻りません。
+This isn't a RustDebloat file.	RustDebloat のファイルではありません。
+This isn't a Windows 10 or 11 install ISO.	Windows 10 または 11 のインストール ISO ではありません。
+This isn't a network backup of RustDebloat.	RustDebloat のネットワークのバックアップではありません。
+This isn't a program list of RustDebloat.	RustDebloat のプログラムリストではありません。
+This name is already in the list.	この名前はすでにリストにあります。
+This program can't be added.	このプログラムは追加できません。
+This wasn't set with RustDebloat, so it stays.	RustDebloat で設定したものではないため、そのまま残ります。
+Thumbnail cache	縮小表示のキャッシュ
+Thunderbird with extra fixes	修正を加えた Thunderbird
+Tiles windows by itself	ウィンドウを自動で並べる
+Tiling window manager by shortcut	キー操作でウィンドウを並べる
+Time zone and internet time	タイムゾーンとインターネット時刻
+Timed out	時間切れ
+Tiny and quick PDF reader	小さくて速い PDF リーダー
+Tips	ヒント
+To be deleted from disk	ディスクから削除する項目
+To-do list	やることリスト
+To-do list on all your devices	すべての機器で使えるやることリスト
+To-do list with time tracking	時間を測れるやることリスト
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	明日の Chrome、不安定なことも
+Tools	ツール
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	ツール: DNS の速さ、Ping、HOSTS ファイル、ネットワークのバックアップ、プログラムリスト、Windows ISO
+Tor Browser's protection without the Tor network	Tor 網を使わない Tor Browser の保護
+Torrent client with add-ons	拡張機能付きの torrent クライアント
+Torrent client without ads	広告のない torrent クライアント
+Traffic priorities for server network cards.	サーバー用ネットワークカードの通信の優先順位。
+Translates selected text and screenshots	選んだ文字とスクリーンショットを翻訳
+Translates text	文章を翻訳
+Translator	翻訳
+Travel	旅行
+Try again	もう一度試す
+Tunes laptop processors	ノート PC のプロセッサを調整
+Turn off	オフにする
+Turn off again	もう一度オフにする
+Turn off full screen optimisations	全画面表示の最適化をオフにする
+Turn off {0}	{0} をオフにする
+Turn off {0} feature|Turn off {0} features	{0} 件の機能をオフにする
+Turn off {0} program|Turn off {0} programs	{0} 個のプログラムをオフにする
+Turn on	オンにする
+Turn on {0}	{0} をオンにする
+Turn on {0} feature|Turn on {0} features	{0} 件の機能をオンにする
+Turn on {0} program|Turn on {0} programs	{0} 個のプログラムをオンにする
+Turned back on: {0}	オンに戻ったもの: {0}
+Turning off	オフにしています
+Turning on	オンにしています
+Turning the watch off	監視をオフにしています
+Turning the watch on	監視をオンにしています
+Turns in-game chat into text	ゲーム内のチャットを文字にします
+Turns off ads and telemetry, nothing you use daily goes missing.	広告とテレメトリをオフにします。普段使うものはなくなりません。
+Turns off interruptions, recording and background work during games.	ゲーム中の割り込み、録画、バックグラウンド処理をオフにします。
+Turns speech into text on your PC	自分の PC で音声を文字に
+Twitch chat client	Twitch チャットのクライアント
+Two-step codes with a backup	バックアップ付きの二段階認証コード
+Type	種類
+Type a site name, or an address and a name.	サイト名、またはアドレスと名前を入力してください。
+Type the address in numbers, for example 9.9.9.9.	アドレスを数字で入力してください（例: 9.9.9.9）。
+Types long text from a short word	短い言葉から長い文を入力
+Types saved texts for you	保存した文を代わりに入力
+Types what you say	話したことを入力
+Undo	取り消す
+Undo all	すべて取り消す
+Undo {0} setting|Undo {0} settings	{0} 件の設定を取り消す
+Undo: {0}	取り消し: {0}
+Undoing	取り消し中
+Undone	取り消し済み
+Unexpected location	想定外の場所
+Unexpected location, left alone: {0}	想定外の場所なので触れていません: {0}
+Unexpected uninstall command: {0}	想定外のアンインストールコマンド: {0}
+Unified Write Filter	統合書き込みフィルター
+Uninstall	アンインストール
+Uninstall RustDebloat	RustDebloat をアンインストール
+Uninstall apps	アプリの削除
+Uninstall {0}	{0} をアンインストール
+Uninstall {0} app|Uninstall {0} apps	{0} 個のアプリをアンインストール
+Uninstaller	アンインストーラー
+Uninstaller is outside Program Files: {0}	アンインストーラーが Program Files の外にあります: {0}
+Uninstaller isn't where expected: {0}	アンインストーラーが想定の場所にありません: {0}
+Uninstalling	アンインストール中
+Unity game engine versions	Unity ゲームエンジンの各バージョン
+Unix and Linux computers print through this PC.	Unix や Linux のコンピューターがこの PC 経由で印刷します。
+Unknown	不明
+Unknown cleanup	不明なクリーンアップ
+Unknown program: {0}	不明なプログラム: {0}
+Unlimited	無制限
+Unselect all	すべて解除
+Unselect leftovers	残りの選択を解除
+Update	更新
+Update RustDebloat to {0}	RustDebloat を {0} に更新
+Update available	更新があります
+Update to {0}	{0} に更新
+Update watch	更新の監視
+Update {0}	{0} を更新
+Update {0} app|Update {0} apps	{0} 個のアプリを更新
+Updates	更新
+Updates drivers on Dell PCs	Dell の PC のドライバーを更新
+Updates drivers on Lenovo PCs	Lenovo の PC のドライバーを更新
+Updates kept to send to other PCs.	ほかの PC に送るために残した更新。
+Updating RustDebloat	RustDebloat を更新中
+Updating apps	アプリを更新中
+Updating {0}	{0} を更新中
+Use the fast graphics card	高速なグラフィックカードを使う
+Use the same switch, or Undo in History.	同じスイッチか、履歴の取り消しを使います。
+Use this DNS	この DNS を使う
+Used by Git for very large repositories.	とても大きなリポジトリで Git が使います。
+Used to load firmware onto routers.	ルーターへのファームウェア書き込みに使います。
+User accounts	ユーザー アカウント
+User registry	ユーザーのレジストリ
+VPN	VPN
+VPN client of AirVPN	AirVPN 用の VPN クライアント
+VPN on your own server	自分のサーバーで VPN
+VPN with a free plan	無料プランのある VPN
+VPN without an account	アカウントのいらない VPN
+VPN without an e-mail address	メールアドレスのいらない VPN
+VS Code without Microsoft telemetry	Microsoft のテレメトリを除いた VS Code
+VS Code-based editor with AI	VS Code ベースの AI 付きエディター
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorant のアンチチート。オフだとゲームが起動しないことがあります。
+Values it changes	変更する値
+Values restored by undo	取り消しで戻る値
+Values that will change	変更される値
+Vector animation	ベクターアニメーション
+Vector drawing	ベクター描画
+Version	バージョン
+Version control	バージョン管理
+Version control that works with Git	Git と使えるバージョン管理
+Version {0}	バージョン {0}
+Version {0}, you have {1}	バージョン {0}（お使いのものは {1}）
+Very fast Python package manager	とても速い Python のパッケージ管理
+Very fast image viewer	とても速い画像ビューアー
+Very fast text editor	とても速いテキストエディター
+Very large	特大
+Video	動画
+Video editor	動画エディター
+Video meetings	ビデオ会議
+Video meetings without an account	アカウントのいらないビデオ会議
+Video player	動画プレーヤー
+Video player driven by the keyboard	キーボードで操作する動画プレーヤー
+Video player that remembers every setting	すべての設定を覚える動画プレーヤー
+Video player with many settings	設定の多い動画プレーヤー
+Videos	動画
+Views and edits databases	データベースの表示と編集
+Views and sorts almost every image format	ほぼすべての画像を表示、整理
+Virtual Machine Platform	仮想マシン プラットフォーム
+Virtual machines from files	ファイルから作る仮想マシン
+Virtual machines from the command line	コマンドラインで使う仮想マシン
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox と VMware が遅くなり、一部のアンチチートが警告します。
+VirtualBox and VMware get slower while it's on.	オンの間は VirtualBox と VMware が遅くなります。
+Virtualization	仮想化
+Voice servers with low delay	遅延の小さい音声サーバー
+Voice, text and screen sharing with friends	友だちと音声、文字、画面共有
+Voicemeeter with the most channels	チャンネルが最も多い Voicemeeter
+Volume for each program from the tray	トレイからプログラムごとの音量
+WMIC command	WMIC コマンド
+Waiting	待機中
+Waiting for the Windows permission prompt	Windows の許可画面を待っています
+WannaCry spread through this. Turn it off again once you're done.	WannaCry はこれを通じて広がりました。使い終わったらまたオフにしてください。
+Warmer screen colours at night	夜は画面を暖かい色に
+Watch films in sync with friends	友だちと同時に映画を見る
+Watch is off	監視はオフ
+Watch is on	監視はオン
+Watches the health of drives	ドライブの状態を見守る
+Weather	天気
+Web server (IIS)	Web サーバー（IIS）
+Web-based mail with ads	広告付きの Web メール
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 もなくなったようです。開かないアプリがあれば microsoft.com から入れ直してください。
+Webcam app	Web カメラアプリ
+What Windows and Microsoft apps collect about you	Windows と Microsoft のアプリが集めるあなたの情報
+What it does	動作
+What it's for	用途
+What this PC's BIOS is set to, and a restart straight into it	この PC の BIOS の設定状態と、BIOS への直接再起動
+What you pick goes to the Recycle Bin, space is freed once you empty it.	選んだものはごみ箱へ移り、空にすると容量が空きます。
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	ここにあるものは選択、削除、変更されず、クリーンアップもこれらのフォルダーに触れません。アプリや設定の詳細で「保護」をオンにすると追加できます。プログラム付属のアンインストーラーはこのリストを知りません。
+What's new	新着情報
+When GitHub is busy, you see when to try again and new versions are still found	GitHub が混雑しているときは再試行の時刻が表示され、新しいバージョンも見つかります
+When and how updates arrive	更新がいつ、どう届くか
+When removed	削除すると
+When turned off	オフにすると
+When turned on	オンにすると
+Whether frames wait for the screen	フレームが画面を待つかどうか
+Whether the card may slow down during a game	ゲーム中にカードが減速してよいか
+Which program uses the CPU, disk and network	どのプログラムが CPU、ディスク、ネットワークを使っているか
+While you play	プレイ中
+Whiteboard for teaching	授業用のホワイトボード
+Whole Windows shell in Rust: taskbar, files, search	Rust 製の Windows シェル一式。タスクバー、ファイル、検索
+Widget content	ウィジェットの内容
+Widget panel	ウィジェットパネル
+Widget platform	ウィジェットの基盤
+Widgets	ウィジェット
+Wikipedia without internet	オフラインの Wikipedia
+Will be applied	適用されます
+Will be cleaned	クリーンアップされます
+Will be installed	インストールされます
+Will be removed	削除されます
+Will be removed from startup	スタートアップから外れます
+Will be turned off	オフになります
+Will be turned on	オンになります
+Will be undone	取り消されます
+Will be updated	更新されます
+Win+G panel and clip recording	Win+G パネルとクリップの録画
+Win+Shift+S relies on it	Win+Shift+S が使います
+WinGet isn't on this PC	この PC に WinGet がありません
+WinGet isn't on this PC.	この PC に WinGet がありません。
+WinGet stopped with error {0}.	WinGet がエラー {0} で止まりました。
+WinGet, Microsoft's app catalogue	WinGet（Microsoft のアプリカタログ）
+Window for Git	Git 用のウィンドウ
+Window for Kubernetes	Kubernetes 用のウィンドウ
+Window for MongoDB	MongoDB 用のウィンドウ
+Window for MySQL	MySQL 用のウィンドウ
+Window for Neovim with smooth scrolling	滑らかに動く Neovim 用のウィンドウ
+Window for PostgreSQL	PostgreSQL 用のウィンドウ
+Window for Syncthing	Syncthing 用のウィンドウ
+Window for WinGet and other package managers	WinGet などパッケージ管理用のウィンドウ
+Window for yt-dlp	yt-dlp 用のウィンドウ
+Window layouts, colour picker, key remapping	ウィンドウの配置、スポイト、キーの割り当て
+Windows 10 look	Windows 10 の見た目
+Windows 10 or 11 ISO	Windows 10 または 11 の ISO
+Windows Firewall	Windows ファイアウォール
+Windows Hypervisor Platform	Windows ハイパーバイザー プラットフォーム
+Windows ISO	Windows ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player 従来版
+Windows Sandbox	Windows サンドボックス
+Windows Subsystem for Linux (WSL)	Windows Subsystem for Linux（WSL）
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	必要なファイルを Windows がダウンロードできませんでした。インターネット接続と、Windows Update がオフになっていないかを確認してください。
+Windows couldn't open this ISO file.	Windows がこの ISO ファイルを開けませんでした。
+Windows default: {0}	Windows の既定: {0}
+Windows didn't accept the change	Windows が変更を受け付けませんでした
+Windows didn't list its features.	Windows が機能の一覧を返しませんでした。
+Windows didn't remove it	Windows が削除しませんでした
+Windows didn't say where your personal folders are, so nothing was deleted.	個人用フォルダーの場所を Windows が返さなかったため、何も削除していません。
+Windows doesn't allow this account name.	Windows はこのアカウント名を許可していません。
+Windows doesn't start the game on the power saving one.	Windows がゲームを省電力側のカードで起動しなくなります。
+Windows feature	Windows の機能
+Windows forgets the site addresses it remembered and asks for them again.	Windows は覚えたサイトのアドレスを忘れ、もう一度問い合わせます。
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows がまだサインインを測定していません。PC を再起動してもう一度お試しください。
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows が少ない質問で入り、最初のサインイン時には設定済みです。
+Windows introduction	Windows の紹介
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows が System32\config\RegBack にレジストリのコピーを再び保存します。2018 年から既定ではオフです。
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows は DNS に聞く前にここを見ます。サイトを入力するとブロックし、アドレスと名前なら結び付けます。
+Windows may ask for permission again for some of them.	一部については Windows が再び許可を求めることがあります。
+Windows may download the files it needs from Windows Update.	必要なファイルを Windows Update からダウンロードすることがあります。
+Windows music and video player	Windows の音楽・動画プレーヤー
+Windows search reads the text in scanned fax and TIFF files.	Windows の検索がスキャンした FAX や TIFF の文字を読みます。
+Windows settings	Windows の設定
+Windows startup	Windows の起動
+Windows temp folder	Windows の一時フォルダー
+Windows throws the index away and builds it again in the background.	Windows がインデックスを捨て、バックグラウンドで作り直します。
+Windows troubleshooters use it	Windows のトラブルシューティングが使います
+Windows turned these back on: {0}.	Windows がオンに戻しました: {0}。
+Windows will ask for permission once.	Windows が一度だけ許可を求めます。
+With side effects	副作用あり
+Without it Minecraft and Game Pass games won't open	ないと Minecraft や Game Pass のゲームが開きません
+Without it games with Xbox sign-in can't open invites	ないと Xbox サインインのあるゲームが招待を開けません
+Won't work without it: {0}.	ないと動きません: {0}。
+Word, Excel, PowerPoint, needs a licence	Word、Excel、PowerPoint。ライセンスが必要
+Work Folders	ワーク フォルダー
+Work and personal meetings	仕事と個人の会議
+Works on several Git branches at once	複数の Git ブランチで同時に作業
+Worth doing before a format or before trying network settings, so you don't have to type them again.	初期化やネットワーク設定を試す前に行うと、入力し直さずに済みます。
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	USB ドライブに書き込み、そのドライブから PC を起動してください。セットアップが消すのは、そこで選んだディスクだけです。
+Writes change lists from Git	Git から変更履歴を作成
+Writes every program start and connection to the event log.	プログラムの起動と接続をすべてイベントログに記録します。
+Writes images to USB and SD cards	イメージを USB と SD カードに書き込む
+Writes sheet music	楽譜を書く
+Writes systems for Raspberry Pi	Raspberry Pi 用のシステムを書き込む
+Writing for studies and research	学校と研究のための執筆
+Written in Rust	Rust 製
+XMPP chat client	XMPP チャットのクライアント
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox のゲームあり: Xbox アプリとサービスは残ります
+Xbox in-game overlay	Xbox のゲーム内オーバーレイ
+Xbox in-game windows	Xbox のゲーム内ウィンドウ
+Xbox sign-in	Xbox サインイン
+Xbox speech to text	Xbox の音声テキスト変換
+Yes	はい
+You added this game	自分で追加したゲームです
+You already have a preset with this name.	同じ名前のプリセットがすでにあります。
+You can change it later in Options.	後からオプションで変更できます。
+You can find it in the Start menu. It tells you when a new version is out.	スタートメニューにあります。新しいバージョンが出ると知らせます。
+You cancelled it, or permission wasn't given.	キャンセルしたか、許可が得られませんでした。
+You cancelled, the program is still installed.	キャンセルしたため、プログラムは残っています。
+You have Xbox games installed, they need this.	Xbox のゲームが入っており、これが必要です。
+You have a printer set up, it would stop printing.	プリンターが設定されており、印刷できなくなります。
+You have the newest version.	最新バージョンです。
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	お使いのものは {0} です。新しいものを GitHub からダウンロードし、チェックサムと照合して置き換えて開きます。
+You play games: the gaming settings are in	ゲームをする PC: ゲーム向け設定を含みます
+You stopped it. The rest wasn't installed.	途中で止めました。残りはインストールしていません。
+You stopped waiting, the uninstaller may still be running.	待つのをやめました。アンインストーラーはまだ動いているかもしれません。
+YouTube Music in its own window	専用ウィンドウの YouTube Music
+YouTube without ads or an account	広告もアカウントもない YouTube
+Your DNS	使用中の DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	HOSTS ファイルがとても長いリストです。メモ帳で編集してください。
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	アドレス、DNS、プロキシ、HOSTS ファイルを 1 つのファイルに保存します。後でここで開けば元に戻せます。
+Your devices in one private network	自分の機器を一つの専用ネットワークに
+Your files are no longer backed up to the cloud.	ファイルがクラウドにバックアップされなくなります。
+Your files are still there: {0}	ファイルはまだそこにあります: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	メーカーは Windows から変更する方法を公開していません。無理に変えると PC が起動しなくなることがあるため、RustDebloat は読み取るだけです。
+Your own	自分のもの
+Your own film library on every device	どの機器でも自分の映画を
+Your own plan comes back when the game closes.	ゲームを閉じると元のプランに戻ります。
+Your own programs in the menu	メニューにある自分のプログラム
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	右クリックメニューにある自分のプログラムです。Windows 11 では、従来のメニューを使わない限り「その他のオプションを確認」の中にあります。
+Your own shortcuts and small scripts	自作のキー操作と小さなスクリプト
+Your preset, {0}	自分のプリセット、{0}
+Your router	ルーター
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	{0} フォルダーが OneDrive の中にあります。先に OneDrive の設定でバックアップを止め、ファイルを元の場所に戻してください。
+Zig language	Zig 言語
+Zooms and draws during presentations	発表中に拡大して描き込む
+adb and fastboot for Android	Android 用の adb と fastboot
+already {0}	すでに {0}
+and {0} more	ほか {0} 件
+automatic	自動
+checking	確認中
+delayed	遅延
+disk cleanup	ディスクのクリーンアップ
+driver default	ドライバーの既定
+empty	空
+example.com, or 192.168.1.5 nas	example.com、または 192.168.1.5 nas
+high	大
+jitter {0}	ジッター {0}
+low	小
+manual	手動
+measuring	測定中
+medium	中
+no answer	応答なし
+none	なし
+not noticeable	気づかない程度
+not on this PC	この PC にはなし
+not open	開いていません
+not with this tool	このツールでは不可
+off	オフ
+on	オン
+pauses {0} app|pauses {0} apps	{0} 個のアプリを一時停止
+since {0}	{0} から
+system	システム
+the name doesn't match the program, look inside first	名前がプログラムと一致しません。先に中を確認してください
+this may be the only copy of your data	データの唯一のコピーかもしれません
+unreadable	読み取り不可
+was {0}	以前は {0}
+your game saves may be here	ゲームのセーブデータがあるかもしれません
+{0} (file missing)	{0}（ファイルなし）
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB、{1} 枚、{2} MT/s
+{0} Windows feature|{0} Windows features	Windows の機能 {0} 件
+{0} and {1} more	{0} ほか {1} 件
+{0} app installed|{0} apps installed	{0} 個のアプリをインストールしました
+{0} app to install|{0} apps to install	インストールするアプリ {0} 個
+{0} app to remove|{0} apps to remove	削除するアプリ {0} 個
+{0} app to update|{0} apps to update	更新するアプリ {0} 個
+{0} app uninstalled|{0} apps uninstalled	{0} 個のアプリをアンインストールしました
+{0} app updated|{0} apps updated	{0} 個のアプリを更新しました
+{0} applied	{0} 件適用済み
+{0} apps, {1} on this PC	{0} 個のアプリ、この PC に {1} 個
+{0} app|{0} apps	{0} 個のアプリ
+{0} can be freed: {1}	{0} 空けられます: {1}
+{0} can't be removed right now	{0} は今は削除できません
+{0} change made|{0} changes made	{0} 件変更しました
+{0} change|{0} changes	{0} 件の変更
+{0} cleanup	{0} のクリーンアップ
+{0} document deleted|{0} documents deleted	{0} 件の文書を削除しました
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} はビジネス PC 向けに変更方法を公開していますが、機種ごとに異なるため、RustDebloat は読み取るだけです。
+{0} done, the rest stopped	{0} 件完了、残りは停止
+{0} done, {1} failed	{0} 件完了、{1} 件失敗
+{0} entry|{0} entries	{0} 件の項目
+{0} features on	{0} 件の機能がオン
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} 個のファイルを削除できませんでした。別のプログラムが使っているかもしれません。
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} 個のファイルはクラウドにしかなく、この PC では開けません。先にフォルダーを右クリックして「このデバイス上に常に保持する」を選ぶか、onedrive.com からダウンロードしてください。
+{0} file type entry|{0} file type entries	ファイルの種類の項目 {0} 件
+{0} file|{0} files	{0} 個のファイル
+{0} firewall rule|{0} firewall rules	ファイアウォールの規則 {0} 件
+{0} free	空き {0}
+{0} free of {1}	空き {0} / {1}
+{0} freed	{0} 空きました
+{0} freed, {1} files in use were left	{0} 空きました。使用中の {1} 個のファイルは残しました
+{0} game|{0} games	{0} 本のゲーム
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} に再起動が必要なエラーがあります。管理者として chkdsk {0} /spotfix を実行してください。
+{0} installed	{0} 個インストール済み
+{0} is a link, not safe.	{0} はリンクで、安全ではありません。
+{0} is on your protection list, left alone	{0} は保護リストにあるため触れていません
+{0} is protected	{0} は保護されています
+{0} is set up: printing stays on	{0} が設定済み: 印刷はオンのまま
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} 件削除しました。{1} はごみ箱にあります。
+{0} item deleted.|{0} items deleted.	{0} 件削除しました。
+{0} item selected, {1}|{0} items selected, {1}	{0} 件選択、{1}
+{0} item selected|{0} items selected	{0} 件選択
+{0} item under 1 MB|{0} items under 1 MB	1 MB 未満の項目 {0} 件
+{0} item|{0} items	{0} 件
+{0} left	残り {0}
+{0} left nothing behind	{0} は何も残しませんでした
+{0} leftover from the removed programs|{0} leftovers from the removed programs	削除したプログラムの残り {0} 件
+{0} leftovers	{0} の残り
+{0} leftovers: {1}	{0} の残り: {1}
+{0} line|{0} lines	{0} 行
+{0} may use it too	{0} も使っているかもしれません
+{0} min {1} s	{0} 分 {1} 秒
+{0} moved to the Recycle Bin	{0} をごみ箱に移しました
+{0} ms	{0} ミリ秒
+{0} of {1}	{0} / {1}
+{0} of {1} changed	{1} 件中 {0} 件を変更
+{0} older lines aren't shown, they stay in the file.	古い {0} 行は表示していません。ファイルには残っています。
+{0} on	オン {0} 件
+{0} on, {1} off	オン {0} 件、オフ {1} 件
+{0} paused	{0} 個を一時停止中
+{0} program is missing|{0} programs are missing	{0} 個のプログラムが足りません
+{0} program turned off|{0} programs turned off	{0} 個のプログラムをオフにしました
+{0} program turned on|{0} programs turned on	{0} 個のプログラムをオンにしました
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} 個のプログラムが入っており、WinGet で {1} 個を戻せます。リストを保存し、初期化後に開いて足りないものを入れてください。
+{0} programs, was {1}	プログラム {0} 個、以前は {1} 個
+{0} program|{0} programs	{0} 個のプログラム
+{0} removed	{0} を削除しました
+{0} result|{0} results	{0} 件の結果
+{0} s	{0} 秒
+{0} selected	{0} 件選択中
+{0} setting applied|{0} settings applied	{0} 件の設定を適用しました
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} 件の設定を速度重視にできます
+{0} setting on|{0} settings on	{0} 件の設定がオン
+{0} setting undone|{0} settings undone	{0} 件の設定を取り消しました
+{0} settings, {1} applied	設定 {0} 件、適用済み {1} 件
+{0} setting|{0} settings	{0} 件の設定
+{0} startup program|{0} startup programs	スタートアップのプログラム {0} 個
+{0} value changed|{0} values changed	{0} 個の値を変更しました
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} 個の値を選択（未適用）
+{0} was skipped because it is open.	{0} は開いているためスキップしました。
+{0}% lost	{0}% 損失
+{0}, in use	{0}、使用中
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}、前回のサインインで CPU {1} 秒、ディスク {2} を使用
+{0}. It goes to Home, next to the ready ones.	{0}。ホームで既製のものと並びます。
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}。Windows の新規インストール後や別の PC でファイルを開いてください。適用前に内容をすべて確認できます。
+{0}. Windows has no measurement for it.	{0}。Windows に測定値がありません。
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}。Windows は管理者にだけ見せます。「起動への影響を読み取る」を押してください。
+{0}/s	{0}/秒
+{0}: couldn't be backed up, left alone. {1}	{0}: バックアップできないため触れていません。{1}
+{0}: done	{0}: 完了
+725 apps to install, up from 209, with tabs for design and system tools	インストールできるアプリが 209 から 725 に増え、デザインとシステムツールのタブが付きました
+32 languages, and the setup asks which one you want	32 言語に対応し、セットアップでどれを使うか選べます
+A drive that stops answering no longer keeps the window from opening	応答しなくなったドライブがあっても、ウィンドウが開くようになりました

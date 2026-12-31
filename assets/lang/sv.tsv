@@ -1,0 +1,2775 @@
+(Default)	(Standard)
+.NET Framework 3.5	.NET Framework 3.5
+.NET Framework 4.8	.NET Framework 4.8
+.NET Framework, DirectPlay and parts that old software asks for	.NET Framework, DirectPlay och delar som gamla program frågar efter
+1 to 10 minutes	1 till 10 minuter
+10 to 40 minutes	10 till 40 minuter
+100 GB	100 GB
+120	120
+16x	16x
+2D technical drawing	Teknisk ritning i 2D
+30 seconds after you confirm. Save your work first.	30 sekunder efter att du bekräftat. Spara ditt arbete först.
+3D Viewer	3D-visare
+3D design for parts and machines	3D-design av delar och maskiner
+3D modelling and animation	3D-modellering och animering
+3D models for buildings	3D-modeller av byggnader
+3D models written as code	3D-modeller skrivna som kod
+3D printing	3D-utskrift
+60	60
+7-Zip in the Windows 11 right-click menu	7-Zip i högerklicksmenyn i Windows 11
+8x	8x
+@accent-taskbar.desc	De får färgen du valt i Windows. Fungerar med mörkt aktivitetsfält.
+@accent-taskbar.name	Accentfärg på Start och i aktivitetsfältet
+@accent-titles.desc	Visar direkt vilket fönster som är främst.
+@accent-titles.name	Accentfärg på namnlister
+@accent-wallpaper.desc	Windows väljer en ny när bilden byts.
+@accent-wallpaper.name	Hämta accentfärgen från skrivbordsbakgrunden
+@account-reminders.desc	Meddelanden om Microsoft-kontot i Start och Inställningar försvinner.
+@account-reminders.name	Stäng av kontopåminnelser
+@activity-history.desc	Filer och sidor du öppnar laddas inte upp till ditt konto.
+@activity-history.name	Stäng av aktivitetshistorik
+@advertising-id.desc	Appar ser inte det delade numret som känner igen dig för reklam.
+@advertising-id.name	Stäng av annons-ID
+@ai-service.desc	WSAIFabricSvc körs bara när det behövs, inte vid start.
+@ai-service.name	Starta inte AI-tjänsten av sig själv
+@ai-service.use	Tjänsten som sköter AI-komponenter ligger i minnet från start. Om den bara startar när ett program ber om det förblir det RAM-minnet ledigt.
+@ai-settings-page.desc	Sidan med AI-komponenter visas inte.
+@ai-settings-page.name	Dölj AI-sidan i Inställningar
+@alt-tab-old.desc	Små ikoner utan förhandsvisning, som i Windows XP. Öppnas direkt.
+@alt-tab-old.name	Använd den gamla Alt+Tab-listan
+@alt-tab-tabs.desc	Bara fönster visas i listan.
+@alt-tab-tabs.name	Visa inte flikar i Alt+Tab
+@amd-aniso-16.desc	Skarpast, kostar nästan inget på dagens kort.
+@amd-aniso-16.name	Anisotropisk filtrering 16x
+@amd-aniso-8.desc	Golv och väggar långt bort förblir skarpa.
+@amd-aniso-8.name	Anisotropisk filtrering 8x
+@amd-aniso-game.desc	Varje spel använder sin egen inställning.
+@amd-aniso-game.name	Låt spelet bestämma anisotropisk filtrering
+@amd-chill-off.desc	Spelen ritar så många bildrutor de kan.
+@amd-chill-off.name	Radeon Chill av
+@amd-chill-on.breaks	Kan inte vara på samtidigt som Radeon Anti-Lag, och skjutspel känns långsammare.
+@amd-chill-on.desc	Bildfrekvensen sjunker medan du inte rör dig.
+@amd-chill-on.name	Slå på Radeon Chill
+@amd-chill-on.use	Ett svalare och tystare kort i långsamma spel.
+@amd-lag-off.desc	Spelet bestämmer hur många bildrutor som förbereds i förväg.
+@amd-lag-off.name	Radeon Anti-Lag av
+@amd-lag-on.breaks	Kan inte vara på samtidigt som Radeon Chill.
+@amd-lag-on.desc	Processorn förbereder inga bildrutor i förväg.
+@amd-lag-on.name	Slå på Radeon Anti-Lag
+@amd-lag-on.use	Mindre fördröjning mellan mus och skärm när grafikkortet är den långsamma delen.
+@amd-sync-off.desc	Bara VSync avgör om bilden slits.
+@amd-sync-off.name	Enhanced Sync av
+@amd-sync-on.breaks	Rörelser kan se ojämna ut vid lägre bildfrekvens.
+@amd-sync-on.desc	Ingen slitning och liten fördröjning när bildrutorna kommer mycket snabbare än skärmen visar dem.
+@amd-sync-on.name	Slå på Enhanced Sync
+@amd-tess-8.breaks	Rundade kanter ser lite grövre ut.
+@amd-tess-8.desc	Böjda ytor får färre trianglar.
+@amd-tess-8.name	Begränsa tessellering till 8x
+@amd-tess-8.use	Hjälper i några äldre spel som använder alldeles för många. Knappt någon skillnad i övriga.
+@amd-tess-auto.desc	Drivrutinen har ett värde för varje spel.
+@amd-tess-auto.name	Låt AMD bestämma tessellering
+@amd-tess-game.desc	Varje spel använder sin egen inställning.
+@amd-tess-game.name	Låt spelet bestämma tessellering
+@amd-vsync-game.desc	Varje spel använder sin egen inställning.
+@amd-vsync-game.name	Låt spelet bestämma VSync
+@amd-vsync-off.breaks	Bilden kan rivas i snabba scener.
+@amd-vsync-off.desc	Bildrutorna går till skärmen utan att vänta.
+@amd-vsync-off.name	Stäng av VSync
+@amd-vsync-off.use	Den lägsta fördröjningen, det vanliga valet för skjutspel.
+@amd-vsync-on.breaks	Musrörelser känns senare om inte FreeSync och en bildgräns används samtidigt.
+@amd-vsync-on.desc	Ingen bildslitning i något spel.
+@amd-vsync-on.name	Slå på VSync
+@animations.desc	Fönster öppnas direkt och systemet känns kvickare.
+@animations.name	Stäng av animationer
+@animations.use	Du väntar inte på övergångar när fönster öppnas och stängs. Datorn är inte snabbare på riktigt, men den lilla väntan vid varje klick försvinner.
+@app-archiving.desc	Store-appar du sällan öppnar krymps inte till en hämtningslänk.
+@app-archiving.name	Arkivera inte oanvända appar
+@app-camera-mic.breaks	Ljud och video slutar fungera i WhatsApp, Kamera och Teams från Store.
+@app-camera-mic.desc	Styrs av en princip, kan inte tillåtas per app.
+@app-camera-mic.name	Ingen kamera eller mikrofon för Store-appar
+@app-diagnostics.desc	Store-appar ser inte vilka andra appar som körs.
+@app-diagnostics.name	Dölj diagnostikinformation för appar
+@app-launch-tracking.breaks	Listan över mest använda i Start förblir tom.
+@app-launch-tracking.desc	Windows antecknar inte vilka appar du öppnar och hur ofta.
+@app-launch-tracking.name	Stäng av appspårning
+@app-personal-data.breaks	Kalender och Telefonlänk kan inte visa dessa data.
+@app-personal-data.desc	Store-appar kan inte läsa dina kontakter, kalender, e-post och samtalshistorik.
+@app-personal-data.name	Blockera åtkomst till kontakter, kalender och meddelanden
+@auto-encryption.breaks	Om den bärbara datorn blir stulen kan disken läsas.
+@auto-encryption.desc	Dekrypterar inget som redan är krypterat, hindrar bara ny automatisk kryptering.
+@auto-encryption.name	Blockera automatisk kryptering
+@auto-restart.desc	Windows stänger inte din session för en uppdatering.
+@auto-restart.name	Starta inte om medan du är inloggad
+@autoplay.desc	Inget öppnas av sig självt när du sätter i ett USB-minne.
+@autoplay.name	Stäng av Spela upp automatiskt
+@background-apps.breaks	Store-appar som WhatsApp aviserar dig inte när de är stängda.
+@background-apps.desc	Stängda appar använder varken RAM eller batteri.
+@background-apps.name	Kör inte Store-appar i bakgrunden
+@background-apps.use	Store-appar vaknar för aviseringar och synkning även när de är stängda. Att blockera det sparar RAM, batteri och data. Vanliga skrivbordsprogram påverkas inte.
+@battery-percent.desc	På bärbara datorer visas procenten bredvid batteriikonen.
+@battery-percent.name	Visa batteriprocent
+@bell-hidden.desc	Aviseringar kommer fortfarande, Win+N öppnar dem.
+@bell-hidden.name	Dölj aviseringsklockan
+@bing-search.desc	Sökningen i Start visar bara det som finns på datorn och blir snabbare.
+@bing-search.name	Ta bort Bing från sökningen
+@bing-search.use	Varje bokstav du skriver i Start skickas till internet och resultaten väntar på det. Med detta av kommer listan bara från din dator. Skillnaden märks tydligt på långsamt internet.
+@bluetooth-ads.desc	Datorn ger sig inte till känna för enheter i närheten för reklam.
+@bluetooth-ads.name	Stäng av Bluetooth-reklam
+@brave-extras.breaks	Om du använder Braves plånbok förlorar du åtkomsten till den. Inställningarna visar 'hanteras av din organisation'.
+@brave-extras.desc	Belöningar, plånbok, VPN, nyheter, Talk, Leo och statistik stängs av.
+@brave-extras.name	Stäng av Braves extrafunktioner
+@bsod-details.desc	Felkod och parametrar i stället för ett ledset ansikte.
+@bsod-details.name	Visa detaljer på blåskärmen
+@caret-wide.desc	Det blinkande strecket där du skriver är lättare att hitta.
+@caret-wide.name	Tjockare textmarkör
+@chat-button.desc	Teams-genvägen försvinner från aktivitetsfältet.
+@chat-button.name	Dölj knappen Chatt
+@chrome-ai.breaks	Chromes inställningar visar 'hanteras av din organisation'.
+@chrome-ai.desc	Den lokala modellen hämtas inte heller, det sparar några GB.
+@chrome-ai.name	Stäng av AI i Chrome
+@chrome-ai.use	Chrome hämtar sin AI-modell utan att fråga och den tar några GB. Med principen av tas modellen bort och kommer inte tillbaka.
+@chrome-background.desc	Den stannar inte i meddelandefältet efter stängning.
+@chrome-background.name	Kör inte Chrome i bakgrunden
+@chrome-background.use	Även när du stänger Chrome kan det ligga öppet för tillägg. Med detta av stängs Chrome på riktigt och RAM-minnet det använde frigörs.
+@classic-context-menu.desc	Hela menyn öppnas direkt, utan 'Visa fler alternativ'.
+@classic-context-menu.name	Använd högerklicksmenyn från Windows 10
+@click-to-do.desc	AI-menyn som öppnas med Win+klick fungerar inte.
+@click-to-do.name	Stäng av Click to Do
+@clipboard-history.desc	Win+V visar det senaste du kopierat. Det stannar på den här datorn.
+@clipboard-history.name	Slå på urklippshistorik
+@clock-big.desc	Klicka på datumet för att se den, med sekunder.
+@clock-big.name	Visa en stor klocka över kalendern
+@clock-hidden.desc	Tid och datum försvinner från aktivitetsfältet.
+@clock-hidden.name	Dölj klockan
+@clock-seconds.desc	Klockan i aktivitetsfältet visar sekunder.
+@clock-seconds.name	Visa sekunder på klockan
+@cloud-clipboard.desc	Det du kopierar synkas inte till andra enheter. Win+V fortsätter fungera.
+@cloud-clipboard.name	Håll urklipp borta från molnet
+@cloud-search.desc	Sökningen tittar inte i OneDrive och Outlook.
+@cloud-search.name	Stäng av molnsökning
+@compact-view.desc	Mindre utrymme mellan raderna, som i Windows 10.
+@compact-view.name	Kompakt fillista
+@copilot.desc	Knappen i aktivitetsfältet, raden i högerklicksmenyn och reklamen försvinner.
+@copilot.name	Stäng av Copilot
+@cortana.desc	Den gamla röstassistenten stängs av med en princip.
+@cortana.name	Stäng av Cortana
+@cpu-parking.breaks	Lite mer värme och strömförbrukning.
+@cpu-parking.desc	Windows parkerar inte lediga kärnor.
+@cpu-parking.name	Håll alla CPU-kärnor vakna
+@cpu-parking.use	En parkerad kärna behöver en stund för att vakna, vilket kan synas som ett kort hack i spel.
+@dark-bar-light-apps.desc	Start och aktivitetsfältet blir mörka, fönstren förblir vita.
+@dark-bar-light-apps.name	Mörkt aktivitetsfält, ljusa appar
+@dark-theme.desc	Windows och apparna blir mörka.
+@dark-theme.name	Byt till mörkt tema
+@desktop-control-panel.desc	De klassiska inställningarna är ett dubbelklick bort.
+@desktop-control-panel.name	Visa Kontrollpanelen på skrivbordet
+@desktop-icons-hidden.desc	Filerna ligger kvar i mappen Skrivbord, du ser bara bakgrunden.
+@desktop-icons-hidden.name	Dölj alla skrivbordsikoner
+@desktop-recycle-bin.desc	Borttagna filer hamnar fortfarande där, bara ikonen döljs.
+@desktop-recycle-bin.name	Dölj Papperskorgen
+@desktop-spotlight.desc	Bakgrunden är ingen daglig bild från Microsoft.
+@desktop-spotlight.name	Stäng av Spotlight på skrivbordet
+@desktop-this-pc.desc	Ikonen som gamla Windows-versioner hade.
+@desktop-this-pc.name	Visa Den här datorn på skrivbordet
+@desktop-user-files.desc	Mappen med dina dokument, bilder och hämtade filer.
+@desktop-user-files.name	Visa din användarmapp på skrivbordet
+@desktop-version.desc	Utgåva och versionsnummer i nedre högra hörnet.
+@desktop-version.name	Skriv Windows-versionen på skrivbordet
+@developer-mode.breaks	Även appaket utan betrodd signatur kan installeras.
+@developer-mode.desc	Låter dig installera egna osignerade appar och skapa symboliska länkar.
+@developer-mode.name	Slå på utvecklarläge
+@developer-telemetry.desc	Kommandoradsverktygen rapporterar inte hur du använder dem.
+@developer-telemetry.name	Stäng av telemetri i PowerShell och .NET
+@device-apps.desc	Att ansluta en mus eller skrivare hämtar inte tillverkarens program.
+@device-apps.name	Ladda inte ned appar när en enhet ansluts
+@device-resume.desc	Ingen fråga om att fortsätta på datorn med det du öppnat på telefonen.
+@device-resume.name	Stäng av Återuppta från telefonen
+@diagnostic-logs.desc	Minnesdumpar och detaljerade loggar skickas inte.
+@diagnostic-logs.name	Begränsa diagnostikloggar
+@disk-sleep.desc	Hårddiskar fortsätter snurra när inget läses.
+@disk-sleep.name	Stäng inte av disken
+@disk-sleep.use	Ingen väntan på några sekunder när du öppnar en mapp på en andra hårddisk. Gör ingen skillnad på en SSD.
+@dns-adguard.breaks	Några webbplatser som är beroende av annonsservrar kanske inte öppnas ordentligt.
+@dns-adguard.desc	94.140.14.14, blockerar de flesta annonser och spårare i alla program.
+@dns-adguard.name	Använd AdGuards DNS
+@dns-adguard.use	Färre annonser utan tillägg. Annonser på YouTube visas fortfarande.
+@dns-cloudflare.breaks	Enheter med namn i ett företagsnätverk kanske inte hittas.
+@dns-cloudflare.desc	1.1.1.1, oftast snabbast och sparar inga loggar med din adress.
+@dns-cloudflare.name	Använd Cloudflares DNS
+@dns-cloudflare.use	Sidor hittas snabbare än med en långsam operatörs DNS. Hämtningshastighet och ping i spel är oförändrade.
+@dns-google.breaks	Google ser vilka webbplatser du slår upp.
+@dns-google.desc	8.8.8.8, fungerar nästan överallt.
+@dns-google.name	Använd Googles DNS
+@dns-google.use	Ett säkert val om din operatörs DNS ofta krånglar.
+@dns-quad9.breaks	Enheter med namn i ett företagsnätverk kanske inte hittas.
+@dns-quad9.desc	9.9.9.9, öppnar inte kända skadliga sidor.
+@dns-quad9.name	Använd Quad9:s DNS
+@dns-quad9.use	Mer för säkerhet än för fart. Drivs av en ideell organisation i Schweiz.
+@drive-letter-first.desc	'(C:) Lokal disk' i stället för 'Lokal disk (C:)'.
+@drive-letter-first.name	Visa enhetsbeteckningen först
+@driver-coinstallers.breaks	Vissa enheter behöver få sina extrafunktioner installerade för hand.
+@driver-coinstallers.desc	Installationsprogram som Razer Synapse öppnas inte när du ansluter en mus.
+@driver-coinstallers.name	Blockera popup-fönster från drivrutinsinstallationer
+@driver-updates.breaks	Du installerar själv drivrutiner för ny maskinvara.
+@driver-updates.desc	En äldre version skriver inte över din grafikdrivrutin.
+@driver-updates.name	Håll drivrutiner utanför uppdateringar
+@early-features.desc	Säkerhetsfixar kommer lika snabbt.
+@early-features.name	Få inte nya funktioner i förtid
+@edge-ads.breaks	Edges inställningar visar 'hanteras av din organisation'.
+@edge-ads.desc	Nyhetsflöde, shopping, belöningar och prenumerationsrutor försvinner.
+@edge-ads.name	Stäng av annonser i Edge
+@edge-ai.desc	Sidofältet, sidläsningen och skrivhjälpen stängs av.
+@edge-ai.name	Stäng av AI i Edge
+@edge-background.desc	Den stängs på riktigt när du stänger den och laddas inte i förväg vid start.
+@edge-background.name	Kör inte Edge i bakgrunden
+@edge-background.use	Edge laddas med Windows för att öppnas snabbt och ligger kvar när du stängt det. Att stänga av detta frigör RAM, Edges första start tar lite längre tid.
+@edge-shortcut.desc	Genvägen som dyker upp efter uppdateringar kommer inte.
+@edge-shortcut.name	Hindra Edge från att lägga en genväg på skrivbordet
+@edge-telemetry.desc	Dina surfdata skickas inte för reklam och diagnostik.
+@edge-telemetry.name	Stäng av telemetri i Edge
+@error-reporting.desc	Rapporter från kraschade program går inte till Microsoft.
+@error-reporting.name	Stäng av felrapporter
+@explorer-ads.desc	Reklam för OneDrive och Microsoft 365 visas inte i Utforskaren.
+@explorer-ads.name	Stäng av annonser i Utforskaren
+@explorer-colour-files.desc	Deras namn blir blå eller gröna.
+@explorer-colour-files.name	Färglägg komprimerade och krypterade filer
+@explorer-copy-details.desc	Kopieringsfönstret öppnas med grafen i stället för en enkel stapel.
+@explorer-copy-details.name	Visa hastighet och detaljer vid kopiering
+@explorer-delete-ask.desc	Den gamla frågan kommer tillbaka, så ett misstag skickar inga filer till Papperskorgen.
+@explorer-delete-ask.name	Fråga innan en fil tas bort
+@explorer-downloads.desc	Den första mappen du ser är Hämtade filer.
+@explorer-downloads.name	Öppna Utforskaren i Hämtade filer
+@explorer-empty-drives.desc	Kortläsare och dvd-enheter visas även utan skiva.
+@explorer-empty-drives.name	Visa tomma enheter
+@explorer-gallery.desc	Din mapp Bilder ligger kvar där den är.
+@explorer-gallery.name	Ta bort Galleri från menyn
+@explorer-home.desc	Sidan med senaste filer visas inte i vänstra rutan.
+@explorer-home.name	Ta bort Start från menyn
+@explorer-icons-only.desc	Mappar fulla av foton och videor öppnas snabbare, särskilt på en hårddisk.
+@explorer-icons-only.name	Visa ikoner i stället för förhandsbilder
+@explorer-merge.desc	När det redan finns en mapp med samma namn.
+@explorer-merge.name	Varna innan mappar slås ihop
+@explorer-network.desc	Delade mappar öppnas fortfarande om du skriver adressen.
+@explorer-network.name	Ta bort Nätverk från vänsterpanelen
+@explorer-number-sort.desc	10 kommer före 2, som i äldre program och Linux.
+@explorer-number-sort.name	Sortera tal som text
+@explorer-onedrive.desc	Döljer bara genvägen, dina filer och synkningen rörs inte.
+@explorer-onedrive.name	Ta bort OneDrive från menyn
+@explorer-online-files.desc	Filer från ditt Microsoft-konto och Office visas inte längre där.
+@explorer-online-files.name	Dölj onlinefiler på Utforskarens startsida
+@explorer-own-process.desc	Om ett mappfönster hänger sig fortsätter aktivitetsfältet och skrivbordet att fungera. Använder lite mer RAM.
+@explorer-own-process.name	Öppna mappar i en egen process
+@explorer-pane-all.desc	Kontrollpanelen, Papperskorgen och din användarmapp läggs till i trädet.
+@explorer-pane-all.name	Visa alla mappar i vänsterpanelen
+@explorer-pane-follow.desc	Trädet öppnas ner till mappen du är i.
+@explorer-pane-follow.name	Vänsterpanelen följer den öppna mappen
+@explorer-preload.breaks	Det första fönstret öppnas lite senare.
+@explorer-preload.desc	Frigör RAM från Utforskaren som väntar i bakgrunden.
+@explorer-preload.name	Stäng av förinläsning av Utforskaren
+@explorer-preload.use	Windows 11 håller ett dolt Utforskaren-fönster öppet så att det första visas snabbt. Värt att ta tillbaka med 8 GB RAM eller mindre, behövs inte med mer.
+@explorer-reopen.desc	Mappfönstren du lämnade öppna kommer tillbaka.
+@explorer-reopen.name	Öppna mappar igen efter inloggning
+@explorer-status-bar.desc	En rad filer till får plats. Antalet objekt försvinner.
+@explorer-status-bar.name	Dölj fältet längst ned
+@explorer-this-pc.desc	Enheterna visas i stället för sidan Start.
+@explorer-this-pc.name	Öppna Utforskaren i Den här datorn
+@explorer-tips.desc	Ingen ruta med storlek och datum när musen vilar på en fil.
+@explorer-tips.name	Stäng av popup-tips för filer
+@explorer-typing.desc	Bokstäver går till sökrutan i stället för att hoppa till en fil.
+@explorer-typing.name	Att skriva startar en sökning
+@fast-startup.breaks	Starten tar några sekunder längre på en SSD.
+@fast-startup.desc	Stäng av stänger av datorn på riktigt, med färre drivrutinsproblem.
+@fast-startup.name	Stäng av Snabbstart
+@fast-startup.use	Windows sparar sin kärna på disken vid avstängning och fortsätter därifrån. Därför rensar av och på inte drivrutinsfel. Detta är för stabilitet, inte fart.
+@feedback-requests.desc	Windows frågar inte efter din åsikt igen.
+@feedback-requests.name	Stäng av frågor om feedback
+@file-extensions.desc	Du upptäcker fällor som faktura.pdf.exe.
+@file-extensions.name	Visa filnamnstillägg
+@find-my-device.breaks	Om den bärbara datorn blir stulen kan du inte hitta den på en karta.
+@find-my-device.desc	Datorns plats skickas inte regelbundet till Microsoft.
+@find-my-device.name	Stäng av Hitta min enhet
+@firefox-telemetry.desc	Användningsdata och experiment stängs av.
+@firefox-telemetry.name	Stäng av telemetri i Firefox
+@folder-type-discovery.desc	Stora mappar öppnas utan att innehållet gås igenom, Hämtade filer blir snabbare.
+@folder-type-discovery.name	Stäng av gissning av mapptyp
+@folder-type-discovery.use	När Utforskaren öppnar en mapp kollar den om det finns bilder eller musik i den. Det orsakar väntan i mappar med tusentals filer. Ingen skillnad i små.
+@full-path-title.desc	Du ser vilken mapp ett fönster eller en flik hör till.
+@full-path-title.name	Visa hela sökvägen i namnlisten
+@fullscreen-optimisations.breaks	Att lämna ett spel med Alt+Tab går långsammare.
+@fullscreen-optimisations.desc	Äldre spel får riktig exklusiv helskärm igen.
+@fullscreen-optimisations.name	Stäng av helskärmsoptimeringar
+@fullscreen-optimisations.use	Prova om ett äldre DirectX 9- eller 11-spel hackar. Nya spel påverkas inte.
+@game-bar.breaks	Win+G slutar fungera.
+@game-bar.desc	Knappen på handkontrollen öppnar den inte, och varningen efter att Game Bar tagits bort försvinner också.
+@game-bar.name	Öppna inte Game Bar av sig själv
+@game-bar.use	Handkontrollens mittknapp öppnar Game Bar över spelet. Om Steam sköter kontrollen öppnas båda samtidigt, och detta hindrar det.
+@game-dvr.breaks	Du kan inte spela in klipp med Xbox Game Bar.
+@game-dvr.desc	Stoppar Game DVR, som spelar in skärmen medan du spelar.
+@game-dvr.name	Stäng av spelinspelning i bakgrunden
+@game-dvr.use	Med bakgrundsinspelning på komprimerar grafikkortet video vid sidan av spelet, och att stänga av den tar bort den lasten. Var den redan av ändras inte bildfrekvensen.
+@game-mode.desc	Uppdateringar och bakgrundsarbete väntar medan du spelar.
+@game-mode.name	Slå på Spelläge
+@game-mode.use	När ett spel är främst väntar uppdateringar och drivrutiner och processorn betjänar spelet först. Liten vinst på en stark dator, större på en svag processor.
+@game-priority.desc	Mindre processortid reserveras för bakgrundsarbete.
+@game-priority.name	Ge spel högre CPU-prioritet
+@game-priority.use	Bara spel som registrerar sig hos Windows multimedieschemaläggare vinner på detta, och vinsten är liten.
+@gpu-scheduling.breaks	Kan ge hack med gamla grafikdrivrutiner.
+@gpu-scheduling.desc	Bildgenerering (DLSS 3 och senare) behöver det.
+@gpu-scheduling.name	Slå på GPU-schemaläggning
+@gpu-scheduling.use	Grafikkortet sköter sin egen arbetskö i stället för processorn. I de flesta spel är vinsten några procent, det verkliga skälet är att bildgenerering inte fungerar utan det.
+@hibernation.breaks	På en bärbar dator går öppet arbete förlorat när batteriet tar slut.
+@hibernation.desc	Frigör diskutrymme motsvarande cirka 40 procent av ditt RAM.
+@hibernation.name	Stäng av viloläge på disk
+@hibernation.use	Filen hiberfil.sys, där datorn skriver sitt RAM, tas bort. Det är cirka 6 GB med 16 GB RAM. Snabbstart stängs av på köpet.
+@hidden-files.desc	Mappar som AppData visas i blek färg.
+@hidden-files.name	Visa dolda filer
+@icon-spacing.desc	Fler ikoner får plats på skärmen.
+@icon-spacing.name	Placera skrivbordsikonerna tätare
+@in-aniso-16.desc	Skarpast, kostar nästan inget på dagens kort.
+@in-aniso-16.name	Anisotropisk filtrering 16x
+@in-aniso-8.desc	Golv och väggar långt bort förblir skarpa.
+@in-aniso-8.name	Anisotropisk filtrering 8x
+@in-aniso-game.desc	Varje spel använder sin egen inställning.
+@in-aniso-game.name	Låt spelet bestämma anisotropisk filtrering
+@in-latency-boost.breaks	Kortet blir varmare och drar mer ström.
+@in-latency-boost.desc	Kortet håller också uppe klockfrekvensen.
+@in-latency-boost.name	Läge för låg latens med boost
+@in-latency-boost.use	Lite jämnare än enkelt läge för låg latens i lätta spel.
+@in-latency-off.desc	Spelet bestämmer hur många bildrutor som förbereds i förväg.
+@in-latency-off.name	Läge för låg latens av
+@in-latency-on.desc	Processorn förbereder inga bildrutor i förväg.
+@in-latency-on.name	Slå på läge för låg latens
+@in-latency-on.use	Mindre fördröjning mellan mus och skärm när grafikkortet är den långsamma delen.
+@in-texture-fast.breaks	Mark och väggar på avstånd ser något sämre ut.
+@in-texture-fast.desc	Texturfiltreringens kvalitet blir Prestanda.
+@in-texture-fast.name	Filtrera texturer för hastighet
+@in-texture-fast.use	Några procent på äldre kort, nästan inget på nya.
+@in-texture-normal.desc	Det Intel väljer för varje kort.
+@in-texture-normal.name	Normal texturfiltrering
+@in-texture-sharp.breaks	Kostar några procent av bildfrekvensen på äldre kort.
+@in-texture-sharp.desc	De renaste texturerna.
+@in-texture-sharp.name	Filtrera texturer för kvalitet
+@in-vsync-game.desc	Varje spel använder sin egen inställning.
+@in-vsync-game.name	Låt spelet bestämma VSync
+@in-vsync-off.breaks	Bilden kan rivas i snabba scener.
+@in-vsync-off.desc	Bildrutorna går till skärmen utan att vänta.
+@in-vsync-off.name	Stäng av VSync
+@in-vsync-off.use	Den lägsta fördröjningen, det vanliga valet för skjutspel.
+@in-vsync-on.breaks	Musrörelser känns senare.
+@in-vsync-on.desc	Ingen bildslitning i något spel.
+@in-vsync-on.name	Slå på VSync
+@in-vsync-smooth.desc	Kanten där bilden slits görs suddig, utan extra fördröjning.
+@in-vsync-smooth.name	Använd Smooth Sync
+@ipv6-off.breaks	Hos vissa leverantörer försvinner anslutningen helt.
+@ipv6-off.desc	Microsoft avråder från det, bara för att lösa ett visst problem.
+@ipv6-off.name	Stäng av IPv6 helt
+@item-checkboxes.desc	Ingen kryssruta visas bredvid filen du pekar på.
+@item-checkboxes.name	Dölj filernas kryssrutor
+@language-list.desc	Listan används för att känna igen webbläsare.
+@language-list.name	Dölj din språklista för webbplatser
+@last-access.desc	Att öppna en fil orsakar inte längre en liten skrivning på disken.
+@last-access.name	Registrera inte när filer senast lästes
+@last-access.use	Sparar lite arbete på hårddiskar med många små filer.
+@last-active-click.desc	Med flera fönster öppnas det senast använda i stället för miniatyrer.
+@last-active-click.name	Klick öppnar det senaste fönstret
+@licence-telemetry.desc	Aktiveringsstatus skickas inte som extra data. Din licens rörs inte.
+@licence-telemetry.name	Stäng av licenstelemetri
+@location.breaks	Väder, kartor och automatisk tidszon kan inte hitta din plats.
+@location.desc	Ingen app kan se var du är.
+@location.name	Stäng av plats
+@lock-screen-camera.desc	Kameran kan inte användas före inloggning.
+@lock-screen-camera.name	Stäng av kameran på låsskärmen
+@lock-screen-tips.desc	Fakta och reklam visas inte på låsskärmen.
+@lock-screen-tips.name	Stäng av annonser på låsskärmen
+@lock-screen.desc	Lösenordsskärmen kommer direkt, ditt lösenord är kvar.
+@lock-screen.name	Hoppa över låsskärmen
+@long-paths.desc	Tar bort gränsen på 260 tecken, inga fler problem med node_modules.
+@long-paths.name	Tillåt långa sökvägar
+@m365-ad.desc	Prenumerationskortet på Inställningars startsida försvinner.
+@m365-ad.name	Stäng av Microsoft 365-annonsen
+@memory-integrity.breaks	En skadlig drivrutin kommer lättare in i Windows, och vissa antifuskprogram kräver det här skyddet.
+@memory-integrity.desc	Windows slutar kontrollera drivrutiner i ett skyddat område.
+@memory-integrity.name	Stäng av Minnesintegritet
+@memory-integrity.use	Kontrollen kostar några procent i spel, mer på processorer äldre än Ryzen 3000 och Intel 7:e generationen.
+@menu-cast.desc	Castning fungerar fortfarande från själva spelaren.
+@menu-cast.name	Ta bort Spela upp på enhet från högerklick
+@menu-command.desc	Högerklicka i en mapp för att öppna ett kommandofönster där. I den klassiska menyn.
+@menu-command.name	Lägg till Kommandotolken på mappar
+@menu-compatibility.desc	Fliken Kompatibilitet finns kvar i Egenskaper.
+@menu-compatibility.name	Ta bort Felsök kompatibilitet från högerklick
+@menu-control-panel.desc	Högerklicka på skrivbordet för att öppna den. I den klassiska menyn.
+@menu-control-panel.name	Lägg till Kontrollpanelen i skrivbordsmenyn
+@menu-copy-move.desc	Två rader i den klassiska menyn som frågar vart filen ska.
+@menu-copy-move.name	Lägg till Kopiera till mapp och Flytta till mapp
+@menu-delay.desc	Undermenyer öppnas på 100 millisekunder i stället för 400.
+@menu-delay.name	Korta menyfördröjningen
+@menu-delay.use	Windows väntar 0,4 sekunder innan en undermeny öppnas, det blir 0,1. Du märker det mest i den klassiska högerklicksmenyn.
+@menu-give-access.desc	Nätverksdelning fungerar fortfarande från mappens egenskaper.
+@menu-give-access.name	Ta bort Ge åtkomst till från högerklick
+@menu-library.desc	En kortare meny om du inte använder bibliotek.
+@menu-library.name	Ta bort Ta med i bibliotek från högerklick
+@menu-notepad.desc	Anteckningar finns kvar i Öppna med.
+@menu-notepad.name	Ta bort Redigera i Anteckningar från högerklick
+@menu-paint.desc	Paint finns kvar i Öppna med.
+@menu-paint.name	Ta bort Redigera med Paint från högerklick
+@menu-photos.desc	Foton finns kvar i Öppna med.
+@menu-photos.name	Ta bort Redigera med Foton från högerklick
+@menu-scan.desc	Skyddet är fortfarande på, bara menyraden försvinner.
+@menu-scan.name	Ta bort Genomsök med Microsoft Defender från högerklick
+@menu-share.desc	Raden Dela i den klassiska menyn försvinner.
+@menu-share.name	Ta bort Dela från högerklick
+@menu-store.desc	Raden som letar efter en app i Microsoft Store försvinner.
+@menu-store.name	Föreslå inte Store i Öppna med
+@menu-task-manager.desc	Högerklicka på skrivbordet för att öppna den. I den klassiska menyn.
+@menu-task-manager.name	Lägg till Aktivitetshanteraren i skrivbordsmenyn
+@menu-terminal.desc	Terminalen finns kvar i Win+X-menyn.
+@menu-terminal.name	Ta bort Öppna i Terminal från högerklick
+@menu-versions.desc	Fliken Tidigare versioner i Egenskaper försvinner också.
+@menu-versions.name	Ta bort Återställ tidigare versioner från högerklick
+@mobile-suggestions.breaks	Om telefonen redan är länkad stängs åtkomsten till mobila enheter av.
+@mobile-suggestions.desc	Frågorna om att ansluta telefonen upphör.
+@mobile-suggestions.name	Stäng av förslag om mobila enheter
+@mouse-acceleration.breaks	Musen känns konstig på skrivbordet första dagen.
+@mouse-acceleration.desc	Pekaren följer din hand exakt, siktet blir jämnt.
+@mouse-acceleration.name	Stäng av musacceleration
+@mouse-acceleration.use	När du rör dig snabbt skjuter Windows pekaren längre. Med detta av täcker samma handrörelse alltid samma sträcka och du får in vanan. Ingen effekt på bildfrekvensen.
+@mpo.breaks	Låt det vara om du inte har problem, det kan ge fördröjning i spel i fönster.
+@mpo.desc	Prova om du får flimmer eller svarta skärmar med flera bildskärmar.
+@mpo.name	Stäng av MPO
+@mpo.use	Windows lämnar vissa fönster till grafikkortet som egna lager, vilket flimrar med vissa drivrutiner. Det är en lösning på det, ingen fartinställning.
+@network-throttling.desc	Windows bromsar inte nätverkstrafiken medan ljud eller video spelas.
+@network-throttling.name	Stäng av nätverksbegränsning vid media
+@network-throttling.use	Kan spela roll vid gigabithämtningar medan musik spelas. På en vanlig anslutning märks det inte.
+@notepad-ai.desc	Copilot-knappen och omskrivningen försvinner.
+@notepad-ai.name	Stäng av AI i Anteckningar
+@notification-center.breaks	Kalenderpanelen försvinner också.
+@notification-center.desc	Ett klick på klockan öppnar inget.
+@notification-center.name	Ta bort meddelandecenter och kalender
+@notifications-off.breaks	Du missar aviseringar om meddelanden och kalender.
+@notifications-off.desc	Ingen avisering dyker upp på skärmen.
+@notifications-off.name	Stäng av alla aviseringar
+@numlock.desc	Den numeriska knappsatsen är redo när du skriver din PIN-kod.
+@numlock.name	Starta med NumLock på
+@nv-aniso-16.desc	Skarpast, kostar nästan inget på dagens kort.
+@nv-aniso-16.name	Anisotropisk filtrering 16x
+@nv-aniso-8.desc	Golv och väggar långt bort förblir skarpa.
+@nv-aniso-8.name	Anisotropisk filtrering 8x
+@nv-aniso-game.desc	Varje spel använder sin egen inställning.
+@nv-aniso-game.name	Låt spelet bestämma anisotropisk filtrering
+@nv-cache-100.desc	Plats för dussintals spel, men med ett tak.
+@nv-cache-100.name	Shadercache på 100 GB
+@nv-cache-normal.desc	Drivrutinen begränsar cachen själv.
+@nv-cache-normal.name	Normal storlek på shadercachen
+@nv-cap-120.desc	För skärmar med 120 Hz eller mer.
+@nv-cap-120.name	Begränsa bildfrekvensen till 120
+@nv-cap-60.desc	Ett svalare och tystare kort, räcker för långsamma spel.
+@nv-cap-60.name	Begränsa bildfrekvensen till 60
+@nv-cap-off.desc	Spelen ritar så många bildrutor de kan.
+@nv-cap-off.name	Ingen gräns för bildfrekvens
+@nv-frame-cap.breaks	Bildfrekvensen går inte över skärmens uppdateringsfrekvens.
+@nv-frame-cap.desc	Taket räknas ut från din huvudskärm.
+@nv-frame-cap.name	Begränsa strax under uppdateringsfrekvensen
+@nv-frame-cap.use	Håller G-SYNC aktivt, kortar bildrutekön och gör kortet tystare.
+@nv-latency-off.desc	Spelet bestämmer hur många bildrutor som förbereds i förväg.
+@nv-latency-off.name	Läge för låg latens av
+@nv-performance.breaks	Kortet blir varmare och drar mer ström.
+@nv-performance.desc	Grafikkortet sänker inte klockfrekvensen under ett spel.
+@nv-performance.name	Föredra maximal prestanda
+@nv-performance.use	Hjälper mest i lätta spel, där kortet tror att det finns lite att göra och saktar ner.
+@nv-power-normal.desc	Kortet saktar ner när det finns lite att göra.
+@nv-power-normal.name	Energiläget tillbaka till normalt
+@nv-prerendered.breaks	Bildfrekvensen kan sjunka på en långsam CPU.
+@nv-prerendered.desc	Processorn förbereder inga bildrutor i förväg.
+@nv-prerendered.name	Håll en bildruta i kön
+@nv-prerendered.use	Mindre fördröjning mellan mus och skärm när grafikkortet är den långsamma delen. Ingen effekt i DirectX 12- och Vulkan-spel.
+@nv-refresh-game.desc	Varje spel använder sin egen inställning.
+@nv-refresh-game.name	Låt spelet välja uppdateringsfrekvens
+@nv-refresh.desc	Helskärmsspel faller inte tillbaka till 60 Hz.
+@nv-refresh.name	Använd alltid högsta uppdateringsfrekvensen
+@nv-refresh.use	Användbart för gamla spel som inte låter dig välja uppdateringsfrekvens.
+@nv-shader-cache.breaks	Kan växa till tiotals GB på Windows-enheten.
+@nv-shader-cache.desc	Kompilerade shaders kastas inte när cachen blir full.
+@nv-shader-cache.name	Obegränsad shadercache
+@nv-shader-cache.use	Färre hack i spel du återvänder till, eftersom shaders inte behöver kompileras om.
+@nv-telemetry.desc	Drivrutinen skickar inga användningsdata till NVIDIA.
+@nv-telemetry.name	Stäng av NVIDIA-telemetri
+@nv-texture-normal.desc	Det NVIDIA väljer för varje kort.
+@nv-texture-normal.name	Normal texturfiltrering
+@nv-texture-sharp.breaks	Kostar några procent av bildfrekvensen på äldre kort.
+@nv-texture-sharp.desc	De renaste texturerna.
+@nv-texture-sharp.name	Filtrera texturer för kvalitet
+@nv-texture.breaks	Mark och väggar på avstånd ser något sämre ut.
+@nv-texture.desc	Texturfiltreringens kvalitet blir Hög prestanda.
+@nv-texture.name	Filtrera texturer för hastighet
+@nv-texture.use	Några procent på äldre kort, nästan inget på nya.
+@nv-threaded.desc	Drivrutinen sprider sitt arbete över flera kärnor.
+@nv-threaded.name	Tvinga trådad optimering i OpenGL
+@nv-threaded.use	Spelar bara roll i OpenGL-spel som Minecraft Java och gamla emulatorer.
+@nv-threads-auto.desc	Drivrutinen avgör för varje spel.
+@nv-threads-auto.name	Automatiska OpenGL-trådar
+@nv-threads-off.desc	Värt ett försök när ett OpenGL-spel hackar eller kraschar.
+@nv-threads-off.name	Stäng av trådad optimering
+@nv-vsync-fast.breaks	Rörelser kan se ojämna ut vid lägre bildfrekvens.
+@nv-vsync-fast.desc	Ingen slitning och liten fördröjning när bildrutorna kommer mycket snabbare än skärmen visar dem.
+@nv-vsync-fast.name	Använd Fast Sync
+@nv-vsync-game.desc	Varje spel använder sin egen inställning.
+@nv-vsync-game.name	Låt spelet bestämma VSync
+@nv-vsync-off.breaks	Bilden kan rivas i snabba scener.
+@nv-vsync-off.desc	Bildrutorna går till skärmen utan att vänta.
+@nv-vsync-off.name	Stäng av VSync
+@nv-vsync-off.use	Den lägsta fördröjningen, det vanliga valet för skjutspel.
+@nv-vsync-on.breaks	Musrörelser känns senare om inte G-SYNC och en bildgräns används samtidigt.
+@nv-vsync-on.desc	Ingen bildslitning i något spel.
+@nv-vsync-on.name	Slå på VSync
+@office-copilot.desc	Knapparna i Word, Excel, PowerPoint och OneNote försvinner.
+@office-copilot.name	Stäng av Copilot i Office
+@office-telemetry.desc	Word, Excel och de andra skickar inga användningsdata.
+@office-telemetry.name	Stäng av Office-telemetri
+@online-speech.breaks	Röstinmatning med Win+H slutar fungera.
+@online-speech.desc	Din röst går inte till Microsofts servrar.
+@online-speech.name	Sluta skicka röst till molnet
+@paint-ai.breaks	Knappen för att ta bort bakgrunden försvinner också.
+@paint-ai.desc	Cocreator, generativ fyllning och radering försvinner.
+@paint-ai.name	Stäng av AI i Paint
+@password-reveal.desc	Ögonikonen försvinner från Windows lösenordsrutor.
+@password-reveal.name	Dölj knappen Visa lösenord
+@pcie-link.desc	Länken till grafikkortet och SSD:n håller full fart.
+@pcie-link.name	Stäng av energisparande för PCI Express
+@pcie-link.use	Tar bort den korta fördröjningen när länken vaknar. På vissa moderkort botar det även slumpmässiga låsningar.
+@photo-viewer.desc	Den lätta visaren från Windows 7 dyker upp i Öppna med.
+@photo-viewer.name	Ta tillbaka Windows Fotovisare
+@plan-balanced.desc	Windows standard, saktar ner processorn när det finns lite att göra.
+@plan-balanced.name	Gå tillbaka till schemat Balanserad
+@plan-balanced.use	Det tystaste och svalaste valet för vardagen.
+@plan-high.breaks	Drar mer ström, batteriet i en bärbar dator tar slut snabbare.
+@plan-high.desc	Processorn håller hög klockfrekvens i stället för att sakta ner mellan uppgifter.
+@plan-high.name	Använd schemat Höga prestanda
+@plan-high.use	Det balanserade schemat sänker klockfrekvensen och höjer den igen vid behov. Den korta väntan försvinner. Vinsten är liten på en ny stationär dator, större på äldre.
+@plan-ultimate.breaks	Drar mer ström och blir varmt även i vila.
+@plan-ultimate.desc	Det dolda schemat för arbetsstationer, delarna går aldrig i vila.
+@plan-ultimate.name	Använd schemat Ultimat prestanda
+@plan-ultimate.use	Ett steg över Höga prestanda. Skillnaden mellan de två är oftast för liten för att mätas i spel.
+@pointer-black.desc	Lättare att se på vita sidor. Följer med Windows.
+@pointer-black.name	Svart muspekare
+@pointer-inverted.desc	Svart på vitt, vitt på svart.
+@pointer-inverted.name	Muspekare som inverterar färgen
+@power-throttling.breaks	Kortare batteritid på bärbara datorer.
+@power-throttling.desc	Även bakgrundsprogram körs i full fart.
+@power-throttling.name	Stäng av strömbegränsning
+@power-throttling.use	Windows saktar ner fönster du inte använder för att spara energi. Användbart om en rendering, en server eller en hämtningshanterare arbetar i bakgrunden.
+@prefer-ipv4.desc	IPv6 är kvar men IPv4 provas först.
+@prefer-ipv4.name	Föredra IPv4
+@prefer-ipv4.use	Hos vissa operatörer fungerar IPv6-vägen dåligt och sidor öppnas sent. Att prova IPv4 först tar bort den väntan. Ingen skillnad om du inte har problemet.
+@previous-start.breaks	Experimentellt. Slutar fungera när Microsoft tar bort den gamla layouten.
+@previous-start.desc	Den gamla layouten ersätter den nya Start på en sida.
+@previous-start.name	Gå tillbaka till den tidigare Start-layouten
+@print-screen.desc	Tangenten öppnar inte Skärmklippverktyget. Det gör Win+Shift+S fortfarande.
+@print-screen.name	Print Screen kopierar hela skärmen
+@program-inventory.desc	Listan över installerade program går inte till Microsoft, Stegregistreraren är av.
+@program-inventory.name	Stäng av programinventeringen
+@recall.desc	Din skärm fångas inte och sparas inte.
+@recall.name	Stäng av Recall
+@recent-files.desc	Filer och mappar du öppnat visas inte på sidan Start.
+@recent-files.name	Visa inte senaste filer i Utforskaren
+@remote-assistance.desc	Behöver inte stå öppen om du inte använder den. Fjärrskrivbord rörs inte.
+@remote-assistance.name	Stäng av Fjärrhjälp
+@remote-desktop.breaks	Om du ansluter till den här datorn utifrån med Fjärrskrivbord slutar det fungera.
+@remote-desktop.desc	Ingen kan ansluta till datorn via Fjärrskrivbord.
+@remote-desktop.name	Håll Fjärrskrivbord avstängt
+@reserved-storage.breaks	En Windows-uppdatering kan misslyckas när disken är full.
+@reserved-storage.desc	Frigör cirka 7 GB diskutrymme.
+@reserved-storage.name	Frigör reserverat lagringsutrymme
+@reserved-storage.use	Windows avsätter plats för uppdateringar och den ser använd ut. Att frigöra den ger platsen till dig. Användbart på små diskar som 128 GB.
+@rgb-lights.desc	Tangentbordets eller musens eget program behåller kontrollen.
+@rgb-lights.name	Låt inte Windows styra RGB-lampor
+@s3-sleep.breaks	Om ditt BIOS inte stöder S3 vaknar datorn inte ur viloläget.
+@s3-sleep.desc	Klassiskt viloläge används i stället för Modern Standby.
+@s3-sleep.name	Tvinga det gamla S3-viloläget
+@scroll-bars.desc	De krymper och försvinner inte.
+@scroll-bars.name	Visa alltid rullningslister
+@search-box-hidden.desc	Sökningen fungerar fortfarande när du trycker på Win och skriver.
+@search-box-hidden.name	Dölj sökrutan
+@search-box-icon.desc	Ett litet förstoringsglas ersätter den stora rutan.
+@search-box-icon.name	Visa sökning bara som ikon
+@search-highlights.desc	De dagliga bilderna och trenderna i sökrutan försvinner.
+@search-highlights.name	Stäng av sökhöjdpunkter
+@search-webview.breaks	Experimentellt. Nästa Windows-uppdatering kan ångra det eller förstöra sökningen.
+@search-webview.desc	En dold funktionsbrytare från Microsoft utan dokumentation.
+@search-webview.name	Stäng av WebView2 i sökningen
+@settings-home.desc	Inställningar öppnas direkt på sidan System.
+@settings-home.name	Dölj startsidan i Inställningar
+@settings-suggestions.desc	Appen Inställningar visar ingen reklam.
+@settings-suggestions.name	Stäng av förslag i Inställningar
+@settings-sync.breaks	Dina inställningar följer inte med till en ny dator.
+@settings-sync.desc	Tema, språk och lösenord laddas inte upp till ditt konto.
+@settings-sync.name	Stäng av synkronisering av inställningar
+@share-suggestions.desc	Appar som inte är installerade visas inte i delningslistan.
+@share-suggestions.name	Stäng av förslag i Dela
+@shortcut-arrow.desc	Genvägar ser ut som programmets egen ikon.
+@shortcut-arrow.name	Ta bort pilen från genvägar
+@shortcut-suffix.desc	Nya genvägar får bara programmets namn.
+@shortcut-suffix.name	Lägg inte till genväg i namnen
+@sign-in-blur.desc	Bakgrunden är tydlig på lösenordsskärmen.
+@sign-in-blur.name	Gör inloggningsskärmen skarp
+@sign-in-picture.desc	Bilden försvinner, din accentfärg fyller skärmen.
+@sign-in-picture.name	Enfärgad inloggningsskärm
+@silent-app-installs.desc	Sponsrade appar som Candy Crush kommer inte av sig själva.
+@silent-app-installs.name	Blockera tysta appinstallationer
+@sleep-network.breaks	Nedladdningar och aviseringar stannar i viloläge.
+@sleep-network.desc	Mindre värme i väskan och mindre batteriförbrukning i Modern Standby.
+@sleep-network.name	Koppla från nätverket i viloläge
+@sleep-network.use	I Modern Standby är datorn online medan den sover och vaknar då och då. Att bryta nätverket minskar värmen i väskan och batteriförlusten över natten.
+@sleep-never.breaks	Datorn är på tills du stänger av den.
+@sleep-never.desc	Långa hämtningar och renderingar avbryts inte. Skärmen släcks fortfarande.
+@sleep-never.name	Gå aldrig i viloläge av sig själv
+@snap-layouts.desc	Layoutrutorna under pekaren visas inte.
+@snap-layouts.name	Stäng av layouterna på maximeringsknappen
+@snap-suggestions.desc	Att fästa ett fönster frågar inte om de andra.
+@snap-suggestions.name	Stäng av förslag vid fästning
+@spotlight-icon.desc	Ikonen 'Läs mer om den här bilden' försvinner.
+@spotlight-icon.name	Dölj Spotlight-ikonen på skrivbordet
+@start-all-grid.desc	Apparna bildar ett alfabetiskt rutnät.
+@start-all-grid.name	Visa Alla appar som rutnät
+@start-all-hidden.breaks	Du måste söka för att öppna appar som du inte har fäst.
+@start-all-hidden.desc	Start visar bara det du fäst.
+@start-all-hidden.name	Dölj avsnittet Alla appar
+@start-all-list.desc	Apparna bildar den klassiska listan.
+@start-all-list.name	Visa Alla appar som lista
+@start-all-pins.desc	Start öppnas med alla fästa appar i stället för två rader.
+@start-all-pins.name	Visa alltid allt som är fäst
+@start-folders.desc	Två små ikoner längst ner i Start. De ersätter andra mappar du valt där.
+@start-folders.name	Inställningar och Utforskaren bredvid strömknappen
+@start-hibernate.desc	Sparar ditt öppna arbete på disken och drar ingen ström. Viloläge på disk måste vara på.
+@start-hibernate.name	Visa Viloläge på disk i energimenyn
+@start-more-pins.desc	Den fästa delen växer och den rekommenderade krymper.
+@start-more-pins.name	Visa fler fästa appar
+@start-most-used.desc	Start listar inte längre det du öppnar mest.
+@start-most-used.name	Dölj mest använda appar
+@start-phone-panel.desc	Avsnittet Mobillänk vid sidan visas inte.
+@start-phone-panel.name	Stäng av telefonpanelen i Start
+@start-recently-added.desc	Nya installationer visas inte längre överst.
+@start-recently-added.name	Dölj nyligen tillagda appar
+@start-recommended.breaks	För att det ska fungera på Pro och Home får Windows veta att det är en skoldator.
+@start-recommended.desc	Mer plats för fästa appar.
+@start-recommended.name	Dölj avsnittet Rekommenderat
+@start-site-suggestions.desc	Inga sidor föreslås från din webbhistorik.
+@start-site-suggestions.name	Stäng av webbplatsförslag i Start
+@start-suggestions.desc	Föreslagna appar och tips visas inte.
+@start-suggestions.name	Stäng av förslag i Start
+@start-user-name.desc	Dina kontouppgifter syns inte när du delar skärmen.
+@start-user-name.name	Dölj ditt namn i Start
+@startup-delay.desc	Dina program öppnas så fort skrivbordet visas.
+@startup-delay.name	Ta bort startfördröjningen
+@startup-delay.use	Windows håller tillbaka startprogram några sekunder efter att skrivbordet visats. Den väntan försvinner. På en hårddisk (HDD) kan skrivbordet kännas trögt först.
+@startup-sound.desc	Windows startar tyst.
+@startup-sound.name	Stäng av startljudet
+@sticky-keys.desc	Kortkommandot för Tröga tangenter avbryter inte ditt spel.
+@sticky-keys.name	Stäng av frågan om tröga tangenter
+@sticky-keys.use	Fem tryck på Shift visar en fråga som minimerar spelet. Det är därför du hamnar på skrivbordet i spel där Shift är spring.
+@storage-sense.desc	Windows tar inte bort tillfälliga filer på egen hand.
+@storage-sense.name	Stäng av Lagringsavkännare
+@storage-sense.use	När disken blir full kan Windows tömma tillfälliga filer och Papperskorgen utan att säga till. Med detta av bestämmer du vad som ryker. Det ger ingen fart.
+@store-search.desc	Appar som inte är installerade visas inte i resultaten.
+@store-search.name	Stäng av Store-förslag i sökningen
+@sudo.desc	Kör ett kommando som administratör från en vanlig terminal, i ett nytt fönster.
+@sudo.name	Slå på kommandot sudo
+@suggested-notifications.desc	'Aktivera säkerhetskopiering' och liknande aviseringar kommer inte.
+@suggested-notifications.name	Stäng av föreslagna aviseringar
+@svc-connection-sharing.breaks	Mobil surfzon, WSL och Hyper-V-nätverk slutar fungera.
+@svc-connection-sharing.desc	Tjänsten SharedAccess körs inte.
+@svc-connection-sharing.name	Stäng av anslutningsdelning
+@svc-error-reporting.desc	WerSvc startar inte igen.
+@svc-error-reporting.name	Stäng av tjänsten för felrapportering
+@svc-fax.desc	Onödigt om du inte skickar fax.
+@svc-fax.name	Stäng av faxtjänsten
+@svc-insider.breaks	Inga nya versioner från Insider-kanalen.
+@svc-insider.desc	Onödigt om du inte får förhandsversioner.
+@svc-insider.name	Stäng av Insider-tjänsten
+@svc-inventory.desc	InventorySvc startar inte med Windows.
+@svc-inventory.name	Pausa kompatibilitetsinventeringen
+@svc-inventory.use	Tjänsten går ibland igenom dina program och drivrutiner för att se om de passar nästa stora version. Pausad stör den inte starten.
+@svc-maps.desc	MapsBroker startar inte med Windows.
+@svc-maps.name	Pausa tjänsten för kartnedladdning
+@svc-maps.use	Om du inte hämtat offlinekartor har tjänsten inget att göra. En tjänst mindre vid start, vänta dig ingen synlig skillnad.
+@svc-media-sharing.desc	Ditt musikbibliotek delas inte i nätverket.
+@svc-media-sharing.name	Stäng av nätverksdelning i Media Player
+@svc-offline-files.desc	Används bara i företagsnätverk.
+@svc-offline-files.name	Stäng av offlinefiler
+@svc-print.breaks	Utskrift slutar fungera, även till PDF.
+@svc-print.desc	För datorer utan skrivare.
+@svc-print.name	Stäng av utskriftstjänsten
+@svc-print.use	Frigör några MB och stänger en tjänst som ofta haft säkerhetshål.
+@svc-remote-registry.desc	Registret kan inte nås över nätverket.
+@svc-remote-registry.name	Stäng av fjärregistret
+@svc-retail-demo.desc	RetailDemo är bara för demodatorer i butiker.
+@svc-retail-demo.name	Stäng av tjänsten för butiksdemo
+@svc-search.breaks	Sökningen i Start och Utforskaren blir klart långsammare.
+@svc-search.desc	Disk och processor går inte igenom filer i bakgrunden.
+@svc-search.name	Stäng av sökindexet
+@svc-search.use	Windows går hela tiden igenom dina filers innehåll för att göra sökningen snabb. Att stänga av det avlastar långsamma diskar och gamla processorer, i gengäld blir sökningen långsammare.
+@svc-sysmain.breaks	Ingen skillnad på en SSD, program kan starta långsammare första gången.
+@svc-sysmain.desc	Kan lösa ständig 100-procentig användning på en hårddisk (HDD).
+@svc-sysmain.name	Stäng av SysMain
+@svc-sysmain.use	SysMain laddar program du ofta använder i RAM i förväg. På en hårddisk kan läsningen hålla den upptagen. På en SSD ger det inget att stänga av den.
+@svc-telemetry.desc	DiagTrack är tjänsten som samlar in och skickar data.
+@svc-telemetry.name	Stoppa telemetritjänsten
+@svc-telemetry.use	Utan tjänsten upphör insamlingen som då och då använder din disk och ditt internet. Skillnaden i fart är liten till vardags, den verkliga vinsten är integritet.
+@svc-xbox.breaks	Game Pass, Minecraft och spel med Xbox-inloggning öppnas inte.
+@svc-xbox.desc	Fyra tjänster på en gång: inloggning, sparfiler, nätverk, tillbehör.
+@svc-xbox.name	Stäng av Xbox-tjänsterna
+@svc-xbox.use	Tjänsterna körs mest när ett Xbox-spel öppnas. Du märker det inte i RAM, det är för den som inte vill ha oanvända tjänster.
+@svchost-grouping.breaks	Om en tjänst kraschar gör de andra i samma process det också.
+@svchost-grouping.desc	Färre svchost-rader i Aktivitetshanteraren, lite RAM frigörs.
+@svchost-grouping.name	Samla tjänster i en process
+@svchost-grouping.use	På datorer med mer än 3,5 GB RAM ger Windows varje tjänst en egen process. Gruppering kortar listan och frigör som mest några hundra MB, farten ändras inte.
+@tailored-experiences.desc	Microsoft gör inga tips och annonser av dina diagnosdata.
+@tailored-experiences.name	Stäng av skräddarsydda förslag
+@task-ceip.desc	De schemalagda aktiviteterna som samlar användningsdata upphör.
+@task-ceip.name	Stäng av uppgifter för kundupplevelse
+@task-compatibility.desc	CompatTelRunner, som belastar processorn då och då, körs inte.
+@task-compatibility.name	Stäng av kompatibilitetsgenomsökningen
+@task-compatibility.use	En gång om dagen går CompatTelRunner igenom dina program och skriver en rapport, och disk- och processoranvändningen skjuter i höjden. Med aktiviteten av kommer inte den plötsliga trögheten.
+@task-disk-diagnostics.desc	Diskdata går inte till Microsoft. Diskens egen hälsokontroll fortsätter.
+@task-disk-diagnostics.name	Sluta skicka diskdiagnostik
+@task-error-reports.desc	Rapporter som samlats på hög skickas inte senare.
+@task-error-reports.name	Stäng av köade felrapporter
+@task-feedback.desc	DmClient-aktiviteter körs inte.
+@task-feedback.name	Stäng av feedbackuppgifter
+@task-maps.desc	Aviseringar om offlinekartor kommer inte.
+@task-maps.name	Stäng av kartaviseringar
+@task-view.desc	Win+Tab fortsätter fungera.
+@task-view.name	Dölj knappen Aktivitetsvy
+@taskbar-badges.desc	Antalet olästa meddelanden visas inte längre i aktivitetsfältet.
+@taskbar-badges.name	Dölj sifferbrickor på ikoner
+@taskbar-combine-full.desc	Fönster är åtskilda tills fältet blir fullt.
+@taskbar-combine-full.name	Kombinera fönster när aktivitetsfältet är fullt
+@taskbar-corner.desc	Aktivitetsfältets högra ände döljer alla fönster, som i Windows 10.
+@taskbar-corner.name	Klicka i hörnet för att visa skrivbordet
+@taskbar-end-task.desc	Stäng ett program som hängt sig utan att öppna Aktivitetshanteraren.
+@taskbar-end-task.name	Lägg till Avsluta aktivitet i högerklick
+@taskbar-flashing.desc	En app som vill något står still i aktivitetsfältet.
+@taskbar-flashing.name	Blinka inte med ikoner
+@taskbar-left.desc	Startknappen går tillbaka till sin gamla plats.
+@taskbar-left.name	Vänsterjustera ikonerna
+@taskbar-never-combine.desc	Varje fönster visas för sig med sin titel.
+@taskbar-never-combine.name	Kombinera inte fönster
+@taskbar-one-screen.desc	De andra bildskärmarna slipper det.
+@taskbar-one-screen.name	Visa aktivitetsfältet bara på huvudskärmen
+@taskbar-other-combine.desc	Även på andra bildskärmar är fönstren åtskilda med titlar.
+@taskbar-other-combine.name	Kombinera inte fönster på andra skärmar
+@taskbar-own-screen.desc	Med flera bildskärmar visar varje aktivitetsfält sina egna fönster.
+@taskbar-own-screen.name	Håll ikoner på fönstrets egen skärm
+@taskbar-pen-keyboard.desc	Båda fortsätter fungera, bara ikonerna försvinner.
+@taskbar-pen-keyboard.name	Dölj knapparna för penna och pektangentbord
+@taskbar-share.desc	Delningsknappen ovanför förhandsvisningarna försvinner under samtal.
+@taskbar-share.name	Dela inte fönster från aktivitetsfältet
+@taskbar-small.desc	Fler ikoner får plats, fältet behåller sin höjd.
+@taskbar-small.name	Använd mindre ikoner i aktivitetsfältet
+@taskbar-thin.desc	Små knappar, mer plats för fönster.
+@taskbar-thin.name	Gör aktivitetsfältet smalare
+@telemetry.breaks	Om du är med i Insider-kanalen slutar nya testversioner att komma.
+@telemetry.desc	Kan inte stängas av helt på Home och Pro, Windows skickar bara obligatoriska data.
+@telemetry.name	Minska telemetrin till ett minimum
+@teredo-off.breaks	Gruppchatt kan sluta fungera i gamla Xbox-spel.
+@teredo-off.desc	Stänger av den gamla IPv6-tunneln.
+@teredo-off.name	Stäng av Teredo
+@teredo-off.use	Teredo är en gammal brygga för nätverk utan IPv6. Att stänga av den ger ingen fart, det tar bort en öppen väg utåt.
+@transparency.desc	Hjälper på svaga grafikkort.
+@transparency.name	Stäng av genomskinlighet
+@transparency.use	Grafikkortet beräknar ständigt oskärpan bakom aktivitetsfältet och menyer. Fönster blir lite mjukare på inbyggd grafik, ingen skillnad på ett separat kort.
+@tray-all.desc	Inget göms bakom pilen.
+@tray-all.name	Visa alltid alla ikoner i meddelandefältet
+@typing-data.desc	Det du skriver samlas inte in eller skickas för en personlig ordlista.
+@typing-data.name	Sluta samla in det du skriver
+@update-deferral.breaks	Nya Windows-funktioner kommer sent.
+@update-deferral.desc	En felaktig uppdatering hinner rättas innan den når dig.
+@update-deferral.name	Skjut upp stora versioner 1 år, korrigeringar 4 dagar
+@update-notify.breaks	Även säkerhetskorrigeringar väntar tills du tillåter dem.
+@update-notify.desc	Windows säger till att det finns en uppdatering och väntar på dig.
+@update-notify.name	Fråga innan uppdateringar laddas ned
+@update-off.breaks	Inga säkerhetskorrigeringar, så datorn blir mindre säker för varje månad. Store-appar och Windows-funktioner kanske inte installeras. Windows kan slå på det igen, låt Uppdateringsbevakning vara på.
+@update-off.desc	Uppdateringar varken hämtas eller installeras förrän du ångrar detta.
+@update-off.name	Stäng av Windows Update
+@update-sharing.desc	Din anslutning används inte för att skicka Windows-uppdateringar till andra.
+@update-sharing.name	Stäng av uppdateringsdelning
+@update-sharing.use	Din dator skickar också delar av hämtade uppdateringar till andra datorer. Med detta av är uppladdningsfarten din, och plötsligt lagg i spel kan minska.
+@usb-suspend.desc	Windows bryter inte strömmen till USB-portar som verkar lediga.
+@usb-suspend.name	Låt inte USB-enheter sova
+@usb-suspend.use	Hjälper om musen, tangentbordet eller headsetet försvinner en sekund.
+@utc-clock.breaks	Rör det inte om du inte har dubbelstart, klockan går fel.
+@utc-clock.desc	Gör slut på tidsförskjutningen vid dubbelstart med Linux.
+@utc-clock.name	Behandla maskinvaruklockan som UTC
+@verbose-startup.desc	Visar det aktuella steget i stället för 'Vänta'.
+@verbose-startup.name	Visa vad som händer under starten
+@visual-studio-telemetry.desc	Lämnar programmet för kundupplevelse.
+@visual-studio-telemetry.name	Stäng av telemetri i Visual Studio
+@voice-activation.desc	Appar lyssnar inte efter ett nyckelord i bakgrunden.
+@voice-activation.name	Stäng av röstaktivering
+@volume-ducking.desc	Volymen på spel och musik är densamma när du pratar på Discord.
+@volume-ducking.name	Sänk inte andra ljud under samtal
+@wallpaper-quality.desc	Windows komprimerar inte JPEG-bakgrunder. Välj bilden på nytt efteråt.
+@wallpaper-quality.name	Behåll skrivbordsbakgrunden i full kvalitet
+@welcome-screen.desc	Skärmen 'Låt oss slutföra konfigurationen av enheten' kommer inte tillbaka.
+@welcome-screen.name	Stäng av välkomstskärmen efter uppdateringar
+@widgets.desc	Panelen med nyheter och väder försvinner, dess WebView2-processer stängs.
+@widgets.name	Stäng av widgetar
+@widgets.use	Även med panelen stängd ligger några WebView2-processer öppna bakom den. Att stänga av den stänger dem och frigör upp till några hundra MB RAM.
+@wifi-auto-connect.desc	Ansluter inte själv till föreslagna offentliga nätverk.
+@wifi-auto-connect.name	Anslut inte till öppet Wi-Fi automatiskt
+@wifi-power.desc	Stänger av energisparandet på det trådlösa kortet.
+@wifi-power.name	Kör Wi-Fi med full effekt
+@wifi-power.use	Jämnare ping på trådlöst. Gör inget på kabel.
+@window-shake.desc	Håll i namnlisten och skaka. Windows 11 hade stängt av detta.
+@window-shake.name	Skaka ett fönster för att dölja de andra
+@window-snapping.breaks	Win+piltangenterna slutar också fungera.
+@window-snapping.desc	Att dra till kanten ändrar inte fönstrets storlek.
+@window-snapping.name	Stäng av fönsterfästning helt
+@windows-tips.desc	Aviseringarna med råd under användning upphör.
+@windows-tips.name	Stäng av Windows-tips
+@wpbt.breaks	Spårningsprogram för bärbara datorer slutar fungera.
+@wpbt.desc	Tillverkarens program kan inte lägga tillbaka sig efter en ren installation.
+@wpbt.name	Blockera programinstallationer från BIOS
+A clean Windows in a window for trying suspicious files. Closing it wipes everything.	Ett rent Windows i ett fönster för att prova misstänkta filer. När du stänger det raderas allt.
+A few seconds	Några sekunder
+A larger one means fewer stutters	Ju större, desto mindre hack
+A newer version was already installed.	En nyare version var redan installerad.
+A pending update will download again.	En väntande uppdatering laddas ned igen.
+A rule on this PC blocks it.	En regel på den här datorn blockerar det.
+A site or an address	En webbplats eller en adress
+A small directory server for testing programs.	En liten katalogserver för att testa program.
+A wrong clock breaks sign-ins and secure sites.	Fel klocka förstör inloggningar och säkra webbplatser.
+AI	AI
+AI assistant from OpenAI	AI-assistent från OpenAI
+AI that codes in the terminal	AI som programmerar i terminalen
+AMD	AMD
+AMD and Intel graphics settings	Grafikinställningar för AMD och Intel
+ASP.NET 4.8	ASP.NET 4.8
+ASUS screen sharing	ASUS skärmdelning
+ASUS second screen	ASUS andra skärm
+About a minute	Ungefär en minut
+About this app	Om den här appen
+Account name	Kontonamn
+Accounts, groups and automatic sign-in	Konton, grupper och automatisk inloggning
+Acer registration form	Acers registreringsformulär
+Acer support tool	Acers supportverktyg
+Active plan	Aktivt schema
+Adapters, IP addresses and bridges	Nätverkskort, IP-adresser och bryggor
+Add	Lägg till
+Add a folder	Lägg till en mapp
+Add a game	Lägg till ett spel
+Add a program	Lägg till ett program
+Add to the right-click menu	Lägg till i högerklicksmenyn
+Added	Tillagd
+Added by you	Tillagd av dig
+Adds web results to Start search	Lägger till webbresultat i Start-sökningen
+Adds your own programs to the menu of files, folders and the desktop	Lägger till dina egna program i menyn för filer, mappar och skrivbordet
+Administrator permission wasn't given.	Administratörsbehörighet gavs inte.
+Ads and suggestions	Annonser och förslag
+Advanced startup	Avancerad start
+After Explorer restarts	När Utforskaren startats om
+After a format, open the list and get your programs back in one go. It keeps names and versions, not your files or settings.	Öppna listan efter en ominstallation och få tillbaka alla program på en gång. Den sparar namn och versioner, inte filer eller inställningar.
+After a restart	Efter en omstart
+After signing out and in	Efter ut- och inloggning
+Alarms, timer and focus	Alarm, timer och fokus
+All	Alla
+All accounts, new ones too.	Alla konton, även nya.
+All of Microsoft's expert tools	Alla Microsofts expertverktyg
+Allowed programs and rules	Tillåtna program och regler
+Always	Alltid
+Amazon cloud from the terminal	Amazons moln från terminalen
+Android app development	Utveckling av Android-appar
+Animations	Animationer
+Anisotropic filtering	Anisotropisk filtrering
+Another DNS address	En annan DNS-adress
+Another install is running. Wait for it to finish.	En annan installation pågår. Vänta tills den är klar.
+Another system inside Windows	Ett annat system inuti Windows
+Anthropic's AI assistant	Anthropics AI-assistent
+Anti-cheat. Games that need it won't start without it.	Antifusk. Spel som behöver det startar inte utan det.
+Antivirus	Antivirus
+App	App
+App Installer {0}	Installationsprogram för appar {0}
+App caches	Appcacheminnen
+App path	Appens sökväg
+Appearance	Utseende
+Applied	Tillämpat
+Applied settings	Tillämpade inställningar
+Apply	Tillämpa
+Apply recommended	Tillämpa rekommenderade
+Apply what suits that PC	Tillämpa det som passar den datorn
+Apply what this PC has now	Tillämpa det som den här datorn har nu
+Apply {0} change|Apply {0} changes	Tillämpa {0} ändring|Tillämpa {0} ändringar
+Apply {0} setting|Apply {0} settings	Tillämpa {0} inställning|Tillämpa {0} inställningar
+Applying	Tillämpar
+Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Appar installeras med WinGet, en del av Windows som saknas här. RustDebloat kan hämta den från Microsoft. Ditt val finns kvar.
+Apps to install	Appar att installera
+Apps to remove	Appar att ta bort
+Apps to update	Appar att uppdatera
+Archive	Arkiv
+Arranging windows	Ordna fönster
+Ask every time	Fråga varje gång
+Asking GitHub	Frågar GitHub
+Asking Windows which features are on	Frågar Windows vilka funktioner som är på
+Asks at every start whether RustDebloat (GitHub) or your apps (WinGet) have a newer version. Nothing is downloaded until you say so.	Frågar vid varje start om RustDebloat (GitHub) eller dina appar (WinGet) har en nyare version. Inget laddas ned förrän du säger till.
+At the first sign-in	Vid första inloggningen
+Audio	Ljud
+Auto	Auto
+Automatic	Automatiskt
+Automatic registry backup	Automatisk registerkopia
+BIOS	BIOS
+BIOS version	BIOS-version
+Background part of Vantage	Bakgrundsdel av Vantage
+Background services and scheduled tasks	Bakgrundstjänster och schemalagda aktiviteter
+Backs up the whole PC	Säkerhetskopierar hela datorn
+Balanced	Balanserad
+Balanced, adjusted to this PC and to what you use on it.	Balanserad, anpassad till den här datorn och det du använder på den.
+Battery	Batteri
+Before and after	Före och efter
+Before and after shows startup time and free space. RAM is gone, it only followed the apps you had open	Före och efter visar starttid och ledigt utrymme. RAM är borta, det följde bara de appar du hade öppna
+Best picture	Bästa bild
+Better editing in Command Prompt	Bättre redigering i Kommandotolken
+Better looking folder listing	Snyggare mapplistor
+Bing Search	Bing-sökning
+Bing Translator	Bing Översättare
+Black	Svart
+Blocked, {0}	Blockerad, {0}
+Blocks a site for the whole PC without an extension, or gives a device at home a name.	Blockerar en webbplats i hela datorn utan tillägg, eller ger en enhet hemma ett namn.
+Blocks ads and trackers by itself	Blockerar själv annonser och spårare
+Blocks ads for the whole network	Blockerar annonser i hela nätverket
+Blocks ads in every app	Blockerar annonser i alla appar
+Blocks sites or sends a name to an address, in every browser and app	Blockerar webbplatser eller skickar ett namn till en adress, i alla webbläsare och appar
+Boost	Boost
+Boot mode	Startläge
+Brightness for every monitor	Ljusstyrka för varje bildskärm
+Brings back the old taskbar and Start	Tar tillbaka det gamla aktivitetsfältet och Start
+Browser caches	Webbläsarcacheminnen
+Browser driven by the keyboard	Webbläsare som styrs med tangentbordet
+Browser made in Vietnam	Webbläsare gjord i Vietnam
+Browser registration	Webbläsarregistrering
+Browser with a side panel	Webbläsare med sidopanel
+Browser with an AI assistant	Webbläsare med AI-assistent
+Browser with built-in notes	Webbläsare med inbyggda anteckningar
+Browsers	Webbläsare
+Browses folders in the terminal	Bläddrar bland mappar i terminalen
+Build	Version
+Building the ISO	Skapar ISO-filen
+Builds .NET programs	Bygger .NET-program
+Builds C and C++ projects	Bygger C- och C++-projekt
+Builds an install ISO with your account, choices and settings in it	Skapar en installations-ISO med ditt konto, dina val och inställningar
+Builds and runs Java programs	Bygger och kör Java-program
+Builds websites from text	Bygger webbplatser av text
+Burns disc images	Bränner skivavbilder
+Business reports	Affärsrapporter
+C and C++ editor	Redigerare för C och C++
+C# and game code editor	Redigerare för C# och spelkod
+CPU	CPU
+Calculator	Kalkylatorn
+Calendar	Kalender
+Calendar linked to Notion	Kalender kopplad till Notion
+Calendars and tasks in one place	Kalendrar och uppgifter på ett ställe
+Camera	Kamera
+Camera effects	Kameraeffekter
+Can be installed	Kan installeras
+Can be restored from the Recycle Bin.	Kan återställas från Papperskorgen.
+Can block key combinations such as Ctrl+Alt+Del.	Kan blockera tangentkombinationer som Ctrl+Alt+Del.
+Can limit its own CPU, RAM and network use	Kan begränsa sin egen CPU, RAM och nätverksanvändning
+Can throw away every change on the disk at each restart.	Kan kasta alla ändringar på disken vid varje omstart.
+Can't be measured without administrator rights	Kan inte mätas utan administratörsrättigheter
+Can't be removed	Kan inte tas bort
+Cancel	Avbryt
+Cancel the restart	Avbryt omstarten
+Cancelled	Avbruten
+Cancelling	Avbryter
+Card games with ads	Kortspel med annonser
+Catppuccin	Catppuccin
+Caution	Försiktigt
+Changing them	Så ändrar du dem
+Channels for work teams	Kanaler för arbetsteam
+Charts and reports from data	Diagram och rapporter av data
+Chat	Chatt
+Chat and calls	Chatt och samtal
+Chat on the open Matrix network	Chatt i det öppna Matrix-nätverket
+Chat that runs over e-mail	Chatt som går via e-post
+Chat without any user ID	Chatt utan något användar-ID
+Check RustDebloat now	Kontrollera RustDebloat nu
+Check for updates	Sök efter uppdateringar
+Check the Windows drive	Kontrollera Windows-enheten
+Checked items are deleted. Folders go to the Recycle Bin, and registry entries are backed up first.	Markerade objekt tas bort. Mappar hamnar i Papperskorgen och registerposter säkerhetskopieras först.
+Checking	Kontrollerar
+Checking system files	Kontrollerar systemfiler
+Checking the Windows image	Kontrollerar Windows-avbildningen
+Checking {0}	Kontrollerar {0}
+Checks and formats Python code	Kontrollerar och formaterar Python-kod
+Checks and formats web code	Kontrollerar och formaterar webbkod
+Checks the Windows image with DISM, repairs it from Windows Update if it's damaged, then checks every system file with SFC. Your own files and programs aren't touched.	Kontrollerar Windows-avbildningen med DISM, reparerar den från Windows Update om den är skadad och kontrollerar sedan varje systemfil med SFC. Dina egna filer och program rörs inte.
+Checks your English writing	Kontrollerar din engelska text
+Choose	Välj
+Choose your language	Välj språk
+Chromium compiled for speed	Chromium byggt för fart
+Chromium with an ad blocker	Chromium med annonsblockerare
+Chromium with more tab options	Chromium med fler flikalternativ
+Chromium without Google services	Chromium utan Googles tjänster
+Chromium-based, with a built-in translator	Chromium-baserad, med inbyggd översättare
+Clang and other compiler tools	Clang och andra kompilatorverktyg
+Classic Start menu	Klassisk Start-meny
+Classic Windows tools	Klassiska Windows-verktyg
+Classic browser for older PCs	Klassisk webbläsare för äldre datorer
+Cleaning: {0}	Rensar: {0}
+Cleans the disk	Rensar disken
+Cleanup	Rensning
+Cleanup finished	Rensningen är klar
+Clear	Rensa
+Clear history	Rensa historik
+Clear selection	Rensa markering
+Clear the DNS cache	Rensa DNS-cachen
+Clear the print queue	Rensa utskriftskön
+Clears standby memory	Tömmer väntelägesminnet
+Click a group to see what's inside and pick items one by one.	Klicka på en grupp för att se vad som finns i den och välja objekt ett och ett.
+Client for Apple Music	Klient för Apple Music
+Client for Facebook Messenger	Klient för Facebook Messenger
+Client for Soulseek	Klient för Soulseek
+Clipboard history with tabs	Urklippshistorik med flikar
+Clock	Klocka
+Clocks, meters and skins on the desktop	Klockor, mätare och teman på skrivbordet
+Close	Stäng
+Close RustDebloat and try again.	Stäng RustDebloat och försök igen.
+Close the apps first. Windows may ask for permission for each one.	Stäng apparna först. Windows kan be om tillåtelse för var och en.
+Cloud folder	Molnmapp
+Cloud folder on your own server	Molnmapp på din egen server
+Cloud storage	Molnlagring
+Cloudflare's free tunnel, 1.1.1.1	Cloudflares kostnadsfria tunnel, 1.1.1.1
+Code editor with AI	Kodredigerare med AI
+Code editor with add-ons	Kodredigerare med tillägg
+Codecs and the media base that many programs and games use.	Codecar och mediebasen som många program och spel använder.
+Collects and sorts design files	Samlar och sorterar designfiler
+Collects sources for papers	Samlar källor till uppsatser
+Colour theme	Färgtema
+Coloured prompt for every shell	Färgad prompt för alla skal
+Colours, animations and visual effects	Färger, animationer och visuella effekter
+Command	Kommando
+Command line	Kommandorad
+Command line with tabs	Kommandorad med flikar
+Compares files and folders	Jämför filer och mappar
+Compilers without the editor	Kompilatorer utan redigeraren
+Computer Management	Datorhantering
+Connected adapters	Anslutna nätverkskort
+Connects to cloud PCs	Ansluter till molndatorer
+Connects to printers by web address. Some network printers use it.	Ansluter till skrivare via webbadress. Vissa nätverksskrivare använder det.
+Connects with .ovpn files	Ansluter med .ovpn-filer
+Contact, calendar and file shortcuts	Genvägar till kontakter, kalender och filer
+Containers	Containrar
+Containers and Kubernetes on your PC	Containrar och Kubernetes på din dator
+Containers without Docker	Containrar utan Docker
+Containers, needs WSL or Hyper-V	Containrar, kräver WSL eller Hyper-V
+Continue in background	Fortsätt i bakgrunden
+Control Panel	Kontrollpanelen
+Control another PC from afar	Styr en annan dator på avstånd
+Controls Kubernetes clusters	Styr Kubernetes-kluster
+Controls lights of many brands	Styr lampor från många märken
+Controls processor core parking	Styr parkering av processorkärnor
+Converts and shrinks videos	Konverterar och krymper videor
+Converts between document formats	Konverterar mellan dokumentformat
+Converts many images at once	Konverterar många bilder samtidigt
+Converts sound and video by command	Konverterar ljud och video med kommandon
+Converts sound files and rips CDs	Konverterar ljudfiler och rippar cd-skivor
+Converts video, sound and pictures	Konverterar video, ljud och bilder
+Copies audio CDs without errors	Kopierar ljud-cd utan fel
+Copies files between clouds	Kopierar filer mellan moln
+Copies files faster and checks them	Kopierar filer snabbare och kontrollerar dem
+Copies text out of pictures	Kopierar text ur bilder
+Copilot+ promo app	Reklamapp för Copilot+
+Copilot, Recall and the AI buttons added to apps	Copilot, Recall och AI-knapparna som lagts till i appar
+Couldn't add the game	Det gick inte att lägga till spelet
+Couldn't build the ISO	Det gick inte att skapa ISO-filen
+Couldn't delete	Det gick inte att ta bort
+Couldn't delete: {0}. It may be in use, restart and search again from History.	Det gick inte att ta bort: {0}. Den kan vara i bruk, starta om och sök igen från Historik.
+Couldn't look for leftovers	Det gick inte att söka efter rester
+Couldn't make a restore point, nothing was changed. Windows says: {0}	Det gick inte att skapa en återställningspunkt, inget ändrades. Windows säger: {0}
+Couldn't open the Store	Det gick inte att öppna Store
+Couldn't open the folder	Det gick inte att öppna mappen
+Couldn't open the installer	Det gick inte att öppna installationsprogrammet
+Couldn't open the page	Det gick inte att öppna sidan
+Couldn't open the window	Det gick inte att öppna fönstret
+Couldn't prepare the folder {0}. If an administrator didn't create it, check inside and delete it.	Det gick inte att förbereda mappen {0}. Om ingen administratör har skapat den, titta i den och ta bort den.
+Couldn't read a value in the undo record: {0}	Det gick inte att läsa ett värde i ångraposten: {0}
+Couldn't read the file	Det gick inte att läsa filen
+Couldn't read the undo record: {0}	Det gick inte att läsa ångraposten: {0}
+Couldn't save	Det gick inte att spara
+Couldn't start the game	Det gick inte att starta spelet
+Couldn't write the undo record: {0}	Det gick inte att skriva ångraposten: {0}
+Crash dump	Kraschdump
+Crash dumps	Kraschdumpar
+Creates and edits fonts	Skapar och redigerar typsnitt
+Creates and fixes subtitles	Skapar och rättar undertexter
+Cross Device Experience	Upplevelse mellan enheter
+Customize	Anpassa
+Customize page with 65 new settings: right-click menu, taskbar, Start, Explorer and the desktop	Sidan Anpassa med 65 nya inställningar: högerklicksmeny, aktivitetsfält, Start, Utforskaren och skrivbordet
+Customizes the right-click menu	Anpassar högerklicksmenyn
+Cuts videos without quality loss	Klipper videor utan kvalitetsförlust
+DJ mixing	DJ-mixning
+DNS servers	DNS-servrar
+DNS speed	DNS-hastighet
+DNS that blocks ads and trackers	DNS som blockerar annonser och spårare
+Data Center Bridging	Data Center Bridging
+Database client	Databasklient
+Database server	Databasserver
+Date and time	Datum och tid
+Date, number and currency formats	Format för datum, tal och valuta
+Dead entry left in the uninstall list: {0}	Död post i avinstallationslistan: {0}
+Debugger for Windows programs	Felsökare för Windows-program
+Default image viewer	Standardbildvisare
+Defender's tray icon. Protection stays on but you won't see its warnings.	Defenders ikon i meddelandefältet. Skyddet är kvar men du ser inte varningarna.
+Delete	Ta bort
+Delete selected	Ta bort markerade
+Delete {0}	Ta bort {0}
+Delete {0}?	Ta bort {0}?
+Deletes files beyond recovery	Tar bort filer utan möjlighet att återställa
+Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Tar bort sparade ikoner och miniatyrer. Windows ritar dem igen när du öppnar mappar.
+Deleting	Tar bort
+Deleting leftovers	Tar bort rester
+Deleting {0} leftovers	Tar bort rester av {0}
+Delivery Optimization cache	Cache för leveransoptimering
+Dell drivers and support	Dells drivrutiner och support
+Dell software delivery	Dells programleverans
+Design	Design
+Designs circuit boards	Ritar kretskort
+Designs from ready templates	Design från färdiga mallar
+Desktop	Skrivbord
+Desktop shortcut	Genväg på skrivbordet
+Detailed task manager	Detaljerad aktivitetshanterare
+Developer	Utveckling
+Develops raw photos	Framkallar raw-foton
+Device Manager	Enhetshanteraren
+Devices and Printers	Enheter och skrivare
+Different DNS servers for apps	Olika DNS-servrar för appar
+Digital painting	Digitalt måleri
+DirectPlay	DirectPlay
+Discontinued chat app	Nedlagd chattapp
+Disk	Disk
+Disk Management	Diskhantering
+Disk cleanup can't be undone.	Diskrensning kan inte ångras.
+Disk image	Diskavbildning
+Disk space	Diskutrymme
+Disk use as coloured blocks	Diskanvändning som färgade block
+Disks, users, events and tasks in one window	Diskar, användare, händelser och aktiviteter i ett fönster
+Document	Dokument
+Documents	Dokument
+Documents from text, simpler than LaTeX	Dokument av text, enklare än LaTeX
+Documents, tables and slides	Dokument, tabeller och bilder
+Don't have one?	Har du ingen?
+Downloaded from its publisher, checked, then installed over the old one. Close the app first.	Laddas ned från utgivaren, kontrolleras och installeras över den gamla. Stäng appen först.
+Downloaded from its publisher, checked, then installed without questions. Windows may ask for permission.	Laddas ned från utgivaren, kontrolleras och installeras utan frågor. Windows kan be om tillåtelse.
+Downloaded update files	Nedladdade uppdateringsfiler
+Downloading {0}	Laddar ned {0}
+Downloads	Hämtade filer
+Downloads and chats with local AI models	Hämtar och chattar med lokala AI-modeller
+Downloads many files from hosting sites	Hämtar många filer från fildelningssidor
+Downloads videos from the command line	Hämtar videor från kommandoraden
+Dracula	Dracula
+Drawing and simple editing	Ritning och enkel redigering
+Drawing without distractions	Rita utan distraktioner
+Draws diagrams offline	Ritar diagram offline
+Draws graphs from text	Ritar grafer av text
+Drive health and temperature	Diskarnas hälsa och temperatur
+Driver default	Standard
+Driver for Wacom tablets	Drivrutin för Wacom-plattor
+Driver for many drawing tablets	Drivrutin för många ritplattor
+Driver settings for all games, the same ones as in AMD Software	Drivrutinsinställningar för alla spel, samma som i AMD Software
+Driver settings for all games, the same ones as in Intel Graphics Software	Drivrutinsinställningar för alla spel, samma som i Intel Graphics Software
+Driver settings for all games, the same ones as in NVIDIA Control Panel	Drivrutinsinställningar för alla spel, samma som i NVIDIA Kontrollpanel
+Driver. If you remove it, its hardware may not work properly.	Drivrutin. Om du tar bort den kanske maskinvaran inte fungerar som den ska.
+Drivers and hardware	Drivrutiner och maskinvara
+Drivers and runtimes	Drivrutiner och körmiljöer
+During setup	Under installationen
+E-book library and converter	E-boksbibliotek och konverterare
+E-mail for several accounts	E-post för flera konton
+E-mail, calendar and contacts	E-post, kalender och kontakter
+Each one says what it does and asks before it starts	Var och en säger vad den gör och frågar innan den startar
+Early version and unsigned, Windows may warn. It takes the place of the taskbar until you quit it.	Tidig version och osignerad, Windows kan varna. Den tar aktivitetsfältets plats tills du avslutar den.
+Early version and unsigned. It turns off Windows Search, hides the taskbar and can replace Explorer. Make a restore point first.	Tidig version och osignerad. Den stänger av Windows Search, döljer aktivitetsfältet och kan ersätta Utforskaren. Skapa en återställningspunkt först.
+Easier control of the Windows firewall	Enklare kontroll av Windows-brandväggen
+Echo, daytime and similar test services.	Echo, daytime och liknande testtjänster.
+Edge isn't installed	Edge är inte installerat
+Edit	Redigera
+Editor for R	Redigerare för R
+Editor for the terminal	Redigerare för terminalen
+Edits and converts PDFs	Redigerar och konverterar PDF-filer
+Edits images from the command line	Redigerar bilder från kommandoraden
+Edits the tags of music files	Redigerar taggarna i musikfiler
+Empty command	Tomt kommando
+Encrypted backups to the cloud	Krypterade säkerhetskopior till molnet
+Encrypted chat and calls	Krypterad chatt och samtal
+Encrypted cloud storage	Krypterad molnlagring
+Encrypted e-mail	Krypterad e-post
+Encrypted mail app	App för krypterad e-post
+Encrypted notes	Krypterade anteckningar
+Encrypted passwords and mail aliases	Krypterade lösenord och e-postalias
+Encrypts cloud folders	Krypterar molnmappar
+Encrypts drives and folders	Krypterar diskar och mappar
+Encrypts files and e-mail	Krypterar filer och e-post
+Encrypts single files	Krypterar enskilda filer
+End-to-end encrypted messages and calls	Meddelanden och samtal med totalsträckskryptering
+Engine for 2D games	Motor för 2D-spel
+Enhanced Sync	Enhanced Sync
+Enlarges images with AI	Förstorar bilder med AI
+Environments for any language	Miljöer för alla språk
+Error and warning records of Windows	Windows fel- och varningsloggar
+Errors on {0} were found and fixed	Fel på {0} hittades och åtgärdades
+Event Viewer	Loggboken
+Every background service and how it starts	Alla bakgrundstjänster och hur de startar
+Every program in the list is already on this PC.	Alla program i listan finns redan på den här datorn.
+Every sensor in the PC	Alla sensorer i datorn
+Everyone	Alla
+Everything in Light, plus Copilot, widgets and preinstalled apps go.	Allt i Lätt, dessutom försvinner Copilot, widgetar och förinstallerade appar.
+Everything in it is already applied or doesn't exist on this PC.	Allt i den är redan tillämpat eller finns inte på den här datorn.
+Everything in this selection is already applied.	Allt i det här urvalet är redan tillämpat.
+Everything that starts with Windows	Allt som startar med Windows
+Everything waiting to be printed is deleted.	Allt som väntar på utskrift tas bort.
+Experimental browser engine written in Rust	Experimentell webbläsarmotor skriven i Rust
+Explorer must restart for the taskbar changes, open folders will close.	Utforskaren måste startas om för ändringarna i aktivitetsfältet, öppna mappar stängs.
+Explorer restarts and open folders close.	Utforskaren startas om och öppna mappar stängs.
+Explorer's image previews. Rebuilt when needed.	Utforskarens förhandsbilder. Skapas igen vid behov.
+Export	Exportera
+Family	Familj
+Fast	Snabb
+Fast JavaScript runtime	Snabb JavaScript-miljö
+Fast VPN tunnel to your own server	Snabb VPN-tunnel till din egen server
+Fast code editor written in Rust	Snabb kodredigerare skriven i Rust
+Fast remote desktop for games	Snabbt fjärrskrivbord för spel
+Faster downloads	Snabbare hämtningar
+Faster file sharing with RDMA server cards. Does nothing on a home PC.	Snabbare fildelning med RDMA-serverkort. Gör inget på en hemdator.
+Features and repair	Funktioner och reparation
+Feedback Hub	Feedbackhubben
+Fewer frames while nothing moves	Färre bildrutor när inget rör sig
+File	Fil
+File Explorer	Utforskaren
+File list, left pane and what opens first	Fillista, vänsterpanel och vad som öppnas först
+File manager in the terminal	Filhanterare i terminalen
+File manager with columns	Filhanterare med kolumner
+File manager with four panels	Filhanterare med fyra paneler
+File manager with tabs	Filhanterare med flikar
+File manager with tabs and panes	Filhanterare med flikar och rutor
+File manager with two panels	Filhanterare med två paneler
+File or link type	Fil- eller länktyp
+Files	Filer
+Files games compile for your graphics card.	Filer som spel kompilerar för ditt grafikkort.
+Files in this folder can't be changed: {0} Move RustDebloat.exe to another folder and try again.	Filerna i den här mappen kan inte ändras: {0} Flytta RustDebloat.exe till en annan mapp och försök igen.
+Files on a server over SFTP	Filer på en server via SFTP
+Files piled up by Discord, Steam and similar apps. You stay signed in.	Filer som samlats på hög av Discord, Steam och liknande appar. Du förblir inloggad.
+Files you deleted that still take up space.	Filer som du tagit bort men som fortfarande tar plats.
+Files you downloaded. None are selected for you, you tick them one by one.	Filer som du har laddat ned. Inget är markerat åt dig, du kryssar för dem en och en.
+Films and series gathered in one place	Filmer och serier samlade på ett ställe
+Find leftovers	Hitta rester
+Finds Intel driver updates	Hittar uppdateringar av Intel-drivrutiner
+Finds and changes code by structure	Hittar och ändrar kod efter struktur
+Finds and fixes music tags by itself	Hittar och rättar musiktaggar själv
+Finds anything in the terminal	Hittar vad som helst i terminalen
+Finds damaged system files and puts healthy copies back.	Hittar skadade systemfiler och lägger tillbaka hela kopior.
+Finds duplicate files	Hittar dubblettfiler
+Finds files as you type	Hittar filer medan du skriver
+Finds files with a short command	Hittar filer med ett kort kommando
+Finds missing drivers	Hittar drivrutiner som saknas
+Finds what makes sound crackle	Hittar det som får ljudet att spraka
+Finds where a connection slows down	Hittar var en anslutning saktar ner
+Firefox for older Windows versions	Firefox för äldre Windows-versioner
+Firefox with extra tools for web developers	Firefox med extra verktyg för webbutvecklare
+Firefox with slower, long-term updates	Firefox med långsammare, långsiktiga uppdateringar
+Firefox with telemetry removed	Firefox utan telemetri
+Firefox-based, blocks trackers	Firefox-baserad, blockerar spårare
+Firefox-based, keeps older add-ons working	Firefox-baserad, håller äldre tillägg i gång
+Firefox-based, with side panels and workspaces	Firefox-baserad, med sidopaneler och arbetsytor
+Firefox-based, with vertical tabs	Firefox-baserad, med lodräta flikar
+Fixed IP addresses are cleared and VPN programs may have to be reinstalled.	Fasta IP-adresser rensas och VPN-program kan behöva installeras om.
+Flash cards for memorising	Minneskort för inlärning
+Folder	Mapp
+Folders	Mappar
+Food	Mat
+For Minecraft Java and old emulators	För Minecraft Java och gamla emulatorer
+For Start or Explorer search that misses files.	När sökningen i Start eller Utforskaren missar filer.
+For Terraria-era games	För spel från Terrarias tid
+For a document that is stuck and blocks the printer.	När ett dokument har fastnat och blockerar skrivaren.
+For a site that moved but still opens the old address.	När en webbplats har flyttat men den gamla adressen ändå öppnas.
+For fullscreen games that can't choose it	För helskärmsspel som inte kan välja det
+For internet that is connected but doesn't work.	När internet är anslutet men inte fungerar.
+For modems and switches, or to test whether a port is open.	För modem och switchar, eller för att testa om en port är öppen.
+For old web applications that run in IIS.	För gamla webbprogram som körs i IIS.
+For older programs, no longer updated	För äldre program, uppdateras inte längre
+For printers that sit behind a Unix print server.	För skrivare bakom en Unix-skrivarserver.
+For programs that can't connect because of an old rule.	För program som inte kan ansluta på grund av en gammal regel.
+For programs written with .NET 10	För program skrivna med .NET 10
+For programs written with .NET 8	För program skrivna med .NET 8
+For the startup time, restart the PC and press Measure again.	För starttiden startar du om datorn och trycker på Mät igen.
+For this game only	Bara för det här spelet
+For updates that are stuck or keep failing.	För uppdateringar som har fastnat eller misslyckas om och om igen.
+For wrong, blank or old icons.	För felaktiga, tomma eller gamla ikoner.
+Found on this PC, not in the list	Hittad på den här datorn, inte i listan
+Frame rate cap	Gräns för bildfrekvens
+Free Word, Excel and PowerPoint alternative	Kostnadsfritt alternativ till Word, Excel och PowerPoint
+Free disk space	Ledigt diskutrymme
+Free music studio	Kostnadsfri musikstudio
+Free video editor	Kostnadsfri videoredigerare
+Full environment for C#, C++ and games	Komplett miljö för C#, C++ och spel
+Full hardware and driver list	Fullständig lista över maskinvara och drivrutiner
+Fully gone after a restart.	Helt borta efter en omstart.
+Gain	Vinst
+Game	Spel
+Game Pass and Xbox library	Bibliotek för Game Pass och Xbox
+Games	Spel
+Games and other programs rely on this, some may stop opening if you remove it.	Spel och andra program behöver detta, några kan sluta öppnas om du tar bort det.
+Games may stutter on first launch, then it settles.	Spel kan hacka vid första starten, sedan lugnar det sig.
+Gaming	Spel
+Get Help	Få hjälp
+Gets new Discord features early	Får nya Discord-funktioner tidigt
+Gets new Discord features first, may be unstable	Får nya Discord-funktioner först, kan vara ostabil
+Gets new VS Code features first	Får nya VS Code-funktioner först
+Getting it back	Så får du tillbaka det
+Getting ready to restart	Förbereder omstart
+Git in the right-click menu	Git i högerklicksmenyn
+Git in the terminal	Git i terminalen
+Git with windows and buttons	Git med fönster och knappar
+GitHub from the command line	GitHub från kommandoraden
+GitHub's request limit is reached. Try again at {0}.	GitHubs gräns för förfrågningar är nådd. Försök igen kl. {0}.
+Globe with satellite pictures	Jordglob med satellitbilder
+Go editor	Go-redigerare
+Go language	Språket Go
+Goes from Downloads to the Recycle Bin	Går från Hämtade filer till Papperskorgen
+Google cloud from the terminal	Googles moln från terminalen
+Google's cloud storage as a drive	Googles molnlagring som en enhet
+Graphics card clock, fan and in-game overlay	Grafikkortets klockfrekvens, fläkt och överlägg i spel
+Graphics card details	Detaljer om grafikkortet
+Graphics driver	Grafikdrivrutin
+Graphite	Grafit
+Groups desktop icons	Grupperar skrivbordsikoner
+Gruvbox	Gruvbox
+HOSTS file	HOSTS-fil
+HP PC Hardware Diagnostics	HP PC Hardware Diagnostics
+HP break reminder	HP:s pauspåminnelse
+HP data permissions	HP:s databehörigheter
+HP device settings	HP:s enhetsinställningar
+HP drivers and support	HP:s drivrutiner och support
+HP fan and light control	HP:s fläkt- och ljusstyrning
+HP file transfer	HP:s filöverföring
+HP hardware test	HP:s maskinvarutest
+HP promotion	HP-reklam
+HP registration form	HP:s registreringsformulär
+HP security tool	HP:s säkerhetsverktyg
+Hand-drawn 2D animation	Handritad 2D-animering
+Handwriting and sketches	Handskrift och skisser
+Handwriting on PDFs	Handskrift i PDF-filer
+Health	Hälsa
+Helps some older games that stutter in full screen. Leave it off if yours runs well.	Hjälper vissa äldre spel som hackar i helskärm. Låt det vara av om ditt fungerar bra.
+Hex editor	Hexredigerare
+Hex editor for experts	Hexredigerare för experter
+Hidden driver settings for each game	Dolda drivrutinsinställningar för varje spel
+Hides controllers from games	Döljer handkontroller för spel
+Hides who you are and where you connect from	Döljer vem du är och varifrån du ansluter
+High	Hög
+High CPU priority	Hög CPU-prioritet
+High impact	Stor påverkan
+High performance power plan	Energischema för höga prestanda
+Highest	Högsta
+History	Historik
+Home	Hem
+How fine curved surfaces are in older games	Hur fina böjda ytor är i äldre spel
+How it installs	Så installeras det
+How it updates	Så uppdateras det
+How long each server takes to answer from this PC, less is better. It changes how fast sites start opening, not your download speed.	Hur lång tid varje server tar på sig att svara den här datorn, mindre är bättre. Det ändrar hur snabbt webbplatser börjar öppnas, inte din nedladdningshastighet.
+How long frames wait before they are drawn	Hur länge bildrutor väntar innan de ritas
+How sharp distant floors and walls are	Hur skarpa golv och väggar är på avstånd
+How the internet connection is made	Så upprättas internetanslutningen
+Hyper-V	Hyper-V
+Hyper-V, WSL and Windows Sandbox need it (SVM on AMD, VT-x on Intel).	Hyper-V, WSL och Windows Sandbox behöver det (SVM på AMD, VT-x på Intel).
+Hyper-V, WSL, Sandbox, SSH and server parts	Hyper-V, WSL, Sandbox, SSH och serverdelar
+ID	ID
+IRC chat client	IRC-chattklient
+ISO file	ISO-fil
+Icons, shortcuts and wallpaper	Ikoner, genvägar och skrivbordsbakgrund
+If the sticks are sold as faster, turn on the memory profile (XMP, EXPO or DOCP) in the BIOS.	Om minnesmodulerna säljs som snabbare slår du på minnesprofilen (XMP, EXPO eller DOCP) i BIOS.
+If you're investigating a crash, the evidence goes.	Om du utreder en krasch försvinner bevisen.
+Image	Bild
+Image viewer with quick edits	Bildvisare med snabba redigeringar
+Image viewer without buttons	Bildvisare utan knappar
+Images and scripts saved by websites. Your history, passwords and open sessions stay.	Bilder och skript som sparats av webbplatser. Historik, lösenord och öppna sessioner finns kvar.
+In the Recycle Bin	I Papperskorgen
+Includes 2.0 and 3.0. Many programs from before 2012 won't start without it.	Innehåller 2.0 och 3.0. Många program från före 2012 startar inte utan det.
+Independent browser with its own engine	Oberoende webbläsare med egen motor
+Indexing takes much more CPU time.	Indexeringen tar mycket mer CPU-tid.
+Informative prompt for any shell	Informativ prompt för alla skal
+Install	Installera
+Install RustDebloat	Installera RustDebloat
+Install WinGet	Installera WinGet
+Install and update	Installera och uppdatera
+Install apps needs WinGet. Use this if it's missing or gives errors.	Installation av appar kräver WinGet. Använd detta om det saknas eller ger fel.
+Install folder	Installationsmapp
+Install on PCs Windows 11 doesn't support	Installera på datorer som Windows 11 inte stöder
+Install {0}	Installera {0}
+Install {0} app|Install {0} apps	Installera {0} app|Installera {0} appar
+Installed	Installerad
+Installed on	Installerades
+Installed on this PC	Installerad på den här datorn
+Installing apps	Installerar appar
+Installing means you accept each app's licence terms. Windows may ask for permission for each one.	Genom att installera godkänner du varje apps licensvillkor. Windows kan be om tillåtelse för var och en.
+Installing means you accept its licence terms.	Genom att installera godkänner du dess licensvillkor.
+Installing {0}	Installerar {0}
+Installs IntelliJ, PyCharm, Rider and others	Installerar IntelliJ, PyCharm, Rider och andra
+Installs NVIDIA drivers without extras	Installerar NVIDIA-drivrutiner utan extra
+Installs Rust and keeps it current	Installerar Rust och håller det uppdaterat
+Installs apps on Kubernetes	Installerar appar på Kubernetes
+Intel	Intel
+Interface design that works offline	Gränssnittsdesign som fungerar offline
+Interface design with others	Gränssnittsdesign tillsammans med andra
+Internet	Internet
+Internet phone calls	Telefonsamtal över internet
+Internet printing	Utskrift via internet
+Invalid package name	Ogiltigt paketnamn
+It can't be installed as administrator.	Det kan inte installeras som administratör.
+It goes back to how it was before RustDebloat.	Det blir som det var före RustDebloat.
+It goes back to the value Windows comes with.	Det återgår till värdet som Windows levereras med.
+It goes into your own user folder and the Start menu. No administrator permission is needed.	Det hamnar i din egen användarmapp och på Start-menyn. Ingen administratörsbehörighet behövs.
+It had no uninstaller, leftovers were searched.	Det hade inget avinstallationsprogram, rester söktes.
+It has no uninstaller, so only leftovers are searched.	Det har inget avinstallationsprogram, så bara rester söks.
+It has to be installed as administrator.	Det måste installeras som administratör.
+It is removed for every account on this PC, and their folders can't be checked from here.	Det tas bort för alla konton på den här datorn, och deras mappar kan inte kontrolleras härifrån.
+It needs {0} of free space there.	Det behöver {0} ledigt utrymme där.
+It was already installed.	Det var redan installerat.
+It was already up to date.	Det var redan uppdaterat.
+It's no longer in the WinGet catalogue.	Det finns inte längre i WinGet-katalogen.
+It's on your protection list, so nothing selects, removes or changes it.	Det finns på din skyddslista, så inget markerar, tar bort eller ändrar det.
+It's open, close it first.	Det är öppet, stäng det först.
+Items deleted here can't be recovered.	Objekt som tas bort här kan inte återställas.
+Its entry in the uninstall list	Dess post i avinstallationslistan
+Its file is gone, entry does nothing	Dess fil är borta, posten gör inget
+Its installer gave an error. Try the installer from its own site.	Dess installationsprogram gav ett fel. Prova installationsprogrammet från dess egen webbplats.
+Its installer is open, continue there.	Dess installationsprogram är öppet, fortsätt där.
+Its installer is running	Dess installationsprogram körs
+Its installer stopped with error {0}.	Dess installationsprogram stoppade med fel {0}.
+Its own uninstaller runs without asking anything.	Dess eget avinstallationsprogram körs utan att fråga något.
+Its own uninstaller window opens and you confirm there.	Dess eget avinstallationsfönster öppnas och du bekräftar där.
+Its project page has no file that can be checked, nothing was downloaded.	Projektsidan har ingen fil som kan kontrolleras, inget laddades ned.
+Its uninstaller is gone. The files left behind are found and you're asked about them.	Dess avinstallationsprogram är borta. Filerna som finns kvar hittas och du tillfrågas om dem.
+Its updates are no longer offered	Dess uppdateringar erbjuds inte längre
+Java and Kotlin editor	Redigerare för Java och Kotlin
+Java and PHP editor	Redigerare för Java och PHP
+Java for programs and Minecraft servers	Java för program och Minecraft-servrar
+JavaScript editor	JavaScript-redigerare
+JavaScript outside the browser, long support	JavaScript utanför webbläsaren, lång support
+JavaScript package manager	Pakethanterare för JavaScript
+Joins and splits MKV files	Slår ihop och delar MKV-filer
+Joins your devices in one network	Förenar dina enheter i ett nätverk
+Joins, splits and shrinks PDFs	Slår ihop, delar och krymper PDF-filer
+Jumps to folders you use often	Hoppar till mappar du ofta använder
+Keep in mind	Tänk på
+Keeps accounts	Sköter bokföringen
+Keeps passwords in a local file	Sparar lösenord i en lokal fil
+Key at power-on	Tangent vid start
+Keyboard Filter	Tangentbordsfilter
+Keyboard lock	Tangentbordslås
+Keyboard-driven text editor	Textredigerare som styrs med tangentbordet
+Kiosk and shared PCs	Kiosker och delade datorer
+LG monitor installer	LG:s skärminstallation
+LPD print server	LPD-skrivarserver
+LPR printer port	LPR-skrivarport
+LaTeX editor	LaTeX-redigerare
+LaTeX for Windows	LaTeX för Windows
+LaTeX without writing code	LaTeX utan att skriva kod
+Language	Språk
+Language for science and numbers	Språk för vetenskap och siffror
+Language for statistics	Språk för statistik
+Language learning	Språkinlärning
+Laptop: battery settings are in, the ones that drain it are out	Bärbar dator: batteriinställningarna är med, de som drar ström är inte med
+Large	Stor
+Largest	Störst
+Last one: {0}	Senast: {0}
+Last: {0}, {1}	Senast: {0}, {1}
+Later	Senare
+Launches apps and finds files	Startar appar och hittar filer
+Learning games for children	Lärospel för barn
+Leave Windows as it is	Lämna Windows som det är
+Leave them	Låt dem vara
+Leftovers deleted	Rester borttagna
+Leftovers from programs. Files changed in the last 24 hours are left alone.	Rester från program. Filer som ändrats de senaste 24 timmarna rörs inte.
+Legacy components	Äldre komponenter
+Lenovo Vantage service	Tjänsten Lenovo Vantage
+Lenovo drivers and battery settings	Lenovos drivrutiner och batteriinställningar
+Less tearing without the delay of VSync	Mindre bildrivning utan fördröjningen från VSync
+Lets Moonlight connect to this PC	Låter Moonlight ansluta till den här datorn
+Lets VirtualBox, VMware and QEMU run while Hyper-V is on.	Låter VirtualBox, VMware och QEMU köras medan Hyper-V är på.
+Lets any player open almost every video	Låter alla spelare öppna nästan alla videor
+Lets only the programs you pick go online	Släpper bara ut programmen du väljer på nätet
+Lets programs act as a controller	Låter program agera handkontroll
+Lets programs add their own drives	Låter program lägga till egna enheter
+Lets you roll all of Windows back to today and takes about a minute to make. Even without it, settings can be undone one by one in History.	Låter dig rulla tillbaka hela Windows till idag och tar ungefär en minut att skapa. Även utan den kan inställningar ångras en och en i Historik.
+Licence	Licens
+Light	Lätt
+Light Chromium with an ad blocker inside	Lätt Chromium med inbyggd annonsblockerare
+Light but complete recording studio	Lätt men komplett inspelningsstudio
+Light code editor	Lätt kodredigerare
+Light image viewer	Lätt bildvisare
+Light music player	Lätt musikspelare
+Light music player for your own files	Lätt musikspelare för dina egna filer
+Light screenshot tool	Lätt verktyg för skärmbilder
+Light theme	Ljust tema
+Light torrent client	Lätt torrentklient
+Lighter Discord client	Lättare Discord-klient
+Lighter Discord client with add-ons	Lättare Discord-klient med tillägg
+Lightweight directory (AD LDS)	Lättviktskatalog (AD LDS)
+Linked notes kept as plain files	Länkade anteckningar sparade som vanliga filer
+Links your phone and PC	Länkar din telefon och dator
+Linux (WSL) is in use on this PC and needs this.	Linux (WSL) används på den här datorn och behöver detta.
+Linux (WSL) is in use: the virtual machine parts stay	Linux (WSL) används: delarna för virtuella datorer finns kvar
+Linux commands for Windows	Linux-kommandon för Windows
+Linux tools and compilers for Windows	Linux-verktyg och kompilatorer för Windows
+Linux tools for Windows	Linux-verktyg för Windows
+Listed as	Listad som
+Lists files with colours and icons	Listar filer med färger och ikoner
+Lists the devices on your network	Listar enheterna i ditt nätverk
+Lists the parts of your PC	Listar datorns delar
+Live streaming with ready layouts	Livestreaming med färdiga layouter
+Local web server with PHP	Lokal webbserver med PHP
+Location	Plats
+Lock screen, sign-in picture, sound and messages	Låsskärm, inloggningsbild, ljud och meddelanden
+Locks for PCs in shops, schools and internet cafes	Lås för datorer i butiker, skolor och internetkaféer
+Looking for leftovers	Söker efter rester
+Looking for your games	Söker efter dina spel
+Looking for {0} leftovers	Söker efter rester av {0}
+Looks for file system errors while Windows keeps running.	Söker efter fel i filsystemet medan Windows fortsätter att köras.
+Low	Låg
+Low latency mode	Läge för låg latens
+Low-poly 3D models	Low-poly 3D-modeller
+MSI business tools	MSI:s företagsverktyg
+MSI fan and light control	MSI:s fläkt- och ljusstyrning
+MSN finance news	MSN Ekonomi
+MSN health	MSN Hälsa
+MSN news	MSN Nyheter
+MSN recipes	MSN Recept
+MSN sports	MSN Sport
+MSN travel	MSN Resor
+MSN weather	MSN Väder
+Mail and Calendar	E-post och Kalender
+Mail and calendar in one place	E-post och kalender på ett ställe
+Make a restore point first?	Skapa en återställningspunkt först?
+Makes a Windows installation USB stick	Gör ett USB-minne för Windows-installation
+Makes a changed copy, your own ISO stays as it is. Type a name to get a local account without a password, or leave it empty and Windows asks as usual.	Skapar en ändrad kopia, din egen ISO förblir som den är. Skriv ett namn för att få ett lokalt konto utan lösenord, eller lämna tomt så frågar Windows som vanligt.
+Makes books from Markdown	Gör böcker av Markdown
+Makes games without code	Gör spel utan kod
+Makes the taskbar transparent	Gör aktivitetsfältet genomskinligt
+Making a restore point	Skapar en återställningspunkt
+Manages SQL Server	Hanterar SQL Server
+Manages iPhone and iPad	Hanterar iPhone och iPad
+Manages sources for papers	Hanterar källor till uppsatser
+Manufacturer software	Tillverkarens programvara
+Manufacturer tool, warranty and drivers	Tillverkarens verktyg, garanti och drivrutiner
+Manufacturer wallpaper	Tillverkarens skrivbordsbakgrund
+Many AI models in one window	Många AI-modeller i ett fönster
+Many ISO files on one USB stick	Många ISO-filer på ett USB-minne
+Many chat networks in one program	Många chattnätverk i ett program
+Many chat services in one window	Många chattjänster i ett fönster
+Many remote connections in tabs	Många fjärranslutningar i flikar
+Map editor for 2D games	Kartredigerare för 2D-spel
+Maps	Kartor
+Maps and geographic data	Kartor och geografiska data
+Markdown editor	Markdown-redigerare
+Maths and geometry	Matematik och geometri
+Matrix chat client	Matrix-chattklient
+Maximum	Max
+May contain your personal data: {0}	Kan innehålla dina personliga data: {0}
+Measure	Mät
+Measure again	Mät igen
+Measured	Uppmätt
+Measures DNS servers from this PC and switches to the one you pick	Mäter DNS-servrar från den här datorn och byter till den du väljer
+Measures drive speed	Mäter diskhastighet
+Measures internet speed	Mäter internethastighet
+Measures processor and graphics speed	Mäter processorns och grafikens hastighet
+Measures processor speed	Mäter processorns hastighet
+Measures the speed of the whole PC	Mäter hela datorns hastighet
+Measuring	Mäter
+Measuring leftover files	Mäter restfiler
+Media	Media
+Media and printing	Media och utskrift
+Media centre for the TV	Mediacenter för tv:n
+Media features	Mediefunktioner
+Medium	Medel
+Meetings and chat for work and school	Möten och chatt för jobb och skola
+Memory	Minne
+Memory dumps and error reports from crashed programs.	Minnesdumpar och felrapporter från program som kraschat.
+Message queue (MSMQ)	Meddelandekö (MSMQ)
+Messages and calls with your phone number	Meddelanden och samtal med ditt telefonnummer
+Messages synced across devices	Meddelanden synkade mellan enheter
+Messaging	Meddelanden
+Messenger that asks for no phone number	Meddelandeapp som inte frågar efter telefonnummer
+Microsoft 365 companions	Microsoft 365-följeslagare
+Microsoft Print to PDF	Microsoft Print to PDF
+Microsoft cloud from the terminal	Microsofts moln från terminalen
+Microsoft doesn't support this outside Europe. Links in Windows search and widgets won't open, and an update may bring Edge back. Close open Edge windows first.	Microsoft stöder inte detta utanför Europa. Länkar i Windows-sökningen och widgetar öppnas inte, och en uppdatering kan ta tillbaka Edge. Stäng öppna Edge-fönster först.
+Microsoft offers it for free on its own site.	Microsoft erbjuder det gratis på sin egen webbplats.
+Microsoft's AI chat	Microsofts AI-chatt
+Microsoft's cleanup tool	Microsofts rensningsverktyg
+Microsoft's old rival to PDF. Hardly anyone needs it.	Microsofts gamla konkurrent till PDF. Nästan ingen behöver det.
+Microsoft's own virtual machines, with the manager window.	Microsofts egna virtuella datorer, med hanteringsfönstret.
+Mind maps	Tankekartor
+Mixed Reality Portal	Mixed Reality-portalen
+Mixes microphone, game and music sound	Mixar mikrofon, spel och musik
+Mixes sound for streams	Mixar ljud för streaming
+Mixes the sound of apps and microphones	Mixar ljudet från appar och mikrofoner
+Mobile Plans	Mobilabonnemang
+Modern terminal	Modern terminal
+Modern, light image viewer	Modern, lätt bildvisare
+Modified	Ändrad
+Money	Pengar
+Monitor brightness from the taskbar	Bildskärmens ljusstyrka från aktivitetsfältet
+More options for the taskbar	Fler alternativ för aktivitetsfältet
+Most Windows programs run on it. Leave it on.	De flesta Windows-program körs på det. Låt det vara på.
+Most programs and games need it	De flesta program och spel behöver det
+Motherboard	Moderkort
+Mouse and keyboard	Mus och tangentbord
+Moves files to servers and clouds	Flyttar filer till servrar och moln
+Moves windows with the Alt key	Flyttar fönster med Alt-tangenten
+Movies & TV	Filmer och TV
+Moving wallpapers	Rörliga bakgrunder
+Music	Musik
+Music and backups for iPhone	Musik och säkerhetskopior för iPhone
+Music player for large collections	Musikspelare för stora samlingar
+Music player with an equaliser	Musikspelare med equalizer
+Music streaming	Musikstreaming
+MySQL and MariaDB manager	Hanterare för MySQL och MariaDB
+NFS client	NFS-klient
+NFS file access	NFS-filåtkomst
+NFS management tools	NFS-hanteringsverktyg
+NFS, old file sharing, Telnet and TFTP	NFS, gammal fildelning, Telnet och TFTP
+NVIDIA	NVIDIA
+NVIDIA card: its performance settings are in	NVIDIA-kort: dess prestandainställningar är med
+NVIDIA driver	NVIDIA-drivrutin
+Name	Namn
+Name in the menu	Namn i menyn
+Nearly everything. A feature you use may go too.	Nästan allt. En funktion du använder kan också försvinna.
+Needed by apps made with .NET 7	Behövs av appar gjorda med .NET 7
+Needed by apps made with .NET 9	Behövs av appar gjorda med .NET 9
+Needed by apps made with .NET Core 3.1	Behövs av appar gjorda med .NET Core 3.1
+Needed by newer Windows apps	Behövs av nyare Windows-appar
+Needed by older programs and games	Behövs av äldre program och spel
+Needed by some games and emulators	Behövs av vissa spel och emulatorer
+Needed by some web servers	Behövs av vissa webbservrar
+Needed for Windows containers in Docker.	Behövs för Windows-containrar i Docker.
+Needs administrator rights	Kräver administratörsrättigheter
+Network	Nätverk
+Network Speed Test	Hastighetstest för nätverk
+Network adapters	Nätverkskort
+Network backup	Nätverkskopia
+Network connections	Nätverksanslutningar
+Network features	Nätverksfunktioner
+Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Nätverksspel i spel från Windows 98- och XP-tiden. Age of Empires II och GTA San Andreas frågar efter det.
+Never	Aldrig
+Never selected, removed or changed	Markeras, tas bort eller ändras aldrig
+Never update	Uppdatera aldrig
+Never updated from here	Uppdateras aldrig härifrån
+New Outlook	Nya Outlook
+New desktop with a dock and tiling	Nytt skrivbord med docka och sida vid sida
+New or another PC	Ny eller annan dator
+New version	Ny version
+Newer PowerShell beside the built-in one	Nyare PowerShell bredvid den inbyggda
+News	Nyheter
+News feed in the widget panel	Nyhetsflödet i widgetpanelen
+News reader	Nyhetsläsare
+Next	Nästa
+No	Nej
+No errors on {0}	Inga fel på {0}
+No games found. Add one with its .exe file.	Inga spel hittades. Lägg till ett med dess .exe-fil.
+No leftovers to delete	Inga rester att ta bort
+No other browser is installed. Install one first or you won't be able to go online.	Ingen annan webbläsare är installerad. Installera en först, annars kommer du inte ut på internet.
+No permission needed	Ingen behörighet behövs
+No publisher given	Ingen utgivare angiven
+No recent changes.	Inga nya ändringar.
+No such address	Adressen finns inte
+No undo record for this	Ingen ångrapost för detta
+None, deleted files can't be recovered.	Ingen, borttagna filer kan inte återställas.
+Nord	Nord
+Normal	Normal
+Not applied	Inte tillämpat
+Not chosen yet	Inte valt ännu
+Not from here. It's either how Windows comes or its old value isn't known.	Inte härifrån. Antingen levereras Windows så eller så är det gamla värdet okänt.
+Not in WinGet, get these from their own site	Finns inte i WinGet, hämta dem från deras egen webbplats
+Not installed	Inte installerad
+Not recognised, you may have installed it.	Känns inte igen, du kan ha installerat det.
+Notepad	Anteckningar
+Notes and databases on your PC	Anteckningar och databaser på din dator
+Notes in a tree	Anteckningar i ett träd
+Notes in plain text files	Anteckningar i vanliga textfiler
+Notes linked to each other	Anteckningar länkade till varandra
+Notes not saved to your account are deleted	Anteckningar som inte sparats i ditt konto tas bort
+Notes on all your devices	Anteckningar på alla dina enheter
+Notes with a pen	Anteckningar med penna
+Notes, tables and plans online	Anteckningar, tabeller och planer online
+Nothing here. What you change shows up on this page.	Inget här. Det du ändrar visas på den här sidan.
+Nothing is added yet.	Inget har lagts till ännu.
+Nothing is missing	Inget saknas
+Nothing like that on this PC.	Inget sådant på den här datorn.
+Nothing matches this filter.	Inget matchar det här filtret.
+Nothing special found, so it follows Balanced	Inget särskilt hittades, så det följer Balanserad
+Nothing to do	Inget att göra
+Nothing to save	Inget att spara
+Nothing was changed	Inget ändrades
+Off	Av
+Offered again at the next version	Erbjuds igen vid nästa version
+Office	Kontor
+Office files with a familiar layout	Office-filer med en bekant layout
+Office promo shortcut, not Office itself	Reklamgenväg för Office, inte själva Office
+Old 3D modelling	Gammal 3D-modellering
+Old DirectX 9 to 11 files for older games	Gamla DirectX 9 till 11-filer för äldre spel
+Old F8 recovery menu	Gammal F8-återställningsmeny
+Old OneNote version	Gammal OneNote-version
+Old SMS app	Gammal sms-app
+Old Windows components	Gamla Windows-komponenter
+Old Xbox app	Gammal Xbox-app
+Old chat app	Gammal chattapp
+Old file sharing (SMB 1.0)	Gammal fildelning (SMB 1.0)
+Old files in C:\Windows\Temp.	Gamla filer i C:\Windows\Temp.
+Old media player, PDF and network printers	Gammal mediespelare, PDF och nätverksskrivare
+Old part of Game Bar	Gammal del av Game Bar
+Old programs and games	Gamla program och spel
+Old rules: {0}	Gamla regler: {0}
+Old scripts and some installers still call it.	Gamla skript och vissa installationsprogram anropar det fortfarande.
+Old settings: {0}	Gamla inställningar: {0}
+Old speed test	Gammalt hastighetstest
+Old video player	Gammal videospelare
+Old windows that Settings no longer shows	Gamla fönster som Inställningar inte längre visar
+On	På
+On files	På filer
+On folders	På mappar
+On the desktop	På skrivbordet
+On this PC	På den här datorn
+On your protection list	På din skyddslista
+One button brings back the Windows 10 look, right-click menu included	En knapp ger tillbaka utseendet från Windows 10, högerklicksmenyn också
+One mouse and keyboard for several PCs	En mus och ett tangentbord för flera datorer
+One of its files is in use. Close the program or restart the PC.	En av dess filer används. Stäng programmet eller starta om datorn.
+OneDrive isn't installed	OneDrive är inte installerat
+Only for very old NAS devices, printers and Windows XP.	Bara för mycket gamla NAS-enheter, skrivare och Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Bara för dig, eller för alla konton även nya. Du väljer innan det startar.
+Only me	Bara jag
+Only the list forgets it.	Bara listan glömmer det.
+Only the preset goes. What it changed on this PC stays.	Bara förinställningen försvinner. Det den ändrade på den här datorn finns kvar.
+Only this file goes to the Recycle Bin: {0}	Bara den här filen hamnar i Papperskorgen: {0}
+Only when you change something	Bara när du ändrar något
+Open	Öppna
+Open a backup	Öppna en säkerhetskopia
+Open a file	Öppna en fil
+Open a list	Öppna en lista
+Open folder	Öppna mapp
+Open history folder	Öppna historikmappen
+Open in Store	Öppna i Store
+Open it from Network backup when you want these settings back.	Öppna den i Nätverkskopia när du vill ha tillbaka de här inställningarna.
+Open it from Program list after a format to install what is missing.	Öppna den i Programlista efter en ominstallation för att installera det som saknas.
+Open page	Öppna sida
+Open project page	Öppna projektsidan
+Open source game engine	Spelmotor med öppen källkod
+Open source notes with sync	Anteckningar med öppen källkod och synkning
+Open source video editor	Videoredigerare med öppen källkod
+Open source virus scanner	Virusskydd med öppen källkod
+Open source voice chat for games	Röstchatt med öppen källkod för spel
+OpenGL threads	OpenGL-trådar
+Opens 3D models	Öppnar 3D-modeller
+Opens a door from the network. Use a strong password.	Öppnar en dörr från nätverket. Använd ett starkt lösenord.
+Opens a file or folder in the program you want with two clicks.	Öppnar en fil eller mapp i det program du vill med två klick.
+Opens a local site to the internet	Öppnar en lokal sida mot internet
+Opens a single program in place of the desktop.	Öppnar ett enda program i stället för skrivbordet.
+Opens and creates archives	Öppnar och skapar arkiv
+Opens and edits SQLite files	Öppnar och redigerar SQLite-filer
+Opens and packs every archive type	Öppnar och packar alla arkivtyper
+Opens old test ports to the network.	Öppnar gamla testportar mot nätverket.
+Opens programs and files from a search box	Öppnar program och filer från en sökruta
+Opens shared folders on Linux servers and NAS devices.	Öppnar delade mappar på Linux-servrar och NAS-enheter.
+Options	Alternativ
+Other accounts keep them.	Andra konton behåller dem.
+Other settings	Andra inställningar
+Others can open a terminal on this PC with your account.	Andra kan öppna en terminal på den här datorn med ditt konto.
+PC Manager (old)	PC Manager (gammal)
+PC name, performance options and environment variables	Datornamn, prestandaalternativ och miljövariabler
+PDF reader with comments	PDF-läsare med kommentarer
+PHP editor	PHP-redigerare
+PHP language	Språket PHP
+Package	Paket
+Page layout for print	Sidlayout för tryck
+Pages, groups and buttons move softly. Off means everything appears at once.	Sidor, grupper och knappar rör sig mjukt. Av betyder att allt visas direkt.
+Paid VPN	Betald VPN
+Paid archiver	Betald arkiverare
+Paid password manager for families and teams	Betald lösenordshanterare för familjer och team
+Parental controls	Föräldrakontroll
+Partial	Delvis
+Partitions and drive letters	Partitioner och enhetsbeteckningar
+Password manager	Lösenordshanterare
+Passwords in a file on this PC	Lösenord i en fil på den här datorn
+Passwords on all your devices	Lösenord på alla dina enheter
+Pause these apps while you play	Pausa de här apparna medan du spelar
+People	Kontakter
+Performance	Prestanda
+Perl language with build tools	Språket Perl med byggverktyg
+Permission	Behörighet
+Phone Link	Telefonlänk
+Phone as camera and file sharing	Telefonen som kamera och fildelning
+Photo editor, free Photoshop alternative	Fotoredigerare, kostnadsfritt alternativ till Photoshop
+Photo, vector and page design	Design av foton, vektorer och sidor
+Photos	Foton
+Pick a program, a name and a place for it.	Välj ett program, ett namn och en plats för det.
+Pick an area, draw on it, share it	Välj ett område, rita på det, dela det
+Pick one and it fills in the rows below.	Välj en så fylls raderna nedan i.
+Pick one by one	Välj en och en
+Pick the .exe file that starts the game.	Välj .exe-filen som startar spelet.
+Pictures	Bilder
+Ping and packet loss	Ping och paketförlust
+Ping is how long an answer takes and jitter is how much that changes. Lost packets are what you notice as stutter in games and calls.	Ping är hur lång tid ett svar tar och jitter är hur mycket det varierar. Förlorade paket märks som hack i spel och samtal.
+Pins screenshots on the screen	Fäster skärmbilder på skärmen
+Pixel art editor	Redigerare för pixelkonst
+Plans projects	Planerar projekt
+Plans, buttons and Fast Startup	Scheman, knappar och Snabbstart
+Play	Spela
+Playback and recording devices, sample rate, levels	Uppspelnings- och inspelningsenheter, samplingsfrekvens, nivåer
+Plays from your Jellyfin server	Spelar från din Jellyfin-server
+Plays nearly every video and audio file	Spelar nästan alla video- och ljudfiler
+Pointer, text cursor, NumLock and clipboard	Pekare, textmarkör, NumLock och Urklipp
+Portable	Portabel
+Portable programs	Portabla program
+Portable programs are found and can be removed	Portabla program hittas och kan tas bort
+Power	Ström
+Power mode	Energiläge
+Power options	Energialternativ
+Power plan	Energischema
+Power plan, sleep and power saving of the parts	Energischema, viloläge och energisparande för delarna
+PowerShell ISE	PowerShell ISE
+PowerShell stopped early ({0}): {1}	PowerShell stoppade i förtid ({0}): {1}
+Preinstalled PDF tool	Förinstallerat PDF-verktyg
+Preinstalled drawing app	Förinstallerad ritapp
+Preinstalled gambling game	Förinstallerat hasardspel
+Preinstalled game	Förinstallerat spel
+Preinstalled player	Förinstallerad spelare
+Preinstalled promo	Förinstallerad reklam
+Prepares models for 3D printing	Förbereder modeller för 3D-utskrift
+Preparing {0}	Förbereder {0}
+Presentation tool	Presentationsverktyg
+Preset	Förinställning
+Pressing F8 while the PC starts opens safe mode again, as in Windows 7.	Om du trycker på F8 när datorn startar öppnas felsäkert läge igen, som i Windows 7.
+Prints files in colour	Visar filer i färg i terminalen
+Privacy	Sekretess
+Processor and memory details	Detaljer om processor och minne
+Program	Program
+Program data	Programdata
+Program list	Programlista
+Program or installer	Program eller installationsprogram
+Program settings	Programinställningar
+Programming and virtual machines	Programmering och virtuella datorer
+Programs	Program
+Programs Arduino boards	Programmerar Arduino-kort
+Programs and Features	Program och funktioner
+Programs go with their own uninstaller, then you're asked about what's left behind.	Programmen tas bort med sitt eget avinstallationsprogram, sedan får du frågan om det som finns kvar.
+Projected File System	Projected File System
+Promotions in Start, lock screen, Settings and Explorer	Reklam i Start, på låsskärmen, i Inställningar och Utforskaren
+Protect	Skydda
+Protected	Skyddad
+Protection list	Skyddslista
+Proxy client	Proxyklient
+Publisher	Utgivare
+Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Återställer Windows brandväggsregler till hur de var när Windows installerades. De nuvarande reglerna sparas först i en fil.
+Puzzle	Pussel
+Python editor	Python-redigerare
+Python environments, small install	Python-miljöer, liten installation
+Python language	Språket Python
+Python with science packages	Python med vetenskapliga paket
+Quality or speed of surfaces	Kvalitet eller hastighet för ytor
+Quick Assist	Snabbhjälp
+Quick setup	Snabbinställning
+Quick video cutting and converting	Snabb klippning och konvertering av video
+Quick video editor with ready effects	Snabb videoredigerare med färdiga effekter
+RAM	RAM
+RAR and ZIP archives, trial version	RAR- och ZIP-arkiv, provversion
+Radeon Anti-Lag	Radeon Anti-Lag
+Radeon Chill	Radeon Chill
+Radio	Radio
+Read startup impact	Läs startpåverkan
+Reading how long Windows takes to start	Läser hur lång tid Windows tar att starta
+Reading startup impact	Läser startpåverkan
+Reading the installed programs, it takes a few seconds.	Läser de installerade programmen, det tar några sekunder.
+Reading the settings of this game.	Läser inställningarna för det här spelet.
+Reading this PC	Läser den här datorn
+Reads JSON in the terminal	Läser JSON i terminalen
+Reads PDFs and many other formats	Läser PDF och många andra format
+Reads books from Kobo	Läser böcker från Kobo
+Reads e-books	Läser e-böcker
+Reads the code of .NET programs	Läser koden i .NET-program
+Reads, fills and signs PDFs	Läser, fyller i och signerar PDF-filer
+Reassigns keys in layers	Ger tangenter nya funktioner i lager
+Rebuild the icon cache	Bygg om ikoncachen
+Rebuild the search index	Bygg om sökindexet
+Recommended	Rekommenderas
+Records and reads network traffic	Spelar in och läser nätverkstrafik
+Records and shares screen videos	Spelar in och delar skärmvideor
+Records the screen and games	Spelar in skärmen och spel
+Records the screen as a GIF	Spelar in skärmen som GIF
+Recovers deleted files	Återställer borttagna filer
+Recovers lost partitions and files	Återställer förlorade partitioner och filer
+Recovery and BIOS	Återställning och BIOS
+Recycle Bin	Papperskorgen
+Refresh rate	Uppdateringsfrekvens
+Region	Region
+Registers the copy that is already on this PC. If there is none, downloads App Installer from Microsoft, checks its signature and installs it.	Registrerar kopian som redan finns på den här datorn. Om det inte finns någon laddas Installationsprogram för appar ned från Microsoft, signaturen kontrolleras och det installeras.
+Registry	Register
+Registry backup: {0}	Registerkopia: {0}
+Registry entry	Registerpost
+Reinstall	Installera om
+Reinstall WinGet	Installera om WinGet
+Reinstall from the Store.	Installera om från Store.
+Reinstall with Microsoft's installer.	Installera om med Microsofts installationsprogram.
+Remembers everything you copied	Kommer ihåg allt du kopierat
+Remote Desktop (Store)	Fjärrskrivbord (Store)
+Remote Differential Compression	Remote Differential Compression
+Remote desktop	Fjärrskrivbord
+Remote help, free for personal use	Fjärrhjälp, kostnadsfri för privat bruk
+Remote support, also used by scammers	Fjärrsupport, används också av bedragare
+Remove	Ta bort
+Remove the apps for	Ta bort apparna för
+Removed	Borttagen
+Removed from startup	Borttagen från autostart
+Removes graphics drivers completely	Tar bort grafikdrivrutiner helt
+Removes many programs at once	Tar bort många program samtidigt
+Removes programs and what they leave	Tar bort program och det de lämnar efter sig
+Removing {0}	Tar bort {0}
+Removing {0}. If its own window opens, continue there.	Tar bort {0}. Om dess eget fönster öppnas fortsätter du där.
+Renames many files at once	Byter namn på många filer samtidigt
+Repairing the Windows image	Reparerar Windows-avbildningen
+Repairs	Reparationer
+Repairs 3D meshes	Reparerar 3D-nät
+Replace	Ersätt
+Replace {0}?	Ersätt {0}?
+Replaces	Ersätter
+Replaces the Start menu	Ersätter Start-menyn
+Reports bugs to Microsoft	Rapporterar fel till Microsoft
+Reset Windows Update	Återställ Windows Update
+Reset the firewall rules	Återställ brandväggsreglerna
+Reset the network	Återställ nätverket
+Resets Winsock and TCP/IP, removes the system proxy and clears the DNS cache. The old network settings are saved to a file first.	Återställer Winsock och TCP/IP, tar bort systemproxyn och rensar DNS-cachen. De gamla nätverksinställningarna sparas först i en fil.
+Resizes and moves partitions	Ändrar storlek på och flyttar partitioner
+Resource Monitor	Resursövervakaren
+Responsiveness	Svarstid
+Restart	Starta om
+Restart Explorer	Starta om Utforskaren
+Restart into advanced startup?	Starta om till avancerad start?
+Restart into the BIOS?	Starta om till BIOS?
+Restart the PC for some of these.	Starta om datorn för några av dem.
+Restarts into the blue menu with safe mode, startup repair and USB boot	Startar om till den blå menyn med felsäkert läge, startreparation och USB-start
+Restore	Återställ
+Restore point	Återställningspunkt
+Restore the network	Återställ nätverket
+Restore {0} setting?|Restore {0} settings?	Återställ {0} inställning?|Återställ {0} inställningar?
+Retired 3D drawing app	Utfasad app för 3D-ritning
+Retired VR platform	Utfasad VR-plattform
+Retired contact list	Utfasad kontaktlista
+Retired developer dashboard	Utfasad instrumentpanel för utvecklare
+Retired mail app	Utfasad e-postapp
+Retired maps app	Utfasad kartapp
+Retired phone link	Utfasad telefonlänk
+Retired voice assistant	Utfasad röstassistent
+Right away	Direkt
+Right now	Just nu
+Right-click menu	Högerklicksmeny
+Right-click menu or open command	Högerklicksmeny eller öppna-kommando
+Risk	Risk
+Risky	Riskabelt
+Ruby language with build tools	Språket Ruby med byggverktyg
+Rules you or your programs added are removed, programs may ask for permission again.	Regler som du eller dina program lagt till tas bort, program kan be om tillåtelse igen.
+Runs AI models on this PC	Kör AI-modeller på den här datorn
+Runs AI models on your PC	Kör AI-modeller på din dator
+Runs Android apps	Kör Android-appar
+Runs Java programs	Kör Java-program
+Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Kör Linux-verktyg i Windows. WSL 2 behöver också Virtual Machine Platform.
+Runs a command when files change	Kör ett kommando när filer ändras
+Runs a program shut off from the rest	Kör ett program avskilt från resten
+Runs an online chkdsk scan on the drive Windows is on. If something can only be fixed offline, you're told so and nothing is forced.	Kör en chkdsk-genomsökning online på enheten med Windows. Om något bara kan åtgärdas offline får du veta det och inget tvingas fram.
+Runs older Java programs	Kör äldre Java-program
+Runs saved project commands	Kör sparade projektkommandon
+Runs without being installed	Körs utan att installeras
+Runtime for widgets	Körmiljö för widgetar
+Runtimes	Körmiljöer
+RustDebloat file	RustDebloat-fil
+RustDebloat hit an unexpected error	RustDebloat stötte på ett oväntat fel
+RustDebloat is installed	RustDebloat är installerat
+RustDebloat is uninstalled	RustDebloat är avinstallerat
+RustDebloat {0} is out, you have {1}.	RustDebloat {0} har kommit, du har {1}.
+SMB Direct	SMB Direct
+SSH client	SSH-klient
+SSH connection	SSH-anslutning
+SSH on all your devices	SSH på alla dina enheter
+SSH server	SSH-server
+SSH, files and remote windows	SSH, filer och fjärrfönster
+Safer JavaScript runtime	Säkrare JavaScript-miljö
+Same package for 32-bit programs	Samma paket för 32-bitarsprogram
+Samsung assistant	Samsungs assistent
+Samsung drawing community	Samsungs ritgemenskap
+Samsung file transfer	Samsungs filöverföring
+Samsung notes app	Samsungs anteckningsapp
+Samsung photos	Samsungs foton
+Samsung promotion	Samsung-reklam
+Samsung smart home	Samsungs smarta hem
+Save	Spara
+Save as preset	Spara som förinställning
+Save it under another name, the original stays as it is.	Spara den under ett annat namn, originalet förblir som det är.
+Save to a file	Spara till en fil
+Saved	Sparad
+Saved on {0}. Addresses, DNS, proxy and the HOSTS file go back to this. You can undo it from History.	Sparad {0}. Adresser, DNS, proxy och HOSTS-filen återgår till detta. Du kan ångra det från Historik.
+Saves anything you can print as a PDF.	Sparar allt du kan skriva ut som PDF.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Sparar datorns inställningar, apparna du tagit bort och de appar den har från listan. Öppna filen efter en ny Windows-installation eller på en annan dator, titta igenom den och tillämpa.
+Saves videos from the web	Sparar videor från webben
+Saves what is installed, and installs what is missing from a saved list	Sparar det som är installerat och installerar det som saknas från en sparad lista
+Saves your addresses, DNS, proxy and HOSTS file, and brings them back	Sparar dina adresser, DNS, proxy och HOSTS-fil och lägger tillbaka dem
+Scan Windows for corruption	Sök efter skador i Windows
+Scan failed	Genomsökningen misslyckades
+Scanning this PC	Genomsöker den här datorn
+Scans networks and ports	Skannar nätverk och portar
+Scheduled task	Schemalagd aktivitet
+Screen recording and live streaming	Skärminspelning och livestreaming
+Screenshots and screen recording	Skärmbilder och skärminspelning
+Screenshots with arrows and notes	Skärmbilder med pilar och anteckningar
+Screenshots, recording and quick sharing	Skärmbilder, inspelning och snabb delning
+Screenshots, ruler and colour picker	Skärmbilder, linjal och färgväljare
+Search	Sök
+Search finds less until the index is ready, which can take hours.	Sökningen hittar mindre tills indexet är klart, vilket kan ta timmar.
+Search inside TIFF scans	Sök i TIFF-skanningar
+Searchable command history	Sökbar kommandohistorik
+Searches inside files	Söker inuti filer
+Searches inside files very fast	Söker mycket snabbt inuti filer
+Secure Boot	Säker start
+Security	Säkerhet
+Select all	Markera alla
+Select leftovers	Markera rester
+Select or apply a few things first.	Markera eller tillämpa några saker först.
+Select recommended	Markera rekommenderade
+Selected	Markerat
+Sells mobile data plans	Säljer mobildataabonnemang
+Sends and tests web requests	Skickar och testar webbförfrågningar
+Sends files to your phone over Wi-Fi	Skickar filer till telefonen via wifi
+Sends only the changed parts of files to some servers.	Skickar bara de ändrade delarna av filer till vissa servrar.
+Series and films	Serier och filmer
+Serves websites from this PC.	Delar ut webbplatser från den här datorn.
+Service	Tjänst
+Services	Tjänster
+Services and tasks	Tjänster och aktiviteter
+Set it up once. Play starts the game, pauses the apps you picked and puts everything back when the game closes.	Ställ in det en gång. Spela startar spelet, pausar apparna du valt och återställer allt när spelet stängs.
+Set up	Ställ in
+Sets fan speeds by temperature	Styr fläktar efter temperatur
+Sets processor rules for apps	Sätter processorregler för appar
+Sets up Audient sound cards	Ställer in ljudkort från Audient
+Sets up Corsair devices	Ställer in Corsair-enheter
+Sets up Elgato button panels	Ställer in knapppaneler från Elgato
+Sets up Elgato cameras	Ställer in kameror från Elgato
+Sets up Focusrite sound cards	Ställer in ljudkort från Focusrite
+Sets up Logitech mice and keyboards	Ställer in möss och tangentbord från Logitech
+Sets up NZXT devices	Ställer in NZXT-enheter
+Sets up YubiKeys	Ställer in YubiKey-nycklar
+Sets up mechanical keyboards	Ställer in mekaniska tangentbord
+Sets up servers from files	Ställer in servrar från filer
+Settings	Inställningar
+Settings for Logitech G devices	Inställningar för Logitech G-enheter
+Settings for Razer devices	Inställningar för Razer-enheter
+Settings for SteelSeries devices	Inställningar för SteelSeries-enheter
+Settings for each game, and background apps pause while you play	Inställningar för varje spel, och bakgrundsappar pausas medan du spelar
+Settings, removed apps and apps from the catalogue	Inställningar, borttagna appar och appar från katalogen
+Setup packages of updates already installed.	Installationspaket för uppdateringar som redan är installerade.
+Shader cache	Shadercache
+Shared whiteboard	Delad whiteboard
+Shares a folder as a web page	Delar en mapp som webbsida
+Sharp	Skarp
+Shell Launcher	Shell Launcher
+Shell that works with tables	Skal som arbetar med tabeller
+Short examples for commands	Korta exempel på kommandon
+Shortcuts	Genvägar
+Show in folder	Visa i mapp
+Shows Linux windows on Windows	Visar Linux-fönster i Windows
+Shows a summary of a Git project	Visar en översikt av ett Git-projekt
+Shows and blocks each program's connections	Visar och blockerar varje programs anslutningar
+Shows and controls an Android phone	Visar och styr en Android-telefon
+Shows phone notifications	Visar telefonens aviseringar
+Shows the codes of a YubiKey	Visar koderna från en YubiKey
+Shows the details of media files	Visar detaljer om mediefiler
+Shows the difference between two files	Visar skillnaden mellan två filer
+Shows the night sky	Visar stjärnhimlen
+Shows the web traffic of apps	Visar apparnas webbtrafik
+Shows web pages inside programs	Visar webbsidor inuti program
+Shows what caused a blue screen	Visar vad som orsakade en blåskärm
+Shows what fills the disk	Visar vad som fyller disken
+Shows what fills the disk in seconds	Visar på några sekunder vad som fyller disken
+Shows what keeps a file locked	Visar vad som håller en fil låst
+Shows where a slow or stuttering connection comes from. If your router already loses packets, the problem is at home and not at your provider.	Visar varifrån en långsam eller hackig anslutning kommer. Om din router redan tappar paket finns problemet hemma och inte hos leverantören.
+Shows which app uses the network	Visar vilken app som använder nätverket
+Shows which folder is big	Visar vilken mapp som är stor
+Shrinks PNG images	Krymper PNG-bilder
+Shrinks image files	Krymper bildfiler
+Side effect	Bieffekt
+Side panel and built-in ad blocker	Sidopanel och inbyggd annonsblockerare
+Sign out and back in for some of these.	Logga ut och in igen för några av dem.
+Sign-in part for old company programs.	Inloggningsdel för gamla företagsprogram.
+Simple TCP/IP services	Enkla TCP/IP-tjänster
+Simple audio recording	Enkel ljudinspelning
+Simple browser that blocks trackers	Enkel webbläsare som blockerar spårare
+Simple image editor with layers	Enkel bildredigerare med lager
+Simple notes on all your devices	Enkla anteckningar på alla dina enheter
+Simple sound editor	Enkel ljudredigerare
+Simple video editor	Enkel videoredigerare
+Sites load a little slower the first time.	Webbplatser laddas lite långsammare första gången.
+Sites start opening sooner with a server that answers quickly. Downloads and ping in games stay the same.	Med en server som svarar snabbt börjar webbplatser öppnas tidigare. Nedladdningar och ping i spel är oförändrade.
+Size	Storlek
+Skip the privacy questions	Hoppa över sekretessfrågorna
+Skip this version	Hoppa över den här versionen
+Skipped	Överhoppad
+Skips the TPM, Secure Boot and memory checks. Microsoft doesn't promise updates for such PCs.	Hoppar över kontrollerna av TPM, Säker start och minne. Microsoft lovar inga uppdateringar för sådana datorer.
+Small Kubernetes on your PC	Litet Kubernetes på din dator
+Small and simple browser	Liten och enkel webbläsare
+Small helpers for developers	Små hjälpmedel för utvecklare
+Small mods for Windows itself	Små ändringar av själva Windows
+Small, plain video player	Liten och enkel videospelare
+Smooth	Mjuk
+Snapping, shaking and Alt+Tab	Fästning, skakning och Alt+Tab
+Snipping Tool	Skärmklippverktyget
+Some features need a restart, you're told if so.	Vissa funktioner kräver en omstart, i så fall får du veta det.
+Some games with anti-cheat want it on.	Vissa spel med antifusk vill ha det på.
+Some old company programs need it.	Vissa gamla företagsprogram behöver det.
+Something it depends on couldn't be installed.	Något det är beroende av kunde inte installeras.
+Something went wrong	Något gick fel
+Sorts and previews fonts	Sorterar och förhandsvisar typsnitt
+Sorts large photo collections	Sorterar stora fotosamlingar
+Sound	Ljud
+Sound Recorder	Ljudinspelaren
+Sound enhancer with an equaliser	Förbättrar ljudet med equalizer
+Sound library some games ask for	Ljudbibliotek som vissa spel kräver
+Sound recording and editing	Inspelning och redigering av ljud
+Source	Källa
+Space bar previews a file	Mellanslag förhandsvisar en fil
+Speeds up	Snabbar upp
+Splits and joins PDFs	Delar och slår ihop PDF-filer
+Splits the terminal into panes	Delar terminalen i rutor
+Sports	Sport
+Standard and scientific calculator	Vanlig och vetenskaplig kalkylator
+Start	Start
+Start and search	Start och sökning
+Start menu layout and where search looks	Start-menyns layout och var sökningen letar
+Start menu shortcut	Genväg på Start-menyn
+Start over	Börja om
+Start over?	Börja om?
+Starting	Startar
+Starting {0} {1}	Startar {0} {1}
+Starts a service that listens on port 80.	Startar en tjänst som lyssnar på port 80.
+Starts the Windows time service and gets the time from its server right away.	Startar Windows tidstjänst och hämtar tiden från dess server direkt.
+Starts the game the same way, without opening RustDebloat.	Startar spelet på samma sätt, utan att öppna RustDebloat.
+Starts with Windows	Startar med Windows
+Startup	Autostart
+Startup and sign-in	Start och inloggning
+Startup entry	Autostartpost
+Startup folder	Autostartmapp
+Startup impact	Startpåverkan
+Startup impact is up to date	Startpåverkan är uppdaterad
+Startup time	Starttid
+Startup, services and permissions	Autostart, tjänster och behörigheter
+Startup, sleep, disk and remote access	Start, viloläge, disk och fjärråtkomst
+Status	Status
+Steadies video with gyro data	Stabiliserar video med gyrodata
+Steam game	Steam-spel
+Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steams avinstallationsprogram tar också bort det {0} installerade spelet. Sparfiler som inte finns i molnet försvinner med det.|Steams avinstallationsprogram tar också bort de {0} installerade spelen. Sparfiler som inte finns i molnet försvinner med dem.
+Sticky Notes	Fästisar
+Stop after this one	Stoppa efter den här
+Stop protecting	Sluta skydda
+Stop waiting	Sluta vänta
+Stopping after this one	Stoppar efter den här
+Stops the print service, deletes the waiting documents and starts it again.	Stoppar utskriftstjänsten, tar bort dokumenten som väntar och startar den igen.
+Stops the update services, sets the download folder and the signature folder aside, then starts the services again. Windows builds both folders anew.	Stoppar uppdateringstjänsterna, lägger undan nedladdningsmappen och signaturmappen och startar sedan tjänsterna igen. Windows skapar båda mapparna på nytt.
+Store	Store
+Store app	Store-app
+Store apps	Store-appar
+Streams games from another PC	Strömmar spel från en annan dator
+Streams music	Strömmar musik
+Streams music from free sources	Strömmar musik från kostnadsfria källor
+Streams music in high quality	Strömmar musik i hög kvalitet
+Streams your own films at home	Strömmar dina egna filmer hemma
+Strong	Stark
+Studio tool for 2D animation	Studioverktyg för 2D-animering
+Subversion in the right-click menu	Subversion i högerklicksmenyn
+Suggested for removal	Föreslås för borttagning
+Suggested for this PC	Förslag för den här datorn
+Suggestions for this PC, picked from its hardware and what you use	Förslag för den här datorn, valda efter dess maskinvara och vad du använder
+Surface device settings	Inställningar för Surface-enheter
+Switches between Node.js versions	Växlar mellan Node.js-versioner
+Switches between tool versions	Växlar mellan verktygsversioner
+Switches light and dark by the hour	Växlar ljust och mörkt efter klockan
+Switches speakers with a shortcut	Byter högtalare med ett kortkommando
+Synchronise the clock	Synkronisera klockan
+Syncs files with a company server. No use at home.	Synkroniserar filer med en företagsserver. Ingen nytta hemma.
+Syncs folders between devices without a cloud	Synkar mappar mellan enheter utan moln
+Syncs with your own server	Synkar med din egen server
+Sysmon	Sysmon
+System	System
+System Information	Systeminformation
+System files that have been replaced. Uses DISM, takes 5 to 20 minutes.	Systemfiler som har ersatts. Använder DISM, tar 5 till 20 minuter.
+System monitor in the terminal	Systemövervakning i terminalen
+System properties	Systemegenskaper
+System registry	Systemregister
+System registry, 32-bit	Systemregister, 32-bitars
+TFTP client	TFTP-klient
+Tabs live in a side bar with spaces	Flikarna ligger i ett sidofält med utrymmen
+Tabs, panels and shortcuts are all adjustable	Flikar, paneler och genvägar går alla att anpassa
+Takes	Tar
+Takes about a minute. Last one: {0}	Tar ungefär en minut. Senast: {0}
+Takes about a minute. Settings can be undone without it.	Tar ungefär en minut. Inställningar kan ångras utan den.
+Takes effect	Börjar gälla
+Task Manager with far more detail	Aktivitetshanterare med mycket mer detaljer
+Task automation	Aktivitetsautomatisering
+Taskbar	Aktivitetsfältet
+Taskbar buttons, windows and notifications	Aktivitetsfältets knappar, fönster och aviseringar
+Taskbar shortcut	Genväg i aktivitetsfältet
+Taskbar, Start and window switcher in Rust	Aktivitetsfält, Start och fönsterväxlare i Rust
+Taskbars and wallpapers for several monitors	Aktivitetsfält och bakgrunder för flera bildskärmar
+Tasks for teams	Uppgifter för team
+Teaches programming to children	Lär barn att programmera
+Team chat sorted by topic	Teamchatt sorterad efter ämne
+Team chat you can host yourself	Teamchatt du kan köra själv
+Teams (personal)	Teams (personligt)
+Technical details	Teknisk information
+Telegram client with extra options	Telegram-klient med extra alternativ
+Tells you if a Windows update turns something back on.	Talar om för dig om en Windows-uppdatering slår på något igen.
+Telnet client	Telnet-klient
+Temperatures, fans and voltages	Temperaturer, fläktar och spänningar
+Temperatures, voltages and fans	Temperaturer, spänningar och fläktar
+Temporary files	Temporära filer
+Terminal and files over SSH	Terminal och filer via SSH
+Terminal drawn by the graphics card	Terminal som ritas av grafikkortet
+Terminal editor that works without setup	Terminalredigerare som fungerar utan inställning
+Terminal with AI and blocks	Terminal med AI och block
+Terminal with add-ons	Terminal med tillägg
+Terminal with tabs	Terminal med flikar
+Terminal with tabs and SSH	Terminal med flikar och SSH
+Terminal with tabs and splits	Terminal med flikar och delning
+Tessellation	Tessellering
+Test	Testa
+Test again	Testa igen
+Tests stability under full load	Testar stabiliteten under full last
+Tests the graphics card under full load	Testar grafikkortet under full last
+Tests web APIs	Testar webb-API:er
+Tests web APIs, works offline	Testar webb-API:er, fungerar offline
+Tests your router, the internet and any address you type	Testar din router, internet och valfri adress som du skriver
+Text and interface size	Storlek på text och gränssnitt
+Text editor	Textredigerare
+Text editor with tabs	Textredigerare med flikar
+Text editor you can reprogram	Textredigerare du kan programmera om
+Texture filtering	Texturfiltrering
+The BIOS of this PC can't be opened from Windows. Use the key shown while it starts.	BIOS på den här datorn kan inte öppnas från Windows. Använd tangenten som visas när den startar.
+The Edge uninstaller stopped with code {0}, Edge is still there.	Edges avinstallationsprogram stoppade med kod {0}, Edge finns kvar.
+The ISO is ready	ISO-filen är klar
+The NVIDIA driver refused the change (code {0}).	NVIDIA-drivrutinen avvisade ändringen (kod {0}).
+The NVIDIA driver wants administrator rights for this.	NVIDIA-drivrutinen kräver administratörsrättigheter för detta.
+The OneDrive uninstaller returned code {0} but OneDrive is still installed.	OneDrives avinstallationsprogram returnerade kod {0} men OneDrive är fortfarande installerat.
+The PC has to restart before this can be installed.	Datorn måste startas om innan detta kan installeras.
+The PC restarts 30 seconds after you confirm. Save your work first.	Datorn startas om 30 sekunder efter att du bekräftat. Spara ditt arbete först.
+The PC restarts in 30 seconds	Datorn startas om inom 30 sekunder
+The WinGet catalogue can't be reached. If it keeps happening, use Reinstall WinGet under Features and repair.	WinGet-katalogen kan inte nås. Om det fortsätter använder du Installera om WinGet under Funktioner och reparation.
+The Windows 10 menu, your own programs and lines you don't need	Menyn från Windows 10, dina egna program och rader du inte behöver
+The Windows image is healthy.	Windows-avbildningen är felfri.
+The Windows image was repaired.	Windows-avbildningen reparerades.
+The administrator part stopped early (code {0}).	Administratörsdelen stoppade i förtid (kod {0}).
+The app loads a little slower the first time.	Appen laddas lite långsammare första gången.
+The base for WSL 2 and Android emulators.	Grunden för WSL 2 och Android-emulatorer.
+The browser itself goes. WebView2 stays, your bookmarks and passwords remain on disk.	Själva webbläsaren försvinner. WebView2 stannar, dina bokmärken och lösenord finns kvar på disken.
+The browser that comes with Windows	Webbläsaren som följer med Windows
+The built-in Remote Desktop stays	Det inbyggda Fjärrskrivbord finns kvar
+The classic music player	Den klassiska musikspelaren
+The commands mount, showmount and nfsadmin.	Kommandona mount, showmount och nfsadmin.
+The disk is full.	Disken är full.
+The download address answered with error {0}.	Nedladdningsadressen svarade med fel {0}.
+The download broke off, error {0}. Check the internet connection.	Nedladdningen bröts, fel {0}. Kontrollera internetanslutningen.
+The download broke off. Check the internet connection.	Nedladdningen bröts. Kontrollera internetanslutningen.
+The downloaded archive couldn't be opened.	Det gick inte att öppna det nedladdade arkivet.
+The downloaded file didn't pass the security check, so it wasn't opened.	Den nedladdade filen klarade inte säkerhetskontrollen, så den öppnades inte.
+The downloaded file isn't the one that was checked, so it wasn't opened. The publisher may have just updated it, try again later.	Den nedladdade filen är inte den som kontrollerades, så den öppnades inte. Utgivaren kan just ha uppdaterat den, försök igen senare.
+The driver goes back to how it was before RustDebloat.	Drivrutinen blir som den var före RustDebloat.
+The driver is set up for speed.	Drivrutinen är inställd för hastighet.
+The driver is set up for the best picture.	Drivrutinen är inställd för bästa bild.
+The driver uses its own values.	Drivrutinen använder sina egna värden.
+The extras in Edge, Chrome, Brave and Firefox	Extrafunktionerna i Edge, Chrome, Brave och Firefox
+The first measurement, from {0}, is replaced by how the PC is now.	Den första mätningen, från {0}, ersätts av hur datorn är nu.
+The first part always works. The rest works when you start the game with Play or the shortcut, and ends when it closes.	Den första delen fungerar alltid. Resten fungerar när du startar spelet med Spela eller genvägen, och upphör när det stängs.
+The folder {0} wasn't created by an administrator. Check inside and delete it.	Mappen {0} skapades inte av en administratör. Titta i den och ta bort den.
+The game goes first when background apps want the processor too.	Spelet går först när bakgrundsappar också vill ha processorn.
+The graphics driver didn't answer.	Grafikdrivrutinen svarade inte.
+The graphics driver refused the change (code {0}).	Grafikdrivrutinen avvisade ändringen (kod {0}).
+The group that DirectPlay belongs to.	Gruppen som DirectPlay tillhör.
+The history is kept, so you can still undo your settings if you install it again.	Historiken sparas, så du kan fortfarande ångra dina inställningar om du installerar det igen.
+The leftover record is damaged	Posten över rester är skadad
+The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Listan töms. Dina inställningar förblir som de är och du kan fortfarande ångra dem på deras egna sidor.
+The list opens by itself in a few seconds.	Listan öppnas av sig själv om några sekunder.
+The most customizable file manager	Den mest anpassningsbara filhanteraren
+The most frames a game may draw per second	Så många bildrutor ett spel får rita per sekund
+The most widely used browser	Den mest använda webbläsaren
+The new ISO file isn't complete.	Den nya ISO-filen är inte fullständig.
+The newest Node.js	Det nyaste Node.js
+The newest release is downloaded from its project page, compared with the checksum there and started.	Den nyaste versionen laddas ned från projektsidan, jämförs med kontrollsumman där och startas.
+The newest versions are installed. Installing means you accept each app's licence terms.	De nyaste versionerna installeras. Genom att installera godkänner du varje apps licensvillkor.
+The old F8 menu, registry backup, restart into the BIOS	Den gamla F8-menyn, registerkopia, omstart till BIOS
+The old page for printers and connected devices	Den gamla sidan för skrivare och anslutna enheter
+The old player from Windows 7. Some games open their videos with it.	Den gamla spelaren från Windows 7. Vissa spel öppnar sina videor med den.
+The old script editor. No longer developed.	Den gamla skriptredigeraren. Utvecklas inte längre.
+The old settings window with every classic page	Det gamla inställningsfönstret med alla klassiska sidor
+The old uninstall list	Den gamla avinstallationslistan
+The open source base of Chrome	Chromes bas med öppen källkod
+The part of the NFS client that connects drives.	Delen av NFS-klienten som ansluter enheter.
+The plan file changed after permission was given, stopped for safety.	Planfilen ändrades efter att behörighet gavs, stoppad av säkerhetsskäl.
+The program is open. Close it and try again.	Programmet är öppet. Stäng det och försök igen.
+The program is open. Close it before removing.	Programmet är öppet. Stäng det innan du tar bort det.
+The program is open. It is skipped unless you close it.	Programmet är öppet. Det hoppas över om du inte stänger det.
+The program no longer appears to be installed.	Programmet verkar inte längre vara installerat.
+The program stays, it just won't start with Windows.	Programmet finns kvar, det startar bara inte med Windows.
+The publisher took this version down and WinGet doesn't know the new one yet. Try again in a few days.	Utgivaren har dragit tillbaka den här versionen och WinGet känner inte till den nya ännu. Försök igen om några dagar.
+The same as Suggested for this PC on Home	Samma som Förslag för den här datorn på Hem
+The settings you applied stay as they are. To turn them back, undo them in History first.	Inställningarna du tillämpat förblir som de är. Ångra dem i Historik först om du vill ha tillbaka dem.
+The ssh and scp commands for connecting to servers.	Kommandona ssh och scp för att ansluta till servrar.
+The sync app goes. Your OneDrive folder and its files stay.	Synkroniseringsappen försvinner. Din OneDrive-mapp och dess filer finns kvar.
+The uninstaller closed with code {0} but the program is still installed. If you didn't cancel, close the program and try again.	Avinstallationsprogrammet stängdes med kod {0} men programmet är fortfarande installerat. Om du inte avbröt stänger du programmet och försöker igen.
+The uninstaller didn't finish in 10 minutes, it may still be running.	Avinstallationsprogrammet blev inte klart på 10 minuter, det kan fortfarande köras.
+The uninstaller said it was done but Edge is still there.	Avinstallationsprogrammet sa att det var klart men Edge finns kvar.
+The update history list in Settings starts empty. Installed updates stay.	Uppdateringshistoriken i Inställningar börjar tom. Installerade uppdateringar finns kvar.
+The whole folder goes to the Recycle Bin: {0}	Hela mappen hamnar i Papperskorgen: {0}
+Then you pick which of its leftovers to delete.	Sedan väljer du vilka rester som ska tas bort.
+There is no NVIDIA driver on this PC.	Det finns ingen NVIDIA-drivrutin på den här datorn.
+There is no internet connection.	Det finns ingen internetanslutning.
+There is no version of it for this PC.	Det finns ingen version av det för den här datorn.
+There isn't enough memory.	Det finns inte tillräckligt med minne.
+They are answered with no.	De besvaras med nej.
+Things that interrupt games or affect frame rate	Sådant som stör spel eller påverkar bildfrekvensen
+This PC	Den här datorn
+This doesn't bring back removed apps.	Detta tar inte tillbaka borttagna appar.
+This isn't a RustDebloat file.	Det här är inte en RustDebloat-fil.
+This isn't a Windows 10 or 11 install ISO.	Det här är inte en installations-ISO för Windows 10 eller 11.
+This isn't a network backup of RustDebloat.	Det här är inte en nätverkskopia från RustDebloat.
+This isn't a program list of RustDebloat.	Det här är inte en programlista från RustDebloat.
+This name is already in the list.	Namnet finns redan i listan.
+This program can't be added.	Det här programmet kan inte läggas till.
+This wasn't set with RustDebloat, so it stays.	Detta ställdes inte in med RustDebloat, så det finns kvar.
+Thumbnail cache	Miniatyrcache
+Thunderbird with extra fixes	Thunderbird med extra rättningar
+Tiles windows by itself	Lägger fönster sida vid sida av sig själv
+Tiling window manager by shortcut	Fönster sida vid sida med kortkommandon
+Time zone and internet time	Tidszon och internettid
+Timed out	Tiden gick ut
+Tiny and quick PDF reader	Pytteliten och snabb PDF-läsare
+Tips	Tips
+To be deleted from disk	Tas bort från disken
+To-do list	Att göra-lista
+To-do list on all your devices	Att göra-lista på alla dina enheter
+To-do list with time tracking	Att göra-lista med tidmätning
+Tokyo Night	Tokyo Night
+Tomorrow's Chrome, may be unstable	Morgondagens Chrome, kan vara ostabil
+Tools	Verktyg
+Tools: DNS speed, ping, HOSTS file, network backup, program list and Windows ISO	Verktyg: DNS-hastighet, ping, HOSTS-fil, nätverkskopia, programlista och Windows-ISO
+Tor Browser's protection without the Tor network	Tor Browsers skydd utan Tor-nätverket
+Torrent client with add-ons	Torrentklient med tillägg
+Torrent client without ads	Torrentklient utan annonser
+Traffic priorities for server network cards.	Trafikprioriteringar för servernätverkskort.
+Translates selected text and screenshots	Översätter markerad text och skärmbilder
+Translates text	Översätter text
+Translator	Översättare
+Travel	Resor
+Try again	Försök igen
+Tunes laptop processors	Trimmar processorer i bärbara datorer
+Turn off	Stäng av
+Turn off again	Stäng av igen
+Turn off full screen optimisations	Stäng av helskärmsoptimeringar
+Turn off {0}	Stäng av {0}
+Turn off {0} feature|Turn off {0} features	Stäng av {0} funktion|Stäng av {0} funktioner
+Turn off {0} program|Turn off {0} programs	Stäng av {0} program|Stäng av {0} program
+Turn on	Slå på
+Turn on {0}	Slå på {0}
+Turn on {0} feature|Turn on {0} features	Slå på {0} funktion|Slå på {0} funktioner
+Turn on {0} program|Turn on {0} programs	Slå på {0} program|Slå på {0} program
+Turned back on: {0}	Påslaget igen: {0}
+Turning off	Stänger av
+Turning on	Slår på
+Turning the watch off	Stänger av bevakningen
+Turning the watch on	Slår på bevakningen
+Turns in-game chat into text	Gör om spelchatt till text
+Turns off ads and telemetry, nothing you use daily goes missing.	Stänger av annonser och telemetri, inget du använder dagligen försvinner.
+Turns off interruptions, recording and background work during games.	Stänger av avbrott, inspelning och bakgrundsarbete under spel.
+Turns speech into text on your PC	Gör tal till text på din dator
+Twitch chat client	Chattklient för Twitch
+Two-step codes with a backup	Tvåstegskoder med säkerhetskopia
+Type	Typ
+Type a site name, or an address and a name.	Skriv ett webbplatsnamn, eller en adress och ett namn.
+Type the address in numbers, for example 9.9.9.9.	Skriv adressen i siffror, till exempel 9.9.9.9.
+Types long text from a short word	Skriver långa texter från ett kort ord
+Types saved texts for you	Skriver sparade texter åt dig
+Types what you say	Skriver det du säger
+Undo	Ångra
+Undo all	Ångra allt
+Undo {0} setting|Undo {0} settings	Ångra {0} inställning|Ångra {0} inställningar
+Undo: {0}	Ångra: {0}
+Undoing	Ångrar
+Undone	Ångrat
+Unexpected location	Oväntad plats
+Unexpected location, left alone: {0}	Oväntad plats, rördes inte: {0}
+Unexpected uninstall command: {0}	Oväntat avinstallationskommando: {0}
+Unified Write Filter	Unified Write Filter
+Uninstall	Avinstallera
+Uninstall RustDebloat	Avinstallera RustDebloat
+Uninstall apps	Avinstallera appar
+Uninstall {0}	Avinstallera {0}
+Uninstall {0} app|Uninstall {0} apps	Avinstallera {0} app|Avinstallera {0} appar
+Uninstaller	Avinstallationsprogram
+Uninstaller is outside Program Files: {0}	Avinstallationsprogrammet ligger utanför Program Files: {0}
+Uninstaller isn't where expected: {0}	Avinstallationsprogrammet är inte där det förväntas: {0}
+Uninstalling	Avinstallerar
+Unity game engine versions	Versioner av spelmotorn Unity
+Unix and Linux computers print through this PC.	Unix- och Linux-datorer skriver ut via den här datorn.
+Unknown	Okänd
+Unknown cleanup	Okänd rensning
+Unknown program: {0}	Okänt program: {0}
+Unlimited	Obegränsat
+Unselect all	Avmarkera alla
+Unselect leftovers	Avmarkera rester
+Update	Uppdatera
+Update RustDebloat to {0}	Uppdatera RustDebloat till {0}
+Update available	Uppdatering tillgänglig
+Update to {0}	Uppdatera till {0}
+Update watch	Uppdateringsbevakning
+Update {0}	Uppdatera {0}
+Update {0} app|Update {0} apps	Uppdatera {0} app|Uppdatera {0} appar
+Updates	Uppdateringar
+Updates drivers on Dell PCs	Uppdaterar drivrutiner på Dell-datorer
+Updates drivers on Lenovo PCs	Uppdaterar drivrutiner på Lenovo-datorer
+Updates kept to send to other PCs.	Uppdateringar som sparats för att skickas till andra datorer.
+Updating RustDebloat	Uppdaterar RustDebloat
+Updating apps	Uppdaterar appar
+Updating {0}	Uppdaterar {0}
+Use the fast graphics card	Använd det snabba grafikkortet
+Use the same switch, or Undo in History.	Använd samma reglage, eller Ångra i Historik.
+Use this DNS	Använd den här DNS:en
+Used by Git for very large repositories.	Används av Git för mycket stora lagringsplatser.
+Used to load firmware onto routers.	Används för att ladda in firmware i routrar.
+User accounts	Användarkonton
+User registry	Användarregister
+VPN	VPN
+VPN client of AirVPN	VPN-klient från AirVPN
+VPN on your own server	VPN på din egen server
+VPN with a free plan	VPN med kostnadsfri plan
+VPN without an account	VPN utan konto
+VPN without an e-mail address	VPN utan e-postadress
+VS Code without Microsoft telemetry	VS Code utan Microsofts telemetri
+VS Code-based editor with AI	Redigerare med AI baserad på VS Code
+VSync	VSync
+Valorant's anti-cheat. The game may refuse to start if this is off.	Valorants antifusk. Spelet kan vägra starta om det är av.
+Values it changes	Värden som ändras
+Values restored by undo	Värden som återställs vid ångra
+Values that will change	Värden som kommer att ändras
+Vector animation	Vektoranimering
+Vector drawing	Vektorritning
+Version	Version
+Version control	Versionshantering
+Version control that works with Git	Versionshantering som fungerar med Git
+Version {0}	Version {0}
+Version {0}, you have {1}	Version {0}, du har {1}
+Very fast Python package manager	Mycket snabb pakethanterare för Python
+Very fast image viewer	Mycket snabb bildvisare
+Very fast text editor	Mycket snabb textredigerare
+Very large	Mycket stor
+Video	Video
+Video editor	Videoredigerare
+Video meetings	Videomöten
+Video meetings without an account	Videomöten utan konto
+Video player	Videospelare
+Video player driven by the keyboard	Videospelare som styrs med tangentbordet
+Video player that remembers every setting	Videospelare som minns alla inställningar
+Video player with many settings	Videospelare med många inställningar
+Videos	Videor
+Views and edits databases	Visar och redigerar databaser
+Views and sorts almost every image format	Visar och sorterar nästan alla bildformat
+Virtual Machine Platform	Virtual Machine Platform
+Virtual machines from files	Virtuella maskiner från filer
+Virtual machines from the command line	Virtuella maskiner från kommandoraden
+VirtualBox and VMware get slower and some anti-cheats complain.	VirtualBox och VMware blir långsammare och vissa antifuskprogram klagar.
+VirtualBox and VMware get slower while it's on.	VirtualBox och VMware blir långsammare medan det är på.
+Virtualization	Virtualisering
+Voice servers with low delay	Röstservrar med låg fördröjning
+Voice, text and screen sharing with friends	Röst, text och skärmdelning med vänner
+Voicemeeter with the most channels	Voicemeeter med flest kanaler
+Volume for each program from the tray	Volym för varje program från meddelandefältet
+WMIC command	WMIC-kommando
+Waiting	Väntar
+Waiting for the Windows permission prompt	Väntar på Windows behörighetsfråga
+WannaCry spread through this. Turn it off again once you're done.	WannaCry spreds via detta. Stäng av det igen när du är klar.
+Warmer screen colours at night	Varmare skärmfärger på natten
+Watch films in sync with friends	Se film i takt med vänner
+Watch is off	Bevakningen är av
+Watch is on	Bevakningen är på
+Watches the health of drives	Vakar över diskarnas hälsa
+Weather	Väder
+Web server (IIS)	Webbserver (IIS)
+Web-based mail with ads	Webbaserad e-post med annonser
+WebView2 seems to be gone too. If some apps won't open, reinstall it from microsoft.com.	WebView2 verkar också vara borta. Om vissa appar inte öppnas installerar du om det från microsoft.com.
+Webcam app	Webbkameraapp
+What Windows and Microsoft apps collect about you	Vad Windows och Microsofts appar samlar in om dig
+What it does	Vad det gör
+What it's for	Vad det är till för
+What this PC's BIOS is set to, and a restart straight into it	Hur datorns BIOS är inställt, och en omstart direkt till det
+What you pick goes to the Recycle Bin, space is freed once you empty it.	Det du väljer hamnar i Papperskorgen, utrymmet frigörs när du tömmer den.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Det som finns här markeras, tas bort eller ändras aldrig, och rensningen låter mapparna vara. Slå på Skydda i informationen om en app eller inställning för att lägga till den. Ett programs eget avinstallationsprogram känner inte till listan.
+What's new	Nyheter
+When GitHub is busy, you see when to try again and new versions are still found	När GitHub är upptaget ser du när du kan försöka igen och nya versioner hittas ändå
+When and how updates arrive	När och hur uppdateringar kommer
+When removed	När det tas bort
+When turned off	När det stängs av
+When turned on	När det slås på
+Whether frames wait for the screen	Om bildrutor väntar på skärmen
+Whether the card may slow down during a game	Om kortet får sakta ned under ett spel
+Which program uses the CPU, disk and network	Vilket program som använder CPU, disk och nätverk
+While you play	Medan du spelar
+Whiteboard for teaching	Skrivtavla för undervisning
+Whole Windows shell in Rust: taskbar, files, search	Helt Windows-skal i Rust: aktivitetsfält, filer, sökning
+Widget content	Widgetinnehåll
+Widget panel	Widgetpanel
+Widget platform	Widgetplattform
+Widgets	Widgetar
+Wikipedia without internet	Wikipedia utan internet
+Will be applied	Kommer att tillämpas
+Will be cleaned	Kommer att rensas
+Will be installed	Kommer att installeras
+Will be removed	Kommer att tas bort
+Will be removed from startup	Kommer att tas bort från autostart
+Will be turned off	Kommer att stängas av
+Will be turned on	Kommer att slås på
+Will be undone	Kommer att ångras
+Will be updated	Kommer att uppdateras
+Win+G panel and clip recording	Win+G-panelen och klippinspelning
+Win+Shift+S relies on it	Win+Shift+S är beroende av det
+WinGet isn't on this PC	WinGet finns inte på den här datorn
+WinGet isn't on this PC.	WinGet finns inte på den här datorn.
+WinGet stopped with error {0}.	WinGet stoppade med fel {0}.
+WinGet, Microsoft's app catalogue	WinGet, Microsofts appkatalog
+Window for Git	Fönster för Git
+Window for Kubernetes	Fönster för Kubernetes
+Window for MongoDB	Fönster för MongoDB
+Window for MySQL	Fönster för MySQL
+Window for Neovim with smooth scrolling	Fönster för Neovim med mjuk rullning
+Window for PostgreSQL	Fönster för PostgreSQL
+Window for Syncthing	Fönster för Syncthing
+Window for WinGet and other package managers	Fönster för WinGet och andra pakethanterare
+Window for yt-dlp	Fönster för yt-dlp
+Window layouts, colour picker, key remapping	Fönsterlayouter, färgväljare, omkoppling av tangenter
+Windows 10 look	Windows 10-utseende
+Windows 10 or 11 ISO	Windows 10- eller 11-ISO
+Windows Firewall	Windows-brandväggen
+Windows Hypervisor Platform	Windows Hypervisor Platform
+Windows ISO	Windows-ISO
+Windows Identity Foundation 3.5	Windows Identity Foundation 3.5
+Windows Media Player Legacy	Windows Media Player (äldre)
+Windows Sandbox	Windows Sandbox
+Windows Subsystem for Linux (WSL)	Windows-undersystem för Linux (WSL)
+Windows couldn't download the files it needs. Check the internet connection and that Windows Update isn't turned off.	Windows kunde inte ladda ned filerna det behöver. Kontrollera internetanslutningen och att Windows Update inte är avstängt.
+Windows couldn't open this ISO file.	Windows kunde inte öppna den här ISO-filen.
+Windows default: {0}	Windows-standard: {0}
+Windows didn't accept the change	Windows accepterade inte ändringen
+Windows didn't list its features.	Windows listade inte sina funktioner.
+Windows didn't remove it	Windows tog inte bort det
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows talade inte om var dina personliga mappar finns, så inget togs bort.
+Windows doesn't allow this account name.	Windows tillåter inte det här kontonamnet.
+Windows doesn't start the game on the power saving one.	Windows startar inte spelet på det strömsnåla kortet.
+Windows feature	Windows-funktion
+Windows forgets the site addresses it remembered and asks for them again.	Windows glömmer webbadresserna det kom ihåg och frågar efter dem igen.
+Windows hasn't measured a sign-in yet. Restart the PC and try again.	Windows har inte mätt någon inloggning ännu. Starta om datorn och försök igen.
+Windows installs with fewer questions and is already set up at the first sign-in.	Windows installeras med färre frågor och är redan inställt vid första inloggningen.
+Windows introduction	Introduktion till Windows
+Windows keeps a copy of the registry in System32\config\RegBack again. Off by default since 2018.	Windows sparar en kopia av registret i System32\config\RegBack igen. Av som standard sedan 2018.
+Windows looks here before it asks DNS. Type a site to block it, or an address and a name.	Windows tittar här innan det frågar DNS. Skriv en webbplats för att blockera den, eller en adress och ett namn.
+Windows may ask for permission again for some of them.	Windows kan be om tillåtelse igen för några av dem.
+Windows may download the files it needs from Windows Update.	Windows kan ladda ned filerna det behöver från Windows Update.
+Windows music and video player	Windows musik- och videospelare
+Windows search reads the text in scanned fax and TIFF files.	Windows-sökningen läser texten i skannade fax och TIFF-filer.
+Windows settings	Windows-inställningar
+Windows startup	Windows-start
+Windows temp folder	Windows tempmapp
+Windows throws the index away and builds it again in the background.	Windows kastar indexet och bygger det igen i bakgrunden.
+Windows troubleshooters use it	Windows felsökare använder det
+Windows turned these back on: {0}.	Windows slog på dessa igen: {0}.
+Windows will ask for permission once.	Windows kommer att be om tillåtelse en gång.
+With side effects	Med bieffekter
+Without it Minecraft and Game Pass games won't open	Utan det öppnas inte Minecraft och Game Pass-spel
+Without it games with Xbox sign-in can't open invites	Utan det kan spel med Xbox-inloggning inte öppna inbjudningar
+Won't work without it: {0}.	Fungerar inte utan det: {0}.
+Word, Excel, PowerPoint, needs a licence	Word, Excel, PowerPoint, kräver licens
+Work Folders	Arbetsmappar
+Work and personal meetings	Möten för arbete och privat
+Works on several Git branches at once	Arbetar med flera Git-grenar samtidigt
+Worth doing before a format or before trying network settings, so you don't have to type them again.	Värt att göra före en ominstallation eller innan du provar nätverksinställningar, så att du slipper skriva in dem igen.
+Write it to a USB drive and start the PC from that drive. Setup erases only the disk you pick there.	Skriv den till en USB-enhet och starta datorn från den. Installationen raderar bara den disk du väljer där.
+Writes change lists from Git	Skriver ändringslistor från Git
+Writes every program start and connection to the event log.	Skriver varje programstart och anslutning till händelseloggen.
+Writes images to USB and SD cards	Skriver avbilder till USB-minnen och SD-kort
+Writes sheet music	Skriver noter
+Writes systems for Raspberry Pi	Skriver system för Raspberry Pi
+Writing for studies and research	Skrivande för studier och forskning
+Written in Rust	Skrivet i Rust
+XMPP chat client	XMPP-chattklient
+XPS Document Writer	XPS Document Writer
+Xbox games are installed: Xbox apps and services stay	Xbox-spel är installerade: Xbox-appar och Xbox-tjänster finns kvar
+Xbox in-game overlay	Xbox-överlägg i spel
+Xbox in-game windows	Xbox-fönster i spel
+Xbox sign-in	Xbox-inloggning
+Xbox speech to text	Xbox tal till text
+Yes	Ja
+You added this game	Du har lagt till det här spelet
+You already have a preset with this name.	Du har redan en förinställning med det namnet.
+You can change it later in Options.	Du kan ändra det senare i Alternativ.
+You can find it in the Start menu. It tells you when a new version is out.	Du hittar det på Start-menyn. Det talar om när en ny version har kommit.
+You cancelled it, or permission wasn't given.	Du avbröt, eller så gavs ingen behörighet.
+You cancelled, the program is still installed.	Du avbröt, programmet är fortfarande installerat.
+You have Xbox games installed, they need this.	Du har Xbox-spel installerade, de behöver detta.
+You have a printer set up, it would stop printing.	Du har en skrivare inställd, den skulle sluta skriva ut.
+You have the newest version.	Du har den nyaste versionen.
+You have {0}. The new one is downloaded from GitHub, compared with the checksum there and opened in place of this one.	Du har {0}. Den nya laddas ned från GitHub, jämförs med kontrollsumman där och öppnas i stället för den här.
+You play games: the gaming settings are in	Du spelar spel: spelinställningarna är med
+You stopped it. The rest wasn't installed.	Du stoppade det. Resten installerades inte.
+You stopped waiting, the uninstaller may still be running.	Du slutade vänta, avinstallationsprogrammet kan fortfarande köras.
+YouTube Music in its own window	YouTube Music i ett eget fönster
+YouTube without ads or an account	YouTube utan annonser eller konto
+Your DNS	Din DNS
+Your HOSTS file is a very long list. Edit it in Notepad instead.	Din HOSTS-fil är en mycket lång lista. Redigera den i Anteckningar i stället.
+Your addresses, DNS, proxy and HOSTS file go into one file. Open it here later to bring them back.	Dina adresser, DNS, proxy och HOSTS-fil läggs i en fil. Öppna den här senare för att få tillbaka dem.
+Your devices in one private network	Dina enheter i ett privat nätverk
+Your files are no longer backed up to the cloud.	Dina filer säkerhetskopieras inte längre till molnet.
+Your files are still there: {0}	Dina filer finns kvar: {0}
+Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Tillverkaren beskriver inget sätt att göra det från Windows. Att tvinga fram det kan ge en dator som inte startar, så RustDebloat läser bara.
+Your own	Dina egna
+Your own film library on every device	Din egen filmsamling på alla enheter
+Your own plan comes back when the game closes.	Ditt eget schema kommer tillbaka när spelet stängs.
+Your own programs in the menu	Dina egna program i menyn
+Your own programs in the right-click menu. In Windows 11 they are under Show more options, unless you use the classic menu.	Dina egna program i högerklicksmenyn. I Windows 11 finns de under Visa fler alternativ, om du inte använder den klassiska menyn.
+Your own shortcuts and small scripts	Egna kortkommandon och små skript
+Your preset, {0}	Din förinställning, {0}
+Your router	Din router
+Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	Mappen {0} ligger i OneDrive. Stoppa först säkerhetskopieringen i OneDrive-inställningarna så att filerna kommer tillbaka till sin plats.
+Zig language	Språket Zig
+Zooms and draws during presentations	Zoomar och ritar under presentationer
+adb and fastboot for Android	adb och fastboot för Android
+already {0}	redan {0}
+and {0} more	och {0} till
+automatic	automatiskt
+checking	kontrollerar
+delayed	fördröjd
+disk cleanup	diskrensning
+driver default	drivrutinens standard
+empty	tom
+example.com, or 192.168.1.5 nas	example.com, eller 192.168.1.5 nas
+high	hög
+jitter {0}	jitter {0}
+low	låg
+manual	manuellt
+measuring	mäter
+medium	medel
+no answer	inget svar
+none	ingen
+not noticeable	märks inte
+not on this PC	finns inte på den här datorn
+not open	inte öppen
+not with this tool	inte med det här verktyget
+off	av
+on	på
+pauses {0} app|pauses {0} apps	pausar {0} app|pausar {0} appar
+since {0}	sedan {0}
+system	system
+the name doesn't match the program, look inside first	namnet matchar inte programmet, titta i mappen först
+this may be the only copy of your data	detta kan vara den enda kopian av dina data
+unreadable	oläsligt
+was {0}	var {0}
+your game saves may be here	dina sparade spel kan finnas här
+{0} (file missing)	{0} (filen saknas)
+{0} GB, {1} stick at {2} MT/s|{0} GB, {1} sticks at {2} MT/s	{0} GB, {1} modul på {2} MT/s|{0} GB, {1} moduler på {2} MT/s
+{0} Windows feature|{0} Windows features	{0} Windows-funktion|{0} Windows-funktioner
+{0} and {1} more	{0} och {1} till
+{0} app installed|{0} apps installed	{0} app installerad|{0} appar installerade
+{0} app to install|{0} apps to install	{0} app att installera|{0} appar att installera
+{0} app to remove|{0} apps to remove	{0} app att ta bort|{0} appar att ta bort
+{0} app to update|{0} apps to update	{0} app att uppdatera|{0} appar att uppdatera
+{0} app uninstalled|{0} apps uninstalled	{0} app avinstallerad|{0} appar avinstallerade
+{0} app updated|{0} apps updated	{0} app uppdaterad|{0} appar uppdaterade
+{0} applied	{0} tillämpade
+{0} apps, {1} on this PC	{0} appar, {1} på den här datorn
+{0} app|{0} apps	{0} app|{0} appar
+{0} can be freed: {1}	{0} kan frigöras: {1}
+{0} can't be removed right now	{0} kan inte tas bort just nu
+{0} change made|{0} changes made	{0} ändring gjord|{0} ändringar gjorda
+{0} change|{0} changes	{0} ändring|{0} ändringar
+{0} cleanup	Rensning av {0}
+{0} document deleted|{0} documents deleted	{0} dokument borttaget|{0} dokument borttagna
+{0} documents a way to change them on its business PCs, but it differs by model, so RustDebloat only reads.	{0} beskriver ett sätt att ändra dem på sina företagsdatorer, men det skiljer sig mellan modeller, så RustDebloat läser bara.
+{0} done, the rest stopped	{0} klara, resten stoppades
+{0} done, {1} failed	{0} klara, {1} misslyckades
+{0} entry|{0} entries	{0} post|{0} poster
+{0} features on	{0} funktioner på
+{0} file couldn't be deleted, another program may be using it.|{0} files couldn't be deleted, another program may be using them.	{0} fil kunde inte tas bort, ett annat program kan använda den.|{0} filer kunde inte tas bort, ett annat program kan använda dem.
+{0} file is only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download it from onedrive.com.|{0} files are only in the cloud and won't open on this PC. First right-click the folder and choose 'Always keep on this device', or download them from onedrive.com.	{0} fil finns bara i molnet och öppnas inte på den här datorn. Högerklicka först på mappen och välj 'Behåll alltid på den här enheten', eller ladda ned den från onedrive.com.|{0} filer finns bara i molnet och öppnas inte på den här datorn. Högerklicka först på mappen och välj 'Behåll alltid på den här enheten', eller ladda ned dem från onedrive.com.
+{0} file type entry|{0} file type entries	{0} filtypspost|{0} filtypsposter
+{0} file|{0} files	{0} fil|{0} filer
+{0} firewall rule|{0} firewall rules	{0} brandväggsregel|{0} brandväggsregler
+{0} free	{0} ledigt
+{0} free of {1}	{0} ledigt av {1}
+{0} freed	{0} frigjort
+{0} freed, {1} files in use were left	{0} frigjort, {1} filer som används lämnades kvar
+{0} game|{0} games	{0} spel|{0} spel
+{0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} har fel som kräver en omstart för att åtgärdas. Kör chkdsk {0} /spotfix som administratör.
+{0} installed	{0} installerade
+{0} is a link, not safe.	{0} är en länk, inte säkert.
+{0} is on your protection list, left alone	{0} finns på din skyddslista, rördes inte
+{0} is protected	{0} är skyddad
+{0} is set up: printing stays on	{0} är inställd: utskrift förblir på
+{0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} objekt borttaget, {1} ligger i Papperskorgen.|{0} objekt borttagna, {1} ligger i Papperskorgen.
+{0} item deleted.|{0} items deleted.	{0} objekt borttaget.|{0} objekt borttagna.
+{0} item selected, {1}|{0} items selected, {1}	{0} objekt markerat, {1}|{0} objekt markerade, {1}
+{0} item selected|{0} items selected	{0} objekt markerat|{0} objekt markerade
+{0} item under 1 MB|{0} items under 1 MB	{0} objekt under 1 MB|{0} objekt under 1 MB
+{0} item|{0} items	{0} objekt|{0} objekt
+{0} left	{0} kvar
+{0} left nothing behind	{0} lämnade inget efter sig
+{0} leftover from the removed programs|{0} leftovers from the removed programs	{0} rest från de borttagna programmen|{0} rester från de borttagna programmen
+{0} leftovers	Rester av {0}
+{0} leftovers: {1}	Rester av {0}: {1}
+{0} line|{0} lines	{0} rad|{0} rader
+{0} may use it too	{0} kan också använda det
+{0} min {1} s	{0} min {1} s
+{0} moved to the Recycle Bin	{0} flyttat till Papperskorgen
+{0} ms	{0} ms
+{0} of {1}	{0} av {1}
+{0} of {1} changed	{0} av {1} ändrade
+{0} older lines aren't shown, they stay in the file.	{0} äldre rader visas inte, de finns kvar i filen.
+{0} on	{0} på
+{0} on, {1} off	{0} på, {1} av
+{0} paused	{0} pausade
+{0} program is missing|{0} programs are missing	{0} program saknas|{0} program saknas
+{0} program turned off|{0} programs turned off	{0} program avstängt|{0} program avstängda
+{0} program turned on|{0} programs turned on	{0} program påslaget|{0} program påslagna
+{0} programs are installed, WinGet can bring back {1} of them. Save the list, then open it after a format to install what is missing.	{0} program är installerade, WinGet kan ta tillbaka {1} av dem. Spara listan och öppna den efter en ominstallation för att installera det som saknas.
+{0} programs, was {1}	{0} program, var {1}
+{0} program|{0} programs	{0} program|{0} program
+{0} removed	{0} borttagen
+{0} result|{0} results	{0} resultat|{0} resultat
+{0} s	{0} s
+{0} selected	{0} markerade
+{0} setting applied|{0} settings applied	{0} inställning tillämpad|{0} inställningar tillämpade
+{0} setting can be set up for speed|{0} settings can be set up for speed	{0} inställning kan ställas in för hastighet|{0} inställningar kan ställas in för hastighet
+{0} setting on|{0} settings on	{0} inställning på|{0} inställningar på
+{0} setting undone|{0} settings undone	{0} inställning ångrad|{0} inställningar ångrade
+{0} settings, {1} applied	{0} inställningar, {1} tillämpade
+{0} setting|{0} settings	{0} inställning|{0} inställningar
+{0} startup program|{0} startup programs	{0} autostartprogram|{0} autostartprogram
+{0} value changed|{0} values changed	{0} värde ändrat|{0} värden ändrade
+{0} value picked, not applied yet|{0} values picked, not applied yet	{0} värde valt, inte tillämpat ännu|{0} värden valda, inte tillämpade ännu
+{0} was skipped because it is open.	{0} hoppades över eftersom det är öppet.
+{0}% lost	{0} % förlorade
+{0}, in use	{0}, används
+{0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, {1} s CPU-tid och {2} diskanvändning vid senaste inloggningen
+{0}. It goes to Home, next to the ready ones.	{0}. Den hamnar på Hem, bredvid de färdiga.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Öppna filen efter en ny Windows-installation eller på en annan dator. Du ser allt i den innan det tillämpas.
+{0}. Windows has no measurement for it.	{0}. Windows har ingen mätning för det.
+{0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows visar detta bara för administratörer, tryck på Läs startpåverkan.
+{0}/s	{0}/s
+{0}: couldn't be backed up, left alone. {1}	{0}: kunde inte säkerhetskopieras, rördes inte. {1}
+{0}: done	{0}: klart
+725 apps to install, up from 209, with tabs for design and system tools	725 appar att installera i stället för 209, med flikar för design och systemverktyg
+32 languages, and the setup asks which one you want	32 språk, och installationen frågar vilket du vill ha
+A drive that stops answering no longer keeps the window from opening	En enhet som slutar svara hindrar inte längre fönstret från att öppnas
