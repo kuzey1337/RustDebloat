@@ -5,7 +5,7 @@ $setup = "$PSScriptRoot\dist\RustDebloat-Setup.exe"
 $version = (Get-Item $setup).VersionInfo.ProductVersion
 $page = 'https://github.com/kuzey1337/RustDebloat'
 $id = 'kuzey1337.RustDebloat'
-$schema = '1.28.0'
+$schema = if ($Try) { '1.10.0' } else { '1.28.0' }
 if (-not $Url) {
     $Url = "$page/releases/download/v$version/RustDebloat-Setup.exe"
 }
