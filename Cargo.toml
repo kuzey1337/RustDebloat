@@ -1,6 +1,6 @@
 [package]
 name = "rustdebloat"
-version = "0.7.1"
+version = "0.8.0"
 edition = "2024"
 build = "build.rs"
 
@@ -49,10 +49,11 @@ features = [
     "Win32_System_Variant",
     "Win32_System_Wmi",
     "Win32_UI_Controls",
-    "Win32_UI_Controls_Dialogs",
+
     "Win32_UI_HiDpi",
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
     "Win32_UI_WindowsAndMessaging",
 ]
 

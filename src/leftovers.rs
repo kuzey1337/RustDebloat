@@ -2,7 +2,7 @@ use crate::common::*;
 use crate::installed::{self, Installed, RootKey, generic_folder};
 use crate::programs::{APPROVED, Env, RUN, UNINSTALL, inside};
 use crate::reg::{DWORD, Key, SZ};
-use crate::{c, cf, cleanup, icon};
+use crate::{c, cf, cleanup, guard, icon};
 use serde_json::{Value, json};
 use std::os::windows::fs::MetadataExt;
 use std::path::{Component, Path, PathBuf};
@@ -116,7 +116,29 @@ impl Leftover {
 pub struct Limits {
     top: Vec<String>,
     inner: Vec<String>,
+    users: Vec<String>,
+    profile: Vec<String>,
+    blind: bool,
 }
+
+const PERSONAL: [&str; 16] = [
+    "documents",
+    "my documents",
+    "downloads",
+    "desktop",
+    "pictures",
+    "music",
+    "videos",
+    "saved games",
+    "favorites",
+    "contacts",
+    "links",
+    "searches",
+    "3d objects",
+    "dropbox",
+    "google drive",
+    "icloud drive",
+];
 
 fn lower(y: &Path) -> String {
     y.to_string_lossy().trim_end_matches('\\').to_lowercase()
@@ -170,14 +192,36 @@ impl Limits {
                     .collect(),
             ]
             .concat()),
+            users: l([&o.profile, &top(&o.common_desktop)]
+                .iter()
+                .map(|y| top(y))
+                .filter(|y| y.parent().is_some())
+                .collect()),
+            profile: l(vec![o.profile.clone()]),
+            blind: o.personal_known().is_err(),
         }
+    }
+    pub fn deletable(&self, y: &Path) -> bool {
+        self.safe(y) && !guard::touches(y)
+    }
+    fn belongs_to_someone(&self, k: &str) -> bool {
+        let inside = |s: &String| k.strip_prefix(&format!("{s}\\"));
+        let personal = |l: &str| {
+            let name = l.split('\\').next().unwrap_or_default();
+            match name {
+                "appdata" => l.split('\\').count() < 3,
+                _ => PERSONAL.contains(&name) || name.starts_with("onedrive"),
+            }
+        };
+        self.profile.iter().filter_map(inside).any(personal)
+            || self.users.iter().filter_map(inside).any(|l| l.split_once('\\').is_none_or(|x| personal(x.1)))
     }
     pub fn safe(&self, y: &Path) -> bool {
         let clean = y.is_absolute()
             && y.components().all(|p| !matches!(p, Component::ParentDir | Component::CurDir))
             && !y.to_string_lossy().starts_with(r"\\");
 
-        if !clean || std::fs::symlink_metadata(y).is_ok_and(|m| m.file_attributes() & 0x400 != 0) {
+        if self.blind || !clean || std::fs::symlink_metadata(y).is_ok_and(|m| m.file_attributes() & 0x400 != 0) {
             return false;
         }
         [Some(lower(y)), long(y)].into_iter().flatten().all(|k| {
@@ -189,6 +233,7 @@ impl Limits {
             let part = k.split('\\').filter(|p| !p.is_empty()).count();
             part >= 2
                 && !system
+                && !self.belongs_to_someone(&k)
                 && !self.top.iter().chain(&self.inner).any(|s| *s == k || s.starts_with(&format!("{k}\\")))
                 && !self.inner.iter().any(|s| k.starts_with(&format!("{s}\\")))
         })
@@ -564,7 +609,7 @@ pub fn lookup(trace: &Trace, o: &Env) -> Vec<Leftover> {
 
     let mut folder = |y: PathBuf, kind: &str, doubt: Option<String>| {
         if !y.is_dir()
-            || !limits.safe(&y)
+            || !limits.deletable(&y)
             || is_others(&y)
             || l.iter().any(|a| matches!(&a.what, What::Folder(k) if lower(k) == lower(&y)))
         {
@@ -963,6 +1008,9 @@ pub fn delete_chosen(v: &Value, o: &Env, notify: Notify) {
 
 pub fn delete(trace: &Trace, l: &[Leftover], o: &Env, notify: Notify) {
     notify('B', "leftovers", &cf!("Deleting {0} leftovers", trace.name));
+    if let Err(e) = o.personal_known() {
+        return notify('H', "leftovers", &e);
+    }
     let limits = Limits::new(o);
     let mut remaining: Vec<String> = vec![];
     let (mut bytes, mut count) = (0, 0);
@@ -983,7 +1031,7 @@ pub fn delete(trace: &Trace, l: &[Leftover], o: &Env, notify: Notify) {
             continue;
         }
         let r = match &a.what {
-            What::Folder(y) if !limits.safe(y) => Err(c!("Unexpected location").to_string()),
+            What::Folder(y) if !limits.deletable(y) => Err(c!("Unexpected location").to_string()),
             What::Folder(y) | What::Shortcut(y) => {
                 file.push(y.clone());
                 continue;
@@ -1074,7 +1122,7 @@ fn prune_empty_parents(y: &Path, limits: &Limits) {
     let Some(u) = y.parent() else { return };
     let in_menu = |k: &str| k.contains("\\start menu\\programs\\") && !k.ends_with("\\startup");
     let known = u.parent().is_some_and(|k| limits.top.contains(&lower(k)));
-    if in_menu(&lower(u)) || known && limits.safe(u) {
+    if in_menu(&lower(u)) || known && limits.deletable(u) {
         let _ = std::fs::remove_dir(u);
     }
 }

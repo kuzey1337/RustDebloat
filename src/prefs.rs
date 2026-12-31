@@ -1,11 +1,14 @@
+use crate::journal::BACK;
 use crate::reg::{Key, RegValue};
-use crate::{lang, legacy, theme};
+use crate::{guard, lang, legacy, theme};
 
 #[cfg(not(feature = "selftest"))]
 const PREFS_KEY: &str = "Software\\RustDebloat";
 #[cfg(feature = "selftest")]
 const PREFS_KEY: &str = "Software\\RustDebloatTestPrefs";
 const CLEARED: &str = "ClearedHistory";
+const PROTECTED: &str = "Protected";
+const FOLDERS: &str = "ProtectedFolders";
 
 pub const SIZES: [(&str, f32); 3] = [("100", 0.94), ("115", 1.08), ("130", 1.22)];
 
@@ -37,6 +40,9 @@ pub struct Prefs {
     pub animations: Option<bool>,
     pub updates: bool,
     pub cleared: Vec<String>,
+    pub only_me: bool,
+    pub protected: Vec<(String, String)>,
+    pub folders: Vec<String>,
 }
 
 impl Default for Prefs {
@@ -48,6 +54,9 @@ impl Default for Prefs {
             animations: None,
             updates: true,
             cleared: vec![],
+            only_me: false,
+            protected: vec![],
+            folders: vec![],
         }
     }
 }
@@ -60,6 +69,12 @@ impl Prefs {
             |name: &str| k.as_ref().and_then(|k| k.s(name).or_else(|| legacy::preference(k, name))).unwrap_or_default();
         lang::select(lang::locate(&s("Language")).unwrap_or_else(lang::system_lang));
         theme::select(theme::THEMES.iter().position(|t| t.id == s("Theme")).unwrap_or(0));
+        let rows = |name: &str| -> Vec<String> {
+            let value = k.as_ref().and_then(|k| k.value(name).ok().flatten());
+            value.map(|v| v.rows()).unwrap_or_default()
+        };
+        let folders = rows(FOLDERS);
+        guard::keep(&folders);
         Prefs {
             size: SIZES.iter().position(|b| b.0 == s("Size")).unwrap_or(0),
             restore_point: RESTORE_MODES
@@ -74,14 +89,23 @@ impl Prefs {
                 _ => None,
             },
             updates: s("Updates") != "off",
-            cleared: k
-                .as_ref()
-                .and_then(|k| k.value(CLEARED).ok().flatten())
-                .map(|v| v.rows().iter().map(|s| s.to_string()).collect())
-                .unwrap_or_default(),
+            cleared: rows(CLEARED),
+            only_me: s("RemoveFor") == "me",
+            protected: rows(PROTECTED)
+                .iter()
+                .filter_map(|s| s.split_once('\t'))
+                .map(|(id, name)| (id.into(), name.into()))
+                .collect(),
+            folders,
         }
     }
+    pub fn guards(&self, id: &str) -> bool {
+        let id = id.strip_prefix(BACK).unwrap_or(id);
+        self.protected.iter().any(|p| p.0 == id)
+    }
+
     pub fn write(&self) {
+        guard::keep(&self.folders);
         let Ok(k) = Key::hkcu().make(PREFS_KEY) else { return };
         let restore_point = RESTORE_MODES.iter().find(|n| n.0 == self.restore_point).map(|n| n.1).unwrap_or("ask");
         let size = SIZES[self.size].0;
@@ -95,12 +119,12 @@ impl Prefs {
                 ("LastRestorePoint", &self.last_point),
                 ("Animations", self.animations.map_or("", |on| if on { "on" } else { "off" })),
                 ("Updates", if self.updates { "on" } else { "off" }),
+                ("RemoveFor", if self.only_me { "me" } else { "all" }),
             ],
         );
-        let _ = if self.cleared.is_empty() {
-            k.delete_value(CLEARED)
-        } else {
-            k.write(CLEARED, &RegValue::multi(&self.cleared))
-        };
+        let protected: Vec<String> = self.protected.iter().map(|(id, name)| format!("{id}\t{name}")).collect();
+        for (name, l) in [(CLEARED, &self.cleared), (PROTECTED, &protected), (FOLDERS, &self.folders)] {
+            let _ = if l.is_empty() { k.delete_value(name) } else { k.write(name, &RegValue::multi(l)) };
+        }
     }
 }

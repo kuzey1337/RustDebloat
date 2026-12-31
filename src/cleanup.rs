@@ -1,11 +1,13 @@
 use crate::admin::is_running;
 use crate::common::*;
-use crate::{c, cf, command, lang};
+use crate::programs::{all_known, personal_folders};
+use crate::{c, cf, command, guard, lang};
 use std::ffi::c_void;
 use std::fs::{DirEntry, Metadata};
 use std::os::windows::fs::{MetadataExt, OpenOptionsExt};
 use std::os::windows::io::AsRawHandle;
 use std::path::{Component, Path, PathBuf};
+use std::sync::OnceLock;
 use std::time::{Duration, SystemTime};
 use windows::Win32::Foundation::{FILETIME, HANDLE};
 use windows::Win32::Storage::FileSystem::*;
@@ -252,10 +254,34 @@ fn roaming(y: &str) -> PathBuf {
     folder(&FOLDERID_RoamingAppData).join(y)
 }
 
+fn only_temporary(y: &Path, system: &[PathBuf], personal: &[PathBuf]) -> bool {
+    y.components().count() > 2
+        && !system.iter().chain(personal).any(|k| guard::within(k, y))
+        && !personal.iter().any(|k| guard::within(y, k))
+}
+
+fn temp() -> Vec<PathBuf> {
+    static USUAL: OnceLock<bool> = OnceLock::new();
+    let y = std::env::temp_dir();
+    let usual = USUAL.get_or_init(|| {
+        let system = [
+            FOLDERID_Windows,
+            FOLDERID_ProgramFilesX64,
+            FOLDERID_ProgramFilesX86,
+            FOLDERID_ProgramData,
+            FOLDERID_Profile,
+            FOLDERID_LocalAppData,
+            FOLDERID_RoamingAppData,
+        ];
+        only_temporary(&y, &system.map(|id| folder(&id)), &personal_folders())
+    });
+    if *usual { vec![y] } else { vec![] }
+}
+
 pub fn paths(id: &str) -> Vec<PathBuf> {
     let win = |y: &str| folder(&FOLDERID_Windows).join(y);
     let l = match id {
-        "temp" => vec![std::env::temp_dir()],
+        "temp" => temp(),
         "dump" => vec![
             local("CrashDumps"),
             local("Microsoft\\Windows\\WER\\ReportArchive"),
@@ -410,8 +436,17 @@ fn junction(m: &Metadata) -> bool {
     m.file_attributes() & 0x400 != 0
 }
 
-pub fn walk(root: &Path, file: &mut dyn FnMut(&DirEntry, &Metadata), folder_done: &mut dyn FnMut(&Path, &Metadata)) {
-    if !std::fs::symlink_metadata(root).is_ok_and(|m| m.is_dir() && !junction(&m)) {
+type FileDone<'a> = &'a mut dyn FnMut(&DirEntry, &Metadata);
+type FolderDone<'a> = &'a mut dyn FnMut(&Path, &Metadata);
+
+pub fn walk(root: &Path, file: FileDone, folder_done: FolderDone) {
+    walk_where(root, &|_| true, file, folder_done);
+}
+fn walk_free(root: &Path, file: FileDone, folder_done: FolderDone) {
+    walk_where(root, &|y| !guard::holds(y), file, folder_done);
+}
+fn walk_where(root: &Path, enter: &dyn Fn(&Path) -> bool, file: FileDone, folder_done: FolderDone) {
+    if !std::fs::symlink_metadata(root).is_ok_and(|m| m.is_dir() && !junction(&m)) || !enter(root) {
         return;
     }
     for f in std::fs::read_dir(root).into_iter().flatten().flatten() {
@@ -420,7 +455,7 @@ pub fn walk(root: &Path, file: &mut dyn FnMut(&DirEntry, &Metadata), folder_done
             continue;
         }
         if m.is_dir() {
-            walk(&f.path(), file, folder_done);
+            walk_where(&f.path(), enter, file, folder_done);
             folder_done(&f.path(), &m);
         } else {
             file(&f, &m);
@@ -445,7 +480,7 @@ fn measure(id: &str, y: &Path) -> (u64, usize, Option<SystemTime>) {
     };
     match std::fs::symlink_metadata(y) {
         Ok(m) if m.is_file() && !junction(&m) => add(y.file_name().unwrap_or_default(), &m),
-        Ok(m) if m.is_dir() => walk(y, &mut |f, m| add(&f.file_name(), m), &mut |_, _| {}),
+        Ok(m) if m.is_dir() => walk_free(y, &mut |f, m| add(&f.file_name(), m), &mut |_, _| {}),
         _ => {}
     }
     (b, n, z)
@@ -475,7 +510,7 @@ pub fn content(id: &str) -> Vec<Part> {
             for f in paths(id).iter().flat_map(|k| std::fs::read_dir(k).into_iter().flatten().flatten()) {
                 let Ok(m) = f.metadata() else { continue };
                 let name = f.file_name().to_string_lossy().into_owned();
-                if junction(&m) || equal(&name, "desktop.ini") {
+                if junction(&m) || equal(&name, "desktop.ini") || guard::touches(&f.path()) {
                     continue;
                 }
                 let (size, count, when) = measure(id, &f.path());
@@ -513,6 +548,11 @@ pub fn content(id: &str) -> Vec<Part> {
     }
     l.sort_by_key(|p| std::cmp::Reverse(p.size));
     l
+}
+
+#[cfg(feature = "selftest")]
+pub fn bin_is_readable() -> bool {
+    trash_bins().iter().any(|y| std::fs::read_dir(y).is_ok())
 }
 
 fn trashed_items(k: &Path) -> Vec<Part> {
@@ -568,7 +608,11 @@ impl Ground {
             name.resize(n + 1, 0);
             n = unsafe { GetFinalPathNameByHandleW(h, &mut name, FILE_NAME_NORMALIZED) } as usize;
         }
-        if n == 0 || n >= name.len() || !narrow(&name[..n]).to_lowercase().starts_with(&self.0) {
+        if n == 0 || n >= name.len() {
+            return false;
+        }
+        let name = narrow(&name[..n]);
+        if !name.to_lowercase().starts_with(&self.0) || guard::holds_final(&name) {
             return false;
         }
         let flags = [
@@ -597,7 +641,7 @@ pub struct Deleted {
 pub fn clear_out(k: &Path, fits: &dyn Fn(&DirEntry, &Metadata) -> bool) -> Deleted {
     let mut s = Deleted::default();
     let Some(ground) = Ground::new(k) else { return s };
-    walk(
+    walk_free(
         k,
         &mut |f, m| {
             if fits(f, m) {
@@ -632,6 +676,9 @@ pub fn permitted(id: &str, y: &Path) -> bool {
 
 pub fn delete_path(id: &str, y: &Path) -> Deleted {
     let Ok(m) = std::fs::symlink_metadata(y) else { return Deleted::default() };
+    if guard::holds(y) {
+        return Deleted::default();
+    }
     let name = y.file_name().unwrap_or_default();
     let mut s = Deleted::default();
     let Some(ground) = y.parent().and_then(Ground::new) else { return s };
@@ -691,9 +738,22 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
         "a read-only file and its empty folder are deleted",
     );
     let _ = std::fs::remove_dir(&link);
+
+    let (system, own) = (["C:\\Windows".into(), "C:\\Users\\Me".into()], ["D:\\Files\\Documents".into()]);
+    let fits = |y: &str| only_temporary(Path::new(y), &system, &own);
+    let usual = ["C:\\Users\\Me\\AppData\\Local\\Temp", "C:\\Temp", "D:\\Files\\Temp"];
+    r.check(usual.iter().all(|y| fits(y)), "a usual temporary folder is cleaned");
+    let wrong = ["D:\\", "C:\\Windows", "C:\\Users", "D:\\Files", "D:\\Files\\Documents", "d:\\files\\documents\\tmp"];
+    let open: Vec<_> = wrong.iter().filter(|y| fits(y)).collect();
+    r.check(open.is_empty(), format!("one set to a drive, to Windows or to personal files isn't {open:?}"));
+    r.check(paths("temp") == [std::env::temp_dir()], "the one of this PC is a usual one");
+    r.check(all_known(&personal_folders()).is_ok(), "Windows tells where the personal folders are");
 }
 
 pub fn to_bin(l: &[PathBuf]) -> Res<()> {
+    if let Some(y) = l.iter().find(|y| guard::touches(y)) {
+        return Err(cf!("{0} is on your protection list, left alone", y.display()));
+    }
     let mut g: Vec<u16> = vec![];
     for y in l {
         g.extend(wide(&y.to_string_lossy()));
@@ -721,6 +781,9 @@ pub fn delete(id: &str, l: &[Part], notify: Notify) {
     let Some(o) = locate(id) else { return notify('H', id, c!("Unknown cleanup")) };
     let key_id = format!("cleanup:{id}");
     notify('B', &key_id, &cf!("Cleaning: {0}", lang::translate(o.name)));
+    if let Err(e) = all_known(&personal_folders()) {
+        return notify('H', &key_id, &e);
+    }
     let path: Vec<PathBuf> = l
         .iter()
         .filter(|p| p.program.is_empty() || !is_running(p.program))
@@ -765,6 +828,9 @@ pub fn perform(id: &str, notify: Notify) {
     };
     let key_id = format!("cleanup:{id}");
     notify('B', &key_id, &cf!("Cleaning: {0}", lang::translate(o.name)));
+    if let Err(e) = all_known(&personal_folders()) {
+        return notify('H', &key_id, &e);
+    }
     let r = match id {
         "components" => {
             command::required("dism.exe", "/Online /Cleanup-Image /StartComponentCleanup").map(|_| Deleted::default())

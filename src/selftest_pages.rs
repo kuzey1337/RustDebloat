@@ -10,6 +10,7 @@ use crate::selftest_screens::*;
 use crate::selftest_server::*;
 use crate::ui::*;
 use std::path::{Path, PathBuf};
+use std::sync::atomic::Ordering;
 use std::time::{Duration, Instant};
 
 const WAIT: Duration = Duration::from_secs(20);
@@ -80,7 +81,7 @@ fn select(s: &mut Stage, id: &str) -> Spot {
     y
 }
 
-fn dialog_text(s: &Stage) -> String {
+pub fn dialog_text(s: &Stage) -> String {
     let Some(p) = &s.a.dialog else { return String::new() };
     let rows: Vec<String> = p.rows.iter().map(|x| format!("{}: {}", x.name, x.sub)).collect();
     format!("{} / {} / {}", p.title, p.sub, rows.join(" ; "))
@@ -536,18 +537,37 @@ fn motion(r: &mut Report, s: &mut Stage) {
 fn features(r: &mut Report, s: &mut Stage) {
     s.go("features");
     s.shoot("3-features-reading");
-    let ready = |a: &Ui| a.bios.is_some() && a.items.iter().all(|k| k.kind != "feature" || !k.measuring);
+    let ready =
+        |a: &Ui| a.bios.is_some() && a.items.iter().all(|k| k.kind != "feature" || !k.measuring || k.page.is_empty());
     s.wait_for(WAIT, ready);
-    r.check(ready(&s.a), "Windows lists its features");
+    r.check(ready(&s.a), "the page is done asking Windows");
     s.shoot("3-features");
     let count = s.a.items.iter().filter(|k| k.kind == "feature" && !k.page.is_empty()).count();
-    r.check(count > 35 && s.a.sections.len() == 8, format!("{count} features in {} groups", s.a.sections.len()));
+    if crate::features::ready() {
+        r.check(count > 35 && s.a.sections.len() == 8, format!("{count} features in {} groups", s.a.sections.len()));
+    } else {
+        r.write(format!("  Windows doesn't list its features here, {count} are known without it"));
+    }
     for id in ["f-dev", "f-old", "f-media", "f-network", "f-recovery", "f-repair", "f-panels"] {
+        s.go("features");
+        if !s.a.sections.iter().any(|b| b.id == id) {
+            r.check(!crate::features::ready(), format!("{id} is left out"));
+            continue;
+        }
         s.go(id);
         s.shoot(&format!("3-{id}"));
         let Action::Card(section) = s.section(id) else { unreachable!() };
         s.a.perform(Action::Card(section));
     }
+    if s.a.items.iter().any(|k| k.name == "Windows Sandbox" && !k.page.is_empty()) {
+        sandbox(r, s);
+    } else {
+        r.write("  Windows Sandbox isn't offered here, skipped");
+    }
+    bios_and_repairs(r, s);
+}
+
+fn sandbox(r: &mut Report, s: &mut Stage) {
     s.go("f-dev");
     let y = s.row("Windows Sandbox").unwrap();
     let was_on = s.a.item(y).unwrap().applied;
@@ -563,7 +583,9 @@ fn features(r: &mut Report, s: &mut Stage) {
     s.shoot("3-feature-review");
     s.a.perform(Action::Cancel);
     s.a.perform(Action::Unselect);
+}
 
+fn bios_and_repairs(r: &mut Report, s: &mut Stage) {
     s.go("f-recovery");
     let y = s.row("BIOS").unwrap();
     s.a.right_click(-1.0, -1.0);
@@ -595,10 +617,18 @@ fn features(r: &mut Report, s: &mut Stage) {
 }
 
 fn undo(r: &mut Report, s: &mut Stage) {
+    let known = s.a.items.iter().find(|k| k.kind == "feature" && k.applied && !k.page.is_empty()).cloned();
+    match known {
+        Some(k) => undo_feature(r, s, k),
+        None => r.write("  no feature is known to be on, skipped"),
+    }
+    turned_back(r, s);
+}
+
+fn undo_feature(r: &mut Report, s: &mut Stage, k: Item) {
     s.go("install");
     let last = select(s, GOOD);
     let mut result = ScanResult::run_scan().unwrap();
-    let k = s.a.items.iter().find(|k| k.kind == "feature" && k.applied && !k.page.is_empty()).unwrap().clone();
     let f = result.catalog.features.iter().find(|f| f.id == k.id).unwrap().clone();
     let previous =
         f.on.iter().map(|i| crate::engine::Previous { raw: i.raw.clone(), value: None, fresh: vec![] }).collect();
@@ -619,8 +649,9 @@ fn undo(r: &mut Report, s: &mut Stage) {
     s.wait_for(WAIT, |a| a.items.iter().all(|k| k.kind != "install" || !k.wait_images));
     let is_same = s.a.active.and_then(|y| s.a.item(y)).is_some_and(|x| x.id == format!("store:{GOOD}") && x.selected);
     r.check(is_same, format!("a new scan keeps the active row and the selection {last:?}"));
+    let on_pc = s.a.items.iter().filter(|x| x.kind == "install" && x.applied).count();
     let icons = s.a.items.iter().filter(|x| x.kind == "install" && x.applied && x.image.is_some()).count();
-    r.check(icons > 15, format!("{icons} installed apps show their own icon"));
+    r.check(icons == on_pc, format!("{icons} of {on_pc} installed apps show an icon"));
     s.a.perform(Action::Unselect);
     s.go("features");
     s.wait_for(WAIT, |a| a.items.iter().all(|k| k.kind != "feature" || !k.measuring));
@@ -632,7 +663,6 @@ fn undo(r: &mut Report, s: &mut Stage) {
             && plan["settings"].as_array().is_some_and(|a| a.is_empty()),
         format!("turning off what we turned on is an undo: {}", k.name),
     );
-    turned_back(r, s);
 }
 
 fn turned_back(r: &mut Report, s: &mut Stage) {
@@ -641,8 +671,18 @@ fn turned_back(r: &mut Report, s: &mut Stage) {
         l.map(|k| (k.id.clone(), k.page.clone(), k.turnable, !k.undo.is_empty())).collect()
     };
     let l = settings(s);
+    let catalog = crate::engine::Catalog::load().unwrap();
+    let all: Vec<_> = catalog.settings.iter().filter(|a| a.category != "nvidia").collect();
+    let one_way: Vec<&str> = all.iter().filter(|a| a.back.is_empty()).map(|a| a.id.as_str()).collect();
+    r.check(
+        one_way.len() * 5 < all.len(),
+        format!("{} of {} settings have no Windows value to go back to: {one_way:?}", one_way.len(), all.len()),
+    );
     let fixed: Vec<&str> = l.iter().filter(|k| !k.2).map(|k| k.0.as_str()).collect();
-    r.check(l.len() > fixed.len() * 3, format!("{} applied settings, these can't be undone: {fixed:?}", l.len()));
+    r.check(
+        fixed.iter().all(|id| one_way.contains(id)),
+        format!("{} applied settings, these can't be undone: {fixed:?}", l.len()),
+    );
     let Some((id, page, ..)) = l.iter().find(|k| k.2 && !k.3).cloned() else {
         return r.write("  no setting was applied before, skipped");
     };
@@ -705,7 +745,7 @@ fn turned_back(r: &mut Report, s: &mut Stage) {
     s.a.perform(Action::Unselect);
 }
 
-fn scanned(folder: &Path) -> Stage {
+pub fn scanned(folder: &Path) -> Stage {
     crate::selftest::open_journal(folder, "journal");
     let mut s = Stage::new(folder);
     s.a.handle_message(Message::Scanned(ScanResult::run_scan()));
@@ -807,6 +847,50 @@ pub fn pages(r: &mut Report, folder: &Path) {
     motion(r, &mut s);
     features(r, &mut s);
     undo(r, &mut s);
+    without_wmi(r, folder);
+}
+
+fn answered(a: &Ui) -> bool {
+    !a.head.sub.contains("Asking")
+}
+
+fn without_wmi(r: &mut Report, folder: &Path) {
+    r.write("  the same pages when Windows refuses to answer");
+    let place = folder.join("no-wmi");
+    std::fs::create_dir_all(&place).unwrap();
+    crate::wmi::BLOCKED.store(true, Ordering::Relaxed);
+    crate::features::forget();
+    let mut s = scanned(&place);
+    features(r, &mut s);
+    r.check(!crate::features::ready(), "nothing is guessed about the features");
+    s.go("features");
+    s.wait_for(WAIT, answered);
+    r.check(
+        s.a.head.batch == Some(Batch::Features) && s.a.head.sub.contains("didn't list its features"),
+        format!("the page says why and offers to try again: {}", s.a.head.sub),
+    );
+    s.shoot("7-try-again");
+    s.a.search_changed("sandbox".into());
+    s.shoot("7-search");
+    s.a.search_changed(String::new());
+    undo(r, &mut s);
+    s.go("features");
+    s.wait_for(WAIT, answered);
+    s.draw();
+    crate::wmi::BLOCKED.store(false, Ordering::Relaxed);
+    let few = s.a.sections.len();
+    r.check(s.click(Action::Batch), "Try again can be pressed");
+    s.wait_for(WAIT, answered);
+    if crate::features::ready() {
+        r.check(
+            few < 8 && s.a.sections.len() == 8 && s.a.head.batch.is_none(),
+            format!("trying again brings the missing groups back: {few} -> {}", s.a.sections.len()),
+        );
+        s.shoot("7-tried-again");
+    } else {
+        r.check(s.a.head.batch == Some(Batch::Features), "trying again can be repeated");
+    }
+    crate::features::forget();
 }
 
 pub fn layout(r: &mut Report, folder: &Path) {

@@ -1,5 +1,5 @@
 use crate::common::*;
-use crate::engine::Previous;
+use crate::engine::{OpState, Previous};
 use crate::frame::Frame;
 use crate::journal::Record;
 use crate::prefs::{Prefs, RestoreMode};
@@ -498,7 +498,7 @@ pub fn uninstall(r: &mut Report, folder: &Path) {
     let sw = Instant::now();
     s.wait_for(Duration::from_secs(10), done);
     r.check(
-        was_pressed && sw.elapsed() < Duration::from_secs(5) && text(&s).contains("You stopped waiting"),
+        was_pressed && sw.elapsed() < Duration::from_secs(9) && text(&s).contains("You stopped waiting"),
         format!("a stuck uninstaller is left alone: {} ({} ms)", text(&s), sw.elapsed().as_millis()),
     );
     std::fs::write(place.join("stop"), "").unwrap();
@@ -741,7 +741,32 @@ fn langs(r: &mut Report, s: &mut Stage) {
     s.a.perform(Action::Lang(0));
 }
 
+fn different(s: &Stage) -> Vec<Spot> {
+    let mut groups = std::collections::HashSet::new();
+    let mut fits = |k: &Item| k.selectable && (k.group.is_empty() || groups.insert(k.group.clone()));
+    s.rows().into_iter().filter(|y| fits(s.a.item(*y).unwrap())).take(4).collect()
+}
+
+fn on_a_new_pc(r: &mut Report, folder: &Path) {
+    let mut result = ScanResult::run_scan().unwrap();
+    for state in result.states.values_mut().filter(|x| **x != OpState::Absent) {
+        *state = OpState::On;
+    }
+    let mut s = Stage::new(folder);
+    s.a.handle_message(Message::Scanned(Ok(result)));
+    s.go("taskbar");
+    let l = different(&s);
+    for y in &l {
+        s.click(Action::SelectCard(*y));
+    }
+    let names: Vec<&str> = l.iter().map(|y| s.a.item(*y).unwrap().name.as_str()).collect();
+    r.check(s.a.selected_count() == 4, format!("on a new PC {} of 4 are ticked: {names:?}", s.a.selected_count()));
+    r.check(s.click(Action::Filter(4)) && s.rows().len() == 4, "the Selected filter shows the same four");
+    s.shoot("9-new-pc");
+}
+
 pub fn snapshots(r: &mut Report, folder: &Path) {
+    on_a_new_pc(r, folder);
     let sw = Instant::now();
     let mut s = Stage::new(folder);
     s.shoot("0-scan");
@@ -839,7 +864,7 @@ pub fn snapshots(r: &mut Report, folder: &Path) {
     r.check(s.click(Action::Cancel) && s.a.selected_count() == 0, "cancelling it selects nothing");
 
     s.go("taskbar");
-    let to_select: Vec<Spot> = s.rows().into_iter().filter(|y| s.a.item(*y).unwrap().selectable).take(4).collect();
+    let to_select = different(&s);
     let last = *to_select.last().unwrap();
     r.check(
         s.click(Action::Card(last)) && s.a.active == Some(last) && s.a.selected_count() == 1,

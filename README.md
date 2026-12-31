@@ -29,6 +29,8 @@ irm https://raw.githubusercontent.com/kuzey1337/RustDebloat/main/run.ps1 | iex
 - Sets up NVIDIA for performance or picture quality with one click
 - Shows what slows down your startup and cleans the disk
 - Repairs Windows Update, the network and system files
+- Saves your settings and apps to one file for a fresh Windows install
+- Keeps your own presets and never touches what you protect
 - English, Turkish, German, Spanish and French
 
 ![RustDebloat next to WinUtil, Win11Debloat and Optimizer](docs/comparison.png)

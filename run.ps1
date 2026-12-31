@@ -21,16 +21,32 @@
     if (-not (Test-Path -LiteralPath $exe) -or (Get-FileHash -LiteralPath $exe).Hash -ne $hash) {
         Write-Host "Downloading RustDebloat $($release.tag_name.TrimStart('v'))"
         New-Item -ItemType Directory -Force $folder | Out-Null
-        $new = "$folder\RustDebloat.download"
-        Invoke-WebRequest $file.browser_download_url -OutFile $new -UseBasicParsing
-        if ((Get-FileHash -LiteralPath $new).Hash -ne $hash) {
-            Remove-Item -LiteralPath $new
-            throw 'The download is damaged, try again.'
-        }
+        Get-ChildItem -LiteralPath $folder -Filter 'RustDebloat*.download' |
+            Where-Object { $_.LastWriteTime -lt (Get-Date).AddHours(-1) } |
+            Remove-Item -Force -ErrorAction SilentlyContinue
+        $new = "$folder\RustDebloat-$([Guid]::NewGuid().ToString('N')).download"
         try {
-            Move-Item -LiteralPath $new $exe -Force
-        } catch {
-            Remove-Item -LiteralPath $new
+            Invoke-WebRequest $file.browser_download_url -OutFile $new -UseBasicParsing
+            if ((Get-FileHash -LiteralPath $new).Hash -ne $hash) {
+                throw 'The download is damaged, try again.'
+            }
+            try {
+                if (Test-Path -LiteralPath $exe) {
+                    $spare = 0..8 | ForEach-Object { "$folder\RustDebloat.replaced$(if ($_) { $_ })" } | Where-Object {
+                        Remove-Item -LiteralPath $_ -Force -ErrorAction SilentlyContinue
+                        -not (Test-Path -LiteralPath $_)
+                    } | Select-Object -First 1
+                    Move-Item -LiteralPath $exe $spare
+                }
+                Move-Item -LiteralPath $new $exe
+            } catch {
+                throw 'RustDebloat.exe is in use, so it was not updated. Close it and try again.'
+            }
+        } finally {
+            Remove-Item -LiteralPath $new -Force -ErrorAction SilentlyContinue
+        }
+        if ((Get-FileHash -LiteralPath $exe).Hash -ne $hash) {
+            throw 'RustDebloat.exe changed after the download, so it was not opened. Try again.'
         }
     }
     Start-Process $exe

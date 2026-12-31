@@ -148,6 +148,10 @@ pub fn check(r: &mut crate::selftest::Report) {
     r.write(format!("  active plan {} ({}), {} plans", text(&before), plan_name(&text(&before)), plans().len()));
     r.check(guid(&text(&before)).unwrap() == before && guid("1234").is_err(), "plan ids are read and written alike");
     let ready = duplicate(&before, &trial);
+    if ready.is_err() && ready == done(windows::Win32::Foundation::ERROR_ACCESS_DENIED) {
+        r.check(!plans().contains(&trial) && active().unwrap() == before, "a refused trial plan changes nothing");
+        return r.write("  Windows doesn't allow a trial power plan here, skipped");
+    }
     r.check(ready.is_ok() && plans().contains(&trial), format!("a trial plan is made {ready:?}"));
     let old = read(&trial, USB).unwrap();
     let new = 1 - old.unwrap_or(0).min(1);

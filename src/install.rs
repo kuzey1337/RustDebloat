@@ -812,7 +812,7 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
         .map(|a| a.id.as_str())
         .filter(|id| crate::icon::bundled(id).and_then(crate::icon::picture).is_none())
         .collect();
-    r.check(bare.len() <= 5, format!("every app has its own icon, except {bare:?}"));
+    r.check(bare.is_empty(), format!("every app has an icon, except {bare:?}"));
     r.check(
         crate::icon::ICONS
             .iter()
@@ -855,7 +855,7 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
 #[cfg(feature = "selftest")]
 pub fn addresses(r: &mut crate::selftest::Report) {
     let cat = crate::engine::Catalog::load().unwrap();
-    let exe = real_winget().unwrap();
+    let Some(exe) = real_winget() else { return r.write("  WinGet isn't on this PC, no address was asked") };
     let queue = std::sync::Mutex::new(cat.store.iter().filter(|a| a.github.is_empty()).collect::<Vec<_>>());
     let results = std::sync::Mutex::new(vec![]);
     std::thread::scope(|scope| {

@@ -38,7 +38,7 @@ pub fn io_error(e: std::io::Error) -> String {
 
 pub fn folder(id: &GUID) -> PathBuf {
     unsafe {
-        let Ok(p) = SHGetKnownFolderPath(id, KF_FLAG_DEFAULT, None) else { return PathBuf::new() };
+        let Ok(p) = SHGetKnownFolderPath(id, KF_FLAG_DONT_VERIFY, None) else { return PathBuf::new() };
         let s = p.to_string().unwrap_or_default();
         CoTaskMemFree(Some(p.0 as *const _));
         PathBuf::from(s)

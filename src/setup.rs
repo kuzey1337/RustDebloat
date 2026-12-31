@@ -5,7 +5,7 @@ use crate::reg::{Key, RegValue};
 use crate::render::{Align, Painter, heading, rect};
 use crate::theme::{self, BACKDROP, MUTED, RED, TEXT};
 use crate::ui::Action;
-use crate::{admin, c, cf, command, executor, icon, task, update, window};
+use crate::{admin, c, cf, command, executor, icon, profile, task, update, window};
 use serde_json::json;
 use std::cell::RefCell;
 use std::os::windows::process::CommandExt;
@@ -24,6 +24,7 @@ use windows::core::{HSTRING, Interface, PCWSTR, w};
 
 pub const NAME: &str = "RustDebloat";
 const FILE: &str = "RustDebloat.exe";
+const KIND: &str = "RustDebloat.File";
 const PAGE: &str = "https://github.com/kuzey1337/RustDebloat";
 const DESKTOP: Action = Action::Choose(0);
 pub const WIDTH: f32 = 480.0;
@@ -42,6 +43,7 @@ pub struct Places {
     pub menu: PathBuf,
     pub desktop: PathBuf,
     pub key: String,
+    pub classes: String,
 }
 
 fn same(a: &str, b: &Path) -> bool {
@@ -57,7 +59,17 @@ impl Places {
             menu: folder(&FOLDERID_Programs),
             desktop: folder(&FOLDERID_Desktop),
             key: format!("Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{NAME}"),
+            classes: "Software\\Classes".into(),
         }
+    }
+    fn kind(&self) -> String {
+        format!("{}\\{KIND}", self.classes)
+    }
+    fn extension(&self) -> String {
+        format!("{}\\.{}", self.classes, profile::EXTENSION)
+    }
+    fn opener(&self) -> String {
+        format!("\"{}\" \"%1\"", self.exe().display())
     }
     pub fn exe(&self) -> PathBuf {
         self.home.join(FILE)
@@ -95,6 +107,41 @@ fn link(path: &Path, exe: &Path) -> Res<()> {
     make().map_err(|e: windows::core::Error| e.message())
 }
 
+fn tell_explorer() {
+    unsafe { SHChangeNotify(SHCNE_ASSOCCHANGED, SHCNF_IDLIST, None, None) };
+}
+
+fn associate(p: &Places) -> Res<()> {
+    let icon = format!("\"{}\",0", p.exe().display());
+    for (place, text) in [
+        (p.kind(), c!("RustDebloat file")),
+        (format!("{}\\DefaultIcon", p.kind()), &icon),
+        (format!("{}\\shell\\open\\command", p.kind()), &p.opener()),
+        (p.extension(), KIND),
+    ] {
+        Key::hkcu().make(&place)?.write("", &RegValue::string(1, text))?;
+    }
+    tell_explorer();
+    Ok(())
+}
+
+fn dissociate(p: &Places) -> Res<()> {
+    let root = Key::hkcu();
+    let command = root.look(&format!("{}\\shell\\open\\command", p.kind())).and_then(|k| k.s(""));
+    if !command.is_some_and(|c| equal(&c, &p.opener())) {
+        return Ok(());
+    }
+    root.delete_branch(&p.kind())?;
+    if let Some(k) = root.open_write(&p.extension())?.filter(|k| k.s("").as_deref() == Some(KIND)) {
+        k.delete_value("")?;
+        if k.is_blank() {
+            root.delete_subkey(&p.extension())?;
+        }
+    }
+    tell_explorer();
+    Ok(())
+}
+
 fn register(p: &Places, version: &str) -> Res<()> {
     let exe = p.exe();
     let size = std::fs::metadata(&exe).map(|m| m.len() / 1024).unwrap_or(0);
@@ -113,7 +160,7 @@ fn register(p: &Places, version: &str) -> Res<()> {
     for (name, n) in [("EstimatedSize", size as u32), ("NoModify", 1), ("NoRepair", 1)] {
         k.write(name, &RegValue::dword(n))?;
     }
-    Ok(())
+    associate(p)
 }
 
 pub fn install(p: &Places, from: &Path, desktop: bool) -> Res<()> {
@@ -163,6 +210,7 @@ pub fn remove(p: &Places, process: u32) -> Res<()> {
     for l in p.links().iter().filter(|l| p.is_mine(l)) {
         std::fs::remove_file(l).map_err(io_error)?;
     }
+    dissociate(p)?;
     Key::hkcu().delete_branch(&p.key)?;
     if !p.exe().exists() {
         return Ok(());
@@ -372,8 +420,8 @@ fn size(h: HWND, dpi: u32) -> (i32, i32) {
 pub fn run(step: Step) -> i32 {
     com();
     Prefs::read();
-    match open(step) {
-        Ok(()) => {
+    match open(step, Places::own(), true) {
+        Ok(_) => {
             let mut m = MSG::default();
             unsafe {
                 while GetMessageW(&mut m, None, 0, 0).as_bool() {
@@ -389,7 +437,7 @@ pub fn run(step: Step) -> i32 {
     }
 }
 
-fn open(step: Step) -> windows::core::Result<()> {
+fn open(step: Step, places: Places, shown: bool) -> windows::core::Result<HWND> {
     unsafe {
         let myself: HINSTANCE = GetModuleHandleW(None)?.into();
         let icon = LoadImageW(Some(myself), PCWSTR(1 as *const u16), IMAGE_ICON, 0, 0, LR_SHARED | LR_DEFAULTSIZE)?;
@@ -430,11 +478,13 @@ fn open(step: Step) -> windows::core::Result<()> {
         let a = m.rcWork;
         let (x, y) = ((a.left + a.right - width) / 2, (a.top + a.bottom - height) / 2);
         SetWindowPos(h, None, x, y, width, height, SWP_NOZORDER | SWP_NOACTIVATE)?;
-        let sheet = Sheet::new(Frame::new(Painter::new()?), Places::own(), step);
+        let sheet = Sheet::new(Frame::new(Painter::new()?), places, step);
         W.set(Some(Window { h, sheet, pressed: None }));
-        let _ = ShowWindow(h, SW_SHOW);
-        let _ = SetForegroundWindow(h);
-        Ok(())
+        if shown {
+            let _ = ShowWindow(h, SW_SHOW);
+            let _ = SetForegroundWindow(h);
+        }
+        Ok(h)
     }
 }
 
@@ -454,13 +504,15 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
             if changed == Some(true) {
                 renew(h);
             }
-            let mut t = TRACKMOUSEEVENT {
-                cbSize: size_of::<TRACKMOUSEEVENT>() as u32,
-                dwFlags: TME_LEAVE,
-                hwndTrack: h,
-                dwHoverTime: 0,
-            };
-            let _ = unsafe { TrackMouseEvent(&mut t) };
+            if m == WM_MOUSEMOVE {
+                let mut t = TRACKMOUSEEVENT {
+                    cbSize: size_of::<TRACKMOUSEEVENT>() as u32,
+                    dwFlags: TME_LEAVE,
+                    hwndTrack: h,
+                    dwHoverTime: 0,
+                };
+                let _ = unsafe { TrackMouseEvent(&mut t) };
+            }
         }
         WM_LBUTTONDOWN => {
             with_window(|w| {
@@ -500,6 +552,48 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
 }
 
 #[cfg(feature = "selftest")]
+fn settles(h: HWND) -> usize {
+    let (started, mut m, mut n) = (std::time::Instant::now(), MSG::default(), 0);
+    while started.elapsed().as_millis() < 300 {
+        while started.elapsed().as_millis() < 300 && unsafe { PeekMessageW(&mut m, Some(h), 0, 0, PM_REMOVE) }.as_bool()
+        {
+            n += 1;
+            unsafe { DispatchMessageW(&m) };
+        }
+        std::thread::sleep(std::time::Duration::from_millis(5));
+    }
+    n
+}
+
+#[cfg(feature = "selftest")]
+fn check_window(r: &mut crate::selftest::Report, places: Places) {
+    let h = open(Step::Install, places, false).unwrap();
+    settles(h);
+    let send = |m: u32, w: usize, l: isize| unsafe { SendMessageW(h, m, Some(WPARAM(w)), Some(LPARAM(l))) };
+    for (name, m) in [("the mouse moves over it", WM_MOUSEMOVE), ("the mouse leaves it", WM_MOUSELEAVE)] {
+        send(m, 0, 20 << 16 | 20);
+        let n = settles(h);
+        r.check(n < 10, format!("the window comes to rest after {name}: {n} messages"));
+    }
+    for i in 0..40 {
+        let _ = unsafe { SetWindowPos(h, None, i * 30 - 500, i * 10, 200 + i * 40, 100 + i * 20, SWP_NOACTIVATE) };
+    }
+    let mut small = RECT { left: 10, top: 10, right: 20, bottom: 20 };
+    send(WM_DPICHANGED, 144 << 16 | 144, &raw mut small as isize);
+    let mut now = RECT::default();
+    let _ = unsafe { GetClientRect(h, &mut now) };
+    r.check(
+        now.right == (WIDTH * 1.5) as i32 && now.bottom >= (HEIGHT * 1.5) as i32,
+        format!("it follows the scale of another screen: {}x{}", now.right, now.bottom),
+    );
+    let n = settles(h);
+    r.check(n < 30, format!("it comes to rest after moving and resizing: {n} messages"));
+    let _ = unsafe { DestroyWindow(h) };
+    settles(HWND::default());
+    W.set(None);
+}
+
+#[cfg(feature = "selftest")]
 pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     let at = |name: &str| {
         let f = folder.join(name);
@@ -507,8 +601,15 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
         f
     };
     let key = "Software\\RustDebloatTestSetup".to_string();
-    let places =
-        || Places { home: at("home & co").join(NAME), menu: at("menu"), desktop: at("desktop"), key: key.clone() };
+    let classes = "Software\\RustDebloatTestClasses".to_string();
+    let places = || Places {
+        home: at("home & co").join(NAME),
+        menu: at("menu"),
+        desktop: at("desktop"),
+        key: key.clone(),
+        classes: classes.clone(),
+    };
+    check_window(r, places());
     let names = [("RustDebloat-Setup.exe", true), ("rustdebloat-setup (1).exe", true), (FILE, false)];
     r.check(names.iter().all(|(n, yes)| is_setup(Path::new(n)) == *yes), "only the setup file opens the setup");
 
@@ -554,6 +655,12 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     );
     let command = Key::hkcu().look(&key).and_then(|k| k.s("UninstallString")).unwrap_or_default();
     r.check(command == format!("\"{}\" --uninstall", p.exe().display()), format!("its uninstall command: {command}"));
+    let of = |y: &str| Key::hkcu().look(&format!("{classes}\\{y}")).and_then(|k| k.s("")).unwrap_or_default();
+    let opener = of("RustDebloat.File\\shell\\open\\command");
+    r.check(
+        of(".rustdebloat") == KIND && opener == format!("\"{}\" \"%1\"", p.exe().display()),
+        format!("its files open with it: {opener}"),
+    );
 
     let mut running = std::process::Command::new(p.exe())
         .args(["-n", "30", "127.0.0.1"])
@@ -574,6 +681,8 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     let gone = remove(&p, running.id());
     r.check(gone.is_ok() && !menu.exists() && desktop.exists(), format!("the shortcut goes {gone:?}"));
     r.check(Key::hkcu().look(&key).is_none(), "Windows doesn't list it any more");
+    let empty = Key::hkcu().look(&classes).is_none_or(|k| k.is_blank());
+    r.check(empty, "its files don't point to it any more");
     std::thread::sleep(std::time::Duration::from_millis(1500));
     r.check(p.exe().exists(), "the file waits for the program to close");
     let _ = running.kill();
@@ -588,6 +697,14 @@ pub fn check(r: &mut crate::selftest::Report, folder: &Path) {
     let files = || std::fs::read_dir(&p.home).map(|l| l.count()).unwrap_or(0);
     r.check(wait(&|| files() == 1), "only the file that isn't ours is left");
     let _ = std::fs::remove_file(p.home.join("notes.txt"));
-    let whole = install(&p, &from, false).and_then(|_| remove(&p, running.id()));
+    let other = |k: &str, text: &str| {
+        let _ = Key::hkcu().make(&format!("{classes}\\{k}")).and_then(|k| k.write("", &RegValue::string(1, text)));
+    };
+    let whole = install(&p, &from, false).and_then(|_| {
+        other(".rustdebloat", "Another.App");
+        remove(&p, running.id())
+    });
     r.check(whole.is_ok() && wait(&|| !p.home.exists()), format!("nothing is left of it {whole:?}"));
+    r.check(of(".rustdebloat") == "Another.App", "a choice made for another program stays");
+    let _ = Key::hkcu().delete_branch(&classes);
 }

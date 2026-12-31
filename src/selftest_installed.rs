@@ -11,7 +11,7 @@ use std::rc::Rc;
 use std::time::{Duration, Instant};
 use windows::Win32::System::Com::*;
 use windows::Win32::UI::Shell::{IShellLinkW, ShellLink};
-use windows::core::{HSTRING, Interface};
+use windows::core::{GUID, HSTRING, Interface};
 
 const ROOT: &str = "Software\\RustDebloatTestInstalled";
 
@@ -597,9 +597,9 @@ fn similar(r: &mut Report, folder: &Path) {
         format!("the other edition is untouched: {}", decode(&l)),
     );
 
-    w.file("Portable\\other program.exe");
-    let k = w.install("user", "Single", "Single File", "Portable", "instant");
-    write_shortcut(&w.d.join("me\\Desktop\\Other.lnk"), &w.d.join("Portable\\other program.exe"));
+    w.file("tools\\Portable\\other program.exe");
+    let k = w.install("user", "Single", "Single File", "tools\\Portable", "instant");
+    write_shortcut(&w.d.join("me\\Desktop\\Other.lnk"), &w.d.join("tools\\Portable\\other program.exe"));
     let l = leftovers::lookup(&w.trace(&k), &w.o);
     r.check(
         l.iter().any(|a| a.name.ends_with("Portable") && !a.selected && a.warning)
@@ -742,11 +742,81 @@ fn bounds(r: &mut Report, folder: &Path) {
     ];
     let stuck: Vec<_> = allowed.iter().filter(|y| !s.safe(y)).collect();
     r.check(stuck.is_empty(), format!("program folders are not blocked {stuck:?}"));
+    moved(r);
+    unknown(r, folder);
     let (target, link) = (folder.join("target"), folder.join("link"));
     std::fs::create_dir_all(&target).unwrap();
     let _ = command::run("cmd.exe", &format!("/c mklink /J \"{}\" \"{}\"", link.display(), target.display()), 10, None);
     r.check(link.exists() && !s.safe(&link) && s.safe(&target), "a linked folder is not deleted");
     let _ = std::fs::remove_dir(&link);
+}
+
+fn unknown(r: &mut Report, folder: &Path) {
+    let y = folder.join("unknown\\Trial");
+    std::fs::create_dir_all(&y).unwrap();
+    let trash = |_: &[PathBuf]| -> Res<()> { panic!("something was deleted") };
+    let mut o = Env { trash: Box::new(trash), ..Env::real(None) };
+    r.check(o.personal_known().is_ok() && Limits::new(&o).safe(&y), "with known personal folders cleanup works");
+    o.personal[1] = PathBuf::new();
+    let a = Leftover {
+        what: What::Folder(y.clone()),
+        name: "Trial".into(),
+        sub: String::new(),
+        warning: false,
+        selected: true,
+        size: 0,
+        admin: false,
+    };
+    let mut event = vec![];
+    let trace = Trace { name: "Trial".into(), place: y.clone(), ..Default::default() };
+    leftovers::delete(&trace, &[a], &o, &mut |t, _, m| event.push(format!("{t} {m}")));
+    let stopped = event.len() == 2 && event[1].starts_with("H Windows didn't say");
+    r.check(stopped && y.is_dir(), format!("when one of them is unknown nothing is deleted: {event:?}"));
+    let s = Limits::new(&o);
+    r.check(!s.safe(&y) && !s.safe(Path::new("D:\\Games\\X")), "and no folder counts as safe");
+    r.check(leftovers::lookup(&trace, &o).iter().all(|a| !matches!(a.what, What::Folder(_))), "none is offered either");
+}
+
+fn moved(r: &mut Report) {
+    let mut o = Env::real(None);
+    o.personal = vec!["D:\\Files\\Documents".into()];
+    o.desktop = "D:\\Files\\Desktop".into();
+    let s = Limits::new(&o);
+    let users = o.profile.parent().unwrap().to_path_buf();
+    let own = [
+        "Documents",
+        "Documents\\Game",
+        "Downloads\\x",
+        "Desktop\\x",
+        "Pictures\\x",
+        "Saved Games\\x",
+        "OneDrive\\x",
+        "OneDrive - School\\Documents\\x",
+        "Dropbox\\x",
+    ];
+    let others = [
+        "Somebody",
+        "Somebody\\Documents\\x",
+        "Somebody\\AppData",
+        "Somebody\\AppData\\Local",
+        "Public\\Documents\\x",
+        "Public\\Downloads",
+    ];
+    let mut l: Vec<PathBuf> = own.iter().map(|a| o.profile.join(a)).collect();
+    l.extend(others.iter().map(|a| users.join(a)));
+    l.push("D:\\Files\\Documents\\x".into());
+    let open: Vec<_> = l.iter().filter(|y| s.safe(y)).collect();
+    r.check(open.is_empty(), format!("personal folders stay protected when Windows has them elsewhere {open:?}"));
+    let l = [o.profile.join(".tool"), users.join("Somebody\\AppData\\Local\\Discord")];
+    r.check(l.iter().all(|y| s.safe(y)), "program folders inside a profile are not blocked");
+    o.profile = "D:\\Somebody".into();
+    let s = Limits::new(&o);
+    r.check(
+        s.safe(Path::new("D:\\Steam")) && !s.safe(Path::new("D:\\Somebody\\Music\\x")),
+        "a profile right under a drive doesn't block the whole drive",
+    );
+    let gone = GUID::from_u128(0x2c36c0aa_5812_4b87_bfd0_4cd0dfb19b39);
+    r.check(folder(&gone).is_absolute(), format!("a known folder has a path: {}", folder(&gone).display()));
 }
 
 pub fn look(r: &mut Report) {

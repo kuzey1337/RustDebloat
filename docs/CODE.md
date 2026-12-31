@@ -14,7 +14,7 @@ The results are `dist\RustDebloat.exe` and `dist\RustDebloat-Setup.exe`. They ar
 dist\RustDebloat.SelfTest.exe --selftest engine out
 ```
 
-Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspect`, `uninstall`, `scan`, `snapshots`, `pages`, `install`, `updates`, `setup`, `layout`. Results and screenshots are written to the folder given last. Test builds never ask for administrator rights and never install anything. `addresses` is the only one that goes online: it asks WinGet for the address of every app in the catalogue and checks that it answers.
+Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspect`, `uninstall`, `scan`, `snapshots`, `pages`, `install`, `updates`, `setup`, `layout`, `own`. Results and screenshots are written to the folder given last. Test builds never ask for administrator rights and never install anything. `addresses` is the only one that goes online: it asks WinGet for the address of every app in the catalogue and checks that it answers.
 
 ## Parts
 
@@ -28,12 +28,15 @@ Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspec
 - The setup copies the exe to `%LOCALAPPDATA%\Programs\RustDebloat`, adds shortcuts and an entry in the list of installed apps. Uninstalling removes all of it and keeps the history.
 - `run.ps1` is the PowerShell command. It downloads the exe to `%LOCALAPPDATA%\RustDebloat`, compares its checksum and opens it.
 - Preferences are in `HKCU\Software\RustDebloat`.
+- A `.rustdebloat` file is JSON with the ids of what to apply (`selection`) and what to turn off (`off`). Saving this PC writes the applied settings, changed Windows features, removed apps and the installed apps that are in the catalogue. Opening one only selects, nothing is applied before the review. Your own presets are the same files in `%LOCALAPPDATA%\RustDebloat\presets`.
+- Apps can be removed for everyone or only for you. For everyone also takes them out of the image new accounts are made from.
 - Screen readers can't read the inside of the window.
 
 ## Safety
 
 - Defender, the Store and WebView2 are never removed or turned off. Turning Windows Update off is a separate, risky setting that no preset selects.
 - Downloads are never selected on their own and go to the Recycle Bin.
+- What is on the protection list can't be selected, by hand or by a preset, and the administrator part checks the protected folders again before it deletes anything. A program's own uninstaller doesn't know the list.
 - Leftover folders go to the Recycle Bin, registry keys are exported first.
 - Edge isn't removed if it is the only browser. OneDrive isn't removed while Desktop or Documents are inside it.
 - WinGet gives the address and the SHA-256 of an installer, RustDebloat downloads and checks it, WinGet checks it again and installs it. The two apps that are only on GitHub are compared with the SHA-256 digest GitHub gives, and SmartScreen stays on.
@@ -54,6 +57,7 @@ Test names: `catalog`, `lang`, `engine`, `flow`, `program`, `installed`, `inspec
 | `install.rs`, `download.rs` | App catalogue, WinGet and its error codes, downloads |
 | `update.rs`, `setup.rs` | Updates, setup and uninstall of RustDebloat itself |
 | `cleanup.rs`, `impact.rs` | Disk cleanup, startup impact |
+| `profile.rs`, `guard.rs`, `own.rs` | Setup files and own presets, protected folders, what the window does with them |
 | `ui.rs`, `screens.rs`, `choices.rs`, `deed.rs` | State of the window, how pages are drawn, names of the buttons |
 | `frame.rs`, `render.rs`, `icon.rs` | Buttons, scrolling, text, icons |
 | `window.rs` | The Windows window, mouse and keyboard |

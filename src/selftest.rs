@@ -50,7 +50,11 @@ pub fn run(a: &[String]) -> i32 {
     }));
     let mut r = Report::default();
     lang::select(0);
+    let personal = !crate::leftovers::Limits::new(&crate::programs::Env::real(None)).safe(&folder.join("x"));
     match a[1].as_str() {
+        "installed" | "uninstall" if personal => {
+            r.check(false, "this folder is a personal one, where nothing may be deleted. Give the test another folder")
+        }
         "catalog" => catalog(&mut r),
         "lang" => lang_list(&mut r, &folder),
         "engine" => {
@@ -80,6 +84,7 @@ pub fn run(a: &[String]) -> i32 {
         "install" => crate::selftest_pages::install(&mut r, &folder),
         "updates" => crate::selftest_pages::updates(&mut r, &folder),
         "layout" => crate::selftest_pages::layout(&mut r, &folder),
+        "own" => crate::selftest_own::own(&mut r, &folder),
         _ => r.check(false, "no such test"),
     }
     let last = if r.error == 0 { "RESULT: clean".to_string() } else { format!("RESULT: {} failed", r.error) };
@@ -239,6 +244,8 @@ fn texts() -> Vec<String> {
         include_str!("download.rs"),
         include_str!("setup.rs"),
         include_str!("update.rs"),
+        include_str!("profile.rs"),
+        include_str!("own.rs"),
     ] {
         for mark in ["c!(", "cf!("] {
             for (i, _) in k.match_indices(mark) {
@@ -496,6 +503,7 @@ fn try_cleanup(r: &mut Report, folder: &Path) {
                 "only that item is removed from the bin",
             );
         }
+        None if !cleanup::bin_is_readable() => r.write("  the Recycle Bin can't be read here, skipped"),
         None => r.check(false, "not found in the bin"),
     }
     let mut meta_file = vec![2u8, 0, 0, 0, 0, 0, 0, 0];
@@ -710,7 +718,7 @@ fn engine(r: &mut Report, folder: &Path) {
     );
     fresh!().back("t4");
     r.check(present.n("mode") == Some(2), "a half applied setting can be undone");
-    fresh!().remove_apps(&[json!({ "package": "x';calc;'", "name": "bad" })]);
+    fresh!().remove_apps(&[json!({ "package": "x';calc;'", "name": "bad" })], false);
     r.check(last().starts_with("H ") && last().contains("Invalid"), "a bad package name is rejected");
     drop(present);
     cu.delete_tree(ROOT);
@@ -1103,28 +1111,32 @@ fn flow(r: &mut Report, folder: &Path) {
     r.check(attempt("0", &sid(), "..\\..\\x") == Ok(2), "a job id that escapes its folder is rejected");
 
     let b = windows::Win32::System::Variant::VARIANT::default();
-    let g = task::scheduler().and_then(|s| unsafe { s.GetFolder(&"\\".into()) }).and_then(|f| unsafe {
-        f.RegisterTask(
-            &"RustDebloat Test".into(),
-            &executor::watch_xml(&sid(), "C:\\One & Two\\rustdebloat.exe").into(),
-            1,
-            &b,
-            &b,
-            windows::Win32::System::TaskScheduler::TASK_LOGON_INTERACTIVE_TOKEN,
-            &b,
-        )
-    });
-
-    let valid = match &g {
-        Ok(_) => true,
-        Err(e) => e.code().is_ok(),
-    };
-    r.check(valid, format!("the watch task definition is valid {:?}", g.err()));
+    match task::scheduler().and_then(|s| unsafe { s.GetFolder(&"\\".into()) }) {
+        Ok(f) => {
+            let g = unsafe {
+                f.RegisterTask(
+                    &"RustDebloat Test".into(),
+                    &executor::watch_xml(&sid(), "C:\\One & Two\\rustdebloat.exe").into(),
+                    1,
+                    &b,
+                    &b,
+                    windows::Win32::System::TaskScheduler::TASK_LOGON_INTERACTIVE_TOKEN,
+                    &b,
+                )
+            };
+            let valid = g.as_ref().err().is_none_or(|e| e.code().is_ok());
+            r.check(valid, format!("the watch task definition is valid {:?}", g.err()));
+        }
+        Err(e) => r.write(format!("  Task Scheduler can't be reached here, skipped: {e}")),
+    }
     r.check(task::status("\\RustDebloat Test") == -1, "validation left no task");
 
     let l: Vec<String> = ["Real.App", "Stubborn.App", "Failing.App"].map(String::from).into();
-    std::fs::write(folder.join("removal.ps1"), format!("\u{feff}{}", executor::removal_script(&l, "S-1-5-21-1")))
-        .unwrap();
+    for (name, only_me) in [("removal.ps1", false), ("removal-me.ps1", true)] {
+        let script = executor::removal_script(&l, "S-1-5-21-1", only_me);
+        r.check(script.contains("-AllUsers") != only_me, format!("{name} removes only what was asked for"));
+        std::fs::write(folder.join(name), format!("\u{feff}{script}")).unwrap();
+    }
 }
 
 fn run_scan(r: &mut Report) {

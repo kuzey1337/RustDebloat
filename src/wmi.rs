@@ -6,7 +6,14 @@ use windows::core::{BSTR, HSTRING, Result};
 
 const AUTHN_WINNT: u32 = 10;
 
+#[cfg(feature = "selftest")]
+pub static BLOCKED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+
 fn connect(namespace: &str) -> Result<IWbemServices> {
+    #[cfg(feature = "selftest")]
+    if BLOCKED.load(std::sync::atomic::Ordering::Relaxed) {
+        return Err(windows::Win32::Foundation::E_ACCESSDENIED.into());
+    }
     unsafe {
         let locator: IWbemLocator = CoCreateInstance(&WbemLocator, None, CLSCTX_INPROC_SERVER)?;
         let blank = BSTR::new();

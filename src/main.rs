@@ -12,6 +12,7 @@ mod executor;
 mod features;
 mod firmware;
 mod frame;
+mod guard;
 mod icon;
 mod impact;
 mod install;
@@ -21,9 +22,11 @@ mod lang;
 mod leftovers;
 mod legacy;
 mod nvidia;
+mod own;
 mod panels;
 mod power;
 mod prefs;
+mod profile;
 mod programs;
 mod reg;
 mod render;
@@ -34,6 +37,8 @@ mod screens;
 mod selftest;
 #[cfg(feature = "selftest")]
 mod selftest_installed;
+#[cfg(feature = "selftest")]
+mod selftest_own;
 #[cfg(feature = "selftest")]
 mod selftest_pages;
 #[cfg(feature = "selftest")]
@@ -48,6 +53,7 @@ mod update;
 mod window;
 mod wmi;
 
+use std::path::PathBuf;
 use windows::Win32::System::LibraryLoader::{LOAD_LIBRARY_SEARCH_SYSTEM32, SetDefaultDllDirectories};
 use windows::Win32::System::Threading::{GetCurrentProcess, TerminateProcess};
 
@@ -74,7 +80,7 @@ fn main() {
         Some("install" | "upgrade" | "show" | "list") => selftest_pages::winget(&a),
         s => match setup::asked(&a) {
             Some(step) => setup::run(step),
-            None => run_ui(s == Some("--watch")),
+            None => run_ui(s == Some("--watch"), s.map(PathBuf::from).filter(|y| a.len() == 1 && profile::is_file(y))),
         },
     };
 
@@ -83,16 +89,16 @@ fn main() {
     }
 }
 
-fn run_ui(watch: bool) -> i32 {
+fn run_ui(watch: bool, file: Option<PathBuf>) -> i32 {
     std::panic::set_hook(Box::new(|p| window::error_box(&p.to_string())));
     let prefs = prefs::Prefs::read();
     if !watch {
-        return window::run(None, prefs);
+        return window::run(None, prefs, file);
     }
 
     common::com();
     match scan::ScanResult::run_scan() {
-        Ok(s) if !s.reverted.is_empty() => window::run(Some(s), prefs),
+        Ok(s) if s.reverted.iter().any(|k| !prefs.guards(&k.id)) => window::run(Some(s), prefs, None),
         _ => 0,
     }
 }

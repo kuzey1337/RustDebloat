@@ -1,12 +1,14 @@
 use crate::common::*;
 use crate::frame::Frame;
 use crate::prefs::{Prefs, SIZES, zoom};
-use crate::render::Painter;
+use crate::profile::{self, Wanted};
+use crate::render::{Painter, Rect, rect};
 use crate::scan::ScanResult;
 use crate::screens::{TOP, search_box};
 use crate::ui::*;
 use crate::{c, theme};
 use std::cell::RefCell;
+use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::mpsc::{Receiver, channel};
@@ -14,15 +16,20 @@ use std::time::{Duration, Instant};
 use windows::Win32::Foundation::*;
 use windows::Win32::Graphics::Dwm::*;
 use windows::Win32::Graphics::Gdi::*;
-use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+use windows::Win32::System::Com::{
+    CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree,
+};
 use windows::Win32::System::LibraryLoader::GetModuleHandleW;
-use windows::Win32::UI::Controls::Dialogs::*;
-use windows::Win32::UI::Controls::{EM_SETSEL, MARGINS, WM_MOUSELEAVE};
+use windows::Win32::UI::Controls::{EM_LIMITTEXT, EM_SETSEL, MARGINS, WM_MOUSELEAVE};
 use windows::Win32::UI::HiDpi::*;
 use windows::Win32::UI::Input::KeyboardAndMouse::*;
-use windows::Win32::UI::Shell::{ABM_GETSTATE, ABS_AUTOHIDE, APPBARDATA, SHAppBarMessage};
+use windows::Win32::UI::Shell::Common::COMDLG_FILTERSPEC;
+use windows::Win32::UI::Shell::{
+    ABM_GETSTATE, ABS_AUTOHIDE, APPBARDATA, FOS_FORCEFILESYSTEM, FOS_NOCHANGEDIR, FOS_PICKFOLDERS, FileOpenDialog,
+    FileSaveDialog, IFileDialog, SHAppBarMessage, SIGDN_FILESYSPATH,
+};
 use windows::Win32::UI::WindowsAndMessaging::*;
-use windows::core::{BOOL, HSTRING, PCWSTR, PWSTR, w};
+use windows::core::{BOOL, HSTRING, PCWSTR, w};
 
 const MESSAGE: u32 = WM_APP + 1;
 const HINT_TIMER: usize = 1;
@@ -35,6 +42,8 @@ struct Window {
     has_message: Arc<AtomicBool>,
     scale: f32,
     edit: HWND,
+    name: HWND,
+    name_at: Option<Rect>,
     last_draw: Instant,
     is_scrolling: bool,
     hint_pending: Option<Action>,
@@ -70,7 +79,7 @@ pub fn error_box(m: &str) {
     };
 }
 
-pub fn run(presets: Option<ScanResult>, prefs: Prefs) -> i32 {
+pub fn run(presets: Option<ScanResult>, prefs: Prefs, file: Option<PathBuf>) -> i32 {
     let (tx, inbox) = channel();
     let has_message = Arc::new(AtomicBool::new(false));
     let window_id = Arc::new(std::sync::atomic::AtomicIsize::new(0));
@@ -99,7 +108,7 @@ pub fn run(presets: Option<ScanResult>, prefs: Prefs) -> i32 {
             None => ScanResult::run_scan(),
         }));
     });
-    match build_window(messenger, inbox, has_message, &window_id, prefs) {
+    match build_window(messenger, inbox, has_message, &window_id, prefs, file.as_deref()) {
         Ok(()) => main_loop(),
         Err(e) => {
             error_box(&e.message());
@@ -114,6 +123,7 @@ fn build_window(
     has_message: Arc<AtomicBool>,
     num: &std::sync::atomic::AtomicIsize,
     prefs: Prefs,
+    file: Option<&Path>,
 ) -> windows::core::Result<()> {
     unsafe {
         let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
@@ -171,20 +181,24 @@ fn build_window(
         )?;
         scale = find_scale(h, &prefs, scale);
 
-        let edit = CreateWindowExW(
-            WINDOW_EX_STYLE(0),
-            w!("EDIT"),
-            PCWSTR::null(),
-            WS_CHILD | WINDOW_STYLE(ES_AUTOHSCROLL as u32),
-            0,
-            0,
-            10,
-            10,
-            Some(h),
-            None,
-            Some(myself),
-            None,
-        )?;
+        let field = || {
+            CreateWindowExW(
+                WINDOW_EX_STYLE(0),
+                w!("EDIT"),
+                PCWSTR::null(),
+                WS_CHILD | WINDOW_STYLE(ES_AUTOHSCROLL as u32),
+                0,
+                0,
+                10,
+                10,
+                Some(h),
+                None,
+                Some(myself),
+                None,
+            )
+        };
+        let (edit, name) = (field()?, field()?);
+        SendMessageW(name, EM_LIMITTEXT, Some(WPARAM(profile::LONGEST)), None);
         let mut animation = BOOL(1);
         let _ = SystemParametersInfoW(
             SPI_GETCLIENTAREAANIMATION,
@@ -199,6 +213,9 @@ fn build_window(
             a.ask_release();
         }
         a.frame.c.scale = scale;
+        if let Some(y) = file {
+            a.open_setup(Wanted::read(y));
+        }
 
         if let Ok(x) = inbox.recv_timeout(Duration::from_millis(150)) {
             a.handle_message(x);
@@ -210,6 +227,8 @@ fn build_window(
             has_message,
             scale,
             edit,
+            name,
+            name_at: None,
             last_draw: Instant::now(),
             is_scrolling: false,
             hint_pending: None,
@@ -260,17 +279,20 @@ fn key_down(m: &MSG) -> bool {
     let held = |t: VIRTUAL_KEY| unsafe { GetKeyState(t.0 as i32) } < 0;
     let ctrl = held(VK_CONTROL);
     let use_brush = with_window(|p| {
-        let searching = m.hwnd == p.edit;
-        if searching && !(vk == 9 || vk == 27 || vk == 0x46 && ctrl) {
+        let (searching, naming) = (m.hwnd == p.edit, m.hwnd == p.name);
+        let passed = vk == 9 || vk == 27 || searching && vk == 0x46 && ctrl || naming && vk == 13;
+        if (searching || naming) && !passed {
             return None;
         }
         if searching {
             p.a.frame.focus = Some(Action::Search);
+        } else if naming {
+            p.a.frame.focus = Some(if vk == 13 { Action::Accept } else { Action::Name });
         }
         let r = p.a.key_down(vk, ctrl, held(VK_SHIFT));
 
-        let refocus = searching && r && !p.a.requests.iter().any(|i| matches!(i, Request::FocusSearch));
-        Some((r, refocus, p.h))
+        let stays = p.a.requests.iter().any(|i| matches!(i, Request::FocusSearch | Request::FocusName));
+        Some((r || naming, (searching || naming) && r && !stays, p.h))
     });
     let Some(Some((r, refocus, h))) = use_brush else { return false };
     if refocus {
@@ -311,10 +333,20 @@ fn handle(h: HWND) {
                     let _ = SetFocus(Some(edit));
                     SendMessageW(edit, EM_SETSEL, Some(WPARAM(0)), Some(LPARAM(-1)));
                 }
+                Request::FocusName => {
+                    let name = with_window(|p| p.name).unwrap_or_default();
+                    if IsWindowVisible(name).as_bool() {
+                        let _ = SetFocus(Some(name));
+                    }
+                }
                 Request::OpenFile => {
-                    if let Some(y) = ask_file(h, false) {
-                        let m = std::fs::read_to_string(y).map_err(io_error);
-                        with_window(|p| p.a.load_selection(m));
+                    if let Some(y) = ask_path(h, Ask::Open) {
+                        with_window(|p| p.a.open_setup(Wanted::read(y.as_ref())));
+                    }
+                }
+                Request::PickFolder => {
+                    if let Some(y) = ask_path(h, Ask::Folder) {
+                        with_window(|p| p.a.protect_folder(y));
                     }
                 }
                 Request::Restart => match crate::update::restart() {
@@ -329,11 +361,13 @@ fn handle(h: HWND) {
                     outline_in(h);
                     let _ = InvalidateRect(Some(edit), None, true);
                 }
-                Request::SaveFile(m) => {
-                    if let Some(y) = ask_file(h, true)
-                        && let Err(e) = std::fs::write(y, m)
-                    {
-                        with_window(|p| p.a.message(c!("Couldn't save"), &io_error(e)));
+                Request::SaveFile(name, wanted) => {
+                    if let Some(y) = ask_path(h, Ask::Save(&name)) {
+                        let r = std::fs::write(y, wanted.text()).map_err(io_error);
+                        with_window(|p| match r {
+                            Ok(()) => p.a.saved(&wanted),
+                            Err(e) => p.a.message(c!("Couldn't save"), &e),
+                        });
                     }
                 }
             }
@@ -363,8 +397,54 @@ fn show_edit() {
 }
 
 fn place_edit() {
-    let Some((edit, scale, family)) = with_window(|p| (p.edit, p.scale, p.a.frame.c.font().clone())) else { return };
     let k = search_box();
+    if let Some(edit) = with_window(|p| p.edit) {
+        put_edit(edit, rect(k.x + 36.0, k.y, k.w - 44.0, k.h));
+    }
+    with_window(|p| p.name_at = None);
+}
+
+fn place_name(h: HWND) {
+    let Some((name, wanted, placed, text)) = with_window(|p| {
+        let wanted = p.a.field.filter(|_| p.a.covered());
+        let text = p.a.dialog.as_ref().and_then(|d| d.input.clone()).unwrap_or_default();
+        let ready = !p.is_scrolling || p.name_at.is_some();
+        (p.name, wanted.filter(|_| ready), std::mem::replace(&mut p.name_at, wanted.filter(|_| ready)), text)
+    }) else {
+        return;
+    };
+    let shown = unsafe { IsWindowVisible(name) }.as_bool();
+    match wanted {
+        Some(k) => {
+            if placed != Some(k) {
+                put_edit(name, rect(k.x + 12.0, k.y, k.w - 24.0, k.h));
+            }
+            if !shown {
+                with_window(|p| p.a.native_name = true);
+                unsafe {
+                    let _ = SetWindowTextW(name, &HSTRING::from(text));
+                    let _ = ShowWindow(name, SW_SHOWNA);
+                    let _ = SetFocus(Some(name));
+                }
+                renew(h);
+            }
+        }
+        None if shown => {
+            with_window(|p| p.a.native_name = false);
+            unsafe {
+                if GetFocus() == name {
+                    let _ = SetFocus(Some(h));
+                }
+                let _ = ShowWindow(name, SW_HIDE);
+            }
+            renew(h);
+        }
+        None => {}
+    }
+}
+
+fn put_edit(edit: HWND, k: Rect) {
+    let Some((scale, family)) = with_window(|p| (p.scale, p.a.frame.c.font().clone())) else { return };
     let height = 20.0;
     unsafe {
         let f = CreateFontW(
@@ -389,32 +469,41 @@ fn place_edit() {
             let _ = DeleteObject(HGDIOBJ(old.0 as *mut _));
         }
         let n = |v: f32| (v * scale).round() as i32;
-        let _ = MoveWindow(edit, n(k.x + 36.0), n(k.y + (k.h - height) / 2.0 - 0.5), n(k.w - 44.0), n(height), false);
+        let _ = MoveWindow(edit, n(k.x), n(k.y + (k.h - height) / 2.0 - 0.5), n(k.w), n(height), false);
     }
 }
 
-fn ask_file(h: HWND, save: bool) -> Option<String> {
-    let mut path = [0u16; 2048];
-    if save {
-        let name = wide("rustdebloat-selection.json");
-        path[..name.len()].copy_from_slice(&name);
-    }
-    let filter_no = wide(&format!("{}\0*.json\0\0", c!("RustDebloat selection")));
-    let mut o = OPENFILENAMEW {
-        lStructSize: size_of::<OPENFILENAMEW>() as u32,
-        hwndOwner: h,
-        lpstrFilter: PCWSTR(filter_no.as_ptr()),
-        lpstrFile: PWSTR(path.as_mut_ptr()),
-        nMaxFile: path.len() as u32,
-        lpstrDefExt: w!("json"),
-        Flags: OFN_EXPLORER
-            | OFN_NOCHANGEDIR
-            | OFN_HIDEREADONLY
-            | if save { OFN_OVERWRITEPROMPT } else { OFN_FILEMUSTEXIST },
-        ..Default::default()
+enum Ask<'a> {
+    Open,
+    Save(&'a str),
+    Folder,
+}
+
+fn ask_path(h: HWND, ask: Ask) -> Option<String> {
+    let answer = || unsafe {
+        let kind = if matches!(ask, Ask::Save(_)) { &FileSaveDialog } else { &FileOpenDialog };
+        let d: IFileDialog = CoCreateInstance(kind, None, CLSCTX_INPROC_SERVER)?;
+        let options = d.GetOptions()? | FOS_FORCEFILESYSTEM | FOS_NOCHANGEDIR;
+        if matches!(ask, Ask::Folder) {
+            d.SetOptions(options | FOS_PICKFOLDERS)?;
+        } else {
+            let own = format!("*.{}", profile::EXTENSION);
+            let every = if matches!(ask, Ask::Open) { format!("{own};*.json") } else { own };
+            let (name, every) = (HSTRING::from(c!("RustDebloat file")), HSTRING::from(every));
+            d.SetOptions(options)?;
+            d.SetFileTypes(&[COMDLG_FILTERSPEC { pszName: PCWSTR(name.as_ptr()), pszSpec: PCWSTR(every.as_ptr()) }])?;
+            d.SetDefaultExtension(&HSTRING::from(profile::EXTENSION))?;
+        }
+        if let Ask::Save(name) = ask {
+            d.SetFileName(&HSTRING::from(name))?;
+        }
+        d.Show(Some(h))?;
+        let path = d.GetResult()?.GetDisplayName(SIGDN_FILESYSPATH)?;
+        let text = path.to_hstring();
+        CoTaskMemFree(Some(path.0 as *const _));
+        windows::core::Result::Ok(text.to_string())
     };
-    let r = unsafe { if save { GetSaveFileNameW(&mut o) } else { GetOpenFileNameW(&mut o) } };
-    r.as_bool().then(|| narrow(&path))
+    answer().ok()
 }
 
 impl Window {
@@ -572,6 +661,7 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
                     p.is_scrolling
                 });
                 let _ = EndPaint(h, &s);
+                place_name(h);
                 if is_scrolling == Some(true) {
                     renew(h);
                     let _ = DwmFlush();
@@ -651,7 +741,8 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
         WM_SETCURSOR if l.0 as u32 & 0xFFFF == HTCLIENT => {
             let hand = with_window(|p| {
                 let s = p.a.frame.hot;
-                p.a.frame.regions.iter().any(|b| b.clickable && Some(b.e) == s && s != Some(Action::Search))
+                let typed = matches!(s, Some(Action::Search | Action::Name));
+                p.a.frame.regions.iter().any(|b| b.clickable && Some(b.e) == s && !typed)
             });
             unsafe {
                 SetCursor(LoadCursorW(None, if hand == Some(true) { IDC_HAND } else { IDC_ARROW }).ok());
@@ -727,15 +818,17 @@ unsafe extern "system" fn message(h: HWND, m: u32, w: WPARAM, l: LPARAM) -> LRES
             LRESULT(0)
         }
         WM_COMMAND => {
+            let from = HWND(l.0 as *mut _);
+            let naming = with_window(|p| p.name == from) == Some(true);
             match (w.0 >> 16) as u32 {
                 EN_CHANGE => {
                     let mut b = [0u16; 256];
-                    let n = unsafe { GetWindowTextW(HWND(l.0 as *mut _), &mut b) }.max(0) as usize;
+                    let n = unsafe { GetWindowTextW(from, &mut b) }.max(0) as usize;
                     let s = String::from_utf16_lossy(&b[..n]);
-                    with_window(|p| p.a.search_changed(s));
+                    with_window(|p| if naming { p.a.name_changed(s) } else { p.a.search_changed(s) });
                     renew(h);
                 }
-                EN_SETFOCUS | EN_KILLFOCUS => {
+                EN_SETFOCUS | EN_KILLFOCUS if !naming => {
                     with_window(|p| {
                         p.a.frame.focus_visible = false;
                         p.a.frame.focus = None;

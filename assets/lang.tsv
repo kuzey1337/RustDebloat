@@ -23,11 +23,13 @@ A rule on this PC blocks it.	Bu bilgisayardaki bir kural engelliyor.	Eine Regel 
 A small directory server for testing programs.	Program denemek için küçük bir dizin sunucusu.	Ein kleiner Verzeichnisserver zum Testen.	Un pequeño servidor de directorio para pruebas.	Un petit serveur d'annuaire pour les tests.
 A wrong clock breaks sign-ins and secure sites.	Yanlış saat oturum açmayı ve güvenli siteleri bozar.	Eine falsche Uhr stört Anmeldungen und sichere Seiten.	Una hora incorrecta rompe inicios de sesión y sitios seguros.	Une mauvaise heure casse les connexions et les sites sécurisés.
 About a minute	Yaklaşık bir dakika	Etwa eine Minute	Alrededor de un minuto	Environ une minute
+About this app	Uygulama hakkında	Über diese App	Sobre esta app	À propos de cette app
 Accounts, groups and automatic sign-in	Hesaplar, gruplar ve otomatik oturum açma	Konten, Gruppen und automatische Anmeldung	Cuentas, grupos e inicio de sesión automático	Comptes, groupes et ouverture de session automatique
 Acer registration form	Acer kayıt formu	Acer-Registrierungsformular	Formulario de registro de Acer	Formulaire d'enregistrement Acer
 Acer support tool	Acer destek aracı	Acer-Supportprogramm	Herramienta de soporte de Acer	Outil d'assistance Acer
 Active plan	Etkin plan	Aktiver Plan	Plan activo	Mode actif
 Adapters, IP addresses and bridges	Bağdaştırıcılar, IP adresleri ve köprüler	Adapter, IP-Adressen und Brücken	Adaptadores, direcciones IP y puentes	Cartes, adresses IP et ponts
+Add a folder	Klasör ekle	Ordner hinzufügen	Añadir una carpeta	Ajouter un dossier
 Adds web results to Start search	Başlat aramasına web sonucu ekler	Fügt der Startsuche Webergebnisse hinzu	Añade resultados web a la búsqueda de Inicio	Ajoute des résultats web à la recherche
 Administrator permission wasn't given.	Yönetici izni vermedin.	Administratorrechte wurden nicht erteilt.	No diste permiso de administrador.	L'autorisation d'administrateur n'a pas été donnée.
 Ads and suggestions	Reklam ve öneri	Werbung und Vorschläge	Anuncios y sugerencias	Publicités et suggestions
@@ -38,6 +40,7 @@ After signing out and in	Oturumu kapatıp açınca	Nach erneuter Anmeldung	Al ce
 AI	Yapay zekâ	KI	IA	IA
 Alarms, timer and focus	Alarm, zamanlayıcı ve odak	Wecker, Timer und Fokus	Alarmas, temporizador y concentración	Alarmes, minuteur et concentration
 All	Tümü	Alle	Todo	Tout
+All accounts, new ones too.	Bütün hesaplardan, yenilerden de.	Alle Konten, auch neue.	Todas las cuentas, también las nuevas.	Tous les comptes, les nouveaux aussi.
 Allowed programs and rules	İzin verilen programlar ve kurallar	Zugelassene Programme und Regeln	Programas permitidos y reglas	Programmes autorisés et règles
 already {0}	zaten {0}	bereits {0}	ya {0}	déjà {0}
 Always	Hep al	Immer	Siempre	Toujours
@@ -46,7 +49,6 @@ Android app development	Android uygulaması geliştirme	Android-Entwicklung	Desa
 Animations	Animasyonlar	Animationen	Animaciones	Animations
 Anisotropic filtering	Anizotropik filtreleme	Anisotrope Filterung	Filtrado anisotrópico	Filtrage anisotrope
 Another install is running. Wait for it to finish.	Başka bir kurulum sürüyor. Bitmesini bekle.	Eine andere Installation läuft. Warte, bis sie fertig ist.	Hay otra instalación en curso. Espera a que termine.	Une autre installation est en cours. Attendez qu'elle se termine.
-Another PC	Başka bilgisayar	Anderer PC	Otro equipo	Un autre PC
 Another system inside Windows	Windows içinde başka sistem	Ein weiteres System in Windows	Otro sistema dentro de Windows	Un autre système dans Windows
 Anthropic's AI assistant	Anthropic'in yapay zekâ asistanı	KI-Assistent von Anthropic	Asistente de IA de Anthropic	Assistant IA d'Anthropic
 Anti-cheat. Games that need it won't start without it.	Hile koruması. Onu isteyen oyunlar bunsuz açılmaz.	Anti-Cheat. Spiele, die es brauchen, starten ohne nicht.	Antitrampas. Los juegos que lo necesitan no se abren sin él.	Anti-triche. Les jeux qui l'exigent ne se lancent pas sans lui.
@@ -63,7 +65,6 @@ Apply {0} change|Apply {0} changes	{0} değişikliği uygula	{0} Änderung anwen
 Apply {0} setting|Apply {0} settings	{0} ayarı uygula	{0} Einstellung anwenden|{0} Einstellungen anwenden	Aplicar {0} ajuste|Aplicar {0} ajustes	Appliquer {0} réglage|Appliquer {0} réglages
 Applying	Uygulanıyor	Wird angewendet	Aplicando	Application en cours
 Apps are installed with WinGet, a part of Windows that is missing here. RustDebloat can get it from Microsoft. Your selection stays.	Uygulamalar WinGet ile kuruluyor, Windows'un bu parçası burada yok. RustDebloat onu Microsoft'tan alabilir. Seçimin kalır.	Apps werden mit WinGet installiert, einem Teil von Windows, der hier fehlt. RustDebloat kann ihn von Microsoft holen. Deine Auswahl bleibt.	Las apps se instalan con WinGet, una parte de Windows que falta aquí. RustDebloat puede traerla de Microsoft. Tu selección se queda.	Les apps s'installent avec WinGet, une partie de Windows absente ici. RustDebloat peut la récupérer chez Microsoft. Votre sélection reste.
-Apps are removed for all accounts.	Uygulamalar bütün hesaplardan silinir.	Apps werden für alle Konten entfernt.	Las aplicaciones se quitan de todas las cuentas.	Les applications sont supprimées pour tous les comptes.
 Apps to install	Yüklenecek uygulamalar	Zu installierende Apps	Apps para instalar	Apps à installer
 Apps to remove	Kaldırılacak uygulamalar	Zu entfernende Apps	Aplicaciones que se quitan	Applications à supprimer
 Apps to update	Güncellenecek uygulamalar	Zu aktualisierende Apps	Apps para actualizar	Apps à mettre à jour
@@ -136,7 +137,7 @@ Cleanup	Temizlik	Bereinigung	Limpieza	Nettoyage
 Cleanup finished	Temizlik bitti	Bereinigung fertig	Limpieza terminada	Nettoyage terminé
 Clear	Temizle	Leeren	Vaciar	Vider
 Clear history	Geçmişi temizle	Verlauf leeren	Vaciar el historial	Vider l'historique
-Clear selection	Seçimi temizle	Auswahl aufheben	Borrar selección	Effacer la sélection
+Clear selection	Seçimi temizle	Auswahl aufheben	Borrar selección	Désélectionner
 Clear the DNS cache	DNS önbelleğini temizle	DNS-Cache leeren	Vaciar la caché de DNS	Vider le cache DNS
 Clear the print queue	Yazdırma kuyruğunu temizle	Druckerwarteschlange leeren	Vaciar la cola de impresión	Vider la file d'impression
 Click a group to see what's inside and pick items one by one.	Bir gruba bas, içindekileri gör. İstediğini tek tek seç.	Klick auf eine Gruppe, um den Inhalt zu sehen und einzeln auszuwählen.	Pulsa un grupo para ver su contenido y elegir uno a uno.	Cliquez sur un groupe pour voir son contenu et choisir un par un.
@@ -171,6 +172,7 @@ Converts and shrinks videos	Video dönüştürür ve küçültür	Wandelt Videos
 Converts sound and video by command	Komutla ses ve video dönüştürür	Wandelt Ton und Video per Befehl um	Convierte audio y vídeo por comandos	Convertit son et vidéo en commande
 Copilot+ promo app	Copilot+ tanıtım uygulaması	Copilot+-Werbe-App	Aplicación promocional de Copilot+	Application promotionnelle Copilot+
 Copilot, Recall and the AI buttons added to apps	Copilot, Recall ve programlara eklenen yapay zekâ düğmeleri	Copilot, Recall und die KI-Knöpfe in Programmen	Copilot, Recall y los botones de IA añadidos a los programas	Copilot, Recall et les boutons d'IA ajoutés aux applications
+Couldn't delete	Silinemedi	Löschen fehlgeschlagen	No se pudo borrar	Échec de la suppression
 Couldn't delete: {0}. It may be in use, restart and search again from History.	Silinemeyen: {0}. Kullanımda olabilir, yeniden başlatınca Geçmiş'ten tekrar ara.	Nicht gelöscht: {0}. Vielleicht in Benutzung, nach einem Neustart im Verlauf erneut suchen.	No se pudo borrar: {0}. Puede estar en uso, reinicia y vuelve a buscar desde Historial.	Impossible à supprimer : {0}. Peut-être en cours d'utilisation, redémarre et relance la recherche depuis l'historique.
 Couldn't look for leftovers	Artık aranamadı	Reste konnten nicht gesucht werden	No se pudieron buscar restos	Impossible de chercher les restes
 Couldn't make a restore point, nothing was changed. Windows says: {0}	Geri yükleme noktası alınamadı, hiçbir şey değişmedi. Windows'un dediği: {0}	Kein Wiederherstellungspunkt möglich, nichts wurde geändert. Windows meldet: {0}	No se pudo crear el punto de restauración, no se ha cambiado nada. Windows dice: {0}	Impossible de créer le point de restauration, rien n'a été modifié. Windows indique : {0}
@@ -199,6 +201,7 @@ delayed	gecikmeli	verzögert	retrasado	différé
 Delete	Sil	Löschen	Borrar	Supprimer
 Delete selected	Seçilenleri sil	Auswahl löschen	Borrar lo seleccionado	Supprimer la sélection
 Delete {0}	{0} sil	{0} löschen	Borrar {0}	Supprimer {0}
+Delete {0}?	{0} silinsin mi?	{0} löschen?	¿Borrar {0}?	Supprimer {0} ?
 Deletes the stored icons and thumbnails. Windows draws them again as you open folders.	Saklanan simgeleri ve küçük resimleri siler. Klasörleri açtıkça Windows yeniden çizer.	Löscht gespeicherte Symbole und Miniaturen. Windows zeichnet sie beim Öffnen von Ordnern neu.	Borra los iconos y miniaturas guardados. Windows los vuelve a crear al abrir carpetas.	Supprime les icônes et miniatures enregistrées. Windows les recrée quand vous ouvrez des dossiers.
 Deleting	Siliniyor	Wird gelöscht	Borrando	Suppression en cours
 Deleting leftovers	Artıklar siliniyor	Reste werden gelöscht	Eliminando restos	Suppression des restes
@@ -262,8 +265,9 @@ Errors on {0} were found and fixed	{0} üzerinde hata bulundu ve düzeltildi	Feh
 Event Viewer	Olay Görüntüleyicisi	Ereignisanzeige	Visor de eventos	Observateur d'événements
 Every background service and how it starts	Bütün arka plan hizmetleri ve nasıl başladıkları	Alle Hintergrunddienste und wie sie starten	Todos los servicios en segundo plano y cómo se inician	Tous les services en arrière-plan et leur démarrage
 Every sensor in the PC	Bilgisayardaki bütün sensörler	Alle Sensoren im PC	Todos los sensores del PC	Tous les capteurs du PC
+Everyone	Herkesten	Alle	Todos	Tous
+Everything in it is already applied or doesn't exist on this PC.	İçindekiler zaten uygulanmış ya da bu bilgisayarda karşılığı yok.	Alles darin ist schon angewendet oder auf diesem PC nicht vorhanden.	Todo lo que contiene ya está aplicado o no existe en este equipo.	Tout son contenu est déjà appliqué ou n'existe pas sur ce PC.
 Everything in Light, plus Copilot, widgets and preinstalled apps go.	Hafif'in hepsi, ayrıca Copilot, widget'lar ve ön yüklü uygulamalar gider.	Alles aus Leicht, dazu verschwinden Copilot, Widgets und vorinstallierte Apps.	Todo lo de Ligero, y además se van Copilot, los widgets y las apps preinstaladas.	Tout ce que contient Léger, plus Copilot, les widgets et les applications préinstallées.
-Everything in the file is already applied or doesn't exist on this PC.	Dosyadakiler zaten uygulanmış ya da bu bilgisayarda karşılığı yok.	Alles aus der Datei ist schon angewendet oder auf diesem PC nicht vorhanden.	Lo del archivo ya está aplicado o no existe en este equipo.	Le contenu du fichier est déjà appliqué ou n'existe pas sur ce PC.
 Everything in this selection is already applied.	Bu seçimdeki her şey zaten uygulanmış.	Alles in dieser Auswahl ist bereits angewendet.	Todo lo de esta selección ya está aplicado.	Tout ce que contient cette sélection est déjà appliqué.
 Everything that starts with Windows	Windows ile açılan her şey	Alles, was mit Windows startet	Todo lo que arranca con Windows	Tout ce qui démarre avec Windows
 Everything waiting to be printed is deleted.	Yazdırılmayı bekleyen her şey silinir.	Alles, was auf den Druck wartet, wird gelöscht.	Se borra todo lo que espera para imprimirse.	Tout ce qui attend d'être imprimé est supprimé.
@@ -271,6 +275,7 @@ Experimental browser engine written in Rust	Rust ile yazılmış deneysel taray�
 Explorer must restart for the taskbar changes, open folders will close.	Görev çubuğu değişiklikleri için Gezgin yeniden başlamalı, açık klasörlerin kapanır.	Für die Taskleiste muss der Explorer neu starten, offene Ordner werden geschlossen.	Para la barra de tareas hay que reiniciar el Explorador, las carpetas abiertas se cierran.	L'Explorateur doit redémarrer pour la barre des tâches, les dossiers ouverts se fermeront.
 Explorer restarts and open folders close.	Gezgin yeniden başlar, açık klasörler kapanır.	Der Explorer startet neu, offene Ordner schließen sich.	El Explorador se reinicia y se cierran las carpetas abiertas.	L'Explorateur redémarre et les dossiers ouverts se ferment.
 Explorer's image previews. Rebuilt when needed.	Gezgin'in resim önizlemeleri. Gerektikçe yeniden oluşur.	Bildvorschauen des Explorers. Werden bei Bedarf neu erstellt.	Vistas previas del Explorador. Se crean de nuevo cuando hacen falta.	Aperçus d'images de l'Explorateur. Recréés au besoin.
+Export	Dışa aktar	Exportieren	Exportar	Exporter
 Family	Aile	Family	Family	Family
 Fast	Hızlı	Schnell	Rápido	Rapide
 Fast code editor written in Rust	Rust ile yazılmış hızlı kod düzenleyici	Schneller Code-Editor in Rust	Editor de código rápido en Rust	Éditeur de code rapide en Rust
@@ -416,6 +421,7 @@ It is removed for every account on this PC, and their folders can't be checked f
 It was already installed.	Zaten yüklüydü.	Es war schon installiert.	Ya estaba instalado.	Il était déjà installé.
 It was already up to date.	Zaten güncelmiş.	War schon aktuell.	Ya estaba actualizada.	Elle était déjà à jour.
 It's no longer in the WinGet catalogue.	Artık WinGet kataloğunda yok.	Es ist nicht mehr im WinGet-Katalog.	Ya no está en el catálogo de WinGet.	Il n'est plus dans le catalogue WinGet.
+It's on your protection list, so nothing selects, removes or changes it.	Koruma listende, bu yüzden hiçbir işlem onu seçmez, silmez, değiştirmez.	Es steht auf deiner Schutzliste, also wird es nicht ausgewählt, entfernt oder geändert.	Está en tu lista de protección, así que nada lo selecciona, quita ni cambia.	Il est sur votre liste de protection, donc rien ne le sélectionne, ne le supprime ni ne le modifie.
 It's open, close it first.	Şu an açık, önce kapat.	Gerade offen, erst schließen.	Está abierto, ciérralo antes.	Ouvert en ce moment, ferme-le d'abord.
 Items deleted here can't be recovered.	Buradan silinen geri gelmez.	Hier Gelöschtes lässt sich nicht zurückholen.	Lo que se borra aquí no se recupera.	Ce qui est supprimé ici est irrécupérable.
 Its entry in the uninstall list	Kaldırma listesindeki kaydı	Sein Eintrag in der Deinstallationsliste	Su entrada en la lista de desinstalación	Son entrée dans la liste de désinstallation
@@ -549,6 +555,8 @@ Network features	Ağ özellikleri	Netzwerkfunktionen	Funciones de red	Fonctionna
 Network play in games from the Windows 98 and XP days. Age of Empires II and GTA San Andreas ask for it.	Windows 98 ve XP dönemi oyunların ağ parçası. Age of Empires II ve GTA San Andreas ister.	Netzwerkteil für Spiele aus Zeiten von Windows 98 und XP. Age of Empires II und GTA San Andreas verlangen es.	El juego en red de la época de Windows 98 y XP. Lo piden Age of Empires II y GTA San Andreas.	Le jeu en réseau de l'époque Windows 98 et XP. Age of Empires II et GTA San Andreas le demandent.
 Network Speed Test	Ağ Hız Testi	Netzwerk-Geschwindigkeitstest	Prueba de velocidad de red	Test de vitesse réseau
 Never	Hiç alma	Nie	Nunca	Jamais
+Never selected, removed or changed	Seçilmez, silinmez, değişmez	Wird nie entfernt oder geändert	Nunca se quita ni se cambia	Jamais supprimé ni modifié
+New or another PC	Yeni ya da başka bilgisayar	Neuer oder anderer PC	Equipo nuevo u otro	Nouveau ou autre PC
 New Outlook	Yeni Outlook	Neues Outlook	Nuevo Outlook	Nouvel Outlook
 New version	Yeni sürüm	Neue Version	Versión nueva	Nouvelle version
 Newer PowerShell beside the built-in one	Yerleşiğin yanında yeni PowerShell	Neueres PowerShell neben dem alten	PowerShell más nuevo junto al incluido	PowerShell plus récent à côté de l'autre
@@ -616,9 +624,13 @@ Old Xbox app	Eski Xbox uygulaması	Alte Xbox-App	Aplicación de Xbox antigua	Anc
 On	Açık	An	Activado	Activé
 on	açık	an	activado	activé
 On this PC	Yüklü	Auf diesem PC	En este PC	Sur ce PC
+On your protection list	Koruma listende	Auf deiner Schutzliste	En tu lista de protección	Sur votre liste de protection
 One of its files is in use. Close the program or restart the PC.	Dosyalarından biri kullanımda. Programı kapat ya da bilgisayarı yeniden başlat.	Eine Datei ist in Benutzung. Schließ das Programm oder starte den PC neu.	Uno de sus archivos está en uso. Cierra el programa o reinicia el PC.	Un de ses fichiers est utilisé. Fermez le programme ou redémarrez le PC.
 OneDrive isn't installed	OneDrive kurulu değil	OneDrive ist nicht installiert	OneDrive no está instalado	OneDrive n'est pas installé
 Only for very old NAS devices, printers and Windows XP.	Yalnız çok eski NAS, yazıcı ve Windows XP için.	Nur für sehr alte NAS-Geräte, Drucker und Windows XP.	Solo para NAS e impresoras muy viejos y Windows XP.	Seulement pour de très vieux NAS, imprimantes et Windows XP.
+Only for you, or for all accounts and new ones too. You pick before it starts.	Sadece senden ya da yeniler dahil bütün hesaplardan. Başlamadan önce sen seçersin.	Nur für dich oder für alle Konten, auch neue. Du wählst vor dem Start.	Solo para ti o para todas las cuentas, también las nuevas. Lo eliges antes de empezar.	Pour vous seul ou pour tous les comptes, les nouveaux aussi. Vous choisissez avant le début.
+Only me	Sadece benden	Nur ich	Solo yo	Moi seul
+Only the preset goes. What it changed on this PC stays.	Sadece hazır seçim silinir. Bu bilgisayarda değiştirdikleri kalır.	Nur die Vorauswahl verschwindet. Was sie auf diesem PC geändert hat, bleibt.	Solo se borra la selección. Lo que cambió en este equipo se queda.	Seul le préréglage disparaît. Ce qu'il a modifié sur ce PC reste.
 Open	Aç	Öffnen	Abrir	Ouvrir
 Open a file	Dosya aç	Datei öffnen	Abrir un archivo	Ouvrir un fichier
 Open folder	Klasörü aç	Ordner öffnen	Abrir carpeta	Ouvrir le dossier
@@ -638,6 +650,7 @@ Opens old test ports to the network.	Eski deneme kapılarını ağa açar.	Öffn
 Opens programs and files from a search box	Arama kutusundan program ve dosya açar	Öffnet Programme aus einem Suchfeld	Abre programas desde un buscador	Ouvre les programmes depuis une recherche
 Opens shared folders on Linux servers and NAS devices.	Linux sunucu ve NAS cihazlardaki paylaşımları açar.	Öffnet Freigaben auf Linux-Servern und NAS-Geräten.	Abre carpetas compartidas de servidores Linux y NAS.	Ouvre les dossiers partagés de serveurs Linux et de NAS.
 Options	Seçenekler	Optionen	Opciones	Options
+Other accounts keep them.	Diğer hesaplarda kalır.	Andere Konten behalten sie.	Las demás cuentas las conservan.	Les autres comptes les gardent.
 Other settings	Diğer ayarlar	Weitere Einstellungen	Otros ajustes	Autres réglages
 Others can open a terminal on this PC with your account.	Başka cihazdan senin hesabınla bu bilgisayarda terminal açılabilir.	Andere Geräte können mit deinem Konto ein Terminal auf diesem PC öffnen.	Otros equipos pueden abrir una terminal en este PC con tu cuenta.	D'autres appareils peuvent ouvrir un terminal sur ce PC avec votre compte.
 Package	Paket	Paket	Paquete	Paquet
@@ -697,6 +710,9 @@ Programs and Features	Programlar ve Özellikler	Programme und Features	Programas
 Programs go with their own uninstaller, then you're asked about what's left behind.	Programlar kendi kaldırıcısıyla gider, sonra kalan artıkları sorarım.	Programme gehen mit ihrem eigenen Deinstallationsprogramm, danach wirst du nach den Resten gefragt.	Los programas se quitan con su propio desinstalador y luego se te pregunta por los restos.	Les programmes partent avec leur propre désinstalleur, puis on te demande quoi faire des restes.
 Projected File System	Yansıtılmış Dosya Sistemi	Projiziertes Dateisystem	Sistema de archivos proyectado	Système de fichiers projeté
 Promotions in Start, lock screen, Settings and Explorer	Başlat, kilit ekranı, Ayarlar ve Gezgin'deki tanıtımlar	Werbung in Start, Sperrbildschirm, Einstellungen und Explorer	Promociones en Inicio, pantalla de bloqueo, Configuración y Explorador	Publicités dans Démarrer, l'écran de verrouillage, Paramètres et l'Explorateur
+Protect	Koru	Schützen	Proteger	Protéger
+Protected	Korunuyor	Geschützt	Protegido	Protégé
+Protection list	Koruma listesi	Schutzliste	Lista de protección	Liste de protection
 Publisher	Yayıncı	Herausgeber	Editor	Éditeur
 Puts the Windows firewall rules back to how they were when Windows was installed. The current rules are saved to a file first.	Windows güvenlik duvarı kurallarını ilk kurulumdaki hâline getirir. Önce şimdiki kuralları dosyaya kaydeder.	Setzt die Regeln der Windows-Firewall auf den Stand der Installation zurück. Die jetzigen Regeln werden vorher in einer Datei gesichert.	Devuelve las reglas del firewall de Windows a como estaban al instalarlo. Antes guarda las reglas actuales en un archivo.	Remet les règles du pare-feu Windows dans leur état d'origine. Les règles actuelles sont d'abord enregistrées dans un fichier.
 Puzzle	Bulmaca	Rätsel	Pasatiempos	Mots croisés
@@ -710,6 +726,7 @@ RAM	RAM	RAM	RAM	RAM
 RAR and ZIP archives, trial version	RAR ve ZIP arşivleri, deneme sürümü	RAR- und ZIP-Archive, Testversion	Archivos RAR y ZIP, versión de prueba	Archives RAR et ZIP, version d'essai
 Read startup impact	Açılış etkisini oku	Startauswirkung lesen	Leer impacto de inicio	Lire l'impact au démarrage
 Reading startup impact	Açılış etkisi okunuyor	Startauswirkung wird gelesen	Leyendo el impacto de inicio	Lecture de l'impact au démarrage
+Reading this PC	Bilgisayar okunuyor	PC wird gelesen	Leyendo este equipo	Lecture de ce PC
 Reads, fills and signs PDFs	PDF okur, doldurur, imzalar	PDFs lesen, ausfüllen, signieren	Lee, rellena y firma PDF	Lit, remplit et signe les PDF
 Rebuild the icon cache	Simge önbelleğini yenile	Symbolcache neu aufbauen	Rehacer la caché de iconos	Reconstruire le cache d'icônes
 Rebuild the search index	Arama dizinini yeniden oluştur	Suchindex neu aufbauen	Rehacer el índice de búsqueda	Reconstruire l'index de recherche
@@ -731,8 +748,8 @@ Remote Desktop (Store)	Uzak Masaüstü (Store)	Remotedesktop (Store)	Escritorio 
 Remote Differential Compression	Uzaktan Fark Sıkıştırma	Remoteunterschiedskomprimierung	Compresión diferencial remota	Compression différentielle à distance
 Remote help, free for personal use	Uzaktan yardım, kişisel kullanım ücretsiz	Fernhilfe, privat kostenlos	Ayuda remota, gratis para uso personal	Aide à distance, gratuit en privé
 Remote support, also used by scammers	Uzaktan destek, dolandırıcılar da kullanıyor	Fernhilfe, auch von Betrügern genutzt	Soporte remoto, también lo usan estafadores	Assistance à distance, aussi utilisée par des escrocs
+Remove the apps for	Uygulamalar kimden silinsin?	Apps entfernen für	Quitar las apps para	Supprimer les apps pour
 Removed	Kaldırıldı	Entfernt	Quitado	Supprimé
-Removed for all accounts and not installed for new ones.	Bütün hesaplardan silinir, yeni hesaplara da kurulmaz.	Wird für alle Konten entfernt und für neue nicht installiert.	Se quita de todas las cuentas y no se instala en las nuevas.	Supprimée pour tous les comptes et non installée pour les nouveaux.
 Removed from startup	Açılıştan çıkarıldı	Aus dem Autostart entfernt	Quitado del arranque	Retiré du démarrage
 Removes graphics drivers completely	Ekran kartı sürücüsünü tamamen siler	Entfernt Grafiktreiber vollständig	Elimina del todo los controladores gráficos	Supprime entièrement les pilotes graphiques
 Removes many programs at once	Çok programı bir kerede kaldırır	Entfernt viele Programme auf einmal	Quita muchos programas a la vez	Supprime plusieurs programmes d'un coup
@@ -740,6 +757,8 @@ Removing {0}	{0} siliniyor	{0} wird entfernt	Quitando {0}	Suppression de {0}
 Removing {0}. If its own window opens, continue there.	{0} siliniyor. Kendi penceresi açılırsa oradan devam et.	{0} wird entfernt. Öffnet sich ein eigenes Fenster, mach dort weiter.	Quitando {0}. Si se abre su propia ventana, sigue ahí.	Suppression de {0}. Si sa propre fenêtre s'ouvre, continue là.
 Repairing the Windows image	Windows görüntüsü onarılıyor	Windows-Abbild wird repariert	Reparando la imagen de Windows	Réparation de l'image Windows
 Repairs	Onarımlar	Reparaturen	Reparaciones	Réparations
+Replace	Değiştir	Ersetzen	Reemplazar	Remplacer
+Replace {0}?	{0} değiştirilsin mi?	{0} ersetzen?	¿Reemplazar {0}?	Remplacer {0} ?
 Replaces	Yerine geçer	Ersetzt	Sustituye a	Remplace
 Reports bugs to Microsoft	Microsoft'a hata bildirir	Meldet Fehler an Microsoft	Envía errores a Microsoft	Signale des bugs à Microsoft
 Reset the firewall rules	Güvenlik duvarı kurallarını sıfırla	Firewallregeln zurücksetzen	Restablecer las reglas del firewall	Réinitialiser les règles du pare-feu
@@ -776,10 +795,10 @@ Runs an online chkdsk scan on the drive Windows is on. If something can only be 
 Runs Linux tools inside Windows. WSL 2 also needs Virtual Machine Platform.	Linux araçlarını Windows içinde çalıştırır. WSL 2 için Sanal Makine Platformu da gerekir.	Führt Linux-Tools in Windows aus. WSL 2 braucht auch die VM-Plattform.	Ejecuta herramientas de Linux en Windows. WSL 2 necesita también la Plataforma de máquina virtual.	Exécute des outils Linux dans Windows. WSL 2 demande aussi la Plateforme de machine virtuelle.
 Runtime for widgets	Widget'ların çalışma ortamı	Laufzeit für Widgets	Entorno de ejecución de los widgets	Environnement d'exécution des widgets
 Runtimes	Çalışma zamanları	Laufzeiten	Entornos de ejecución	Environnements d'exécution
+RustDebloat file	RustDebloat dosyası	RustDebloat-Datei	Archivo de RustDebloat	Fichier RustDebloat
 RustDebloat hit an unexpected error	RustDebloat beklenmedik bir hata verdi	RustDebloat hat einen unerwarteten Fehler	RustDebloat ha tenido un error inesperado	RustDebloat a rencontré une erreur inattendue
 RustDebloat is installed	RustDebloat yüklendi	RustDebloat ist installiert	RustDebloat está instalado	RustDebloat est installé
 RustDebloat is uninstalled	RustDebloat kaldırıldı	RustDebloat ist deinstalliert	RustDebloat está desinstalado	RustDebloat est désinstallé
-RustDebloat selection	RustDebloat seçimi	RustDebloat-Auswahl	Selección de RustDebloat	Sélection RustDebloat
 RustDebloat {0} is out, you have {1}.	RustDebloat {0} çıktı, sendeki {1}.	RustDebloat {0} ist da, du hast {1}.	Ya está RustDebloat {0}, tienes la {1}.	RustDebloat {0} est disponible, vous avez la {1}.
 Safer JavaScript runtime	Daha güvenli JavaScript ortamı	Sicherere JavaScript-Umgebung	Entorno de JavaScript más seguro	Environnement JavaScript plus sûr
 Same package for 32-bit programs	Aynı paket, 32 bit programlar için	Dasselbe Paket für 32-Bit-Programme	El mismo paquete para 32 bits	Le même paquet pour le 32 bits
@@ -790,9 +809,12 @@ Samsung notes app	Samsung not uygulaması	Samsung-Notiz-App	Aplicación de notas
 Samsung photos	Samsung fotoğraf	Samsung-Fotos	Fotos de Samsung	Photos Samsung
 Samsung promotion	Samsung tanıtımı	Samsung-Werbung	Promoción de Samsung	Promotion Samsung
 Samsung smart home	Samsung akıllı ev	Samsung Smart Home	Hogar inteligente de Samsung	Maison connectée Samsung
+Save	Kaydet	Speichern	Guardar	Enregistrer
+Save as preset	Hazır seçim yap	Als Vorauswahl	Guardar selección	Créer un préréglage
 Save to a file	Dosyaya kaydet	In Datei speichern	Guardar en un archivo	Enregistrer dans un fichier
+Saved	Kaydedildi	Gespeichert	Guardado	Enregistré
 Saves anything you can print as a PDF.	Yazdırılabilen her şeyi PDF olarak kaydeder.	Speichert alles Druckbare als PDF.	Guarda como PDF todo lo que se pueda imprimir.	Enregistre en PDF tout ce qui s'imprime.
-Saves what you selected and changed here. Open the file on the other PC to do the same there.	Burada seçtiklerini ve değiştirdiklerini kaydeder. Dosyayı diğer bilgisayarda açınca aynısı orada da yapılır.	Speichert, was du hier ausgewählt und geändert hast. Öffne die Datei auf dem anderen PC, um dort dasselbe zu tun.	Guarda lo que has elegido y cambiado aquí. Abre el archivo en el otro equipo para hacer lo mismo allí.	Enregistre ce que vous avez sélectionné et modifié ici. Ouvrez le fichier sur l'autre PC pour y faire la même chose.
+Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply.	Bu bilgisayarın ayarlarını, kaldırdığın uygulamaları ve listeden yüklü olanları kaydeder. Format sonrası ya da başka bilgisayarda dosyayı aç, içine bak, uygula.	Speichert die Einstellungen dieses PCs, die entfernten Apps und die installierten Apps aus der Liste. Öffne die Datei nach einer Neuinstallation oder auf einem anderen PC, sieh sie durch und wende sie an.	Guarda los ajustes de este equipo, las apps que quitaste y las de la lista que tiene. Abre el archivo tras reinstalar Windows o en otro equipo, revísalo y aplícalo.	Enregistre les réglages de ce PC, les apps que vous avez supprimées et celles de la liste qui sont installées. Ouvrez le fichier après une réinstallation de Windows ou sur un autre PC, vérifiez-le et appliquez.
 Scan failed	Tarama yapılamadı	Untersuchung fehlgeschlagen	No se pudo analizar	Échec de l'analyse
 Scan Windows for corruption	Windows'ta bozulma tara	Windows auf Schäden prüfen	Buscar daños en Windows	Rechercher les corruptions de Windows
 Scanning this PC	Bilgisayar taranıyor	PC wird untersucht	Analizando el equipo	Analyse du PC
@@ -868,6 +890,7 @@ Sports	Spor	Sport	Deportes	Sports
 SSH client	SSH istemcisi	SSH-Client	Cliente SSH	Client SSH
 SSH connection	SSH bağlantısı	SSH-Verbindung	Conexión SSH	Connexion SSH
 SSH server	SSH sunucusu	SSH-Server	Servidor SSH	Serveur SSH
+Standard and scientific calculator	Standart ve bilimsel hesap makinesi	Standard- und wissenschaftlicher Rechner	Calculadora estándar y científica	Calculatrice standard et scientifique
 Start	Başlat	Starten	Iniciar	Lancer
 Start and search	Başlat ve arama	Start und Suche	Inicio y búsqueda	Démarrer et recherche
 Start menu layout and where search looks	Başlat menüsünün düzeni ve aramanın nerelere baktığı	Aufbau des Startmenüs und wo die Suche sucht	Diseño del menú Inicio y dónde busca la búsqueda	Disposition du menu Démarrer et portée de la recherche
@@ -890,6 +913,7 @@ Steam game	Steam oyunu	Steam-Spiel	Juego de Steam	Jeu Steam
 Steam's uninstaller also deletes the {0} installed game. Saves not in the cloud go with it.|Steam's uninstaller also deletes the {0} installed games. Saves not in the cloud go with them.	Steam'in kaldırıcısı kurulu {0} oyunu da siler. Buluta yüklenmemiş kayıtlar onlarla gider.	Die Deinstallation von Steam löscht auch {0} installiertes Spiel. Spielstände außerhalb der Cloud gehen mit.|Die Deinstallation von Steam löscht auch {0} installierte Spiele. Spielstände außerhalb der Cloud gehen mit.	El desinstalador de Steam también borra {0} juego instalado. Las partidas que no estén en la nube se pierden.|El desinstalador de Steam también borra {0} juegos instalados. Las partidas que no estén en la nube se pierden.	Le désinstalleur de Steam supprime aussi {0} jeu installé. Les sauvegardes hors du cloud partent avec.|Le désinstalleur de Steam supprime aussi {0} jeux installés. Les sauvegardes hors du cloud partent avec.
 Sticky Notes	Yapışkan Notlar	Kurznotizen	Notas rápidas	Pense-bête
 Stop after this one	Bundan sonra dur	Nach dieser aufhören	Parar después de esta	Arrêter après celle-ci
+Stop protecting	Korumayı kaldır	Schutz aufheben	Dejar de proteger	Ne plus protéger
 Stop waiting	Beklemeyi bırak	Nicht mehr warten	Dejar de esperar	Ne plus attendre
 Stopping after this one	Bundan sonra duracak	Hört nach dieser auf	Parará después de esta	Arrêt après celle-ci
 Stops the print service, deletes the waiting documents and starts it again.	Yazdırma hizmetini durdurur, bekleyen belgeleri siler, yeniden başlatır.	Stoppt den Druckdienst, löscht wartende Dokumente und startet ihn neu.	Detiene el servicio de impresión, borra los documentos en espera y lo reinicia.	Arrête le service d'impression, supprime les documents en attente et le relance.
@@ -916,7 +940,7 @@ Tabs live in a side bar with spaces	Sekmeler yan çubukta, alanlara ayrılmış	
 Tabs, panels and shortcuts are all adjustable	Sekme, panel ve kısayolların hepsi ayarlanır	Tabs, Leisten und Kürzel sind anpassbar	Pestañas, paneles y atajos a tu gusto	Onglets, panneaux et raccourcis réglables
 Takes	Süre	Dauer	Duración	Durée
 Takes about a minute. Last one: {0}	Bir dakika kadar sürer. Son alınan: {0}	Dauert etwa eine Minute. Zuletzt: {0}	Tarda un minuto. El último: {0}	Prend environ une minute. Dernier : {0}
-Takes about a minute. Settings can be undone without it.	Bir dakika kadar sürer. Ayarlar onsuz da geri alınır.	Dauert etwa eine Minute. Einstellungen lassen sich auch ohne zurücknehmen.	Tarda un minuto. Los ajustes se pueden deshacer sin él.	Prend environ une minute. Les réglages s'annulent aussi sans lui.
+Takes about a minute. Settings can be undone without it.	Bir dakika kadar sürer. Ayarlar onsuz da geri alınır.	Dauert etwa eine Minute. Rückgängig geht auch ohne.	Tarda un minuto. Los ajustes se pueden deshacer sin él.	Prend environ une minute. Les réglages s'annulent aussi sans lui.
 Takes effect	Ne zaman	Wirkt	Cuándo	Prise d'effet
 Task automation	Görev otomasyonu	Aufgabenautomatisierung	Automatización de tareas	Automatisation de tâches
 Taskbar	Görev çubuğu	Taskleiste	Barra de tareas	Barre des tâches
@@ -964,6 +988,7 @@ The group that DirectPlay belongs to.	DirectPlay'in bağlı olduğu grup.	Die Gr
 The history is kept, so you can still undo your settings if you install it again.	Geçmiş duruyor, yeniden yüklersen ayarlarını yine geri alabilirsin.	Der Verlauf bleibt, du kannst deine Einstellungen also nach einer neuen Installation noch rückgängig machen.	El historial se guarda, así que podrás deshacer tus ajustes si lo instalas otra vez.	L'historique est conservé, vous pourrez donc encore annuler vos réglages après une nouvelle installation.
 The leftover record is damaged	Artık kaydı bozuk	Der Eintrag zu den Resten ist beschädigt	El registro de restos está dañado	La fiche des restes est abîmée
 The list is emptied. Your settings stay as they are, and you can still undo them on their own pages.	Liste boşalır. Ayarların olduğu gibi kalır, onları kendi sayfalarından yine geri alabilirsin.	Die Liste wird geleert. Deine Einstellungen bleiben, und du kannst sie auf ihren Seiten weiter zurücknehmen.	La lista se vacía. Tus ajustes se quedan como están y aún puedes deshacerlos en sus páginas.	La liste est vidée. Vos réglages restent en place et vous pouvez toujours les annuler sur leurs pages.
+The list opens by itself in a few seconds.	Liste birkaç saniye içinde kendiliğinden açılır.	Die Liste öffnet sich in wenigen Sekunden von selbst.	La lista se abre sola en unos segundos.	La liste s'ouvre d'elle-même dans quelques secondes.
 The most frames a game may draw per second	Saniyede en çok kaç kare çizilir	Höchstzahl der Bilder pro Sekunde	Máximo de FPS en los juegos	Le maximum d'images par seconde
 The most widely used browser	En çok kullanılan tarayıcı	Der meistgenutzte Browser	El navegador más usado	Le navigateur le plus utilisé
 the name doesn't match the program, look inside first	adı programa benzemiyor, önce içine bak	der Name passt nicht zum Programm, sieh erst hinein	el nombre no se parece al programa, mira dentro antes	le nom ne ressemble pas au programme, regarde dedans d'abord
@@ -1005,6 +1030,7 @@ There is no version of it for this PC.	Bu bilgisayara uygun sürümü yok.	Für 
 There isn't enough memory.	Yeterli bellek yok.	Es ist nicht genug Speicher frei.	No hay memoria suficiente.	Il n'y a pas assez de mémoire.
 Things that interrupt games or affect frame rate	Oyunun arasına giren ve kare hızını etkileyen şeyler	Was Spiele stört oder die Bildrate beeinflusst	Lo que interrumpe los juegos o afecta a los fps	Ce qui interrompt les jeux ou touche aux images par seconde
 This doesn't bring back removed apps.	Kaldırılan uygulamalar bununla geri gelmez.	Entfernte Apps kommen dadurch nicht zurück.	Las aplicaciones quitadas no vuelven con esto.	Les applications supprimées ne reviennent pas ainsi.
+This isn't a RustDebloat file.	Bu bir RustDebloat dosyası değil.	Das ist keine RustDebloat-Datei.	Este no es un archivo de RustDebloat.	Ce n'est pas un fichier RustDebloat.
 this may be the only copy of your data	verin yalnız burada duruyor olabilir	deine Daten liegen vielleicht nur hier	puede que tus datos solo estén aquí	vos données ne sont peut-être qu'ici
 This PC	Bu bilgisayar	Dieser PC	Este equipo	Ce PC
 Thumbnail cache	Küçük resim önbelleği	Miniaturansichten	Caché de miniaturas	Cache des miniatures
@@ -1136,6 +1162,7 @@ What it's for	Ne işe yarar	Was es bringt	Para qué sirve	À quoi ça sert
 What this PC's BIOS is set to, and a restart straight into it	Bu bilgisayarın BIOS durumu ve doğrudan BIOS'a yeniden başlatma	Wie das BIOS dieses PCs steht, und ein Neustart direkt hinein	Cómo está la BIOS de este PC y reinicio directo a ella	L'état du BIOS de ce PC, et un redémarrage direct dedans
 What Windows and Microsoft apps collect about you	Windows'un ve Microsoft programlarının senin hakkında topladıkları	Was Windows und Microsoft-Programme über dich sammeln	Lo que Windows y los programas de Microsoft recopilan sobre ti	Ce que Windows et les logiciels Microsoft collectent sur vous
 What you pick goes to the Recycle Bin, space is freed once you empty it.	Seçtiklerin Geri Dönüşüm Kutusu'na gider, kutuyu boşaltınca yer açılır.	Ausgewähltes kommt in den Papierkorb, Platz wird erst beim Leeren frei.	Lo que elijas va a la papelera, el espacio se libera al vaciarla.	Vos choix vont dans la Corbeille, l'espace se libère quand vous la videz.
+What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list.	Buradakiler hiç seçilmez, silinmez, değiştirilmez; temizlik bu klasörlere dokunmaz. Eklemek için uygulamanın ya da ayarın ayrıntılarında Koru'yu aç. Programların kendi kaldırıcısı bu listeyi bilmez.	Was hier steht, wird nie ausgewählt, entfernt oder geändert, und die Bereinigung lässt diese Ordner in Ruhe. Zum Hinzufügen schalte in den Details einer App oder Einstellung Schützen ein. Das Deinstallationsprogramm einer App kennt diese Liste nicht.	Lo que está aquí nunca se selecciona, quita ni cambia, y la limpieza no toca estas carpetas. Para añadir algo, activa Proteger en los detalles de la app o del ajuste. El desinstalador de cada programa no conoce esta lista.	Ce qui figure ici n'est jamais sélectionné, supprimé ni modifié, et le nettoyage ne touche pas à ces dossiers. Pour ajouter un élément, activez Protéger dans les détails de l'app ou du réglage. Le désinstalleur d'un programme ne connaît pas cette liste.
 What's new	Yenilikler	Neuerungen	Novedades	Nouveautés
 When and how updates arrive	Güncellemelerin ne zaman ve nasıl geleceği	Wann und wie Updates kommen	Cuándo y cómo llegan las actualizaciones	Quand et comment arrivent les mises à jour
 When removed	Kaldırınca	Beim Entfernen	Al quitarla	À la suppression
@@ -1166,6 +1193,7 @@ Windows default: {0}	Windows varsayılanı: {0}	Windows-Standard: {0}	Valor de W
 Windows didn't accept the change	Windows değişikliği kabul etmedi	Windows hat die Änderung nicht angenommen	Windows no aceptó el cambio	Windows a refusé la modification
 Windows didn't list its features.	Windows özelliklerini listelemedi.	Windows hat seine Features nicht aufgelistet.	Windows no mostró la lista de características.	Windows n'a pas donné la liste de ses fonctionnalités.
 Windows didn't remove it	Windows silmedi	Windows hat es nicht entfernt	Windows no lo quitó	Windows ne l'a pas supprimée
+Windows didn't say where your personal folders are, so nothing was deleted.	Windows kişisel klasörlerinin yerini söylemedi, bu yüzden hiçbir şey silinmedi.	Windows hat nicht gesagt, wo deine persönlichen Ordner liegen, deshalb wurde nichts gelöscht.	Windows no ha dicho dónde están tus carpetas personales, así que no se ha borrado nada.	Windows n'a pas indiqué où se trouvent vos dossiers personnels, donc rien n'a été supprimé.
 Windows feature	Windows özelliği	Windows-Feature	Característica de Windows	Fonctionnalité Windows
 Windows Firewall	Windows Güvenlik Duvarı	Windows-Firewall	Firewall de Windows	Pare-feu Windows
 Windows forgets the site addresses it remembered and asks for them again.	Windows aklında tuttuğu site adreslerini unutur ve yeniden sorar.	Windows vergisst gemerkte Seitenadressen und fragt sie neu ab.	Windows olvida las direcciones guardadas y vuelve a pedirlas.	Windows oublie les adresses mémorisées et les redemande.
@@ -1208,6 +1236,7 @@ Xbox sign-in	Xbox girişi	Xbox-Anmeldung	Inicio de sesión de Xbox	Connexion Xbo
 Xbox speech to text	Xbox sesli yazı	Xbox Sprache zu Text	Voz a texto de Xbox	Voix vers texte Xbox
 XPS Document Writer	XPS Belge Yazıcısı	XPS Document Writer	Escritor de documentos XPS	Enregistreur de documents XPS
 Yes	Evet	Ja	Sí	Oui
+You already have a preset with this name.	Bu adda bir hazır seçimin zaten var.	Du hast schon eine Vorauswahl mit diesem Namen.	Ya tienes una selección con este nombre.	Vous avez déjà un préréglage portant ce nom.
 You can find it in the Start menu. It tells you when a new version is out.	Başlat menüsünde bulabilirsin. Yeni sürüm çıkınca kendisi haber verir.	Du findest es im Startmenü. Es sagt dir, wenn eine neue Version da ist.	Lo encuentras en el menú Inicio. Te avisa cuando sale una versión nueva.	Il se trouve dans le menu Démarrer. Il vous prévient quand une nouvelle version sort.
 You cancelled it, or permission wasn't given.	İptal ettin ya da izin verilmedi.	Du hast abgebrochen oder die Erlaubnis fehlte.	Lo cancelaste o no se dio permiso.	Vous avez annulé, ou l'autorisation a été refusée.
 You cancelled, the program is still installed.	Kaldırmaktan vazgeçtin, program yerinde.	Du hast abgebrochen, das Programm ist noch da.	Cancelaste, el programa sigue instalado.	Vous avez annulé, le programme est toujours là.
@@ -1222,12 +1251,14 @@ your game saves may be here	oyun kayıtların burada olabilir	deine Spielstände
 Your manufacturer documents no way to do it from Windows. Forcing it can leave a PC that won't start, so RustDebloat only reads.	Üreticin bunun için Windows'tan belgelenmiş bir yol sunmuyor. Zorlamak bilgisayarı açılmaz hâle getirebilir, bu yüzden RustDebloat yalnızca okur.	Dein Hersteller beschreibt keinen Weg aus Windows heraus. Erzwingen kann einen PC hinterlassen, der nicht mehr startet, daher liest RustDebloat nur.	Tu fabricante no documenta cómo hacerlo desde Windows. Forzarlo puede dejar un PC que no arranca, así que RustDebloat solo lee.	Votre fabricant ne documente aucun moyen depuis Windows. Forcer peut laisser un PC qui ne démarre plus, donc RustDebloat se contente de lire.
 Your own film library on every device	Kendi film arşivin her cihazda	Eigene Filme auf jedem Gerät	Tu videoteca en cualquier dispositivo	Votre vidéothèque sur tous vos appareils
 Your own shortcuts and small scripts	Kendi kısayolların ve küçük betikler	Eigene Kürzel und kleine Skripte	Tus atajos y pequeños scripts	Vos raccourcis et petits scripts
+Your preset, {0}	Senin seçimin, {0}	Deine Vorauswahl, {0}	Tu selección, {0}	Votre préréglage, {0}
 Your {0} folder is inside OneDrive. Stop the backup in OneDrive settings first so your files go back to their place.	{0} klasörün OneDrive'ın içinde. Önce OneDrive ayarlarından yedeklemeyi durdur ki dosyaların yerine dönsün.	Dein Ordner {0} liegt in OneDrive. Beende zuerst die Sicherung in den OneDrive-Einstellungen, damit die Dateien zurückkommen.	Tu carpeta {0} está dentro de OneDrive. Detén antes la copia de seguridad en los ajustes de OneDrive para que los archivos vuelvan a su sitio.	Votre dossier {0} est dans OneDrive. Arrêtez d'abord la sauvegarde dans les paramètres de OneDrive pour que vos fichiers reviennent à leur place.
 YouTube Music in its own window	YouTube Music kendi penceresinde	YouTube Music im eigenen Fenster	YouTube Music en su ventana	YouTube Music dans sa fenêtre
 {0} (file missing)	{0} (dosya yok)	{0} (Datei fehlt)	{0} (no existe)	{0} (fichier absent)
 {0} and {1} more	{0} ve {1} öge daha	{0} und {1} weitere	{0} y {1} más	{0} et {1} de plus
 {0} app installed|{0} apps installed	{0} uygulama yüklendi	{0} App installiert|{0} Apps installiert	{0} app instalada|{0} apps instaladas	{0} app installée|{0} apps installées
 {0} app to install|{0} apps to install	{0} uygulama yüklenecek	{0} App zu installieren|{0} Apps zu installieren	{0} app para instalar|{0} apps para instalar	{0} app à installer|{0} apps à installer
+{0} app to remove|{0} apps to remove	{0} uygulama silinecek	{0} App zu entfernen|{0} Apps zu entfernen	{0} app para quitar|{0} apps para quitar	{0} app à supprimer|{0} apps à supprimer
 {0} app to update|{0} apps to update	{0} güncellenecek uygulama	{0} App zu aktualisieren|{0} Apps zu aktualisieren	{0} app para actualizar|{0} apps para actualizar	{0} app à mettre à jour|{0} apps à mettre à jour
 {0} app uninstalled|{0} apps uninstalled	{0} uygulama kaldırıldı	{0} App deinstalliert|{0} Apps deinstalliert	{0} app desinstalada|{0} apps desinstaladas	{0} app désinstallée|{0} apps désinstallées
 {0} app updated|{0} apps updated	{0} uygulama güncellendi	{0} App aktualisiert|{0} Apps aktualisiert	{0} app actualizada|{0} apps actualizadas	{0} app mise à jour|{0} apps mises à jour
@@ -1258,6 +1289,8 @@ YouTube Music in its own window	YouTube Music kendi penceresinde	YouTube Music i
 {0} has errors that need a restart to fix. Run chkdsk {0} /spotfix as administrator.	{0} üzerinde yeniden başlatmayla düzelecek hatalar var. Yönetici olarak chkdsk {0} /spotfix çalıştır.	{0} hat Fehler, die einen Neustart brauchen. Führ chkdsk {0} /spotfix als Administrator aus.	{0} tiene errores que necesitan un reinicio. Ejecuta chkdsk {0} /spotfix como administrador.	{0} a des erreurs qui demandent un redémarrage. Lancez chkdsk {0} /spotfix en administrateur.
 {0} installed	{0} kurulu	{0} installiert	{0} instaladas	{0} installées
 {0} is a link, not safe.	{0} bir bağlantı, güvenli değil.	{0} ist eine Verknüpfung, nicht sicher.	{0} es un enlace, no es seguro.	{0} est un lien, ce n'est pas sûr.
+{0} is on your protection list, left alone	{0} koruma listende, dokunulmadı	{0} steht auf deiner Schutzliste und blieb unberührt	{0} está en tu lista de protección, no se ha tocado	{0} est sur votre liste de protection, laissé tel quel
+{0} is protected	{0} korunuyor	{0} ist geschützt	{0} está protegido	{0} est protégé
 {0} item deleted, {1} is in the Recycle Bin.|{0} items deleted, {1} is in the Recycle Bin.	{0} öge silindi, {1} Geri Dönüşüm Kutusu'nda.	{0} Element gelöscht, {1} liegen im Papierkorb.|{0} Elemente gelöscht, {1} liegen im Papierkorb.	{0} elemento borrado, {1} en la papelera.|{0} elementos borrados, {1} en la papelera.	{0} élément supprimé, {1} dans la Corbeille.|{0} éléments supprimés, {1} dans la Corbeille.
 {0} item deleted.|{0} items deleted.	{0} öge silindi.	{0} Element gelöscht.|{0} Elemente gelöscht.	{0} elemento borrado.|{0} elementos borrados.	{0} élément supprimé.|{0} éléments supprimés.
 {0} item selected, {1}|{0} items selected, {1}	{0} öge seçili, {1}	{0} Element ausgewählt, {1}|{0} Elemente ausgewählt, {1}	{0} elemento seleccionado, {1}|{0} elementos seleccionados, {1}	{0} élément sélectionné, {1}|{0} éléments sélectionnés, {1}
@@ -1295,6 +1328,8 @@ YouTube Music in its own window	YouTube Music kendi penceresinde	YouTube Music i
 {0} was skipped because it is open.	{0} açık olduğu için atlandı.	{0} ist offen und wurde übersprungen.	{0} está abierto y se ha saltado.	{0} est ouvert et a été ignoré.
 {0} Windows feature|{0} Windows features	{0} Windows özelliği	{0} Windows-Feature|{0} Windows-Features	{0} característica de Windows|{0} características de Windows	{0} fonctionnalité Windows|{0} fonctionnalités Windows
 {0}, {1} s of CPU time and {2} of disk use at the last sign-in	{0}, son oturum açılışında {1} sn işlemci ve {2} disk kullandı	{0}, {1} s CPU-Zeit und {2} Datenträgernutzung bei der letzten Anmeldung	{0}, {1} s de CPU y {2} de disco en el último inicio de sesión	{0}, {1} s de processeur et {2} de disque à la dernière ouverture de session
+{0}. It goes to Home, next to the ready ones.	{0}. Ana sayfada hazır olanların yanına eklenir.	{0}. Sie erscheint auf der Startseite neben den vorhandenen.	{0}. Aparece en Inicio, junto a las que ya vienen.	{0}. Il apparaît sur l'accueil, à côté des autres.
+{0}. Open the file after a fresh Windows install or on another PC. You see everything in it before it's applied.	{0}. Dosyayı format sonrası ya da başka bilgisayarda aç. Uygulanmadan önce içindekilerin hepsini görürsün.	{0}. Öffne die Datei nach einer Neuinstallation oder auf einem anderen PC. Vor dem Anwenden siehst du alles, was darin steht.	{0}. Abre el archivo tras reinstalar Windows o en otro equipo. Verás todo su contenido antes de aplicarlo.	{0}. Ouvrez le fichier après une réinstallation de Windows ou sur un autre PC. Vous voyez tout son contenu avant de l'appliquer.
 {0}. Windows has no measurement for it.	{0}. Windows'ta bunun ölçümü yok.	{0}. Windows hat dafür keine Messung.	{0}. Windows no tiene mediciones de este programa.	{0}. Windows n'a aucune mesure pour ce programme.
 {0}. Windows keeps this for administrators only, press Read startup impact.	{0}. Windows bunu yalnızca yöneticiye gösterir, Açılış etkisini oku düğmesine bas.	{0}. Windows zeigt das nur Administratoren, drücke Startauswirkung lesen.	{0}. Windows solo lo muestra a administradores, pulsa Leer impacto de inicio.	{0}. Windows réserve ces données aux administrateurs, clique sur Lire l'impact au démarrage.
 {0}/s	{0}/sn	{0}/s	{0}/s	{0}/s

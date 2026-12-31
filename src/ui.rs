@@ -3,7 +3,7 @@ use crate::cleanup::{Bucket, BucketKind, Part};
 use crate::common::*;
 use crate::deed::Deed;
 use crate::download::Flow;
-use crate::engine::{Catalog, Category, Engine, Feature, Kind, Op, OpState, Previous, Step, list, turned_on};
+use crate::engine::{Catalog, Category, Engine, Feature, Kind, Op, OpState, Previous, Step, turned_on};
 use crate::firmware::{self, Fact, Verdict};
 use crate::frame::*;
 use crate::icon::{self, Image};
@@ -11,7 +11,9 @@ use crate::impact::Level;
 use crate::install::{self, Found, Newer, StoreApp};
 use crate::journal::{BACK, Record};
 use crate::leftovers::{self, Leftover, Trace};
+use crate::own::{Kept, Opening};
 use crate::prefs::{self, Prefs, RESTORE_MODES, RestoreMode};
+use crate::profile::{self, Own, Wanted};
 use crate::programs::{self, Env, Program};
 use crate::render::{Rect, Style};
 use crate::scan::{self, App, ScanResult, StartupItem};
@@ -52,6 +54,13 @@ pub enum Action {
     Preset(usize),
     ReviewPreset,
     SelectPreset,
+    SavePreset,
+    ExportPreset,
+    DeletePreset,
+    Name,
+    Protect,
+    Unprotect(usize),
+    ProtectFolder,
     Watch,
     ReapplyReverted,
     Filter(usize),
@@ -85,6 +94,7 @@ pub enum Action {
     Animations(bool),
     Website,
     RestoreMode(bool),
+    OnlyMe(bool),
     Lang(usize),
     Theme(usize),
     Size(usize),
@@ -101,9 +111,11 @@ pub enum Request {
     Minimize,
     Maximize,
     FocusSearch,
+    FocusName,
     ClearSearch,
     OpenFile,
-    SaveFile(String),
+    SaveFile(String, Wanted),
+    PickFolder,
     Appearance,
     Restart,
 }
@@ -218,10 +230,10 @@ const RESTARTS: [(&str, &str, &str); 2] = [
     ("restart:advanced", "Advanced startup", "Restarts into the blue menu with safe mode, startup repair and USB boot"),
 ];
 
-type Filter = (&'static str, fn(&Item) -> bool);
+pub type Filter = (&'static str, fn(&Item) -> bool);
 const ALL: Filter = ("All", |_| true);
 const RECOMMENDED: Filter = ("Recommended", |k| k.recommended());
-const SELECTED: Filter = ("Selected", |k| k.selected);
+pub const SELECTED: Filter = ("Selected", |k| k.selected);
 const SETTING_FILTERS: [Filter; 5] =
     [ALL, RECOMMENDED, ("Speeds up", |k| !k.gain.is_empty()), ("Applied", |k| k.applied), SELECTED];
 const APP_FILTERS: [Filter; 5] =
@@ -293,6 +305,7 @@ pub struct Item {
     pub back: Vec<Previous>,
     pub turnable: bool,
     pub waiting: bool,
+    pub kept: Option<Kept>,
 }
 impl Item {
     pub fn is_control(&self) -> bool {
@@ -327,6 +340,7 @@ impl Item {
 
     pub fn label(&self) -> (&'static str, u32) {
         match self.risk {
+            _ if self.kept.is_some() => (c!("Protected"), GREEN),
             _ if self.kind == "install" && self.applied => (c!("Installed on this PC"), GREEN),
             _ if self.kind == "update" => (c!("Update available"), ACCENT),
             _ if self.goes_back() && self.selected => (c!("Will be undone"), YELLOW),
@@ -362,7 +376,7 @@ impl Item {
     }
 
     pub fn warning_row(&self) -> bool {
-        let matters = self.risk > 0 || self.blocker().is_some();
+        let matters = self.kept.is_none() && (self.risk > 0 || self.blocker().is_some());
         matters && !self.breaks.is_empty() && !self.applied && self.record.is_none() && self.kind != "cleanup"
     }
     pub fn status(&self) -> (&'static str, u32) {
@@ -497,6 +511,10 @@ pub enum Later {
     CancelRestart,
     ClearHistory,
     UpdateSelf,
+    ReplacePreset(String),
+    DeletePreset(String),
+    Unprotect(String),
+    StopOpening,
 }
 
 #[derive(Clone, Copy, PartialEq, Debug)]
@@ -561,6 +579,8 @@ pub struct Dialog {
     pub accept: Option<(&'static str, Later)>,
     pub cancel: Option<(&'static str, Later)>,
     pub restore_point: Option<bool>,
+    pub only_me: Option<bool>,
+    pub input: Option<String>,
     pub bar: Option<(usize, usize)>,
     pub scroll: Scroll,
     pub footer: String,
@@ -610,6 +630,7 @@ pub enum Batch {
     Leftover,
     Updates,
     Undo(usize),
+    Features,
 }
 
 #[derive(Default)]
@@ -642,7 +663,11 @@ pub struct Ui {
     pub page: String,
     pub search: String,
     pub native_search: bool,
+    pub native_name: bool,
+    pub field: Option<Rect>,
     pub preset: usize,
+    pub own: Vec<Own>,
+    pub opening: Option<Opening>,
     pub filter_no: usize,
     pub filters: &'static [Filter],
     pub columns: &'static [Column],
@@ -712,7 +737,11 @@ impl Ui {
             page: "overview".into(),
             search: String::new(),
             native_search: false,
+            native_name: false,
+            field: None,
             preset: 1,
+            own: vec![],
+            opening: None,
             filter_no: 0,
             filters: &[],
             columns: &[],
@@ -870,7 +899,7 @@ impl Ui {
     fn undo_list(&self) -> Vec<String> {
         let l = if self.page == "history" { &self.temporary } else { &self.items };
         let here = l.iter().filter(|k| k.button == Some("Undo") && (k.record.is_some() || k.page == self.page));
-        here.map(|k| k.id.clone()).collect()
+        here.filter(|k| !self.prefs.guards(&k.id)).map(|k| k.id.clone()).collect()
     }
     pub fn item(&self, y: Spot) -> Option<&Item> {
         match y {
@@ -915,7 +944,10 @@ impl Ui {
     pub fn handle_message(&mut self, h: Message) {
         let is_current = |n: u32| n == self.generation.load(Ordering::Relaxed);
         match h {
-            Message::Scanned(Ok(s)) => self.load(s),
+            Message::Scanned(Ok(s)) => {
+                self.load(s);
+                self.go_on_opening();
+            }
             Message::Scanned(Err(e)) => self.message(c!("Scan failed"), &e),
             Message::Image(n, i, r) if is_current(n) => {
                 let k = &mut self.items[i];
@@ -936,8 +968,12 @@ impl Ui {
                 let k = &mut self.items[i];
                 write_cloud(k, how_many);
                 k.measuring = false;
-                k.selectable = true;
+                match &mut k.kept {
+                    Some(kept) => kept.selectable = true,
+                    None => k.selectable = true,
+                }
                 self.build_details();
+                self.go_on_opening();
             }
             Message::Content(n, id, l) if is_current(n) => {
                 self.items.extend(l.iter().map(|p| part_item(id, p)));
@@ -950,6 +986,7 @@ impl Ui {
                 self.features = read.map_or_else(Reading::Failed, |_| Reading::Ready);
                 self.bios = bios.or(self.bios.take());
                 self.place_features();
+                self.go_on_opening();
             }
             Message::Event(t, id, m) => self.event(t, &id, m),
             Message::Updates(r) => self.place_updates(r),
@@ -987,6 +1024,7 @@ impl Ui {
         for k in &mut self.items {
             k.image = images.remove(&k.id);
         }
+        self.keep_items();
         if let Some(id) = current {
             self.active = self.items.iter().position(|k| k.id == id).map(Spot::Original);
         }
@@ -997,6 +1035,7 @@ impl Ui {
         }
         (self.pages, self.categories) = build_pages(&s.catalog, &self.items);
         self.last = Some(s);
+        self.load_own();
         self.contents.clear();
         self.disk = disk_space();
         if !features::ready() && self.features != Reading::Busy {
@@ -1035,7 +1074,7 @@ impl Ui {
         self.refresh();
     }
 
-    fn rebuild(&mut self) {
+    pub fn rebuild(&mut self) {
         if let Some(s) = self.last.take() {
             self.load(s);
         }
@@ -1063,8 +1102,14 @@ impl Ui {
         self.items.iter().filter(|k| k.kind == "update").all(|k| k.selected)
     }
 
-    fn read_features(&mut self) {
-        let wanted = self.page == "features" || !self.search.trim().is_empty();
+    pub fn unsettled(&self, w: &Wanted) -> bool {
+        let reading = matches!(self.features, Reading::Idle | Reading::Busy);
+        let waits = |k: &&Item| k.measuring && !k.selectable && k.kept.is_none();
+        self.items.iter().filter(waits).any(|k| w.names(&k.id) && (k.kind != "feature" || reading))
+    }
+
+    pub fn read_features(&mut self) {
+        let wanted = self.page == "features" || !self.search.trim().is_empty() || self.names_features();
         if !wanted || self.features != Reading::Idle || self.last.is_none() {
             return;
         }
@@ -1091,6 +1136,7 @@ impl Ui {
                 k.page.clear();
             }
         }
+        self.keep_items();
         self.refresh();
     }
 
@@ -1111,11 +1157,13 @@ impl Ui {
             l.insert(n.min(l.len()), k.clone());
         }
         for (y, e) in l.iter_mut().zip(&mut old_ones) {
-            (y.selected, y.selectable, y.size, y.measuring) = (e.selected, e.selectable, e.size, e.measuring);
+            let selectable = e.kept.map_or(e.selectable, |k| k.selectable);
+            (y.selected, y.selectable, y.size, y.measuring) = (e.selected, selectable, e.size, e.measuring);
             (y.image, y.wait_images) = (e.image.take(), e.wait_images);
             write_cloud(y, e.cloud);
         }
         self.items = l;
+        self.keep_items();
         (self.pages, self.categories) = build_pages(&s.catalog, &self.items);
         self.last = Some(s);
         self.build_list();
@@ -1239,7 +1287,7 @@ impl Ui {
         self.build_list();
     }
 
-    fn refresh(&mut self) {
+    pub fn refresh(&mut self) {
         let focus = self.frame.focus;
         self.build_list();
         self.frame.focus = focus;
@@ -1344,6 +1392,9 @@ impl Ui {
         if id == "startup" && !l.is_empty() {
             b.batch = Some(Batch::Impact);
         }
+        if id == "features" && matches!(self.features, Reading::Failed(_)) {
+            b.batch = Some(Batch::Features);
+        }
         if id == "install" && self.filter_no == UPDATES && !self.newer.is_empty() {
             b.batch = Some(Batch::Updates);
         }
@@ -1358,7 +1409,8 @@ impl Ui {
                 let s = column(s);
                 self.temporary.sort_by(|a, b| if descending { compare(b, a, s) } else { compare(a, b, s) });
             }
-            let n = self.temporary.iter().filter(|k| k.button == Some("Undo")).count();
+            let free = |k: &&Item| k.button == Some("Undo") && !self.prefs.guards(&k.id);
+            let n = self.temporary.iter().filter(free).count();
             b.batch = (n > 0).then_some(Batch::Undo(n));
             b.clear = !self.temporary.is_empty();
             b.sub = cf!("{0} entry|{0} entries", self.temporary.len());
@@ -1559,25 +1611,6 @@ impl Ui {
         l
     }
 
-    pub fn preset_content(&self) -> Vec<(String, Vec<&str>)> {
-        let letter = PRESETS[self.preset].0;
-        self.categories
-            .iter()
-            .chain(self.pages.iter().filter(|s| matches!(s.id.as_str(), "apps" | "nvidia")))
-            .map(|s| {
-                (
-                    s.name.clone(),
-                    self.items
-                        .iter()
-                        .filter(|k| k.page == s.id && k.selectable && k.presets.contains(letter))
-                        .map(|k| k.name.as_str())
-                        .collect::<Vec<_>>(),
-                )
-            })
-            .filter(|x| !x.1.is_empty())
-            .collect()
-    }
-
     fn look(&mut self, y: Spot) {
         if self.active != Some(y) {
             self.active = Some(y);
@@ -1586,7 +1619,7 @@ impl Ui {
         }
     }
 
-    fn build_details(&mut self) {
+    pub fn build_details(&mut self) {
         let (Some(last), Some(k)) = (&self.last, self.active.and_then(|y| self.item(y))) else {
             self.details = Details::default();
             return;
@@ -1653,7 +1686,7 @@ impl Ui {
                     add(
                         &mut info,
                         c!("When removed"),
-                        c!("Removed for all accounts and not installed for new ones.").into(),
+                        c!("Only for you, or for all accounts and new ones too. You pick before it starts.").into(),
                         TEXT,
                     );
                     add(&mut info, c!("Getting it back"), c!("Reinstall from the Store.").into(), TEXT);
@@ -1917,7 +1950,7 @@ impl Ui {
     pub fn select(&mut self, i: usize, on: bool) {
         self.mark(i, on && self.items[i].selectable);
     }
-    fn mark(&mut self, i: usize, on: bool) {
+    pub fn mark(&mut self, i: usize, on: bool) {
         let k = &self.items[i];
         if k.selected == on || on && !k.selectable && !k.turnable {
             return;
@@ -1932,7 +1965,7 @@ impl Ui {
             }
         }
     }
-    fn select_only(&mut self, fits: impl Fn(&Item) -> bool) {
+    pub fn select_only(&mut self, fits: impl Fn(&Item) -> bool) {
         for k in &mut self.items {
             k.selected = false;
         }
@@ -1960,6 +1993,9 @@ impl Ui {
     fn change(&mut self, y: Spot) {
         self.look(y);
         let Some(k) = self.item(y) else { return };
+        if k.kept.is_some() {
+            return self.ask_unprotect(y);
+        }
         if let Some(e) = k.blocker() {
             let (b, a) = (cf!("{0} can't be removed right now", k.name), e.to_string());
             return self.message(&b, &a);
@@ -1967,40 +2003,6 @@ impl Ui {
         if let Spot::Original(i) = y {
             self.mark(i, !self.items[i].selected);
             self.build_details();
-        }
-    }
-
-    fn save_selection(&mut self) {
-        let Some(last) = &self.last else { return };
-        let kept = |k: &&Item| k.selected && !matches!(k.kind, "cleanup" | "update") && !k.goes_back();
-        let chosen = self.items.iter().filter(kept);
-        let mut l: Vec<&str> = chosen.map(|k| k.id.as_str()).collect();
-        for k in last.journal.records.iter().filter(|k| k.sid == sid() && k.kind != "back") {
-            if !l.contains(&k.id.as_str()) {
-                l.push(&k.id);
-            }
-        }
-        if l.is_empty() {
-            return self.message(c!("Nothing to save"), c!("Select or apply a few things first."));
-        }
-        let m = json!({ "rustdebloat": 1, "selection": l }).to_string();
-        self.requests.push(Request::SaveFile(m));
-    }
-    pub fn load_selection(&mut self, content: Res<String>) {
-        let read = content
-            .and_then(|m| serde_json::from_str::<Value>(m.trim_start_matches('\u{feff}')).map_err(|e| e.to_string()));
-        let ids: HashSet<String> = match read {
-            Ok(v) => list(&v, "selection").iter().filter_map(|x| x.as_str().map(String::from)).collect(),
-            Err(e) => return self.message(c!("Couldn't read the file"), &e),
-        };
-        self.select_only(|k| k.kind != "cleanup" && ids.contains(&k.id));
-        if self.selected_count() > 0 {
-            self.review(false);
-        } else {
-            self.message(
-                c!("Nothing to do"),
-                c!("Everything in the file is already applied or doesn't exist on this PC."),
-            );
         }
     }
 
@@ -2043,7 +2045,7 @@ impl Ui {
         self.items.iter().filter(|k| is_leftover(k.bucket)).all(|k| k.selected)
     }
 
-    fn open_dialog(&mut self, p: Dialog) {
+    pub fn open_dialog(&mut self, p: Dialog) {
         let running = self.hidden && self.busy();
         self.hidden = false;
         if running {
@@ -2055,7 +2057,7 @@ impl Ui {
         self.drag = None;
         self.dialog = Some(p);
     }
-    fn close_dialog(&mut self) {
+    pub fn close_dialog(&mut self) {
         self.dialog = None;
         self.hidden = false;
         self.frame.focus = None;
@@ -2069,7 +2071,7 @@ impl Ui {
         });
     }
 
-    fn review(&mut self, release_on_cancel: bool) {
+    pub fn review(&mut self, release_on_cancel: bool) {
         self.review_these((0..self.items.len()).filter(|i| self.items[*i].selected).collect(), release_on_cancel);
     }
 
@@ -2181,7 +2183,8 @@ impl Ui {
             Some(k) => {
                 rows = rows.pop().into_iter().filter(|x| !x.sub.is_empty()).collect();
                 for x in &mut rows {
-                    (x.name, x.right) = (c!("Keep in mind").into(), String::new());
+                    let about = if k.kind == "app" { c!("About this app") } else { c!("Keep in mind") };
+                    (x.name, x.right) = (about.into(), String::new());
                 }
                 let what = match k.kind {
                     "setting" if k.applied && k.undo.is_empty() => {
@@ -2196,9 +2199,6 @@ impl Ui {
             _ if deed == Deed::Mixed => vec![format!("{}.", self.summary(&l))],
             _ => vec![],
         };
-        if chosen().any(|k| k.kind == "app") {
-            warning.push(c!("Apps are removed for all accounts.").into());
-        }
         if chosen().any(|k| k.desktop().is_some()) {
             warning
                 .push(c!("Programs go with their own uninstaller, then you're asked about what's left behind.").into());
@@ -2234,6 +2234,7 @@ impl Ui {
             sub: warning.join(" "),
             rows,
             restore_point: restore_point.filter(|_| system),
+            only_me: chosen().any(|k| k.kind == "app").then_some(self.prefs.only_me),
             accept: Some((deed.verb(), Later::Apply(l))),
             cancel: Some((c!("Cancel"), if release_on_cancel { Later::CloseAndRelease } else { Later::Close })),
             ..Default::default()
@@ -2246,6 +2247,10 @@ impl Ui {
         match s {
             Later::Close => {}
             Later::CloseAndRelease => self.select_only(|_| false),
+            Later::StopOpening => self.opening = None,
+            Later::ReplacePreset(name) => self.save_preset(&name, true),
+            Later::DeletePreset(name) => self.delete_preset(&name),
+            Later::Unprotect(id) => self.stop_protecting(&id),
             Later::RestartExplorer => admin::restart_explorer(),
             Later::KeepLeftovers => self.leftovers_done(),
             Later::DeleteLeftovers => self.delete_leftovers(),
@@ -2342,6 +2347,8 @@ impl Ui {
             "undo": checked().filter(|k| !k.undo.is_empty()).map(|k| k.undo.clone()).collect::<Vec<_>>(),
             "settings": checked().filter(writes).map(|k| json!({ "id": k.id, "name": k.name, "kind": k.kind, "group": k.group, "ops": k.raws })).collect::<Vec<_>>(),
             "defaults": checked().filter(returns).map(|k| json!({ "id": k.id, "name": k.name, "values": values(k) })).collect::<Vec<_>>(),
+            "keep": self.prefs.folders,
+            "only_me": self.prefs.only_me,
             "apps": checked().filter(|k| k.kind == "app").map(|k| json!({ "package": k.id, "name": k.name, "pfn": k.app.as_ref().map(|a| a.pfn.as_str()) })).collect::<Vec<_>>(),
             "impact": self.impact_request(),
             "programs": id_list("program"),
@@ -2493,6 +2500,9 @@ impl Ui {
                         }
                         OwnJob::Search(l, immediately) => {
                             let o = Env::real(None);
+                            if let Err(e) = o.personal_known() {
+                                handle('H', "leftovers", &e);
+                            }
                             let mut found = vec![];
                             for trace in l
                                 .into_iter()
@@ -2827,8 +2837,9 @@ impl Ui {
         if n == 0 {
             return self.leftovers_done();
         }
-        let plan =
-            (!plan.is_empty()).then(|| json!({ "lang": lang::LANGS[lang::selected()].0, "leftover_jobs": plan }));
+        let plan = (!plan.is_empty()).then(
+            || json!({ "lang": lang::LANGS[lang::selected()].0, "keep": self.prefs.folders, "leftover_jobs": plan }),
+        );
         self.run(
             plan,
             n,
@@ -2887,14 +2898,20 @@ impl Ui {
             }
             Action::Search => self.requests.push(Request::FocusSearch),
             Action::Preset(i) => self.preset = i,
-            Action::ReviewPreset | Action::SelectPreset => {
-                let letter = PRESETS[self.preset].0;
-                self.select_only(|k| k.presets.contains(letter));
-                if e == Action::ReviewPreset {
-                    self.review(true);
-                } else {
-                    self.open("settings");
-                    self.perform(Action::Filter(SETTING_FILTERS.len() - 1));
+            Action::ReviewPreset => self.use_preset(false),
+            Action::SelectPreset => self.use_preset(true),
+            Action::SavePreset => self.ask_name(),
+            Action::ExportPreset => self.export_preset(),
+            Action::DeletePreset => self.ask_delete_preset(),
+            Action::Name => self.requests.push(Request::FocusName),
+            Action::Protect => self.toggle_protection(),
+            Action::Unprotect(n) => self.unprotect(n),
+            Action::ProtectFolder => self.requests.push(Request::PickFolder),
+            Action::OnlyMe(on) => {
+                if let Some(p) = &mut self.dialog {
+                    p.only_me = p.only_me.map(|_| on);
+                    self.prefs.only_me = on;
+                    self.prefs.write();
                 }
             }
             Action::Watch => {
@@ -3080,6 +3097,11 @@ impl Ui {
                     }
                     self.build_details();
                 }
+                Some(Batch::Features) => {
+                    self.features = Reading::Idle;
+                    self.read_features();
+                    self.refresh();
+                }
                 Some(Batch::Leftover) => {
                     let all = self.leftovers_selected();
                     for i in 0..self.items.len() {
@@ -3107,7 +3129,7 @@ impl Ui {
                 None => {}
             },
             Action::OpenSelection => self.requests.push(Request::OpenFile),
-            Action::SaveSelection => self.save_selection(),
+            Action::SaveSelection => self.save_setup(),
             Action::Unselect => {
                 self.select_only(|_| false);
                 if self.filters.get(self.filter_no).is_some_and(|s| s.0 == SELECTED.0) {
@@ -3123,6 +3145,13 @@ impl Ui {
             }
             Action::Accept | Action::Cancel => {
                 let Some(p) = &mut self.dialog else { return };
+                if let (Action::Accept, Some(typed)) = (e, &p.input) {
+                    let name = profile::clean_name(typed);
+                    if !name.is_empty() {
+                        self.save_preset(&name, false);
+                    }
+                    return;
+                }
                 let restore_point = p.restore_point == Some(true);
                 self.chosen_leftovers =
                     p.rows.iter().filter(|s| !s.section && s.checked == Some(true)).map(|s| s.who).collect();
@@ -3145,6 +3174,9 @@ impl Ui {
     fn card_button(&mut self, y: Spot) {
         self.look(y);
         let Some(k) = self.item(y) else { return };
+        if k.kept.is_some() {
+            return self.ask_unprotect(y);
+        }
         let id = k.id.clone();
         match k.kind {
             "repair" => return self.ask_repair(&id),
@@ -3330,6 +3362,7 @@ impl Ui {
             Action::Animations(on) => on == self.smooth,
             Action::SetRestoreMode(i) => RESTORE_MODES[i].0 == self.prefs.restore_point,
             Action::RestoreMode(n) => self.dialog.as_ref().is_some_and(|p| p.restore_point == Some(n)),
+            Action::OnlyMe(n) => self.dialog.as_ref().is_some_and(|p| p.only_me == Some(n)),
             Action::SelectDialogRow(i) => self.dialog.as_ref().is_some_and(|p| p.order == i),
             Action::Card(y) => self.active == Some(y) || self.active.is_none() && self.visible.first() == Some(&y),
             Action::SelectCard(_) | Action::CardButton(_) | Action::SelectSection(_) | Action::Choose(_) => false,
@@ -3382,14 +3415,22 @@ impl Ui {
                     self.perform(Action::RestoreMode(!n));
                     self.set_focus(Action::RestoreMode(!n));
                 }
+                Some(Action::OnlyMe(n)) => {
+                    self.perform(Action::OnlyMe(!n));
+                    self.set_focus(Action::OnlyMe(!n));
+                }
                 Some(Action::Card(y)) if self.item(y).is_some_and(|k| k.is_control() && k.button.is_some()) => {
                     self.card_button(y)
                 }
                 Some(Action::Card(y)) => {
-                    if self.item(y).is_none_or(|k| !k.selectable && k.blocker().is_none()) {
+                    let fixed = |k: &Item| !k.selectable && !k.turnable && k.blocker().is_none() && k.kept.is_none();
+                    if self.item(y).is_none_or(fixed) {
                         return false;
                     }
                     self.change(y);
+                }
+                Some(Action::Accept) if self.dialog.as_ref().is_some_and(|p| p.input.is_some()) => {
+                    self.perform(Action::Accept)
                 }
                 Some(e) if self.frame.regions.iter().any(|b| b.e == e) => self.perform(e),
                 _ => return false,
@@ -3406,6 +3447,7 @@ impl Ui {
         self.frame.hint_open = None;
         match e {
             Action::Search => self.requests.push(Request::FocusSearch),
+            Action::Name => self.requests.push(Request::FocusName),
             Action::SelectDialogRow(i) => {
                 if let Some(p) = &mut self.dialog {
                     p.order = i;
@@ -3446,6 +3488,10 @@ impl Ui {
             self.perform(Action::RestoreMode(!n));
             return self.set_focus(Action::RestoreMode(!n));
         }
+        if let (Some(Action::OnlyMe(n)), 37 | 39) = (self.frame.focus, vk) {
+            self.perform(Action::OnlyMe(!n));
+            return self.set_focus(Action::OnlyMe(!n));
+        }
         if let (Some(p), Some(Action::SelectDialogRow(i))) = (&self.dialog, self.frame.focus) {
             let l: Vec<usize> = (0..p.rows.len()).filter(|j| p.rows[*j].checked.is_some()).collect();
             let n = l.iter().position(|j| *j == i).unwrap_or(0);
@@ -3483,7 +3529,7 @@ impl Ui {
                     return;
                 }
                 Some(Action::Preset(i)) => {
-                    self.preset = scroll_by(i, PRESETS.len() - 1);
+                    self.preset = scroll_by(i, self.preset_count() - 1);
                     return self.set_focus(Action::Preset(self.preset));
                 }
                 Some(Action::Filter(i)) if vk == 37 || vk == 39 => {

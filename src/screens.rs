@@ -4,6 +4,7 @@ use crate::engine::whole;
 use crate::frame::*;
 use crate::journal::Record;
 use crate::prefs::{RESTORE_MODES, SIZES};
+use crate::profile::clean_name;
 use crate::render::*;
 use crate::ui::*;
 use crate::{c, cf, install, lang, theme};
@@ -26,6 +27,7 @@ const PILL: f32 = 20.0;
 const FOOTER: f32 = 56.0;
 const COLUMN_WIDTH: f32 = 1180.0;
 const WINDOW_BUTTONS: f32 = 46.0 * 3.0;
+const ASK: f32 = 64.0;
 pub const MEDIUM: Style = style(1300);
 const TITLE: Style = heading(2200);
 const SUBHEADING: Style = bold(1500);
@@ -125,6 +127,7 @@ impl Ui {
             return false;
         }
         self.frame.enabled = !self.covered();
+        self.field = None;
         self.draw_sidebar(height);
 
         let any = self.selected_count() > 0;
@@ -207,7 +210,7 @@ impl Ui {
     fn draw_sidebar(&mut self, height: f32) {
         let page_counts = self.page_counts();
         let this_page = if self.search.trim().is_empty() { Some(self.page_order()) } else { None };
-        let warning = self.last.as_ref().is_some_and(|s| !s.reverted.is_empty());
+        let warning = self.last.as_ref().is_some_and(|s| s.reverted.iter().any(|k| !self.prefs.guards(&k.id)));
         let fr = &mut self.frame;
         fr.c.filled(rect(0.0, 0.0, SIDEBAR_WIDTH, height), 0.0, SIDEBAR);
         fr.c.logo(rect(18.0, 20.0, 24.0, 24.0));
@@ -306,12 +309,18 @@ impl Ui {
         let mode = self.mode();
         let heights = self.group_sizes();
         let disk = self.disk;
+        let choices = self.choices();
+        let own = self.own_preset().is_some();
         let fr = &mut self.frame;
         let Some(s) = &self.last else {
             fr.c.write(c!("Scanning this PC"), NORMAL, MUTED, q, Align::Center);
             return;
         };
-        draw_title(fr, c!("Quick setup"), "", x, if narrow { w.min(q.right() - WINDOW_BUTTONS - x) } else { w });
+        let head_w = if narrow { w.min(q.right() - WINDOW_BUTTONS - x) } else { w };
+        let ow = fr.button_width(c!("Open a file"));
+        draw_title(fr, c!("Quick setup"), "", x, head_w - ow - 8.0);
+        let place = rect(x + head_w - ow, 13.0, ow, 34.0);
+        fr.button(place, c!("Open a file"), ButtonStyle::Plain, Action::OpenSelection);
         let g = rect(q.x, TOP, q.w, q.h - TOP);
         let head = g.y - self.scroll_overview.pos;
         fr.clip(g);
@@ -332,10 +341,11 @@ impl Ui {
         if let Some(e) = &s.journal_error {
             warning(fr, &mut y, &cf!("Couldn't read the undo record: {0}", e), None);
         }
-        if !s.reverted.is_empty() {
-            let mut names = s.reverted.iter().take(3).map(|k| record_name(s, k)).collect::<Vec<_>>().join(", ");
-            if s.reverted.len() > 3 {
-                names = cf!("{0} and {1} more", names, s.reverted.len() - 3);
+        let reverted: Vec<&Record> = s.reverted.iter().filter(|k| !self.prefs.guards(&k.id)).collect();
+        if !reverted.is_empty() {
+            let mut names = reverted.iter().take(3).map(|k| record_name(s, k)).collect::<Vec<_>>().join(", ");
+            if reverted.len() > 3 {
+                names = cf!("{0} and {1} more", names, reverted.len() - 3);
             }
             warning(
                 fr,
@@ -345,14 +355,14 @@ impl Ui {
             );
         }
 
-        for (i, (letter, name, desc)) in PRESETS.iter().enumerate() {
+        for (i, choice) in choices.iter().enumerate() {
             let k = rect(x, y, w, PRESET);
             let e = Action::Preset(i);
             let hovered = fr.region(k, e, true);
             let current = self.preset == i;
             fr.surface(k, e, current, hovered);
             fr.option(rect(k.x + 18.0, k.y + (k.h - 18.0) / 2.0, 18.0, 18.0), e, current, hovered);
-            let n = self.items.iter().filter(|x| x.selectable && x.presets.contains(letter)).count();
+            let n = choice.left;
             let m = if n == 0 { c!("Applied").to_string() } else { cf!("{0} change|{0} changes", n) };
             let mw = fr.c.width(&m, NORMAL);
             fr.c.write(
@@ -368,27 +378,38 @@ impl Ui {
                 rect(k.right() - 19.0 - mw, k.y, mw + 1.0, k.h),
                 Align::Last,
             );
-            two_lines(fr, k, k.x + 54.0, w - 54.0 - mw - 36.0, lang::translate(name), lang::translate(desc));
+            two_lines(fr, k, k.x + 54.0, w - 54.0 - mw - 36.0, &choice.name, &choice.desc);
             fr.draw_focus(k, e);
             y += PRESET + 4.0;
         }
         y += 8.0;
-        let letter = PRESETS[self.preset].0;
-        let left = self.items.iter().filter(|k| k.selectable && k.presets.contains(letter)).count();
+        let left = choices.get(self.preset).map_or(0, |c| c.left);
         let apply = cf!("Apply {0} change|Apply {0} changes", left);
+        let usable = |t: ButtonStyle| if left == 0 { ButtonStyle::Off } else { t };
+        let mut buttons = vec![
+            (apply.as_str(), usable(ButtonStyle::Primary), Action::ReviewPreset),
+            (c!("Pick one by one"), usable(ButtonStyle::Plain), Action::SelectPreset),
+        ];
+        if own {
+            buttons.push((c!("Export"), ButtonStyle::Plain, Action::ExportPreset));
+            buttons.push((c!("Delete"), ButtonStyle::Plain, Action::DeletePreset));
+        }
         let mut dx = x;
-        for (m, button_style, e) in [
-            (apply.as_str(), ButtonStyle::Primary, Action::ReviewPreset),
-            (c!("Pick one by one"), ButtonStyle::Plain, Action::SelectPreset),
-        ] {
+        for (m, button_style, e) in buttons {
             let dw = fr.button_width(m) + 8.0;
-            fr.button(rect(dx, y, dw, 36.0), m, if left == 0 { ButtonStyle::Off } else { button_style }, e);
+            if dx + dw > x + w && dx > x {
+                (dx, y) = (x, y + 44.0);
+            }
+            fr.button(rect(dx, y, dw, 36.0), m, button_style, e);
             dx += dw + 8.0;
         }
         y += 36.0 + 24.0;
 
-        fr.c.write(c!("This PC"), SUBHEADING, TEXT, rect(x, y, w, 24.0), Align::Leading);
-        y += 32.0;
+        let sw = fr.button_width(c!("Save to a file"));
+        fr.c.write(c!("This PC"), SUBHEADING, TEXT, rect(x, y, w - sw - 8.0, 32.0), Align::Leading);
+        let place = rect(x + w - sw, y, sw, 32.0);
+        fr.button(place, c!("Save to a file"), ButtonStyle::Plain, Action::SaveSelection);
+        y += 42.0;
         let page = |id: &str| self.pages.iter().position(|s| s.id == id).map(Action::Shortcut);
         let setting =
             self.pages.iter().zip(&page_counts).find(|x| x.0.id == "settings").map(|x| *x.1).unwrap_or_default();
@@ -489,15 +510,15 @@ impl Ui {
     fn preset_details(&mut self, q: Rect) {
         let content: Vec<(String, String, usize)> =
             self.preset_content().into_iter().map(|(name, l)| (name, l.join("\n"), l.len())).collect();
-        let (_, name, desc) = PRESETS[self.preset];
+        let Some(choice) = self.choices().into_iter().nth(self.preset) else { return };
         let (x, w) = (q.x + 24.0, q.w - 48.0);
         let fr = &mut self.frame;
         let g = rect(q.x, TOP - 8.0, q.w, q.h - TOP + 8.0);
         fr.clip(g);
         let head = g.y + 8.0 - self.scroll_details.pos;
         let mut y = head;
-        y += fr.c.write_wrapped(lang::translate(name), heading(1800), TEXT, x, y, w, Align::Leading) + 8.0;
-        y += fr.c.write_wrapped(lang::translate(desc), NORMAL, TEXT2, x, y, w, Align::Leading) + 18.0;
+        y += fr.c.write_wrapped(&choice.name, heading(1800), TEXT, x, y, w, Align::Leading) + 8.0;
+        y += fr.c.write_wrapped(&choice.desc, NORMAL, TEXT2, x, y, w, Align::Leading) + 18.0;
         if content.is_empty() {
             y += fr.c.write_wrapped(
                 c!("Everything in this selection is already applied."),
@@ -527,6 +548,7 @@ impl Ui {
         let watch = self.last.as_ref().is_some_and(|s| s.watch_on);
         let lively = self.smooth;
         let release = self.release_text();
+        let kept = self.protected_rows();
         let fr = &mut self.frame;
         draw_title(fr, c!("Options"), "", x, w.min(q.right() - WINDOW_BUTTONS - x));
         let g = rect(q.x, TOP, q.w, q.h - TOP);
@@ -610,8 +632,10 @@ impl Ui {
         let (dy, h) = begin(
             fr,
             y,
-            c!("Another PC"),
-            c!("Saves what you selected and changed here. Open the file on the other PC to do the same there."),
+            c!("New or another PC"),
+            c!(
+                "Saves this PC's settings, the apps you removed and the apps it has from the list. Open the file after a fresh Windows install or on another PC, look through it and apply."
+            ),
         );
         let mut dx = dx;
         for (m, e) in [(c!("Save to a file"), Action::SaveSelection), (c!("Open a file"), Action::OpenSelection)] {
@@ -620,6 +644,29 @@ impl Ui {
             dx += dw + 6.0;
         }
         finish_up(fr, &mut y, dy + 36.0, h);
+
+        let sub = c!(
+            "What's here is never selected, removed or changed, and cleanup leaves these folders alone. Turn on Protect in an app's or a setting's details to add it. A program's own uninstaller doesn't know this list."
+        );
+        let (mut dy, h) = begin(fr, y, c!("Protection list"), sub);
+        let dx = if side_by_side { x + 300.0 } else { x };
+        for (n, (glyph, name)) in kept.iter().enumerate() {
+            let k = rect(dx, dy, dw, 38.0);
+            fr.c.filled(k, ROUND, SURFACE);
+            fr.c.glyph(*glyph, 1400, MUTED, rect(k.x + 12.0, k.y, 18.0, k.h));
+            fr.c.write(name, NORMAL, TEXT, rect(k.x + 42.0, k.y - 0.5, k.w - 88.0, k.h), Align::Leading);
+            let (b, e) = (rect(k.right() - 35.0, k.y + 4.0, 30.0, 30.0), Action::Unprotect(n));
+            let hovered = fr.region(b, e, true);
+            let glow = fr.glow(e, hovered);
+            fr.c.filled_opaque(b, ROUND, HIGH, glow);
+            fr.c.glyph('\u{E711}', 1000, if hovered { TEXT } else { MUTED }, b);
+            fr.draw_focus(b, e);
+            dy += 42.0;
+        }
+        let m = c!("Add a folder");
+        let mw = fr.button_width(m);
+        fr.button(rect(dx, dy + 2.0, mw, 36.0), m, ButtonStyle::Plain, Action::ProtectFolder);
+        finish_up(fr, &mut y, dy + 38.0, h);
 
         draw_watch(fr, rect(x, y, w, STATUS), watch);
         y += STATUS + 22.0;
@@ -666,6 +713,7 @@ impl Ui {
                 Batch::Leftover if leftover_list => c!("Unselect leftovers"),
                 Batch::Leftover => c!("Select leftovers"),
                 Batch::Undo(_) => c!("Undo all"),
+                Batch::Features => c!("Try again"),
             };
             (t, m, fr.button_width(m))
         });
@@ -925,6 +973,11 @@ impl Ui {
         fr.horizontal(x, y, w);
         y += 14.0;
         draw_info(fr, &mut y, x, w, &self.details.info);
+        if k.can_protect() {
+            y += 4.0;
+            draw_protect(fr, rect(x - 8.0, y, w + 16.0, 50.0), k.kept.is_some());
+            y += 54.0;
+        }
 
         if !(self.details.technical.is_empty() && self.details.ops.is_empty()) {
             y += 6.0;
@@ -1116,6 +1169,7 @@ impl Ui {
         let n = self.selected_count();
         let extra = self.chosen_names();
         let label = self.review_label();
+        let savable = !self.selection().is_empty();
         let fr = &mut self.frame;
         fr.c.filled(q, 0.0, SIDEBAR);
         fr.horizontal(q.x, q.y, q.w);
@@ -1123,12 +1177,22 @@ impl Ui {
         let uw = fr.button_width(&label) + 8.0;
         let bw = fr.button_width(c!("Clear selection"));
         let ux = q.right() - 24.0 - uw;
-        let bx = ux - 8.0 - bw;
+        let mut bx = ux - 8.0 - bw;
         let m = cf!("{0} selected", n);
         let mw = fr.c.width(&m, HALF);
-        fr.c.write(&m, HALF, TEXT, rect(x, cy, mw + 1.0, 36.0), Align::Leading);
-        fr.c.write(&extra, NORMAL, MUTED, rect(x + mw + 14.0, cy, (bx - x - mw - 28.0).max(0.0), 36.0), Align::Leading);
         fr.button(rect(bx, cy, bw, 36.0), c!("Clear selection"), ButtonStyle::Bare, Action::Unselect);
+        let sw = fr.button_width(c!("Save as preset"));
+        if savable {
+            bx -= 4.0 + sw;
+            fr.button(rect(bx, cy, sw, 36.0), c!("Save as preset"), ButtonStyle::Bare, Action::SavePreset);
+        }
+        if x + mw < bx {
+            fr.c.write(&m, HALF, TEXT, rect(x, cy, mw + 1.0, 36.0), Align::Leading);
+        }
+        let room = bx - x - mw - 28.0;
+        if room > 70.0 {
+            fr.c.write(&extra, NORMAL, MUTED, rect(x + mw + 14.0, cy, room, 36.0), Align::Leading);
+        }
         fr.button(rect(ux, cy, uw, 36.0), &label, ButtonStyle::Primary, Action::Review);
     }
 
@@ -1143,7 +1207,7 @@ impl Ui {
             780.0
         } else if wide {
             680.0
-        } else if p.restore_point.is_some() {
+        } else if p.restore_point.is_some() || p.only_me.is_some() {
             560.0
         } else {
             480.0
@@ -1152,15 +1216,31 @@ impl Ui {
         let bh = fr.c.wrapped_height(&p.title, heading(2000), inner);
         let ah = if p.bar.is_some() { 20.0 } else { fr.c.wrapped_height(&p.sub, NORMAL, inner) };
         let detail = p.detailed();
+        let ih = if p.input.is_some() { 50.0 } else { 0.0 };
         let top = 24.0
             + bh
+            + ih
             + if ah > 0.0 { 6.0 + ah } else { 0.0 }
             + if p.bar.is_some() { 24.0 } else { 0.0 }
             + if detail.is_some() { 26.0 } else { 0.0 }
             + 18.0;
         let has_button = p.accept.is_some() || p.cancel.is_some() || p.skippable || p.stop.is_some() || p.hideable;
-        let nh = if p.restore_point.is_some() { 64.0 } else { 0.0 };
-        let footer = nh + if has_button { 72.0 } else { 16.0 };
+        let mut asks = vec![];
+        if let Some(n) = p.only_me {
+            let sub = if n { c!("Other accounts keep them.") } else { c!("All accounts, new ones too.") };
+            let options = [(c!("Everyone"), Action::OnlyMe(false)), (c!("Only me"), Action::OnlyMe(true))];
+            asks.push((c!("Remove the apps for"), sub.to_string(), options, n));
+        }
+        if let Some(n) = p.restore_point {
+            let sub = if last_point.is_empty() {
+                c!("Takes about a minute. Settings can be undone without it.").to_string()
+            } else {
+                cf!("Takes about a minute. Last one: {0}", lang::date(&last_point))
+            };
+            let options = [(c!("No"), Action::RestoreMode(false)), (c!("Yes"), Action::RestoreMode(true))];
+            asks.push((c!("Make a restore point first?"), sub, options, n));
+        }
+        let footer = ASK * asks.len() as f32 + if has_button { 72.0 } else { 16.0 };
         let mut places = vec![];
         let whole = dialog_rows(fr, p, 0.0, 0.0, w, None, &mut places);
         p.places = places;
@@ -1211,6 +1291,17 @@ impl Ui {
         } else {
             fr.c.write_wrapped(&p.sub, NORMAL, MUTED, x, y, inner, Align::Leading);
         }
+        if let Some(typed) = &p.input {
+            let (k, e) = (rect(x, y + ah + 14.0, inner, 36.0), Action::Name);
+            let hovered = fr.region(k, e, true);
+            fr.c.filled(k, ROUND, SURFACE);
+            fr.c.outline(k, ROUND, if self.native_name || hovered { ACCENT } else { RIM }, 1.0);
+            if !self.native_name {
+                let (m, r) = if typed.is_empty() { (c!("Name"), MUTED) } else { (typed.as_str(), TEXT) };
+                fr.c.write(m, NORMAL, r, rect(k.x + 13.0, k.y - 0.5, k.w - 26.0, k.h), Align::Leading);
+            }
+            self.field = Some(k);
+        }
 
         let g = rect(k.x + 1.0, k.y + top, w - 2.0, gh);
         p.scroll.measure(whole, gh);
@@ -1235,18 +1326,13 @@ impl Ui {
             fr.horizontal(g.x, g.bottom(), g.w);
         }
 
-        if let Some(n) = p.restore_point {
-            let ny = k.bottom() - footer;
-            let options = [(c!("No"), Action::RestoreMode(false)), (c!("Yes"), Action::RestoreMode(true))];
+        let mut ny = k.bottom() - footer;
+        for (name, sub, options, n) in &asks {
             let dw = fr.segment_width(&[options[0].0, options[1].0]);
-            let sub = if last_point.is_empty() {
-                c!("Takes about a minute. Settings can be undone without it.").to_string()
-            } else {
-                cf!("Takes about a minute. Last one: {0}", lang::date(&last_point))
-            };
-            two_lines(fr, rect(x, ny, inner, nh), x, inner - dw - 16.0, c!("Make a restore point first?"), &sub);
-            fr.segments(x + inner - dw, ny + 14.0, dw + 1.0, n as usize, &options);
-            fr.horizontal(g.x, ny + nh, g.w);
+            two_lines(fr, rect(x, ny, inner, ASK), x, inner - dw - 16.0, name, sub);
+            fr.segments(x + inner - dw, ny + 14.0, dw + 1.0, *n as usize, options);
+            ny += ASK;
+            fr.horizontal(g.x, ny, g.w);
         }
 
         let y = k.bottom() - 72.0 + 18.0;
@@ -1288,9 +1374,23 @@ impl Ui {
             fr.button(rect(right - gap - dw, y, dw, 36.0), m, ButtonStyle::Plain, Action::Cancel);
         }
         if let Some((m, dw)) = main_area {
-            fr.button(rect(right, y, dw, 36.0), m, ButtonStyle::Primary, Action::Accept);
+            let nameless = p.input.as_ref().is_some_and(|s| clean_name(s).is_empty());
+            let button_style = if nameless { ButtonStyle::Off } else { ButtonStyle::Primary };
+            fr.button(rect(right, y, dw, 36.0), m, button_style, Action::Accept);
         }
     }
+}
+
+fn draw_protect(fr: &mut Frame, k: Rect, on: bool) {
+    let e = Action::Protect;
+    let hovered = fr.region(k, e, true);
+    let glow = fr.glow(e, hovered);
+    fr.c.filled_opaque(k, ROUND, SURFACE, glow);
+    fr.c.glyph('\u{EA18}', 1500, if on { GREEN } else { MUTED }, rect(k.x + 8.0, k.y, 18.0, k.h));
+    let sub = if on { c!("On your protection list") } else { c!("Never selected, removed or changed") };
+    two_lines(fr, k, k.x + 38.0, k.w - 38.0 - 60.0, c!("Protect"), sub);
+    fr.key(rect(k.right() - 48.0, k.y + (k.h - 20.0) / 2.0, 40.0, 20.0), e, on, hovered);
+    fr.draw_focus(k, e);
 }
 
 fn draw_control(fr: &mut Frame, k: &Item, q: Rect, right: f32, hovered: bool, ed: Action) -> f32 {
@@ -1303,9 +1403,14 @@ fn draw_control(fr: &mut Frame, k: &Item, q: Rect, right: f32, hovered: bool, ed
     if k.kind != "feature" {
         return right;
     }
-    let settled = !k.selected && !k.waiting && !k.measuring;
+    let settled = !k.selected && !k.waiting && !k.measuring && k.kept.is_none();
     let mut left = right;
-    if !k.measuring {
+    if k.kept.is_some() {
+        left -= 40.0;
+        fr.region(rect(left, q.y, 40.0, ROW), ed, true);
+        fr.c.glyph('\u{EA18}', 1300, GREEN, rect(left, q.y, 40.0, ROW));
+        left -= 14.0;
+    } else if !k.measuring {
         left -= 40.0;
         let place = rect(left, q.y + (ROW - 20.0) / 2.0, 40.0, 20.0);
         fr.key(place, ed, k.applied != k.selected, hovered && k.selectable);
@@ -1586,6 +1691,9 @@ fn draw_row(
     if k.record.is_some() || k.is_control() && columns.is_empty() {
         x = q.x + 16.0;
     } else if k.is_control() {
+    } else if k.kept.is_some() {
+        fr.region(rect(q.x, q.y, 46.0, q.h), es, true);
+        fr.c.glyph('\u{EA18}', 1300, GREEN, approved);
     } else if k.blocker().is_some() {
         fr.region(rect(q.x, q.y, 46.0, q.h), es, true);
         fr.c.glyph('\u{E72E}', 1300, YELLOW, approved);

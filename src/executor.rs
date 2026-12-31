@@ -3,7 +3,7 @@ use crate::engine::{Engine, Kind, Op, Previous, list, text_of};
 use crate::journal::{self, Journal, Record};
 use crate::programs::{self, Env};
 use crate::reg::{Key, RegValue};
-use crate::{admin, c, cf, cleanup, command, features, impact, lang, leftovers, repair};
+use crate::{admin, c, cf, cleanup, command, features, guard, impact, lang, leftovers, repair};
 use serde_json::Value;
 use std::collections::HashSet;
 use std::io::Write;
@@ -187,7 +187,7 @@ impl<'a> Executor<'a> {
         self.tell_restart(id);
     }
 
-    pub fn remove_apps(&mut self, l: &[Value]) {
+    pub fn remove_apps(&mut self, l: &[Value], only_me: bool) {
         let mut clean: Vec<&Value> = vec![];
         for u in l {
             let p = text_of(u, "package");
@@ -201,7 +201,7 @@ impl<'a> Executor<'a> {
             return;
         }
         let names: Vec<String> = clean.iter().map(|u| text_of(u, "package")).collect();
-        let script = removal_script(&names, &self.sid);
+        let script = removal_script(&names, &self.sid, only_me);
         let mut unfinished = names.clone();
         let arg = format!("-NoProfile -NonInteractive -ExecutionPolicy Bypass -Command \"{script}\"");
         let r = command::run(
@@ -276,14 +276,25 @@ impl<'a> Executor<'a> {
     }
 }
 
-pub fn removal_script(packages: &[String], sid: &str) -> String {
+pub fn removal_script(packages: &[String], sid: &str, only_me: bool) -> String {
     let l: Vec<String> = packages.iter().map(|p| format!("'{p}'")).collect();
+    let mine = format!(
+        "Get-AppxPackage -User '{sid}' -Name $n|ForEach-Object{{Remove-AppxPackage -User '{sid}' -Package $_.PackageFullName}};"
+    );
+    let (before, remove) = if only_me {
+        ("", mine.as_str())
+    } else {
+        (
+            "$prov=@(Get-AppxProvisionedPackage -Online);",
+            "$prov|Where-Object{$_.DisplayName -eq $n}|ForEach-Object{Remove-AppxProvisionedPackage -Online -PackageName $_.PackageName|Out-Null};\
+            Get-AppxPackage -AllUsers -Name $n|ForEach-Object{Remove-AppxPackage -AllUsers -Package $_.PackageFullName};",
+        )
+    };
     [
         "$ErrorActionPreference='Stop';$ProgressPreference='SilentlyContinue';[Console]::OutputEncoding=[Text.Encoding]::UTF8;",
-        "$prov=@(Get-AppxProvisionedPackage -Online);",
+        before,
         &format!("foreach($n in @({})){{'~B|'+$n;try{{", l.join(",")),
-        "$prov|Where-Object{$_.DisplayName -eq $n}|ForEach-Object{Remove-AppxProvisionedPackage -Online -PackageName $_.PackageName|Out-Null};",
-        "Get-AppxPackage -AllUsers -Name $n|ForEach-Object{Remove-AppxPackage -AllUsers -Package $_.PackageFullName};",
+        remove,
         &format!("if(Get-AppxPackage -User '{sid}' -Name $n){{'~H|'+$n+'|-'}}else{{'~T|'+$n}}"),
         "}catch{'~H|'+$n+'|'+($_.Exception.Message -replace '\\s+',' ')}}",
     ]
@@ -376,6 +387,10 @@ pub fn helper(a: &[String]) -> i32 {
 
 fn execute(plan: &Value, sid: &str, skip_wait: PathBuf, notify: Notify) -> Res<()> {
     lang::select(lang::locate(&text_of(plan, "lang")).unwrap_or(0));
+    let texts = |v: &Value, name: &str| -> Vec<String> {
+        list(v, name).iter().filter_map(|x| x.as_str().map(String::from)).collect()
+    };
+    guard::keep(&texts(plan, "keep"));
     if plan["restore_point"].as_bool() == Some(true) {
         notify('B', "restore_point", c!("Making a restore point"));
         make_restore_point()
@@ -386,9 +401,6 @@ fn execute(plan: &Value, sid: &str, skip_wait: PathBuf, notify: Notify) -> Res<(
     if journal.metrics.is_none() && plan["metrics"].is_object() {
         journal.metrics = Some(plan["metrics"].clone());
     }
-    let texts = |v: &Value, name: &str| -> Vec<String> {
-        list(v, name).iter().filter_map(|x| x.as_str().map(String::from)).collect()
-    };
     let undo = texts(plan, "undo");
     let recorded = journal.records.iter().filter(|k| undo.contains(&k.id)).flat_map(|k| &k.previous);
     let asks_features = recorded.map(|o| &o.raw).any(|m| m.starts_with("feature|"))
@@ -413,7 +425,7 @@ fn execute(plan: &Value, sid: &str, skip_wait: PathBuf, notify: Notify) -> Res<(
         let values = list(x, "values").iter().map(Previous::read).collect::<Res<Vec<_>>>()?;
         y.to_default(&text_of(x, "id"), &text_of(x, "name"), &values);
     }
-    y.remove_apps(list(plan, "apps"));
+    y.remove_apps(list(plan, "apps"), plan["only_me"].as_bool() == Some(true));
     let (programs, leftover_list) = (texts(plan, "programs"), list(plan, "leftover_jobs"));
     if !programs.is_empty() || !leftover_list.is_empty() {
         let mut o = Env::real(Some(sid));

@@ -384,7 +384,7 @@
     {"package": "Microsoft.MSPaint", "name": "Paint 3D", "desc": "Retired 3D drawing app", "risk": 0, "presets": "lbxg"},
     {"package": "Microsoft.ScreenSketch", "name": "Snipping Tool", "desc": "Win+Shift+S relies on it", "risk": 1},
     {"package": "Microsoft.Windows.Photos", "name": "Photos", "desc": "Default image viewer", "risk": 1},
-    {"package": "Microsoft.WindowsCalculator", "name": "Calculator", "desc": "Calculator", "risk": 1},
+    {"package": "Microsoft.WindowsCalculator", "name": "Calculator", "desc": "Standard and scientific calculator", "risk": 1},
     {"package": "Microsoft.WindowsCamera", "name": "Camera", "desc": "Webcam app", "risk": 1},
     {"package": "Microsoft.WindowsNotepad", "name": "Notepad", "desc": "Text editor", "risk": 1},
     {"package": "Microsoft.WindowsTerminal", "name": "Terminal", "desc": "Command line", "risk": 2},

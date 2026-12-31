@@ -36,7 +36,35 @@ pub struct Env {
     pub skip_wait: Box<dyn Fn(&str) -> bool>,
 }
 
+pub fn personal_folders() -> Vec<PathBuf> {
+    [
+        FOLDERID_Desktop,
+        FOLDERID_Documents,
+        FOLDERID_Downloads,
+        FOLDERID_Pictures,
+        FOLDERID_Music,
+        FOLDERID_Videos,
+        FOLDERID_SavedGames,
+        FOLDERID_PublicDocuments,
+        FOLDERID_PublicDownloads,
+    ]
+    .iter()
+    .map(folder)
+    .chain(std::env::var_os("OneDrive").map(PathBuf::from))
+    .collect()
+}
+
+pub fn all_known<'a>(l: impl IntoIterator<Item = &'a PathBuf>) -> Res<()> {
+    if l.into_iter().all(|y| y.is_absolute()) {
+        return Ok(());
+    }
+    Err(c!("Windows didn't say where your personal folders are, so nothing was deleted.").into())
+}
+
 impl Env {
+    pub fn personal_known(&self) -> Res<()> {
+        all_known(self.personal.iter().chain([&self.profile, &self.desktop]))
+    }
     pub fn real(sid: Option<&str>) -> Env {
         Env {
             lm32: Key::hklm32(),
@@ -57,20 +85,7 @@ impl Env {
             roaming: folder(&FOLDERID_RoamingAppData),
             local_low: folder(&FOLDERID_LocalAppDataLow),
             desktop: folder(&FOLDERID_Desktop),
-            personal: [
-                FOLDERID_Documents,
-                FOLDERID_Downloads,
-                FOLDERID_Pictures,
-                FOLDERID_Music,
-                FOLDERID_Videos,
-                FOLDERID_SavedGames,
-                FOLDERID_PublicDocuments,
-                FOLDERID_PublicDownloads,
-            ]
-            .iter()
-            .map(folder)
-            .chain(std::env::var_os("OneDrive").map(PathBuf::from))
-            .collect(),
+            personal: personal_folders(),
 
             backup: if sid.is_some() {
                 journal::folder_path().join("backup")
